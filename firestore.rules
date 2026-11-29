@@ -1,0 +1,17 @@
+// Firestore security rules — web luyện thi TSA.
+// Lịch sử thi lưu ở: users/{uid}/history/{docId}, mỗi mục có trường `uid`
+// là uid của chủ tài khoản và trường `entry` là mục lịch sử nguyên vẹn.
+// Mỗi tài khoản CHỈ đọc/ghi được lịch sử của chính mình; mọi chỗ khác
+// trong Firestore đều bị chặn.
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/history/{docId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
