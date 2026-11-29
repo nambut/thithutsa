@@ -68,14 +68,7 @@ Cần một tài khoản Google (tài khoản Gmail là được).
 6. Luật này nghĩa là: mỗi tài khoản chỉ đọc/ghi được lịch sử của chính mình
    ở `users/{uid}/history/...`; mọi chỗ khác trong Firestore đều bị chặn.
 
-## Bước 4 — Cấu hình web app (ĐÃ ĐIỀN SẴN)
-
-File **`firebase-config.js`** trong gói này **đã điền sẵn cấu hình thật**
-ngày 2026-11-29 từ Project settings của người dùng (dự án `nambut`,
-projectId `nambut-8aed7`, ứng dụng Web `nambut`). Không cần điền lại,
-trang chạy được ngay khi bước 2 và 3 xong.
-
-Nếu sau này dùng dự án/ứng dụng khác thì làm lại bước này:
+## Bước 4 — Lấy cấu hình web app và dán vào `firebase-config.js`
 
 1. Trong dự án Firebase, bấm biểu tượng bánh răng **⚙️ → Project settings**.
 2. Kéo xuống mục **Your apps** → bấm nút **Web** (biểu tượng `</>`).
@@ -84,8 +77,9 @@ Nếu sau này dùng dự án/ứng dụng khác thì làm lại bước này:
 4. Firebase hiện một đoạn code có `firebaseConfig` với các giá trị
    `apiKey`, `authDomain`, `projectId`, `storageBucket`,
    `messagingSenderId`, `appId`. Copy từng giá trị.
-5. Mở file **`firebase-config.js`**, thay từng giá trị cũ bằng đúng giá
-   trị vừa copy, giữ nguyên dấu ngoặc kép.
+5. Mở file **`firebase-config.js`** trong gói này, thay từng chữ
+   `DÁN_..._VÀO_ĐÂY` bằng đúng giá trị vừa copy, giữ nguyên dấu ngoặc kép.
+   Ví dụ sau khi điền: `apiKey: "AIzaSyA..."`.
 6. Lưu file. Từ lúc này trang chạy được ngay, không cần sửa code nào khác.
 
 > Các giá trị trong `firebase-config.js` là khoá công khai của web app
@@ -127,8 +121,8 @@ npx serve .
 
 Rồi mở địa chỉ nó hiện ra (thường là http://localhost:3000).
 
-Thử: bấm **Đăng ký** tạo tài khoản bằng email của bạn (mật khẩu từ 6 ký
-tự) → đăng nhập xong vào trang thi → làm thử 1 đề rồi bấm **Nộp bài** →
+Thử: đăng nhập bằng email/mật khẩu do chủ web cấp (xem mục “Cấp tài
+khoản” bên dưới) → vào trang thi → làm thử 1 đề rồi bấm **Nộp bài** →
 vào **Lịch sử làm bài** kiểm tra có mục vừa thi và bấm **“Xem lại chi
 tiết”** được. Đăng xuất rồi đăng nhập lại (hoặc mở bằng trình duyệt khác)
 vẫn thấy đủ lịch sử.
@@ -150,12 +144,26 @@ bước 4 kiểm tra `firebase-config.js` đã điền đủ 6 giá trị chưa.
    `https://nambut.github.io/thithutsa/` — đó là link để gửi cho cả nhóm.
 4. Kiểm tra bước 5 đã thêm `nambut.github.io` vào Authorized domains chưa
    (chưa thêm thì đăng nhập sẽ báo lỗi).
-5. Gửi link cho cả nhóm kèm hướng dẫn ngắn: mở link → **Đăng ký** bằng
-   email → đăng nhập → chọn đề làm bài → nộp bài → xem lịch sử.
+5. Gửi link cho cả nhóm kèm hướng dẫn ngắn: mở link → đăng nhập bằng
+   email/mật khẩu do chủ web cấp → chọn đề làm bài → nộp bài → xem lịch sử.
 
 Muốn cập nhật đề thì xuất lại file `index.html` mới từ web rồi thay file
 `index.html` này, đẩy lên GitHub lại. Lịch sử đã lưu trên Firestore không
 bị ảnh hưởng.
+
+## Cấp tài khoản (chủ web làm — trang không có đăng ký)
+
+Trang này **không có nút đăng ký**: ai không có tài khoản thì không vào
+được web. Tài khoản phải do chủ web tạo sẵn trong Firebase console:
+
+1. Vào [console.firebase.google.com](https://console.firebase.google.com)
+   → dự án `nambut` → **Authentication → Users**.
+2. Bấm **Add user** → nhập email và mật khẩu (từ 6 ký tự) → **Add user**.
+3. Đưa email + mật khẩu đó cho người dùng. Người dùng chỉ việc mở trang
+   và đăng nhập bằng đúng email/mật khẩu được cấp.
+4. Muốn thu hồi quyền của ai thì vào cùng chỗ đó bấm **Delete** (hoặc
+   **Disable**) tài khoản đó; lịch sử thi cũ của tài khoản vẫn còn trên
+   Firestore theo uid cũ.
 
 ## Lịch sử thi lưu như thế nào?
 
@@ -192,11 +200,16 @@ duyệt đã thi đó, lịch sử cũ trong máy sẽ được đẩy lên tài
 (Nếu bạn thi offline trên một máy khác rồi mới đăng nhập ở đây thì lịch
 sử đó vẫn nằm ở máy cũ.)
 
+**Tôi chưa có tài khoản thì sao?** Trang không có đăng ký — bạn không tự
+tạo tài khoản được. Liên hệ chủ web để được cấp tài khoản: chủ web tạo
+trong Firebase console (Authentication → Users → Add user) rồi đưa
+email + mật khẩu cho bạn.
+
 **Quên mật khẩu thì sao?** Bản này chưa có nút quên mật khẩu. Admin có
 thể đặt lại mật khẩu cho tài khoản trong Firebase console:
 Authentication → Users → bấm vào tài khoản → đổi mật khẩu; hoặc xoá
-tài khoản để người đó đăng ký lại (lịch sử cũ của tài khoản đó vẫn còn
-trên Firestore theo uid cũ).
+tài khoản rồi tạo lại tài khoản mới cho người đó (lịch sử cũ của tài
+khoản đó vẫn còn trên Firestore theo uid cũ).
 
 **Bản HTML một file offline thì sao?** File `giao-dien-thi-tsa-day-du-anh.html`
 vẫn dùng như trước, không đăng nhập, lịch sử chỉ lưu trong máy của bạn.

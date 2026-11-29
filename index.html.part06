@@ -1157,9 +1157,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
 #tsa-firebase-auth .tsa-fb-card{background:#fff;border:1px solid #d7dee8;border-radius:12px;padding:20px;width:100%;max-width:480px;box-shadow:0 2px 12px rgba(0,0,0,.12);box-sizing:border-box;margin-top:4vh}
 #tsa-firebase-auth h1{font-size:19px;margin:0 0 4px;color:#c00}
 #tsa-firebase-auth .tsa-fb-sub{color:#5a6b80;font-size:14px;margin:0 0 14px}
-#tsa-firebase-auth .tsa-fb-tabs{display:flex;gap:8px;margin-bottom:12px}
-#tsa-firebase-auth .tsa-fb-tabs button{flex:1;background:#eef2f7;color:#1c2733;border:1px solid #b9c6d4;border-radius:8px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
-#tsa-firebase-auth .tsa-fb-tabs button.active{background:#c00;color:#fff;border-color:#c00}
 #tsa-firebase-auth label{font-weight:600;font-size:14px;display:block}
 #tsa-firebase-auth input[type=email],#tsa-firebase-auth input[type=password]{width:100%;padding:10px 12px;border:1px solid #b9c6d4;border-radius:8px;font:inherit;margin:6px 0 12px;box-sizing:border-box}
 #tsa-firebase-auth .tsa-fb-go{background:#c00;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;width:100%}
@@ -1179,10 +1176,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
       <p><b>Chưa cấu hình Firebase.</b></p>
       <p>Trang này cần một dự án Firebase để đăng nhập và lưu lịch sử. Làm theo README trong gói: tạo dự án ở console.firebase.google.com, bật Authentication Email/Mật khẩu, tạo Firestore Database, rồi dán cấu hình web app vào file <b>firebase-config.js</b> là chạy được ngay.</p>
     </div>
-    <div class="tsa-fb-tabs" id="tsa-fb-tabs">
-      <button type="button" id="tsa-fb-tab-login" class="active">Đăng nhập</button>
-      <button type="button" id="tsa-fb-tab-register">Đăng ký</button>
-    </div>
     <div id="tsa-fb-form-login">
       <label>Email</label>
       <input type="email" id="tsa-fb-login-email" placeholder="Ví dụ: ban@email.com" autocomplete="username">
@@ -1190,15 +1183,8 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
       <input type="password" id="tsa-fb-login-pass" placeholder="Mật khẩu" autocomplete="current-password">
       <button type="button" class="tsa-fb-go" id="tsa-fb-btn-login">Đăng nhập</button>
     </div>
-    <div id="tsa-fb-form-register" class="hidden">
-      <label>Email mới</label>
-      <input type="email" id="tsa-fb-reg-email" placeholder="Ví dụ: ban@email.com" autocomplete="username">
-      <label>Mật khẩu (từ 6 ký tự)</label>
-      <input type="password" id="tsa-fb-reg-pass" placeholder="Mật khẩu" autocomplete="new-password">
-      <button type="button" class="tsa-fb-go" id="tsa-fb-btn-register">Tạo tài khoản và đăng nhập</button>
-    </div>
     <p class="tsa-fb-error" id="tsa-fb-error"></p>
-    <p class="tsa-fb-note">Mỗi lần nộp bài, điểm từng phần, tổng điểm, tên đề và đáp án đã chọn được lưu lên tài khoản của bạn. Lần đầu đăng nhập, lịch sử đã thi sẵn trong trình duyệt này sẽ được đẩy lên tài khoản để không mất.</p>
+    <p class="tsa-fb-note">Mỗi lần nộp bài, điểm từng phần, tổng điểm, tên đề và đáp án đã chọn được lưu lên tài khoản của bạn. Lần đầu đăng nhập, lịch sử đã thi sẵn trong trình duyệt này sẽ được đẩy lên tài khoản để không mất. Chưa có tài khoản? Liên hệ chủ web để được cấp tài khoản.</p>
   </div>
 </div>
 <div id="tsa-firebase-user"><span id="tsa-firebase-user-email"></span><button type="button" id="tsa-firebase-logout">Đăng xuất</button></div>
@@ -1212,6 +1198,8 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
   "use strict";
   // Đồng bộ lịch sử thi TSA với Firebase (Auth email/mật khẩu + Firestore).
   // - Mở trang là màn đăng nhập; đăng nhập xong mới vào trang thi.
+  // - Tài khoản do chủ web tạo sẵn trong Firebase console (Authentication
+  //   -> Users -> Add user); trang KHÔNG có tạo tài khoản mới.
   // - Lịch sử (điểm từng phần, tổng, tên đề, tổ hợp đề ngẫu nhiên, đáp án đã
   //   chọn để xem lại chi tiết) lưu ở Firestore: users/{uid}/history/{docId}.
   // - Lần đăng nhập đầu: lịch sử cũ trong localStorage được đẩy lên Firestore.
@@ -1363,18 +1351,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
     var el = $('tsa-fb-error');
     if (el) el.textContent = msg || '';
   }
-  function showTab(which) {
-    var login = which === 'login';
-    var tl = $('tsa-fb-tab-login');
-    var tr = $('tsa-fb-tab-register');
-    if (tl) tl.classList.toggle('active', login);
-    if (tr) tr.classList.toggle('active', !login);
-    var fl = $('tsa-fb-form-login');
-    var fr = $('tsa-fb-form-register');
-    if (fl) fl.classList.toggle('hidden', !login);
-    if (fr) fr.classList.toggle('hidden', login);
-    showError('');
-  }
   function showOverlay(show) {
     var ov = $('tsa-firebase-auth');
     if (ov) ov.style.display = show ? 'flex' : 'none';
@@ -1389,8 +1365,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
     var code = (e && e.code) || '';
     if (code === 'auth/invalid-credential' || code === 'auth/user-not-found' || code === 'auth/wrong-password')
       return 'Email hoặc mật khẩu không đúng.';
-    if (code === 'auth/email-already-in-use') return 'Email này đã có tài khoản, hãy đăng nhập.';
-    if (code === 'auth/weak-password') return 'Mật khẩu phải từ 6 ký tự trở lên.';
     if (code === 'auth/invalid-email') return 'Email chưa đúng định dạng.';
     if (code === 'auth/network-request-failed') return 'Không có mạng, kiểm tra kết nối rồi thử lại.';
     if (code === 'auth/too-many-requests') return 'Đăng nhập sai quá nhiều lần, thử lại sau ít phút.';
@@ -1407,39 +1381,20 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
       await auth.signInWithEmailAndPassword(email, pass);
     } catch (e) { showError(errVi(e)); }
   }
-  async function doRegister() {
-    var email = ($('tsa-fb-reg-email') || {}).value || '';
-    var pass = ($('tsa-fb-reg-pass') || {}).value || '';
-    email = email.trim();
-    if (!email || !pass) { showError('Nhập email và mật khẩu (từ 6 ký tự).'); return; }
-    if (pass.length < 6) { showError('Mật khẩu phải từ 6 ký tự trở lên.'); return; }
-    showError('');
-    try {
-      await auth.createUserWithEmailAndPassword(email, pass);
-    } catch (e) { showError(errVi(e)); }
-  }
   async function doLogout() {
     try { if (currentUid) await pushMissing(currentUid); } catch (e) {}
     try { await auth.signOut(); } catch (e) {}
   }
 
   function init() {
-    var tl = $('tsa-fb-tab-login');
-    if (tl) tl.addEventListener('click', function () { showTab('login'); });
-    var tr = $('tsa-fb-tab-register');
-    if (tr) tr.addEventListener('click', function () { showTab('register'); });
     var bl = $('tsa-fb-btn-login');
     if (bl) bl.addEventListener('click', doLogin);
-    var br = $('tsa-fb-btn-register');
-    if (br) br.addEventListener('click', doRegister);
     var bo = $('tsa-firebase-logout');
     if (bo) bo.addEventListener('click', doLogout);
-    // Enter trong ô mật khẩu thì đăng nhập/đăng ký luôn.
-    [['tsa-fb-login-pass', doLogin], ['tsa-fb-reg-pass', doRegister]].forEach(function (pair) {
-      var inp = $(pair[0]);
-      if (inp) inp.addEventListener('keydown', function (ev) {
-        if (ev.key === 'Enter') { ev.preventDefault(); pair[1](); }
-      });
+    // Enter trong ô mật khẩu thì đăng nhập luôn.
+    var inp = $('tsa-fb-login-pass');
+    if (inp) inp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); doLogin(); }
     });
 
     if (!isConfigured()) {
@@ -1448,10 +1403,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
       if (setup) setup.classList.remove('hidden');
       var fl = $('tsa-fb-form-login');
       if (fl) fl.classList.add('hidden');
-      var fr = $('tsa-fb-form-register');
-      if (fr) fr.classList.add('hidden');
-      var tabs = $('tsa-fb-tabs');
-      if (tabs) tabs.classList.add('hidden');
       showOverlay(true);
       return;
     }
@@ -1494,7 +1445,7 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
         currentEmail = null;
         setBadge('');
         showOverlay(true);
-        showTab('login');
+        showError('');
       }
     });
   }
@@ -1504,7 +1455,6 @@ rnKNMkFiZtEJXhy/BEbdwJB6V58wl6P/LTkbZLFjaEaI0FTlrEgJSZrLGhSM8j64CSnB+/FfkHOOKcGL
     get currentUser() { return currentUid ? { uid: currentUid, email: currentEmail } : null; },
     isConfigured: isConfigured,
     login: doLogin,
-    register: doRegister,
     logout: doLogout,
     syncNow: function () { return currentUid ? boot(currentUid) : Promise.resolve(0); },
     pull: pull,
