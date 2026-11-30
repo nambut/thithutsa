@@ -1,0 +1,941 @@
++ chọn 1 trong 2 định hướng (Khoa học máy tính / Tin học ứng dụng) để làm thêm 2 câu — chỉ chấm 28 câu đã làm</td></tr>";
+        rows += "<tr><th>Thang điểm</th><td>" + (exam.tuLuan ? "10 điểm theo hướng dẫn chấm — đề tự luận, không chấm tự động" : "10 điểm (không chấm IRT)") + "</td></tr>";
+        if (exam.note) rows += "<tr><th>Lưu ý</th><td>" + esc(exam.note) + "</td></tr>";
+        rows += "<tr><th>Mã đề</th><td>" + esc(exam.id) + "</td></tr>";
+        $("thpt-brief-rows").innerHTML = rows;
+        var subEl = $("thpt-brief-sub");
+        if (subEl) subEl.textContent = exam.briefSub || "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT.";
+        var rulesEl = $("thpt-brief-rules");
+        if (rulesEl) {
+          if (!openThptBriefing.defaultRules) openThptBriefing.defaultRules = rulesEl.innerHTML;
+          rulesEl.innerHTML = briefingRulesHtml(exam) || openThptBriefing.defaultRules;
+        }
+        var sub = $("topbar-sub"); if (sub) sub.textContent = exam.title;
+        thptShow("view-thpt-brief");
+      }
+      window.TSA_THPT_OPEN = function (examId) { openThptBriefing(BY_ID[examId]); };
+
+      function startThptExam() {
+        if (!pendingThpt) return;
+        var exam = pendingThpt;
+        var flat = flatQuestions(exam);
+        T = {
+          exam: exam, flat: flat,
+          answers: flat.map(function (q) { return blankFor(q); }),
+          flags: {}, current: 0,
+          endAt: exam.durationMinutes ? Date.now() + exam.durationMinutes * 60 * 1000 : null,
+          startedAt: Date.now(), qStartAt: Date.now(),
+          timePer: flat.map(function () { return 0; }),
+          timerId: null, submitted: false, autoSubmitted: false,
+          graded: null, usedMs: 0,
+          orientKey: null, orientPending: !!exam.orient
+        };
+        var cand = window.TSA_CANDIDATE || {};
+        $("thpt-cand-name").textContent = cand.name || "Thí sinh";
+        $("thpt-cand-sbd").textContent = cand.sbd || "—";
+        $("thpt-cand-exam").textContent = exam.id;
+        var notePanel = $("thpt-note-panel");
+        if (notePanel) {
+          notePanel.hidden = !exam.note;
+          if (exam.note) $("thpt-note-text").textContent = exam.note;
+        }
+        var sub = $("topbar-sub"); if (sub) sub.textContent = exam.title;
+        buildThptPalette();
+        renderThptQuestion();
+        updateThptProgress();
+        thptTick();
+        T.timerId = setInterval(thptTick, 250);
+        thptShow("view-thpt-exam");
+      }
+      function stopThptTimer() { if (T && T.timerId) { clearInterval(T.timerId); T.timerId = null; } }
+      function thptTick() {
+        if (!T || T.submitted) return;
+        if (T.endAt) {
+          var remain = T.endAt - Date.now();
+          $("thpt-big-timer-text").textContent = fmtClock(remain);
+          var tt = $("topbar-timer-text"); if (tt) tt.textContent = fmtClock(remain);
+          var totalMs = (T.exam.durationMinutes || 90) * 60 * 1000;
+          var low = remain <= Math.min(10 * 60 * 1000, totalMs * 0.25);
+          var crit = remain <= Math.min(5 * 60 * 1000, totalMs * 0.12);
+          $("thpt-big-timer").classList.toggle("low", low);
+          $("thpt-big-timer").classList.toggle("critical", crit);
+          if (remain <= 0) { T.autoSubmitted = true; submitThptExam(); return; }
+        } else {
+          // Đề không ghi thời gian (Tin học 0540): không đếm ngược,
+          // không tự nộp — hiện "Chưa rõ thời gian" ở vị trí đồng hồ.
+          $("thpt-big-timer-text").textContent = "Chưa rõ thời gian";
+          var tt2 = $("topbar-timer-text"); if (tt2) tt2.textContent = "Chưa rõ thời gian";
+          $("thpt-big-timer").classList.remove("low", "critical");
+        }
+        var elapsed = (T.timePer[T.current] || 0) * 1000 + (Date.now() - T.qStartAt);
+        $("thpt-q-timer-text").textContent = fmtClock(elapsed);
+      }
+      function settleThptTime() {
+        if (!T) return;
+        if (T.current < T.flat.length) T.timePer[T.current] += (Date.now() - T.qStartAt) / 1000;
+        T.qStartAt = Date.now();
+      }
+
+      function renderThptQuestion() {
+        if (T.orientPending && !T.orientKey && T.current >= T.flat.length) { renderThptOrient(); return; }
+        var i = T.current, q = T.flat[i], a = T.answers[i];
+        var html = "";
+        html += '<div class="q-meta">';
+        html += '<span class="q-num">Câu ' + q.so + "</span>";
+        html += '<span class="q-section-tag">' + PART_LABEL[q.part] + "</span>";
+        html += '<span class="q-type-tag">' + (q.essay ? "Tự luận" : q.part === "I" ? "Chọn một đáp án" : q.part === "II" ? "Đúng / Sai từng ý" : "Trả lời ngắn") + "</span>";
+        if (q.diem != null) html += '<span class="q-type-tag">' + fmtPts(q.diem) + " điểm</span>";
+        html += '<button type="button" class="flag-btn' + (T.flags[i] ? " active" : "") + '" id="thpt-btn-flag">'
+          + '<svg width="15" height="15" viewBox="0 0 24 24" fill="' + (T.flags[i] ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg>'
+          + (T.flags[i] ? "Đã đánh dấu" : "Đánh dấu") + "</button>";
+        html += "</div>";
+        var passage = q.ngu_lieu || (T.exam.nguLieu && q.part === "I" ? T.exam.nguLieu : null);
+        if (passage) html += '<div class="thpt-passage">' + passageHtml(passage) + "</div>";
+        html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+        if (q.essay) {
+          html += '<textarea class="thpt-essay" id="thpt-essay-input" rows="10" placeholder="Gõ bài làm của bạn vào đây…" aria-label="Ô gõ bài làm tự luận">' + esc(a || "") + "</textarea>";
+          html += '<p class="fill-hint">Câu tự luận — bài làm không được chấm tự động và không tính điểm. Sau khi nộp, đối chiếu bài làm với đáp án mẫu và hướng dẫn chấm ở màn xem lại.</p>';
+        } else if (q.part === "I") {
+          html += '<div class="options">';
+          (q.lua_chon || []).forEach(function (optText, oi) {
+            var label = "ABCD"[oi];
+            html += '<button type="button" class="opt' + (a === label ? " selected" : "") + '" data-thpt-opt="' + label + '">'
+              + '<span class="mark"><span>' + label + "</span></span>"
+              + "<span>" + thptFmt(optText) + "</span></button>";
+          });
+          html += "</div>";
+        } else if (q.part === "II") {
+          html += '<div class="tf-list">';
+          (q.menh_de || []).forEach(function (st, si) {
+            var v = Array.isArray(a) ? a[si] : null;
+            html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + "</div>"
+              + '<div class="tf-btns">'
+              + '<button type="button" class="tf-btn' + (v === true ? " selected-true" : "") + '" data-thpt-tf="' + si + ':true">Đúng</button>'
+              + '<button type="button" class="tf-btn' + (v === false ? " selected-false" : "") + '" data-thpt-tf="' + si + ':false">Sai</button>'
+              + "</div></div>";
+          });
+          html += "</div>";
+        } else {
+          html += '<div class="thpt-input-row">'
+            + '<input class="fill-input" id="thpt-fill-input" type="text" autocomplete="off" inputmode="decimal" placeholder="Nhập đáp án của bạn…" value="' + esc(a || "") + '" aria-label="Ô nhập đáp án Phần III" />'
+            + (q.don_vi ? '<span class="thpt-unit">' + esc(q.don_vi) + "</span>" : "")
+            + "</div>";
+          html += '<p class="fill-hint">Gõ đáp án dạng số: dùng dấu phẩy hoặc dấu chấm cho số thập phân, hoặc dạng phân số như 2/25. Không cần gõ đơn vị.</p>';
+        }
+        $("thpt-q-card").innerHTML = html;
+        bindThptQuestionEvents(q);
+        markThptPaletteCurrent();
+        $("thpt-btn-prev").disabled = i === 0;
+      }
+      // Màn chọn định hướng (Tin học): hiện sau 2 câu chung Phần II;
+      // chọn xong mới nạp 2 câu của định hướng đó vào phiên làm bài —
+      // 2 câu của định hướng còn lại không xuất hiện ở bất cứ đâu.
+      function renderThptOrient() {
+        var html = "";
+        html += '<div class="q-meta"><span class="q-num">Phần II — Chọn định hướng</span><span class="q-section-tag">Phần II</span></div>';
+        html += '<p class="q-stem">Bạn đã làm xong 2 câu chung của Phần II. Hãy chọn <b>một</b> định hướng để làm tiếp 2 câu còn lại — chỉ 2 câu của định hướng đã chọn mới được tính điểm.</p>';
+        html += '<div class="options">';
+        (T.exam.orient.options || []).forEach(function (op) {
+          html += '<button type="button" class="opt" data-thpt-orient="' + esc(op.key) + '">'
+            + '<span class="mark"><span>›</span></span><span>' + esc(op.label) + "</span></button>";
+        });
+        html += "</div>";
+        $("thpt-q-card").innerHTML = html;
+        $("thpt-q-card").querySelectorAll("[data-thpt-orient]").forEach(function (btn) {
+          btn.addEventListener("click", function () { chooseThptOrient(btn.getAttribute("data-thpt-orient")); });
+        });
+        markThptPaletteCurrent();
+        $("thpt-btn-prev").disabled = false;
+      }
+      function chooseThptOrient(key) {
+        if (!T || T.orientKey) return;
+        T.orientKey = key;
+        var before = T.flat.length;
+        var extra = flatQuestions(T.exam, key).slice(before);
+        extra.forEach(function (q) {
+          T.flat.push(q);
+          T.answers.push(blankFor(q));
+          T.timePer.push(0);
+        });
+        T.current = before;
+        T.qStartAt = Date.now();
+        buildThptPalette();
+        renderThptQuestion();
+        updateThptProgress();
+        window.scrollTo(0, 0);
+      }
+      function bindThptQuestionEvents(q) {
+        var i = T.current;
+        var flag = $("thpt-btn-flag");
+        if (flag) flag.addEventListener("click", function () { T.flags[i] = !T.flags[i]; renderThptQuestion(); buildThptPalette(); });
+        $("thpt-q-card").querySelectorAll("[data-thpt-opt]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            T.answers[i] = btn.getAttribute("data-thpt-opt");
+            afterThptAnswer();
+          });
+        });
+        $("thpt-q-card").querySelectorAll("[data-thpt-tf]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var parts = btn.getAttribute("data-thpt-tf").split(":");
+            var si = parseInt(parts[0], 10), val = parts[1] === "true";
+            var arr = Array.isArray(T.answers[i]) ? T.answers[i].slice() : [null, null, null, null];
+            arr[si] = arr[si] === val ? null : val;
+            T.answers[i] = arr;
+            afterThptAnswer();
+          });
+        });
+        var fi = $("thpt-fill-input");
+        if (fi) fi.addEventListener("input", function () {
+          T.answers[i] = fi.value;
+          buildThptPalette();
+          updateThptProgress();
+        });
+        var ei = $("thpt-essay-input");
+        if (ei) ei.addEventListener("input", function () {
+          T.answers[i] = ei.value;
+          buildThptPalette();
+          updateThptProgress();
+        });
+      }
+      function afterThptAnswer() { renderThptQuestion(); buildThptPalette(); updateThptProgress(); }
+      function thptGoTo(i) {
+        if (!T || i < 0 || i >= T.flat.length) return;
+        if (i === T.current) { $("thpt-side").classList.remove("open"); return; }
+        settleThptTime();
+        T.current = i;
+        renderThptQuestion();
+        $("thpt-side").classList.remove("open");
+        window.scrollTo(0, 0);
+      }
+      function buildThptPalette() {
+        if (!T) return;
+        var html = "", lastPart = null;
+        T.flat.forEach(function (q, i) {
+          if (q.part !== lastPart) {
+            if (lastPart !== null) html += "</div>";
+            lastPart = q.part;
+            html += '<div class="pal-sec">' + PART_LABEL[q.part] + '</div><div class="pal-grid">';
+          }
+          html += '<button type="button" class="pal-btn'
+            + (isAnswered(q, T.answers[i]) ? " answered" : "")
+            + (i === T.current ? " current" : "")
+            + '" data-thpt-goto="' + i + '" aria-label="Đến ' + PART_LABEL[q.part] + " câu " + q.so + '">'
+            + q.so + (T.flags[i] ? '<span class="flagdot"></span>' : "") + "</button>";
+        });
+        if (lastPart !== null) html += "</div>";
+        $("thpt-palette-body").innerHTML = html;
+        $("thpt-palette-body").querySelectorAll("[data-thpt-goto]").forEach(function (b) {
+          b.addEventListener("click", function () { thptGoTo(parseInt(b.getAttribute("data-thpt-goto"), 10)); });
+        });
+      }
+      function markThptPaletteCurrent() {
+        $("thpt-palette-body").querySelectorAll(".pal-btn").forEach(function (b) {
+          b.classList.toggle("current", parseInt(b.getAttribute("data-thpt-goto"), 10) === T.current);
+        });
+      }
+      function countThptAnswered() {
+        return T.flat.reduce(function (n, q, i) { return n + (isAnswered(q, T.answers[i]) ? 1 : 0); }, 0);
+      }
+      function updateThptProgress() {
+        var total = T.flat.length + (T.orientPending && !T.orientKey ? 2 : 0), done = countThptAnswered();
+        $("thpt-bt-done").textContent = "Đã làm " + done + "/" + total + " câu";
+        var pf = $("progress-fill");
+        if (pf) pf.style.width = (total ? (done / total) * 100 : 0) + "%";
+      }
+
+      /* ---------- Modal nộp bài (dùng chung #modal-root của web) ---------- */
+      function thptOpenModal(html) { $("modal-root").innerHTML = '<div class="modal-overlay"><div class="modal" role="dialog" aria-modal="true">' + html + "</div></div>"; }
+      function thptCloseModal() { $("modal-root").innerHTML = ""; }
+      function askThptSubmit() {
+        if (!T || T.submitted) return;
+        if (T.orientPending && !T.orientKey) {
+          // Chưa chọn định hướng: đưa thí sinh tới màn chọn trước.
+          settleThptTime();
+          T.current = T.flat.length;
+          renderThptQuestion();
+          window.scrollTo(0, 0);
+          return;
+        }
+        var total = T.flat.length, done = countThptAnswered();
+        var flagged = Object.keys(T.flags).filter(function (k) { return T.flags[k]; }).length;
+        thptOpenModal(
+          "<h2>Nộp bài?</h2>"
+          + "<p>Kiểm tra lại số liệu trước khi nộp. Sau khi nộp, bạn không thể sửa đáp án.</p>"
+          + '<div class="stat-rows">'
+          + "<div><span>Đã trả lời</span><b>" + done + " / " + total + " câu</b></div>"
+          + "<div><span>Chưa trả lời</span><b>" + (total - done) + " câu</b></div>"
+          + "<div><span>Đã đánh dấu xem lại</span><b>" + flagged + " câu</b></div>"
+          + (T.endAt ? "<div><span>Thời gian còn lại</span><b>" + fmtClock(T.endAt - Date.now()) + "</b></div>" : "")
+          + (T.exam.tuLuan ? "<div><span>Chấm điểm</span><b>Tự luận — không chấm điểm</b></div>" : "")
+          + "</div>"
+          + '<div class="modal-actions">'
+          + '<button type="button" class="btn" id="thpt-m-cancel">Làm tiếp</button>'
+          + '<button type="button" class="btn btn-red" id="thpt-m-confirm">Nộp bài</button>'
+          + "</div>"
+        );
+        $("thpt-m-cancel").addEventListener("click", thptCloseModal);
+        $("thpt-m-confirm").addEventListener("click", function () { thptCloseModal(); submitThptExam(); });
+      }
+
+      /* ---------- Nộp bài, kết quả, lịch sử ---------- */
+      function saveThptHistory(entry) {
+        try {
+          // Ghi qua ĐÚNG window.TSA_IRT.saveHistory — hàm duy nhất mà
+          // mọi móc nộp bài TSA đều gọi và là hàm lớp đồng bộ Firebase
+          // của bản port bọc để đẩy lên Firestore. saveHistory có nhánh
+          // riêng cho bản ghi mang cờ thpt: true: ghi nguyên văn vào
+          // cùng danh sách lịch sử, không dựng lại theo định dạng IRT,
+          // nên bài THPT đồng bộ sang máy khác như bài TSA (trước đây
+          // hàm này ghi thẳng localStorage nên bài THPT chỉ ở lại trên
+          // máy làm bài). Module IRT được nhúng cùng file ở phía trên
+          // nên saveHistory luôn có mặt; nếu thật sự không có thì trả 0
+          // thay vì ghi vòng qua nó.
+          if (window.TSA_IRT && typeof window.TSA_IRT.saveHistory === "function") {
+            return window.TSA_IRT.saveHistory(entry);
+          }
+          return 0;
+        } catch (e) { return 0; }
+      }
+      function submitThptExam() {
+        if (!T || T.submitted) return;
+        settleThptTime();
+        T.submitted = true;
+        stopThptTimer();
+        T.usedMs = T.autoSubmitted && T.exam.durationMinutes ? T.exam.durationMinutes * 60 * 1000 : Date.now() - T.startedAt;
+        T.graded = gradeFlat(T.exam, T.flat, T.answers);
+        var g = T.graded;
+        var entry = {
+          examId: T.exam.id,
+          examTitle: T.exam.title,
+          submittedAt: new Date().toISOString(),
+          status: "THPT",
+          thpt: true,
+          thptScores: { p1: g.scores.p1, p2: g.scores.p2, p3: g.scores.p3, total: g.scores.total },
+          sections: {},
+          review: g.flat.map(function (q, i) {
+            var r = g.per[i];
+            return {
+              s: q.part === "I" ? "thpt1" : q.part === "II" ? "thpt2" : "thpt3",
+              n: q.so,
+              t: q.essay ? "essay" : q.part === "I" ? "single" : q.part === "II" ? "tf_multi" : "fill",
+              u: T.answers[i] === undefined ? null : T.answers[i],
+              ok: r.ok,
+              c: q.dap_an,
+              pts: r.pts
+            };
+          })
+        };
+        if (T.exam.tuLuan) entry.tu_luan = true;
+        if (T.orientKey) entry.dinhHuong = T.orientKey;
+        saveThptHistory(entry);
+        renderThptResults();
+        thptShow("view-thpt-result");
+      }
+      function renderThptResults() {
+        var g = T.graded, s = g.scores, exam = T.exam, pm = partMaxOf(exam);
+        var noteEl = $("thpt-res-note");
+        if (noteEl) {
+          if (!renderThptResults.defaultNote) renderThptResults.defaultNote = noteEl.innerHTML;
+          noteEl.innerHTML = exam.scoreNote || renderThptResults.defaultNote;
+        }
+        var mins = Math.floor(T.usedMs / 60000), secs = Math.round((T.usedMs % 60000) / 1000);
+        $("thpt-res-meta").textContent = exam.title + " · Thời gian làm bài: "
+          + (mins > 0 ? mins + " phút " + (secs ? secs + " giây" : "") : secs + " giây")
+          + (T.autoSubmitted ? " · Bài được nộp tự động khi hết giờ" : "");
+        var counts = { I: 0, II: 0, III: 0 };
+        g.flat.forEach(function (q) { counts[q.part]++; });
+        var rows = "";
+        if (exam.tuLuan) {
+          $("thpt-res-score").textContent = "Tự luận";
+          $("thpt-res-score-sub").textContent = " — đề tự luận, không chấm điểm";
+          ["I", "II", "III"].forEach(function (p) {
+            if (!counts[p]) return;
+            rows += "<tr><th>" + partShortOf(exam, p) + '</th><td class="num">' + counts[p] + ' câu</td><td class="num"><b>Tự luận</b></td></tr>';
+          });
+          rows += '<tr><th>Tổng</th><td class="num">' + g.flat.length + ' câu</td><td class="num"><b>Không chấm điểm</b></td></tr>';
+        } else {
+          $("thpt-res-score").textContent = fmtPts(s.total);
+          $("thpt-res-score-sub").textContent = " / 10 điểm (thang điểm TN THPT)";
+          ["I", "II", "III"].forEach(function (p) {
+            if (!counts[p]) return;
+            var sc = p === "I" ? s.p1 : p === "II" ? s.p2 : s.p3;
+            rows += "<tr><th>" + partShortOf(exam, p) + '</th><td class="num">' + counts[p] + ' câu</td><td class="num"><b>' + fmtPts(sc) + " / " + pm[p] + "</b></td></tr>";
+          });
+          rows += '<tr><th>Tổng điểm</th><td class="num">' + g.flat.length + ' câu</td><td class="num"><b>' + fmtPts(s.total) + " / 10</b></td></tr>";
+        }
+        $("thpt-res-parts").innerHTML = rows;
+        var grid = "";
+        g.flat.forEach(function (q, i) {
+          var r = g.per[i];
+          var cls = exam.tuLuan ? "none" : r.ok ? "ok" : r.pts > 0 ? "part" : r.answered ? "bad" : "none";
+          grid += '<button type="button" class="status-btn ' + cls + '" data-thpt-review="' + i + '" aria-label="Xem lại ' + PART_LABEL[q.part] + " câu " + q.so + '">' + q.so + "</button>";
+        });
+        $("thpt-res-grid").innerHTML = grid;
+        $("thpt-res-grid").querySelectorAll("[data-thpt-review]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            reviewBackMode = "result";
+            renderThptReview();
+            thptShow("view-thpt-review");
+            var target = $("thpt-review-q-" + b.getAttribute("data-thpt-review"));
+            if (target) {
+              var grp = target.closest ? target.closest(".sec-body") : null;
+              if (grp && grp.hidden) {
+                grp.hidden = false;
+                var tg = document.querySelector('[data-sec-toggle][aria-controls="' + grp.id + '"]');
+                if (tg) tg.setAttribute("aria-expanded", "true");
+              }
+              target.scrollIntoView({ block: "start" });
+              target.classList.add("flash");
+              setTimeout(function () { target.classList.remove("flash"); }, 2200);
+            }
+          });
+        });
+      }
+
+      /* ---------- Xem lại bài làm (sau khi nộp + từ Lịch sử) ---------- */
+      var reviewBackMode = "result"; // "result" | "history"
+      function answerTextFor(q, a) {
+        if (!isAnswered(q, a)) return "Chưa trả lời";
+        if (q.part === "I") {
+          var oi = "ABCD".indexOf(a);
+          var ot = oi >= 0 && q.lua_chon ? q.lua_chon[oi] : "";
+          return a + (ot ? ". " + ot : "");
+        }
+        if (q.part === "II") {
+          return (q.menh_de || []).map(function (_, si) {
+            return "(" + "abcd"[si] + ") " + (a[si] === true ? "Đúng" : a[si] === false ? "Sai" : "—");
+          }).join("; ");
+        }
+        return String(a);
+      }
+      function correctTextFor(q) {
+        if (q.part === "II") {
+          return q.dap_an.map(function (v, si) {
+            return "(" + "abcd"[si] + ") " + (v ? "Đúng" : "Sai");
+          }).join("; ");
+        }
+        if (q.part === "III") return String(q.dap_an) + (q.don_vi ? " " + q.don_vi : "");
+        return answerTextFor(q, q.dap_an);
+      }
+      // items: [{q, a, r:{ok, pts, correctCount, answered}}] theo từng phần.
+      function reviewListHtml(flat, answers, per, exam) {
+        var G = window.TSA_SEC_GROUP;
+        var buckets = { I: "", II: "", III: "" };
+        var counts = { I: 0, II: 0, III: 0 };
+        var tuLuan = !!(exam && exam.tuLuan);
+        flat.forEach(function (q, i) {
+          counts[q.part]++;
+          var a = answers[i], r = per[i];
+          var html = "";
+          html += '<article class="review-item" id="thpt-review-q-' + i + '">';
+          if (q.essay) {
+            html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.so + "</span>"
+              + '<span class="q-section-tag">' + PART_LABEL[q.part] + "</span>"
+              + (q.diem != null ? '<span class="badge" style="margin-left:auto">' + fmtPts(q.diem) + " điểm</span>" : "")
+              + "</div>";
+            html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+            html += '<p class="ans-line" style="margin-bottom:6px"><b>Bài làm của bạn:</b></p>';
+            html += (typeof a === "string" && a.trim())
+              ? '<div class="thpt-essay-view">' + esc(a) + "</div>"
+              : '<p class="ans-line">Chưa viết bài làm cho câu này.</p>';
+            if (q.dap_an) html += '<div class="expl"><b>Đáp án mẫu</b>' + thptSolHtml(q.dap_an) + "</div>";
+            html += '<div class="expl"><b>Hướng dẫn chấm</b>' + thptSolHtml(q.loi_giai) + "</div>";
+            html += "</article>";
+            buckets[q.part] += html;
+            return;
+          }
+          var badge = r.ok ? '<span class="badge ok">Đúng</span>'
+            : r.pts > 0 ? '<span class="badge wait">Đúng một phần</span>'
+            : r.answered ? '<span class="badge bad">Sai</span>'
+            : '<span class="badge none">Chưa trả lời</span>';
+          html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.so + "</span>"
+            + '<span class="q-section-tag">' + PART_LABEL[q.part] + "</span>"
+            + badge
+            + '<span class="badge" style="margin-left:auto">' + fmtPts(r.pts) + " điểm</span>"
+            + "</div>";
+          if (q.ngu_lieu) html += '<div class="thpt-passage">' + passageHtml(q.ngu_lieu) + "</div>";
+          html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+          if (q.part === "I") {
+            html += '<div class="options">';
+            (q.lua_chon || []).forEach(function (optText, oi) {
+              var label = "ABCD"[oi];
+              var isCorrect = q.dap_an === label;
+              var isPick = a === label;
+              html += '<div class="opt' + (isCorrect ? " correct" : "") + (isPick && !isCorrect ? " wrongpick" : "") + (isPick && isCorrect ? "" : "") + '">'
+                + '<span class="mark"><span>' + label + "</span></span><span>" + thptFmt(optText) + "</span></div>";
+            });
+            html += "</div>";
+          } else if (q.part === "II") {
+            html += '<div class="tf-list">';
+            (q.menh_de || []).forEach(function (st, si) {
+              var v = Array.isArray(a) ? a[si] : null;
+              var itemOk = v === q.dap_an[si];
+              var mark = v === null || v === undefined
+                ? '<span class="badge none thpt-tf-mark">Chưa chọn</span>'
+                : itemOk ? '<span class="badge ok thpt-tf-mark">Ý đúng</span>'
+                : '<span class="badge bad thpt-tf-mark">Ý sai</span>';
+              html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + "</div>"
+                + '<div class="tf-btns">'
+                + '<span class="tf-btn' + (v === true ? " selected-true" : "") + '" style="display:flex;align-items:center;justify-content:center">Đúng</span>'
+                + '<span class="tf-btn' + (v === false ? " selected-false" : "") + '" style="display:flex;align-items:center;justify-content:center">Sai</span>'
+                + "</div>" + mark + "</div>";
+            });
+            html += "</div>";
+          } else {
+            html += '<p class="q-stem"><span class="fill-inline-val">' + esc(String(a == null ? "" : a).trim() || "—") + "</span>"
+              + (q.don_vi ? ' <span class="thpt-unit">' + esc(q.don_vi) + "</span>" : "") + "</p>";
+          }
+          html += '<p class="ans-line">Đáp án của bạn: <span class="' + (r.ok ? "yours-ok" : r.answered ? "yours-wrong" : "") + '">' + thptFmt(answerTextFor(q, a)) + "</span></p>";
+          if (!r.ok) html += '<p class="ans-line">Đáp án đúng: <b>' + thptFmt(correctTextFor(q)) + "</b></p>";
+          if (q.part === "II") {
+            html += '<p class="ans-line">Số ý đúng: <b>' + r.correctCount + "/4</b> — đạt " + fmtPts(r.pts) + " điểm cho câu này.</p>";
+          }
+          html += '<div class="expl"><b>Lời giải chi tiết</b>' + thptSolHtml(q.loi_giai) + "</div>";
+          html += "</article>";
+          buckets[q.part] += html;
+        });
+        var partScores = { I: 0, II: 0, III: 0 };
+        per.forEach(function (r, i) { if (typeof r.pts === "number") partScores[flat[i].part] = round2(partScores[flat[i].part] + r.pts); });
+        var out = "";
+        ["I", "II", "III"].forEach(function (p) {
+          if (!buckets[p]) return;
+          var meta = tuLuan ? counts[p] + " câu" : counts[p] + " câu · " + fmtPts(partScores[p]) + " điểm";
+          var head = (exam && exam.nguLieu && p === "I") ? '<div class="thpt-passage">' + passageHtml(exam.nguLieu) + "</div>" : "";
+          if (G) out += G.head(partFullOf(exam, p), meta, false) + head + buckets[p] + G.tail();
+          else out += "<h3>" + esc(partFullOf(exam, p)) + " — " + esc(meta) + "</h3>" + head + buckets[p];
+        });
+        return out;
+      }
+      function notePanelsHtml(exam) {
+        var html = "";
+        if (exam && exam.note) html += '<div class="irt-panel"><p style="margin:0"><b>Lưu ý:</b> ' + esc(exam.note) + "</p></div>";
+        if (exam && exam.gradeNote) html += '<div class="irt-panel"><p style="margin:0"><b>Lưu ý trong hướng dẫn chấm:</b> ' + esc(exam.gradeNote) + "</p></div>";
+        return html;
+      }
+      function renderThptReview() {
+        var g = T.graded, exam = T.exam;
+        if (exam.tuLuan) {
+          $("thpt-review-sub").textContent = exam.title + " · Tự luận — không chấm điểm. Đối chiếu bài làm với đáp án mẫu và hướng dẫn chấm từng câu bên dưới.";
+        } else {
+          var pm = partMaxOf(exam), s = g.scores, seg = [];
+          if (s.p1 != null) seg.push("Phần I " + fmtPts(s.p1) + "/" + pm.I);
+          if (s.p2 != null) seg.push("Phần II " + fmtPts(s.p2) + "/" + pm.II);
+          if (s.p3 != null) seg.push("Phần III " + fmtPts(s.p3) + "/" + pm.III);
+          $("thpt-review-sub").textContent = exam.title + " · Tổng điểm: " + fmtPts(g.scores.total)
+            + "/10 (" + seg.join(" · ") + ")";
+        }
+        $("thpt-review-list").innerHTML = notePanelsHtml(exam) + reviewListHtml(g.flat, T.answers, g.per, exam);
+        $("thpt-btn-review-back").textContent = "← Quay lại kết quả";
+      }
+      // Mở lại bài làm THPT từ màn Lịch sử: dựng từ bản ghi đã lưu (đáp án
+      // đã chọn + điểm từng câu) và đề + lời giải trong TSA_THPT_EXAMS.
+      window.TSA_THPT_HISTORY_REVIEW = function (en) {
+        var sub = $("hist-review-sub"), body = $("hist-review-body");
+        if (!sub || !body || !en) return;
+        var exam = BY_ID[en.examId];
+        var when = "";
+        try { when = new Date(en.submittedAt).toLocaleString("vi-VN"); } catch (e) { when = String(en.submittedAt || ""); }
+        sub.textContent = (en.examTitle || en.examId || "Bài làm") + " · Nộp lúc: " + when;
+        var html = "";
+        if (en.tu_luan) {
+          html += '<div class="irt-panel"><h3>Đề tự luận — không chấm điểm</h3><p class="irt-note">Bài làm đã lưu để bạn đối chiếu với đáp án mẫu và hướng dẫn chấm chi tiết bên dưới.</p></div>';
+        } else if (en.thptScores) {
+          var pm = partMaxOf(exam), sc = en.thptScores, stats = "";
+          if (sc.p1 != null) stats += '<div class="irt-stat"><span>Phần I</span><b>' + fmtPts(sc.p1) + " / " + pm.I + "</b></div>";
+          if (sc.p2 != null) stats += '<div class="irt-stat"><span>Phần II</span><b>' + fmtPts(sc.p2) + " / " + pm.II + "</b></div>";
+          if (sc.p3 != null) stats += '<div class="irt-stat"><span>Phần III</span><b>' + fmtPts(sc.p3) + " / " + pm.III + "</b></div>";
+          html += '<div class="irt-panel"><h3>Tổng điểm — thang điểm TN THPT</h3><div class="irt-score-row">'
+            + '<div class="irt-big">' + fmtPts(sc.total) + ' <small>/ 10</small></div>'
+            + stats
+            + '</div><p class="irt-note">Chấm theo thang điểm 10 của kỳ thi tốt nghiệp THPT — không chấm IRT.</p></div>';
+        }
+        if (exam && Array.isArray(en.review) && en.review.length) {
+          var flat = flatQuestions(exam, en.dinhHuong);
+          var byKey = {};
+          en.review.forEach(function (r) { byKey[r.s + ":" + r.n] = r; });
+          var answers = [], per = [];
+          flat.forEach(function (q) {
+            var key = (q.part === "I" ? "thpt1" : q.part === "II" ? "thpt2" : "thpt3") + ":" + q.so;
+            var r = byKey[key] || {};
+            var u = r.u === undefined ? blankFor(q) : r.u;
+            answers.push(u);
+            if (q.essay) {
+              per.push({ ok: null, pts: null, correctCount: null, answered: isAnswered(q, u) });
+            } else {
+              per.push({
+                ok: r.ok === true,
+                pts: typeof r.pts === "number" ? r.pts : 0,
+                correctCount: q.part === "II"
+                  ? (Array.isArray(r.u) ? r.u.filter(function (v, k) { return v === q.dap_an[k]; }).length : 0)
+                  : (r.ok ? 1 : 0),
+                answered: isAnswered(q, r.u)
+              });
+            }
+          });
+          html += notePanelsHtml(exam) + reviewListHtml(flat, answers, per, exam);
+        } else {
+          html += '<div class="irt-panel"><p>Chưa tra được dữ liệu đề của lần làm này.</p></div>';
+        }
+        body.innerHTML = html;
+        thptShow("view-history-review");
+      };
+
+      /* ---------- Gắn sự kiện ---------- */
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("[data-thpt-exam]").forEach(function (card) {
+          card.addEventListener("click", function () {
+            openThptBriefing(BY_ID[card.getAttribute("data-thpt-exam")]);
+          });
+        });
+        $("thpt-btn-start").addEventListener("click", startThptExam);
+        $("thpt-btn-brief-back").addEventListener("click", goHome);
+        $("thpt-btn-submit").addEventListener("click", askThptSubmit);
+        $("thpt-btn-prev").addEventListener("click", function () { if (T) thptGoTo(T.current - 1); });
+        $("thpt-btn-next").addEventListener("click", function () {
+          if (!T) return;
+          if (T.orientPending && !T.orientKey) {
+            if (T.current === T.flat.length - 1) {
+              settleThptTime();
+              T.current = T.flat.length;
+              renderThptQuestion();
+              window.scrollTo(0, 0);
+            }
+            return;
+          }
+          if (T.current === T.flat.length - 1) askThptSubmit();
+          else thptGoTo(T.current + 1);
+        });
+        $("thpt-btn-pal-mobile").addEventListener("click", function () { $("thpt-side").classList.toggle("open"); });
+        $("thpt-btn-review").addEventListener("click", function () {
+          reviewBackMode = "result";
+          renderThptReview();
+          thptShow("view-thpt-review");
+        });
+        $("thpt-btn-result-home").addEventListener("click", goHome);
+        $("thpt-btn-review-back").addEventListener("click", function () { thptShow("view-thpt-result"); });
+        $("thpt-btn-review-home").addEventListener("click", goHome);
+      });
+    })();
+    </script>
+
+<!-- TSA-FIREBASE-BEGIN -->
+<style>
+#tsa-firebase-auth{position:fixed;inset:0;z-index:99999;display:flex;align-items:flex-start;justify-content:center;background:#eef2f7;color:#1c2733;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow:auto;padding:24px 14px 40px;box-sizing:border-box}
+#tsa-firebase-auth .tsa-fb-card{background:#fff;border:1px solid #d7dee8;border-radius:12px;padding:20px;width:100%;max-width:480px;box-shadow:0 2px 12px rgba(0,0,0,.12);box-sizing:border-box;margin-top:4vh}
+#tsa-firebase-auth h1{font-size:19px;margin:0 0 4px;color:#c00}
+#tsa-firebase-auth .tsa-fb-sub{color:#5a6b80;font-size:14px;margin:0 0 14px}
+#tsa-firebase-auth label{font-weight:600;font-size:14px;display:block}
+#tsa-firebase-auth input[type=email],#tsa-firebase-auth input[type=password]{width:100%;padding:10px 12px;border:1px solid #b9c6d4;border-radius:8px;font:inherit;margin:6px 0 12px;box-sizing:border-box}
+#tsa-firebase-auth .tsa-fb-go{background:#c00;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;width:100%}
+#tsa-firebase-auth .tsa-fb-error{color:#b00020;font-weight:600;font-size:14px;min-height:20px;margin:8px 0 0}
+#tsa-firebase-auth .tsa-fb-note{color:#5a6b80;font-size:14px;margin:10px 0 0}
+#tsa-firebase-auth .tsa-fb-setup{background:#fff8e1;border:1px solid #f0d48a;border-radius:10px;padding:12px;font-size:14px}
+#tsa-firebase-auth .tsa-fb-setup p{margin:4px 0}
+#tsa-firebase-auth .hidden{display:none}
+#tsa-firebase-user{position:fixed;right:12px;bottom:12px;z-index:99998;display:none;align-items:center;gap:8px;background:#fff;border:1px solid #b9c6d4;border-radius:8px;padding:6px 6px 6px 12px;box-shadow:0 1px 6px rgba(0,0,0,.18);font:600 13px system-ui,sans-serif;color:#1c2733}
+#tsa-firebase-user button{background:#c00;color:#fff;border:0;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+</style>
+<div id="tsa-firebase-auth">
+  <div class="tsa-fb-card">
+    <h1>TSA — Luyện thi (11 đề Toán · 20 đề Đọc hiểu · 21 đề Khoa học)</h1>
+    <p class="tsa-fb-sub">Đăng nhập để thi và lưu lịch sử theo tài khoản — đổi máy vẫn thấy đủ lịch sử.</p>
+    <div class="tsa-fb-setup hidden" id="tsa-fb-setup">
+      <p><b>Chưa cấu hình Firebase.</b></p>
+      <p>Trang này cần một dự án Firebase để đăng nhập và lưu lịch sử. Làm theo README trong gói: tạo dự án ở console.firebase.google.com, bật Authentication Email/Mật khẩu, tạo Firestore Database, rồi dán cấu hình web app vào file <b>firebase-config.js</b> là chạy được ngay.</p>
+    </div>
+    <div id="tsa-fb-form-login">
+      <label>Email</label>
+      <input type="email" id="tsa-fb-login-email" placeholder="Ví dụ: ban@email.com" autocomplete="username">
+      <label>Mật khẩu</label>
+      <input type="password" id="tsa-fb-login-pass" placeholder="Mật khẩu" autocomplete="current-password">
+      <button type="button" class="tsa-fb-go" id="tsa-fb-btn-login">Đăng nhập</button>
+    </div>
+    <p class="tsa-fb-error" id="tsa-fb-error"></p>
+    <p class="tsa-fb-note">Mỗi lần nộp bài, điểm từng phần, tổng điểm, tên đề và đáp án đã chọn được lưu lên tài khoản của bạn. Lần đầu đăng nhập, lịch sử đã thi sẵn trong trình duyệt này sẽ được đẩy lên tài khoản để không mất. Chưa có tài khoản? Liên hệ chủ web để được cấp tài khoản.</p>
+  </div>
+</div>
+<div id="tsa-firebase-user"><span id="tsa-firebase-user-email"></span><button type="button" id="tsa-firebase-logout">Đăng xuất</button></div>
+
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script>
+(function () {
+  "use strict";
+  // Đồng bộ lịch sử thi TSA với Firebase (Auth email/mật khẩu + Firestore).
+  // - Mở trang là màn đăng nhập; đăng nhập xong mới vào trang thi.
+  // - Tài khoản do chủ web tạo sẵn trong Firebase console (Authentication
+  //   -> Users -> Add user); trang KHÔNG có tạo tài khoản mới.
+  // - Lịch sử (điểm từng phần, tổng, tên đề, tổ hợp đề ngẫu nhiên, đáp án đã
+  //   chọn để xem lại chi tiết) lưu ở Firestore: users/{uid}/history/{docId}.
+  // - Lần đăng nhập đầu: lịch sử cũ trong localStorage được đẩy lên Firestore.
+  // - Đẩy trùng không tạo trùng: docId xác định từ (uid, mã đề, giờ nộp, tổng).
+  // - Đổi tài khoản trên cùng máy: lịch sử trên màn hình được thay bằng lịch
+  //   sử của tài khoản mới (không trộn 2 tài khoản vào nhau).
+  var HISTORY_KEY = 'tsa_pimax_irt_history_v1'; // khóa lịch sử của web
+  var SYNCED_KEY = 'tsa_firebase_synced_v1';    // {uid: [khóa mục đã có trên Firestore]}
+  var OWNER_KEY = 'tsa_firebase_history_owner_v1'; // uid sở hữu lịch sử đang ở trong máy
+  var status = 'loading'; // not-configured | no-sdk | signed-out | signed-in | error
+  var currentUid = null;
+  var currentEmail = null;
+  var auth = null;
+  var db = null;
+
+  function $(id) { return document.getElementById(id); }
+  function isConfigured() {
+    var c = window.FIREBASE_CONFIG;
+    if (!c || typeof c !== 'object') return false;
+    var bad = function (v) {
+      return !v || typeof v !== 'string' || v.indexOf('DÁN_') === 0 || v.indexOf('YOUR_') === 0;
+    };
+    return !bad(c.apiKey) && !bad(c.authDomain) && !bad(c.projectId);
+  }
+  // Băm cyrb53 (đồng bộ, không cần crypto.subtle) -> chuỗi hex làm docId.
+  function hash53(str, seed) {
+    var h1 = 0xdeadbeef ^ (seed || 0);
+    var h2 = 0x41c6ce57 ^ (seed || 0);
+    for (var i = 0; i < str.length; i++) {
+      var ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return (h2 >>> 0).toString(16) + (h1 >>> 0).toString(16);
+  }
+  function dkey(e) {
+    return String((e && e.examId) || '') + '|' + String((e && e.submittedAt) || '') +
+      '|' + String(e && e.total != null ? e.total : '');
+  }
+  function docId(uid, e) { return 'h_' + hash53(uid + '|' + dkey(e)); }
+  function byTime(a, b) { return String(a.submittedAt || '') < String(b.submittedAt || '') ? -1 : 1; }
+  function validEntry(e) {
+    return e && typeof e === 'object' && typeof e.examId === 'string' && e.examId &&
+      typeof e.submittedAt === 'string' && e.submittedAt &&
+      e.sections && typeof e.sections === 'object';
+  }
+  function localEntries() {
+    try {
+      var v = JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]');
+      return Array.isArray(v) ? v.filter(validEntry) : [];
+    } catch (e) { return []; }
+  }
+  function saveLocal(list) {
+    try { localStorage.setItem(HISTORY_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function syncedMap() {
+    try {
+      var v = JSON.parse(localStorage.getItem(SYNCED_KEY) || '{}');
+      return v && typeof v === 'object' ? v : {};
+    } catch (e) { return {}; }
+  }
+  function saveSynced(map) {
+    try { localStorage.setItem(SYNCED_KEY, JSON.stringify(map)); } catch (e) {}
+  }
+  function historyCol(uid) { return db.collection('users').doc(uid).collection('history'); }
+
+  // Kéo lịch sử trên Firestore về, gộp vào localStorage (không trùng).
+  // Đổi tài khoản thì thay hẳn bằng lịch sử của tài khoản mới.
+  async function pull(uid) {
+    var snap = await historyCol(uid).get();
+    var server = [];
+    snap.forEach(function (doc) {
+      var d = doc.data();
+      if (d && validEntry(d.entry)) server.push(d.entry);
+    });
+    var owner = null;
+    try { owner = localStorage.getItem(OWNER_KEY); } catch (e) {}
+    var merged;
+    if (owner && owner !== uid) {
+      merged = server.slice();
+    } else {
+      var seen = {};
+      var local = localEntries();
+      local.forEach(function (e) { seen[dkey(e)] = true; });
+      merged = local.slice();
+      server.forEach(function (e) {
+        if (!seen[dkey(e)]) { merged.push(e); seen[dkey(e)] = true; }
+      });
+    }
+    merged.sort(byTime);
+    saveLocal(merged);
+    try { localStorage.setItem(OWNER_KEY, uid); } catch (e) {}
+    var synced = syncedMap();
+    var set = synced[uid] || [];
+    server.forEach(function (e) { if (set.indexOf(dkey(e)) === -1) set.push(dkey(e)); });
+    synced[uid] = set;
+    saveSynced(synced);
+    if (typeof window.TSA_RENDER_HISTORY === 'function') {
+      try { window.TSA_RENDER_HISTORY(); } catch (e) {}
+    }
+    return merged.length;
+  }
+  // Đẩy các mục local chưa có trên Firestore lên (dùng cho cả lần đăng nhập
+  // đầu: lịch sử cũ trong máy được đẩy lên, không mất; đã đẩy rồi thì thôi).
+  async function pushMissing(uid) {
+    if (!uid || !db) return 0;
+    var entries = localEntries();
+    var synced = syncedMap();
+    var set = synced[uid] || [];
+    var missing = entries.filter(function (e) { return set.indexOf(dkey(e)) === -1; });
+    for (var i = 0; i < missing.length; i++) {
+      var e = missing[i];
+      var data = { uid: uid, entry: e };
+      try { data.syncedAt = firebase.firestore.FieldValue.serverTimestamp(); }
+      catch (err) { data.syncedAt = new Date().toISOString(); }
+      await historyCol(uid).doc(docId(uid, e)).set(data);
+      set.push(dkey(e));
+    }
+    if (missing.length) { synced[uid] = set; saveSynced(synced); }
+    return missing.length;
+  }
+  async function boot(uid) {
+    try { await pull(uid); } catch (e) { console.warn('TSA Firebase: không kéo được lịch sử:', e); }
+    try { await pushMissing(uid); } catch (e) { console.warn('TSA Firebase: không đẩy được lịch sử:', e); }
+  }
+  // Mỗi lần web lưu lịch sử (TSA_IRT.saveHistory chạy lúc nộp bài) thì đẩy
+  // mục mới lên Firestore ngay.
+  function wrapSaveHistory() {
+    if (window.TSA_IRT && typeof window.TSA_IRT.saveHistory === 'function' &&
+        !window.TSA_IRT.saveHistory.__tsaFirebaseSync) {
+      var orig = window.TSA_IRT.saveHistory;
+      window.TSA_IRT.saveHistory = function (result) {
+        var n = orig(result);
+        setTimeout(function () {
+          if (currentUid) pushMissing(currentUid).catch(function () {});
+        }, 0);
+        return n;
+      };
+      window.TSA_IRT.saveHistory.__tsaFirebaseSync = true;
+      return true;
+    }
+    return false;
+  }
+
+  // ---- Giao diện đăng nhập ----
+  function showError(msg) {
+    var el = $('tsa-fb-error');
+    if (el) el.textContent = msg || '';
+  }
+  function showOverlay(show) {
+    var ov = $('tsa-firebase-auth');
+    if (ov) ov.style.display = show ? 'flex' : 'none';
+    var badge = $('tsa-firebase-user');
+    if (badge) badge.style.display = show ? 'none' : 'flex';
+  }
+  function setBadge(email) {
+    var el = $('tsa-firebase-user-email');
+    if (el) el.textContent = email || '';
+  }
+  function errVi(e) {
+    var code = (e && e.code) || '';
+    if (code === 'auth/invalid-credential' || code === 'auth/user-not-found' || code === 'auth/wrong-password')
+      return 'Email hoặc mật khẩu không đúng.';
+    if (code === 'auth/invalid-email') return 'Email chưa đúng định dạng.';
+    if (code === 'auth/network-request-failed') return 'Không có mạng, kiểm tra kết nối rồi thử lại.';
+    if (code === 'auth/too-many-requests') return 'Đăng nhập sai quá nhiều lần, thử lại sau ít phút.';
+    if (code === 'auth/operation-not-allowed') return 'Chưa bật đăng nhập Email/Mật khẩu trong Firebase (xem README bước 2).';
+    return (e && e.message) || 'Đăng nhập thất bại, thử lại.';
+  }
+  async function doLogin() {
+    var email = ($('tsa-fb-login-email') || {}).value || '';
+    var pass = ($('tsa-fb-login-pass') || {}).value || '';
+    email = email.trim();
+    if (!email || !pass) { showError('Nhập email và mật khẩu.'); return; }
+    showError('');
+    try {
+      await auth.signInWithEmailAndPassword(email, pass);
+    } catch (e) { showError(errVi(e)); }
+  }
+  async function doLogout() {
+    try { if (currentUid) await pushMissing(currentUid); } catch (e) {}
+    try { await auth.signOut(); } catch (e) {}
+  }
+
+  function init() {
+    var bl = $('tsa-fb-btn-login');
+    if (bl) bl.addEventListener('click', doLogin);
+    var bo = $('tsa-firebase-logout');
+    if (bo) bo.addEventListener('click', doLogout);
+    // Enter trong ô mật khẩu thì đăng nhập luôn.
+    var inp = $('tsa-fb-login-pass');
+    if (inp) inp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); doLogin(); }
+    });
+
+    if (!isConfigured()) {
+      status = 'not-configured';
+      var setup = $('tsa-fb-setup');
+      if (setup) setup.classList.remove('hidden');
+      var fl = $('tsa-fb-form-login');
+      if (fl) fl.classList.add('hidden');
+      showOverlay(true);
+      return;
+    }
+    if (typeof window.firebase === 'undefined' || !window.firebase.initializeApp) {
+      status = 'no-sdk';
+      showError('Không tải được thư viện Firebase — kiểm tra mạng rồi tải lại trang.');
+      showOverlay(true);
+      return;
+    }
+    try {
+      firebase.initializeApp(window.FIREBASE_CONFIG);
+    } catch (e) {
+      status = 'error';
+      showError('Cấu hình Firebase chưa đúng: ' + (e.message || e));
+      showOverlay(true);
+      return;
+    }
+    auth = firebase.auth();
+    db = firebase.firestore();
+    auth.onAuthStateChanged(function (user) {
+      if (user) {
+        status = 'signed-in';
+        currentUid = user.uid;
+        currentEmail = user.email || '';
+        setBadge(currentEmail);
+        showOverlay(false);
+        showError('');
+        boot(currentUid);
+        wrapSaveHistory();
+        var tries = 0;
+        var t = setInterval(function () {
+          if (wrapSaveHistory() || ++tries > 10) clearInterval(t);
+        }, 500);
+        setInterval(function () {
+          if (currentUid) pushMissing(currentUid).catch(function () {});
+        }, 30000);
+      } else {
+        status = 'signed-out';
+        currentUid = null;
+        currentEmail = null;
+        setBadge('');
+        showOverlay(true);
+        showError('');
+      }
+    });
+  }
+
+  window.TSA_FIREBASE = {
+    get status() { return status; },
+    get currentUser() { return currentUid ? { uid: currentUid, email: currentEmail } : null; },
+    isConfigured: isConfigured,
+    login: doLogin,
+    logout: doLogout,
+    syncNow: function () { return currentUid ? boot(currentUid) : Promise.resolve(0); },
+    pull: pull,
+    pushMissing: pushMissing,
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+<!-- TSA-FIREBASE-END -->
+</body>
+</html>
