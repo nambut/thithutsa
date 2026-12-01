@@ -6,7 +6,7 @@
    window.TSA_GEMINI_KEYS = ["khóa-1", "khóa-2"];
    Bot thử các khóa theo thứ tự, bắt đầu từ khóa đang dùng tốt gần nhất;
    gặp lỗi 429/hết quota thì tự chuyển sang khóa tiếp theo (xoay khóa).
-   Giới hạn 20 lượt hỏi/ngày/người không đổi.
+   Giới hạn 50 lượt hỏi/ngày/người không đổi.
    Để trống ([""] hoặc []) = bot chưa được cấu hình: bấm nút chat sẽ báo
    thân thiện "bot chưa được cấu hình" và KHÔNG gọi API. */
 window.TSA_GEMINI_KEYS = [""];

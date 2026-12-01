@@ -10783,7 +10783,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
    giờ render/log khóa đầy đủ, không lưu khóa vào localStorage. Chỉ email
    chủ sở hữu (window.TSA_GEMINI_OWNER_EMAIL trong gemini-config.js) mới
    Thêm/Xóa được qua hook write(keys); rỗng = bảng chỉ xem.
-   Giới hạn 20 tin/ngày/người (localStorage theo ngày); lịch sử chat chỉ
+   Giới hạn 50 tin/ngày/người (localStorage theo ngày); lịch sử chat chỉ
    localStorage, không Firestore. Nút "Hỏi bot" từng câu ở màn xem lại do
    các hàm render xem lại chèn qua window.TSA_BOT_ASK_HTML(ctx) — ctx chứa
    đề bài + đáp án đã chọn + đáp án đúng + LỜI GIẢI CHI TIẾT có sẵn trên
@@ -10801,7 +10801,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   gcs.async = false;
   document.head.appendChild(gcs);
   var BOT_MODEL = "gemini-3-flash-preview"; /* tên model — DUY NHẤT ở đây */
-  var DAILY_LIMIT = 20;
+  var DAILY_LIMIT = 50;
   var LS_HIST = "tsa-bot-history-v1";
   var LS_USE = "tsa-bot-usage-v1";
   var LS_KEY = "tsa-bot-keyidx-v1";
