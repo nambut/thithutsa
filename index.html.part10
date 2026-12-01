@@ -877,26 +877,9 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
   // - Đẩy trùng không tạo trùng: docId xác định từ (uid, mã đề, giờ nộp, tổng).
   // - Đổi tài khoản trên cùng máy: lịch sử trên màn hình được thay bằng lịch
   //   sử của tài khoản mới (không trộn 2 tài khoản vào nhau).
-  // - Mỗi tài khoản tối đa 3 thiết bị: mỗi trình duyệt là 1 thiết bị (UUID ở
-  //   localStorage), đăng ký ở users/{uid}/devices/{deviceId}; thiết bị thứ
-  //   4 bị chặn ngay sau khi đăng nhập; đăng xuất giải phóng suất; thiết bị
-  //   không dùng quá 30 ngày tự hết hiệu lực.
   var HISTORY_KEY = 'tsa_pimax_irt_history_v1'; // khóa lịch sử của web
   var SYNCED_KEY = 'tsa_firebase_synced_v1';    // {uid: [khóa mục đã có trên Firestore]}
   var OWNER_KEY = 'tsa_firebase_history_owner_v1'; // uid sở hữu lịch sử đang ở trong máy
-  // Giới hạn 3 thiết bị / tài khoản: mỗi trình duyệt = 1 thiết bị (UUID lưu
-  // ở localStorage). Sổ đăng ký ở Firestore users/{uid}/devices/{deviceId}.
-  var DEVICE_KEY = 'tsa_firebase_device_id_v1';
-  var MAX_DEVICES = 3;
-  var STALE_MS = 30 * 24 * 60 * 60 * 1000; // thiết bị lastSeen quá 30 ngày không tính vào 3 suất
-  var MSG_DEVICE_LIMIT = 'Tài khoản này đã đăng nhập trên 3 thiết bị. Hãy đăng xuất khỏi một thiết bị khác rồi thử lại.';
-  var MSG_DEVICE_PERM = 'Không kiểm tra được thiết bị (chưa có quyền) — chủ web chưa publish rules Firestore mới.';
-  var deviceBlockedMsg = ''; // thông báo chặn hiện lại sau signOut (nhánh signed-out xóa lỗi mặc định)
-  // CHẨN ĐOÁN TẠM (gỡ khi sửa xong lỗi giới hạn thiết bị — xem catch của
-  // checkDevice): giữ mã lỗi để trình duyệt test đọc được từ trang mà
-  // không cần DevTools.
-  var deviceDebugMsg = '';
-  var DEVICE_DEBUG_KEY = 'tsa_firebase_device_debug_v1';
   var status = 'loading'; // not-configured | no-sdk | signed-out | signed-in | error
   var currentUid = null;
   var currentEmail = null;
@@ -955,110 +938,6 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
     try { localStorage.setItem(SYNCED_KEY, JSON.stringify(map)); } catch (e) {}
   }
   function historyCol(uid) { return db.collection('users').doc(uid).collection('history'); }
-  function devicesCol(uid) { return db.collection('users').doc(uid).collection('devices'); }
-  function serverStamp() {
-    try { return firebase.firestore.FieldValue.serverTimestamp(); }
-    catch (e) { return new Date().toISOString(); }
-  }
-  function newUuid() {
-    try {
-      var a = new Uint8Array(16);
-      if (window.crypto && window.crypto.getRandomValues) {
-        window.crypto.getRandomValues(a);
-        a[6] = (a[6] & 0x0f) | 0x40; a[8] = (a[8] & 0x3f) | 0x80;
-        var h = [];
-        for (var i = 0; i < 16; i++) h.push(('0' + a[i].toString(16)).slice(-2));
-        return h.slice(0, 4).join('') + '-' + h.slice(4, 6).join('') + '-' +
-          h.slice(6, 8).join('') + '-' + h.slice(8, 10).join('') + '-' + h.slice(10, 16).join('');
-      }
-    } catch (e) {}
-    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
-      var r = Math.random() * 16 | 0;
-      return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
-    });
-  }
-  function deviceId() {
-    try {
-      var id = localStorage.getItem(DEVICE_KEY);
-      if (!id) { id = newUuid(); localStorage.setItem(DEVICE_KEY, id); }
-      return id;
-    } catch (e) { return 'unknown-' + Math.random().toString(36).slice(2); }
-  }
-  function deviceUserAgent() {
-    try { return navigator.userAgent || ''; } catch (e) { return ''; }
-  }
-  // Nhãn ngắn cho chủ web nhận ra thiết bị: trình duyệt + hệ điều hành + ngày đăng nhập lần đầu.
-  function deviceLabel() {
-    var ua = deviceUserAgent();
-    var b = 'Trình duyệt';
-    if (/coc_coc/i.test(ua)) b = 'Cốc Cốc';
-    else if (/Edg\//i.test(ua)) b = 'Edge';
-    else if (/Chrome\//i.test(ua)) b = 'Chrome';
-    else if (/Firefox\//i.test(ua)) b = 'Firefox';
-    else if (/Safari\//i.test(ua)) b = 'Safari';
-    var os = '';
-    if (/Windows/i.test(ua)) os = 'Windows';
-    else if (/Android/i.test(ua)) os = 'Android';
-    else if (/iPhone|iPad/i.test(ua)) os = 'iOS';
-    else if (/Mac/i.test(ua)) os = 'Mac';
-    else if (/Linux/i.test(ua)) os = 'Linux';
-    var d = new Date();
-    var date = ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + d.getFullYear();
-    return b + (os ? ' · ' + os : '') + ' · ' + date;
-  }
-  // lastSeen đọc về có thể là Timestamp (toMillis), Date, số ms hay chuỗi ISO.
-  function msOf(v) {
-    if (v == null) return null;
-    if (typeof v === 'number') return v;
-    if (typeof v === 'string') { var t = Date.parse(v); return isNaN(t) ? null : t; }
-    if (v instanceof Date) return v.getTime();
-    if (typeof v.toMillis === 'function') { try { return v.toMillis(); } catch (e) { return null; } }
-    if (typeof v.seconds === 'number') return v.seconds * 1000;
-    return null;
-  }
-  // Kiểm tra thiết bị trong 1 transaction: thiết bị đã có -> cập nhật
-  // lastSeen; chưa có và còn suất (< 3 thiết bị còn hiệu lực) -> ghi mới;
-  // đã đủ 3 -> 'blocked'. Bản ghi quá 30 ngày được xóa để giải phóng suất.
-  async function checkDevice(uid) {
-    var id = deviceId();
-    var now = Date.now();
-    var stamp = serverStamp();
-    try {
-      var result = await db.runTransaction(async function (tx) {
-        var snap = await tx.get(devicesCol(uid));
-        var mine = null, active = 0, stale = [];
-        snap.forEach(function (doc) {
-          var data = doc.data() || {};
-          if (doc.ref.id === id) { mine = { ref: doc.ref, data: data }; return; }
-          var last = msOf(data.lastSeen);
-          if (last == null || now - last <= STALE_MS) active++;
-          else stale.push(doc.ref);
-        });
-        stale.forEach(function (ref) { try { tx.delete(ref); } catch (e) {} });
-        if (mine) {
-          tx.set(mine.ref, { lastSeen: stamp, userAgent: deviceUserAgent() }, { merge: true });
-          return 'ok';
-        }
-        if (active < MAX_DEVICES) {
-          tx.set(devicesCol(uid).doc(id), { label: deviceLabel(), userAgent: deviceUserAgent(), firstSeen: stamp, lastSeen: stamp });
-          return 'ok';
-        }
-        return 'blocked';
-      });
-      if (result === 'blocked') return { allowed: false, reason: 'limit' };
-      return { allowed: true };
-    } catch (e) {
-      if (e && e.code === 'permission-denied') return { allowed: false, reason: 'permission' };
-      console.warn('TSA Firebase: không kiểm tra được thiết bị (cho vào, kiểm tra lại lần sau):', e);
-      // CHẨN ĐOÁN TẠM: ghi lỗi ra localStorage + vùng lỗi màn đăng nhập.
-      try {
-        deviceDebugMsg = 'Lỗi kiểm tra thiết bị [' + (e && e.code ? e.code : 'unknown') + ']: ' + (e && e.message ? e.message : String(e)) + ' (' + new Date().toISOString() + ')';
-      } catch (e2) { deviceDebugMsg = 'Lỗi kiểm tra thiết bị (không đọc được mã lỗi)'; }
-      try { localStorage.setItem(DEVICE_DEBUG_KEY, JSON.stringify({ code: (e && e.code) || null, message: (e && e.message) || String(e), at: new Date().toISOString() })); } catch (e3) {}
-      try { showError(deviceDebugMsg); } catch (e4) {}
-      return { allowed: true };
-    }
-  }
 
   // Kéo lịch sử trên Firestore về, gộp vào localStorage (không trùng).
   // Đổi tài khoản thì thay hẳn bằng lịch sử của tài khoản mới.
@@ -1175,9 +1054,6 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
   }
   async function doLogout() {
     try { if (currentUid) await pushMissing(currentUid); } catch (e) {}
-    // Giải phóng suất thiết bị (best effort — lỗi thì bỏ qua, bản ghi quá
-    // 30 ngày tự hết hiệu lực).
-    try { if (currentUid && db) await devicesCol(currentUid).doc(deviceId()).delete(); } catch (e) {}
     try { await auth.signOut(); } catch (e) {}
   }
 
@@ -1217,24 +1093,14 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
     }
     auth = firebase.auth();
     db = firebase.firestore();
-    auth.onAuthStateChanged(async function (user) {
+    auth.onAuthStateChanged(function (user) {
       if (user) {
+        status = 'signed-in';
         currentUid = user.uid;
         currentEmail = user.email || '';
-        // Chặn thiết bị thứ 4 trước khi hiện nội dung (cả lúc gõ mật khẩu
-        // lẫn lúc tải lại trang mà phiên còn hiệu lực).
-        var chk = await checkDevice(currentUid);
-        if (!chk.allowed) {
-          deviceBlockedMsg = chk.reason === 'permission' ? MSG_DEVICE_PERM : MSG_DEVICE_LIMIT;
-          try { await auth.signOut(); } catch (e) {}
-          return;
-        }
-        status = 'signed-in';
         setBadge(currentEmail);
         showOverlay(false);
-        // CHẨN ĐOÁN TẠM: giữ lại mã lỗi checkDevice (nếu có) trong vùng
-        // lỗi của màn đăng nhập để trình duyệt test đọc được từ trang.
-        showError(deviceDebugMsg);
+        showError('');
         boot(currentUid);
         wrapSaveHistory();
         var tries = 0;
@@ -1250,8 +1116,7 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
         currentEmail = null;
         setBadge('');
         showOverlay(true);
-        showError(deviceBlockedMsg || '');
-        deviceBlockedMsg = '';
+        showError('');
       }
     });
   }
