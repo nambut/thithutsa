@@ -15,58 +15,26 @@ window.FIREBASE_CONFIG = {
   measurementId: "G-RMTXYPHJGF"
 };
 
-// Móc TSA_GO_HOME (port 33, cập nhật port 34, 2026-12-01): shell bỏ
-// location.reload khi bấm Trang chủ — thay bằng việc gọi móc này khi
-// view-home đang ẩn (guard typeof trong shell: goNav, handler nav Trang
-// chủ, nút Tài khoản, nút thoát phòng thi #btn-exit-exam).
-// Định nghĩa đặt Ở ĐÂY (không nằm trong khối Firebase) để khối Firebase
-// giữ nguyên md5 b9a5c3e6 và strip-equality của port không đổi: file này
-// được khối Firebase nạp bằng <script src="firebase-config.js"> trước
-// khối chính, nên móc có mặt trước mọi lần bấm của người dùng — và shell
-// chỉ định nghĩa bản mặc định khi chưa có, nên bản port này vẫn thắng.
-// Hành vi: đang LÀM BÀI (các view trong IN_EXAM_VIEWS của shell) thì hỏi
-// xác nhận trước khi thoát — bài làm dở sẽ không được lưu (đúng như reload
-// cũ bỏ bài); các màn khác (giới thiệu, đã nộp, xem lại, lịch sử) thoát
-// thẳng. Thoát thật = gọi window.TSA_STOP_EXAM() để dừng hẳn đồng hồ
-// (kẻo tới giờ hết hạn gốc phòng thi tự nộp bài làm dở — giới hạn của
-// port 33, shell đã expose móc dừng ở port 34), ẩn mọi view phòng thi,
-// hiện lại view-home, trả topbar về mặc định, ẩn thanh tiến trình/đồng
-// hồ, dọn modal.
-// Lưu ý: móc hỏi bằng confirm() native (không dùng được modal riêng của
-// shell vì shellConfirmExit là hàm cục bộ trong shell, không phơi ra
-// window; bản mặc định của shell mới dùng modal đó — chỉ chạy khi móc
-// port này vắng mặt).
-// Chốt chống gọi trùng __tsaGoHomeGuard (port 33) ĐÃ GỠ ở port 34: shell
-// đã sửa tận gốc lỗi 2 handler (binding [data-nav] bỏ qua nút trong
-// #home-nav) nên 1 lần bấm chỉ gọi móc 1 lần — kiểm chứng bằng test
-// noreload-port (ca từ chối chỉ hỏi 1 lần) và test exit-port.
-window.TSA_GO_HOME = function () {
-  var inProgress = false;
-  ["view-exam", "view-stagebreak", "view-thpt-exam", "view-hsa-exam", "view-hsa-stagebreak"].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el && !el.classList.contains("hidden")) inProgress = true;
-  });
-  if (inProgress && typeof window.confirm === "function") {
-    var ok = false;
-    try { ok = window.confirm("Bạn đang làm bài dở. Thoát về Trang chủ sẽ không lưu bài làm này. Thoát?"); } catch (e) { ok = true; }
-    if (!ok) return;
-  }
-  if (typeof window.TSA_STOP_EXAM === "function") {
-    try { window.TSA_STOP_EXAM(); } catch (e) {}
-  }
-  ["view-brief", "view-exam", "view-stagebreak", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review", "view-hsa-brief", "view-hsa-exam", "view-hsa-stagebreak", "view-hsa-result", "view-hsa-review"].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.classList.add("hidden");
-  });
-  var home = document.getElementById("view-home");
-  if (home) home.classList.remove("hidden");
-  var sub = document.getElementById("topbar-sub");
-  if (sub) sub.textContent = "Hệ thống luyện thi trực tuyến";
-  var pt = document.getElementById("progress-track");
-  if (pt) pt.classList.add("hidden");
-  var tt = document.getElementById("topbar-timer");
-  if (tt) tt.classList.add("hidden");
-  var mr = document.getElementById("modal-root");
-  if (mr) mr.innerHTML = "";
-  try { window.scrollTo(0, 0); } catch (e) {}
-};
+// KHÔNG định nghĩa TSA_GO_HOME ở đây nữa (gỡ ở Port 34 — sửa lỗi nút thoát
+// chết trên live, 2026-12-01 ~20:05). Lý do:
+// - Móc port cũ (port 33–34) hỏi xác nhận bằng confirm() native. Trình
+//   duyệt tự động (Playwright, dùng cho kiểm tra live) tự đóng dialog
+//   native → confirm trả false → móc return, không thoát. Kiểm tra live
+//   2026-12-01 19:58–19:59 và 20:02–20:03: bấm nút thoát → không dialog,
+//   không về trang chủ, đồng hồ chạy tiếp, không lỗi console. Probe jsdom
+//   trên đúng file port chứng minh handler đã bind và click TỚI ĐƯỢC
+//   confirm() — lỗi nằm ở dialog native, không phải handler.
+// - Shell (từ port 34) đã tự định nghĩa TSA_GO_HOME mặc định (guard
+//   typeof): đang làm bài thì hỏi bằng modal DOM sẵn có (shellConfirmExit),
+//   đồng ý mới thoát qua shellExitExam = TSA_STOP_EXAM() + shellShowHome()
+//   (dừng hẳn đồng hồ, về trang chủ, reset sub-tab). Bản mặc định này là
+//   superset của móc port cũ (cùng 5 view đang-làm-bài, cùng dừng timer)
+//   nên port không cần định nghĩa riêng nữa — và không được ghi đè nó.
+// - Lưu ý thứ tự nạp thật trong file port: script shell (định nghĩa bản
+//   mặc định) chạy TRƯỚC, file này nạp SAU — comment trong shell nói
+//   ngược ("config nạp trước khối này") là sai, nhưng không ảnh hưởng:
+//   vì file này không định nghĩa móc nữa nên bản mặc định của shell được
+//   giữ nguyên. Nếu shell tương lai bỏ bản mặc định, test exit-port
+//   (modal-based, có bẫy confirm) sẽ bắt được ngay.
+// - Chốt chống gọi trùng __tsaGoHomeGuard (port 33) đã gỡ ở port 34 và
+//   không cần nữa: shell đã sửa tận gốc lỗi 2 handler.
