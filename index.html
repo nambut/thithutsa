@@ -211,6 +211,15 @@
         background: var(--blue-soft); border-radius: 8px; padding: 7px 12px;
       }
       .topbar-timer.low { color: var(--bad); background: var(--bad-soft); }
+      /* Nút thoát phòng thi: chỉ hiện khi đang ở một màn thuộc phòng thi
+         (menu chính nằm trong view-home nên bị ẩn khi vào phòng). */
+      .btn-exit-exam {
+        display: none; flex: none; align-items: center; gap: 6px; white-space: nowrap;
+        border: 1px solid var(--line); background: var(--surface); color: var(--blue-dark);
+        font: inherit; font-weight: 700; font-size: 14px; border-radius: 999px; padding: 9px 15px; cursor: pointer;
+      }
+      .btn-exit-exam.show { display: inline-flex; }
+      .btn-exit-exam:hover { border-color: var(--blue); color: var(--blue); }
 
       /* ---------- Nút bấm ---------- */
       .btn {
@@ -756,6 +765,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <div class="t1"><span class="t1-full">Kỳ thi Đánh giá tư duy — TSA</span><span class="t1-short">Kỳ thi TSA</span></div>
           <div class="t2" id="topbar-sub">Hệ thống luyện thi trực tuyến</div>
         </div>
+        <button class="btn-exit-exam" id="btn-exit-exam" type="button" hidden>← Trang chủ</button>
         <label class="topbar-search"><input id="home-search" type="search" placeholder="Tìm đề theo tên, mã đề…" aria-label="Tìm đề theo tên hoặc mã đề" /></label>
         <button class="btn-login-top" id="btn-login-top" type="button">Đăng nhập</button>
         <span class="topbar-timer hidden" id="topbar-timer" role="timer" aria-label="Thời gian còn lại">
@@ -1947,7 +1957,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         startedAt: Date.now(),
         qStartAt: Date.now(),
         timePer: pendingExam.questions.map(function () { return 0; }),
-        timerId: null, submitted: false, autoSubmitted: false
+        timerId: null, submitted: false, autoSubmitted: false, exited: false
       };
       // Đề ngẫu nhiên combo (Agent 8 v2): ghi nhận combo đang làm dở để
       // lần bốc sau không bốc trùng combo này (chỉ in_progress mới chặn).
@@ -1988,6 +1998,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       show("view-exam");
     }
     function stopTimer() { if (S && S.timerId) { clearInterval(S.timerId); S.timerId = null; } }
+    // Móc dừng phiên TSA cho window.TSA_STOP_EXAM (nút thoát phòng thi):
+    // dừng hẳn đồng hồ + đánh dấu đã thoát để tick lạc / đường tự nộp
+    // không nộp được bài sau khi thoát.
+    window.__TSA_STOP_TSA = function () { stopTimer(); if (S) S.exited = true; };
     /* ---------- Làm từng phần (chỉ đề ngẫu nhiên có exam.stages) ---------- */
     function stageLo() { return S && S.staged ? S.stages[S.stageIdx].from : 0; }
     function stageHi() { return S && S.staged ? S.stages[S.stageIdx].to : (S ? S.exam.questions.length : 0); }
@@ -2033,7 +2047,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     // Nộp chặng hiện tại (hết giờ hoặc bấm nộp sớm) -> màn chuyển chặng.
     // Chặng cuối không đi qua đây: nộp bài như cũ -> màn kết quả.
     function finishStage(auto) {
-      if (!S || !S.staged || S.submitted) return;
+      if (!S || !S.staged || S.submitted || S.exited) return;
       if (S.stageIdx >= S.stages.length - 1) { S.autoSubmitted = !!auto; submitExam(); return; }
       settleQuestionTime();
       stopTimer();
@@ -2048,7 +2062,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     }
     // Mở chặng kế tiếp: đồng hồ chặng mới chỉ bắt đầu chạy từ lúc này.
     function startStage(idx) {
-      if (!S || !S.staged || S.submitted) return;
+      if (!S || !S.staged || S.submitted || S.exited) return;
       if (idx < 0 || idx >= S.stages.length) return;
       S.stageIdx = idx;
       var st = S.stages[idx];
@@ -2073,7 +2087,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       return h > 0 ? h + ":" + mm + ":" + sss : mm + ":" + sss;
     }
     function tick() {
-      if (!S || S.submitted) return;
+      if (!S || S.submitted || S.exited) return;
       var remain = S.endAt - Date.now();
       $("big-timer-text").textContent = fmt(remain);
       $("topbar-timer-text").textContent = fmt(remain);
@@ -2532,7 +2546,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
 
     /* ================= Nộp bài & kết quả ================= */
     function submitExam() {
-      if (!S || S.submitted) return;
+      if (!S || S.submitted || S.exited) return;
       settleQuestionTime();
       S.submitted = true;
       stopTimer();
@@ -8694,7 +8708,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           endAt: exam.durationMinutes ? Date.now() + exam.durationMinutes * 60 * 1000 : null,
           startedAt: Date.now(), qStartAt: Date.now(),
           timePer: flat.map(function () { return 0; }),
-          timerId: null, submitted: false, autoSubmitted: false,
+          timerId: null, submitted: false, autoSubmitted: false, exited: false,
           graded: null, usedMs: 0,
           orientKey: null, orientPending: !!exam.orient
         };
@@ -8716,8 +8730,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         thptShow("view-thpt-exam");
       }
       function stopThptTimer() { if (T && T.timerId) { clearInterval(T.timerId); T.timerId = null; } }
+      // Móc dừng phiên THPT cho window.TSA_STOP_EXAM (nút thoát phòng thi).
+      window.__TSA_STOP_THPT = function () { stopThptTimer(); if (T) T.exited = true; };
       function thptTick() {
-        if (!T || T.submitted) return;
+        if (!T || T.submitted || T.exited) return;
         if (T.endAt) {
           var remain = T.endAt - Date.now();
           $("thpt-big-timer-text").textContent = fmtClock(remain);
@@ -8966,7 +8982,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         } catch (e) { return 0; }
       }
       function submitThptExam() {
-        if (!T || T.submitted) return;
+        if (!T || T.submitted || T.exited) return;
         settleThptTime();
         T.submitted = true;
         stopThptTimer();
@@ -9554,7 +9570,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           endAt: pending.mode === "practice" ? null : Date.now() + FULL_MINUTES * 60 * 1000,
           startedAt: Date.now(), qStartAt: Date.now(),
           timePer: qs.map(function () { return 0; }),
-          timerId: null, submitted: false, autoSubmitted: false, graded: null
+          timerId: null, submitted: false, autoSubmitted: false, exited: false, graded: null
         };
         // Thi ngẫu nhiên HSA (vào từ 2 nút ngẫu nhiên): làm TỪNG PHẦN, mỗi
         // phần đồng hồ riêng — Toán 75' -> Ngữ văn 60' -> Khoa học/Tiếng
@@ -9599,6 +9615,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         hsaShow("view-hsa-exam");
       }
       function stopHsaTimer() { if (H && H.timerId) { clearInterval(H.timerId); H.timerId = null; } }
+      // Móc dừng phiên HSA cho window.TSA_STOP_EXAM (nút thoát phòng thi).
+      window.__TSA_STOP_HSA = function () { stopHsaTimer(); if (H) H.exited = true; };
       /* ---------- Làm từng phần (chỉ thi ngẫu nhiên HSA) ---------- */
       function hsaStageLo() { return H && H.staged ? H.stages[H.stageIdx].from : 0; }
       function hsaStageHi() { return H && H.staged ? H.stages[H.stageIdx].to : (H ? H.questions.length : 0); }
@@ -9636,7 +9654,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       // Nộp chặng hiện tại -> màn chuyển chặng; chặng cuối -> nộp bài như cũ.
       function finishHsaStage(auto) {
-        if (!H || !H.staged || H.submitted) return;
+        if (!H || !H.staged || H.submitted || H.exited) return;
         if (H.stageIdx >= H.stages.length - 1) { H.autoSubmitted = !!auto; submitHsa(); return; }
         settleHsaTime();
         stopHsaTimer();
@@ -9650,7 +9668,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       // Mở chặng kế tiếp: đồng hồ chặng mới chỉ bắt đầu chạy từ lúc này.
       function startHsaStage(idx) {
-        if (!H || !H.staged || H.submitted) return;
+        if (!H || !H.staged || H.submitted || H.exited) return;
         if (idx < 0 || idx >= H.stages.length) return;
         H.stageIdx = idx;
         var st = H.stages[idx];
@@ -9669,7 +9687,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         hsaShow("view-hsa-exam");
       }
       function hsaTick() {
-        if (!H || H.submitted) return;
+        if (!H || H.submitted || H.exited) return;
         var elapsed = H.timePer[H.current] * 1000 + (Date.now() - H.qStartAt);
         var qt = $("hsa-q-timer-text"); if (qt) qt.textContent = fmtClock(elapsed);
         if (H.endAt) {
@@ -9844,7 +9862,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         return { per: per, parts: parts, total: total };
       }
       function submitHsa() {
-        if (!H || H.submitted) return;
+        if (!H || H.submitted || H.exited) return;
         settleHsaTime();
         H.submitted = true;
         stopHsaTimer();
@@ -10287,6 +10305,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
       if (!tg.querySelector(".ms-see-all")) { var s = document.createElement("span"); s.className = "ms-see-all"; s.textContent = "Xem tất cả"; tg.appendChild(s); }
     });
     document.querySelectorAll("[data-nav]").forEach(function (b) {
+      // Nút menu chính (#home-nav) mang cả data-nav + data-view và đã có
+      // handler data-view riêng ở khối điều hướng: bỏ qua ở đây để 1 lần bấm
+      // chỉ chạy 1 handler — trước đây cả goNav lẫn handler data-view cùng
+      // gọi TSA_GO_HOME nên móc bị gọi 2 lần cho 1 lần bấm.
+      if (b.closest && b.closest("#home-nav")) return;
       b.addEventListener("click", function () { goNav(b.getAttribute("data-nav")); });
     });
     var inp = document.getElementById("home-search");
@@ -10400,6 +10423,77 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   if (lo) lo.addEventListener("click", function () { if (typeof window.TSA_AUTH_LOGOUT === "function") window.TSA_AUTH_LOGOUT(); });
   var sw = document.getElementById("tsa-btn-switch-account");
   if (sw) sw.addEventListener("click", function () { if (typeof window.TSA_AUTH_SWITCH === "function") window.TSA_AUTH_SWITCH(); });
+
+  /* ── NÚT THOÁT PHÒNG THI + MÓC DỪNG ĐỒNG HỒ + TSA_GO_HOME MẶC ĐỊNH ──
+     Menu chính nằm trong view-home nên bị ẩn khi vào phòng thi; topbar có
+     nút "← Trang chủ" riêng, chỉ hiện ở các màn thuộc phòng thi. Bấm nút =
+     chạy đúng window.TSA_GO_HOME như nút Trang chủ ở menu (1 đường duy nhất):
+     đang làm bài thì hỏi xác nhận trước (tái dùng khung modal sẵn có), đồng ý
+     mới thoát; các màn khác (giới thiệu, đã nộp, xem lại) thoát thẳng.
+     Bản port nạp firebase-config.js TRƯỚC khối này và tự định nghĩa
+     TSA_GO_HOME — shell chỉ định nghĩa bản mặc định khi chưa có, không ghi đè.
+     TSA_STOP_EXAM: dừng hẳn đồng hồ của phiên đang chạy (TSA/THPT/HSA) và
+     đánh dấu phiên đã thoát, để hết hạn gốc không tự nộp bài làm dở nữa. */
+  var EXAM_VIEWS = ["view-brief", "view-exam", "view-stagebreak", "view-result", "view-review",
+    "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review",
+    "view-hsa-brief", "view-hsa-exam", "view-hsa-stagebreak", "view-hsa-result", "view-hsa-review"];
+  var IN_EXAM_VIEWS = ["view-exam", "view-stagebreak", "view-thpt-exam", "view-hsa-exam", "view-hsa-stagebreak"];
+  var ALL_VIEWS_X = ["view-home", "view-history", "view-history-review", "view-hoctoan"].concat(EXAM_VIEWS);
+  function visX(id) { var el = document.getElementById(id); return !!el && !el.classList.contains("hidden"); }
+  function examInProgress() { return IN_EXAM_VIEWS.some(visX); }
+  window.TSA_STOP_EXAM = function () {
+    ["__TSA_STOP_TSA", "__TSA_STOP_THPT", "__TSA_STOP_HSA"].forEach(function (k) {
+      if (typeof window[k] === "function") { try { window[k](); } catch (e) {} }
+    });
+  };
+  function shellShowHome() {
+    ALL_VIEWS_X.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.toggle("hidden", id !== "view-home");
+    });
+    var pt = document.getElementById("progress-track"); if (pt) pt.classList.add("hidden");
+    var tt = document.getElementById("topbar-timer"); if (tt) tt.classList.add("hidden");
+    var sub = document.getElementById("topbar-sub"); if (sub) sub.textContent = "Hệ thống luyện thi trực tuyến";
+    var mr = document.getElementById("modal-root"); if (mr) mr.innerHTML = "";
+    setView("home");
+    window.scrollTo(0, 0);
+  }
+  function shellExitExam() { window.TSA_STOP_EXAM(); shellShowHome(); }
+  function shellConfirmExit() {
+    var mr = document.getElementById("modal-root");
+    if (!mr) { shellExitExam(); return; }
+    mr.innerHTML = '<div class="modal-overlay"><div class="modal" role="dialog" aria-modal="true">'
+      + "<h2>Thoát phòng thi?</h2>"
+      + "<p>Bạn đang làm bài. Nếu thoát về trang chủ, <b>bài làm này sẽ không được nộp</b> và đồng hồ phòng thi sẽ dừng hẳn.</p>"
+      + '<div class="modal-actions">'
+      + '<button type="button" class="btn" id="exit-m-cancel">Làm tiếp</button>'
+      + '<button type="button" class="btn btn-red" id="exit-m-confirm">Thoát về trang chủ</button>'
+      + "</div></div></div>";
+    document.getElementById("exit-m-cancel").addEventListener("click", function () { mr.innerHTML = ""; });
+    document.getElementById("exit-m-confirm").addEventListener("click", function () { shellExitExam(); });
+  }
+  if (typeof window.TSA_GO_HOME !== "function") {
+    window.TSA_GO_HOME = function () {
+      var home = document.getElementById("view-home");
+      if (home && !home.classList.contains("hidden")) return;
+      if (examInProgress()) shellConfirmExit(); else shellExitExam();
+    };
+  }
+  var exitBtn = document.getElementById("btn-exit-exam");
+  function syncExitBtn() {
+    if (!exitBtn) return;
+    var on = EXAM_VIEWS.some(visX);
+    exitBtn.hidden = !on;
+    exitBtn.classList.toggle("show", on);
+  }
+  if (exitBtn) {
+    exitBtn.addEventListener("click", function () { if (typeof window.TSA_GO_HOME === "function") window.TSA_GO_HOME(); });
+    syncExitBtn();
+    if (window.MutationObserver) {
+      var eo = new MutationObserver(syncExitBtn);
+      ALL_VIEWS_X.forEach(function (id) { var el = document.getElementById(id); if (el) eo.observe(el, { attributes: true, attributeFilter: ["class"] }); });
+    }
+  }
 })();
 </script>
 <script>

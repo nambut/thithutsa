@@ -15,50 +15,46 @@ window.FIREBASE_CONFIG = {
   measurementId: "G-RMTXYPHJGF"
 };
 
-// Móc TSA_GO_HOME (port 33, 2026-12-01): shell mới bỏ location.reload khi
-// bấm Trang chủ — thay bằng việc gọi móc này khi view-home đang ẩn (guard
-// typeof trong shell: goNav, handler nav Trang chủ, nút Tài khoản).
+// Móc TSA_GO_HOME (port 33, cập nhật port 34, 2026-12-01): shell bỏ
+// location.reload khi bấm Trang chủ — thay bằng việc gọi móc này khi
+// view-home đang ẩn (guard typeof trong shell: goNav, handler nav Trang
+// chủ, nút Tài khoản, nút thoát phòng thi #btn-exit-exam).
 // Định nghĩa đặt Ở ĐÂY (không nằm trong khối Firebase) để khối Firebase
 // giữ nguyên md5 b9a5c3e6 và strip-equality của port không đổi: file này
 // được khối Firebase nạp bằng <script src="firebase-config.js"> trước
-// khối chính, nên móc có mặt trước mọi lần bấm của người dùng.
-// Hành vi: đang LÀM BÀI (view-exam / stagebreak hiện) thì hỏi xác nhận
-// trước khi thoát — bài làm dở sẽ không được lưu (đúng như reload cũ bỏ
-// bài); các màn khác (giới thiệu, đã nộp, xem lại, lịch sử) thoát thẳng.
-// Thoát = ẩn mọi view phòng thi, hiện lại view-home, trả topbar về mặc
-// định, ẩn thanh tiến trình/đồng hồ phòng thi.
-// Giới hạn đã biết: timer phòng thi nằm trên object session cục bộ trong
-// shell nên móc ngoài không dừng được — nếu đã thoát mà tới giờ hết hạn
-// gốc, phòng thi vẫn tự nộp bài làm dở và hiện màn kết quả. Muốn dừng hẳn
-// thì shell cần expose thêm móc dừng (vd window.TSA_STOP_EXAM); đã báo hub.
-// Chốt chống gọi trùng: nút Trang chủ mang cả data-nav + data-view nên 1 lần
-// bấm chạy 2 handler (goNav + handler nav), mỗi handler gọi móc 1 lần. Khi
-// người dùng đồng ý thoát, lần gọi đầu đã hiện view-home nên guard typeof
-// của lần 2 tự chặn; chỉ khi TỪ CHỐI (phòng còn mở, view-home vẫn ẩn) móc
-// mới bị hỏi lần 2. Cờ này chặn lần gọi thứ 2 trong cùng 1 lần bấm; cờ xả
-// ở task sau nên lần bấm thật tiếp theo vẫn hỏi lại bình thường.
-// (Gốc rễ nằm ở shell: nên bỏ data-nav ở các nút nav hoặc dedupe handler;
-// đây chỉ là mitigation phía port — đã báo hub.)
-var __tsaGoHomeGuard = false;
+// khối chính, nên móc có mặt trước mọi lần bấm của người dùng — và shell
+// chỉ định nghĩa bản mặc định khi chưa có, nên bản port này vẫn thắng.
+// Hành vi: đang LÀM BÀI (các view trong IN_EXAM_VIEWS của shell) thì hỏi
+// xác nhận trước khi thoát — bài làm dở sẽ không được lưu (đúng như reload
+// cũ bỏ bài); các màn khác (giới thiệu, đã nộp, xem lại, lịch sử) thoát
+// thẳng. Thoát thật = gọi window.TSA_STOP_EXAM() để dừng hẳn đồng hồ
+// (kẻo tới giờ hết hạn gốc phòng thi tự nộp bài làm dở — giới hạn của
+// port 33, shell đã expose móc dừng ở port 34), ẩn mọi view phòng thi,
+// hiện lại view-home, trả topbar về mặc định, ẩn thanh tiến trình/đồng
+// hồ, dọn modal.
+// Lưu ý: móc hỏi bằng confirm() native (không dùng được modal riêng của
+// shell vì shellConfirmExit là hàm cục bộ trong shell, không phơi ra
+// window; bản mặc định của shell mới dùng modal đó — chỉ chạy khi móc
+// port này vắng mặt).
+// Chốt chống gọi trùng __tsaGoHomeGuard (port 33) ĐÃ GỠ ở port 34: shell
+// đã sửa tận gốc lỗi 2 handler (binding [data-nav] bỏ qua nút trong
+// #home-nav) nên 1 lần bấm chỉ gọi móc 1 lần — kiểm chứng bằng test
+// noreload-port (ca từ chối chỉ hỏi 1 lần) và test exit-port.
 window.TSA_GO_HOME = function () {
-  if (__tsaGoHomeGuard) return;
   var inProgress = false;
-  ["view-exam", "view-stagebreak", "view-hsa-stagebreak"].forEach(function (id) {
+  ["view-exam", "view-stagebreak", "view-thpt-exam", "view-hsa-exam", "view-hsa-stagebreak"].forEach(function (id) {
     var el = document.getElementById(id);
     if (el && !el.classList.contains("hidden")) inProgress = true;
   });
   if (inProgress && typeof window.confirm === "function") {
     var ok = false;
     try { ok = window.confirm("Bạn đang làm bài dở. Thoát về Trang chủ sẽ không lưu bài làm này. Thoát?"); } catch (e) { ok = true; }
-    if (!ok) {
-      if (typeof setTimeout === "function") {
-        __tsaGoHomeGuard = true;
-        setTimeout(function () { __tsaGoHomeGuard = false; }, 0);
-      }
-      return;
-    }
+    if (!ok) return;
   }
-  ["view-brief", "view-exam", "view-result", "view-review", "view-history", "view-history-review", "view-stagebreak", "view-hsa-stagebreak"].forEach(function (id) {
+  if (typeof window.TSA_STOP_EXAM === "function") {
+    try { window.TSA_STOP_EXAM(); } catch (e) {}
+  }
+  ["view-brief", "view-exam", "view-stagebreak", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review", "view-hsa-brief", "view-hsa-exam", "view-hsa-stagebreak", "view-hsa-result", "view-hsa-review"].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.classList.add("hidden");
   });
@@ -70,5 +66,7 @@ window.TSA_GO_HOME = function () {
   if (pt) pt.classList.add("hidden");
   var tt = document.getElementById("topbar-timer");
   if (tt) tt.classList.add("hidden");
+  var mr = document.getElementById("modal-root");
+  if (mr) mr.innerHTML = "";
   try { window.scrollTo(0, 0); } catch (e) {}
 };
