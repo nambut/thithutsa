@@ -560,6 +560,26 @@
       .badge.bad { background: var(--bad-soft); color: var(--bad); }
       .badge.none { background: #eef1f5; color: var(--muted); }
       .badge.wait { background: var(--blue-soft); color: var(--blue-dark); }
+      /* ---------- Xem lại dạng danh sách câu gọn + chi tiết 1 câu ----------
+         Mọi màn xem lại (sau khi nộp + từ Lịch sử, TSA/THPT/HSA) mở đầu ở
+         trạng thái danh sách: mỗi dòng 1 câu (số câu + trạng thái đúng màu
+         như badge cũ + điểm câu đó nếu có), bấm vào dòng mở chi tiết đúng
+         câu đó kèm nút quay lại danh sách. */
+      .rv-list { display: flex; flex-direction: column; }
+      .rv-row {
+        display: flex; align-items: center; gap: 12px; width: 100%;
+        padding: 11px 14px; text-align: left; cursor: pointer; font: inherit;
+        background: var(--surface); border: 0; border-bottom: 1px solid var(--line);
+      }
+      .rv-row:last-child { border-bottom: 0; }
+      .rv-row:hover { background: #f6f8fa; }
+      .rv-row:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+      .rv-num { font-weight: 800; color: var(--blue-dark); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .rv-status { display: inline-flex; align-items: center; }
+      .rv-pts { margin-left: auto; color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .rv-status + .rv-go { margin-left: auto; }
+      .rv-go { color: var(--muted); font-size: 20px; line-height: 1; flex: none; }
+      .rv-detail-bar { margin-top: 16px; }
       .review-item .opt { cursor: default; }
       .review-item .opt.correct { border-color: var(--ok); background: var(--ok-soft); }
       .review-item .opt.correct .mark { border-color: var(--ok); }
@@ -703,6 +723,7 @@
 .cd-tsa{ background:linear-gradient(120deg,#E53935,#FF7043); }
 .cd-hsa{ background:linear-gradient(120deg,#145DA0,#1E90D6); }
 .cd-thpt{ background:linear-gradient(120deg,#F57C00,#FFB300); }
+.cd-vact{ background:linear-gradient(120deg,#7E57C2,#AB47BC); }
 .cd-name{ font-weight:900; text-transform:uppercase; font-size:17px; line-height:1.2; }
 .cd-name span{ display:block; font-weight:600; font-size:12px; text-transform:none; opacity:.9; margin-top:2px; }
 .cd-boxes{ display:flex; gap:6px; margin-top:10px; }
@@ -710,6 +731,7 @@
 .cd-box b{ display:block; font-size:19px; font-weight:900; color:#152a42; font-variant-numeric:tabular-nums; line-height:1.1; }
 .cd-box span{ font-size:10.5px; font-weight:600; color:#5b6b7f; text-transform:uppercase; }
 .cd-nodate{ margin:10px 0 2px; background:rgba(255,255,255,.16); border:1px dashed rgba(255,255,255,.6); border-radius:9px; padding:9px 10px; font-size:13.5px; font-weight:600; }
+.cd-sub{ margin:8px 0 2px; font-size:12.5px; font-weight:600; opacity:.92; }
 /* Tiêu đề khối kiểu Mapstudy */
 .collection-toggle{ border-left:6px solid #145DA0; border-radius:14px; box-shadow:0 4px 14px rgba(11,42,76,.05); }
 .collection-title{ text-transform:uppercase; font-weight:800; }
@@ -1077,13 +1099,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <button class="collection-toggle" type="button" data-collection="de-thi-vact" aria-expanded="false" aria-controls="collection-body-de-thi-vact">
             <span class="collection-toggle-text">
               <span class="collection-title" id="h-de-thi-vact">Đề thi V-ACT</span>
-              <span class="collection-meta">Chưa có đề</span>
+              <span class="collection-meta">7 đề</span>
             </span>
             <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
           </button>
           <div class="collection-body" id="collection-body-de-thi-vact" hidden>
-            <div class="exam-grid" id="grid-vact"></div>
-            <span class="data-note">Chưa có đề thi — gửi đề cho mình để thêm vào đây.</span>
+            <div class="exam-grid" id="grid-vact"><button type="button" class="exam-card" data-vact-exam="vact-2026-minh-hoa"><span class="t">Đề minh họa 2026</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so01"><span class="t">Đề tham khảo số 01</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so02"><span class="t">Đề tham khảo số 02</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so03"><span class="t">Đề tham khảo số 03</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so4"><span class="t">Đề tham khảo số 04</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so05"><span class="t">Đề tham khảo số 05</span><span class="s">120 câu · 150 phút</span></button><button type="button" class="exam-card" data-vact-exam="vact-2025-tham-khao-so06"><span class="t">Đề tham khảo số 06</span><span class="s">120 câu · 150 phút</span></button></div>
+            
           </div>
         </div>
       </section>
@@ -1181,6 +1203,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         <div class="cd-card cd-hsa">
           <div class="cd-name">HSA<span>Đánh giá năng lực — ĐHQG Hà Nội</span></div>
           <p class="cd-nodate">Chưa có lịch thi chính thức</p>
+        </div>
+        <div class="cd-card cd-vact">
+          <div class="cd-name">V-ACT<span>Đợt 1 (dự kiến) · 28/03/2027 — ĐHQG TP. Hồ Chí Minh</span></div>
+          <div class="cd-boxes" data-cd="vact"><div class="cd-box"><b data-n="d">–</b><span>Ngày</span></div><div class="cd-box"><b data-n="h">–</b><span>Giờ</span></div><div class="cd-box"><b data-n="m">–</b><span>Phút</span></div><div class="cd-box"><b data-n="s">–</b><span>Giây</span></div></div>
+          <p class="cd-sub">Đợt 2 (dự kiến): 23/05/2027</p>
         </div>
         <div class="cd-card cd-thpt">
           <div class="cd-name">THPT QG<span>Dự kiến 11–12/6/2027 — Bộ GD&amp;ĐT</span></div>
@@ -1670,6 +1697,76 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       } catch (e) { return true; }
     }
     window.TSA_SEC_GROUP = { head: secGroupHead, tail: secGroupTail, fmtScore: secScoreText, single: secSingleSection };
+
+    /* ---------- Trình xem lại 2 trạng thái (dùng chung mọi màn xem lại) ----------
+       groups: [{ title, meta, expanded, headHtml?, items: [{ key, num,
+       status (HTML badge giữ đúng màu/trạng thái của renderer gốc), pts
+       (chuỗi điểm của câu nếu renderer có tính, không thì ""), detail
+       (HTML chi tiết nguyên văn của câu đó, gồm nút "Hỏi bot") }] }].
+       Trạng thái mặc định: danh sách gọn theo từng khối phần thi (đúng
+       khối thu gọn secGroupHead như trước). Bấm 1 dòng -> chỉ hiện chi
+       tiết câu đó + nút quay lại danh sách (trong cùng view, không đổi
+       điều hướng). TSA_REVIEW_OPEN(hostId, key) mở thẳng chi tiết của
+       câu có key đó (lưới trạng thái ở màn kết quả dùng). */
+    window.TSA_REVIEW_BROWSER = function (host, groups, opts) {
+      if (!host) return null;
+      opts = opts || {};
+      var inst = { groups: groups || [] };
+      function listHtml() {
+        var out = opts.before || "", any = false;
+        inst.groups.forEach(function (g, gi) {
+          if (!g.items || !g.items.length) return;
+          any = true;
+          var rows = g.items.map(function (it, ii) {
+            return '<button type="button" class="rv-row" data-rv-open="' + gi + ":" + ii + '">'
+              + '<span class="rv-num">Câu ' + it.num + "</span>"
+              + '<span class="rv-status">' + it.status + "</span>"
+              + (it.pts ? '<span class="rv-pts">' + it.pts + "</span>" : "")
+              + '<span class="rv-go" aria-hidden="true">›</span></button>';
+          }).join("");
+          out += secGroupHead(g.title, g.meta, g.expanded) + (g.headHtml || "")
+            + '<div class="rv-list">' + rows + "</div>" + secGroupTail();
+        });
+        return any ? out : (opts.empty || '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào.</div>');
+      }
+      inst.showList = function () { host.innerHTML = listHtml(); };
+      inst.showDetail = function (gi, ii) {
+        var g = inst.groups[gi];
+        if (!g || !g.items || !g.items[ii]) return;
+        host.innerHTML = '<div class="rv-detail-bar"><button type="button" class="btn" data-rv-back>← Quay lại danh sách câu hỏi</button></div>'
+          + g.items[ii].detail;
+        window.scrollTo(0, 0);
+      };
+      inst.openKey = function (key) {
+        for (var gi = 0; gi < inst.groups.length; gi++) {
+          var items = inst.groups[gi].items || [];
+          for (var ii = 0; ii < items.length; ii++) {
+            if (String(items[ii].key) === String(key)) { inst.showDetail(gi, ii); return true; }
+          }
+        }
+        return false;
+      };
+      host._rvInst = inst;
+      if (!host._rvBound) {
+        host._rvBound = true;
+        host.addEventListener("click", function (e) {
+          var cur = host._rvInst;
+          if (!cur || !e.target || !e.target.closest) return;
+          if (e.target.closest("[data-rv-back]")) { cur.showList(); return; }
+          var row = e.target.closest("[data-rv-open]");
+          if (row) {
+            var p = String(row.getAttribute("data-rv-open")).split(":");
+            cur.showDetail(parseInt(p[0], 10), parseInt(p[1], 10));
+          }
+        });
+      }
+      inst.showList();
+      return inst;
+    };
+    window.TSA_REVIEW_OPEN = function (hostId, key) {
+      var host = document.getElementById(hostId);
+      return !!(host && host._rvInst && host._rvInst.openKey(key));
+    };
     var TYPE_LABEL = {
       single: "Chọn một đáp án", multi: "Chọn nhiều đáp án", tf: "Đúng / Sai từng ý",
       fill: "Điền đáp án", drag: "Chọn từ vào chỗ trống", input: "Điền đáp án vào ô trống"
@@ -2658,19 +2755,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         b.addEventListener("click", function () {
           renderReview("all");
           show("view-review");
-          var target = $("review-q-" + b.getAttribute("data-review"));
-          if (target) {
-            // Câu đích nằm trong khối phần thi đang thu gọn -> mở khối ra trước khi cuộn tới.
-            var grp = target.closest ? target.closest(".sec-body") : null;
-            if (grp && grp.hidden) {
-              grp.hidden = false;
-              var tg = document.querySelector('[data-sec-toggle][aria-controls="' + grp.id + '"]');
-              if (tg) tg.setAttribute("aria-expanded", "true");
-            }
-            target.scrollIntoView({ block: "start" });
-            target.classList.add("flash");
-            setTimeout(function () { target.classList.remove("flash"); }, 2200);
-          }
+          // Mở thẳng trạng thái chi tiết của đúng câu được bấm trong lưới.
+          if (window.TSA_REVIEW_OPEN) window.TSA_REVIEW_OPEN("review-list", b.getAttribute("data-review"));
         });
       });
     }
@@ -2686,7 +2772,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // từng xô thành 1 khối thu gọn (tiêu đề: tên phần + đúng/tổng +
       // điểm IRT của phần). Nội dung từng câu giữ nguyên như trước.
       var buckets = {};
-      SECTION_ORDER.forEach(function (k) { buckets[k] = { items: "", shown: 0, total: 0, correct: 0 }; });
+      SECTION_ORDER.forEach(function (k) { buckets[k] = { items: [], shown: 0, total: 0, correct: 0 }; });
       S.exam.questions.forEach(function (q, i) {
         var bucket = buckets[q.section] || null;
         if (bucket) { bucket.total++; if (S.results[i] === true) bucket.correct++; }
@@ -2745,7 +2831,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         else if (q.section === "sci") html += '<div class="expl"><b>Lời giải</b>' + (q.solImg ? '<img class="q-img" src="' + esc(q.solImg) + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy" />' : 'Chưa có lời giải chi tiết') + "</div>";
         if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + (q.n != null ? q.n : i + 1), passage: q.passage || "", text: q.text || "", options: (q.options || []).map(function (o) { return o.label + ". " + (o.text || ""); }), statements: q.statements || [], yours: answerText(q, a), correct: hasKey(q) ? correctText(q) : "", expl: q.explanation || "" });
         html += "</article>";
-        if (bucket) { bucket.items += html; bucket.shown++; }
+        if (bucket) {
+          bucket.items.push({ key: i, num: (q.n != null ? q.n : i + 1), status: badge, pts: "", detail: html });
+          bucket.shown++;
+        }
       });
       // Điểm IRT từng phần (đề lẻ: TSA_IRT_RESULT; đề ngẫu nhiên:
       // TSA_IRT_RESULT_MR / _FULL) để ghi vào tiêu đề từng khối.
@@ -2764,16 +2853,20 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (window.TSA_IRT_RESULT_MR) { takeScores(window.TSA_IRT_RESULT_MR.math); takeScores(window.TSA_IRT_RESULT_MR.reading); }
       if (window.TSA_IRT_RESULT_FULL) { takeScores(window.TSA_IRT_RESULT_FULL.math); takeScores(window.TSA_IRT_RESULT_FULL.reading); takeScores(window.TSA_IRT_RESULT_FULL.science); }
       var groupKeys = SECTION_ORDER.filter(function (k) { return buckets[k].shown > 0; });
-      var out = "";
-      groupKeys.forEach(function (k) {
+      // Trình bày mới: danh sách câu gọn theo từng phần (mỗi dòng: số câu
+      // + badge trạng thái như cũ), bấm vào dòng mới hiện chi tiết câu đó
+      // (đúng HTML article đã dựng ở trên) — qua TSA_REVIEW_BROWSER dùng
+      // chung với mọi màn xem lại. Đề nhiều phần: khối thu gọn; 1 phần: mở.
+      var groups = groupKeys.map(function (k) {
         var b = buckets[k];
         var sc = scores[IRT_KEY[k]];
         var meta = b.correct + "/" + b.total + " câu đúng";
         if (sc) meta += " · " + secScoreText(sc.score) + "/" + (sc.maxScore || MAX_SCORE[k]);
-        // Đề nhiều phần: các khối mặc định thu gọn; đề 1 phần: mở sẵn.
-        out += secGroupHead(FULL_NAME[k], meta, groupKeys.length === 1) + b.items + secGroupTail();
+        return { title: FULL_NAME[k], meta: meta, expanded: groupKeys.length === 1, items: b.items };
       });
-      $("review-list").innerHTML = out || '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào trong nhóm này.</div>';
+      window.TSA_REVIEW_BROWSER($("review-list"), groups, {
+        empty: '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào trong nhóm này.</div>'
+      });
     }
 
     /* ================= Gắn sự kiện toàn cục ================= */
@@ -2839,6 +2932,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     window.TSA_CATALOG.thpt = [{"id":"thpt-toan-2026-chinh-thuc-0101","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0101","soCau":22,"thoiGian":90,"maDe":"0101"},{"id":"thpt-toan-2026-chinh-thuc-0102","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0102","soCau":22,"thoiGian":90,"maDe":"0102"},{"id":"thpt-toan-2026-chinh-thuc-0103","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0103","soCau":22,"thoiGian":90,"maDe":"0103"},{"id":"thpt-toan-2026-chinh-thuc-0104","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0104","soCau":22,"thoiGian":90,"maDe":"0104"},{"id":"thpt-toan-2026-thu-dong-nai-0104","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Đồng Nai — Mã 0104","soCau":22,"thoiGian":90,"maDe":"0104"},{"id":"thpt-toan-2026-thu-lam-dong-0101","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Lâm Đồng — Mã 0101","soCau":22,"thoiGian":90,"maDe":"0101"},{"id":"thpt-toan-2026-chinh-thuc-0115","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0115","soCau":22,"thoiGian":90,"maDe":"0115"},{"id":"thpt-toan-2026-chinh-thuc-0116","mon":"toan","ten":"Đề chính thức TN THPT 2026 — Mã 0116","soCau":22,"thoiGian":90,"maDe":"0116"},{"id":"thpt-toan-2026-thu-lam-dong-0102","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Lâm Đồng — Mã 0102","soCau":22,"thoiGian":90,"maDe":"0102"},{"id":"thpt-toan-2026-thu-nguyen-trung-thien-0102","mon":"toan","ten":"Thi thử TN THPT 2026 — Trường THPT Nguyễn Trung Thiên (Hà Tĩnh) — Mã 0102","soCau":22,"thoiGian":90,"maDe":"0102"},{"id":"thpt-toan-2026-thu-lao-cai-0101","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Lào Cai — Mã 0101","soCau":22,"thoiGian":90,"maDe":"0101"},{"id":"thpt-toan-2026-thu-dong-nai-0110","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Đồng Nai — Mã 0110","soCau":22,"thoiGian":90,"maDe":"0110"},{"id":"thpt-toan-2026-thu-hai-phong-1012","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Hải Phòng — Mã 1012","soCau":22,"thoiGian":90,"maDe":"1012"},{"id":"thpt-toan-2026-thu-hai-phong-1011","mon":"toan","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Hải Phòng — Mã 1011","soCau":22,"thoiGian":90,"maDe":"1011"},{"id":"thpt-ngu-van-2026-thu-ca-mau","mon":"ngu-van","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Cà Mau","soCau":7,"thoiGian":120,"maDe":null},{"id":"thpt-tieng-anh-2026-thu-ha-noi-9118","mon":"ngoai-ngu","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Hà Nội — Mã 9118","soCau":40,"thoiGian":50,"maDe":"9118","partMax":{"I":10}},{"id":"thpt-lich-su-2026-thu-phu-tho","mon":"lich-su","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Phú Thọ","soCau":28,"thoiGian":50,"maDe":null,"partMax":{"I":6,"II":4}},{"id":"thpt-vat-ly-2026-thu-ha-noi-1368","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Hà Nội — Mã 1368","soCau":28,"thoiGian":50,"maDe":"1368","partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-bac-ninh-lan1","mon":"vat-ly","ten":"Thi thử TN THPT 2026 (Lần 1) — Liên trường GD&ĐT Bắc Ninh","soCau":28,"thoiGian":null,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-dong-nai","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Đồng Nai","soCau":28,"thoiGian":null,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-nguyen-khuyen-044","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Trường THPT Nguyễn Khuyến – Lê Thánh Tông (TP.HCM) — Mã 044","soCau":28,"thoiGian":50,"maDe":"044","partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-nghe-an-lan2","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Nghệ An — Lần 2","soCau":28,"thoiGian":null,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-chuyen-khtn-lan2","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Trường THPT Chuyên Khoa học Tự nhiên, Hà Nội — Lần 2","soCau":28,"thoiGian":50,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-vat-ly-2026-thu-ngo-gia-tu-lan1","mon":"vat-ly","ten":"Thi thử TN THPT 2026 — Trường THPT Ngô Gia Tự, Sở GD&ĐT Phú Thọ — Lần 1","soCau":28,"thoiGian":50,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-hoa-hoc-2026-thu-ha-tinh-lan2","mon":"hoa-hoc","ten":"Thi thử TN THPT 2026 (Lần 2) — Sở GD&ĐT Hà Tĩnh","soCau":28,"thoiGian":50,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-hoa-hoc-2026-thu-thai-nguyen-lan2","mon":"hoa-hoc","ten":"Thi thử TN THPT 2026 (Lần 2) — Sở GD&ĐT Thái Nguyên — Mã 107","soCau":28,"thoiGian":null,"maDe":"107","partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-hoa-hoc-2026-thu-dong-nai-lan1","mon":"hoa-hoc","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Đồng Nai — Lần 1","soCau":28,"thoiGian":50,"maDe":null,"partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-sinh-hoc-2026-thu-hai-phong-0404","mon":"sinh-hoc","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Hải Phòng — Mã 0404","soCau":28,"thoiGian":null,"maDe":"0404","partMax":{"I":4.5,"II":4,"III":1.5}},{"id":"thpt-gdcd-2026-thu-quang-tri-0901","mon":"giao-duc-kinh-te-va-phap-luat","ten":"Thi thử TN THPT 2026 — Sở GD&ĐT Quảng Trị — Mã 0901","soCau":28,"thoiGian":50,"maDe":"0901","partMax":{"I":6,"II":4}},{"id":"thpt-tin-hoc-2026-chinh-thuc-0540","mon":"tin-hoc","ten":"Đề chính thức TN THPT 2026 — Mã 0540","soCau":30,"thoiGian":null,"maDe":"0540","partMax":{"I":6,"II":4}}];
     window.TSA_CATALOG.tsa = [{"id":"pimax-201","mon":"toan","ten":"Đề Toán WTT11","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT11","counts":{"single":21,"input":7,"drag":9,"tf":3}},{"id":"pimax-202","mon":"toan","ten":"Đề Toán WTT21","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT21","counts":{"single":22,"tf":3,"drag":7,"input":8}},{"id":"pimax-203","mon":"toan","ten":"Đề Toán WTT31","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT31","counts":{"single":27,"drag":4,"tf":5,"input":4}},{"id":"pimax-204","mon":"toan","ten":"Đề Toán WTT41","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT41","counts":{"single":23,"drag":8,"tf":5,"input":4}},{"id":"pimax-205","mon":"toan","ten":"Đề Toán WTT42","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT42","counts":{"single":21,"tf":4,"drag":7,"input":8}},{"id":"pimax-206","mon":"toan","ten":"Đề Toán WTT51","soCau":40,"thoiGian":60,"maDe":null,"code":"WTT51","counts":{"single":19,"drag":8,"tf":5,"input":8}},{"id":"pimax-207","mon":"toan","ten":"Đề Toán SPRT11 — PimaX TSA (40 câu / 90 phút)","soCau":40,"thoiGian":60,"maDe":null,"code":"SPRT11","counts":{"drag":7,"single":21,"tf":8,"input":4}},{"id":"pimax-208","mon":"toan","ten":"Đề Toán SPRT21 — PimaX TSA (40 câu / 90 phút)","soCau":40,"thoiGian":60,"maDe":null,"code":"SPRT21","counts":{"single":22,"drag":7,"tf":7,"input":4}},{"id":"pimax-209","mon":"toan","ten":"Đề Toán SPRT31","soCau":40,"thoiGian":60,"maDe":null,"code":"SPRT31","counts":{"single":20,"tf":8,"input":8,"drag":4}},{"id":"pimax-210","mon":"toan","ten":"Đề Toán SPRT41","soCau":40,"thoiGian":60,"maDe":null,"code":"SPRT41","counts":{"single":20,"drag":6,"tf":5,"input":9}},{"id":"pimax-211","mon":"toan","ten":"Đề Toán SPRT51","soCau":40,"thoiGian":60,"maDe":null,"code":"SPRT51","counts":{"single":21,"tf":5,"drag":4,"input":10}},{"id":"rs-11","mon":"doc-hieu","ten":"Đề Đọc hiểu 11","soCau":20,"thoiGian":30,"maDe":null,"code":"DH11","counts":{"single":4,"multi":4,"tf":4,"fill":4,"drag":4},"status":"READY","answered":20},{"id":"rs-12","mon":"doc-hieu","ten":"Đề Đọc hiểu 12","soCau":20,"thoiGian":30,"maDe":null,"code":"DH12","counts":{"single":10,"multi":0,"tf":3,"fill":4,"drag":3},"status":"READY","answered":20},{"id":"rs-13","mon":"doc-hieu","ten":"Đề Đọc hiểu 13","soCau":20,"thoiGian":30,"maDe":null,"code":"DH13","counts":{"single":11,"multi":0,"tf":3,"fill":3,"drag":3},"status":"READY","answered":20},{"id":"rs-14","mon":"doc-hieu","ten":"Đề Đọc hiểu 14","soCau":20,"thoiGian":30,"maDe":null,"code":"DH14","counts":{"single":12,"multi":0,"tf":3,"fill":3,"drag":2},"status":"READY","answered":20},{"id":"rs-15","mon":"doc-hieu","ten":"Đề Đọc hiểu 15","soCau":20,"thoiGian":30,"maDe":null,"code":"DH15","counts":{"single":4,"multi":4,"tf":4,"fill":4,"drag":4},"status":"READY","answered":20},{"id":"rs-16","mon":"doc-hieu","ten":"Đề Đọc hiểu 16","soCau":20,"thoiGian":30,"maDe":null,"code":"DH16","counts":{"single":7,"multi":2,"tf":4,"fill":5,"drag":2},"status":"READY","answered":20},{"id":"rs-17","mon":"doc-hieu","ten":"Đề Đọc hiểu 17","soCau":20,"thoiGian":30,"maDe":null,"code":"DH17","counts":{"single":9,"multi":1,"tf":3,"fill":3,"drag":4},"status":"READY","answered":20},{"id":"rs-18","mon":"doc-hieu","ten":"Đề Đọc hiểu 18","soCau":20,"thoiGian":30,"maDe":null,"code":"DH18","counts":{"single":11,"multi":0,"tf":5,"fill":3,"drag":1},"status":"PARTIAL","answered":19},{"id":"rs-19","mon":"doc-hieu","ten":"Đề Đọc hiểu 19","soCau":20,"thoiGian":30,"maDe":null,"code":"DH19","counts":{"single":12,"multi":0,"tf":4,"fill":1,"drag":3},"status":"READY","answered":20},{"id":"rs-20","mon":"doc-hieu","ten":"Đề Đọc hiểu 20","soCau":20,"thoiGian":30,"maDe":null,"code":"DH20","counts":{"single":11,"multi":0,"tf":4,"fill":3,"drag":2},"status":"READY","answered":20},{"id":"rs-21","mon":"doc-hieu","ten":"Đề Đọc hiểu 21","soCau":20,"thoiGian":30,"maDe":null,"code":"DH21","counts":{"single":10,"multi":0,"tf":3,"fill":3,"drag":4},"status":"READY","answered":20},{"id":"rs-22","mon":"doc-hieu","ten":"Đề Đọc hiểu 22","soCau":20,"thoiGian":30,"maDe":null,"code":"DH22","counts":{"single":4,"multi":4,"tf":4,"fill":4,"drag":4},"status":"READY","answered":20},{"id":"rs-23","mon":"doc-hieu","ten":"Đề Đọc hiểu 23","soCau":20,"thoiGian":30,"maDe":null,"code":"DH23","counts":{"single":10,"multi":0,"tf":4,"fill":3,"drag":3},"status":"READY","answered":20},{"id":"rs-24","mon":"doc-hieu","ten":"Đề Đọc hiểu 24","soCau":20,"thoiGian":30,"maDe":null,"code":"DH24","counts":{"single":15,"multi":0,"tf":2,"fill":1,"drag":2},"status":"READY","answered":20},{"id":"rs-25","mon":"doc-hieu","ten":"Đề Đọc hiểu 25","soCau":20,"thoiGian":30,"maDe":null,"code":"DH25","counts":{"single":6,"multi":0,"tf":6,"fill":4,"drag":4},"status":"READY","answered":20},{"id":"rs-26","mon":"doc-hieu","ten":"Đề Đọc hiểu 26","soCau":20,"thoiGian":30,"maDe":null,"code":"DH26","counts":{"single":4,"multi":4,"tf":4,"fill":4,"drag":4},"status":"READY","answered":20},{"id":"rs-27","mon":"doc-hieu","ten":"Đề Đọc hiểu 27","soCau":20,"thoiGian":30,"maDe":null,"code":"DH27","counts":{"single":12,"multi":0,"tf":3,"fill":2,"drag":3},"status":"READY","answered":20},{"id":"rs-28","mon":"doc-hieu","ten":"Đề Đọc hiểu 28","soCau":20,"thoiGian":30,"maDe":null,"code":"DH28","counts":{"single":12,"multi":0,"tf":3,"fill":3,"drag":2},"status":"READY","answered":20},{"id":"rs-29","mon":"doc-hieu","ten":"Đề Đọc hiểu 29","soCau":20,"thoiGian":30,"maDe":null,"code":"DH29","counts":{"single":14,"multi":0,"tf":3,"fill":1,"drag":2},"status":"READY","answered":20},{"id":"rs-30","mon":"doc-hieu","ten":"Đề Đọc hiểu 30","soCau":20,"thoiGian":30,"maDe":null,"code":"DH30","counts":{"single":11,"multi":0,"tf":4,"fill":2,"drag":3},"status":"READY","answered":20},{"id":"kh-10","mon":"khoa-hoc","ten":"Đề Khoa học 10","soCau":40,"thoiGian":60,"maDe":null,"code":"KH10","counts":{"single":21,"multi":1,"tf":8,"fill":7,"drag":3},"status":"READY","answered":40},{"id":"kh-11","mon":"khoa-hoc","ten":"Đề Khoa học 11","soCau":40,"thoiGian":60,"maDe":null,"code":"KH11","counts":{"single":21,"multi":2,"tf":8,"fill":6,"drag":3},"status":"READY","answered":40},{"id":"kh-12","mon":"khoa-hoc","ten":"Đề Khoa học 12","soCau":40,"thoiGian":60,"maDe":null,"code":"KH12","counts":{"single":32,"multi":0,"tf":0,"fill":6,"drag":2},"status":"READY","answered":40},{"id":"kh-13","mon":"khoa-hoc","ten":"Đề Khoa học 13","soCau":40,"thoiGian":60,"maDe":null,"code":"KH13","counts":{"single":19,"multi":0,"tf":9,"fill":6,"drag":6},"status":"READY","answered":40},{"id":"kh-14","mon":"khoa-hoc","ten":"Đề Khoa học 14","soCau":40,"thoiGian":60,"maDe":null,"code":"KH14","counts":{"single":18,"multi":0,"tf":10,"fill":8,"drag":4},"status":"READY","answered":40},{"id":"kh-15","mon":"khoa-hoc","ten":"Đề Khoa học 15","soCau":40,"thoiGian":60,"maDe":null,"code":"KH15","counts":{"single":23,"multi":2,"tf":5,"fill":7,"drag":3},"status":"READY","answered":40},{"id":"kh-16","mon":"khoa-hoc","ten":"Đề Khoa học 16","soCau":40,"thoiGian":60,"maDe":null,"code":"KH16","counts":{"single":20,"multi":1,"tf":9,"fill":6,"drag":4},"status":"READY","answered":40},{"id":"kh-17","mon":"khoa-hoc","ten":"Đề Khoa học 17","soCau":40,"thoiGian":60,"maDe":null,"code":"KH17","counts":{"single":20,"multi":1,"tf":8,"fill":6,"drag":5},"status":"READY","answered":40},{"id":"kh-18","mon":"khoa-hoc","ten":"Đề Khoa học 18","soCau":40,"thoiGian":60,"maDe":null,"code":"KH18","counts":{"single":22,"multi":1,"tf":9,"fill":7,"drag":1},"status":"READY","answered":40},{"id":"kh-19","mon":"khoa-hoc","ten":"Đề Khoa học 19","soCau":40,"thoiGian":60,"maDe":null,"code":"KH19","counts":{"single":19,"multi":0,"tf":11,"fill":8,"drag":2},"status":"READY","answered":40},{"id":"kh-20","mon":"khoa-hoc","ten":"Đề Khoa học 20","soCau":40,"thoiGian":60,"maDe":null,"code":"KH20","counts":{"single":19,"multi":2,"tf":8,"fill":5,"drag":6},"status":"READY","answered":40},{"id":"kh-21","mon":"khoa-hoc","ten":"Đề Khoa học 21","soCau":40,"thoiGian":60,"maDe":null,"code":"KH21","counts":{"single":23,"multi":0,"tf":11,"fill":4,"drag":2},"status":"READY","answered":40},{"id":"kh-22","mon":"khoa-hoc","ten":"Đề Khoa học 22","soCau":40,"thoiGian":60,"maDe":null,"code":"KH22","counts":{"single":17,"multi":3,"tf":7,"fill":7,"drag":6},"status":"READY","answered":40},{"id":"kh-23","mon":"khoa-hoc","ten":"Đề Khoa học 23","soCau":40,"thoiGian":60,"maDe":null,"code":"KH23","counts":{"single":18,"multi":0,"tf":11,"fill":8,"drag":3},"status":"READY","answered":40},{"id":"kh-24","mon":"khoa-hoc","ten":"Đề Khoa học 24","soCau":40,"thoiGian":60,"maDe":null,"code":"KH24","counts":{"single":20,"multi":0,"tf":9,"fill":6,"drag":5},"status":"READY","answered":40},{"id":"kh-25","mon":"khoa-hoc","ten":"Đề Khoa học 25","soCau":40,"thoiGian":60,"maDe":null,"code":"KH25","counts":{"single":16,"multi":1,"tf":9,"fill":8,"drag":6},"status":"READY","answered":40},{"id":"kh-26","mon":"khoa-hoc","ten":"Đề Khoa học 26","soCau":40,"thoiGian":60,"maDe":null,"code":"KH26","counts":{"single":21,"multi":3,"tf":7,"fill":5,"drag":4},"status":"READY","answered":40},{"id":"kh-27","mon":"khoa-hoc","ten":"Đề Khoa học 27","soCau":40,"thoiGian":60,"maDe":null,"code":"KH27","counts":{"single":21,"multi":0,"tf":8,"fill":8,"drag":3},"status":"READY","answered":40},{"id":"kh-28","mon":"khoa-hoc","ten":"Đề Khoa học 28","soCau":40,"thoiGian":60,"maDe":null,"code":"KH28","counts":{"single":16,"multi":0,"tf":8,"fill":11,"drag":5},"status":"READY","answered":40},{"id":"kh-29","mon":"khoa-hoc","ten":"Đề Khoa học 29","soCau":40,"thoiGian":60,"maDe":null,"code":"KH29","counts":{"single":19,"multi":0,"tf":11,"fill":7,"drag":3},"status":"READY","answered":40},{"id":"kh-30","mon":"khoa-hoc","ten":"Đề Khoa học 30","soCau":40,"thoiGian":60,"maDe":null,"code":"KH30","counts":{"single":22,"multi":0,"tf":10,"fill":5,"drag":3},"status":"READY","answered":40},{"id":"tsa-de6","mon":"toan","ten":"Đề Thi Thử Đánh Giá Tư Duy Toán Học TSA, Đề 6","soCau":40,"thoiGian":60,"maDe":null,"code":"TSADE6","counts":{"single":14,"drag":0,"tf":8,"input":18}}];
     window.TSA_CATALOG.hsa = [{"id":"de01","mon":"hsa","ten":"Đề 01","soCau":235,"thoiGian":null,"maDe":null},{"id":"de02","mon":"hsa","ten":"Đề 02","soCau":235,"thoiGian":null,"maDe":null},{"id":"de03","mon":"hsa","ten":"Đề 03","soCau":235,"thoiGian":null,"maDe":null},{"id":"de04","mon":"hsa","ten":"Đề 04","soCau":235,"thoiGian":null,"maDe":null},{"id":"de05","mon":"hsa","ten":"Đề 05","soCau":235,"thoiGian":null,"maDe":null},{"id":"de06","mon":"hsa","ten":"Đề 06","soCau":235,"thoiGian":null,"maDe":null},{"id":"de07","mon":"hsa","ten":"Đề 07","soCau":235,"thoiGian":null,"maDe":null},{"id":"de08","mon":"hsa","ten":"Đề 08","soCau":235,"thoiGian":null,"maDe":null},{"id":"de09","mon":"hsa","ten":"Đề 09","soCau":235,"thoiGian":null,"maDe":null},{"id":"de10","mon":"hsa","ten":"Đề 10","soCau":235,"thoiGian":null,"maDe":null},{"id":"de11","mon":"hsa","ten":"Đề 11","soCau":235,"thoiGian":null,"maDe":null},{"id":"de12","mon":"hsa","ten":"Đề 12","soCau":235,"thoiGian":null,"maDe":null},{"id":"de13","mon":"hsa","ten":"Đề 13","soCau":235,"thoiGian":null,"maDe":null},{"id":"de14","mon":"hsa","ten":"Đề 14","soCau":235,"thoiGian":null,"maDe":null},{"id":"de15","mon":"hsa","ten":"Đề 15","soCau":235,"thoiGian":null,"maDe":null},{"id":"de16","mon":"hsa","ten":"Đề 16","soCau":235,"thoiGian":null,"maDe":null},{"id":"de17","mon":"hsa","ten":"Đề 17","soCau":235,"thoiGian":null,"maDe":null},{"id":"de18","mon":"hsa","ten":"Đề 18","soCau":235,"thoiGian":null,"maDe":null},{"id":"de19","mon":"hsa","ten":"Đề 19","soCau":235,"thoiGian":null,"maDe":null},{"id":"de20","mon":"hsa","ten":"Đề 20","soCau":235,"thoiGian":null,"maDe":null}];
+    window.TSA_CATALOG.vact = [{"id":"vact-2026-minh-hoa","mon":"vact","ten":"V-ACT 2026 — Đề minh họa","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so01","mon":"vact","ten":"Đề tham khảo số 01 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so02","mon":"vact","ten":"Đề tham khảo số 02 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so03","mon":"vact","ten":"Đề tham khảo số 03 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so4","mon":"vact","ten":"Đề tham khảo số 04 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so05","mon":"vact","ten":"Đề tham khảo số 5 — Kỳ thi Đánh giá năng lực APT 2025 (ĐHQG-HCM)","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so06","mon":"vact","ten":"Đề tham khảo số 6 — Kỳ thi Đánh giá năng lực APT 2025 (ĐHQG-HCM)","soCau":120,"thoiGian":150,"maDe":null}];
     window.TSA_CATALOG.hoctoan = [{"id":"CD01","ten":"Đại số tổ hợp","soCau":145},{"id":"CD02","ten":"Lượng giác","soCau":226},{"id":"CD03","ten":"Dãy số. Cấp số cộng. Cấp số nhân","soCau":205},{"id":"CD04","ten":"Giới hạn. Đạo hàm","soCau":197},{"id":"CD05","ten":"Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số","soCau":136},{"id":"CD06","ten":"Phương trình – Bất phương trình","soCau":189},{"id":"CD07","ten":"Nguyên hàm. Tích phân","soCau":150},{"id":"CD08","ten":"Hàm số mũ - Hàm số logarit","soCau":97},{"id":"CD09","ten":"Hình học phẳng và tọa độ trong mặt phẳng","soCau":168},{"id":"CD10","ten":"Hình học không gian","soCau":210},{"id":"CD11","ten":"Tọa độ trong không gian","soCau":204},{"id":"CD12","ten":"Thống kê","soCau":65},{"id":"CD13","ten":"Xác suất","soCau":161},{"id":"DT01","ten":"Các dạng bài đặc thù chung của các kì thi TSA, HSA, V-ACT","soCau":101},{"id":"DT02","ten":"Các dạng bài đặc thù của kì thi TSA","soCau":50},{"id":"DT03","ten":"Các dạng bài đặc thù của kì thi HSA","soCau":30},{"id":"DT04","ten":"Các dạng bài đặc thù của kì thi V-ACT","soCau":60}];
     window.TSA_LOADED_TSA = {};
     window.TSA_THPT_EXAMS = [];
@@ -4501,7 +4595,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     // THPT đồng bộ sang máy khác như bài TSA. Entry TSA không mang cờ
     // thpt nên nhánh này không đổi hành vi của chúng.
     var entry;
-    if (result && (result.thpt === true || result.hsa === true)) {
+    if (result && (result.thpt === true || result.hsa === true || result.vact === true)) {
       entry = result;
     } else {
     entry = {
@@ -6980,6 +7074,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         return ids;
       }
       function openHistoryReview(en) {
+        // Bài làm V-ACT: dựng màn xem lại dùng chung trong
+        // view-history-review (điểm thô, lời giải tra theo examId ->
+        // phanX[i] từ JSON đề V-ACT).
+        if (en && en.vact && typeof window.TSA_VACT_HISTORY_REVIEW === "function") {
+          window.TSA_VACT_HISTORY_REVIEW(en);
+          return;
+        }
         // Bài làm đề Toán TN THPT: dựng màn xem lại riêng (thang /10,
         // lời giải tra từ window.TSA_THPT_EXAMS theo examId).
         if (en && en.hsa && typeof window.TSA_HSA_HISTORY_REVIEW === "function") {
@@ -7053,6 +7154,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             sec: en.sections && en.sections[k]
           };
         }).filter(function (d) { return d.rows.length || d.sec; });
+        // Trình bày mới (dùng chung TSA_REVIEW_BROWSER với mọi màn xem
+        // lại): mỗi phần là 1 danh sách câu gọn — 1 dòng/câu (số câu +
+        // trạng thái đúng màu r-ok/r-bad/r-none như bảng cũ); bấm vào
+        // dòng mở chi tiết đúng câu đó (đáp án của bạn + đáp án đúng +
+        // lời giải tra theo tham chiếu + nút "Hỏi bot") kèm nút quay
+        // lại danh sách. Phần có điểm nhưng không có dòng câu (bản ghi
+        // rất cũ) giữ nguyên khối tiêu đề như trước, nối vào cuối phần
+        // đầu trang. Số liệu từng câu lấy nguyên từ bản ghi, không tính lại.
+        var histGroups = [];
         secData.forEach(function (d) {
           var k = d.k;
           var rows = d.rows;
@@ -7062,38 +7172,49 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             ? okCount + "/" + rows.length + " câu đúng"
             : "đúng " + sec.correct + "/" + sec.total + " câu có đáp án";
           if (sec) meta += " · " + (G ? G.fmtScore(sec.score) : fmtScore(sec.score)) + "/" + SEC_MAX[k];
-          html += '<div class="irt-panel">'
-            + (G ? G.head(SEC_FULL[k], meta, secData.length === 1)
-                 : "<h3>" + SEC_FULL[k] + " — " + escHtml(meta) + "</h3><div>");
-          if (rows.length) {
-            html += '<div style="overflow-x:auto"><table class="irt-review"><thead><tr>'
-              + '<th class="num">Câu</th><th>Đáp án của bạn</th><th>Đáp án đúng</th><th>Kết quả</th>'
-              + '</tr></thead><tbody>';
-            rows.slice().sort(function (a, b) { return a.n - b.n; }).forEach(function (r) {
-              var badge = r.ok === true ? '<span class="r-ok">Đúng</span>'
-                : r.ok === false ? '<span class="r-bad">Sai</span>'
-                : '<span class="r-none">Chưa có đáp án</span>';
-              var sol = historySolFor(solCodes, r);
-              var botBtn = (typeof window.TSA_BOT_ASK_HTML === "function")
-                ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: true, text: "", yours: fmtVal(r.u, r.t), correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
-                : "";
-              html += '<tr><td class="num">' + (r.n + (shift[k] || 0)) + '</td>'
-                + '<td>' + escHtml(fmtVal(r.u, r.t)) + '</td>'
-                + '<td>' + (("c" in r) ? escHtml(fmtVal(r.c, r.t)) : '—') + '</td>'
-                + '<td>' + badge + botBtn + '</td></tr>';
-              if (sol.text) {
-                html += '<tr class="irt-sol"><td></td><td colspan="3"><b>Lời giải chi tiết:</b>' + solHtml(sol.text) + '</td></tr>';
-              } else if (sol.img) {
-                html += '<tr class="irt-sol"><td></td><td colspan="3"><b>Lời giải chi tiết:</b><br><img class="q-img" src="' + sol.img + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy"></td></tr>';
-              } else if (r.s === "reading" || r.s === "science") {
-                html += '<tr class="irt-sol"><td></td><td colspan="3"><b>Lời giải chi tiết:</b> Chưa có lời giải chi tiết</td></tr>';
-              }
-            });
-            html += '</tbody></table></div>';
+          if (!rows.length) {
+            html += '<div class="irt-panel">'
+              + (G ? G.head(SEC_FULL[k], meta, secData.length === 1)
+                   : "<h3>" + SEC_FULL[k] + " — " + escHtml(meta) + "</h3><div>")
+              + (G ? G.tail() : "</div>") + '</div>';
+            return;
           }
-          html += (G ? G.tail() : "</div>") + '</div>';
+          var items = rows.slice().sort(function (a, b) { return a.n - b.n; }).map(function (r) {
+            var badge = r.ok === true ? '<span class="r-ok">Đúng</span>'
+              : r.ok === false ? '<span class="r-bad">Sai</span>'
+              : '<span class="r-none">Chưa có đáp án</span>';
+            var pill = r.ok === true ? '<span class="badge ok">Đúng</span>'
+              : r.ok === false ? '<span class="badge bad">Sai</span>'
+              : '<span class="badge none">Chưa có đáp án</span>';
+            var sol = historySolFor(solCodes, r);
+            var botBtn = (typeof window.TSA_BOT_ASK_HTML === "function")
+              ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: true, text: "", yours: fmtVal(r.u, r.t), correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
+              : "";
+            var det = '<article class="review-item">'
+              + '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + (r.n + (shift[k] || 0)) + "</span>"
+              + '<span class="q-section-tag">' + (SEC_LABEL[k] || "") + "</span>" + pill + "</div>"
+              + '<p class="ans-line">Đáp án của bạn: <b>' + escHtml(fmtVal(r.u, r.t)) + "</b></p>";
+            if ("c" in r) det += '<p class="ans-line">Đáp án đúng: <b>' + escHtml(fmtVal(r.c, r.t)) + "</b></p>";
+            if (sol.text) {
+              det += '<div class="expl"><b>Lời giải chi tiết:</b>' + solHtml(sol.text) + "</div>";
+            } else if (sol.img) {
+              det += '<div class="expl"><b>Lời giải chi tiết:</b><br><img class="q-img" src="' + sol.img + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy"></div>';
+            } else if (r.s === "reading" || r.s === "science") {
+              det += '<div class="expl"><b>Lời giải chi tiết:</b> Chưa có lời giải chi tiết</div>';
+            }
+            det += botBtn + "</article>";
+            return { key: k + ":" + r.n, num: (r.n + (shift[k] || 0)), status: badge, pts: "", detail: det };
+          });
+          histGroups.push({ title: SEC_FULL[k], meta: meta, expanded: false, items: items });
         });
+        if (histGroups.length === 1) histGroups[0].expanded = true;
         body.innerHTML = html;
+        if (histGroups.length) {
+          var hSub = document.createElement("div");
+          hSub.id = "hist-review-browser";
+          body.appendChild(hSub);
+          window.TSA_REVIEW_BROWSER(hSub, histGroups, {});
+        }
         showView("view-history-review");
       }
       // ── Lọc lịch sử theo môn: hàng mục nhỏ dùng chung kiểu + cơ chế
@@ -8549,6 +8670,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           return thptFmtText(seg);
         }).join("");
       }
+      /* Chat Gia su dung chung pipeline toan cua man xem lai: xuat thptFmt
+         ra window de khoi bot goi duoc (khong doi hanh vi xem lai). */
+      window.thptFmt = thptFmt;
       function thptFmtText(s) {
         var out = "", buf = "", inMath = false, i = 0;
         function flush() {
@@ -9142,18 +9266,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             reviewBackMode = "result";
             renderThptReview();
             thptShow("view-thpt-review");
-            var target = $("thpt-review-q-" + b.getAttribute("data-thpt-review"));
-            if (target) {
-              var grp = target.closest ? target.closest(".sec-body") : null;
-              if (grp && grp.hidden) {
-                grp.hidden = false;
-                var tg = document.querySelector('[data-sec-toggle][aria-controls="' + grp.id + '"]');
-                if (tg) tg.setAttribute("aria-expanded", "true");
-              }
-              target.scrollIntoView({ block: "start" });
-              target.classList.add("flash");
-              setTimeout(function () { target.classList.remove("flash"); }, 2200);
-            }
+            // Mở thẳng chi tiết của đúng câu được bấm trong lưới.
+            if (window.TSA_REVIEW_OPEN) window.TSA_REVIEW_OPEN("thpt-review-browser", b.getAttribute("data-thpt-review"));
           });
         });
       }
@@ -9184,9 +9298,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         return answerTextFor(q, q.dap_an);
       }
       // items: [{q, a, r:{ok, pts, correctCount, answered}}] theo từng phần.
-      function reviewListHtml(flat, answers, per, exam) {
-        var G = window.TSA_SEC_GROUP;
-        var buckets = { I: "", II: "", III: "" };
+      // Trả về các NHÓM cho TSA_REVIEW_BROWSER (danh sách câu gọn + chi
+      // tiết đúng 1 câu) — dùng chung cho xem lại sau khi nộp và từ Lịch sử.
+      function reviewGroups(flat, answers, per, exam) {
+        var buckets = { I: [], II: [], III: [] };
         var counts = { I: 0, II: 0, III: 0 };
         var tuLuan = !!(exam && exam.tuLuan);
         flat.forEach(function (q, i) {
@@ -9208,7 +9323,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             html += '<div class="expl"><b>Hướng dẫn chấm</b>' + thptSolHtml(q.loi_giai) + "</div>";
             if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, text: q.de || "", yours: typeof a === "string" ? a : "", correct: q.dap_an || "", expl: q.loi_giai || "" });
             html += "</article>";
-            buckets[q.part] += html;
+            buckets[q.part].push({ key: i, num: q.so, status: '<span class="badge none">Tự luận</span>', pts: q.diem != null ? fmtPts(q.diem) + " điểm" : "", detail: html });
             return;
           }
           var noAns = q.dap_an === null || q.dap_an === undefined;
@@ -9263,20 +9378,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           html += '<div class="expl"><b>Lời giải chi tiết</b>' + thptSolHtml(q.loi_giai) + "</div>";
           if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, passage: q.ngu_lieu || "", text: q.de || "", options: q.part === "I" ? (q.lua_chon || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }) : [], statements: q.part === "II" ? (q.menh_de || []) : [], yours: answerTextFor(q, a), correct: noAns ? "" : correctTextFor(q), expl: q.loi_giai || "" });
           html += "</article>";
-          buckets[q.part] += html;
+          buckets[q.part].push({ key: i, num: q.so, status: badge, pts: fmtPts(r.pts) + " điểm", detail: html });
         });
         var partScores = { I: 0, II: 0, III: 0 };
         per.forEach(function (r, i) { if (typeof r.pts === "number") partScores[flat[i].part] = round2(partScores[flat[i].part] + r.pts); });
-        var out = "";
+        var groups = [];
         ["I", "II", "III"].forEach(function (p) {
-          if (!buckets[p]) return;
+          if (!buckets[p].length) return;
           var meta = tuLuan ? counts[p] + " câu" : counts[p] + " câu · " + fmtPts(partScores[p]) + " điểm";
           var head = (exam && exam.nguLieu && p === "I") ? '<div class="thpt-passage">' + passageHtml(exam.nguLieu) + "</div>" : "";
           if (exam && exam.choBiet && p === "I") head += '<div class="thpt-passage"><p><b>Cho biết:</b> ' + thptFmt(exam.choBiet) + "</p></div>";
-          if (G) out += G.head(partFullOf(exam, p), meta, false) + head + buckets[p] + G.tail();
-          else out += "<h3>" + esc(partFullOf(exam, p)) + " — " + esc(meta) + "</h3>" + head + buckets[p];
+          groups.push({ title: partFullOf(exam, p), meta: meta, expanded: false, headHtml: head, items: buckets[p] });
         });
-        return out;
+        return groups;
       }
       function notePanelsHtml(exam) {
         var html = "";
@@ -9296,7 +9410,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           $("thpt-review-sub").textContent = exam.title + " · Tổng điểm: " + fmtPts(g.scores.total)
             + "/10 (" + seg.join(" · ") + ")";
         }
-        $("thpt-review-list").innerHTML = notePanelsHtml(exam) + reviewListHtml(g.flat, T.answers, g.per, exam);
+        var rvHost = $("thpt-review-list");
+        rvHost.innerHTML = notePanelsHtml(exam);
+        var rvSub = document.createElement("div");
+        rvSub.id = "thpt-review-browser";
+        rvHost.appendChild(rvSub);
+        window.TSA_REVIEW_BROWSER(rvSub, reviewGroups(g.flat, T.answers, g.per, exam), {});
         $("thpt-btn-review-back").textContent = "← Quay lại kết quả";
       }
       // Mở lại bài làm THPT từ màn Lịch sử: dựng từ bản ghi đã lưu (đáp án
@@ -9304,6 +9423,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       window.TSA_THPT_HISTORY_REVIEW = function (en) {
         var sub = $("hist-review-sub"), body = $("hist-review-body");
         if (!sub || !body || !en) return;
+        var histGroups = null;
         var exam = BY_ID[en.examId];
         if (!exam && en.examId && window.TSA_LOADER && typeof window.TSA_LOADER.ensureThpt === "function") {
           sub.textContent = (en.examTitle || en.examId || "Bài làm") + " · Đang tải dữ liệu đề…";
@@ -9356,11 +9476,18 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               });
             }
           });
-          html += notePanelsHtml(exam) + reviewListHtml(flat, answers, per, exam);
+          html += notePanelsHtml(exam);
+          histGroups = reviewGroups(flat, answers, per, exam);
         } else {
           html += '<div class="irt-panel"><p>Chưa tra được dữ liệu đề của lần làm này.</p></div>';
         }
         body.innerHTML = html;
+        if (histGroups) {
+          var hSub = document.createElement("div");
+          hSub.id = "hist-review-browser";
+          body.appendChild(hSub);
+          window.TSA_REVIEW_BROWSER(hSub, histGroups, {});
+        }
         thptShow("view-history-review");
       };
 
@@ -10008,30 +10135,25 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             reviewBackMode = "result";
             renderHsaReviewList(H.questions, H.answers, H.graded.per, H.title);
             hsaShow("view-hsa-review");
-            var target = $("hsa-review-q-" + b.getAttribute("data-hsa-review"));
-            if (target) {
-              var grp = target.closest ? target.closest(".sec-body") : null;
-              if (grp && grp.hidden) {
-                grp.hidden = false;
-                var tg = document.querySelector('[data-sec-toggle][aria-controls="' + grp.id + '"]');
-                if (tg) tg.setAttribute("aria-expanded", "true");
-              }
-              target.scrollIntoView({ block: "start" });
-              target.classList.add("flash");
-              setTimeout(function () { target.classList.remove("flash"); }, 2200);
-            }
+            // Mở thẳng chi tiết của đúng câu được bấm trong lưới.
+            if (window.TSA_REVIEW_OPEN) window.TSA_REVIEW_OPEN("hsa-review-list", b.getAttribute("data-hsa-review"));
           });
         });
       }
 
       /* ---------- Xem lại (sau nộp + từ Lịch sử) ---------- */
       var reviewBackMode = "result"; // "result" | "history"
-      function reviewItemHtml(q, a, ok, idx) {
-        var html = "";
-        var badge = q.excluded ? '<span class="badge none">' + (q.noKey ? "Chưa có đáp án" : "Thiếu phương án in") + "</span>"
+      // Badge trạng thái của 1 câu — dùng cho cả dòng danh sách gọn lẫn
+      // đầu bài chi tiết, giữ đúng màu/chữ như trước.
+      function reviewBadge(q, a, ok) {
+        return q.excluded ? '<span class="badge none">' + (q.noKey ? "Chưa có đáp án" : "Thiếu phương án in") + "</span>"
           : ok === true ? '<span class="badge ok">Đúng</span>'
           : ok === false && isAnswered(q, a) ? '<span class="badge bad">Sai</span>'
           : '<span class="badge none">Chưa trả lời</span>';
+      }
+      function reviewItemHtml(q, a, ok, idx) {
+        var html = "";
+        var badge = reviewBadge(q, a, ok);
         html += '<article class="review-item" id="hsa-review-q-' + idx + '">';
         html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.cau + "</span>"
           + '<span class="q-section-tag">' + esc(PART_BY_K[q.part].label) + "</span>" + badge + "</div>";
@@ -10068,17 +10190,23 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var correct = per.filter(function (r) { return r === true; }).length;
         var graded = questions.filter(function (q) { return !q.excluded; }).length;
         $("hsa-review-sub").textContent = title + " · " + correct + "/" + graded + " câu đúng (điểm thô)";
-        var out = "";
-        partKeys.forEach(function (pk) {
+        // Danh sách câu gọn theo từng phần + chi tiết 1 câu khi bấm vào
+        // dòng — qua TSA_REVIEW_BROWSER dùng chung mọi màn xem lại.
+        var groups = partKeys.map(function (pk) {
           var idxs = byPart[pk];
           var okN = idxs.filter(function (i) { return per[i] === true; }).length;
           var grN = idxs.filter(function (i) { return !questions[i].excluded; }).length;
-          var items = idxs.map(function (i) { return reviewItemHtml(questions[i], answers[i], per[i], i); }).join("");
           var meta = okN + "/" + grN + " câu đúng (điểm thô)";
-          if (G) out += G.head(PART_BY_K[pk].full, meta, partKeys.length === 1) + items + G.tail();
-          else out += "<h3>" + esc(PART_BY_K[pk].full) + " — " + esc(meta) + "</h3>" + items;
+          return {
+            title: PART_BY_K[pk].full, meta: meta, expanded: partKeys.length === 1,
+            items: idxs.map(function (i) {
+              return { key: i, num: questions[i].cau, status: reviewBadge(questions[i], answers[i], per[i]), pts: "", detail: reviewItemHtml(questions[i], answers[i], per[i], i) };
+            })
+          };
         });
-        $("hsa-review-list").innerHTML = out || '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào.</div>';
+        window.TSA_REVIEW_BROWSER($("hsa-review-list"), groups, {
+          empty: '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào.</div>'
+        });
       }
       // Xem lại từ Lịch sử: bản ghi chỉ lưu tham chiếu — dựng lại câu hỏi
       // + lời giải từ TSA_HSA_DATA theo (mã đề, phần, vị trí trong file).
@@ -10274,8 +10402,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
    ★ NGÀY ĐÍCH ĐẾM NGƯỢC — sửa tại đây khi có lịch mới ★
    TSA: 2027-01-16T07:00+07:00 — CHÍNH THỨC, Đợt 1 (ĐH Bách khoa Hà Nội công bố 8/10/2026).
    THPT QG: 2027-06-11T07:00+07:00 — CHÍNH THỨC (DỰ KIẾN) 11–12/6/2027, QĐ 2308/QĐ-BGDĐT 06/08/2026.
-   HSA: null = chưa có lịch thi chính thức (ĐHQGHN chưa công bố lịch 2027) → thẻ hiện "Chưa có lịch thi chính thức". */
-var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-11T07:00:00+07:00", hsa: null };
+   HSA: null = chưa có lịch thi chính thức (ĐHQGHN chưa công bố lịch 2027) → thẻ hiện "Chưa có lịch thi chính thức".
+   V-ACT: 2027-03-28T07:00+07:00 — DỰ KIẾN, Đợt 1 (ĐHQG TP.HCM công bố 27/11/2026; Đợt 2: 23/05/2027; quy chế/quy trình chính thức ban hành trước 31/12/2026). */
+var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-11T07:00:00+07:00", hsa: null, vact: "2027-03-28T07:00:00+07:00" };
 (function () {
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function tick() {
@@ -11046,7 +11175,15 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     return s.replace(/\u00a0/g, " ").replace(/[ \t]+/g, " ").trim().slice(0, 4000);
   }
   function fmtBotText(t) {
-    return escHtml(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
+    /* Tin nhan bot di qua dung pipeline toan cua man xem lai (thptFmt):
+       $...$ LaTeX + cong thuc dang text -> HTML, ky hieu boc .math
+       (font STIX Two Math). fmtMath doi "*" thanh "·" nen **bold** phai
+       doi sang moc \x01 truoc khi qua thptFmt roi tra lai <b> sau.
+       thptFmt tu escape HTML nen khong escHtml truoc (tranh escape
+       2 lan); thieu thptFmt thi ve hanh vi cu. */
+    var s = String(t == null ? "" : t).replace(/\*\*([^*]+)\*\*/g, "\x01B\x02$1\x01/b\x02");
+    var html = (typeof window.thptFmt === "function") ? window.thptFmt(s) : escHtml(s);
+    return html.split("\x01B\x02").join("<b>").split("\x01/b\x02").join("</b>").replace(/\n/g, "<br>");
   }
   function renderMsg(r, t, note) {
     var dv = document.createElement("div");
@@ -11378,6 +11515,476 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   syncQuota();
 })();
 </script>
+
+<!-- ============ PHÒNG THI V-ACT (1 lượt, 150 phút, 120 câu, chấm điểm thô) ============ -->
+<main class="wrap hidden" id="view-vact-brief">
+  <div class="panel">
+    <h1 id="vact-brief-title">Đề thi V-ACT</h1>
+    <p id="vact-brief-sub" style="color:var(--muted)"></p>
+    <table class="sec-table"><tbody id="vact-brief-rows"></tbody></table>
+    <p style="color:var(--muted);font-size:13px">Một lượt thi duy nhất, đồng hồ 150 phút chung cho cả 3 phần. Nộp bài 1 lần ở cuối lượt. Điểm hiển thị là <b>điểm thô</b> (số câu đúng / tổng số câu) — thang điểm chính thức tối đa 1.200 theo IRT không tái tạo được nên web không quy đổi.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="vact-btn-brief-back">← Quay lại</button>
+      <button type="button" class="btn btn-blue" id="vact-btn-start">Bắt đầu làm bài</button>
+    </div>
+  </div>
+</main>
+
+<div class="exam-layout hidden" id="view-vact-exam">
+  <section class="q-card" id="vact-q-card"></section>
+  <aside class="side" id="vact-side">
+    <div class="side-panel">
+      <div class="side-title" id="vact-side-title">Đề thi V-ACT</div>
+      <div class="big-timer" id="vact-big-timer"><div class="bt-label">Thời gian còn lại</div><div class="bt-time" id="vact-big-timer-text">02:30:00</div><div class="bt-done hidden" id="vact-bt-done">Hết giờ — bài đã được nộp tự động.</div></div>
+      <div class="side-actions">
+        <button type="button" class="btn btn-red" id="vact-btn-submit">Nộp bài</button>
+        <button type="button" class="btn" id="vact-btn-exit">Thoát</button>
+      </div>
+      <div class="legend"><span><i class="sw done"></i>Đã trả lời</span><span><i class="sw flagged"></i>Đã đánh dấu</span><span><i class="sw current"></i>Đang làm</span></div>
+      <div id="vact-palette-body"></div>
+    </div>
+  </aside>
+  <div class="bottombar"><div class="bottombar-inner">
+    <span class="q-timer"><span class="qt-label">Thời gian còn lại</span><b id="vact-q-timer-text">02:30:00</b></span>
+    <button type="button" class="btn" id="vact-btn-prev">← Câu trước</button>
+    <button type="button" class="btn" id="vact-btn-next">Câu sau →</button>
+    <button type="button" class="btn btn-pal-mobile" id="vact-btn-pal-mobile">Danh sách câu</button>
+  </div></div>
+</div>
+
+<main class="wrap hidden" id="view-vact-result">
+  <div class="panel result-hero">
+    <h1>Kết quả V-ACT</h1>
+    <div class="big-score" id="vact-res-score">–/120</div>
+    <p id="vact-res-score-sub" style="color:var(--muted)"></p>
+    <p id="vact-res-meta" style="color:var(--muted)"></p>
+    <table class="sec-table"><tbody id="vact-res-parts"></tbody></table>
+    <p class="irt-note">Đây là <b>điểm thô</b> (số câu đúng / tổng số câu). Thang điểm chính thức của V-ACT tối đa 1.200 theo IRT — web không quy đổi điểm thô sang thang đó.</p>
+    <div class="status-grid" id="vact-res-grid"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-blue" id="vact-btn-review">Xem lại chi tiết</button>
+      <button type="button" class="btn" id="vact-btn-result-home">Về trang chủ</button>
+    </div>
+  </div>
+</main>
+
+<main class="wrap hidden" id="view-vact-review">
+  <div class="panel">
+    <h1>Xem lại bài thi V-ACT</h1>
+    <p id="vact-review-sub" style="color:var(--muted)"></p>
+    <div id="vact-review-list"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="vact-btn-review-back">← Quay lại kết quả</button>
+      <button type="button" class="btn" id="vact-btn-review-home">Về trang chủ</button>
+    </div>
+  </div>
+</main>
+
+<script>
+/* ═══ PHÒNG THI V-ACT — 1 lượt duy nhất, 150 phút, 120 câu trắc nghiệm, chấm điểm thô.
+   Dữ liệu: TSA_LOADER.ensure("vact", id) -> assets/data/vact/<id>.json (schema
+   ten/nam/loai/thoi_gian_phut/tong_cau/nguon/phan1/phan2/phan3/ghi_chu; câu
+   {so, de, lua_chon[4, đã có tiền tố "A. "…], dap_an "A"–"D", loi_giai}).
+   Xem lại sau nộp dùng TSA_REVIEW_BROWSER dùng chung. Lịch sử: bản ghi
+   {examId:"vact-<id>", status:"V-ACT", vact:true, vactParts, vactTotal,
+   review:[{s:"phan1"|"phan2"|"phan3", n:câu, i:chỉ số trong phần, t:"single",
+   u:đáp án user|null, ok, c:đáp án đúng}]} — đúng shape HSA để xem lại từ
+   Lịch sử (Agent 5) tra lại được bằng (examId -> phanX[i]). */
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function fmtM(t) { try { return window.fmtMath ? window.fmtMath(t) : esc(t); } catch (e) { return esc(t); } }
+  function stripLetter(t) { return String(t || "").replace(/^[A-D]\.\s*/, ""); }
+
+  var VACT_VIEWS = ["view-home", "view-brief", "view-exam", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-stagebreak", "view-hsa-stagebreak", "view-hsa-brief", "view-hsa-exam", "view-hsa-result", "view-hsa-review", "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review", "view-vact-brief", "view-vact-exam", "view-vact-result", "view-vact-review"];
+  var PARTS = [
+    { k: "phan1", label: "Phần 1 · Sử dụng ngôn ngữ", full: "Phần 1 · Sử dụng ngôn ngữ", sub: "Tiếng Việt 1–30 · Tiếng Anh 31–60", total: 60 },
+    { k: "phan2", label: "Phần 2 · Toán học", full: "Phần 2 · Toán học", sub: "Câu 61–90", total: 30 },
+    { k: "phan3", label: "Phần 3 · Tư duy khoa học", full: "Phần 3 · Tư duy khoa học", sub: "Câu 91–120", total: 30 }
+  ];
+  var PART_BY_K = {};
+  PARTS.forEach(function (p) { PART_BY_K[p.k] = p; });
+  var DURATION_MS = 150 * 60 * 1000;
+  var HISTORY_KEY = "tsa_pimax_irt_history_v1";
+
+  window.TSA_VACT_DATA = window.TSA_VACT_DATA || {};
+  function buildVactQuestions(data) {
+    var out = [];
+    ["phan1", "phan2", "phan3"].forEach(function (pk) {
+      (data[pk] || []).forEach(function (q, i) {
+        out.push({ cau: q.so, part: pk, partIdx: i, text: q.de, options: q.lua_chon || [], answer: q.dap_an, giai: q.loi_giai, type: "single" });
+      });
+    });
+    return out;
+  }
+  window.TSA_VACT_BUILD_QUESTIONS = buildVactQuestions;
+
+  var V = null; // {id, title, data, questions, answers, flags, current, endAt, timer, submitted, review}
+  function vactShow(viewId) {
+    VACT_VIEWS.forEach(function (v) { var el = $(v); if (el) el.classList.toggle("hidden", v !== viewId); });
+    var pt = $("progress-track"); if (pt) pt.classList.toggle("hidden", viewId !== "view-vact-exam");
+    var tt = $("topbar-timer"); if (tt) tt.classList.toggle("hidden", !(viewId === "view-vact-exam" && V && V.endAt));
+    window.scrollTo(0, 0);
+  }
+  function vactOpenModal(html) { $("modal-root").innerHTML = '<div class="modal-overlay"><div class="modal" role="dialog" aria-modal="true">' + html + "</div></div>"; }
+  function vactCloseModal() { $("modal-root").innerHTML = ""; }
+  function fmtClock(ms) {
+    if (ms < 0) ms = 0;
+    var s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+    function p(n) { return (n < 10 ? "0" : "") + n; }
+    return p(h) + ":" + p(m) + ":" + p(ss);
+  }
+  function countAnswered() { return V.answers.filter(function (a) { return a != null; }).length; }
+
+  function openVactBrief(id) {
+    var cat = ((window.TSA_CATALOG && window.TSA_CATALOG.vact) || []).filter(function (c) { return c.id === id; })[0];
+    if (!window.TSA_LOADER || typeof window.TSA_LOADER.ensure !== "function") { vactOpenModal("<h2>Chưa tải được đề</h2><p>Loader chưa sẵn sàng, thử lại sau.</p>" + '<div class="modal-actions"><button type="button" class="btn" id="vact-m-close">Đóng</button></div>'); $("vact-m-close").addEventListener("click", vactCloseModal); return; }
+    window.TSA_LOADER.ensure("vact", id).then(function (data) {
+      window.TSA_VACT_DATA[id] = data;
+      var qs = buildVactQuestions(data);
+      V = { id: id, title: data.ten || (cat && cat.ten) || id, data: data, questions: qs, answers: [], flags: [], current: 0, endAt: 0, timer: null, submitted: false, review: null, per: null };
+      V.answers = qs.map(function () { return null; });
+      V.flags = qs.map(function () { return false; });
+      $("vact-brief-title").textContent = V.title;
+      $("vact-brief-sub").textContent = "120 câu · 150 phút" + (data.nguon ? " · Nguồn: " + data.nguon : "");
+      $("vact-brief-rows").innerHTML = PARTS.map(function (p) {
+        return "<tr><td>" + esc(p.full) + "</td><td>" + p.total + " câu</td><td>" + esc(p.sub) + "</td></tr>";
+      }).join("") + "<tr><td><b>Tổng</b></td><td><b>120 câu</b></td><td><b>150 phút</b></td></tr>";
+      vactShow("view-vact-brief");
+    }).catch(function () {
+      vactOpenModal("<h2>Chưa tải được đề</h2><p>Không tải được dữ liệu đề <b>" + esc(id) + "</b>. Kiểm tra kết nối rồi thử lại.</p>" + '<div class="modal-actions"><button type="button" class="btn" id="vact-m-close">Đóng</button></div>');
+      $("vact-m-close").addEventListener("click", vactCloseModal);
+    });
+  }
+
+  function startVact() {
+    if (!V) return;
+    V.current = 0;
+    V.endAt = Date.now() + DURATION_MS;
+    $("vact-side-title").textContent = V.title;
+    $("vact-bt-done").classList.add("hidden");
+    renderVactQuestion();
+    buildVactPalette();
+    updateVactProgress();
+    tickVact();
+    if (V.timer) clearInterval(V.timer);
+    V.timer = setInterval(tickVact, 250);
+    vactShow("view-vact-exam");
+  }
+  function tickVact() {
+    if (!V || !V.endAt) return;
+    var left = V.endAt - Date.now();
+    if (left <= 0) {
+      if (V.timer) clearInterval(V.timer);
+      V.timer = null;
+      $("vact-bt-done").classList.remove("hidden");
+      doVactSubmit(true);
+      return;
+    }
+    var t = fmtClock(left);
+    $("vact-big-timer-text").textContent = t;
+    $("vact-q-timer-text").textContent = t;
+    var tt = $("topbar-timer-text"); if (tt) tt.textContent = t;
+  }
+  function updateVactProgress() {
+    var done = countAnswered();
+    var pf = $("progress-fill"); if (pf) pf.style.width = Math.round(done / 120 * 100) + "%";
+  }
+  function renderVactQuestion() {
+    var i = V.current, q = V.questions[i], a = V.answers[i];
+    var html = "";
+    html += '<div class="q-meta">';
+    html += '<span class="q-num">Câu ' + q.cau + "</span>";
+    html += '<span class="q-section-tag">' + esc(PART_BY_K[q.part].label) + "</span>";
+    html += '<span class="q-type-tag">Chọn một đáp án</span>';
+    html += '<button type="button" class="flag-btn' + (V.flags[i] ? " active" : "") + '" id="vact-btn-flag">' + (V.flags[i] ? "Đã đánh dấu" : "Đánh dấu") + "</button>";
+    html += "</div>";
+    html += '<div class="q-stem">' + fmtM(q.text) + "</div>";
+    html += '<div class="options">';
+    (q.options || []).forEach(function (t, oi) {
+      var lb = "ABCD"[oi];
+      html += '<button type="button" class="opt' + (a === lb ? " selected" : "") + '" data-vact-opt="' + lb + '">'
+        + '<span class="mark"><span>' + lb + "</span></span><span>" + fmtM(stripLetter(t)) + "</span></button>";
+    });
+    html += "</div>";
+    $("vact-q-card").innerHTML = html;
+    var fb = $("vact-btn-flag");
+    if (fb) fb.addEventListener("click", function () { V.flags[i] = !V.flags[i]; renderVactQuestion(); buildVactPalette(); });
+    $("vact-q-card").querySelectorAll("[data-vact-opt]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        V.answers[i] = btn.getAttribute("data-vact-opt");
+        renderVactQuestion(); buildVactPalette(); updateVactProgress();
+      });
+    });
+    markVactPaletteCurrent();
+    $("vact-btn-prev").disabled = i === 0;
+    $("vact-btn-next").disabled = i === V.questions.length - 1;
+  }
+  function vactGoTo(i) {
+    if (!V || i < 0 || i >= V.questions.length || i === V.current) {
+      if (V && i === V.current) $("vact-side").classList.remove("open");
+      return;
+    }
+    V.current = i;
+    $("vact-side").classList.remove("open");
+    renderVactQuestion();
+  }
+  function buildVactPalette() {
+    var host = $("vact-palette-body");
+    var html = "";
+    PARTS.forEach(function (p) {
+      var idxs = [];
+      V.questions.forEach(function (q, i) { if (q.part === p.k) idxs.push(i); });
+      html += '<div class="pal-sec"><div class="pal-sec-title">' + esc(p.label) + "</div><div class=\"pal-grid\">";
+      idxs.forEach(function (i) {
+        var cls = "pal-btn" + (V.answers[i] != null ? " done" : "") + (V.flags[i] ? " flagged" : "") + (i === V.current ? " current" : "");
+        html += '<button type="button" class="' + cls + '" data-vact-goto="' + i + '">' + V.questions[i].cau + "</button>";
+      });
+      html += "</div></div>";
+    });
+    host.innerHTML = html;
+  }
+  function markVactPaletteCurrent() {
+    document.querySelectorAll("#vact-palette-body [data-vact-goto]").forEach(function (b) {
+      b.classList.toggle("current", parseInt(b.getAttribute("data-vact-goto"), 10) === V.current);
+    });
+  }
+  function askVactSubmit() {
+    if (!V || V.submitted) return;
+    var done = countAnswered();
+    vactOpenModal("<h2>Nộp bài thi V-ACT?</h2>"
+      + "<p>Bạn sắp nộp <b>" + esc(V.title) + "</b>. Sau khi nộp, bạn <b>không thể quay lại</b> làm tiếp.</p>"
+      + '<div class="stat-rows"><div><span>Đã trả lời</span><b>' + done + " / 120 câu</b></div>"
+      + "<div><span>Chưa trả lời</span><b>" + (120 - done) + " câu</b></div>"
+      + "<div><span>Thời gian còn lại</span><b>" + fmtClock(V.endAt - Date.now()) + "</b></div></div>"
+      + '<div class="modal-actions"><button type="button" class="btn" id="vact-m-cancel">Làm tiếp</button>'
+      + '<button type="button" class="btn btn-red" id="vact-m-confirm">Nộp bài</button></div>');
+    $("vact-m-cancel").addEventListener("click", vactCloseModal);
+    $("vact-m-confirm").addEventListener("click", function () { vactCloseModal(); doVactSubmit(false); });
+  }
+  function askVactExit() {
+    if (!V || V.submitted) return;
+    vactOpenModal("<h2>Thoát khỏi phòng thi?</h2><p>Bài làm chưa nộp sẽ <b>mất</b>. Bạn có chắc muốn thoát?</p>"
+      + '<div class="modal-actions"><button type="button" class="btn" id="vact-m-cancel">Ở lại làm tiếp</button>'
+      + '<button type="button" class="btn btn-red" id="vact-m-confirm">Thoát</button></div>');
+    $("vact-m-cancel").addEventListener("click", vactCloseModal);
+    $("vact-m-confirm").addEventListener("click", function () {
+      vactCloseModal();
+      if (V.timer) clearInterval(V.timer);
+      V = null;
+      vactShow("view-home");
+    });
+  }
+  function gradeVact() {
+    var per = V.questions.map(function (q, i) { return V.answers[i] != null && V.answers[i] === q.answer; });
+    var parts = {};
+    PARTS.forEach(function (p) {
+      var idxs = [];
+      V.questions.forEach(function (q, i) { if (q.part === p.k) idxs.push(i); });
+      parts[p.k] = { correct: idxs.filter(function (i) { return per[i]; }).length, total: idxs.length };
+    });
+    var total = per.filter(function (r) { return r; }).length;
+    return { per: per, parts: parts, total: total };
+  }
+  function doVactSubmit(auto) {
+    if (!V || V.submitted) return;
+    V.submitted = true;
+    if (V.timer) clearInterval(V.timer);
+    V.timer = null;
+    var g = gradeVact();
+    V.per = g.per;
+    V.review = V.questions.map(function (q, i) {
+      return { s: q.part, n: q.cau, i: q.partIdx, t: "single", u: V.answers[i], ok: g.per[i], c: q.answer };
+    });
+    var entry = {
+      examId: "vact-" + V.id, examTitle: V.title, submittedAt: new Date().toISOString(),
+      status: "V-ACT", vact: true, vactExam: V.id, vactParts: g.parts,
+      vactTotal: { correct: g.total, total: 120 }, sections: {}, total: null, review: V.review
+    };
+    try {
+      if (window.TSA_IRT && typeof window.TSA_IRT.saveHistory === "function") window.TSA_IRT.saveHistory(entry);
+      else {
+        var list = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
+        list.push(entry);
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(list));
+      }
+    } catch (e) {}
+    renderVactResult(g, auto);
+    renderVactReviewList();
+    vactShow("view-vact-result");
+  }
+  function renderVactResult(g, auto) {
+    $("vact-res-score").textContent = g.total + "/120";
+    $("vact-res-score-sub").textContent = "Phần 1: " + g.parts.phan1.correct + "/60 · Phần 2: " + g.parts.phan2.correct + "/30 · Phần 3: " + g.parts.phan3.correct + "/30 (điểm thô)";
+    $("vact-res-meta").textContent = V.title + " · " + (auto ? "Hết giờ, nộp tự động" : "Đã nộp bài") + " · " + new Date().toLocaleString("vi-VN");
+    $("vact-res-parts").innerHTML = PARTS.map(function (p) {
+      var r = g.parts[p.k];
+      return "<tr><td>" + esc(p.full) + "</td><td>" + r.correct + "/" + r.total + "</td><td>" + Math.round(r.correct / r.total * 100) + "%</td></tr>";
+    }).join("") + "<tr><td><b>Tổng</b></td><td><b>" + g.total + "/120</b></td><td><b>" + Math.round(g.total / 120 * 100) + "%</b></td></tr>";
+    $("vact-res-grid").innerHTML = PARTS.map(function (p) {
+      var r = g.parts[p.k];
+      return '<button type="button" class="status-btn" data-vact-review-part="' + p.k + '"><span>' + esc(p.label) + "</span><b>" + r.correct + "/" + r.total + "</b></button>";
+    }).join("");
+  }
+  function vactBadge(q, a, ok) {
+    if (ok === true) return '<span class="badge ok">Đúng</span>';
+    if (ok === false && a != null) return '<span class="badge bad">Sai</span>';
+    return '<span class="badge none">Chưa trả lời</span>';
+  }
+  function vactReviewItemHtml(q, a, ok, idx) {
+    var html = "";
+    html += '<article class="review-item" id="vact-review-q-' + idx + '">';
+    html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.cau + "</span>"
+      + '<span class="q-section-tag">' + esc(PART_BY_K[q.part].label) + "</span>" + vactBadge(q, a, ok) + "</div>";
+    html += '<div class="q-stem">' + fmtM(q.text) + "</div>";
+    html += '<div class="options">';
+    (q.options || []).forEach(function (t, oi) {
+      var lb = "ABCD"[oi];
+      var isCorrect = q.answer === lb, isPick = a === lb;
+      html += '<div class="opt' + (isCorrect ? " correct" : "") + (isPick && !isCorrect ? " wrongpick" : "") + (isPick && isCorrect ? " selected" : "") + '">'
+        + '<span class="mark"><span>' + lb + "</span></span><span>" + fmtM(stripLetter(t)) + "</span></div>";
+    });
+    html += "</div>";
+    html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false ? "yours-wrong" : "") + '">' + esc(a == null ? "Chưa trả lời" : a) + "</span></p>";
+    if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + esc(q.answer) + "</b></p>";
+    if (q.giai) html += '<div class="expl"><b>Lời giải</b><p>' + fmtM(q.giai) + "</p></div>";
+    if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: q.text || "", options: (q.options || []).map(function (t) { return t; }), yours: a == null ? "" : a, correct: q.answer, expl: q.giai || "" });
+    html += "</article>";
+    return html;
+  }
+  function renderVactReviewList() {
+    var correct = V.per.filter(function (r) { return r === true; }).length;
+    $("vact-review-sub").textContent = V.title + " · " + correct + "/120 câu đúng (điểm thô)";
+    var groups = PARTS.map(function (p) {
+      var idxs = [];
+      V.questions.forEach(function (q, i) { if (q.part === p.k) idxs.push(i); });
+      var okN = idxs.filter(function (i) { return V.per[i] === true; }).length;
+      return {
+        title: p.full, meta: okN + "/" + idxs.length + " câu đúng (điểm thô)", expanded: false,
+        items: idxs.map(function (i) {
+          return { key: i, num: V.questions[i].cau, status: vactBadge(V.questions[i], V.answers[i], V.per[i]), pts: "", detail: vactReviewItemHtml(V.questions[i], V.answers[i], V.per[i], i) };
+        })
+      };
+    });
+    if (window.TSA_REVIEW_BROWSER) {
+      window._vactReviewInst = window.TSA_REVIEW_BROWSER($("vact-review-list"), groups, {});
+    }
+  }
+  function openVactReviewPart(pk) {
+    vactShow("view-vact-review");
+    if (window._vactReviewInst && typeof window._vactReviewInst.openKey === "function") {
+      var first = -1;
+      V.questions.forEach(function (q, i) { if (first < 0 && q.part === pk) first = i; });
+      if (first >= 0) window._vactReviewInst.openKey(first);
+    }
+  }
+
+  /* Xem lại từ Lịch sử: dựng lại từ bản ghi đã lưu (review 120 dòng
+     {s, n, i, u, ok, c}) + nội dung đề tra theo (examId -> phanX[i])
+     qua TSA_LOADER.ensure("vact", id), trình bày bằng
+     TSA_REVIEW_BROWSER dùng chung trong view-history-review như
+     TSA/THPT/HSA: danh sách câu theo 3 phần -> bấm mở chi tiết ->
+     quay lại danh sách. V-ACT không có điểm từng câu (chỉ điểm thô
+     tổng + từng phần ở đầu màn). Bản ghi cũ thiếu trường review thì
+     chỉ hiện tổng điểm thô + ghi chú, không dựng được chi tiết. */
+  function vactHistoryReviewNow(en, data) {
+    var sub = $("hist-review-sub"), body = $("hist-review-body");
+    if (!sub || !body) return;
+    var title = en.examTitle || (data && data.ten) || "Bài làm V-ACT";
+    var when = "";
+    try { if (en.submittedAt) when = new Date(en.submittedAt).toLocaleString("vi-VN"); } catch (e) {}
+    sub.textContent = title + (when ? " · Nộp lúc: " + when : "");
+    var rows = Array.isArray(en.review) ? en.review : [];
+    var tot = en.vactTotal || null;
+    var correct = tot ? tot.correct : rows.filter(function (r) { return r && r.ok === true; }).length;
+    var total = tot ? tot.total : rows.length;
+    body.innerHTML = '<div class="irt-panel"><h3>Kết quả V-ACT (điểm thô)</h3>'
+      + '<div class="irt-score-row"><div class="irt-big">' + correct + " / " + total + " <small>câu đúng</small></div></div>"
+      + '<p class="irt-note">Điểm thô theo số câu đúng — thang chính thức của V-ACT tối đa 1.200 theo IRT, web không quy đổi điểm thô sang thang đó.</p></div>';
+    if (!rows.length) {
+      body.innerHTML += '<div class="panel" style="text-align:center;color:var(--muted)">Bản ghi này chưa lưu chi tiết từng câu nên chưa xem lại được đáp án và lời giải.</div>';
+      vactShow("view-history-review");
+      return;
+    }
+    if (!data) {
+      body.innerHTML += '<div class="panel" style="text-align:center;color:var(--muted)">Chưa tải được dữ liệu đề của bài làm này. Kiểm tra kết nối rồi mở lại từ Lịch sử.</div>';
+      vactShow("view-history-review");
+      return;
+    }
+    var questions = buildVactQuestions(data);
+    var byRef = {};
+    questions.forEach(function (q, gi) { byRef[q.part + ":" + q.partIdx] = { q: q, gi: gi }; });
+    var groups = PARTS.map(function (p) {
+      var partRows = rows.filter(function (r) { return r && r.s === p.k; })
+        .slice().sort(function (a, b) { return (a.n || 0) - (b.n || 0); });
+      var okN = partRows.filter(function (r) { return r.ok === true; }).length;
+      return {
+        title: p.full, meta: okN + "/" + partRows.length + " câu đúng (điểm thô)", expanded: false,
+        items: partRows.map(function (r) {
+          var hit = byRef[r.s + ":" + r.i];
+          var a = (r.u === undefined ? null : r.u);
+          var badge = r.ok === true ? '<span class="badge ok">Đúng</span>'
+            : (r.ok === false && a != null) ? '<span class="badge bad">Sai</span>'
+            : '<span class="badge none">Chưa trả lời</span>';
+          if (!hit) {
+            // JSON đề không còn câu này: vẫn hiện đáp án đã lưu trong bản ghi.
+            var detFb = '<article class="review-item"><div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + r.n + "</span>"
+              + '<span class="q-section-tag">' + esc(p.label) + "</span>" + badge + "</div>"
+              + '<p class="ans-line">Đáp án của bạn: <b>' + esc(a == null ? "Chưa trả lời" : a) + "</b></p>"
+              + '<p class="ans-line">Đáp án đúng: <b>' + esc(r.c == null ? "—" : r.c) + "</b></p>"
+              + '<div class="expl"><b>Lời giải chi tiết:</b> Chưa tra được nội dung câu hỏi của đề này.</div></article>';
+            return { key: r.s + ":" + r.i, num: r.n, status: badge, pts: "", detail: detFb };
+          }
+          return { key: r.s + ":" + r.i, num: r.n, status: vactBadge(hit.q, a, r.ok), pts: "", detail: vactReviewItemHtml(hit.q, a, r.ok, hit.gi) };
+        })
+      };
+    }).filter(function (g) { return g.items.length; });
+    if (groups.length === 1) groups[0].expanded = true;
+    var host = document.createElement("div");
+    host.id = "hist-review-browser";
+    body.appendChild(host);
+    if (window.TSA_REVIEW_BROWSER) window.TSA_REVIEW_BROWSER(host, groups, {});
+    vactShow("view-history-review");
+  }
+  window.TSA_VACT_HISTORY_REVIEW = function (en) {
+    if (!en) return;
+    var id = en.vactExam || String(en.examId || "").replace(/^vact-/, "");
+    var cached = id && window.TSA_VACT_DATA[id];
+    if (cached) { vactHistoryReviewNow(en, cached); return; }
+    if (id && window.TSA_LOADER && typeof window.TSA_LOADER.ensure === "function") {
+      window.TSA_LOADER.ensure("vact", id).then(function (data) {
+        if (data) window.TSA_VACT_DATA[id] = data;
+        vactHistoryReviewNow(en, data || null);
+      }).catch(function () { vactHistoryReviewNow(en, null); });
+      return;
+    }
+    vactHistoryReviewNow(en, null);
+  };
+
+  // Bấm thẻ đề V-ACT (ủy quyền document — thẻ nằm trong lưới tĩnh).
+  document.addEventListener("click", function (e) {
+    var t = e.target && e.target.closest ? e.target.closest("[data-vact-exam]") : null;
+    if (t) { openVactBrief(t.getAttribute("data-vact-exam")); return; }
+    var g = e.target && e.target.closest ? e.target.closest("[data-vact-goto]") : null;
+    if (g && V) { vactGoTo(parseInt(g.getAttribute("data-vact-goto"), 10)); return; }
+    var rp = e.target && e.target.closest ? e.target.closest("[data-vact-review-part]") : null;
+    if (rp && V) { openVactReviewPart(rp.getAttribute("data-vact-review-part")); }
+  });
+  $("vact-btn-start").addEventListener("click", startVact);
+  $("vact-btn-brief-back").addEventListener("click", function () { vactShow("view-home"); });
+  $("vact-btn-submit").addEventListener("click", askVactSubmit);
+  $("vact-btn-exit").addEventListener("click", askVactExit);
+  $("vact-btn-prev").addEventListener("click", function () { if (V) vactGoTo(V.current - 1); });
+  $("vact-btn-next").addEventListener("click", function () { if (V) vactGoTo(V.current + 1); });
+  $("vact-btn-pal-mobile").addEventListener("click", function () { $("vact-side").classList.toggle("open"); });
+  $("vact-btn-review").addEventListener("click", function () { vactShow("view-vact-review"); });
+  $("vact-btn-result-home").addEventListener("click", function () { vactShow("view-home"); });
+  $("vact-btn-review-back").addEventListener("click", function () { vactShow("view-vact-result"); });
+  $("vact-btn-review-home").addEventListener("click", function () { vactShow("view-home"); });
+})();
+</script>
+
 <!-- TSA-FIREBASE-BEGIN -->
 <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
