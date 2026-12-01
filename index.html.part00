@@ -10800,7 +10800,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   gcs.src = "gemini-config.js";
   gcs.async = false;
   document.head.appendChild(gcs);
-  var BOT_MODEL = "gemini-3-flash-preview"; /* tên model — DUY NHẤT ở đây */
+  var BOT_MODEL = "gemini-3.5-flash-lite"; /* tên model — DUY NHẤT ở đây */
   var DAILY_LIMIT = 50;
   var LS_HIST = "tsa-bot-history-v1";
   var LS_USE = "tsa-bot-usage-v1";
