@@ -892,6 +892,11 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
   var MSG_DEVICE_LIMIT = 'Tài khoản này đã đăng nhập trên 3 thiết bị. Hãy đăng xuất khỏi một thiết bị khác rồi thử lại.';
   var MSG_DEVICE_PERM = 'Không kiểm tra được thiết bị (chưa có quyền) — chủ web chưa publish rules Firestore mới.';
   var deviceBlockedMsg = ''; // thông báo chặn hiện lại sau signOut (nhánh signed-out xóa lỗi mặc định)
+  // CHẨN ĐOÁN TẠM (gỡ khi sửa xong lỗi giới hạn thiết bị — xem catch của
+  // checkDevice): giữ mã lỗi để trình duyệt test đọc được từ trang mà
+  // không cần DevTools.
+  var deviceDebugMsg = '';
+  var DEVICE_DEBUG_KEY = 'tsa_firebase_device_debug_v1';
   var status = 'loading'; // not-configured | no-sdk | signed-out | signed-in | error
   var currentUid = null;
   var currentEmail = null;
@@ -1045,6 +1050,12 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
     } catch (e) {
       if (e && e.code === 'permission-denied') return { allowed: false, reason: 'permission' };
       console.warn('TSA Firebase: không kiểm tra được thiết bị (cho vào, kiểm tra lại lần sau):', e);
+      // CHẨN ĐOÁN TẠM: ghi lỗi ra localStorage + vùng lỗi màn đăng nhập.
+      try {
+        deviceDebugMsg = 'Lỗi kiểm tra thiết bị [' + (e && e.code ? e.code : 'unknown') + ']: ' + (e && e.message ? e.message : String(e)) + ' (' + new Date().toISOString() + ')';
+      } catch (e2) { deviceDebugMsg = 'Lỗi kiểm tra thiết bị (không đọc được mã lỗi)'; }
+      try { localStorage.setItem(DEVICE_DEBUG_KEY, JSON.stringify({ code: (e && e.code) || null, message: (e && e.message) || String(e), at: new Date().toISOString() })); } catch (e3) {}
+      try { showError(deviceDebugMsg); } catch (e4) {}
       return { allowed: true };
     }
   }
@@ -1221,7 +1232,9 @@ am, Nxb Giáo dục Việt Nam, 2024). Chú giải “CÁC NGỮ HỆ VÀ NHÓM 
         status = 'signed-in';
         setBadge(currentEmail);
         showOverlay(false);
-        showError('');
+        // CHẨN ĐOÁN TẠM: giữ lại mã lỗi checkDevice (nếu có) trong vùng
+        // lỗi của màn đăng nhập để trình duyệt test đọc được từ trang.
+        showError(deviceDebugMsg);
         boot(currentUid);
         wrapSaveHistory();
         var tries = 0;
