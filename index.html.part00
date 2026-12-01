@@ -1074,6 +1074,17 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               <button type="button" class="exam-card" data-hsa-exam="de20"><span class="t">Đề 20</span><span class="s">150–151 câu · 195 phút</span></button>
             </div>
           </div>
+          <button class="collection-toggle" type="button" data-collection="de-thi-vact" aria-expanded="false" aria-controls="collection-body-de-thi-vact">
+            <span class="collection-toggle-text">
+              <span class="collection-title" id="h-de-thi-vact">Đề thi V-ACT</span>
+              <span class="collection-meta">Chưa có đề</span>
+            </span>
+            <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="collection-body" id="collection-body-de-thi-vact" hidden>
+            <div class="exam-grid" id="grid-vact"></div>
+            <span class="data-note">Chưa có đề thi — gửi đề cho mình để thêm vào đây.</span>
+          </div>
         </div>
       </section>
 
@@ -4447,7 +4458,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     }
     return [v];
   }
-  // Phân loại 1 bản ghi lịch sử theo môn: "tsa" | "hsa" | slug môn THPT
+  // Phân loại 1 bản ghi lịch sử theo môn: "tsa" | "hsa" | "vact" | slug môn THPT
   // ("toan", "vat-ly", "hoa-hoc", "sinh-hoc", "ngu-van", "ngoai-ngu",
   // "lich-su", "dia-ly", "gdcd", "tin-hoc", "cong-nghe"). Bản ghi mới đã
   // có sẵn trường mon (gắn ngay trong saveHistory dưới đây); bản ghi CŨ
@@ -4460,6 +4471,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     if (typeof en.mon === "string" && en.mon) return en.mon;
     var id = String(en.examId || ""), st = String(en.status || "");
     if (en.hsa === true || st === "HSA" || id.indexOf("hsa-") === 0) return "hsa";
+    if (en.vact === true || st === "V-ACT" || id.indexOf("vact-") === 0) return "vact";
     if (en.thpt === true || st === "THPT" || id.indexOf("thpt-") === 0) {
       var rest = id.indexOf("thpt-") === 0 ? id.slice(5) : id;
       for (var i = 0; i < THPT_MON_SLUGS.length; i++) {
@@ -7088,7 +7100,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // ẩn/hiện của sub-tab Thi thử (class tsa-subtabs/tsa-subtab). Mặc
       // định "Tất cả". Bản ghi cũ chưa có trường mon thì suy ra qua
       // TSA_IRT.historyMonOf lúc lọc — không sửa nội dung bản ghi cũ. ──
-      var HIST_TABS = [["all", "Tất cả"], ["tsa", "TSA"], ["hsa", "HSA"], ["toan", "Toán"], ["vat-ly", "Vật lý"], ["hoa-hoc", "Hóa học"], ["sinh-hoc", "Sinh học"], ["ngu-van", "Ngữ văn"], ["ngoai-ngu", "Tiếng Anh"], ["lich-su", "Lịch sử"], ["dia-ly", "Địa lý"], ["gdcd", "GDCD"], ["tin-hoc", "Tin học"], ["cong-nghe", "Công nghệ"]];
+      var HIST_TABS = [["all", "Tất cả"], ["tsa", "TSA"], ["hsa", "HSA"], ["vact", "V-ACT"], ["toan", "Toán"], ["vat-ly", "Vật lý"], ["hoa-hoc", "Hóa học"], ["sinh-hoc", "Sinh học"], ["ngu-van", "Ngữ văn"], ["ngoai-ngu", "Tiếng Anh"], ["lich-su", "Lịch sử"], ["dia-ly", "Địa lý"], ["gdcd", "GDCD"], ["tin-hoc", "Tin học"], ["cong-nghe", "Công nghệ"]];
       var histFilter = "all";
       function monOf(en) {
         if (window.TSA_IRT && typeof window.TSA_IRT.historyMonOf === "function") return window.TSA_IRT.historyMonOf(en);
@@ -7679,6 +7691,39 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
         return html;
       }
+      /* Nút "Hỏi bot" cho 1 câu Học Toán (phòng luyện + kết quả tra cứu):
+         ngữ cảnh là ĐÚNG câu đang hiện — đề + lựa chọn/mệnh đề + đáp án
+         đúng + lời giải (nếu có) + ẢNH của câu. Ảnh lấy từ các tham chiếu
+         [hinh: ...] nằm trong chính đề/đoạn/lựa chọn/mệnh đề của câu,
+         tra TSA_HOCTOAN_IMG ra data URI gốc (kèm q.anh nếu là data URI);
+         khối bot gửi mỗi ảnh thành 1 part inline_data. Chỉ ảnh của đúng
+         câu này — không ảnh cả trang, không ảnh câu khác. */
+      function htBotAskHtml(q, map) {
+        if (typeof window.TSA_BOT_ASK_HTML !== "function") return "";
+        var sol = solFor(q, map);
+        var key = keyOf(q, map);
+        var texts = [q.doan || "", q.de || ""];
+        q.options.forEach(function (o) { texts.push(o.text || ""); });
+        (q.statements || []).forEach(function (s) { texts.push(s || ""); });
+        var imgs = [], seen = {};
+        function pushImg(src) { if (src && !seen[src]) { seen[src] = 1; imgs.push(src); } }
+        texts.join("\n").replace(/\[hinh:\s*([^\]]+)\]/g, function (m, p) {
+          pushImg((window.TSA_HOCTOAN_IMG || {})[String(p).trim()]);
+          return m;
+        });
+        if (q.anh && String(q.anh).indexOf("data:") === 0) pushImg(String(q.anh));
+        return window.TSA_BOT_ASK_HTML({
+          label: "Câu " + (q.so !== null && q.so !== undefined ? q.so : "—") + " · Học Toán" + (q.id ? " · Mã " + q.id : ""),
+          ht: true,
+          passage: q.doan || "",
+          text: q.de || "",
+          options: q.options.map(function (o) { return o.label + ". " + (o.text || ""); }),
+          statements: q.statements || [],
+          correct: (key === undefined || key === null || key === "") ? "" : fmtKey(q, map),
+          expl: sol.giai || "",
+          imgs: imgs
+        });
+      }
       function cardHtml(q, qi, map) {
         var a = HT.answers[qi];
         var html = '<article class="review-item ht-q" data-ht-q="' + qi + '">';
@@ -7690,6 +7735,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         html += widgetHtml(q, a);
         html += '<div class="ht-check-row"><button type="button" class="btn btn-blue" data-ht-check="' + qi + '">Kiểm tra</button></div>';
         html += '<div class="ht-result" data-ht-result="' + qi + '"></div>';
+        html += htBotAskHtml(q, map);
         html += "</article>";
         return html;
       }
@@ -8018,6 +8064,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         if (sol.giai) html += '<div class="expl"><b>Lời giải chi tiết</b>' + solHtml(sol.giai) + "</div>";
         else html += '<div class="expl"><b>Lời giải chi tiết</b><p class="sol-p">Chưa có lời giải chi tiết</p></div>';
         html += '<div class="ht-open-practice"><button type="button" class="btn btn-blue" data-ht-open="' + hit.topic.key + ":" + hit.dangIdx + '">Mở phòng luyện dạng này</button></div>';
+        html += htBotAskHtml(q, map);
         html += "</article>";
         return html;
       }
@@ -10271,9 +10318,9 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var pill = document.getElementById("hero-pill");
     if (!pill) return;
     var tsa = countIn("grid-pimax") + countIn("grid-reading") + countIn("grid-science");
-    var hsa = countIn("grid-hsa"), thpt = 0;
+    var hsa = countIn("grid-hsa"), thpt = 0, vact = countIn("grid-vact");
     document.querySelectorAll('[id^="grid-thpt-"]').forEach(function (g) { thpt += g.querySelectorAll(".exam-card").length; });
-    pill.textContent = (tsa + hsa + thpt) + " đề thi · TSA " + tsa + " đề · HSA " + hsa + " đề · THPT " + thpt + " đề";
+    pill.textContent = (tsa + hsa + thpt + vact) + " đề thi · TSA " + tsa + " đề · HSA " + hsa + " đề · THPT " + thpt + " đề" + (vact ? " · V-ACT " + vact + " đề" : "");
     var nToan = countIn("grid-pimax"), nDoc = countIn("grid-reading"), nKH = countIn("grid-science");
     var tsaMeta = document.querySelector('[aria-controls="collection-body-de-thi-tsa"] .collection-meta');
     if (tsaMeta) tsaMeta.textContent = tsa + " đề · " + (nToan * 40 + nDoc * 20 + nKH * 40).toLocaleString("vi-VN") + " câu";
@@ -10489,7 +10536,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     account: ["tsa-account-panel"]
   };
   var ALL_SECTIONS = ["sec-thithu", "sec-hoctoan", "sec-download", "tsa-demo-card", "sec-history", "tsa-account-panel", "sec-tintuc"];
-  var THITHU_BODIES = ["collection-body-thi-thu", "collection-body-de-thi-tsa", "collection-body-toan", "collection-body-doc-hieu", "collection-body-khoa-hoc", "collection-body-de-thi-thpt", "collection-body-thpt-ngu-van", "collection-body-thpt-toan", "collection-body-thpt-ngoai-ngu", "collection-body-thpt-lich-su", "collection-body-thpt-vat-ly", "collection-body-thpt-hoa-hoc", "collection-body-thpt-sinh-hoc", "collection-body-thpt-dia-ly", "collection-body-thpt-giao-duc-kinh-te-va-phap-luat", "collection-body-thpt-tin-hoc", "collection-body-thpt-cong-nghe", "collection-body-de-thi-hsa"];
+  var THITHU_BODIES = ["collection-body-thi-thu", "collection-body-de-thi-tsa", "collection-body-toan", "collection-body-doc-hieu", "collection-body-khoa-hoc", "collection-body-de-thi-thpt", "collection-body-thpt-ngu-van", "collection-body-thpt-toan", "collection-body-thpt-ngoai-ngu", "collection-body-thpt-lich-su", "collection-body-thpt-vat-ly", "collection-body-thpt-hoa-hoc", "collection-body-thpt-sinh-hoc", "collection-body-thpt-dia-ly", "collection-body-thpt-giao-duc-kinh-te-va-phap-luat", "collection-body-thpt-tin-hoc", "collection-body-thpt-cong-nghe", "collection-body-de-thi-hsa", "collection-body-de-thi-vact"];
   function show(id, on) {
     var el = document.getElementById(id);
     if (!el) return;
@@ -10649,7 +10696,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 </script>
 <script>
 /* ═══ SUB-TAB TỪNG MÔN TRONG KHUNG NHÌN THI THỬ ═══
-   Hàng sub-tab ở đầu khối Thi thử: TSA / HSA / 11 môn THPT (đúng thứ tự brief).
+   Hàng sub-tab ở đầu khối Thi thử: TSA / HSA / V-ACT / 11 môn THPT (đúng thứ tự brief).
    Bấm tab nào chỉ hiện đúng phần đó; mặc định TSA. Mỗi môn THPT có đề được thêm
    1 nút "Thi thử ngẫu nhiên" phía trên lưới thẻ, dùng chung hàm bốc đề theo môn:
    ưu tiên đề chưa làm (theo Lịch sử, bản ghi thpt:true), làm hết thì bốc lại toàn
@@ -10662,7 +10709,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     ["ngu-van", "Ngữ văn"], ["ngoai-ngu", "Tiếng Anh"], ["lich-su", "Lịch sử"], ["dia-ly", "Địa lý"],
     ["giao-duc-kinh-te-va-phap-luat", "Giáo dục kinh tế và pháp luật"], ["tin-hoc", "Tin học"], ["cong-nghe", "Công nghệ"]
   ];
-  var TABS = [["tsa", "TSA"], ["hsa", "HSA"]].concat(SUBJECTS);
+  var TABS = [["tsa", "TSA"], ["hsa", "HSA"], ["vact", "V-ACT"]].concat(SUBJECTS);
 
   var style = document.createElement("style");
   style.textContent = ".tsa-subtabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;-webkit-overflow-scrolling:touch}"
@@ -10707,11 +10754,12 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     host.hidden = false; host.style.display = "";
     var tt = toggleFor("collection-body-thi-thu");
     if (tt) tt.setAttribute("aria-expanded", "true");
-    var isTsa = key === "tsa", isHsa = key === "hsa";
+    var isTsa = key === "tsa", isHsa = key === "hsa", isVact = key === "vact";
     group("collection-body-de-thi-tsa", isTsa); show(wideCard, isTsa);
     group("collection-body-de-thi-hsa", isHsa);
-    group("collection-body-de-thi-thpt", !isTsa && !isHsa);
-    if (!isTsa && !isHsa) SUBJECTS.forEach(function (s) { group("collection-body-thpt-" + s[0], s[0] === key); });
+    group("collection-body-de-thi-vact", isVact);
+    group("collection-body-de-thi-thpt", !isTsa && !isHsa && !isVact);
+    if (!isTsa && !isHsa && !isVact) SUBJECTS.forEach(function (s) { group("collection-body-thpt-" + s[0], s[0] === key); });
   }
   window.TSA_SET_SUBTAB = setSubTab;
 
@@ -10763,12 +10811,15 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 })();
 </script>
 <script>
-/* ═══ BOT GIA SƯ GEMINI — V1 ═══
+/* ═══ BOT GIA SƯ GEMINI — V2 ═══
    Bot gia sư TSA/THPT (tiếng Việt): gợi ý từng bước, không lộ đáp án ngay.
-   CHỈ hiện ở Trang chủ + các màn kết quả/xem lại sau khi nộp — TUYỆT ĐỐI
-   không hiện trong phòng thi (giới thiệu / đang làm bài / chuyển phần của
-   cả 3 khối TSA/THPT/HSA): khối này chỉ đọc class "hidden" của các view để
+   V2: luật BLACKLIST — hiện ở MỌI màn (Trang chủ, Tin tức, Thi thử, Học,
+   Lịch sử, Tài khoản, kết quả/xem lại) TRỪ phòng thi; TUYỆT ĐỐI không
+   hiện trong phòng thi (giới thiệu / đang làm bài / chuyển phần của cả 3
+   khối TSA/THPT/HSA): khối này chỉ đọc class "hidden" của các view để
    ẩn/hiện nút chat, không chạm logic thi/chấm/lịch sử/nav/auth/timer.
+   Nút "Hỏi bot" ở mục Học (phòng luyện Dạng + tra cứu mã câu) gửi kèm
+   ẢNH của đúng câu đó (ctx.imgs, data URI gốc) dưới dạng part inline_data.
    Key: danh sách HỢP NHẤT qua resolveKeys() — điểm truy cập duy nhất:
    đọc hook window.TSA_GEMINI_KEYS_STORE.read() TRƯỚC (bản port triển
    khai bằng Firestore doc config/geminiKeys, field keys; shell không có
@@ -10782,12 +10833,17 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
    hiện khi đã đăng nhập): chỉ hiện khóa RÚT GỌN "AIza…xxxx / AQ.A…xxxx", không bao
    giờ render/log khóa đầy đủ, không lưu khóa vào localStorage. Chỉ email
    chủ sở hữu (window.TSA_GEMINI_OWNER_EMAIL trong gemini-config.js) mới
-   Thêm/Xóa được qua hook write(keys); rỗng = bảng chỉ xem.
+   Thêm/Xóa được qua hook write(keys); rỗng = bảng chỉ xem. HIỆN ĐANG ẨN
+   HẲN bằng hằng TSA_GEMINI_KEYS_VISIBLE = false ở mục bảng khóa bên
+   dưới (không hiện với bất kỳ tài khoản nào, kể cả chủ sở hữu) — đặt
+   lại true để mở khi user bảo mở; bot vẫn đọc khóa đã lưu như cũ.
    Giới hạn 50 tin/ngày/người (localStorage theo ngày); lịch sử chat chỉ
    localStorage, không Firestore. Nút "Hỏi bot" từng câu ở màn xem lại do
    các hàm render xem lại chèn qua window.TSA_BOT_ASK_HTML(ctx) — ctx chứa
    đề bài + đáp án đã chọn + đáp án đúng + LỜI GIẢI CHI TIẾT có sẵn trên
-   web, gửi kèm làm căn cứ cho bot. */
+   web, gửi kèm làm căn cứ cho bot. ctx của mục Học còn kèm ht:true và
+   imgs[] (data URI ảnh của đúng câu đó) — khi gửi, mỗi ảnh thành 1 part
+   inline_data ngay sau part text trong cùng contents. */
 (function () {
   "use strict";
   /* Nạp gemini-config.js (đặt cạnh index.html, chứa window.TSA_GEMINI_KEYS)
@@ -10806,8 +10862,13 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   var LS_USE = "tsa-bot-usage-v1";
   var LS_KEY = "tsa-bot-keyidx-v1";
   var SYSTEM_PROMPT = "Bạn là gia sư luyện thi TSA (kỳ thi Đánh giá tư duy) và THPT Quốc gia, trả lời bằng tiếng Việt. Nguyên tắc bắt buộc: (1) Gợi ý từng bước và đặt câu hỏi dẫn dắt để học sinh tự tìm ra cách làm; KHÔNG cho đáp án ngay — chỉ nêu đáp án khi học sinh hỏi thẳng đáp án, hoặc sau vài lượt gợi ý mà học sinh vẫn chưa làm được. (2) Khi được cung cấp đề bài kèm LỜI GIẢI CHI TIẾT có sẵn, hãy bám sát lời giải đó làm căn cứ chính, không tự nghĩ ra đáp án khác mâu thuẫn với nó. (3) Nếu không chắc chắn hoặc thiếu dữ kiện, hãy nói rõ là chưa chắc thay vì bịa. (4) Trả lời ngắn gọn, rõ ràng, thân thiện, theo từng bước ngắn; giải thích khái niệm khi học sinh hỏi lý thuyết và trả lời các câu hỏi chung về kỳ thi TSA/THPT.";
-  var ALLOWED_VIEWS = ["view-home", "view-result", "view-review", "view-history-review", "view-thpt-result", "view-thpt-review", "view-hsa-result", "view-hsa-review"];
   var ALL_VIEWS = ["view-home", "view-brief", "view-exam", "view-stagebreak", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review", "view-hsa-brief", "view-hsa-exam", "view-hsa-stagebreak", "view-hsa-result", "view-hsa-review"];
+  /* V2 — luật BLACKLIST: bot hiện ở MỌI màn trừ phòng thi. Nhóm view
+     phòng thi suy từ chính ALL_VIEWS ở trên: đúng các view brief/exam/
+     stagebreak của 3 khối TSA/THPT/HSA (cùng họ view với EXAM_VIEWS /
+     IN_EXAM_VIEWS của khối nút thoát phòng thi). Màn kết quả/xem lại
+     không thuộc nhóm này nên bot vẫn hiện ở đó như V1. */
+  var ROOM_VIEWS = ALL_VIEWS.filter(function (id) { return /(brief|exam|stagebreak)/.test(id); });
 
   /* ---------- CSS (chỉ trong phạm vi #tsa-bot-root + nút Hỏi bot) ---------- */
   var css = ""
@@ -10953,8 +11014,10 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   var lastPrompt = "";
   var welcomed = false;
 
-  /* Các hàm render xem lại chèn nút "Hỏi bot" qua đây: ctx = {label,
-     passage, text, options[], statements[], yours, correct, expl, hist}. */
+  /* Các hàm render xem lại + render Học Toán chèn nút "Hỏi bot" qua đây:
+     ctx = {label, passage, text, options[], statements[], yours, correct,
+     expl, hist} — ctx Học còn có ht:true và imgs[] (data URI ảnh của
+     đúng câu đó, gửi kèm dạng inline_data). */
   window.TSA_BOT_ASK_HTML = function (ctx) {
     CTXS.push(ctx || {});
     return '<div class="tsa-bot-ask-row"><button type="button" class="tsa-bot-ask" data-bot-ctx="' + (CTXS.length - 1) + '">Hỏi bot</button></div>';
@@ -10962,7 +11025,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 
   /* ---------- Hiển thị theo màn (ẩn tuyệt đối trong phòng thi) ---------- */
   function vis(id) { var el = document.getElementById(id); return !!el && !el.classList.contains("hidden"); }
-  function botAllowed() { return ALLOWED_VIEWS.some(vis); }
+  function botAllowed() { return !ROOM_VIEWS.some(vis); }
   function syncBot() {
     var on = botAllowed();
     root.classList.toggle("bot-off", !on);
@@ -10988,7 +11051,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   function renderMsg(r, t, note) {
     var dv = document.createElement("div");
     dv.className = "tsa-bot-msg " + r;
-    dv.innerHTML = fmtBotText(t) + (note ? '<div class="tsa-bot-note">Đối chiếu với lời giải trong phần xem lại.</div>' : "");
+    dv.innerHTML = fmtBotText(t) + (note ? '<div class="tsa-bot-note">' + (typeof note === "string" ? escHtml(note) : "Đối chiếu với lời giải trong phần xem lại.") + "</div>" : "");
     msgsEl.appendChild(dv);
     msgsEl.scrollTop = msgsEl.scrollHeight;
     return dv;
@@ -11016,20 +11079,35 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     return parts.join("\n");
   }
   function ctxBlock(ctx) {
-    var lines = ["NGỮ CẢNH: Học sinh đang xem lại bài sau khi nộp và bấm nút hỏi về một câu cụ thể. Hãy đối chiếu với lời giải trong phần xem lại được cung cấp dưới đây."];
+    var lines = [ctx.ht
+      ? "NGỮ CẢNH: Học sinh đang học trong mục Học Toán và bấm nút hỏi về một câu cụ thể. Hãy đối chiếu với lời giải chi tiết được cung cấp dưới đây."
+      : "NGỮ CẢNH: Học sinh đang xem lại bài sau khi nộp và bấm nút hỏi về một câu cụ thể. Hãy đối chiếu với lời giải trong phần xem lại được cung cấp dưới đây."];
     lines.push("Câu hỏi về: " + (ctx.label || "một câu trong bài"));
     var stem = composeStem(ctx);
     if (stem) lines.push("Đề bài:\n" + stem);
     else if (ctx.hist) lines.push("Đề bài: (bản ghi xem lại từ Lịch sử không lưu đề bài — hãy dựa chủ yếu vào đáp án và lời giải chi tiết bên dưới)");
+    if (ctx.imgs && ctx.imgs.length) lines.push("Câu này có hình ảnh đính kèm trong chính tin nhắn này (hình của đúng câu này) — hãy nhìn hình khi giải thích.");
     var yours = plain(ctx.yours); if (yours) lines.push("Đáp án học sinh đã chọn: " + yours);
     var correct = plain(ctx.correct); if (correct) lines.push("Đáp án đúng: " + correct);
     var expl = plain(ctx.expl); if (expl) lines.push("Lời giải chi tiết có sẵn trên web (căn cứ chính, bám sát nội dung này):\n" + expl);
     return lines.join("\n");
   }
+  /* Ảnh của đúng câu đang hỏi (ctx.imgs: data URI gốc lấy từ dữ liệu của
+     câu) -> các part inline_data của Gemini, tách mime_type + base64 từ
+     tiền tố data URI, giữ nguyên bytes gốc. Câu không có ảnh -> []. */
+  function ctxImageParts(ctx) {
+    var out = [];
+    if (!ctx || !Array.isArray(ctx.imgs)) return out;
+    ctx.imgs.forEach(function (src) {
+      var m = /^data:([^;,]+);base64,([\s\S]+)$/.exec(String(src || ""));
+      if (m) out.push({ inline_data: { mime_type: m[1], data: m[2] } });
+    });
+    return out;
+  }
   function setCtx(ctx) {
     curCtx = ctx || null;
     if (curCtx) {
-      ctxTextEl.textContent = "Đang hỏi về " + (curCtx.label || "câu này") + " — đối chiếu với lời giải trong phần xem lại";
+      ctxTextEl.textContent = "Đang hỏi về " + (curCtx.label || "câu này") + (curCtx.ht ? " — đối chiếu với lời giải trong mục Học" : " — đối chiếu với lời giải trong phần xem lại");
       ctxEl.hidden = false;
     } else ctxEl.hidden = true;
   }
@@ -11043,7 +11121,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     resolveKeys(function () { syncQuota(); }); /* đọc khóa hợp nhất khi mở chat */
     if (!welcomed && !msgs.length) {
       welcomed = true;
-      addMsg("b", "Chào bạn! Mình là gia sư TSA/THPT. Bạn có thể hỏi gợi ý cách làm khi bí, nhờ giải thích khái niệm, hoặc bấm nút \"Hỏi bot\" ở từng câu trong phần xem lại để mình chữa câu sai dựa trên lời giải có sẵn.", { tmp: true });
+      addMsg("b", "Chào bạn! Mình là gia sư TSA/THPT. Bạn có thể hỏi gợi ý cách làm khi bí, nhờ giải thích khái niệm, hoặc bấm nút \"Hỏi bot\" ở từng câu trong phần xem lại và mục Học để mình chữa câu đó dựa trên lời giải có sẵn (kèm hình của câu nếu có).", { tmp: true });
     }
     if (inputEl.focus) inputEl.focus();
     msgsEl.scrollTop = msgsEl.scrollHeight;
@@ -11119,7 +11197,10 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
          1 lần/tin; chỉ 429/hết quota mới chuyển key tiếp theo, lỗi khác
          dừng ngay như cũ. Hết danh sách -> báo bận. */
       var startAt = (goodKeyIdx >= 0 && goodKeyIdx < keys.length) ? goodKeyIdx : 0;
-      var body = JSON.stringify({ contents: [{ parts: [{ text: lastPrompt }] }] });
+      /* Part text trước, rồi tới các part inline_data ảnh của đúng câu
+         đang hỏi (nếu ctx có ảnh); câu không ảnh -> payload như V1. */
+      var parts = [{ text: lastPrompt }].concat(ctxImageParts(curCtx));
+      var body = JSON.stringify({ contents: [{ parts: parts }] });
       function tryKey(pos) {
         var ki = (startAt + pos) % keys.length;
         var url = "https://generativelanguage.googleapis.com/v1beta/models/" + BOT_MODEL + ":generateContent?key=" + encodeURIComponent(keys[ki]);
@@ -11139,7 +11220,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
           try { out = (data.candidates[0].content.parts || []).map(function (p) { return p.text || ""; }).join(""); } catch (e) { out = ""; }
           if (!out) throw { busy: false };
           var u2 = usage(); u2.count += 1; lsSet(LS_USE, u2);
-          addMsg("b", out, { note: !!curCtx });
+          addMsg("b", out, { note: curCtx ? (curCtx.ht ? "Đối chiếu với lời giải có sẵn trong mục Học." : true) : false });
           syncQuota();
         })
         .catch(function (err) { addError(!!(err && err.busy)); })
@@ -11171,6 +11252,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
      Thêm/Xóa chỉ dành cho email chủ sở hữu (TSA_GEMINI_OWNER_EMAIL) và
      ghi qua hook store (bản port -> Firestore config/geminiKeys); hook
      vắng mặt thì danh sách chỉ áp dụng trong phiên đang mở. */
+  /* Bảng quản lý khóa đang ẨN HẲN theo yêu cầu của user (2026-12-01):
+     không hiện với bất kỳ tài khoản nào, kể cả chủ sở hữu. Đặt
+     TSA_GEMINI_KEYS_VISIBLE = true để mở lại khi user bảo mở. Code
+     bảng + hook store giữ nguyên; bot vẫn đọc khóa đã lưu như cũ. */
+  var TSA_GEMINI_KEYS_VISIBLE = false;
   var gkSec = document.getElementById("tsa-gemini-keys");
   var gkList = document.getElementById("tsa-gk-list");
   var gkEmpty = document.getElementById("tsa-gk-empty");
@@ -11225,7 +11311,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   }
   function renderKeyPanel() {
     if (!gkSec) return;
-    var on = keysAuthed();
+    var on = TSA_GEMINI_KEYS_VISIBLE && keysAuthed();
     gkSec.hidden = !on;
     gkSec.style.display = on ? "" : "none";
     if (!on) return;
