@@ -10301,12 +10301,15 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 </script>
 <script>
 /* ═══ ĐIỀU HƯỚNG 5 MỤC + CỔNG ĐĂNG NHẬP ═══
-   Khung nhìn: Thi thử / Học / Lịch sử / Tài khoản chỉ ẩn–hiện khối cha, giữ nguyên id/handler bên trong.
+   Khung nhìn: Trang chủ / Thi thử / Học / Lịch sử / Tài khoản chỉ ẩn–hiện khối cha, giữ nguyên id/handler bên trong.
+   Trang chủ = đúng trạng thái tải trang lần đầu (mọi khối chính hiện, panel Tài khoản ẩn), chuyển ngay
+   trong trang — KHÔNG tải lại trang (tránh lóe tường đăng nhập khi Firebase khởi tạo lại).
    Cổng đăng nhập: window.TSA_SET_AUTHED(true/false) + class tsa-locked trên body.
    Mặc định (chưa ai gọi TSA_SET_AUTHED) app hiện bình thường. Bản port nối Firebase qua các hook
    window.TSA_AUTH_LOGIN(email, password) / TSA_AUTH_LOGOUT() / TSA_AUTH_SWITCH() — file gốc không có logic Firebase. */
 (function () {
   var VIEW_SECTIONS = {
+    home: ["sec-thithu", "sec-hoctoan", "sec-download", "tsa-demo-card", "sec-history"],
     thithu: ["sec-thithu"],
     hoc: ["sec-hoctoan"],
     history: ["sec-history"],
@@ -10344,7 +10347,10 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   document.querySelectorAll("#home-nav [data-view]").forEach(function (b) {
     b.addEventListener("click", function () {
       var v = b.getAttribute("data-view");
-      if (v === "home") { location.reload(); return; }
+      if (v === "home") {
+        var homeEl = document.getElementById("view-home");
+        if (homeEl && homeEl.classList.contains("hidden") && typeof window.TSA_GO_HOME === "function") window.TSA_GO_HOME();
+      }
       setView(v);
     });
   });
@@ -10497,9 +10503,9 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     grid.parentNode.insertBefore(wrap, grid);
   });
 
-  /* ── Mở khung nhìn Thi thử → về tab TSA ── */
+  /* ── Mở khung nhìn Thi thử / Trang chủ → về tab TSA ── */
   document.querySelectorAll("#home-nav [data-view]").forEach(function (b) {
-    b.addEventListener("click", function () { if (b.getAttribute("data-view") === "thithu") setSubTab("tsa"); });
+    b.addEventListener("click", function () { if (b.getAttribute("data-view") === "thithu" || b.getAttribute("data-view") === "home") setSubTab("tsa"); });
   });
   var FOOT_THITHU = { "h-thithu": 1, "h-de-thi-thpt": 1, "h-de-thi-hsa": 1 };
   document.querySelectorAll("#site-footer [data-nav]").forEach(function (a) {
@@ -10507,7 +10513,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   });
   if (typeof window.TSA_SET_VIEW === "function") {
     var origSetView = window.TSA_SET_VIEW;
-    window.TSA_SET_VIEW = function (name) { origSetView(name); if (name === "thithu") setSubTab("tsa"); };
+    window.TSA_SET_VIEW = function (name) { origSetView(name); if (name === "thithu" || name === "home") setSubTab("tsa"); };
   }
 })();
 </script>
