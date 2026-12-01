@@ -1130,6 +1130,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <button class="btn btn-lg" id="tsa-btn-logout" type="button">Đăng xuất</button>
           <button class="btn btn-lg" id="tsa-btn-switch-account" type="button" style="margin-left:8px">Đổi tài khoản</button>
         </div>
+        <div class="wide-card" id="tsa-gemini-keys" hidden style="display:none">
+          <div class="wc-text" style="flex:1 1 100%">
+            <h3>Khóa API Gemini của bot gia sư</h3>
+            <p id="tsa-gk-note">Danh sách khóa bot đang dùng. Mỗi khóa chỉ hiện rút gọn (4 ký tự cuối) — khóa đầy đủ không bao giờ hiện trên màn hình.</p>
+            <ul id="tsa-gk-list"></ul>
+            <p id="tsa-gk-empty">Chưa có khóa nào trong danh sách.</p>
+            <div id="tsa-gk-form">
+              <input id="tsa-gk-input" type="text" placeholder="Dán khóa Gemini mới (bắt đầu bằng AIza…)" autocomplete="off" spellcheck="false" aria-label="Khóa Gemini mới">
+              <button class="btn" id="tsa-gk-add" type="button">Thêm khóa</button>
+            </div>
+            <p id="tsa-gk-msg" role="status"></p>
+          </div>
+        </div>
       </section>
       </div>
       <aside class="home-rail" id="home-rail" aria-label="Đếm ngược kỳ thi">
@@ -2703,6 +2716,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         if (q.explanation) html += '<div class="expl"><b>Lời giải</b>' + fmtMath(q.explanation) + "</div>";
         else if (q.section === "read") html += '<div class="expl"><b>Lời giải</b>Chưa có lời giải chi tiết</div>';
         else if (q.section === "sci") html += '<div class="expl"><b>Lời giải</b>' + (q.solImg ? '<img class="q-img" src="' + esc(q.solImg) + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy" />' : 'Chưa có lời giải chi tiết') + "</div>";
+        if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + (q.n != null ? q.n : i + 1), passage: q.passage || "", text: q.text || "", options: (q.options || []).map(function (o) { return o.label + ". " + (o.text || ""); }), statements: q.statements || [], yours: answerText(q, a), correct: hasKey(q) ? correctText(q) : "", expl: q.explanation || "" });
         html += "</article>";
         if (bucket) { bucket.items += html; bucket.shown++; }
       });
@@ -7031,11 +7045,14 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               var badge = r.ok === true ? '<span class="r-ok">Đúng</span>'
                 : r.ok === false ? '<span class="r-bad">Sai</span>'
                 : '<span class="r-none">Chưa có đáp án</span>';
+              var sol = historySolFor(solCodes, r);
+              var botBtn = (typeof window.TSA_BOT_ASK_HTML === "function")
+                ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: true, text: "", yours: fmtVal(r.u, r.t), correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
+                : "";
               html += '<tr><td class="num">' + (r.n + (shift[k] || 0)) + '</td>'
                 + '<td>' + escHtml(fmtVal(r.u, r.t)) + '</td>'
                 + '<td>' + (("c" in r) ? escHtml(fmtVal(r.c, r.t)) : '—') + '</td>'
-                + '<td>' + badge + '</td></tr>';
-              var sol = historySolFor(solCodes, r);
+                + '<td>' + badge + botBtn + '</td></tr>';
               if (sol.text) {
                 html += '<tr class="irt-sol"><td></td><td colspan="3"><b>Lời giải chi tiết:</b>' + solHtml(sol.text) + '</td></tr>';
               } else if (sol.img) {
@@ -9126,6 +9143,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               : '<p class="ans-line">Chưa viết bài làm cho câu này.</p>';
             if (q.dap_an) html += '<div class="expl"><b>Đáp án mẫu</b>' + thptSolHtml(q.dap_an) + "</div>";
             html += '<div class="expl"><b>Hướng dẫn chấm</b>' + thptSolHtml(q.loi_giai) + "</div>";
+            if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, text: q.de || "", yours: typeof a === "string" ? a : "", correct: q.dap_an || "", expl: q.loi_giai || "" });
             html += "</article>";
             buckets[q.part] += html;
             return;
@@ -9180,6 +9198,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             html += '<p class="ans-line">Số ý đúng: <b>' + r.correctCount + "/4</b> — đạt " + fmtPts(r.pts) + " điểm cho câu này.</p>";
           }
           html += '<div class="expl"><b>Lời giải chi tiết</b>' + thptSolHtml(q.loi_giai) + "</div>";
+          if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, passage: q.ngu_lieu || "", text: q.de || "", options: q.part === "I" ? (q.lua_chon || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }) : [], statements: q.part === "II" ? (q.menh_de || []) : [], yours: answerTextFor(q, a), correct: noAns ? "" : correctTextFor(q), expl: q.loi_giai || "" });
           html += "</article>";
           buckets[q.part] += html;
         });
@@ -9972,6 +9991,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + fmtM(correctText(q)) + "</b></p>";
         }
         if (q.giai) html += '<div class="expl"><b>Lời giải</b>' + solHtml(q.giai) + "</div>";
+        if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: q.text || "", options: (q.options || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }), yours: q.excluded ? "" : answerText(q, a), correct: q.excluded ? "" : correctText(q), expl: q.giai || "" });
         html += "</article>";
         return html;
       }
@@ -10609,6 +10629,534 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var origSetView = window.TSA_SET_VIEW;
     window.TSA_SET_VIEW = function (name) { origSetView(name); if (name === "thithu" || name === "home") setSubTab("tsa"); };
   }
+})();
+</script>
+<script>
+/* ═══ BOT GIA SƯ GEMINI — V1 ═══
+   Bot gia sư TSA/THPT (tiếng Việt): gợi ý từng bước, không lộ đáp án ngay.
+   CHỈ hiện ở Trang chủ + các màn kết quả/xem lại sau khi nộp — TUYỆT ĐỐI
+   không hiện trong phòng thi (giới thiệu / đang làm bài / chuyển phần của
+   cả 3 khối TSA/THPT/HSA): khối này chỉ đọc class "hidden" của các view để
+   ẩn/hiện nút chat, không chạm logic thi/chấm/lịch sử/nav/auth/timer.
+   Key: danh sách HỢP NHẤT qua resolveKeys() — điểm truy cập duy nhất:
+   đọc hook window.TSA_GEMINI_KEYS_STORE.read() TRƯỚC (bản port triển
+   khai bằng Firestore doc config/geminiKeys, field keys; shell không có
+   logic Firebase nên hook vắng mặt ở bản shell), lỗi/trống/vắng mặt thì
+   fallback DANH SÁCH window.TSA_GEMINI_KEYS từ gemini-config.js. Chỉ đọc
+   khi mở chat / bấm Gửi / hiển thị bảng khóa — không đọc liên tục. Gửi
+   tin thử các key theo thứ tự từ key đang tốt gần nhất, 429/hết quota
+   thì chuyển key tiếp theo (mỗi key tối đa 1 lần/tin); hết danh sách
+   mới báo bận. Chưa có key -> báo "bot chưa được cấu hình", không gọi API.
+   Bảng quản lý khóa nằm trong panel Tài khoản (#tsa-gemini-keys, chỉ
+   hiện khi đã đăng nhập): chỉ hiện khóa RÚT GỌN "AIza…xxxx", không bao
+   giờ render/log khóa đầy đủ, không lưu khóa vào localStorage. Chỉ email
+   chủ sở hữu (window.TSA_GEMINI_OWNER_EMAIL trong gemini-config.js) mới
+   Thêm/Xóa được qua hook write(keys); rỗng = bảng chỉ xem.
+   Giới hạn 20 tin/ngày/người (localStorage theo ngày); lịch sử chat chỉ
+   localStorage, không Firestore. Nút "Hỏi bot" từng câu ở màn xem lại do
+   các hàm render xem lại chèn qua window.TSA_BOT_ASK_HTML(ctx) — ctx chứa
+   đề bài + đáp án đã chọn + đáp án đúng + LỜI GIẢI CHI TIẾT có sẵn trên
+   web, gửi kèm làm căn cứ cho bot. */
+(function () {
+  "use strict";
+  /* Nạp gemini-config.js (đặt cạnh index.html, chứa window.TSA_GEMINI_KEYS)
+     bằng thẻ script chèn động NGAY ĐẦU khối này: bản dựng artifact chỉ đóng
+     gói index.html + assets/ nên thẻ <script src> tĩnh trỏ file ở thư mục gốc
+     sẽ làm gãy bước dựng; chèn động thì cây port vẫn nạp được file như thường.
+     Mọi chỗ đọc key đều đọc tại thời điểm bấm Gửi/mở chat nên nạp bất đồng bộ
+     không ảnh hưởng. */
+  var gcs = document.createElement("script");
+  gcs.src = "gemini-config.js";
+  gcs.async = false;
+  document.head.appendChild(gcs);
+  var BOT_MODEL = "gemini-3-flash-preview"; /* tên model — DUY NHẤT ở đây */
+  var DAILY_LIMIT = 20;
+  var LS_HIST = "tsa-bot-history-v1";
+  var LS_USE = "tsa-bot-usage-v1";
+  var LS_KEY = "tsa-bot-keyidx-v1";
+  var SYSTEM_PROMPT = "Bạn là gia sư luyện thi TSA (kỳ thi Đánh giá tư duy) và THPT Quốc gia, trả lời bằng tiếng Việt. Nguyên tắc bắt buộc: (1) Gợi ý từng bước và đặt câu hỏi dẫn dắt để học sinh tự tìm ra cách làm; KHÔNG cho đáp án ngay — chỉ nêu đáp án khi học sinh hỏi thẳng đáp án, hoặc sau vài lượt gợi ý mà học sinh vẫn chưa làm được. (2) Khi được cung cấp đề bài kèm LỜI GIẢI CHI TIẾT có sẵn, hãy bám sát lời giải đó làm căn cứ chính, không tự nghĩ ra đáp án khác mâu thuẫn với nó. (3) Nếu không chắc chắn hoặc thiếu dữ kiện, hãy nói rõ là chưa chắc thay vì bịa. (4) Trả lời ngắn gọn, rõ ràng, thân thiện, theo từng bước ngắn; giải thích khái niệm khi học sinh hỏi lý thuyết và trả lời các câu hỏi chung về kỳ thi TSA/THPT.";
+  var ALLOWED_VIEWS = ["view-home", "view-result", "view-review", "view-history-review", "view-thpt-result", "view-thpt-review", "view-hsa-result", "view-hsa-review"];
+  var ALL_VIEWS = ["view-home", "view-brief", "view-exam", "view-stagebreak", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-thpt-brief", "view-thpt-exam", "view-thpt-result", "view-thpt-review", "view-hsa-brief", "view-hsa-exam", "view-hsa-stagebreak", "view-hsa-result", "view-hsa-review"];
+
+  /* ---------- CSS (chỉ trong phạm vi #tsa-bot-root + nút Hỏi bot) ---------- */
+  var css = ""
+    + "#tsa-bot-root{position:fixed;right:16px;bottom:16px;z-index:900}"
+    + "#tsa-bot-root.bot-off{display:none!important}"
+    + "#tsa-bot-fab{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--blue,#145DA0);color:#fff;font:inherit;font-weight:700;font-size:14.5px;padding:12px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(11,42,76,.28)}"
+    + "#tsa-bot-fab:hover{background:var(--blue-dark,#0B4E8F)}"
+    + "#tsa-bot-panel{position:absolute;right:0;bottom:62px;width:min(384px,calc(100vw - 24px));height:min(560px,calc(100dvh - 124px));background:var(--surface,#fff);border:1px solid var(--line,#d3dbe4);border-radius:14px;box-shadow:0 18px 48px rgba(11,42,76,.25);display:flex;flex-direction:column;overflow:hidden}"
+    + "#tsa-bot-panel[hidden]{display:none}"
+    + ".tsa-bot-head{display:flex;align-items:flex-start;gap:10px;padding:13px 15px;border-bottom:1px solid var(--line,#d3dbe4);background:var(--blue-soft,#E7F0F8)}"
+    + ".tsa-bot-head b{font-size:15.5px;color:var(--blue-dark,#0B4E8F);display:block}"
+    + ".tsa-bot-head span{font-size:12.5px;color:var(--muted,#5b6b7f)}"
+    + "#tsa-bot-close{margin-left:auto;flex:none;border:1px solid var(--line,#d3dbe4);background:#fff;color:var(--ink,#152a42);width:30px;height:30px;border-radius:8px;cursor:pointer;font-size:16px;line-height:1}"
+    + "#tsa-bot-ctx{display:flex;align-items:center;gap:8px;margin:10px 12px 0;padding:8px 11px;background:#FFF7E0;border:1px solid #E8CF7A;border-radius:10px;font-size:13px;color:#6b5510}"
+    + "#tsa-bot-ctx[hidden]{display:none}"
+    + "#tsa-bot-ctx button{margin-left:auto;flex:none;border:0;background:none;cursor:pointer;font-size:15px;color:#6b5510;line-height:1;padding:2px}"
+    + "#tsa-bot-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:9px}"
+    + ".tsa-bot-msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14.5px;line-height:1.5;white-space:normal;word-break:break-word}"
+    + ".tsa-bot-msg.u{align-self:flex-end;background:var(--blue,#145DA0);color:#fff;border-bottom-right-radius:4px}"
+    + ".tsa-bot-msg.b{align-self:flex-start;background:#F1F5F9;color:var(--ink,#152a42);border:1px solid var(--line,#d3dbe4);border-bottom-left-radius:4px}"
+    + ".tsa-bot-msg.err{background:#FDECEC;border-color:#F2B8B8;color:#7a1f1f}"
+    + ".tsa-bot-note{margin-top:7px;padding-top:6px;border-top:1px dashed var(--line,#d3dbe4);font-size:12px;color:var(--muted,#5b6b7f);font-style:italic}"
+    + ".tsa-bot-retry{margin-top:8px;border:1px solid var(--blue,#145DA0);background:#fff;color:var(--blue,#145DA0);font:inherit;font-size:13px;font-weight:600;border-radius:8px;padding:5px 12px;cursor:pointer}"
+    + ".tsa-bot-loading{align-self:flex-start;color:var(--muted,#5b6b7f);font-size:13.5px;font-style:italic;padding:2px 4px}"
+    + ".tsa-bot-form{display:flex;gap:8px;padding:11px 12px;border-top:1px solid var(--line,#d3dbe4)}"
+    + "#tsa-bot-input{flex:1;resize:none;border:1px solid var(--line,#d3dbe4);border-radius:10px;padding:9px 11px;font:inherit;font-size:14.5px;color:var(--ink,#152a42);background:#fff;outline:none;max-height:96px}"
+    + "#tsa-bot-input:focus{border-color:var(--blue,#145DA0)}"
+    + "#tsa-bot-send{flex:none;border:0;cursor:pointer;background:var(--blue,#145DA0);color:#fff;font:inherit;font-weight:700;font-size:14.5px;border-radius:10px;padding:0 16px}"
+    + "#tsa-bot-send:disabled{opacity:.55;cursor:default}"
+    + ".tsa-bot-ask-row{margin-top:12px}"
+    + ".tsa-bot-ask{border:1.5px solid var(--blue,#145DA0);background:#fff;color:var(--blue,#145DA0);font:inherit;font-size:13.5px;font-weight:600;border-radius:999px;padding:6px 14px;cursor:pointer}"
+    + ".tsa-bot-ask:hover{background:var(--blue-soft,#E7F0F8)}"
+    + "td .tsa-bot-ask-row{margin-top:6px}"
+    + "#tsa-gk-list{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px}"
+    + ".tsa-gk-row{display:flex;align-items:center;gap:10px;border:1px solid var(--line,#d3dbe4);border-radius:10px;padding:8px 12px;font-size:14px;background:#fff}"
+    + ".tsa-gk-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;color:var(--ink,#152a42)}"
+    + ".tsa-gk-status{font-size:12.5px;color:var(--muted,#5b6b7f)}"
+    + ".tsa-gk-del{margin-left:auto;flex:none;border:1px solid #d9534f;background:#fff;color:#b02a27;font:inherit;font-size:13px;font-weight:600;border-radius:8px;padding:5px 12px;cursor:pointer}"
+    + ".tsa-gk-del:disabled{opacity:.45;cursor:default}"
+    + "#tsa-gk-form{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}"
+    + "#tsa-gk-input{flex:1;min-width:200px;border:1px solid var(--line,#d3dbe4);border-radius:10px;padding:9px 11px;font:inherit;font-size:14px;color:var(--ink,#152a42);background:#fff}"
+    + "#tsa-gk-add:disabled{opacity:.5;cursor:default}"
+    + "#tsa-gk-msg{font-size:13px;margin-top:8px;color:var(--muted,#5b6b7f)}"
+    + "#tsa-gk-msg.err{color:#b02a27}"
+    + "@media (max-width:480px){#tsa-bot-root{right:12px;bottom:12px}}";
+  var st = document.createElement("style");
+  st.textContent = css;
+  document.head.appendChild(st);
+
+  /* ---------- DOM ---------- */
+  var root = document.createElement("div");
+  root.id = "tsa-bot-root";
+  root.innerHTML = '<button type="button" id="tsa-bot-fab" aria-label="Mở chat với gia sư">'
+    + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>'
+    + "<span>Gia sư</span></button>"
+    + '<section id="tsa-bot-panel" hidden aria-label="Chat với gia sư TSA/THPT">'
+    + '<div class="tsa-bot-head"><div><b>Gia sư TSA · THPT</b><span id="tsa-bot-quota"></span></div>'
+    + '<button type="button" id="tsa-bot-close" aria-label="Đóng khung chat">×</button></div>'
+    + '<div id="tsa-bot-ctx" hidden><span id="tsa-bot-ctx-text"></span><button type="button" id="tsa-bot-ctx-x" aria-label="Bỏ ngữ cảnh câu hỏi">×</button></div>'
+    + '<div id="tsa-bot-msgs" aria-live="polite"></div>'
+    + '<form class="tsa-bot-form" id="tsa-bot-form"><textarea id="tsa-bot-input" rows="2" placeholder="Hỏi gia sư: gợi ý cách làm, giải thích khái niệm…" aria-label="Nhập câu hỏi cho gia sư"></textarea>'
+    + '<button type="submit" id="tsa-bot-send">Gửi</button></form>'
+    + "</section>";
+  document.body.appendChild(root);
+  var fab = document.getElementById("tsa-bot-fab");
+  var panel = document.getElementById("tsa-bot-panel");
+  var msgsEl = document.getElementById("tsa-bot-msgs");
+  var inputEl = document.getElementById("tsa-bot-input");
+  var sendBtn = document.getElementById("tsa-bot-send");
+  var quotaEl = document.getElementById("tsa-bot-quota");
+  var ctxEl = document.getElementById("tsa-bot-ctx");
+  var ctxTextEl = document.getElementById("tsa-bot-ctx-text");
+
+  /* ---------- Trạng thái + lưu trữ (chỉ localStorage) ---------- */
+  function lsGet(k) { try { var v = window.localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function lsSet(k, v) { try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function todayStr() { var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function usage() {
+    var u = lsGet(LS_USE);
+    if (!u || u.date !== todayStr() || typeof u.count !== "number") u = { date: todayStr(), count: 0 };
+    return u;
+  }
+  /* ---------- Xoay key: điểm truy cập danh sách key DUY NHẤT ---------- */
+  function cleanKeyList(list) {
+    if (!Array.isArray(list)) return [];
+    return list.map(function (k) { return String(k == null ? "" : k).trim(); }).filter(function (k) { return !!k; });
+  }
+  function configKeys() {
+    var src = Array.isArray(window.TSA_GEMINI_KEYS) ? window.TSA_GEMINI_KEYS : (window.TSA_GEMINI_KEY ? [window.TSA_GEMINI_KEY] : []);
+    return cleanKeyList(src);
+  }
+  /* Hook lưu trữ khóa do bản port triển khai (Firestore doc
+     config/geminiKeys, field keys): { read(): Promise<string[]>|string[],
+     write(keys): Promise|any }. Shell KHÔNG có logic Firebase nên hook
+     thường vắng mặt ở bản shell — khi đó dùng thẳng gemini-config.js. */
+  function keysStore() {
+    var s = window.TSA_GEMINI_KEYS_STORE;
+    return (s && typeof s.read === "function") ? s : null;
+  }
+  var mergedKeys = null; /* danh sách hợp nhất gần nhất; null = chưa đọc */
+  /* Đọc danh sách key HỢP NHẤT: hook store trước, lỗi/trống/vắng mặt ->
+     fallback gemini-config.js. Chỉ gọi khi mở chat / bấm Gửi / hiển thị
+     bảng khóa trong panel Tài khoản — không đọc liên tục. */
+  function resolveKeys(cb) {
+    var h = keysStore();
+    if (!h) { mergedKeys = configKeys(); cb(mergedKeys.slice()); return; }
+    var done = false;
+    function fin(list) {
+      if (done) return; done = true;
+      var clean = cleanKeyList(list);
+      mergedKeys = clean.length ? clean : configKeys();
+      cb(mergedKeys.slice());
+    }
+    try {
+      var r = h.read();
+      if (r && typeof r.then === "function") r.then(fin, function () { fin(null); });
+      else fin(r);
+    } catch (e) { fin(null); }
+  }
+  function botKeys() {
+    return mergedKeys ? mergedKeys.slice() : configKeys();
+  }
+  var goodKeyIdx = -1; /* key đang dùng tốt gần nhất (chỉ số trong botKeys()) */
+  (function loadGoodKey() {
+    var g = lsGet(LS_KEY);
+    if (g && g.date === todayStr() && typeof g.idx === "number") goodKeyIdx = g.idx;
+  })();
+  function rememberGoodKey(idx) {
+    goodKeyIdx = idx;
+    lsSet(LS_KEY, { date: todayStr(), idx: idx });
+  }
+  var msgs = [];
+  (function loadHist() {
+    var h = lsGet(LS_HIST);
+    if (Array.isArray(h)) msgs = h.filter(function (m) { return m && (m.r === "u" || m.r === "b") && typeof m.t === "string"; }).slice(-60);
+    msgs.forEach(function (m) { renderMsg(m.r, m.t, m.note); });
+  })();
+  function saveHist() { lsSet(LS_HIST, msgs.slice(-60)); }
+
+  var CTXS = [];
+  var curCtx = null;
+  var sending = false;
+  var lastPrompt = "";
+  var welcomed = false;
+
+  /* Các hàm render xem lại chèn nút "Hỏi bot" qua đây: ctx = {label,
+     passage, text, options[], statements[], yours, correct, expl, hist}. */
+  window.TSA_BOT_ASK_HTML = function (ctx) {
+    CTXS.push(ctx || {});
+    return '<div class="tsa-bot-ask-row"><button type="button" class="tsa-bot-ask" data-bot-ctx="' + (CTXS.length - 1) + '">Hỏi bot</button></div>';
+  };
+
+  /* ---------- Hiển thị theo màn (ẩn tuyệt đối trong phòng thi) ---------- */
+  function vis(id) { var el = document.getElementById(id); return !!el && !el.classList.contains("hidden"); }
+  function botAllowed() { return ALLOWED_VIEWS.some(vis); }
+  function syncBot() {
+    var on = botAllowed();
+    root.classList.toggle("bot-off", !on);
+    if (!on && !panel.hidden) panel.hidden = true;
+  }
+  syncBot();
+  if (window.MutationObserver) {
+    var bo = new MutationObserver(syncBot);
+    ALL_VIEWS.forEach(function (id) { var el = document.getElementById(id); if (el) bo.observe(el, { attributes: true, attributeFilter: ["class"] }); });
+  }
+
+  /* ---------- Văn bản ---------- */
+  function escHtml(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function plain(s) {
+    if (s == null) return "";
+    s = String(s);
+    if (s.indexOf("<") >= 0) { var dv = document.createElement("div"); dv.innerHTML = s; s = dv.textContent || ""; }
+    return s.replace(/\u00a0/g, " ").replace(/[ \t]+/g, " ").trim().slice(0, 4000);
+  }
+  function fmtBotText(t) {
+    return escHtml(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
+  }
+  function renderMsg(r, t, note) {
+    var dv = document.createElement("div");
+    dv.className = "tsa-bot-msg " + r;
+    dv.innerHTML = fmtBotText(t) + (note ? '<div class="tsa-bot-note">Đối chiếu với lời giải trong phần xem lại.</div>' : "");
+    msgsEl.appendChild(dv);
+    msgsEl.scrollTop = msgsEl.scrollHeight;
+    return dv;
+  }
+  function addMsg(r, t, opts) {
+    opts = opts || {};
+    var dv = renderMsg(r, t, opts.note);
+    if (opts.err) dv.classList.add("err");
+    if (!opts.tmp) { msgs.push({ r: r, t: t, note: !!opts.note }); saveHist(); }
+    return dv;
+  }
+  function syncQuota() {
+    if (!botKeys().length) { quotaEl.textContent = "Bot chưa được cấu hình"; return; }
+    quotaEl.textContent = "Còn " + Math.max(0, DAILY_LIMIT - usage().count) + "/" + DAILY_LIMIT + " lượt hỏi hôm nay";
+  }
+
+  /* ---------- Ngữ cảnh câu hỏi (từ nút "Hỏi bot" ở màn xem lại) ---------- */
+  function composeStem(ctx) {
+    var parts = [];
+    var pg = plain(ctx.passage), tx = plain(ctx.text);
+    if (pg) parts.push(pg);
+    if (tx) parts.push(tx);
+    if (Array.isArray(ctx.options) && ctx.options.length) parts.push(ctx.options.map(function (o) { return plain(o); }).join("\n"));
+    if (Array.isArray(ctx.statements) && ctx.statements.length) parts.push(ctx.statements.map(function (s, i) { return "abcd"[i] + ") " + plain(s); }).join("\n"));
+    return parts.join("\n");
+  }
+  function ctxBlock(ctx) {
+    var lines = ["NGỮ CẢNH: Học sinh đang xem lại bài sau khi nộp và bấm nút hỏi về một câu cụ thể. Hãy đối chiếu với lời giải trong phần xem lại được cung cấp dưới đây."];
+    lines.push("Câu hỏi về: " + (ctx.label || "một câu trong bài"));
+    var stem = composeStem(ctx);
+    if (stem) lines.push("Đề bài:\n" + stem);
+    else if (ctx.hist) lines.push("Đề bài: (bản ghi xem lại từ Lịch sử không lưu đề bài — hãy dựa chủ yếu vào đáp án và lời giải chi tiết bên dưới)");
+    var yours = plain(ctx.yours); if (yours) lines.push("Đáp án học sinh đã chọn: " + yours);
+    var correct = plain(ctx.correct); if (correct) lines.push("Đáp án đúng: " + correct);
+    var expl = plain(ctx.expl); if (expl) lines.push("Lời giải chi tiết có sẵn trên web (căn cứ chính, bám sát nội dung này):\n" + expl);
+    return lines.join("\n");
+  }
+  function setCtx(ctx) {
+    curCtx = ctx || null;
+    if (curCtx) {
+      ctxTextEl.textContent = "Đang hỏi về " + (curCtx.label || "câu này") + " — đối chiếu với lời giải trong phần xem lại";
+      ctxEl.hidden = false;
+    } else ctxEl.hidden = true;
+  }
+  document.getElementById("tsa-bot-ctx-x").addEventListener("click", function () { setCtx(null); });
+
+  /* ---------- Mở / đóng ---------- */
+  function openPanel() {
+    if (!botAllowed()) return;
+    panel.hidden = false;
+    syncQuota();
+    resolveKeys(function () { syncQuota(); }); /* đọc khóa hợp nhất khi mở chat */
+    if (!welcomed && !msgs.length) {
+      welcomed = true;
+      addMsg("b", "Chào bạn! Mình là gia sư TSA/THPT. Bạn có thể hỏi gợi ý cách làm khi bí, nhờ giải thích khái niệm, hoặc bấm nút \"Hỏi bot\" ở từng câu trong phần xem lại để mình chữa câu sai dựa trên lời giải có sẵn.", { tmp: true });
+    }
+    if (inputEl.focus) inputEl.focus();
+    msgsEl.scrollTop = msgsEl.scrollHeight;
+  }
+  fab.addEventListener("click", function () { if (panel.hidden) openPanel(); else panel.hidden = true; });
+  document.getElementById("tsa-bot-close").addEventListener("click", function () { panel.hidden = true; });
+  document.addEventListener("click", function (ev) {
+    var t = ev.target;
+    var b = t && t.closest ? t.closest("[data-bot-ctx]") : null;
+    if (!b) return;
+    var ctx = CTXS[parseInt(b.getAttribute("data-bot-ctx"), 10)];
+    if (!ctx) return;
+    setCtx(ctx);
+    openPanel();
+  });
+
+  /* ---------- Gửi tin ---------- */
+  function buildPrompt(text) {
+    var parts = [SYSTEM_PROMPT];
+    if (curCtx) parts.push(ctxBlock(curCtx));
+    var hist = msgs.slice(-6);
+    if (hist.length) parts.push("Hội thoại trước đó:\n" + hist.map(function (m) { return (m.r === "u" ? "Học sinh: " : "Gia sư: ") + m.t; }).join("\n"));
+    parts.push("Câu hỏi mới của học sinh: " + text);
+    return parts.join("\n\n");
+  }
+  function setLoading(on) {
+    sendBtn.disabled = on;
+    var old = document.getElementById("tsa-bot-loading");
+    if (old) old.remove();
+    if (on) {
+      var dv = document.createElement("div");
+      dv.className = "tsa-bot-loading";
+      dv.id = "tsa-bot-loading";
+      dv.textContent = "Gia sư đang trả lời…";
+      msgsEl.appendChild(dv);
+      msgsEl.scrollTop = msgsEl.scrollHeight;
+    }
+  }
+  function addError(busy) {
+    var dv = addMsg("b", busy ? "Bot đang bận, thử lại sau ít phút nhé." : "Có lỗi khi kết nối tới bot. Kiểm tra mạng rồi thử lại nhé.", { tmp: true, err: true });
+    var rb = document.createElement("button");
+    rb.type = "button";
+    rb.className = "tsa-bot-retry";
+    rb.textContent = "Thử lại";
+    rb.addEventListener("click", function () { dv.remove(); doSend(null, true); });
+    dv.appendChild(document.createElement("br"));
+    dv.appendChild(rb);
+  }
+  function doSend(text, isRetry) {
+    if (sending || !botAllowed()) return;
+    sending = true; /* chặn gửi trùng trong lúc đọc khóa hợp nhất */
+    resolveKeys(function (keys) {
+      if (!keys.length) {
+        sending = false;
+        addMsg("b", "Bot chưa được cấu hình nên chưa trả lời được. Bạn thông cảm và quay lại sau nhé!", { tmp: true });
+        syncQuota();
+        return;
+      }
+      var u = usage();
+      if (u.count >= DAILY_LIMIT) {
+        sending = false;
+        addMsg("b", "Bạn đã dùng hết " + DAILY_LIMIT + " lượt hỏi hôm nay rồi. Thử lại vào ngày mai nhé!", { tmp: true });
+        syncQuota();
+        return;
+      }
+      if (!isRetry) {
+        lastPrompt = buildPrompt(text);
+        addMsg("u", text);
+      }
+      if (!lastPrompt) { sending = false; return; }
+      setLoading(true);
+      /* Xoay key: thử lần lượt từ key đang tốt gần nhất, mỗi key tối đa
+         1 lần/tin; chỉ 429/hết quota mới chuyển key tiếp theo, lỗi khác
+         dừng ngay như cũ. Hết danh sách -> báo bận. */
+      var startAt = (goodKeyIdx >= 0 && goodKeyIdx < keys.length) ? goodKeyIdx : 0;
+      var body = JSON.stringify({ contents: [{ parts: [{ text: lastPrompt }] }] });
+      function tryKey(pos) {
+        var ki = (startAt + pos) % keys.length;
+        var url = "https://generativelanguage.googleapis.com/v1beta/models/" + BOT_MODEL + ":generateContent?key=" + encodeURIComponent(keys[ki]);
+        return fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: body }).then(function (res) {
+          if (res && res.status === 429) {
+            if (pos + 1 < keys.length) return tryKey(pos + 1);
+            throw { busy: true };
+          }
+          if (!res || !res.ok) throw { busy: false };
+          rememberGoodKey(ki);
+          return res.json();
+        });
+      }
+      tryKey(0)
+        .then(function (data) {
+          var out = "";
+          try { out = (data.candidates[0].content.parts || []).map(function (p) { return p.text || ""; }).join(""); } catch (e) { out = ""; }
+          if (!out) throw { busy: false };
+          var u2 = usage(); u2.count += 1; lsSet(LS_USE, u2);
+          addMsg("b", out, { note: !!curCtx });
+          syncQuota();
+        })
+        .catch(function (err) { addError(!!(err && err.busy)); })
+        .then(function () { sending = false; setLoading(false); });
+    });
+  }
+  document.getElementById("tsa-bot-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var text = inputEl.value.trim();
+    if (!text || sending) return;
+    inputEl.value = "";
+    doSend(text, false);
+  });
+  inputEl.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter" && !ev.shiftKey) {
+      ev.preventDefault();
+      var text = inputEl.value.trim();
+      if (!text || sending) return;
+      inputEl.value = "";
+      doSend(text, false);
+    }
+  });
+
+  /* ---------- Bảng quản lý khóa API (panel Tài khoản) ----------
+     Chỉ hiện khi đã đăng nhập (theo đúng trạng thái của shell: email ở
+     #tsa-account-email khác "Chưa đăng nhập" và body không bị khóa).
+     Mỗi dòng CHỈ hiện khóa rút gọn "AIza…xxxx" + trạng thái; khóa đầy đủ
+     không bao giờ vào DOM, không log ra console, không vào localStorage.
+     Thêm/Xóa chỉ dành cho email chủ sở hữu (TSA_GEMINI_OWNER_EMAIL) và
+     ghi qua hook store (bản port -> Firestore config/geminiKeys); hook
+     vắng mặt thì danh sách chỉ áp dụng trong phiên đang mở. */
+  var gkSec = document.getElementById("tsa-gemini-keys");
+  var gkList = document.getElementById("tsa-gk-list");
+  var gkEmpty = document.getElementById("tsa-gk-empty");
+  var gkNote = document.getElementById("tsa-gk-note");
+  var gkInput = document.getElementById("tsa-gk-input");
+  var gkAddBtn = document.getElementById("tsa-gk-add");
+  var gkMsg = document.getElementById("tsa-gk-msg");
+  function maskKey(k) { return k.length > 8 ? k.slice(0, 4) + "…" + k.slice(-4) : k.slice(0, 4) + "…"; }
+  function ownerEmail() { return String(window.TSA_GEMINI_OWNER_EMAIL || "").trim().toLowerCase(); }
+  function currentEmail() { var el = document.getElementById("tsa-account-email"); return el ? String(el.textContent || "").trim().toLowerCase() : ""; }
+  function keysAuthed() {
+    var em = currentEmail();
+    return !!em && em !== "chưa đăng nhập" && !document.body.classList.contains("tsa-locked");
+  }
+  function isOwner() { var o = ownerEmail(); return !!o && currentEmail() === o; }
+  function gkSay(text, isErr) {
+    if (!gkMsg) return;
+    gkMsg.textContent = text || "";
+    gkMsg.classList.toggle("err", !!isErr);
+  }
+  function paintKeyList(keys) {
+    if (!gkList) return;
+    var canEdit = isOwner();
+    var lockAll = !!ownerEmail() && !canEdit; /* có chủ mà không phải chủ -> khóa nút */
+    gkList.textContent = "";
+    keys.forEach(function (k, i) {
+      var li = document.createElement("li");
+      li.className = "tsa-gk-row";
+      var code = document.createElement("span");
+      code.className = "tsa-gk-code";
+      code.textContent = maskKey(k);
+      var st = document.createElement("span");
+      st.className = "tsa-gk-status";
+      st.textContent = (i === goodKeyIdx) ? "Đang dùng" : "Dự phòng";
+      var del = document.createElement("button");
+      del.type = "button";
+      del.className = "tsa-gk-del";
+      del.textContent = "Xóa";
+      del.disabled = lockAll;
+      del.setAttribute("data-gk-del", String(i));
+      del.setAttribute("aria-label", "Xóa khóa " + maskKey(k));
+      li.appendChild(code); li.appendChild(st); li.appendChild(del);
+      gkList.appendChild(li);
+    });
+    if (gkEmpty) gkEmpty.style.display = keys.length ? "none" : "";
+    if (gkAddBtn) gkAddBtn.disabled = lockAll;
+    if (gkNote) {
+      if (!ownerEmail()) gkNote.textContent = "Chưa cấu hình email chủ sở hữu — danh sách chỉ xem, chưa thêm/xóa được khóa.";
+      else if (canEdit) gkNote.textContent = "Bạn là chủ sở hữu: có thể thêm/xóa khóa. Mỗi khóa chỉ hiện rút gọn (4 ký tự cuối).";
+      else gkNote.textContent = "Chỉ chủ sở hữu mới thêm/xóa được khóa. Mỗi khóa chỉ hiện rút gọn (4 ký tự cuối).";
+    }
+  }
+  function renderKeyPanel() {
+    if (!gkSec) return;
+    var on = keysAuthed();
+    gkSec.hidden = !on;
+    gkSec.style.display = on ? "" : "none";
+    if (!on) return;
+    resolveKeys(function (keys) { paintKeyList(keys); });
+  }
+  function gkWrite(next, okText) {
+    var h = keysStore();
+    function fin() {
+      mergedKeys = next.slice();
+      paintKeyList(next);
+      syncQuota();
+      if (gkInput) gkInput.value = "";
+      gkSay(okText, false);
+    }
+    if (!h || typeof h.write !== "function") { fin(); return; }
+    try {
+      var r = h.write(next.slice());
+      if (r && typeof r.then === "function") r.then(fin, function () { gkSay("Không lưu được thay đổi, thử lại sau nhé.", true); });
+      else fin();
+    } catch (e) { gkSay("Không lưu được thay đổi, thử lại sau nhé.", true); }
+  }
+  function gkGuardEdit() {
+    if (!ownerEmail()) { gkSay("Chưa cấu hình email chủ sở hữu nên chưa thêm/xóa được khóa.", true); return false; }
+    if (!isOwner()) { gkSay("Chỉ chủ sở hữu mới thêm/xóa được khóa.", true); return false; }
+    return true;
+  }
+  if (gkAddBtn) gkAddBtn.addEventListener("click", function () {
+    if (!gkGuardEdit()) return;
+    var v = gkInput ? gkInput.value.trim() : "";
+    if (v.indexOf("AIza") !== 0 || v.length < 35 || v.length > 45) {
+      gkSay("Khóa chưa đúng định dạng: khóa Gemini bắt đầu bằng \"AIza\" và dài khoảng 39 ký tự.", true);
+      return;
+    }
+    resolveKeys(function (keys) {
+      if (keys.indexOf(v) >= 0) { gkSay("Khóa này đã có trong danh sách.", true); return; }
+      gkWrite(keys.concat([v]), "Đã thêm khóa " + maskKey(v) + ".");
+    });
+  });
+  if (gkList) gkList.addEventListener("click", function (ev) {
+    var t = ev.target;
+    var b = t && t.closest ? t.closest("[data-gk-del]") : null;
+    if (!b || b.disabled) return;
+    if (!gkGuardEdit()) return;
+    var idx = parseInt(b.getAttribute("data-gk-del"), 10);
+    resolveKeys(function (keys) {
+      if (!(idx >= 0 && idx < keys.length)) return;
+      var removed = keys[idx];
+      var next = keys.slice();
+      next.splice(idx, 1);
+      gkWrite(next, "Đã xóa khóa " + maskKey(removed) + ".");
+    });
+  });
+  renderKeyPanel();
+  if (window.MutationObserver) {
+    var emailEl = document.getElementById("tsa-account-email");
+    if (emailEl) new MutationObserver(renderKeyPanel).observe(emailEl, { childList: true, characterData: true, subtree: true });
+    new MutationObserver(renderKeyPanel).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    var acctPanel = document.getElementById("tsa-account-panel");
+    if (acctPanel) new MutationObserver(renderKeyPanel).observe(acctPanel, { attributes: true, attributeFilter: ["hidden", "style"] });
+  }
+
+  syncQuota();
 })();
 </script>
 <!-- TSA-FIREBASE-BEGIN -->

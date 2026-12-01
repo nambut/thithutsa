@@ -38,3 +38,51 @@ window.FIREBASE_CONFIG = {
 //   (modal-based, có bẫy confirm) sẽ bắt được ngay.
 // - Chốt chống gọi trùng __tsaGoHomeGuard (port 33) đã gỡ ở port 34 và
 //   không cần nữa: shell đã sửa tận gốc lỗi 2 handler.
+
+// Hook lưu trữ khóa Gemini cho bot gia sư (Port 35 — Gemini V1 gộp,
+// 2026-12-01): shell đọc window.TSA_GEMINI_KEYS_STORE.read() TRƯỚC, lỗi /
+// trống / vắng mặt thì fallback danh sách window.TSA_GEMINI_KEYS từ
+// gemini-config.js. Triển khai bằng Firestore doc config/geminiKeys,
+// field keys (mảng). Chỉ đọc khi mở chat / bấm Gửi / hiển thị bảng khóa.
+// - read(): mọi tài khoản đã đăng nhập đều đọc được (rule phía console cho
+//   phép read khi đã đăng nhập); doc chưa có / lỗi đọc -> [] (shell sẽ
+//   fallback config nên bot vẫn chạy bằng khóa trong gemini-config.js).
+// - write(keys): CHỈ email chủ sở hữu (window.TSA_GEMINI_OWNER_EMAIL, từ
+//   gemini-config.js — nambut678@gmail.com) mới ghi được; tài khoản khác /
+//   chưa đăng nhập / chưa cấu hình owner -> Promise.reject (panel báo
+//   "Không lưu được thay đổi" và không cập nhật danh sách). Rule Firestore
+//   phía console khóa thêm một lớp (user tự dán, port KHÔNG sửa
+//   firestore.rules).
+// - Đọc SDK lười (lazy) bên trong read()/write(): file này nạp TRƯỚC khối
+//   Firebase chính (khối mới initializeApp), nhưng read/write chỉ chạy khi
+//   người dùng mở chat/bấm Gửi/xem bảng khóa — lúc đó app đã khởi tạo xong.
+//   Không có SDK/app -> read() trả [] (fallback config), write() reject.
+window.TSA_GEMINI_KEYS_STORE = {
+  read: function () {
+    try {
+      var fb = window.firebase;
+      if (!fb || typeof fb.firestore !== "function") return Promise.resolve([]);
+      var db = fb.firestore();
+      return db.collection("config").doc("geminiKeys").get().then(function (doc) {
+        if (!doc || !doc.exists) return [];
+        var d = doc.data() || {};
+        var keys = Array.isArray(d.keys) ? d.keys : [];
+        return keys.map(function (k) { return String(k == null ? "" : k).trim(); }).filter(function (k) { return !!k; });
+      }, function () { return []; });
+    } catch (e) { return Promise.resolve([]); }
+  },
+  write: function (keys) {
+    try {
+      var owner = String(window.TSA_GEMINI_OWNER_EMAIL || "").trim().toLowerCase();
+      var fb = window.firebase;
+      if (!owner) return Promise.reject(new Error("owner email not configured"));
+      if (!fb || typeof fb.auth !== "function" || typeof fb.firestore !== "function") return Promise.reject(new Error("firebase not ready"));
+      var user = fb.auth().currentUser;
+      var email = user && user.email ? String(user.email).trim().toLowerCase() : "";
+      if (!email || email !== owner) return Promise.reject(new Error("not owner"));
+      var clean = (Array.isArray(keys) ? keys : []).map(function (k) { return String(k == null ? "" : k).trim(); }).filter(function (k) { return !!k; });
+      var db = fb.firestore();
+      return db.collection("config").doc("geminiKeys").set({ keys: clean }, { merge: true });
+    } catch (e) { return Promise.reject(e); }
+  }
+};
