@@ -1137,7 +1137,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             <ul id="tsa-gk-list"></ul>
             <p id="tsa-gk-empty">Chưa có khóa nào trong danh sách.</p>
             <div id="tsa-gk-form">
-              <input id="tsa-gk-input" type="text" placeholder="Dán khóa Gemini mới (bắt đầu bằng AIza…)" autocomplete="off" spellcheck="false" aria-label="Khóa Gemini mới">
+              <input id="tsa-gk-input" type="text" placeholder="Dán khóa Gemini mới (AQ.… hoặc AIza…)" autocomplete="off" spellcheck="false" aria-label="Khóa Gemini mới">
               <button class="btn" id="tsa-gk-add" type="button">Thêm khóa</button>
             </div>
             <p id="tsa-gk-msg" role="status"></p>
@@ -10648,7 +10648,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
    thì chuyển key tiếp theo (mỗi key tối đa 1 lần/tin); hết danh sách
    mới báo bận. Chưa có key -> báo "bot chưa được cấu hình", không gọi API.
    Bảng quản lý khóa nằm trong panel Tài khoản (#tsa-gemini-keys, chỉ
-   hiện khi đã đăng nhập): chỉ hiện khóa RÚT GỌN "AIza…xxxx", không bao
+   hiện khi đã đăng nhập): chỉ hiện khóa RÚT GỌN "AIza…xxxx / AQ.A…xxxx", không bao
    giờ render/log khóa đầy đủ, không lưu khóa vào localStorage. Chỉ email
    chủ sở hữu (window.TSA_GEMINI_OWNER_EMAIL trong gemini-config.js) mới
    Thêm/Xóa được qua hook write(keys); rỗng = bảng chỉ xem.
@@ -11035,7 +11035,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   /* ---------- Bảng quản lý khóa API (panel Tài khoản) ----------
      Chỉ hiện khi đã đăng nhập (theo đúng trạng thái của shell: email ở
      #tsa-account-email khác "Chưa đăng nhập" và body không bị khóa).
-     Mỗi dòng CHỈ hiện khóa rút gọn "AIza…xxxx" + trạng thái; khóa đầy đủ
+     Mỗi dòng CHỈ hiện khóa rút gọn "AIza…xxxx / AQ.A…xxxx" + trạng thái; khóa đầy đủ
      không bao giờ vào DOM, không log ra console, không vào localStorage.
      Thêm/Xóa chỉ dành cho email chủ sở hữu (TSA_GEMINI_OWNER_EMAIL) và
      ghi qua hook store (bản port -> Firestore config/geminiKeys); hook
@@ -11124,8 +11124,10 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   if (gkAddBtn) gkAddBtn.addEventListener("click", function () {
     if (!gkGuardEdit()) return;
     var v = gkInput ? gkInput.value.trim() : "";
-    if (v.indexOf("AIza") !== 0 || v.length < 35 || v.length > 45) {
-      gkSay("Khóa chưa đúng định dạng: khóa Gemini bắt đầu bằng \"AIza\" và dài khoảng 39 ký tự.", true);
+    var okFmt = (v.indexOf("AQ.") === 0 && v.length >= 40 && v.length <= 80) ||
+      (v.indexOf("AIza") === 0 && v.length >= 35 && v.length <= 45);
+    if (!okFmt) {
+      gkSay("Khóa chưa đúng định dạng: khóa Gemini bắt đầu bằng \"AQ.\" (dài 40–80 ký tự) hoặc \"AIza\" (dài 35–45 ký tự).", true);
       return;
     }
     resolveKeys(function (keys) {
