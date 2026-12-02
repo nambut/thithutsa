@@ -1125,6 +1125,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         </div>
       </section>
 
+      <section class="section-block" id="sec-hoc-ngu-van" aria-labelledby="h-hoc-ngu-van">
+        <button class="collection-toggle" type="button" data-collection="hoc-ngu-van" aria-expanded="false" aria-controls="collection-body-hoc-ngu-van">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-ngu-van">Ngữ văn</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-ngu-van" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
       <section class="section-block" id="sec-hoctoan" aria-labelledby="h-hoctoan">
         <button class="collection-toggle" type="button" data-collection="hoc-toan" aria-expanded="false" aria-controls="collection-body-hoc-toan">
           <span class="collection-toggle-text">
@@ -1157,6 +1170,123 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
 
             <div id="ht-parts"></div>
           </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-ngoai-ngu" aria-labelledby="h-hoc-ngoai-ngu">
+        <button class="collection-toggle" type="button" data-collection="hoc-ngoai-ngu" aria-expanded="false" aria-controls="collection-body-hoc-ngoai-ngu">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-ngoai-ngu">Ngoại ngữ</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-ngoai-ngu" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-lich-su" aria-labelledby="h-hoc-lich-su">
+        <button class="collection-toggle" type="button" data-collection="hoc-lich-su" aria-expanded="false" aria-controls="collection-body-hoc-lich-su">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-lich-su">Lịch sử</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-lich-su" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-vat-ly" aria-labelledby="h-hoc-vat-ly">
+        <button class="collection-toggle" type="button" data-collection="hoc-vat-ly" aria-expanded="false" aria-controls="collection-body-hoc-vat-ly">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-vat-ly">Vật lý</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-vat-ly" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-hoa-hoc" aria-labelledby="h-hoc-hoa-hoc">
+        <button class="collection-toggle" type="button" data-collection="hoc-hoa-hoc" aria-expanded="false" aria-controls="collection-body-hoc-hoa-hoc">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-hoa-hoc">Hóa học</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-hoa-hoc" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-sinh-hoc" aria-labelledby="h-hoc-sinh-hoc">
+        <button class="collection-toggle" type="button" data-collection="hoc-sinh-hoc" aria-expanded="false" aria-controls="collection-body-hoc-sinh-hoc">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-sinh-hoc">Sinh học</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-sinh-hoc" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-dia-ly" aria-labelledby="h-hoc-dia-ly">
+        <button class="collection-toggle" type="button" data-collection="hoc-dia-ly" aria-expanded="false" aria-controls="collection-body-hoc-dia-ly">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-dia-ly">Địa lý</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-dia-ly" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-gdcd" aria-labelledby="h-hoc-gdcd">
+        <button class="collection-toggle" type="button" data-collection="hoc-gdcd" aria-expanded="false" aria-controls="collection-body-hoc-gdcd">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-gdcd">Giáo dục kinh tế và pháp luật</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-gdcd" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-tin-hoc" aria-labelledby="h-hoc-tin-hoc">
+        <button class="collection-toggle" type="button" data-collection="hoc-tin-hoc" aria-expanded="false" aria-controls="collection-body-hoc-tin-hoc">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-tin-hoc">Tin học</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-tin-hoc" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+        </div>
+      </section>
+
+      <section class="section-block" id="sec-hoc-cong-nghe" aria-labelledby="h-hoc-cong-nghe">
+        <button class="collection-toggle" type="button" data-collection="hoc-cong-nghe" aria-expanded="false" aria-controls="collection-body-hoc-cong-nghe">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-hoc-cong-nghe">Công nghệ</span>
+            <span class="collection-meta">Đang cập nhật</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-hoc-cong-nghe" hidden>
+          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
         </div>
       </section>
 
@@ -10723,11 +10853,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     home: ["sec-thithu", "sec-hoctoan", "sec-download", "tsa-demo-card", "sec-history"],
     tintuc: ["sec-tintuc"],
     thithu: ["sec-thithu"],
-    hoc: ["sec-hoctoan"],
+    hoc: ["sec-hoc-ngu-van", "sec-hoctoan", "sec-hoc-ngoai-ngu", "sec-hoc-lich-su", "sec-hoc-vat-ly", "sec-hoc-hoa-hoc", "sec-hoc-sinh-hoc", "sec-hoc-dia-ly", "sec-hoc-gdcd", "sec-hoc-tin-hoc", "sec-hoc-cong-nghe"],
     history: ["sec-history"],
     account: ["tsa-account-panel"]
   };
-  var ALL_SECTIONS = ["sec-thithu", "sec-hoctoan", "sec-download", "tsa-demo-card", "sec-history", "tsa-account-panel", "sec-tintuc"];
+  var ALL_SECTIONS = ["sec-thithu", "sec-hoctoan", "sec-hoc-ngu-van", "sec-hoc-ngoai-ngu", "sec-hoc-lich-su", "sec-hoc-vat-ly", "sec-hoc-hoa-hoc", "sec-hoc-sinh-hoc", "sec-hoc-dia-ly", "sec-hoc-gdcd", "sec-hoc-tin-hoc", "sec-hoc-cong-nghe", "sec-download", "tsa-demo-card", "sec-history", "tsa-account-panel", "sec-tintuc"];
   var THITHU_BODIES = ["collection-body-thi-thu", "collection-body-de-thi-tsa", "collection-body-toan", "collection-body-doc-hieu", "collection-body-khoa-hoc", "collection-body-de-thi-thpt", "collection-body-thpt-ngu-van", "collection-body-thpt-toan", "collection-body-thpt-ngoai-ngu", "collection-body-thpt-lich-su", "collection-body-thpt-vat-ly", "collection-body-thpt-hoa-hoc", "collection-body-thpt-sinh-hoc", "collection-body-thpt-dia-ly", "collection-body-thpt-giao-duc-kinh-te-va-phap-luat", "collection-body-thpt-tin-hoc", "collection-body-thpt-cong-nghe", "collection-body-de-thi-hsa", "collection-body-de-thi-vact"];
   function show(id, on) {
     var el = document.getElementById(id);
