@@ -1207,12 +1207,34 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         <button class="collection-toggle" type="button" data-collection="hoc-vat-ly" aria-expanded="false" aria-controls="collection-body-hoc-vat-ly">
           <span class="collection-toggle-text">
             <span class="collection-title" id="h-hoc-vat-ly">Vật lý</span>
-            <span class="collection-meta">Đang cập nhật</span>
+            <span class="collection-meta">Luyện theo sách · không tính giờ · làm riêng từng đề</span>
           </span>
           <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
         </button>
         <div class="collection-body" id="collection-body-hoc-vat-ly" hidden>
-          <p>Nội dung đang được chuẩn bị, sẽ cập nhật sau.</p>
+          <div class="wide-card blue">
+            <div class="wc-text">
+              <h3>Tinh Hoa Lí Thuyết Vật Lí 12</h3>
+              <p>Vũ Ngọc Anh – Trần Quốc Tuấn – Đinh Hoàng Tùng (Mapstudy, NXB Dân Trí). Luyện theo từng đề lý thuyết của sách: mở một phần, chọn một đề để vào phòng luyện. Trong phòng luyện không có đồng hồ đếm ngược — cứ làm từng câu rồi bấm Kiểm tra để xem đáp án đúng và lời giải chi tiết theo mã câu hỏi.</p>
+              <div class="struct-strip">
+                <span class="struct-chip">7 phần</span>
+                <span class="struct-chip">78 đề</span>
+                <span class="struct-chip">Không tính giờ</span>
+                <span class="struct-chip">Không chấm điểm IRT</span>
+              </div>
+            </div>
+
+            <div class="vl-lookup">
+              <label class="ht-lookup-label" for="vl-lookup-input">Tra đáp án theo mã câu hỏi</label>
+              <div class="ht-lookup-row">
+                <input class="fill-input" id="vl-lookup-input" type="text" autocomplete="off" placeholder="Nhập mã câu hỏi, ví dụ VL12-D01-PI15 hoặc D01-PI15" />
+                <button class="btn btn-blue btn-lg" id="vl-lookup-btn" type="button">Tra cứu</button>
+              </div>
+              <div id="vl-lookup-result" aria-live="polite"></div>
+            </div>
+
+            <div id="vl-parts"></div>
+          </div>
         </div>
       </section>
 
@@ -1530,7 +1552,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       <div class="home-head" style="padding-bottom:0">
         <h1 style="font-size:27px" id="ht-practice-title">Phòng luyện</h1>
         <p id="ht-practice-sub"></p>
-        <span class="ht-practice-note">Phòng luyện theo dạng bài — không tính giờ, không chấm điểm IRT, kết quả luyện không lưu vào lịch sử thi.</span>
+        <span class="ht-practice-note">Phòng luyện — không tính giờ, không chấm điểm IRT, kết quả luyện không lưu vào lịch sử thi.</span>
       </div>
       <div id="ht-practice-list"></div>
       <div class="review-tools">
@@ -3085,6 +3107,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     window.TSA_CATALOG.hsa = [{"id":"de01","mon":"hsa","ten":"Đề 01","soCau":235,"thoiGian":null,"maDe":null},{"id":"de02","mon":"hsa","ten":"Đề 02","soCau":235,"thoiGian":null,"maDe":null},{"id":"de03","mon":"hsa","ten":"Đề 03","soCau":235,"thoiGian":null,"maDe":null},{"id":"de04","mon":"hsa","ten":"Đề 04","soCau":235,"thoiGian":null,"maDe":null},{"id":"de05","mon":"hsa","ten":"Đề 05","soCau":235,"thoiGian":null,"maDe":null},{"id":"de06","mon":"hsa","ten":"Đề 06","soCau":235,"thoiGian":null,"maDe":null},{"id":"de07","mon":"hsa","ten":"Đề 07","soCau":235,"thoiGian":null,"maDe":null},{"id":"de08","mon":"hsa","ten":"Đề 08","soCau":235,"thoiGian":null,"maDe":null},{"id":"de09","mon":"hsa","ten":"Đề 09","soCau":235,"thoiGian":null,"maDe":null},{"id":"de10","mon":"hsa","ten":"Đề 10","soCau":235,"thoiGian":null,"maDe":null},{"id":"de11","mon":"hsa","ten":"Đề 11","soCau":235,"thoiGian":null,"maDe":null},{"id":"de12","mon":"hsa","ten":"Đề 12","soCau":235,"thoiGian":null,"maDe":null},{"id":"de13","mon":"hsa","ten":"Đề 13","soCau":235,"thoiGian":null,"maDe":null},{"id":"de14","mon":"hsa","ten":"Đề 14","soCau":235,"thoiGian":null,"maDe":null},{"id":"de15","mon":"hsa","ten":"Đề 15","soCau":235,"thoiGian":null,"maDe":null},{"id":"de16","mon":"hsa","ten":"Đề 16","soCau":235,"thoiGian":null,"maDe":null},{"id":"de17","mon":"hsa","ten":"Đề 17","soCau":235,"thoiGian":null,"maDe":null},{"id":"de18","mon":"hsa","ten":"Đề 18","soCau":235,"thoiGian":null,"maDe":null},{"id":"de19","mon":"hsa","ten":"Đề 19","soCau":235,"thoiGian":null,"maDe":null},{"id":"de20","mon":"hsa","ten":"Đề 20","soCau":235,"thoiGian":null,"maDe":null}];
     window.TSA_CATALOG.vact = [{"id":"vact-2026-minh-hoa","mon":"vact","ten":"V-ACT 2026 — Đề minh họa","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so01","mon":"vact","ten":"Đề tham khảo số 01 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so02","mon":"vact","ten":"Đề tham khảo số 02 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so03","mon":"vact","ten":"Đề tham khảo số 03 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so4","mon":"vact","ten":"Đề tham khảo số 04 — Kỳ thi Đánh giá năng lực ĐHQG TP.HCM (APT) 2025","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so05","mon":"vact","ten":"Đề tham khảo số 5 — Kỳ thi Đánh giá năng lực APT 2025 (ĐHQG-HCM)","soCau":120,"thoiGian":150,"maDe":null},{"id":"vact-2025-tham-khao-so06","mon":"vact","ten":"Đề tham khảo số 6 — Kỳ thi Đánh giá năng lực APT 2025 (ĐHQG-HCM)","soCau":120,"thoiGian":150,"maDe":null}];
     window.TSA_CATALOG.hoctoan = [{"id":"CD01","ten":"Đại số tổ hợp","soCau":145},{"id":"CD02","ten":"Lượng giác","soCau":226},{"id":"CD03","ten":"Dãy số. Cấp số cộng. Cấp số nhân","soCau":205},{"id":"CD04","ten":"Giới hạn. Đạo hàm","soCau":197},{"id":"CD05","ten":"Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số","soCau":136},{"id":"CD06","ten":"Phương trình – Bất phương trình","soCau":189},{"id":"CD07","ten":"Nguyên hàm. Tích phân","soCau":150},{"id":"CD08","ten":"Hàm số mũ - Hàm số logarit","soCau":97},{"id":"CD09","ten":"Hình học phẳng và tọa độ trong mặt phẳng","soCau":168},{"id":"CD10","ten":"Hình học không gian","soCau":210},{"id":"CD11","ten":"Tọa độ trong không gian","soCau":204},{"id":"CD12","ten":"Thống kê","soCau":65},{"id":"CD13","ten":"Xác suất","soCau":161},{"id":"DT01","ten":"Các dạng bài đặc thù chung của các kì thi TSA, HSA, V-ACT","soCau":101},{"id":"DT02","ten":"Các dạng bài đặc thù của kì thi TSA","soCau":50},{"id":"DT03","ten":"Các dạng bài đặc thù của kì thi HSA","soCau":30},{"id":"DT04","ten":"Các dạng bài đặc thù của kì thi V-ACT","soCau":60}];
+    window.TSA_CATALOG.hocvatly = [{"id":"P1","ten":"Tổng ôn chương trình 10","soDe":10,"soCau":220},{"id":"P2","ten":"Tổng ôn chương trình 11","soDe":10,"soCau":220},{"id":"P3","ten":"Tổng ôn Vật lí nhiệt","soDe":10,"soCau":220},{"id":"P4","ten":"Tổng ôn Khí lí tưởng","soDe":10,"soCau":220},{"id":"P5","ten":"Tổng ôn Từ trường","soDe":9,"soCau":198},{"id":"P6","ten":"Tổng ôn Vật lí hạt nhân","soDe":10,"soCau":220},{"id":"P7","ten":"Tổng ôn THPT Quốc gia","soDe":19,"soCau":418}];
     window.TSA_LOADED_TSA = {};
     window.TSA_THPT_EXAMS = [];
     (function () {
@@ -3160,6 +3183,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             if (data.solutions) Object.keys(data.solutions).forEach(function (k) { window.TSA_HOCTOAN_SOLUTIONS[k] = data.solutions[k]; });
             if (data._img) Object.keys(data._img).forEach(function (k) { window.TSA_HOCTOAN_IMG[k] = data._img[k]; });
             if (typeof window.TSA_HOCTOAN_RELOAD === "function") window.TSA_HOCTOAN_RELOAD();
+          }
+          if (khoi === "hocvatly" && data) {
+            window.TSA_HOCVATLY_DATA = window.TSA_HOCVATLY_DATA || {};
+            window.TSA_HOCVATLY_SOLUTIONS = window.TSA_HOCVATLY_SOLUTIONS || {};
+            window.TSA_HOCVATLY_IMG = window.TSA_HOCVATLY_IMG || {};
+            if (data.data) window.TSA_HOCVATLY_DATA[id] = data.data;
+            if (data.solutions) Object.keys(data.solutions).forEach(function (k) { window.TSA_HOCVATLY_SOLUTIONS[k] = data.solutions[k]; });
+            if (data._img) Object.keys(data._img).forEach(function (k) { window.TSA_HOCVATLY_IMG[k] = data._img[k]; });
+            if (typeof window.TSA_HOCVATLY_RELOAD === "function") window.TSA_HOCVATLY_RELOAD();
           }
           return data;
         }).catch(function (err) {
@@ -8432,6 +8464,827 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
       };
       window.TSA_HOCTOAN_RELOAD = renderHome;
+    })();
+    </script>
+
+    <script>
+    /* TÁCH FILE: dữ liệu Học Vật lý nạp theo phần qua TSA_LOADER.ensure('hocvatly', mã) — điền TSA_HOCVATLY_DATA/SOLUTIONS/IMG trong loader. */
+    window.TSA_HOCVATLY_DATA = {};
+    window.TSA_HOCVATLY_SOLUTIONS = {};
+    window.TSA_HOCVATLY_IMG = {};
+    </script>
+
+    <script>
+    /* ════════════════════════════════════════════════════════════════════
+       HỌC VẬT LÝ — sách "Tinh Hoa Lí Thuyết Vật Lí 12" (Mapstudy): 7 phần,
+       mỗi phần gồm các đề luyện riêng (22 câu/đề: Phần I trắc nghiệm +
+       Phần II Đúng/Sai). Khung song song với Học Toán ở trên (bản sao đổi
+       tên HT_* -> VL_*), dùng CHUNG view phòng luyện #view-hoctoan nhưng
+       thẻ câu dùng thuộc tính data-vl-* riêng nên hai khung không chạm
+       handler của nhau. Không đồng hồ, không nộp bài, không IRT, không
+       ghi lịch sử. Hình trong đề là mô tả text "[Hình (PDF tr.N): ...]"
+       nằm nguyên trong trường "de" — không có ảnh crop (_img rỗng).
+       ════════════════════════════════════════════════════════════════════ */
+    (function () {
+      "use strict";
+      function $(id) { return document.getElementById(id); }
+      function esc(s) {
+        return String(s === null || s === undefined ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function vlImgTag(path) {
+        var src = (window.TSA_HOCVATLY_IMG || {})[path];
+        return src ? '<img class="q-img ht-img" src="' + src + '" alt="Hình minh họa câu hỏi" loading="lazy" />' : "[hinh: " + esc(path) + "]";
+      }
+      function vlImgRaw(html) {
+        return String(html).replace(/\[hinh:\s*([^\]]+)\]/g, function (m, p) { return vlImgTag(String(p).trim()); });
+      }
+      function math(t) {
+        var s = String(t === null || t === undefined ? "" : t);
+        var stash = [];
+        s = s.replace(/\[hinh:\s*([^\]]+)\]/g, function (m, p) { stash.push(String(p).trim()); return "\uE000" + (stash.length - 1) + "\uE001"; });
+        var h = typeof window.fmtMath === "function" ? window.fmtMath(s) : esc(s);
+        if (stash.length) {
+          h = h.replace(/\uE000(\d+)\uE001/g, function (m, i) { return vlImgTag(stash[parseInt(i, 10)]); });
+        }
+        return h;
+      }
+      function normText(t) { return String(t === null || t === undefined ? "" : t).trim().toLowerCase().replace(/\s+/g, " ").replace(/,/g, "."); }
+
+      /* ---------- Danh mục 7 phần theo mục lục sách ---------- */
+      var VL_PARTS = [
+        { key: "P1", so: 1, ten: "Tổng ôn chương trình 10" },
+        { key: "P2", so: 2, ten: "Tổng ôn chương trình 11" },
+        { key: "P3", so: 3, ten: "Tổng ôn Vật lí nhiệt" },
+        { key: "P4", so: 4, ten: "Tổng ôn Khí lí tưởng" },
+        { key: "P5", so: 5, ten: "Tổng ôn Từ trường" },
+        { key: "P6", so: 6, ten: "Tổng ôn Vật lí hạt nhân" },
+        { key: "P7", so: 7, ten: "Tổng ôn THPT Quốc gia" }
+      ];
+      var TYPE_LABEL = { single: "Trắc nghiệm", multi: "Chọn nhiều đáp án", tf: "Đúng / Sai", input: "Điền đáp án", drag: "Kéo thả" };
+      var PHAN_LABEL = { PI: "Phần I — Trắc nghiệm", PII: "Phần II — Đúng / Sai", PIII: "Phần III — Trả lời ngắn" };
+
+      /* ---------- Đọc dữ liệu theo hợp đồng ---------- */
+      function partData(part) {
+        var D = window.TSA_HOCVATLY_DATA || {};
+        return D[part.key] || null;
+      }
+      function deList(td) {
+        if (!td) return [];
+        var list = td.de || td.des || [];
+        return Array.isArray(list) ? list : [];
+      }
+      function cauList(de) {
+        if (!de) return [];
+        var list = de.cau || de.cau_hoi || de.questions || [];
+        return Array.isArray(list) ? list : [];
+      }
+      function normQ(raw) {
+        var q = {};
+        q.id = raw.id !== null && raw.id !== undefined ? String(raw.id) : (raw.ma !== null && raw.ma !== undefined ? String(raw.ma) : "");
+        q.so = raw.so !== null && raw.so !== undefined ? raw.so : (raw.n !== null && raw.n !== undefined ? raw.n : null);
+        q.loai = String(raw.loai || raw.type || "single").toLowerCase();
+        if (q.loai === "fill") q.loai = "input";
+        q.phan_cau = raw.phan_cau ? String(raw.phan_cau).toUpperCase() : "";
+        q.de = raw.de !== null && raw.de !== undefined ? String(raw.de) : String(raw.text || "");
+        q.doan = raw.doan || raw.passage || "";
+        q.anh = raw.anh || raw.img || "";
+        var lc = raw.lua_chon || raw.options || null;
+        q.options = [];
+        if (Array.isArray(lc)) {
+          lc.forEach(function (o, i) {
+            if (typeof o === "string") q.options.push({ label: "ABCD"[i] || String(i + 1), text: o });
+            else if (o) q.options.push({ label: String(o.label || o.id || ("ABCD"[i] || String(i + 1))), text: o.text !== null && o.text !== undefined ? String(o.text) : String(o.noi_dung || "") });
+          });
+        } else if (lc && typeof lc === "object") {
+          Object.keys(lc).sort().forEach(function (k) { q.options.push({ label: k, text: String(lc[k]) }); });
+        }
+        var st = raw.menh_de || raw.statements || [];
+        if (st && typeof st === "object" && !Array.isArray(st)) st = Object.keys(st).sort().map(function (k) { return st[k]; });
+        q.statements = (Array.isArray(st) ? st : []).map(function (s) {
+          return typeof s === "string" ? s : String((s && (s.text || s.noi_dung)) || "");
+        });
+        var bk = raw.ngan_hang || raw.bank || [];
+        q.bank = Array.isArray(bk) ? bk.map(String) : [];
+        q.fields = raw.fields || null;
+        q.dap_an = raw.dap_an !== undefined ? raw.dap_an : raw.answer;
+        q.giai = raw.giai || raw.explanation || null;
+        return q;
+      }
+      function solMap() {
+        var S = window.TSA_HOCVATLY_SOLUTIONS || {};
+        var map = {};
+        if (Array.isArray(S)) {
+          S.forEach(function (o) { if (o && o.id !== null && o.id !== undefined) map[String(o.id)] = o; });
+        } else {
+          Object.keys(S).forEach(function (k) { map[String(k)] = S[k]; });
+        }
+        return map;
+      }
+      function solFor(q, map) {
+        var s = map && q.id ? map[q.id] : null;
+        var giai = null, dap = null;
+        if (s) {
+          if (s.giai) giai = s.giai;
+          else if (s.loi_giai) giai = s.loi_giai;
+          if (s.dap_an !== undefined && s.dap_an !== null) dap = s.dap_an;
+        }
+        if (!giai && q.giai) giai = q.giai;
+        return { giai: giai, dap_an: dap };
+      }
+      function keyOf(q, map) {
+        if (q.dap_an !== undefined && q.dap_an !== null && q.dap_an !== "") return q.dap_an;
+        var s = solFor(q, map);
+        return s.dap_an;
+      }
+
+      /* ---------- Chấm từng câu (đúng logic các widget của web thi) ---------- */
+      function toBool(v) {
+        if (v === true) return true;
+        if (v === false) return false;
+        if (typeof v === "string") {
+          var s = v.trim().toLowerCase();
+          if (s === "đ" || s === "đúng" || s === "dung" || s === "d" || s === "true") return true;
+          if (s === "s" || s === "sai" || s === "false") return false;
+        }
+        return null;
+      }
+      function tfKey(key) {
+        if (Array.isArray(key)) return key.map(toBool);
+        if (key && typeof key === "object") return Object.keys(key).sort().map(function (k) { return toBool(key[k]); });
+        if (typeof key === "boolean") return [key];
+        if (typeof key === "string") {
+          var parts = key.split(/[\s;,\-–—|]+/).filter(function (x) { return x !== ""; });
+          if (parts.length >= 2) return parts.map(toBool);
+          var chars = key.replace(/\s/g, "").split("").map(toBool);
+          if (chars.length && chars.every(function (c) { return c !== null; })) return chars;
+        }
+        return null;
+      }
+      function multiKey(key) {
+        if (Array.isArray(key)) return key.map(function (x) { return String(x).toUpperCase(); }).sort();
+        if (typeof key === "string") return key.split(/[\s,;]+/).filter(function (x) { return x !== ""; }).map(function (x) { return x.toUpperCase(); }).sort();
+        return [String(key).toUpperCase()];
+      }
+      function blankCount(q) {
+        var m = String(q.de || "").match(/\{\{\d+\}\}/g);
+        if (m) return m.length;
+        if (Array.isArray(q.dap_an)) return q.dap_an.length;
+        return 1;
+      }
+      function inputFieldCount(q) {
+        if (Array.isArray(q.fields) && q.fields.length) return q.fields.length;
+        if (typeof q.fields === "number" && q.fields > 0) return q.fields;
+        var m = String(q.de || "").match(/\[\[input/g);
+        if (m) return m.length;
+        return 1;
+      }
+      function inputAccepted(q, key) {
+        var nf = inputFieldCount(q);
+        if (Array.isArray(key)) {
+          if (key.length && key.every(function (x) { return Array.isArray(x); })) return key.map(function (l) { return l.map(String); });
+          if (nf > 1 && key.length === nf) return key.map(function (x) { return [String(x)]; });
+          return [key.map(String)];
+        }
+        return [[String(key)]];
+      }
+      function gradeQ(q, a, map) {
+        var key = keyOf(q, map);
+        if (key === undefined || key === null || key === "") return { status: "nokey" };
+        if (q.loai === "single") {
+          if (a === null || a === undefined || a === "") return { status: "empty" };
+          return { status: String(a) === String(key) ? "ok" : "bad" };
+        }
+        if (q.loai === "multi") {
+          var want = multiKey(key);
+          var got = (Array.isArray(a) ? a : []).map(String).sort();
+          if (!got.length) return { status: "empty" };
+          return { status: want.length === got.length && want.every(function (v, i) { return v === got[i]; }) ? "ok" : "bad" };
+        }
+        if (q.loai === "tf") {
+          var k = tfKey(key);
+          if (!k || !k.length || k.some(function (v) { return v === null; })) return { status: "nokey" };
+          if (!Array.isArray(a) || a.every(function (v) { return v === null || v === undefined; })) return { status: "empty" };
+          var okTf = k.every(function (v, i) { return a[i] === v; });
+          return { status: okTf ? "ok" : "bad" };
+        }
+        if (q.loai === "input") {
+          var vals = Array.isArray(a) ? a : [a];
+          if (vals.every(function (v) { return String(v === null || v === undefined ? "" : v).trim() === ""; })) return { status: "empty" };
+          var acc = inputAccepted(q, key);
+          var okIn = acc.every(function (list, i) {
+            var v = normText(vals[i]);
+            return list.some(function (x) { return normText(x) === v; });
+          });
+          return { status: okIn ? "ok" : "bad" };
+        }
+        if (q.loai === "drag") {
+          var kd = Array.isArray(key) ? key : [key];
+          if (!Array.isArray(a) || a.every(function (v) { return !v; })) return { status: "empty" };
+          var okD = kd.every(function (v, i) { return normText(v) === normText(a[i] || ""); });
+          return { status: okD ? "ok" : "bad" };
+        }
+        return { status: "nokey" };
+      }
+      function fmtKey(q, map) {
+        var key = keyOf(q, map);
+        if (key === undefined || key === null || key === "") return "Chưa có đáp án";
+        if (q.loai === "single") {
+          var o = q.options.filter(function (x) { return x.label === String(key); })[0];
+          return String(key) + (o ? ". " + o.text : "");
+        }
+        if (q.loai === "multi") return multiKey(key).join(", ");
+        if (q.loai === "tf") {
+          var k = tfKey(key);
+          if (!k) return String(key);
+          return k.map(function (v, i) { return "(" + "abcd"[i] + ") " + (v === true ? "Đúng" : v === false ? "Sai" : "—"); }).join("; ");
+        }
+        if (q.loai === "input") {
+          return inputAccepted(q, key).map(function (list, i) { return "Ô " + (i + 1) + ": " + list[0]; }).join(" · ");
+        }
+        if (q.loai === "drag") {
+          return (Array.isArray(key) ? key : [key]).map(function (v, i) { return "Ô " + (i + 1) + ": " + v; }).join(" · ");
+        }
+        return String(key);
+      }
+      function fmtUserAnswer(q, a) {
+        if (a === null || a === undefined || a === "") return "— bỏ trống —";
+        if (q.loai === "single") {
+          var o = q.options.filter(function (x) { return x.label === String(a); })[0];
+          return String(a) + (o ? ". " + o.text : "");
+        }
+        if (q.loai === "multi") return (Array.isArray(a) ? a : [a]).slice().sort().join(", ") || "— bỏ trống —";
+        if (q.loai === "tf") {
+          if (!Array.isArray(a) || a.every(function (v) { return v === null || v === undefined; })) return "— bỏ trống —";
+          return a.map(function (v, i) { return "(" + "abcd"[i] + ") " + (v === true ? "Đúng" : v === false ? "Sai" : "—"); }).join("; ");
+        }
+        if (q.loai === "input") {
+          var vals = (Array.isArray(a) ? a : [a]).map(function (v) { return String(v === null || v === undefined ? "" : v).trim() || "—"; });
+          return vals.join(" · ");
+        }
+        if (q.loai === "drag") {
+          return (Array.isArray(a) ? a : []).map(function (v, i) { return "Ô " + (i + 1) + ": " + (v || "—"); }).join("; ") || "— bỏ trống —";
+        }
+        return String(a);
+      }
+      function solHtml(t) {
+        return String(t).split(/\n{2,}/).map(function (p) { return '<p class="sol-p">' + math(p) + "</p>"; }).join("");
+      }
+      function resultHtml(q, a, map) {
+        var g = gradeQ(q, a, map);
+        var sol = solFor(q, map);
+        var html = "";
+        if (g.status === "ok") html += '<span class="badge ok">Đúng</span> ';
+        else if (g.status === "bad") html += '<span class="badge bad">Sai</span> ';
+        else if (g.status === "empty") html += '<span class="badge none">Chưa trả lời</span> ';
+        else html += '<span class="badge wait">Chưa có đáp án</span> ';
+        html += '<div class="ans-line">Đáp án của bạn: <b>' + esc(fmtUserAnswer(q, a)) + "</b></div>";
+        html += '<div class="ans-line">Đáp án đúng: <b>' + esc(fmtKey(q, map)) + "</b></div>";
+        if (sol.giai) html += '<div class="expl"><b>Lời giải chi tiết</b>' + solHtml(sol.giai) + "</div>";
+        else html += '<div class="expl"><b>Lời giải chi tiết</b><p class="sol-p">Chưa có lời giải chi tiết</p></div>';
+        return html;
+      }
+
+      /* ---------- Dựng widget trả lời (cùng lớp CSS với web thi) ---------- */
+      function stemHtml(q, a) {
+        var de = String(q.de || "");
+        if (q.loai === "drag") {
+          var idx = 0;
+          var html = de.split(/(\{\{\d+\}\})/g).map(function (seg) {
+            var mm = /^\{\{(\d+)\}\}$/.exec(seg);
+            if (!mm) return esc(seg);
+            var bi = parseInt(mm[1], 10);
+            var v = Array.isArray(a) ? a[bi] : null;
+            idx++;
+            return '<button type="button" class="blank' + (v ? " filled" : " empty-hint") + '" data-vl-blank="' + bi + '">' + (v ? esc(v) : "Ô " + (bi + 1)) + "</button>";
+          }).join("");
+          if (idx === 0) {
+            var slots = "";
+            for (var b = 0; b < blankCount(q); b++) {
+              var vv = Array.isArray(a) ? a[b] : null;
+              slots += '<button type="button" class="blank' + (vv ? " filled" : " empty-hint") + '" data-vl-blank="' + b + '">' + (vv ? esc(vv) : "Ô " + (b + 1)) + "</button>";
+            }
+            return '<p class="q-stem">' + math(de) + '</p><div class="drag-slots"><span class="slots-label">Ô trống:</span>' + slots + "</div>";
+          }
+          return '<p class="q-stem">' + vlImgRaw(html) + "</p>";
+        }
+        if (q.loai === "input") {
+          var cnt = 0;
+          var out = de.replace(/\[\[input[^\]]*\]\]/g, function () {
+            var fi = cnt++;
+            var v = Array.isArray(a) ? (a[fi] || "") : "";
+            return '<input class="fill-inline" data-vl-field="' + fi + '" type="text" autocomplete="off" placeholder="Đáp án" value="' + esc(v) + '" aria-label="Ô điền đáp án ' + (fi + 1) + '" />';
+          });
+          if (cnt > 0) return '<p class="q-stem">' + vlImgRaw(out) + "</p>";
+          return '<p class="q-stem">' + math(de) + "</p>";
+        }
+        return '<p class="q-stem">' + math(de) + "</p>";
+      }
+      function widgetHtml(q, a) {
+        var html = "";
+        if (q.doan) html += '<div class="passage">' + String(q.doan).split(/\n\n/).map(function (p) { return "<p>" + math(p) + "</p>"; }).join("") + "</div>";
+        if (q.anh) html += '<img class="q-img" src="' + esc(q.anh) + '" alt="Hình câu hỏi ' + esc(q.id || "") + '" />';
+        html += stemHtml(q, a);
+        if (q.loai === "single" || q.loai === "multi") {
+          html += '<div class="options">';
+          q.options.forEach(function (opt) {
+            var sel = q.loai === "single" ? String(a) === opt.label : (Array.isArray(a) && a.map(String).indexOf(opt.label) >= 0);
+            html += '<button type="button" class="opt' + (q.loai === "multi" ? " multi" : "") + (sel ? " selected" : "") + '" data-vl-opt="' + esc(opt.label) + '">'
+              + '<span class="mark"><span>' + esc(opt.label) + "</span></span>"
+              + "<span>" + math(opt.text || "") + "</span></button>";
+          });
+          html += "</div>";
+        } else if (q.loai === "tf") {
+          html += '<div class="tf-list">';
+          q.statements.forEach(function (st, si) {
+            var v = Array.isArray(a) ? a[si] : null;
+            html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + math(st) + "</div>"
+              + '<div class="tf-btns">'
+              + '<button type="button" class="tf-btn' + (v === true ? " selected-true" : "") + '" data-vl-tf="' + si + ':true">Đúng</button>'
+              + '<button type="button" class="tf-btn' + (v === false ? " selected-false" : "") + '" data-vl-tf="' + si + ':false">Sai</button>'
+              + "</div></div>";
+          });
+          html += "</div>";
+        } else if (q.loai === "input") {
+          if (String(q.de || "").indexOf("[[input") < 0) {
+            html += '<div class="input-fields">';
+            var nf = inputFieldCount(q);
+            for (var fi = 0; fi < nf; fi++) {
+              var val = Array.isArray(a) ? (a[fi] || "") : "";
+              html += '<div class="input-field-row"><label>Ô ' + (fi + 1) + '</label>'
+                + '<input class="fill-input" data-vl-field="' + fi + '" type="text" autocomplete="off" placeholder="Nhập đáp án" value="' + esc(val) + '" aria-label="Ô điền đáp án ' + (fi + 1) + '" /></div>';
+            }
+            html += "</div>";
+          }
+          html += '<p class="fill-hint">Điền đáp án vào ô trống. Dùng dấu phẩy hoặc dấu chấm cho số thập phân đều được ghi nhận như nhau khi kiểm tra.</p>';
+        } else if (q.loai === "drag") {
+          var used = (Array.isArray(a) ? a : []).filter(function (v) { return v; });
+          html += '<div class="bank" role="group" aria-label="Ngân hàng từ">';
+          q.bank.forEach(function (w) {
+            html += '<button type="button" class="bank-chip' + (used.indexOf(w) >= 0 ? " used" : "") + '" data-vl-word="' + esc(w) + '">' + math(w) + "</button>";
+          });
+          html += "</div>";
+          html += '<p class="fill-hint">Bấm vào một từ trong ngân hàng từ để điền vào ô trống tiếp theo; bấm vào ô đã điền để xoá.</p>';
+        }
+        return html;
+      }
+      /* Nút "Hỏi bot" cho 1 câu Học Vật lý — cùng cơ chế với Học Toán. */
+      function vlBotAskHtml(q, map) {
+        if (typeof window.TSA_BOT_ASK_HTML !== "function") return "";
+        var sol = solFor(q, map);
+        var key = keyOf(q, map);
+        var texts = [q.doan || "", q.de || ""];
+        q.options.forEach(function (o) { texts.push(o.text || ""); });
+        (q.statements || []).forEach(function (s) { texts.push(s || ""); });
+        var imgs = [], seen = {};
+        function pushImg(src) { if (src && !seen[src]) { seen[src] = 1; imgs.push(src); } }
+        texts.join("\n").replace(/\[hinh:\s*([^\]]+)\]/g, function (m, p) {
+          pushImg((window.TSA_HOCVATLY_IMG || {})[String(p).trim()]);
+          return m;
+        });
+        if (q.anh && String(q.anh).indexOf("data:") === 0) pushImg(String(q.anh));
+        return window.TSA_BOT_ASK_HTML({
+          label: "Câu " + (q.so !== null && q.so !== undefined ? q.so : "—") + " · Học Vật lý" + (q.id ? " · Mã " + q.id : ""),
+          ht: true,
+          passage: q.doan || "",
+          text: q.de || "",
+          options: q.options.map(function (o) { return o.label + ". " + (o.text || ""); }),
+          statements: q.statements || [],
+          correct: (key === undefined || key === null || key === "") ? "" : fmtKey(q, map),
+          expl: sol.giai || "",
+          imgs: imgs
+        });
+      }
+      function cardHtml(q, qi, map) {
+        var a = VL.answers[qi];
+        var html = '<article class="review-item ht-q" data-vl-q="' + qi + '">';
+        html += '<div class="q-meta">'
+          + '<span class="q-num">Câu ' + (q.so !== null ? q.so : qi + 1) + "</span>"
+          + '<span class="q-section-tag">Mã câu hỏi: ' + esc(q.id || "—") + "</span>"
+          + '<span class="q-type-tag">' + (TYPE_LABEL[q.loai] || q.loai) + "</span>"
+          + "</div>";
+        html += widgetHtml(q, a);
+        html += '<div class="ht-check-row"><button type="button" class="btn btn-blue" data-vl-check="' + qi + '">Kiểm tra</button></div>';
+        html += '<div class="ht-result" data-vl-result="' + qi + '"></div>';
+        html += vlBotAskHtml(q, map);
+        html += "</article>";
+        return html;
+      }
+
+      /* ---------- Điều hướng màn hình (dùng chung view-hoctoan) ---------- */
+      var ALL_VIEWS = ["view-home", "view-brief", "view-exam", "view-result", "view-review", "view-history", "view-history-review", "view-hoctoan", "view-stagebreak", "view-hsa-stagebreak"];
+      function vlShow(viewId) {
+        ALL_VIEWS.forEach(function (v) { var el = $(v); if (el) el.classList.toggle("hidden", v !== viewId); });
+        if (viewId !== "view-exam") {
+          var pt = $("progress-track"); if (pt) pt.classList.add("hidden");
+          var tt = $("topbar-timer"); if (tt) tt.classList.add("hidden");
+        }
+        window.scrollTo(0, 0);
+      }
+
+      /* ---------- Mục Vật lý: thẻ sách + 7 phần thu gọn ---------- */
+      function renderVlHome() {
+        var host = $("vl-parts");
+        if (!host) return;
+        host.innerHTML = "";
+        VL_PARTS.forEach(function (t) {
+          var td = partData(t);
+          var des = deList(td);
+          var nCau = des.reduce(function (n, d) { return n + cauList(d).length; }, 0);
+          var catVl = ((window.TSA_CATALOG && window.TSA_CATALOG.hocvatly) || []).filter(function (c) { return c.id === t.key; })[0];
+          var metaText;
+          if (des.length) metaText = des.length + " đề · " + nCau + " câu";
+          else if (window.TSA_HOCVATLY_LOADERR && window.TSA_HOCVATLY_LOADERR[t.key]) metaText = "Không tải được dữ liệu";
+          else if (catVl && catVl.soCau) metaText = (catVl.soDe ? catVl.soDe + " đề · " : "") + catVl.soCau + " câu";
+          else metaText = "Đang chuẩn bị dữ liệu";
+          var wrap = document.createElement("div");
+          wrap.className = "ht-topic";
+          var bodyId = "vl-body-" + t.key;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "ht-toggle";
+          btn.setAttribute("aria-expanded", "false");
+          btn.setAttribute("aria-controls", bodyId);
+          btn.setAttribute("data-vl-part", t.key);
+          btn.innerHTML = '<span class="collection-toggle-text">'
+            + '<span class="collection-title">Phần ' + t.so + " · " + esc(t.ten) + "</span>"
+            + '<span class="collection-meta">' + metaText + "</span>"
+            + "</span>"
+            + '<span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>';
+          var body = document.createElement("div");
+          body.className = "collection-body";
+          body.id = bodyId;
+          body.hidden = true;
+          if (!des.length) {
+            if (window.TSA_HOCVATLY_LOADERR && window.TSA_HOCVATLY_LOADERR[t.key]) {
+              body.innerHTML = '<p class="ht-empty">Không tải được dữ liệu phần này (<code>assets/data/hocvatly/' + t.key + '.json</code>). Bấm lại tiêu đề phần để thử lại.</p>';
+            } else {
+              body.innerHTML = '<p class="ht-empty">Bấm vào tiêu đề phần để tải dữ liệu và xem các đề luyện.</p>';
+            }
+          } else {
+            var grid = document.createElement("div");
+            grid.className = "exam-grid";
+            des.forEach(function (d, di) {
+              var n = cauList(d).length;
+              var b = document.createElement("button");
+              b.type = "button";
+              b.className = "exam-card";
+              b.innerHTML = '<span class="t">' + esc(d.ten || d.name || ("Đề " + (di + 1))) + '</span>'
+                + '<span class="s">' + (n ? (n + " câu · không tính giờ") : "Chưa có câu hỏi") + "</span>";
+              b.addEventListener("click", function () { openPractice(t, di); });
+              grid.appendChild(b);
+            });
+            body.appendChild(grid);
+          }
+          btn.addEventListener("click", function () {
+            // TÁCH FILE: phần chưa tải -> fetch JSON rồi dựng lại + mở.
+            if (!partData(t) && window.TSA_LOADER) {
+              window.TSA_LOADER.ensure("hocvatly", t.key).then(function () {
+                if (window.TSA_HOCVATLY_LOADERR) delete window.TSA_HOCVATLY_LOADERR[t.key];
+                renderVlHome();
+                var bd = $("vl-body-" + t.key);
+                if (bd) bd.hidden = false;
+                var nb = document.querySelector('[data-vl-part="' + t.key + '"]');
+                if (nb) nb.setAttribute("aria-expanded", "true");
+              }).catch(function () {
+                window.TSA_HOCVATLY_LOADERR = window.TSA_HOCVATLY_LOADERR || {};
+                window.TSA_HOCVATLY_LOADERR[t.key] = true;
+                renderVlHome();
+              });
+              return;
+            }
+            var willOpen = body.hidden;
+            body.hidden = !willOpen;
+            btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+          });
+          wrap.appendChild(btn);
+          wrap.appendChild(body);
+          host.appendChild(wrap);
+        });
+      }
+
+      /* ---------- Phòng luyện 1 đề ---------- */
+      var VL = { part: null, deIdx: -1, questions: [], answers: [], roomTitle: null };
+      function blankAnswer(q) {
+        if (q.loai === "tf") return q.statements.map(function () { return null; });
+        if (q.loai === "drag") { var arr = []; for (var i = 0; i < blankCount(q); i++) arr.push(null); return arr; }
+        if (q.loai === "input") { var a2 = []; for (var j = 0; j < inputFieldCount(q); j++) a2.push(""); return a2; }
+        if (q.loai === "multi") return [];
+        return null;
+      }
+      function openPractice(part, deIdx) {
+        // TÁCH FILE: phần chưa tải -> fetch JSON của phần rồi mở.
+        if (!partData(part) && window.TSA_LOADER) {
+          window.TSA_LOADER.ensure("hocvatly", part.key).then(function () { openPractice(part, deIdx); }).catch(function () {});
+          return;
+        }
+        var td = partData(part);
+        var des = deList(td);
+        var de = des[deIdx];
+        if (!de) return;
+        VL.part = part;
+        VL.deIdx = deIdx;
+        VL.questions = cauList(de).map(normQ);
+        VL.answers = VL.questions.map(blankAnswer);
+        var map = solMap();
+        var title = de.ten || de.name || ("Đề " + (de.so !== null && de.so !== undefined ? de.so : deIdx + 1));
+        VL.roomTitle = title;
+        $("ht-practice-title").textContent = title;
+        $("ht-practice-sub").textContent = "Phần " + part.so + " · " + part.ten + " — " + VL.questions.length + " câu trong đề này.";
+        var bk = $("ht-back");
+        if (bk) bk.textContent = "← Về mục Học Vật lý";
+        var list = $("ht-practice-list");
+        if (!VL.questions.length) {
+          list.innerHTML = '<p class="ht-empty" style="margin-top:18px">Đề này chưa có câu hỏi — đang chuẩn bị dữ liệu.</p>';
+        } else {
+          // Nhóm câu theo phần của đề (Phần I / Phần II) như sách in.
+          var counts = {};
+          VL.questions.forEach(function (q) { var pc = q.phan_cau || "PI"; counts[pc] = (counts[pc] || 0) + 1; });
+          var html = "", lastPc = null;
+          VL.questions.forEach(function (q, qi) {
+            var pc = q.phan_cau || "PI";
+            if (pc !== lastPc) {
+              lastPc = pc;
+              html += '<h3 class="ht-part-title" style="margin-top:' + (qi ? "26px" : "14px") + '">' + esc(PHAN_LABEL[pc] || pc) + " (" + counts[pc] + " câu)</h3>";
+            }
+            html += cardHtml(q, qi, map);
+          });
+          list.innerHTML = html;
+        }
+        vlShow("view-hoctoan");
+      }
+      function checkOneVl(qi) {
+        var q = VL.questions[qi];
+        if (!q) return;
+        var map = solMap();
+        var box = document.querySelector('[data-vl-result="' + qi + '"]');
+        if (box) box.innerHTML = resultHtml(q, VL.answers[qi], map);
+        var card = document.querySelector('[data-vl-q="' + qi + '"]');
+        if (card && (q.loai === "single" || q.loai === "multi")) {
+          var key = keyOf(q, map);
+          var want = q.loai === "single" ? [String(key)] : multiKey(key || "");
+          card.querySelectorAll("[data-vl-opt]").forEach(function (btn) {
+            var lb = btn.getAttribute("data-vl-opt");
+            var isKey = want.indexOf(lb) >= 0;
+            var isPick = btn.classList.contains("selected");
+            btn.classList.toggle("correct", isKey);
+            btn.classList.toggle("wrongpick", isPick && !isKey);
+          });
+        }
+      }
+      function bindPracticeVl() {
+        var list = $("ht-practice-list");
+        if (!list) return;
+        list.addEventListener("click", function (ev) {
+          var t = ev.target;
+          function closest(sel) { return t.closest ? t.closest(sel) : null; }
+          var optBtn = closest("[data-vl-opt]");
+          if (optBtn) {
+            var card = optBtn.closest("[data-vl-q]");
+            if (!card) return;
+            var qi = parseInt(card.getAttribute("data-vl-q"), 10);
+            var q = VL.questions[qi];
+            if (!q) return;
+            var lb = optBtn.getAttribute("data-vl-opt");
+            if (q.loai === "single") {
+              VL.answers[qi] = lb;
+              card.querySelectorAll("[data-vl-opt]").forEach(function (b) { b.classList.toggle("selected", b === optBtn); });
+            } else if (q.loai === "multi") {
+              var arr = Array.isArray(VL.answers[qi]) ? VL.answers[qi].slice() : [];
+              var p = arr.indexOf(lb);
+              if (p >= 0) arr.splice(p, 1); else arr.push(lb);
+              VL.answers[qi] = arr;
+              optBtn.classList.toggle("selected", arr.indexOf(lb) >= 0);
+            }
+            return;
+          }
+          var tfBtn = closest("[data-vl-tf]");
+          if (tfBtn) {
+            var card2 = tfBtn.closest("[data-vl-q]");
+            if (!card2) return;
+            var qi2 = parseInt(card2.getAttribute("data-vl-q"), 10);
+            var q2 = VL.questions[qi2];
+            if (!q2) return;
+            var parts = tfBtn.getAttribute("data-vl-tf").split(":");
+            var si = parseInt(parts[0], 10), val = parts[1] === "true";
+            var arr2 = Array.isArray(VL.answers[qi2]) ? VL.answers[qi2].slice() : q2.statements.map(function () { return null; });
+            arr2[si] = arr2[si] === val ? null : val;
+            VL.answers[qi2] = arr2;
+            var row = tfBtn.closest(".tf-row");
+            row.querySelectorAll(".tf-btn").forEach(function (b) {
+              b.classList.remove("selected-true", "selected-false");
+            });
+            if (arr2[si] === true) tfBtn.classList.add("selected-true");
+            if (arr2[si] === false) tfBtn.classList.add("selected-false");
+            return;
+          }
+          var chip = closest("[data-vl-word]");
+          if (chip && !chip.classList.contains("used")) {
+            var card3 = chip.closest("[data-vl-q]");
+            if (!card3) return;
+            var qi3 = parseInt(card3.getAttribute("data-vl-q"), 10);
+            var q3 = VL.questions[qi3];
+            if (!q3) return;
+            var arr3 = Array.isArray(VL.answers[qi3]) ? VL.answers[qi3].slice() : [];
+            var slot = -1;
+            for (var i = 0; i < blankCount(q3); i++) { if (!arr3[i]) { slot = i; break; } }
+            if (slot < 0) return;
+            arr3[slot] = chip.getAttribute("data-vl-word");
+            VL.answers[qi3] = arr3;
+            refreshDragCardVl(card3, q3, arr3);
+            return;
+          }
+          var blank = closest("[data-vl-blank]");
+          if (blank) {
+            var card4 = blank.closest("[data-vl-q]");
+            if (!card4) return;
+            var qi4 = parseInt(card4.getAttribute("data-vl-q"), 10);
+            var q4 = VL.questions[qi4];
+            if (!q4) return;
+            var bi = parseInt(blank.getAttribute("data-vl-blank"), 10);
+            var arr4 = Array.isArray(VL.answers[qi4]) ? VL.answers[qi4].slice() : [];
+            if (arr4[bi]) {
+              arr4[bi] = null;
+              VL.answers[qi4] = arr4;
+              refreshDragCardVl(card4, q4, arr4);
+            }
+            return;
+          }
+          var chk = closest("[data-vl-check]");
+          if (chk) { checkOneVl(parseInt(chk.getAttribute("data-vl-check"), 10)); }
+        });
+        list.addEventListener("input", function (ev) {
+          var inp = ev.target;
+          if (!inp.getAttribute || inp.getAttribute("data-vl-field") === null) return;
+          var card = inp.closest("[data-vl-q]");
+          if (!card) return;
+          var qi = parseInt(card.getAttribute("data-vl-q"), 10);
+          var fi = parseInt(inp.getAttribute("data-vl-field"), 10);
+          var arr = Array.isArray(VL.answers[qi]) ? VL.answers[qi].slice() : [];
+          arr[fi] = inp.value;
+          VL.answers[qi] = arr;
+        });
+      }
+      function refreshDragCardVl(card, q, a) {
+        var qi = parseInt(card.getAttribute("data-vl-q"), 10);
+        var map = solMap();
+        var tmp = document.createElement("div");
+        tmp.innerHTML = cardHtml(q, qi, map);
+        var fresh = tmp.firstChild;
+        card.replaceWith(fresh);
+      }
+
+      /* ---------- Tra đáp án theo mã câu hỏi ---------- */
+      function normCode(code) {
+        var s = String(code || "").trim().toUpperCase().replace(/\s+/g, "");
+        if (!s) return "";
+        if (s.indexOf("VL12-") !== 0) s = "VL12-" + s;
+        return s;
+      }
+      function partKeyForCode(full) {
+        var m = /^VL12-D(\d+)-/.exec(full);
+        if (!m) return null;
+        var d = parseInt(m[1], 10);
+        if (d < 1 || d > 79) return null;
+        return "P" + (d <= 60 ? Math.ceil(d / 10) : 7);
+      }
+      function findByIdVl(full) {
+        var hit = null;
+        VL_PARTS.forEach(function (t) {
+          if (hit) return;
+          var des = deList(partData(t));
+          des.forEach(function (d, di) {
+            if (hit) return;
+            cauList(d).forEach(function (c) {
+              if (hit) return;
+              var q = normQ(c);
+              if (q.id && q.id.toUpperCase() === full) hit = { part: t, deIdx: di, de: d, q: q };
+            });
+          });
+        });
+        return hit;
+      }
+      function lookupCardHtmlVl(hit, map) {
+        var q = hit.q;
+        var sol = solFor(q, map);
+        var html = '<article class="review-item ht-q">';
+        html += '<div class="q-meta">'
+          + '<span class="q-num">Câu ' + (q.so !== null ? q.so : "—") + "</span>"
+          + '<span class="q-section-tag">Mã câu hỏi: ' + esc(q.id || "—") + "</span>"
+          + '<span class="q-type-tag">' + (TYPE_LABEL[q.loai] || q.loai) + "</span>"
+          + "</div>";
+        html += '<p class="fill-hint" style="margin:0 0 10px">Thuộc: Phần ' + hit.part.so + " · " + esc(hit.part.ten) + " — " + esc(hit.de.ten || hit.de.name || ("Đề " + (hit.deIdx + 1))) + "</p>";
+        html += '<div style="pointer-events:none">' + widgetHtml(q, blankAnswer(q)) + "</div>";
+        html += '<div class="ans-line">Đáp án đúng: <b>' + esc(fmtKey(q, map)) + "</b></div>";
+        if (sol.giai) html += '<div class="expl"><b>Lời giải chi tiết</b>' + solHtml(sol.giai) + "</div>";
+        else html += '<div class="expl"><b>Lời giải chi tiết</b><p class="sol-p">Chưa có lời giải chi tiết</p></div>';
+        html += '<div class="ht-open-practice"><button type="button" class="btn btn-blue" data-vl-open="' + hit.part.key + ":" + hit.deIdx + '">Mở phòng luyện đề này</button></div>';
+        html += vlBotAskHtml(q, map);
+        html += "</article>";
+        return html;
+      }
+      var _vlIndexP = null;
+      function vlFetchIndex() {
+        if (!_vlIndexP) _vlIndexP = window.TSA_LOADER.fetchJson("assets/data/hocvatly-index.json").catch(function () { return null; });
+        return _vlIndexP;
+      }
+      function doLookupVl() {
+        var inp = $("vl-lookup-input");
+        var host = $("vl-lookup-result");
+        if (!inp || !host) return;
+        var raw = String(inp.value || "").trim();
+        host.innerHTML = "";
+        if (!raw) {
+          host.innerHTML = '<p class="ht-lookup-msg">Hãy nhập mã câu hỏi để tra cứu.</p>';
+          return;
+        }
+        var full = normCode(raw);
+        var map = solMap();
+        var hit = findByIdVl(full);
+        if (hit) {
+          host.innerHTML = lookupCardHtmlVl(hit, map);
+          var btn = host.querySelector("[data-vl-open]");
+          if (btn) btn.addEventListener("click", function () {
+            var parts = btn.getAttribute("data-vl-open").split(":");
+            var part = null;
+            VL_PARTS.forEach(function (t) { if (t.key === parts[0]) part = t; });
+            if (part) openPractice(part, parseInt(parts[1], 10));
+          });
+          return;
+        }
+        // TÁCH FILE: chưa thấy trong dữ liệu đã tải -> tra hocvatly-index.json
+        // (fetch 1 lần, cache bộ nhớ) để biết phần, tải phần đó rồi tra lại.
+        if (window.TSA_LOADER && !(doLookupVl._triedFor && doLookupVl._triedFor[full])) {
+          doLookupVl._triedFor = doLookupVl._triedFor || {};
+          doLookupVl._triedFor[full] = true;
+          host.innerHTML = '<p class="ht-lookup-msg">Đang tra cứu…</p>';
+          vlFetchIndex().then(function (idx) {
+            var ent = idx ? (idx[full] || null) : null;
+            var phan = (ent && ent.phan) || partKeyForCode(full);
+            if (phan) return window.TSA_LOADER.ensure("hocvatly", phan);
+            return null;
+          }).then(function () { doLookupVl(); }).catch(function () { doLookupVl(); });
+          return;
+        }
+        var s = map[full];
+        if (s) {
+          // Có lời giải/đáp án theo mã nhưng đề bài chưa được nạp.
+          var html = '<article class="review-item ht-q">';
+          html += '<div class="q-meta"><span class="q-num">Mã câu hỏi: ' + esc(full) + "</span></div>";
+          html += '<p class="ht-empty">Đề bài của câu này chưa được nạp vào mục Học Vật lý.</p>';
+          html += '<div class="ans-line">Đáp án đúng: <b>' + esc(s.dap_an !== undefined && s.dap_an !== null ? String(s.dap_an) : "Chưa có đáp án") + "</b></div>";
+          if (s.giai) html += '<div class="expl"><b>Lời giải chi tiết</b>' + solHtml(s.giai) + "</div>";
+          else html += '<div class="expl"><b>Lời giải chi tiết</b><p class="sol-p">Chưa có lời giải chi tiết</p></div>';
+          html += "</article>";
+          host.innerHTML = html;
+          return;
+        }
+        host.innerHTML = '<p class="ht-lookup-msg">Không tìm thấy câu hỏi có mã này</p>';
+      }
+
+      /* ---------- Khởi tạo ---------- */
+      renderVlHome();
+      bindPracticeVl();
+      var lb = $("vl-lookup-btn");
+      if (lb) lb.addEventListener("click", doLookupVl);
+      var li = $("vl-lookup-input");
+      if (li) li.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doLookupVl(); } });
+      // View phòng luyện dùng chung với Học Toán: nút "Kiểm tra tất cả" và
+      // nút "Về" của khung Toán chỉ thao tác trên state Toán (không có thẻ
+      // data-ht-* trong phòng Vật lý nên vô hại); hai listener dưới đây bổ
+      // sung hành vi cho phòng Vật lý khi phòng đang mở là của Vật lý
+      // (nhận biết qua tiêu đề phòng mà openPractice của Vật lý đã đặt).
+      function vlRoomActive() {
+        if (!VL.roomTitle) return false;
+        var t = $("ht-practice-title");
+        return !!t && t.textContent === VL.roomTitle;
+      }
+      var ca = $("ht-check-all");
+      if (ca) ca.addEventListener("click", function () {
+        if (!vlRoomActive()) return;
+        VL.questions.forEach(function (q, qi) { checkOneVl(qi); });
+      });
+      var bk = $("ht-back");
+      if (bk) bk.addEventListener("click", function () {
+        if (!vlRoomActive()) return;
+        VL.roomTitle = null;
+        bk.textContent = "← Về mục Học Toán";
+        vlShow("view-home");
+        var h = $("h-hoc-vat-ly");
+        if (h && h.scrollIntoView) h.scrollIntoView();
+      });
+      // Điểm nối cho lần nạp dữ liệu sau / kiểm thử.
+      window.TSA_HOCVATLY = {
+        parts: VL_PARTS,
+        reload: renderVlHome,
+        lookup: function (code) { var i = $("vl-lookup-input"); if (i) i.value = code; doLookupVl(); },
+        openPractice: function (partKey, deIdx) {
+          var part = null;
+          VL_PARTS.forEach(function (t) { if (t.key === partKey) part = t; });
+          if (part) openPractice(part, deIdx);
+        }
+      };
+      window.TSA_HOCVATLY_RELOAD = renderVlHome;
     })();
     </script>
 
