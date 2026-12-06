@@ -1,0 +1,272 @@
+{
+ "id": "thpt-toan-2026-thu-hai-phong-cum13-1001",
+ "title": "Thi thử TN THPT 2026 — Sở GD&ĐT Hải Phòng, Cụm 13 trường THPT — Mã 1001",
+ "durationMinutes": 90,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Độ dài của vectơ $\\vec{u} = \\overrightarrow{A'C'} - \\overrightarrow{A'A}$ bằng",
+    "loi_giai": "Ta có $|\\overrightarrow{A'C'}| = a\\sqrt{2}$ (đường chéo mặt trên) và $|\\overrightarrow{A'A}| = a$; $\\overrightarrow{A'C'} \\perp \\overrightarrow{A'A}$ nên $|\\vec{u}| = \\sqrt{(a\\sqrt{2})^2 + a^2} = \\sqrt{3a^2} = a\\sqrt{3}$.\nĐáp án: B.",
+    "lua_chon": [
+     "$a\\sqrt{6}$.",
+     "$a\\sqrt{3}$.",
+     "$a\\sqrt{2}$.",
+     "$\\frac{a\\sqrt{3}}{2}$."
+    ],
+    "dap_an": "B"
+   },
+   {
+    "so": 2,
+    "de": "Giá trị lớn nhất của hàm số $y = x^3 - 7x^2 + 11x - 2$ trên đoạn $[0; 3]$ là",
+    "loi_giai": "$f'(x) = 3x^2 - 14x + 11 = (x - 1)(3x - 11)$. Trên $[0; 3]$, $f'(x) = 0 \\Leftrightarrow x = 1$. $f(0) = -2$, $f(1) = 3$, $f(3) = -5$. Vậy giá trị lớn nhất là $3$.\nĐáp án: C.",
+    "lua_chon": [
+     "$-5$.",
+     "$-2$.",
+     "$3$.",
+     "$5$."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 3,
+    "de": "Mẫu số liệu ghép nhóm thống kê mức lương của một công ty (đơn vị: triệu đồng) được cho trong bảng dưới đây [Bảng: Nhóm (đơn vị: triệu đồng) | $[6; 8)$ | $[8; 10)$ | $[10; 12)$ | $[12; 14)$ | $[14; 16)$; Tần số | 6 | 14 | 16 | 12 | 2 ($n = 50$).] Tìm khoảng tứ phân vị của mẫu số liệu ghép nhóm (kết quả làm tròn đến hàng phần trăm)",
+    "loi_giai": "$Q_1 = 8 + \\frac{\\frac{50}{4} - 6}{14} \\cdot 2 = \\frac{125}{14}$; $Q_3 = 12 + \\frac{3 \\cdot \\frac{50}{4} - 36}{12} \\cdot 2 = \\frac{49}{4}$. Khoảng tứ phân vị: $\\Delta_Q = Q_3 - Q_1 = \\frac{93}{28} \\approx 3,32$.\nĐáp án: D.",
+    "lua_chon": [
+     "$3,34$.",
+     "$3,16$.",
+     "$3,15$.",
+     "$3,32$."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 4,
+    "de": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau. Số đường tiệm cận ngang của đồ thị hàm số đã cho là [Bảng biến thiên: $x$ | $-\\infty$ | $0$ | $1$ | $+\\infty$; $y'$ | $-$ | (gián đoạn tại $x = 0$) | $-$ $0$ $+$; $y$ | $2 \\searrow -4$ (khi $x: -\\infty \\to 0$) | $+\\infty \\searrow -2 \\nearrow +\\infty$ (khi $x: 0 \\to +\\infty$, cực tiểu $-2$ tại $x = 1$).]",
+    "loi_giai": "$\\lim_{x \\to -\\infty} f(x) = 2$ suy ra $y = 2$ là một đường tiệm cận ngang của đồ thị hàm số $y = f(x)$. $\\lim_{x \\to +\\infty} f(x) = +\\infty$. Vậy đồ thị hàm số $y = f(x)$ có một đường tiệm cận ngang.\nĐáp án: B.",
+    "lua_chon": [
+     "$3$.",
+     "$1$.",
+     "$2$.",
+     "$0$."
+    ],
+    "dap_an": "B"
+   },
+   {
+    "so": 5,
+    "de": "Cho $a, b, x$ là các số thực dương và $a, b \\ne 1$. Khẳng định nào sau đây là đúng?",
+    "loi_giai": "Theo công thức đổi cơ số: $\\log_a x = \\frac{\\log_b x}{\\log_b a}$.\nĐáp án: B.",
+    "lua_chon": [
+     "$\\log_a x = \\frac{\\log_b x}{\\log_a b}$.",
+     "$\\log_a x = \\frac{\\log_b x}{\\log_b a}$.",
+     "$\\log_a x = \\frac{\\log_a b}{\\log_b x}$.",
+     "$\\log_a x = \\frac{\\log_b a}{\\log_b x}$."
+    ],
+    "dap_an": "B"
+   },
+   {
+    "so": 6,
+    "de": "Tìm hệ số $a, b, c$ để hàm số $y = \\frac{ax + 2}{cx + b}$ có đồ thị như hình vẽ [Hình: đồ thị hàm phân thức với tiệm cận đứng $x = 2$ (nét đứt dọc) và tiệm cận ngang $y = 1$ (nét đứt ngang); nhánh trái đi qua $(-2; 0)$ và $(0; -1)$, tiệm cận với $y = 1$ về phía trái; nhánh phải nằm phía trên $y = 1$, tiệm cận với $x = 2$ và $y = 1$.]",
+    "loi_giai": "Đồ thị hàm số đi qua $(0; -1)$ nên $b = -2$. Đồ thị hàm số đi qua $(-2; 0)$ nên $a = 1$. Tiệm cận đứng $x = 2$ nên $c = 1$.\nĐáp án: D.",
+    "lua_chon": [
+     "$a = 2, b = 2, c = -1$.",
+     "$a = 1, b = 2, c = 1$.",
+     "$a = 1, b = 1, c = -1$.",
+     "$a = 1, b = -2, c = 1$."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 7,
+    "de": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = (x - 2)(x + 1)$, $\\forall x \\in \\mathbb{R}$. Mệnh đề nào dưới đây đúng?",
+    "loi_giai": "Bảng xét dấu $f'(x)$: $f'(x) > 0$ trên $(-\\infty; -1)$ và $(2; +\\infty)$; $f'(x) < 0$ trên $(-1; 2)$. Vậy hàm số nghịch biến trên $(-1; 2)$.\nĐáp án: D.",
+    "lua_chon": [
+     "Hàm số đã cho đồng biến trên $(-1; +\\infty)$.",
+     "Hàm số đã cho đồng biến trên $(-\\infty; 2)$.",
+     "Hàm số đã cho đồng biến trên $(-1; 2)$.",
+     "Hàm số đã cho nghịch biến trên $(-1; 2)$."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 8,
+    "de": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$. Đường thẳng $SA$ vuông góc với đáy và $SA = a\\sqrt{3}$. Số đo của góc giữa đường thẳng $SB$ và mặt phẳng $(ABCD)$ bằng",
+    "loi_giai": "Góc giữa đường thẳng $SB$ và mặt phẳng $(ABCD)$ là $\\widehat{SBA}$ và $\\tan(\\widehat{SBA}) = \\frac{SA}{AB} = \\sqrt{3} \\Rightarrow \\widehat{SBA} = 60^\\circ$.\nĐáp án: A.",
+    "lua_chon": [
+     "$60^\\circ$.",
+     "$30^\\circ$.",
+     "$90^\\circ$.",
+     "$45^\\circ$."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 9,
+    "de": "Thống kê điểm kiểm tra toán của học sinh hai lớp 12A và 12B, được mẫu số liệu ghép nhóm như sau. Gọi $R_A$ và $R_B$ lần lượt là khoảng biến thiên của mẫu số liệu lớp 12A và 12B. Tính giá trị $R_A + R_B$. [Bảng: Điểm | $[0; 2)$ | $[2; 4)$ | $[4; 6)$ | $[6; 8)$ | $[8; 10]$; Lớp 12A | 0 | 1 | 10 | 15 | 17; Lớp 12B | 1 | 5 | 17 | 10 | 9.]",
+    "loi_giai": "Ta có $R_A = 10 - 2 = 8$; $R_B = 10 - 0 = 10$. $R_A + R_B = 18$.\nĐáp án: D.",
+    "lua_chon": [
+     "$14$.",
+     "$20$.",
+     "$25$.",
+     "$18$."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 10,
+    "de": "Cho cấp số nhân $(u_n)$ có $u_3 = 12$ và công bội $q = 2$. Số hạng đầu tiên $u_1$ bằng:",
+    "loi_giai": "$u_3 = u_1 q^2 \\Rightarrow u_1 = \\frac{u_3}{q^2} = \\frac{12}{4} = 3$.\nĐáp án: A.",
+    "lua_chon": [
+     "$3$.",
+     "$6$.",
+     "$4$.",
+     "$8$."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 11,
+    "de": "Tập nghiệm của bất phương trình $\\log_{0,5}(x - 7) + 2 > 0$ là:",
+    "loi_giai": "ĐK: $x - 7 > 0 \\Leftrightarrow x > 7$. $\\log_{0,5}(x - 7) + 2 > 0 \\Leftrightarrow \\log_{0,5}(x - 7) > -2 \\Rightarrow x - 7 < 0,5^{-2} \\Leftrightarrow x - 7 < 4 \\Leftrightarrow x < 11$. $S = (7; 11)$.\nĐáp án: A.",
+    "lua_chon": [
+     "$(7; 11)$.",
+     "$(-\\infty; 11)$.",
+     "$(11; +\\infty)$.",
+     "$[7; 11]$."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 12,
+    "de": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = 7\\vec{i} + 4\\vec{j} + 2\\vec{k}$. Tọa độ của $\\vec{a}$ là",
+    "loi_giai": "$\\vec{a} = 7\\vec{i} + 4\\vec{j} + 2\\vec{k}$ nên tọa độ của $\\vec{a}$ là $(7; 4; 2)$.\nĐáp án: A.",
+    "lua_chon": [
+     "$(7; 4; 2)$.",
+     "$(-7; 4; 2)$.",
+     "$(-7; -4; -2)$.",
+     "$(7; -4; -2)$."
+    ],
+    "dap_an": "A"
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Cho hình lăng trụ $ABC.A'B'C'$ có tất cả các cạnh bằng $a$, $\\widehat{A'AB} = 120^\\circ$, $\\widehat{A'AC} = 60^\\circ$. Gọi $M$ là trung điểm của $BC$; $N$ là điểm trên cạnh $BB'$ sao cho $BN = \\frac{2}{3}BB'$. [Hình: hình lăng trụ $ABC.A'B'C'$: $A'$ trên-trái, $C'$ trên-phải, $B'$ giữa-phải, $A$ dưới-trái, $C$ dưới-giữa-phải, $B$ dưới-giữa; $M$ là trung điểm của $BC$, $N$ nằm trên $BB'$.]",
+    "loi_giai": "a) Ta có: $\\overrightarrow{A'M} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AC} - \\overrightarrow{AA'}$ và $\\overrightarrow{C'N} = \\overrightarrow{AB} - \\overrightarrow{AC} - \\frac{1}{3}\\overrightarrow{AA'}$. Suy ra $\\overrightarrow{A'M} \\cdot \\overrightarrow{C'N} = \\frac{4a^2}{3}$. Đúng.\n\nb) $\\overrightarrow{AB} + \\overrightarrow{CC'} = \\overrightarrow{AB} + \\overrightarrow{BB'} = \\overrightarrow{AB'}$. Đúng.\n\nc) $N$ thuộc $BB'$ với $BN = \\frac{2}{3}BB'$ nên $\\overrightarrow{NB} = -2\\overrightarrow{NB'}$. Đúng.\n\nd) $\\overrightarrow{A'M} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AC} - \\overrightarrow{AA'}$ nên $x = \\frac{1}{2}$, $y = \\frac{1}{2}$, $z = -1$; $x + y = 1 \\ne -1 = z$. Sai.",
+    "menh_de": [
+     "$\\overrightarrow{A'M} \\cdot \\overrightarrow{C'N} = \\frac{4a^2}{3}$.",
+     "$\\overrightarrow{AB} + \\overrightarrow{CC'} = \\overrightarrow{AB'}$.",
+     "$\\overrightarrow{NB} = -2\\overrightarrow{NB'}$.",
+     "Giả sử $\\overrightarrow{A'M} = x \\cdot \\overrightarrow{AB} + y \\cdot \\overrightarrow{AC} + z \\cdot \\overrightarrow{AA'}$ thì $x + y = z$."
+    ],
+    "dap_an": "ĐĐĐS"
+   },
+   {
+    "so": 2,
+    "de": "Cho hình lăng trụ $ABC.A'B'C'$ có tam giác $ABC$ vuông cân tại $A$, hình chiếu vuông góc của $A'$ trên mặt phẳng $(ABC)$ trùng với trọng tâm $H$ của tam giác $ABC$. Biết $AA' = BC = a\\sqrt{2}$.",
+    "loi_giai": "a) $AM = \\frac{1}{2}BC = \\frac{a\\sqrt{2}}{2} \\Rightarrow AH = \\frac{2}{3}AM = \\frac{a\\sqrt{2}}{3} \\Rightarrow A'H = \\sqrt{AA'^2 - AH^2} = \\frac{4a}{3}$. $AB = AC = a \\Rightarrow S_{\\Delta ABC} = \\frac{a^2}{2} \\Rightarrow V_{ABC.A'B'C'} = \\frac{2a^3}{3} \\ne \\frac{2a^3}{9}$. Sai.\n\nb) Độ dài đường cao $A'H = \\frac{4a}{3}$. Đúng.\n\nc) Do $BB' \\parallel (ACC'A')$ nên $d(BB'; AC) = d(B; (ACC'A'))$. Ta có $\\frac{d(B; (ACC'A'))}{d(H; (ACC'A'))} = \\frac{BN}{HN} = 3$. Suy ra $d(BB'; AC) = 3 \\cdot d(H; (ACC'A'))$. Đúng.\n\nd) Kẻ $HK \\perp AC$ và $HI \\perp A'K$. Khi đó $HI \\perp (ACC'A') \\Rightarrow d(H; (ACC'A')) = HI$. Ta có $HK \\parallel AB \\Rightarrow \\frac{HK}{AB} = \\frac{NH}{NB} = \\frac{1}{3} \\Rightarrow HK = \\frac{a}{3}$. $d(BB'; AC) = 3 \\cdot HI = 3 \\cdot \\frac{A'H \\cdot HK}{\\sqrt{A'H^2 + HK^2}} = \\frac{4a}{\\sqrt{17}} = \\frac{4a\\sqrt{17}}{17} \\ne \\frac{4a\\sqrt{17}}{51}$. Sai.",
+    "menh_de": [
+     "Thể tích khối lăng trụ đã cho bằng $\\frac{2a^3}{9}$.",
+     "Độ dài đường cao hình lăng trụ bằng $\\frac{4a}{3}$.",
+     "Khoảng cách giữa hai đường thẳng $BB'$ và $AC$ gấp ba lần khoảng cách từ $H$ đến mặt phẳng $(ACC'A')$.",
+     "Khoảng cách giữa hai đường thẳng $BB'$ và $AC$ bằng $\\frac{4a\\sqrt{17}}{51}$."
+    ],
+    "dap_an": "SĐĐS"
+   },
+   {
+    "so": 3,
+    "de": "Cho hàm số $y = \\frac{x^2 - x + 1}{x + 1}$ có đồ thị $(C)$.",
+    "loi_giai": "Ta có $y = x - 2 + \\frac{3}{x + 1}$, $(x \\ne -1)$. Do đó $y' = 1 - \\frac{3}{(x + 1)^2}$, $(x \\ne -1)$.\n\na) Hàm số có cực đại, cực tiểu. Đúng.\n\nb) Tiệm cận đứng: $x = -1$; tiệm cận xiên: $y = x - 2$. Tọa độ giao điểm của hai đường tiệm cận: $I(-1; -3)$, khác $(-1; 3)$. Sai.\n\nc) Đường tiệm cận xiên của đồ thị $(C)$ cắt trục hoành, trục tung tại các điểm $A(2; 0)$; $B(0; -2)$ $\\Rightarrow S_{\\Delta OAB} = \\frac{1}{2}OA \\cdot OB = 2$. Đúng.\n\nd) Giả sử điểm $M$ thuộc nhánh phải của đồ thị $(C)$ $\\Rightarrow M\\left(-1 + a; -3 + a + \\frac{3}{a}\\right)$ với $a > 0$. Khi đó $IM^2 = a^2 + \\left(a + \\frac{3}{a}\\right)^2 = 2a^2 + \\frac{9}{a^2} + 6 \\ge 2\\sqrt{2a^2 \\cdot \\frac{9}{a^2}} + 6 = 6\\sqrt{2} + 6$. Suy ra $\\min S_{MNPQ} = MN^2 = 2IM^2 = 12(\\sqrt{2} + 1)$, khác $12(\\sqrt{2} - 1)$. Sai.",
+    "menh_de": [
+     "Hàm số có cực đại, cực tiểu.",
+     "Giao điểm hai đường tiệm cận của đồ thị $(C)$ có tọa độ là $(-1; 3)$.",
+     "Đường tiệm cận xiên của đồ thị $(C)$ cắt trục hoành, trục tung tại các điểm $A, B$ và diện tích tam giác $OAB$ bằng $2$ ($O$ là gốc tọa độ).",
+     "Gọi $MNPQ$ là hình vuông có tâm $I$ là giao điểm của hai đường tiệm cận và hai đỉnh $M, P$ lần lượt nằm trên hai nhánh khác nhau của đồ thị $(C)$. Hình vuông $MNPQ$ có diện tích nhỏ nhất bằng $12(\\sqrt{2} - 1)$."
+    ],
+    "dap_an": "ĐSĐS"
+   },
+   {
+    "so": 4,
+    "de": "Cho một đa giác đều $(H)$ có 9 đỉnh nội tiếp đường tròn tâm $O$. Gọi $X$ là tập hợp tất cả các tam giác có ba đỉnh lấy từ các đỉnh của đa giác trên.",
+    "loi_giai": "a) Số tam giác cân nhưng không phải tam giác đều là $9 \\cdot 3 = 27$ tam giác. Xác suất cần tìm là $P = \\frac{27}{84} = \\frac{9}{28}$, khác $\\frac{3}{7}$. Sai.\n\nb) Chia 9 đỉnh của đa giác đều $(H)$ thành 3 nhóm, mỗi nhóm gồm 3 đỉnh liên tiếp. Lấy mỗi nhóm một đỉnh thích hợp nối với nhau để tạo ra một tam giác đều. Vậy có 3 tam giác đều. Đúng.\n\nc) Trong đa giác $(H)$ có 3 tam giác đều. Do $1 + 2 + 3 + \\ldots + 8 + 9 = 45$ nên tổng các giá trị của ba đồng xu trên các đỉnh của mỗi tam giác đều là 15. Có 2 trường hợp thỏa mãn: TH1: $(1; 5; 9)$; $(3; 4; 8)$; $(2; 6; 7)$; TH2: $(3; 5; 7)$; $(2; 4; 9)$; $(1; 6; 8)$. Mỗi trường hợp có $3! \\cdot 3! \\cdot 3! \\cdot 3! = 1296$ cách. Tổng hai trường hợp có $2592$ cách. Xác suất cần tìm là $P = \\frac{2592}{9!} = \\frac{1}{140}$, khác $\\frac{1}{280}$. Sai.\n\nd) Số tam giác có trong tập $X$ là $C_9^3 = 84$. Đúng.",
+    "menh_de": [
+     "Chọn một tam giác trong tập $X$. Xác suất để tam giác đó là tam giác cân nhưng không phải tam giác đều bằng $\\frac{3}{7}$.",
+     "Số tam giác đều có trong tập $X$ là $3$.",
+     "Đặt 9 đồng xu được đánh số từ 1 đến 9 trên các đỉnh của đa giác đều $(H)$, mỗi đỉnh đặt một đồng xu. Gọi $A$ là biến cố “Các tam giác đều có ba đỉnh là đỉnh của $(H)$ có tổng các số ghi trên ba đồng xu của mỗi tam giác đó là bằng nhau”. Khi đó $P(A) = \\frac{1}{280}$.",
+     "Số tam giác có trong tập $X$ là $84$."
+    ],
+    "dap_an": "SĐSĐ"
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Một người gửi tiết kiệm vào ngân hàng 200 triệu đồng theo hình thức lãi kép (tức là tiền lãi được cộng vào vốn của kỳ kế tiếp). Ban đầu người đó gửi với kỳ hạn 3 tháng, lãi suất $2,1\\%$ / kỳ hạn, sau 2 năm người đó thay đổi phương thức gửi, chuyển thành kỳ hạn 1 tháng với lãi suất $0,65\\%$ / tháng. Tính tổng số tiền lãi nhận được sau 5 năm (đơn vị là triệu đồng và kết quả làm tròn đến hàng phần mười).",
+    "loi_giai": "Xét 2 năm đầu tiên, số tiền nhận được là $T_1 = 200 \\cdot (1 + 2,1\\%)^{\\frac{2 \\cdot 12}{3}} \\approx 236176000$ (đồng). Số tiền nhận được sau 5 năm là $T_2 = T_1(1 + 0,65\\%)^{3 \\cdot 12} \\approx 298217000$ (đồng). Tổng số tiền lãi nhận được sau 5 năm là $298217000 - 200000000 = 98217000$ (đồng) $= 98,2$ triệu đồng.\nĐáp án: 98,2.",
+    "dap_an": "98,2",
+    "don_vi": "triệu đồng"
+   },
+   {
+    "so": 2,
+    "de": "Để hạn chế vi phạm thời gian làm việc đối với công nhân, giám đốc công ty quyết định xử lý bằng cách phạt tiền. Nhờ sự giám sát chặt chẽ của quản đốc, giám đốc công ty biết được trong một tháng, giữa tỉ lệ công nhân vi phạm đúng $k$ lần ($1 \\le k \\le 2$) là $t_k = \\frac{N_k}{N}$ (trong đó $N_k$ là số công nhân vi phạm đúng $k$ lần, $N$ là tổng số công nhân) và mức phạt mỗi lần vi phạm có mối liên hệ như sau: Nếu mỗi công nhân nộp phạt $x$ nghìn đồng ($60 \\le x \\le 300$) khi vi phạm lần thứ nhất và nộp phạt $x - 20$ nghìn đồng khi vi phạm lần thứ hai thì $t_1 = \\frac{36}{x + 10}$ và $t_2 = \\frac{4}{x - 30}$ (không có công nhân nào vi phạm quá hai lần). Biết rằng $N$ không đổi và bằng 2400. Tổng số tiền nộp phạt trong một tháng ít nhất là bao nhiêu triệu đồng? (kết quả làm tròn đến hàng đơn vị).",
+    "loi_giai": "Tổng số công nhân: $N = 2400$. Số công nhân vi phạm đúng 1 lần: $N_1$, tỉ lệ $t_1 = \\frac{N_1}{N} = \\frac{36}{x + 10} \\Rightarrow N_1 = 2400 \\cdot \\frac{36}{x + 10}$. Số công nhân vi phạm đúng 2 lần: $N_2$, tỉ lệ $t_2 = \\frac{N_2}{N} = \\frac{4}{x - 30} \\Rightarrow N_2 = 2400 \\cdot \\frac{4}{x - 30}$. Tiền phạt công nhân vi phạm 1 lần: $S_1 = N_1 x = 2400 \\cdot \\frac{36x}{x + 10}$. Tiền phạt công nhân vi phạm 2 lần: $S_2 = N_2(2x - 20) = 2400 \\cdot \\frac{8(x - 10)}{x - 30}$. Tổng tiền phạt $S(x) = S_1 + S_2 = 2400 \\cdot \\left(\\frac{36x}{x + 10} + \\frac{8(x - 10)}{x - 30}\\right)$. $S'(x) = 0 \\Leftrightarrow x = 110$ (nhận; $x = 14$ loại). $S(60) \\approx 106057$, $S(110) = 103200$, $S(300) \\approx 104235$ (nghìn đồng). Giá trị nhỏ nhất là tại $x = 110$, $S(110) = 103200$ (nghìn đồng) $= 103,2$ triệu đồng, làm tròn đến hàng đơn vị là 103.\nĐáp án: 103.",
+    "dap_an": "103",
+    "don_vi": "triệu đồng"
+   },
+   {
+    "so": 3,
+    "de": "Một ngôi nhà gồm hai phần. Phần thân nhà dạng hình hộp chữ nhật $ABCD.OMNK$ có chiều dài 1200 cm, chiều rộng 900 cm, chiều cao 450 cm. Phần mái nhà $S.ABCD$ có dạng một hình chóp tứ giác có các cạnh bên bằng nhau. Biết $ABCD$ là hình chữ nhật và chiều cao của ngôi nhà (bằng khoảng cách từ $S$ đến mp $(OMNK)$) bằng 600 cm. Chọn hệ trục toạ độ $Oxyz$ sao cho $M$ thuộc tia $Ox$, $K$ thuộc tia $Oy$, $A$ thuộc tia $Oz$ (như hình vẽ), (mỗi đơn vị trên hệ trục ứng với 1 m). [Hình: ngôi nhà trong hệ $Oxyz$: thân hộp chữ nhật $ABCD.OMNK$ với $M$ trên tia $Ox$, $K$ trên tia $Oy$, $A$ trên tia $Oz$; $MN = 1200$ cm, $NK = 900$ cm, chiều cao hộp $450$ cm; mái chóp $S.ABCD$ với đỉnh $S$ phía trên $A$; chiều cao nhà (từ $S$ đến mp $(OMNK)$) $600$ cm.] Gọi tọa độ điểm $S$ là $S(a; b; c)$. Hãy tính $a - b + c$.",
+    "loi_giai": "Gọi $I$ là hình chiếu vuông góc của điểm $S$ lên mặt phẳng $(OMNK)$. Dễ thấy $I$ là tâm của hình chữ nhật $OMNK$. Do đó tọa độ của điểm $I$ là $I(4,5; 6; 0)$. Suy ra tọa độ của điểm $S$ là $S(4,5; 6; 6)$. Do đó $a - b + c = 4,5$.\nĐáp án: 4,5.",
+    "dap_an": "4,5",
+    "don_vi": ""
+   },
+   {
+    "so": 4,
+    "de": "Giả sử doanh số (tính bằng số sản phẩm) của một sản phẩm mới (trong vòng một số năm nhất định) tuân theo quy luật logistic được mô hình hóa bằng hàm số $f(t) = \\frac{3000}{1 + 3e^{-t}}$, $t \\ge 0$, trong đó thời gian $t$ được tính bằng năm, kể từ khi phát hành sản phẩm mới. Khi đó, đạo hàm $f'(t)$ sẽ biểu thị tốc độ bán hàng. Hỏi sau khi phát hành bao nhiêu năm thì tốc độ bán hàng là lớn nhất? (kết quả làm tròn đến hàng phần mười).",
+    "loi_giai": "Ta có: $f(t) = \\frac{3000}{1 + 3e^{-t}} = \\frac{3000e^t}{e^t + 3} \\Rightarrow f'(t) = \\frac{9000e^t}{(e^t + 3)^2}$. Tốc độ bán hàng lớn nhất tức là $f'(t)$ lớn nhất. Xét hàm số $h(t) = f'(t) = \\frac{9000e^t}{(e^t + 3)^2}$, $t \\ge 0$. Ta có: $h'(t) = \\frac{9000e^t \\cdot (3 - e^t)}{(e^t + 3)^3}$. $h'(t) = 0 \\Leftrightarrow 3 - e^t = 0 \\Leftrightarrow e^t = 3 \\Leftrightarrow t = \\ln 3$. Từ bảng biến thiên của hàm số $h(t)$, với $t \\ge 0$ suy ra tốc độ bán hàng $h(t)$ lớn nhất khi $t = \\ln 3 \\approx 1,1$. Vậy sau khi phát hành khoảng $t = \\ln 3 \\approx 1,1$ năm thì tốc độ bán hàng là lớn nhất.\nĐáp án: 1,1.",
+    "dap_an": "1,1",
+    "don_vi": "năm"
+   },
+   {
+    "so": 5,
+    "de": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $A$, $AB = 1$ cm, $AC = \\sqrt{2}$ cm; $\\widehat{SBA} = \\widehat{SCA} = 90^\\circ$, góc giữa $BC$ và mặt phẳng $(SAB)$ bằng $45^\\circ$. Tính khoảng cách giữa hai đường thẳng $SA$ và $BC$, với đơn vị là cm (centimet) và kết quả làm tròn đến hàng phần trăm.",
+    "loi_giai": "Gọi $H$ là hình chiếu của $S$ trên $(ABC)$. Khi đó ta có $\\begin{cases} SH \\perp AB \\\\ SB \\perp AB \\end{cases} \\Rightarrow AB \\perp (SHB) \\Rightarrow AB \\perp HB$ (1). Tương tự $AC \\perp HC$ (2). Từ (1) và (2) suy ra $ABHC$ là hình chữ nhật. Như vậy ta có hình chóp quen thuộc $S.ABHC$ có đáy $ABHC$ là hình chữ nhật và cạnh bên $SH$ vuông góc với đáy. Gọi $F$ là hình chiếu của $H$ trên $SB$. Đặt $SH = x$, suy ra $HF = \\frac{HB \\cdot SH}{\\sqrt{HB^2 + SH^2}} = \\frac{\\sqrt{2}x}{\\sqrt{x^2 + 2}}$. Lại có $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{3}$. Do góc giữa $BC$ và $(SAB)$ bằng $45^\\circ$ nên $\\frac{\\sqrt{2}}{2} = \\sin 45^\\circ = \\frac{d(C, (SAB))}{BC} = \\frac{d(H, (SAB))}{BC} = \\frac{HF}{BC} = \\frac{\\sqrt{2}x}{\\sqrt{3}\\sqrt{x^2 + 2}} \\Leftrightarrow 2x = \\sqrt{3(x^2 + 2)} \\Leftrightarrow x = \\sqrt{6}$. Qua $A$ kẻ đường thẳng $\\Delta$ song song với $BC$. Gọi $E$ là hình chiếu của $H$ trên $\\Delta$. Gọi $K$ là hình chiếu của $H$ trên $SE$. Suy ra $HK \\perp (SAE)$. Đường thẳng $HE$ cắt $BC$ tại $I$. Khi đó ta có $HI = \\frac{HB \\cdot HC}{\\sqrt{HB^2 + HC^2}} = \\frac{1 \\cdot \\sqrt{2}}{\\sqrt{1^2 + \\sqrt{2}^2}} = \\frac{\\sqrt{6}}{3}$. Ta có $HA \\cap BC = O \\Rightarrow O$ là trung điểm của $HA \\Rightarrow I$ là trung điểm của $HE$. Suy ra $HE = 2HI = \\frac{2\\sqrt{6}}{3}$. Từ đó suy ra $HK = \\frac{SH \\cdot HE}{\\sqrt{SH^2 + HE^2}} = \\frac{\\sqrt{6} \\cdot \\frac{2\\sqrt{6}}{3}}{\\sqrt{6 + \\frac{24}{9}}} = \\frac{2\\sqrt{78}}{13}$. Vì $BC \\parallel AE \\Rightarrow BC \\parallel (SAE)$ $\\Rightarrow d(BC, SA) = d(BC, (SAE)) = d(O, (SAE)) = \\frac{1}{2}d(H, (SAE)) = \\frac{1}{2}HK = \\frac{\\sqrt{78}}{13} \\approx 0,68$ cm.\nĐáp án: 0,68.",
+    "dap_an": "0,68",
+    "don_vi": "cm"
+   },
+   {
+    "so": 6,
+    "de": "Hai chiếc khinh khí cầu bay lên từ cùng một địa điểm trong không gian. Để theo dõi hành trình của hai khinh khí cầu, người ta chọn hệ trục toạ độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai khinh khí cầu, mặt phẳng $(Oxy)$ trùng với mặt đất với trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng lên trời (đơn vị đo lấy theo kilômét). Vào lúc 9 giờ sáng, chiếc thứ nhất nằm cách điểm xuất phát 3 km về phía Đông và 2 km về phía Nam, đồng thời cách mặt đất 0,5 km; chiếc thứ hai nằm cách điểm xuất phát 1 km về phía Bắc và 1 km về phía Tây, đồng thời cách mặt đất 0,3 km. Cùng thời điểm đó, một người đứng trên mặt đất và nhìn thấy hai khinh khí cầu nói trên. Biết rằng, so với các vị trí quan sát khác trên mặt đất, vị trí người đó đứng có tổng khoảng cách đến hai khinh khí cầu là nhỏ nhất. Vị trí người quan sát đứng lúc đó là $M(a; b; c)$. Tính tổng $32a + 60b + 5c$.",
+    "loi_giai": "Vào lúc 9 giờ sáng, chiếc khinh khí cầu thứ nhất ở vị trí $A(2; 3; 0,5)$, chiếc khinh khí cầu thứ hai ở vị trí $B(-1; -1; 0,3)$. Mặt đất là mặt phẳng $(Oxy)$, hai điểm $A, B$ nằm về cùng phía so với mặt phẳng $(Oxy)$. Gọi $A'$ là điểm đối xứng với $A$ qua mặt phẳng $(Oxy)$. Khi đó $A'(2; 3; -0,5)$ và tổng khoảng cách từ vị trí người đó đứng trên mặt đất đến hai khinh khí cầu là: $T = MA + MB = MA' + MB \\ge A'B$. Vậy $T$ đạt giá trị nhỏ nhất bằng $A'B$ đạt được khi và chỉ khi $A', M, B$ thẳng hàng. $M(a; b; c) \\in (Oxy) \\Rightarrow c = 0$. Ta có $\\overrightarrow{A'M} = (a - 2; b - 3; 0,5)$, $\\overrightarrow{A'B} = (-3; -4; 0,8)$. Ba điểm $A', M, B$ thẳng hàng khi và chỉ khi hai vectơ $\\overrightarrow{A'M}$, $\\overrightarrow{A'B}$ cùng phương. Khi đó ta có: $\\begin{cases} \\frac{a - 2}{-3} = \\frac{0,5}{0,8} \\\\ \\frac{b - 3}{-4} = \\frac{0,5}{0,8} \\end{cases} \\Leftrightarrow \\begin{cases} a = \\frac{1}{8} \\\\ b = \\frac{1}{2} \\end{cases}$. Vậy $32a + 60b + 5c = 34$.\nĐáp án: 34.",
+    "dap_an": "34",
+    "don_vi": ""
+   }
+  ]
+ },
+ "partMax": {
+  "I": 3,
+  "II": 4,
+  "III": 3
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (12 câu · tối đa 3 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "12 câu · 0,25 điểm/câu · tối đa 3 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 3 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,5 điểm/câu · tối đa 3 điểm"
+  }
+ },
+ "briefSub": "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT.",
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>.",
+ "ghi_chu": "Nguồn: file PDF gốc (md5 8d07badb, 19 trang) — đề mã 1001 ở tr.1–4, mã 1002 (hoán vị) ở tr.5–8, phần “ĐÁP ÁN CHI TIẾT” ở tr.9–18; ngày thi 18/01/2026, thời gian làm bài 90 phút. Chỉ lấy mã 1001 làm đề chính, không tách mã 1002. Đáp án lấy từ phần đáp án chi tiết trong file (phương án đúng được gạch chân) và đối chiếu theo nội dung từng câu, vì thứ tự câu trong phần lời giải không khớp thứ tự đề in của mã 1001 hay 1002 (cả thứ tự câu lẫn thứ tự phương án trong phần lời giải đều là hoán vị)."
+}
