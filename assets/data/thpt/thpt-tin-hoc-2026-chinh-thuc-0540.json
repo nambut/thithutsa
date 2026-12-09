@@ -1,1 +1,439 @@
-{"id":"thpt-tin-hoc-2026-chinh-thuc-0540","title":"Đề chính thức TN THPT 2026 — Mã 0540","durationMinutes":null,"parts":{"I":[{"so":1,"de":"Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nx, a, b = 1, 2, 6\nfor i in range(a, b):\n    if (x < i):\n        x = x * i\n    else:\n        x = x // i\nprint(x)\n```\n\nSau khi thực hiện đoạn chương trình trên, giá trị nào sau đây được hiển thị trên màn hình?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Chương trình không kết thúc với `x = 2`.\n- **B sai:** Sau khi có lúc `x` giảm do phép chia nguyên, vòng lặp vẫn tiếp tục nên giá trị cuối không phải `1`.\n- **C đúng:** Lần lượt với `i = 2, 3, 4, 5`, ta có `x = 2 -> 6 -> 1 -> 5`, nên in ra `5`.\n- **D sai:** `x` có đạt giá trị `6` ở giữa quá trình nhưng chưa phải giá trị cuối cùng.","lua_chon":["2.","1.","5.","6."],"dap_an":"C"},{"so":2,"de":"Nhận định nào sau đây đúng khi nói về tác động của Trí tuệ nhân tạo (AI) đối với thị trường lao động?","loi_giai":"**Đáp án: A**\n\n- **A đúng:** AI có thể tự động hóa nhiều nhiệm vụ lặp lại, theo quy trình rõ ràng.\n- **B sai:** Độ tuổi lao động do pháp luật và chính sách xã hội quy định, không phải do AI quyết định.\n- **C sai:** Các công việc cần thấu hiểu cảm xúc, giao tiếp và phán đoán con người không đơn giản bị AI thay thế hoàn toàn.\n- **D sai:** AI có thể thay đổi hoặc thay thế một số nhiệm vụ của lao động phổ thông nhưng không thể kết luận toàn bộ lao động phổ thông bị thay thế hoàn toàn.","lua_chon":["AI thúc đẩy tự động hóa các công việc có tính lặp lại.","AI quyết định độ tuổi lao động của con người.","Các công việc đòi hỏi sự thấu hiểu cảm xúc bị AI thay thế.","Lao động phổ thông bị AI thay thế hoàn toàn."],"dap_an":"A"},{"so":3,"de":"Việc chia sẻ một thư mục trên máy tính với quyền đọc cho một hoặc một nhóm người dùng trên các máy tính khác trong cùng mạng LAN có các thao tác sau:\n\n(1) Thiết lập quyền đọc cho người dùng.  \n(2) Tìm và chọn thư mục cần chia sẻ trên máy tính.  \n(3) Mở ứng dụng quản lí tệp.  \n(4) Chọn tên một hoặc nhóm người dùng cần được chia sẻ.\n\nPhương án nào sau đây nêu đúng thứ tự thực hiện các thao tác trên?","loi_giai":"**Đáp án: A**\n\n- **A đúng:** Cần mở trình quản lí tệp, chọn thư mục, chọn người/nhóm được chia sẻ rồi mới đặt quyền đọc: `(3) -> (2) -> (4) -> (1)`.\n- **B sai:** Không thể thiết lập quyền cho thư mục trước khi mở trình quản lí tệp và chọn thư mục cần chia sẻ.\n- **C sai:** Bước chọn thư mục phải thực hiện trước khi chọn người dùng và thiết lập quyền.\n- **D sai:** Trình tự bắt đầu bằng thiết lập quyền là không hợp lí vì đối tượng chia sẻ chưa được xác định.","lua_chon":["(3), (2), (4), (1).","(1), (2), (3), (4).","(3), (1), (2), (4).","(1), (4), (2), (3)."],"dap_an":"A"},{"so":4,"de":"Phương án nào sau đây chỉ ra ưu điểm của giao tiếp trên không gian mạng?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Giao tiếp trên không gian mạng vẫn phụ thuộc vào thiết bị và hạ tầng công nghệ.\n- **B sai:** Khi giao tiếp trực tuyến, đặc biệt qua văn bản, không phải lúc nào cũng quan sát được thái độ của người nói.\n- **C sai:** Không có hệ thống trực tuyến nào bảo đảm độ tin cậy và bảo mật tuyệt đối.\n- **D đúng:** Không gian mạng giúp kết nối nhiều người vượt qua giới hạn địa lí, từ đó mở rộng các mối quan hệ xã hội.","lua_chon":["Không phụ thuộc vào thiết bị công nghệ.","Luôn quan sát được thái độ của người nói.","Đảm bảo tin cậy và bảo mật thông tin tuyệt đối.","Tạo cơ hội mở rộng các mối quan hệ xã hội."],"dap_an":"D"},{"so":5,"de":"Cho đoạn mã HTML sau:\n\n```html\n<ol start=\"5\"><li> Khoa học máy tính </li><li> Tin học ứng dụng </li></ol>\n```\n\nPhương án nào sau đây mô tả đúng cách đánh thứ tự của danh sách được tạo bởi đoạn mã trên?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Không có thuộc tính `type=\"i\"` nên danh sách không dùng số La Mã thường.\n- **B sai:** Không có thuộc tính `type=\"A\"` nên danh sách không dùng chữ cái in hoa.\n- **C đúng:** Thẻ `<ol>` mặc định đánh số bằng số nguyên; `start=\"5\"` làm mục đầu tiên bắt đầu từ `5`.\n- **D sai:** Muốn dùng số La Mã in hoa cần chỉ rõ kiểu `type=\"I\"`.","lua_chon":["Kiểu số La Mã in thường, bắt đầu từ v.","Kiểu chữ cái in hoa, bắt đầu từ E.","Kiểu số nguyên, bắt đầu từ 5.","Kiểu số La Mã in hoa, bắt đầu từ V."],"dap_an":"C"},{"so":6,"de":"Cho đoạn mã HTML và CSS sau:\n\n```html\n<head>\n  <style> table {border: 1px solid red;}</style>\n</head>\n<body>\n<table>\n  <tr> <td> Sản phẩm </td> <td> Đơn giá (VNĐ) </td> </tr>\n  <tr> <td> Máy tính xách tay </td> <td> 7 000 000 </td> </tr>\n</table>\n</body>\n```\n\nBảng được tạo bởi đoạn mã trên có đặc điểm nào sau đây?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Bộ chọn chỉ áp dụng cho phần tử `table`, không áp dụng trực tiếp cho các ô `td`.\n- **B sai:** Không có quy tắc CSS nào đặt viền đỏ cho các ô.\n- **C sai:** Không có quy tắc CSS riêng cho dòng tiêu đề.\n- **D đúng:** Quy tắc `table {border: 1px solid red;}` tạo viền đỏ nét liền cho chính bảng.","lua_chon":["Viền của bảng và ô đều có màu đỏ.","Viền của các ô có màu đỏ.","Viền của dòng tiêu đề có màu đỏ.","Viền của bảng có màu đỏ."],"dap_an":"D"},{"so":7,"de":"Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nL = [4, 6, 2]\nn, T = 3, 0\nfor i in range(0, n):\n    k = 1\n    for j in range(0, i + 1):\n        T = T + k * L[j]\n        k = -1 * k\n```\n\nSau khi thực hiện đoạn chương trình trên, biến `T` có giá trị nào sau đây?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Tổng tích lũy không cho kết quả `-4`.\n- **B sai:** Sau vòng lặp đầu `T = 4`, nhưng chương trình còn tiếp tục hai vòng ngoài nữa.\n- **C đúng:** Các vòng ngoài lần lượt làm `T`: `4`; rồi `4 + 4 - 6 = 2`; rồi `2 + 4 - 6 + 2 = 2`. Giá trị cuối là `2`.\n- **D sai:** Dấu của `k` luân phiên nhưng tổng cuối không phải `-2`.","lua_chon":["-4.","4.","2.","-2."],"dap_an":"C"},{"so":8,"de":"Phương án nào sau đây liệt kê đơn vị đo dung lượng bộ nhớ theo thứ tự tăng dần?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Terabyte lớn hơn Megabyte và Gigabyte nên không thể đứng đầu trong thứ tự tăng dần.\n- **B sai:** Gigabyte lớn hơn Megabyte nên thứ tự bị đảo.\n- **C đúng:** `Megabyte < Gigabyte < Terabyte`.\n- **D sai:** Terabyte lớn hơn Gigabyte nên không thể đứng trước Gigabyte trong thứ tự tăng dần.","lua_chon":["Terabyte, Megabyte, Gigabyte.","Gigabyte, Megabyte, Terabyte.","Megabyte, Gigabyte, Terabyte.","Megabyte, Terabyte, Gigabyte."],"dap_an":"C"},{"so":9,"de":"Giao thức TCP **không** có vai trò nào sau đây?","loi_giai":"**Đáp án: D**\n\n- **A sai (vì đây là vai trò của TCP):** TCP chia dữ liệu thành các đơn vị truyền và dùng số thứ tự để sắp xếp lại dữ liệu đúng thứ tự.\n- **B sai (vì đây là vai trò của TCP):** TCP cung cấp cơ chế truyền tin cậy, kiểm soát việc nhận dữ liệu.\n- **C sai (vì đây là vai trò của TCP):** TCP có cơ chế phát hiện mất/sai dữ liệu và truyền lại khi cần.\n- **D đúng:** Việc định tuyến gói tin qua các mạng là chức năng thuộc tầng IP, không phải vai trò của TCP.","lua_chon":["Qui định việc phân chia và đánh số thứ tự các gói tin.","Đảm bảo dữ liệu được truyền tải tin cậy và chính xác.","Cung cấp cơ chế phát hiện và xử lí sai sót khi truyền dữ liệu.","Qui định cách thức định tuyến cho gói tin khi truyền."],"dap_an":"D"},{"so":10,"de":"Nếu thấy bài đăng trên mạng xã hội kêu gọi cộng đồng quyên góp để ủng hộ một hoàn cảnh khó khăn, hành động nào sau đây vừa đảm bảo an toàn vừa có tính nhân văn?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Bỏ qua hoàn toàn không thể hiện sự chủ động kiểm chứng hay hỗ trợ khi thông tin là thật.\n- **B sai:** Bình luận phản đối khi chưa kiểm chứng có thể gây ảnh hưởng không phù hợp.\n- **C đúng:** Kiểm tra kĩ nguồn tin giúp hạn chế nguy cơ lừa đảo nhưng vẫn tạo cơ hội hỗ trợ trường hợp đáng tin cậy.\n- **D sai:** Chia sẻ ngay khi chưa xác minh có thể làm lan truyền thông tin sai hoặc lừa đảo.","lua_chon":["Xem qua và không quan tâm bài đăng.","Bình luận không ủng hộ người đăng tin.","Tìm hiểu kĩ nguồn tin trước khi quyên góp.","Lập tức chia sẻ bài đăng lên trang cá nhân."],"dap_an":"C"},{"so":11,"de":"Bảng dữ liệu lưu trữ thông tin nhập hàng của một cửa hàng có các cột sau: *Mã hóa đơn, Mã hàng, Ngày nhập, Số lượng, Giá nhập*. Cần **cập nhật dữ liệu** cho bảng này trong trường hợp nào sau đây?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Tìm các mã hàng theo giá nhập là thao tác tìm kiếm/khai thác dữ liệu.\n- **B sai:** Thống kê số lượng là khai thác và tổng hợp dữ liệu, không làm thay đổi dữ liệu gốc.\n- **C đúng:** Bổ sung các mặt hàng mới nhập làm thêm bản ghi vào bảng, nên là cập nhật dữ liệu.\n- **D sai:** Tính giá nhập trung bình là xử lí/khai thác dữ liệu, không phải cập nhật.","lua_chon":["Tìm các mã hàng có giá nhập bằng một giá trị cho trước.","Thống kê số lượng mã hàng được nhập trước ngày 20/11/2025.","Bổ sung các mặt hàng được nhập vào ngày 20/11/2025.","Tính và đưa ra giá nhập trung bình của các mặt hàng."],"dap_an":"C"},{"so":12,"de":"Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nn = 1\nwhile n % a != 0 or n % b != 0:\n    n = n + 1\n```\n\nGiả sử `a` và `b` là hai số nguyên dương khác nhau, sau khi thực hiện đoạn chương trình trên, `n` là số nguyên dương thỏa mãn tính chất nào sau đây?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Điều kiện dừng yêu cầu đồng thời `n` chia hết cho cả `a` và `b`, không chỉ một trong hai.\n- **B sai:** Chương trình tăng `n` từ `1` lên, không tìm ước lớn nhất.\n- **C đúng:** Vòng lặp dừng ở giá trị nhỏ nhất mà `n % a == 0` và `n % b == 0`, tức bội chung nhỏ nhất của `a` và `b`.\n- **D sai:** Kết quả là bội chung, không phải ước chung.","lua_chon":["Nhỏ nhất và chia hết cho a hoặc b.","Lớn nhất và là ước số của a hoặc b.","Nhỏ nhất và chia hết cho cả a và b.","Lớn nhất và là ước số của cả a và b."],"dap_an":"C"},{"so":13,"de":"Phương án nào sau đây nêu đúng đoạn mã HTML dùng để chèn ảnh từ tệp `anhtotnghiep.jpg` với chiều rộng và chiều cao tương ứng là 800 và 300 pixel vào một trang web, biết rằng tệp ảnh nằm trong cùng thư mục với tệp HTML?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Thuộc tính chỉ đường dẫn ảnh của thẻ `<img>` là `src`, không phải `href`.\n- **B sai:** Vừa dùng sai `href`, vừa thiếu phần mở rộng `.jpg`.\n- **C sai:** Đường dẫn `src` thiếu phần mở rộng `.jpg`; ngoài ra cách viết chuẩn theo yêu cầu của đề dùng giá trị số cho `width`, `height`.\n- **D đúng:** `src=\"anhtotnghiep.jpg\"` trỏ đúng tệp ảnh và `width=\"800\"`, `height=\"300\"` đặt đúng kích thước pixel.","lua_chon":["`<img href=\"anhtotnghiep.jpg\" width=\"800px\" height=\"300px\">`","`<img href=\"anhtotnghiep\" width=\"800\" height=\"300\">`","`<img src=\"anhtotnghiep\" width=\"800px\" height=\"300px\">`","`<img src=\"anhtotnghiep.jpg\" width=\"800\" height=\"300\">`"],"dap_an":"D"},{"so":14,"de":"Ứng dụng nào sau đây là một Chatbot có sử dụng Trí tuệ nhân tạo?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Notepad là trình soạn thảo văn bản đơn giản.\n- **B sai:** Calculator là ứng dụng máy tính.\n- **C sai:** Unikey là bộ gõ tiếng Việt.\n- **D đúng:** Gemini là hệ thống trợ lý/chatbot sử dụng trí tuệ nhân tạo.","lua_chon":["Notepad.","Calculator.","Unikey.","Gemini."],"dap_an":"D"},{"so":15,"de":"Tiêu đề của một trang web được khai báo bởi phần tử HTML nào sau đây?","loi_giai":"**Đáp án: C**\n\n- **A sai:** `<head>` là phần chứa siêu dữ liệu và các khai báo của tài liệu, không trực tiếp là phần tử khai báo tiêu đề.\n- **B sai:** `<th>` tạo ô tiêu đề trong bảng.\n- **C đúng:** `<title>` khai báo tiêu đề của tài liệu HTML, thường hiển thị trên thẻ/tab trình duyệt.\n- **D sai:** `<h1>` tạo tiêu đề cấp 1 trong phần nội dung trang, không phải tiêu đề tài liệu.","lua_chon":["head","th","title","h1"],"dap_an":"C"},{"so":16,"de":"Chị B nhận được cuộc điện thoại từ một người tự xưng là nhân viên hải quan. Người này thông báo có một món quà giá trị cao được gửi cho chị từ nước ngoài, đồng thời yêu cầu chị nộp thuế bằng cách chuyển ngay cho hải quan theo số tài khoản được cung cấp để nhận món quà đó. Để ứng xử an toàn trong tình huống này, chị B **không nên** thực hiện hành động nào sau đây?","loi_giai":"**Đáp án: B**\n\n- **A sai (nên làm):** Hỏi rõ và thận trọng giúp phát hiện dấu hiệu bất thường.\n- **B đúng:** Chuyển tiền ngay theo yêu cầu khi chưa xác minh có nguy cơ mắc bẫy lừa đảo.\n- **C sai (nên làm):** Trao đổi với người thân là cách bổ sung góc nhìn và hỗ trợ kiểm chứng.\n- **D sai (nên làm):** Liên hệ trực tiếp cơ quan hải quan qua kênh chính thức là cách xác minh phù hợp.","lua_chon":["Chất vấn người gọi một cách thận trọng về món quà tặng.","Thanh toán thuế theo yêu cầu mà không xác minh thông tin.","Chia sẻ thông tin về cuộc gọi và xin tư vấn từ người thân.","Liên lạc trực tiếp với cơ quan hải quan để xác minh thông tin."],"dap_an":"B"},{"so":17,"de":"Lĩnh vực nào sau đây có nhiệm vụ giúp máy tính hiểu và xử lí được ngôn ngữ tự nhiên của con người?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Học máy là lĩnh vực rộng về việc cho máy học từ dữ liệu, không chỉ chuyên xử lí ngôn ngữ.\n- **B sai:** Điều khiển rô-bốt tập trung vào điều khiển hệ thống vật lí.\n- **C đúng:** Xử lí ngôn ngữ tự nhiên (NLP) nghiên cứu cách máy tính hiểu, phân tích và tạo ngôn ngữ của con người.\n- **D sai:** Thị giác máy tính chủ yếu xử lí dữ liệu hình ảnh và video.","lua_chon":["Học máy.","Điều khiển rô-bốt.","Xử lí ngôn ngữ tự nhiên.","Thị giác máy tính."],"dap_an":"C"},{"so":18,"de":"Cho các bộ chọn CSS sau:\n\n```css\n.dong {font-size: 30px; color: green; border-style: dotted;}\n#doan {font-size: 30px; color: green; border-style: solid;}\n```\n\nĐoạn mã HTML nào sau đây áp dụng một bộ chọn CSS trên để định dạng dòng chữ “Chúc em thi tốt!” với cỡ chữ 30 pixel, màu xanh lá cây và đường viền nét liền bao quanh?","loi_giai":"**Đáp án: C**\n\n- **A sai:** `id=\"dong\"` không khớp với bộ chọn lớp `.dong`; đồng thời không khớp `#doan`.\n- **B sai:** `class=\"doan\"` không khớp với bộ chọn ID `#doan`.\n- **C đúng:** `id=\"doan\"` khớp `#doan`, nên nhận `font-size: 30px`, `color: green` và `border-style: solid`.\n- **D sai:** `class=\"dong\"` khớp `.dong` nhưng quy tắc này tạo viền `dotted`, không phải nét liền.","lua_chon":["`<p id=\"dong\">Chúc em thi tốt!</p>`","`<p class=\"doan\">Chúc em thi tốt!</p>`","`<p id=\"doan\">Chúc em thi tốt!</p>`","`<p class=\"dong\">Chúc em thi tốt!</p>`"],"dap_an":"C"},{"so":19,"de":"Phương án nào sau đây chỉ ra một thao tác khai thác cơ sở dữ liệu?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Xóa bỏ làm thay đổi dữ liệu nên thuộc nhóm cập nhật dữ liệu.\n- **B sai:** Thêm mới là thao tác cập nhật dữ liệu.\n- **C sai:** Chỉnh sửa là thao tác cập nhật dữ liệu.\n- **D đúng:** Tìm kiếm là thao tác khai thác dữ liệu vì lấy thông tin từ dữ liệu đã lưu mà không nhất thiết làm thay đổi dữ liệu.","lua_chon":["Xóa bỏ.","Thêm mới.","Chỉnh sửa.","Tìm kiếm."],"dap_an":"D"},{"so":20,"de":"Phương án nào sau đây mô tả đặc trưng của Trí tuệ nhân tạo tạo sinh?","loi_giai":"**Đáp án: A**\n\n- **A đúng:** AI tạo sinh có khả năng tạo nội dung mới như văn bản, hình ảnh, âm thanh hoặc mã nguồn dựa trên mẫu đã học.\n- **B sai:** Chỉ tìm và trả về thông tin có sẵn là đặc trưng của hệ thống truy xuất/tìm kiếm, không phải bản chất của AI tạo sinh.\n- **C sai:** Dự đoán hoặc phân loại là nhiệm vụ điển hình của nhiều mô hình học máy phân biệt.\n- **D sai:** Xác thực sinh trắc học là một ứng dụng nhận dạng, không phải đặc trưng cốt lõi của AI tạo sinh.","lua_chon":["Tạo ra các nội dung mới như văn bản, hình ảnh, mã nguồn.","Tìm kiếm và trả về thông tin có sẵn từ cơ sở dữ liệu lớn.","Phân tích dữ liệu để đưa ra dự đoán hoặc phân loại đối tượng.","Xác thực danh tính người dùng thông qua sinh trắc học."],"dap_an":"A"},{"so":21,"de":"Người quản trị cơ sở dữ liệu cần làm công việc nào sau đây để xác định quyền truy cập đối với từng nhóm người dùng khác nhau?","loi_giai":"**Đáp án: D**\n\n- **A sai:** Sao lưu dữ liệu nhằm phục hồi và bảo đảm an toàn dữ liệu, không trực tiếp xác định quyền truy cập.\n- **B sai:** Điều chỉnh cấu trúc cơ sở dữ liệu liên quan đến thiết kế/bảo trì cấu trúc.\n- **C sai:** Tìm kiếm dữ liệu theo yêu cầu là hoạt động khai thác dữ liệu.\n- **D đúng:** Phân quyền truy cập dữ liệu chính là thiết lập người dùng/nhóm nào được phép thực hiện những thao tác nào.","lua_chon":["Sao lưu dự phòng dữ liệu.","Điều chỉnh cấu trúc cơ sở dữ liệu.","Tìm kiếm dữ liệu theo yêu cầu.","Phân quyền truy cập dữ liệu."],"dap_an":"D"},{"so":22,"de":"Người làm nghề lập trình nhất thiết phải có khả năng nào sau đây?","loi_giai":"**Đáp án: B**\n\n- **A sai:** Bảo trì cơ sở dữ liệu là năng lực đặc thù hơn của quản trị cơ sở dữ liệu.\n- **B đúng:** Lập trình viên cần biết thiết kế và cài đặt thuật toán để biến lời giải bài toán thành chương trình.\n- **C sai:** Phân tích số liệu thống kê có thể cần trong một số lĩnh vực nhưng không phải năng lực bắt buộc cho mọi lập trình viên.\n- **D sai:** Bảo trì mạng máy tính thuộc nhóm công việc về mạng/hạ tầng.","lua_chon":["Bảo trì cơ sở dữ liệu.","Thiết kế và cài đặt thuật toán.","Phân tích số liệu thống kê.","Bảo trì mạng máy tính."],"dap_an":"B"},{"so":23,"de":"Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?","loi_giai":"**Đáp án: C**\n\n- **A sai:** Bảo mật hệ thống thông tin thuộc nhóm chuyên môn kĩ thuật về an toàn thông tin.\n- **B sai:** Quản trị cơ sở dữ liệu thuộc nhóm quản trị hệ thống dữ liệu.\n- **C đúng:** Sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho người dùng và thiết bị.\n- **D sai:** Quản trị mạng máy tính thuộc nhóm quản trị hạ tầng mạng.","lua_chon":["Bảo mật hệ thống thông tin.","Quản trị cơ sở dữ liệu.","Sửa chữa và bảo trì máy tính.","Quản trị mạng máy tính."],"dap_an":"C"},{"so":24,"de":"Phương án nào sau đây nêu đúng công việc chính của người làm nghề sửa chữa và bảo trì máy tính?","loi_giai":"**Đáp án: B**\n\n- **A sai:** Quản lí và duy trì hệ thống thông tin là nhiệm vụ rộng hơn của quản trị hệ thống.\n- **B đúng:** Công việc cốt lõi của nghề sửa chữa, bảo trì máy tính là lắp đặt, kiểm tra và sửa chữa phần cứng máy tính.\n- **C sai:** Xây dựng, phát triển hệ thống mạng thuộc nhóm nghề về mạng.\n- **D sai:** Cải thiện hiệu suất hoạt động của hệ thống mạng cũng là nhiệm vụ về quản trị/mạng, không phải trọng tâm của sửa chữa máy tính.","lua_chon":["Quản lí và duy trì một hệ thống thông tin.","Lắp đặt, sửa chữa phần cứng máy tính.","Xây dựng, phát triển hệ thống mạng máy tính.","Cải thiện hiệu suất hoạt động hệ thống mạng."],"dap_an":"B"}],"II":[{"so":25,"de":"Một nhóm sinh viên của trường đại học A được cử đến một xã miền núi để thực hiện các hoạt động thiện nguyện. Xã này đã được trang bị đầy đủ hệ thống cáp quang và hạ tầng kết nối Internet. Trước ngày lên đường, Ban giám hiệu giao cho trưởng nhóm hai nhiệm vụ về hoạt động của nhóm: (1) gửi báo cáo vào cuối mỗi ngày đến địa chỉ email `baocao@dha.edu.vn`; (2) ba ngày một lần, đăng các bài viết vào mục được phân công trên website của trường tại địa chỉ `https://dha.edu.vn`. Khi tìm hiểu tình huống trên, có những nhận định sau:","loi_giai":"- **a) Sai:** `https` là giao thức HTTP có bảo mật dùng để truy cập tài nguyên web, không phải giao thức gửi thư điện tử.\n- **b) Đúng:** Tên miền `dha.edu.vn` là tên dễ nhớ được DNS ánh xạ tới địa chỉ IP của máy chủ web.\n- **c) Đúng:** Khi IP máy chủ thay đổi, nếu bản ghi DNS của tên miền được cập nhật đúng thì người dùng vẫn truy cập bằng tên miền và đăng bài bình thường.\n- **d) Đúng:** Nếu nơi ở chỉ có kết nối mạng có dây, cần thiết bị phát Wi‑Fi như Access Point để máy tính xách tay kết nối không dây.","menh_de":["`https` trong địa chỉ website `https://dha.edu.vn` là giao thức gửi thư điện tử.","Tên miền website của trường đại học A đóng vai trò là một địa chỉ thay thế cho địa chỉ IP của máy chủ web.","Trong trường hợp máy chủ web của trường đại học A thay đổi địa chỉ IP, trưởng nhóm vẫn có thể đăng bài viết thành công lên website của trường.","Trong trường hợp nơi cư trú của nhóm chỉ được trang bị hạ tầng kết nối Internet có dây, nếu trưởng nhóm muốn sử dụng máy tính xách tay để gửi báo cáo và đăng bài lên website thông qua mạng Wi‑Fi thì cần lắp đặt thêm Access Point."],"dap_an":[false,true,true,true],"dh":"chung"},{"so":26,"de":"Câu lạc bộ Thiết kế đồ họa của một trường trung học phổ thông muốn xây dựng một trang web để quảng bá hoạt động, trong đó có biểu mẫu cho các bạn học sinh đăng kí tham gia. Biểu mẫu được tạo bởi đoạn mã HTML sau:\n\n```html\n<form action=\"dangki.php\">\n  <h3> Đăng kí thành viên Câu lạc bộ Thiết kế đồ họa </h3>\n  Họ tên: <input type=\"text\" name=\"ten\"> <br>\n  Bạn muốn đăng kí:\n  <input type=\"radio\" name=\"optban\" value=\"thietke\"> Ban thiết kế\n  <input type=\"radio\" name=\"optban\" value=\"truyenthong\"> Ban truyền thông <br>\n  <input type=\"submit\" name=\"gui\" value=\"Gửi\">\n</form>\n```\n\nCó một số ý kiến về đoạn mã HTML trên như sau:","loi_giai":"- **a) Đúng:** `<input type=\"text\">` tạo ô nhập văn bản một dòng.\n- **b) Sai:** `name=\"gui\"` là tên trường khi gửi dữ liệu; chữ hiển thị trên nút được quy định bởi `value=\"Gửi\"`, nên nút hiển thị “Gửi”, không phải “gui”.\n- **c) Đúng:** Hai nút radio có cùng `name=\"optban\"` nên thuộc cùng một nhóm và tại một thời điểm chỉ chọn được một mục.\n- **d) Sai:** Quy tắc `h3.header` chỉ áp dụng cho thẻ `<h3>` có lớp `header`, trong khi thẻ `<h3>` trong mã không có `class=\"header\"`.","menh_de":["Biểu mẫu trên có sử dụng một ô nhập văn bản chỉ cho phép nhập một dòng.","Nhãn của nút lệnh được tạo bởi đoạn mã HTML trên là `gui`.","Trong các mục chọn của biểu mẫu trên, chỉ được lựa chọn một mục để đăng kí tham gia vào một ban của câu lạc bộ.","Để dòng chữ trong thẻ `<h3>` hiển thị trên trình duyệt web có chữ màu vàng và nền màu đỏ thì phần đầu của đoạn mã HTML đã cho cần khai báo bộ chọn CSS: `h3.header {color: yellow; background-color: red;}`."],"dap_an":[true,false,true,false],"dh":"chung"},{"so":27,"de":"Cho hàm sau đây được viết bằng ngôn ngữ lập trình Python và C++, trong đó `A` là một mảng gồm `n` số nguyên dương:\n\n```python\ndef F(A, n):\n    j = 0\n    for i in range(n):\n        if A[i] % 2 == 0:\n            if A[j] % 2 != 0:\n                t = A[i]\n                A[i] = A[j]\n                A[j] = t\n            j = j + 1\n    return A[0] + A[n - 1]\n```\n\nSau khi chọn một trong hai ngôn ngữ lập trình Python hoặc C++ để tìm hiểu hàm trên, có các ý kiến sau:","loi_giai":"- **a) Sai:** Hàm `F` có hai tham số là `A` và `n`.\n- **b) Đúng:** Mỗi khi gặp số chẵn, thuật toán đưa nó về vùng đầu mảng tại vị trí `j`; sau khi kết thúc, các số chẵn nằm trước các số lẻ.\n- **c) Đúng:** Với `A = (5, 6, 7, 4, 2, 3, 1)`, sau xử lí mảng trở thành `(6, 4, 2, 5, 7, 3, 1)`, nên hàm trả `6 + 1 = 7`.\n- **d) Sai:** Kết quả phụ thuộc vào thứ tự tương đối của các phần tử chẵn/lẻ vì hàm trả tổng phần tử đầu và cuối sau khi phân hoạch; hoán vị mảng có thể làm tổng này thay đổi.","menh_de":["Hàm `F` có đúng một tham số.","Sau khi thực hiện hàm `F`, mảng `A` không tồn tại phần tử có giá trị chẵn nào có chỉ số lớn hơn chỉ số của phần tử có giá trị lẻ.","Nếu nhận vào hai đối số, mảng `A` là `(5, 6, 7, 4, 2, 3, 1)` và `n = 7`, thì hàm `F` trả về giá trị `7`.","Với mảng `A` bất kì, giả sử mảng `B` được tạo ra bằng cách sao chép mảng `A` rồi hoán đổi vị trí của một số phần tử thì kết quả trả về của hai lần gọi hàm `F(A, n)` và `F(B, n)` là bằng nhau."],"dap_an":[false,true,true,false],"dh":"khoa_hoc_may_tinh"},{"so":28,"de":"Khoa Tim mạch của một bệnh viện đa khoa lưu trữ hồ sơ của 20 000 người đến khám bệnh trong 5 năm gần nhất. Hồ sơ của mỗi người đến khám bệnh có các thông tin gồm mã hồ sơ, tuổi, giới tính, các triệu chứng lâm sàng, các chỉ số xét nghiệm máu, điện tâm đồ và kết luận chẩn đoán có bệnh tim hoặc không có bệnh tim của bác sĩ. Lãnh đạo bệnh viện muốn sử dụng mô hình học máy để xây dựng một hệ thống tự động sàng lọc người đến khám bệnh tim trong tương lai. Khi xây dựng hệ thống, có một số nhận định như sau:","loi_giai":"- **a) Đúng:** Dữ liệu đã có nhãn “có bệnh tim/không có bệnh tim”, phù hợp với bài toán học có giám sát.\n- **b) Đúng:** Kết luận chẩn đoán của bác sĩ là biến đích/nhãn mà mô hình cần học để dự đoán.\n- **c) Sai:** Không nên dùng toàn bộ 20 000 hồ sơ để huấn luyện rồi lấy lại một phần chính dữ liệu đó để đánh giá; cần tách dữ liệu huấn luyện và dữ liệu đánh giá độc lập.\n- **d) Sai:** Mô hình được mô tả chỉ học nhiệm vụ sàng lọc có/không bệnh tim, chưa được huấn luyện để phân loại chi tiết loại bệnh tim.","menh_de":["Bệnh viện nên sử dụng mô hình học máy có giám sát để xây dựng hệ thống này.","Kết luận chẩn đoán của bác sĩ đối với mỗi hồ sơ khám bệnh nêu trên là nhãn của dữ liệu.","Sử dụng toàn bộ 20 000 hồ sơ nói trên để tạo tập dữ liệu huấn luyện mô hình học máy, sau đó sử dụng một phần tập dữ liệu này để đánh giá mô hình.","Trong trường hợp hệ thống dự đoán một người đến khám là có bệnh tim, bác sĩ có thể tiếp tục sử dụng hệ thống để xác định loại bệnh tim (bệnh van tim, bệnh cơ tim,...) của người đó."],"dap_an":[true,true,false,false],"dh":"khoa_hoc_may_tinh"},{"so":29,"de":"Một công ty vận tải đường bộ quản lí dữ liệu vận chuyển hành khách với cơ sở dữ liệu gồm các bảng sau:\n\n- `HANH_KHACH(maHK, tenHK)` lưu mã hành khách, tên hành khách; mỗi mã hành khách xác định duy nhất một hành khách.\n- `XE(maXe, bienSo, soLuongGhe)` lưu mã xe, biển số xe, số lượng ghế của xe; mỗi mã xe xác định duy nhất một xe. Mỗi xe có một biển số duy nhất được cấp bởi cơ quan có thẩm quyền.\n- `VE_XE(maVe, maHK, maXe, soGhe, ngayDi, gioDi, diemDon, diemTra)` lưu mã vé, mã hành khách, mã xe, số ghế, ngày đi, giờ đi, điểm đón, điểm trả khách; mỗi hành khách đi xe cần mua một vé, mỗi vé có mã duy nhất. Với mỗi vé, hành khách được xếp một ghế ngồi trên xe.\n\nCó một số nhận xét sau về việc sử dụng phần mềm để tạo và khai thác cơ sở dữ liệu trên:","loi_giai":"- **a) Đúng:** Tạo một bảng mới cần khai báo tên bảng, các trường cùng kiểu dữ liệu và thiết lập khóa chính.\n- **b) Đúng:** `VE_XE` tham chiếu hành khách qua `maHK` và xe qua `maXe`; để bảo đảm toàn vẹn tham chiếu, bản ghi tương ứng ở `HANH_KHACH` và `XE` phải tồn tại trước.\n- **c) Đúng:** `bienSo` là dữ liệu biển số do cơ quan có thẩm quyền cấp, thường là chuỗi kí tự; không phù hợp với thuộc tính tự động tăng. Khóa chính tự tăng nên dùng một mã số riêng như `maXe`.\n- **d) Sai:** Liên kết nêu trong nhận xét bị sai: `HANH_KHACH` không có `maXe`. Phải nối `HANH_KHACH` với `VE_XE` qua `maHK`, rồi nối `VE_XE` với `XE` qua `maXe`, sau đó mới lọc `XE.bienSo` và `VE_XE.diemTra`.","menh_de":["Để tạo cấu trúc bảng `HANH_KHACH`, có các thao tác sau cần thực hiện: Tạo bảng mới; Đặt tên bảng; Tạo và xác định kiểu dữ liệu cho các trường; Thiết lập khóa chính.","Để đảm bảo tính nhất quán của dữ liệu, trước khi nhập dữ liệu cho bảng `VE_XE`, cần nhập dữ liệu cho bảng `HANH_KHACH` và `XE`.","Trong bảng `XE`, không thể thiết lập `bienSo` làm khóa chính và tự động tăng.","Để đưa ra thông tin gồm tên và số ghế của hành khách đi xe có biển số “10A-123.45” và có điểm trả là “Hà Nội”, cần thực hiện truy vấn với các thành phần sau:\n- Các trường và bảng được chọn: `HANH_KHACH.tenHK`, `VE_XE.soGhe`.\n- Các cặp bảng được liên kết qua khóa tương ứng: `HANH_KHACH` và `VE_XE` qua `maHK`; `HANH_KHACH` và `XE` qua `maXe`.\n- Điều kiện truy vấn: `XE.bienSo = “10A-123.45”` và `VE_XE.diemTra = “Hà Nội”`."],"dap_an":[true,true,true,false],"dh":"tin_hoc_ung_dung"},{"so":30,"de":"Khoa Mắt của một bệnh viện muốn xây dựng một trang web để giới thiệu các gói phẫu thuật tật khúc xạ mắt. Trang web này cần có một thư viện đa phương tiện gồm ảnh các trang thiết bị hỗ trợ phẫu thuật và video phỏng vấn bệnh nhân đã phục hồi thị lực. Ngoài ra, trang web cũng cần có một biểu mẫu đặt lịch khám trực tuyến để người dùng nhập họ tên, số điện thoại và ngày giờ muốn khám. Phòng công nghệ thông tin của bệnh viện dự định sử dụng một phần mềm để tạo trang web này. Có một số nhận xét sau:","loi_giai":"- **a) Sai:** Ảnh được chèn vào trang web dưới dạng tệp ảnh phù hợp như JPEG/PNG/WebP; không phải chuyển ảnh thành tệp `.html`.\n- **b) Đúng:** Phần mềm tạo trang web thường cung cấp thành phần biểu mẫu và các trường nhập để xây dựng biểu mẫu đặt lịch.\n- **c) Đúng:** Nội dung đã xuất bản trên máy chủ không tự thay đổi chỉ vì dự án cục bộ được bổ sung video; cần xuất bản/cập nhật lại thì người dùng mới thấy nội dung mới.\n- **d) Đúng:** Giảm kích thước/độ phân giải ảnh trước khi tải lên giúp giảm dung lượng truyền và cải thiện tốc độ tải trang trên thiết bị di động.","menh_de":["Để chèn hình ảnh các trang thiết bị y tế vào trang web, tệp ảnh đó bắt buộc phải được chuyển đổi sang tệp có phần mở rộng là `.html`.","Các phần mềm tạo trang web cung cấp công cụ để thiết kế được biểu mẫu đặt lịch khám với các thông tin đã nêu.","Sau khi xuất bản, nếu bổ sung thêm các video mới mà không xuất bản lại thì nội dung của trang web vẫn không thay đổi.","Để trang web tải nhanh ảnh khi xem bằng điện thoại di động, nên sử dụng phần mềm xử lí ảnh chuyên dụng để giảm độ phân giải của ảnh trước khi tải lên thư viện đa phương tiện của trang web."],"dap_an":[false,true,true,true],"dh":"tin_hoc_ung_dung"}]},"partMax":{"I":6,"II":4},"partInfo":{"I":{"full":"Phần I — Trắc nghiệm (24 câu · tối đa 6 điểm)","short":"Phần I — Trắc nghiệm","desc":"24 câu · 0,25 điểm/câu · tối đa 6 điểm"},"II":{"full":"Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)","short":"Phần II — Đúng / Sai","desc":"4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"}},"totalLabel":"30 câu (thí sinh làm 28 câu)","orient":{"options":[{"key":"khoa_hoc_may_tinh","label":"Khoa học máy tính"},{"key":"tin_hoc_ung_dung","label":"Tin học ứng dụng"}]},"note":"Đáp án và lời giải do ByteCode biên soạn, đối chiếu với đáp án tham khảo đã công bố — có thể khác cách trình bày của hướng dẫn chấm, không phải hướng dẫn chấm chính thức.","briefSub":"Đề Tin học kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT. Đề liệt kê 30 câu, thí sinh làm 28 câu: Phần I (24 câu) + Phần II gồm 2 câu chung và 2 câu theo một định hướng tự chọn.","scoreNote":"Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 6) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>."}
+{
+ "id": "thpt-tin-hoc-2026-chinh-thuc-0540",
+ "title": "Đề chính thức TN THPT 2026 — Mã 0540",
+ "durationMinutes": null,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nx, a, b = 1, 2, 6\nfor i in range(a, b):\n    if (x < i):\n        x = x * i\n    else:\n        x = x // i\nprint(x)\n```\n\nSau khi thực hiện đoạn chương trình trên, giá trị nào sau đây được hiển thị trên màn hình?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Chương trình không kết thúc với `x = 2`.\n- **B sai:** Sau khi có lúc `x` giảm do phép chia nguyên, vòng lặp vẫn tiếp tục nên giá trị cuối không phải `1`.\n- **C đúng:** Lần lượt với `i = 2, 3, 4, 5`, ta có `x = 2 -> 6 -> 1 -> 5`, nên in ra `5`.\n- **D sai:** `x` có đạt giá trị `6` ở giữa quá trình nhưng chưa phải giá trị cuối cùng.",
+    "lua_chon": [
+     "2.",
+     "1.",
+     "5.",
+     "6."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 2,
+    "de": "Nhận định nào sau đây đúng khi nói về tác động của Trí tuệ nhân tạo (AI) đối với thị trường lao động?",
+    "loi_giai": "**Đáp án: A**\n\n- **A đúng:** AI có thể tự động hóa nhiều nhiệm vụ lặp lại, theo quy trình rõ ràng.\n- **B sai:** Độ tuổi lao động do pháp luật và chính sách xã hội quy định, không phải do AI quyết định.\n- **C sai:** Các công việc cần thấu hiểu cảm xúc, giao tiếp và phán đoán con người không đơn giản bị AI thay thế hoàn toàn.\n- **D sai:** AI có thể thay đổi hoặc thay thế một số nhiệm vụ của lao động phổ thông nhưng không thể kết luận toàn bộ lao động phổ thông bị thay thế hoàn toàn.",
+    "lua_chon": [
+     "AI thúc đẩy tự động hóa các công việc có tính lặp lại.",
+     "AI quyết định độ tuổi lao động của con người.",
+     "Các công việc đòi hỏi sự thấu hiểu cảm xúc bị AI thay thế.",
+     "Lao động phổ thông bị AI thay thế hoàn toàn."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 3,
+    "de": "Việc chia sẻ một thư mục trên máy tính với quyền đọc cho một hoặc một nhóm người dùng trên các máy tính khác trong cùng mạng LAN có các thao tác sau:\n\n(1) Thiết lập quyền đọc cho người dùng.  \n(2) Tìm và chọn thư mục cần chia sẻ trên máy tính.  \n(3) Mở ứng dụng quản lí tệp.  \n(4) Chọn tên một hoặc nhóm người dùng cần được chia sẻ.\n\nPhương án nào sau đây nêu đúng thứ tự thực hiện các thao tác trên?",
+    "loi_giai": "**Đáp án: A**\n\n- **A đúng:** Cần mở trình quản lí tệp, chọn thư mục, chọn người/nhóm được chia sẻ rồi mới đặt quyền đọc: `(3) -> (2) -> (4) -> (1)`.\n- **B sai:** Không thể thiết lập quyền cho thư mục trước khi mở trình quản lí tệp và chọn thư mục cần chia sẻ.\n- **C sai:** Bước chọn thư mục phải thực hiện trước khi chọn người dùng và thiết lập quyền.\n- **D sai:** Trình tự bắt đầu bằng thiết lập quyền là không hợp lí vì đối tượng chia sẻ chưa được xác định.",
+    "lua_chon": [
+     "(3), (2), (4), (1).",
+     "(1), (2), (3), (4).",
+     "(3), (1), (2), (4).",
+     "(1), (4), (2), (3)."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 4,
+    "de": "Phương án nào sau đây chỉ ra ưu điểm của giao tiếp trên không gian mạng?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Giao tiếp trên không gian mạng vẫn phụ thuộc vào thiết bị và hạ tầng công nghệ.\n- **B sai:** Khi giao tiếp trực tuyến, đặc biệt qua văn bản, không phải lúc nào cũng quan sát được thái độ của người nói.\n- **C sai:** Không có hệ thống trực tuyến nào bảo đảm độ tin cậy và bảo mật tuyệt đối.\n- **D đúng:** Không gian mạng giúp kết nối nhiều người vượt qua giới hạn địa lí, từ đó mở rộng các mối quan hệ xã hội.",
+    "lua_chon": [
+     "Không phụ thuộc vào thiết bị công nghệ.",
+     "Luôn quan sát được thái độ của người nói.",
+     "Đảm bảo tin cậy và bảo mật thông tin tuyệt đối.",
+     "Tạo cơ hội mở rộng các mối quan hệ xã hội."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 5,
+    "de": "Cho đoạn mã HTML sau:\n\n```html\n<ol start=\"5\"><li> Khoa học máy tính </li><li> Tin học ứng dụng </li></ol>\n```\n\nPhương án nào sau đây mô tả đúng cách đánh thứ tự của danh sách được tạo bởi đoạn mã trên?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Không có thuộc tính `type=\"i\"` nên danh sách không dùng số La Mã thường.\n- **B sai:** Không có thuộc tính `type=\"A\"` nên danh sách không dùng chữ cái in hoa.\n- **C đúng:** Thẻ `<ol>` mặc định đánh số bằng số nguyên; `start=\"5\"` làm mục đầu tiên bắt đầu từ `5`.\n- **D sai:** Muốn dùng số La Mã in hoa cần chỉ rõ kiểu `type=\"I\"`.",
+    "lua_chon": [
+     "Kiểu số La Mã in thường, bắt đầu từ v.",
+     "Kiểu chữ cái in hoa, bắt đầu từ E.",
+     "Kiểu số nguyên, bắt đầu từ 5.",
+     "Kiểu số La Mã in hoa, bắt đầu từ V."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 6,
+    "de": "Cho đoạn mã HTML và CSS sau:\n\n```html\n<head>\n  <style> table {border: 1px solid red;}</style>\n</head>\n<body>\n<table>\n  <tr> <td> Sản phẩm </td> <td> Đơn giá (VNĐ) </td> </tr>\n  <tr> <td> Máy tính xách tay </td> <td> 7 000 000 </td> </tr>\n</table>\n</body>\n```\n\nBảng được tạo bởi đoạn mã trên có đặc điểm nào sau đây?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Bộ chọn chỉ áp dụng cho phần tử `table`, không áp dụng trực tiếp cho các ô `td`.\n- **B sai:** Không có quy tắc CSS nào đặt viền đỏ cho các ô.\n- **C sai:** Không có quy tắc CSS riêng cho dòng tiêu đề.\n- **D đúng:** Quy tắc `table {border: 1px solid red;}` tạo viền đỏ nét liền cho chính bảng.",
+    "lua_chon": [
+     "Viền của bảng và ô đều có màu đỏ.",
+     "Viền của các ô có màu đỏ.",
+     "Viền của dòng tiêu đề có màu đỏ.",
+     "Viền của bảng có màu đỏ."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 7,
+    "de": "Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nL = [4, 6, 2]\nn, T = 3, 0\nfor i in range(0, n):\n    k = 1\n    for j in range(0, i + 1):\n        T = T + k * L[j]\n        k = -1 * k\n```\n\nSau khi thực hiện đoạn chương trình trên, biến `T` có giá trị nào sau đây?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Tổng tích lũy không cho kết quả `-4`.\n- **B sai:** Sau vòng lặp đầu `T = 4`, nhưng chương trình còn tiếp tục hai vòng ngoài nữa.\n- **C đúng:** Các vòng ngoài lần lượt làm `T`: `4`; rồi `4 + 4 - 6 = 2`; rồi `2 + 4 - 6 + 2 = 2`. Giá trị cuối là `2`.\n- **D sai:** Dấu của `k` luân phiên nhưng tổng cuối không phải `-2`.",
+    "lua_chon": [
+     "-4.",
+     "4.",
+     "2.",
+     "-2."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 8,
+    "de": "Phương án nào sau đây liệt kê đơn vị đo dung lượng bộ nhớ theo thứ tự tăng dần?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Terabyte lớn hơn Megabyte và Gigabyte nên không thể đứng đầu trong thứ tự tăng dần.\n- **B sai:** Gigabyte lớn hơn Megabyte nên thứ tự bị đảo.\n- **C đúng:** `Megabyte < Gigabyte < Terabyte`.\n- **D sai:** Terabyte lớn hơn Gigabyte nên không thể đứng trước Gigabyte trong thứ tự tăng dần.",
+    "lua_chon": [
+     "Terabyte, Megabyte, Gigabyte.",
+     "Gigabyte, Megabyte, Terabyte.",
+     "Megabyte, Gigabyte, Terabyte.",
+     "Megabyte, Terabyte, Gigabyte."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 9,
+    "de": "Giao thức TCP không có vai trò nào sau đây?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai (vì đây là vai trò của TCP):** TCP chia dữ liệu thành các đơn vị truyền và dùng số thứ tự để sắp xếp lại dữ liệu đúng thứ tự.\n- **B sai (vì đây là vai trò của TCP):** TCP cung cấp cơ chế truyền tin cậy, kiểm soát việc nhận dữ liệu.\n- **C sai (vì đây là vai trò của TCP):** TCP có cơ chế phát hiện mất/sai dữ liệu và truyền lại khi cần.\n- **D đúng:** Việc định tuyến gói tin qua các mạng là chức năng thuộc tầng IP, không phải vai trò của TCP.",
+    "lua_chon": [
+     "Qui định việc phân chia và đánh số thứ tự các gói tin.",
+     "Đảm bảo dữ liệu được truyền tải tin cậy và chính xác.",
+     "Cung cấp cơ chế phát hiện và xử lí sai sót khi truyền dữ liệu.",
+     "Qui định cách thức định tuyến cho gói tin khi truyền."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 10,
+    "de": "Nếu thấy bài đăng trên mạng xã hội kêu gọi cộng đồng quyên góp để ủng hộ một hoàn cảnh khó khăn, hành động nào sau đây vừa đảm bảo an toàn vừa có tính nhân văn?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Bỏ qua hoàn toàn không thể hiện sự chủ động kiểm chứng hay hỗ trợ khi thông tin là thật.\n- **B sai:** Bình luận phản đối khi chưa kiểm chứng có thể gây ảnh hưởng không phù hợp.\n- **C đúng:** Kiểm tra kĩ nguồn tin giúp hạn chế nguy cơ lừa đảo nhưng vẫn tạo cơ hội hỗ trợ trường hợp đáng tin cậy.\n- **D sai:** Chia sẻ ngay khi chưa xác minh có thể làm lan truyền thông tin sai hoặc lừa đảo.",
+    "lua_chon": [
+     "Xem qua và không quan tâm bài đăng.",
+     "Bình luận không ủng hộ người đăng tin.",
+     "Tìm hiểu kĩ nguồn tin trước khi quyên góp.",
+     "Lập tức chia sẻ bài đăng lên trang cá nhân."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 11,
+    "de": "Bảng dữ liệu lưu trữ thông tin nhập hàng của một cửa hàng có các cột sau: *Mã hóa đơn, Mã hàng, Ngày nhập, Số lượng, Giá nhập*. Cần cập nhật dữ liệu cho bảng này trong trường hợp nào sau đây?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Tìm các mã hàng theo giá nhập là thao tác tìm kiếm/khai thác dữ liệu.\n- **B sai:** Thống kê số lượng là khai thác và tổng hợp dữ liệu, không làm thay đổi dữ liệu gốc.\n- **C đúng:** Bổ sung các mặt hàng mới nhập làm thêm bản ghi vào bảng, nên là cập nhật dữ liệu.\n- **D sai:** Tính giá nhập trung bình là xử lí/khai thác dữ liệu, không phải cập nhật.",
+    "lua_chon": [
+     "Tìm các mã hàng có giá nhập bằng một giá trị cho trước.",
+     "Thống kê số lượng mã hàng được nhập trước ngày 20/11/2025.",
+     "Bổ sung các mặt hàng được nhập vào ngày 20/11/2025.",
+     "Tính và đưa ra giá nhập trung bình của các mặt hàng."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 12,
+    "de": "Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:\n\n```python\nn = 1\nwhile n % a != 0 or n % b != 0:\n    n = n + 1\n```\n\nGiả sử `a` và `b` là hai số nguyên dương khác nhau, sau khi thực hiện đoạn chương trình trên, `n` là số nguyên dương thỏa mãn tính chất nào sau đây?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Điều kiện dừng yêu cầu đồng thời `n` chia hết cho cả `a` và `b`, không chỉ một trong hai.\n- **B sai:** Chương trình tăng `n` từ `1` lên, không tìm ước lớn nhất.\n- **C đúng:** Vòng lặp dừng ở giá trị nhỏ nhất mà `n % a == 0` và `n % b == 0`, tức bội chung nhỏ nhất của `a` và `b`.\n- **D sai:** Kết quả là bội chung, không phải ước chung.",
+    "lua_chon": [
+     "Nhỏ nhất và chia hết cho a hoặc b.",
+     "Lớn nhất và là ước số của a hoặc b.",
+     "Nhỏ nhất và chia hết cho cả a và b.",
+     "Lớn nhất và là ước số của cả a và b."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 13,
+    "de": "Phương án nào sau đây nêu đúng đoạn mã HTML dùng để chèn ảnh từ tệp `anhtotnghiep.jpg` với chiều rộng và chiều cao tương ứng là 800 và 300 pixel vào một trang web, biết rằng tệp ảnh nằm trong cùng thư mục với tệp HTML?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Thuộc tính chỉ đường dẫn ảnh của thẻ `<img>` là `src`, không phải `href`.\n- **B sai:** Vừa dùng sai `href`, vừa thiếu phần mở rộng `.jpg`.\n- **C sai:** Đường dẫn `src` thiếu phần mở rộng `.jpg`; ngoài ra cách viết chuẩn theo yêu cầu của đề dùng giá trị số cho `width`, `height`.\n- **D đúng:** `src=\"anhtotnghiep.jpg\"` trỏ đúng tệp ảnh và `width=\"800\"`, `height=\"300\"` đặt đúng kích thước pixel.",
+    "lua_chon": [
+     "`<img href=\"anhtotnghiep.jpg\" width=\"800px\" height=\"300px\">`",
+     "`<img href=\"anhtotnghiep\" width=\"800\" height=\"300\">`",
+     "`<img src=\"anhtotnghiep\" width=\"800px\" height=\"300px\">`",
+     "`<img src=\"anhtotnghiep.jpg\" width=\"800\" height=\"300\">`"
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 14,
+    "de": "Ứng dụng nào sau đây là một Chatbot có sử dụng Trí tuệ nhân tạo?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Notepad là trình soạn thảo văn bản đơn giản.\n- **B sai:** Calculator là ứng dụng máy tính.\n- **C sai:** Unikey là bộ gõ tiếng Việt.\n- **D đúng:** Gemini là hệ thống trợ lý/chatbot sử dụng trí tuệ nhân tạo.",
+    "lua_chon": [
+     "Notepad.",
+     "Calculator.",
+     "Unikey.",
+     "Gemini."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 15,
+    "de": "Tiêu đề của một trang web được khai báo bởi phần tử HTML nào sau đây?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** `<head>` là phần chứa siêu dữ liệu và các khai báo của tài liệu, không trực tiếp là phần tử khai báo tiêu đề.\n- **B sai:** `<th>` tạo ô tiêu đề trong bảng.\n- **C đúng:** `<title>` khai báo tiêu đề của tài liệu HTML, thường hiển thị trên thẻ/tab trình duyệt.\n- **D sai:** `<h1>` tạo tiêu đề cấp 1 trong phần nội dung trang, không phải tiêu đề tài liệu.",
+    "lua_chon": [
+     "head",
+     "th",
+     "title",
+     "h1"
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 16,
+    "de": "Chị B nhận được cuộc điện thoại từ một người tự xưng là nhân viên hải quan. Người này thông báo có một món quà giá trị cao được gửi cho chị từ nước ngoài, đồng thời yêu cầu chị nộp thuế bằng cách chuyển ngay cho hải quan theo số tài khoản được cung cấp để nhận món quà đó. Để ứng xử an toàn trong tình huống này, chị B không nên thực hiện hành động nào sau đây?",
+    "loi_giai": "**Đáp án: B**\n\n- **A sai (nên làm):** Hỏi rõ và thận trọng giúp phát hiện dấu hiệu bất thường.\n- **B đúng:** Chuyển tiền ngay theo yêu cầu khi chưa xác minh có nguy cơ mắc bẫy lừa đảo.\n- **C sai (nên làm):** Trao đổi với người thân là cách bổ sung góc nhìn và hỗ trợ kiểm chứng.\n- **D sai (nên làm):** Liên hệ trực tiếp cơ quan hải quan qua kênh chính thức là cách xác minh phù hợp.",
+    "lua_chon": [
+     "Chất vấn người gọi một cách thận trọng về món quà tặng.",
+     "Thanh toán thuế theo yêu cầu mà không xác minh thông tin.",
+     "Chia sẻ thông tin về cuộc gọi và xin tư vấn từ người thân.",
+     "Liên lạc trực tiếp với cơ quan hải quan để xác minh thông tin."
+    ],
+    "dap_an": "B"
+   },
+   {
+    "so": 17,
+    "de": "Lĩnh vực nào sau đây có nhiệm vụ giúp máy tính hiểu và xử lí được ngôn ngữ tự nhiên của con người?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Học máy là lĩnh vực rộng về việc cho máy học từ dữ liệu, không chỉ chuyên xử lí ngôn ngữ.\n- **B sai:** Điều khiển rô-bốt tập trung vào điều khiển hệ thống vật lí.\n- **C đúng:** Xử lí ngôn ngữ tự nhiên (NLP) nghiên cứu cách máy tính hiểu, phân tích và tạo ngôn ngữ của con người.\n- **D sai:** Thị giác máy tính chủ yếu xử lí dữ liệu hình ảnh và video.",
+    "lua_chon": [
+     "Học máy.",
+     "Điều khiển rô-bốt.",
+     "Xử lí ngôn ngữ tự nhiên.",
+     "Thị giác máy tính."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 18,
+    "de": "Cho các bộ chọn CSS sau:\n\n```css\n.dong {font-size: 30px; color: green; border-style: dotted;}\n#doan {font-size: 30px; color: green; border-style: solid;}\n```\n\nĐoạn mã HTML nào sau đây áp dụng một bộ chọn CSS trên để định dạng dòng chữ “Chúc em thi tốt!” với cỡ chữ 30 pixel, màu xanh lá cây và đường viền nét liền bao quanh?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** `id=\"dong\"` không khớp với bộ chọn lớp `.dong`; đồng thời không khớp `#doan`.\n- **B sai:** `class=\"doan\"` không khớp với bộ chọn ID `#doan`.\n- **C đúng:** `id=\"doan\"` khớp `#doan`, nên nhận `font-size: 30px`, `color: green` và `border-style: solid`.\n- **D sai:** `class=\"dong\"` khớp `.dong` nhưng quy tắc này tạo viền `dotted`, không phải nét liền.",
+    "lua_chon": [
+     "`<p id=\"dong\">Chúc em thi tốt!</p>`",
+     "`<p class=\"doan\">Chúc em thi tốt!</p>`",
+     "`<p id=\"doan\">Chúc em thi tốt!</p>`",
+     "`<p class=\"dong\">Chúc em thi tốt!</p>`"
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 19,
+    "de": "Phương án nào sau đây chỉ ra một thao tác khai thác cơ sở dữ liệu?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Xóa bỏ làm thay đổi dữ liệu nên thuộc nhóm cập nhật dữ liệu.\n- **B sai:** Thêm mới là thao tác cập nhật dữ liệu.\n- **C sai:** Chỉnh sửa là thao tác cập nhật dữ liệu.\n- **D đúng:** Tìm kiếm là thao tác khai thác dữ liệu vì lấy thông tin từ dữ liệu đã lưu mà không nhất thiết làm thay đổi dữ liệu.",
+    "lua_chon": [
+     "Xóa bỏ.",
+     "Thêm mới.",
+     "Chỉnh sửa.",
+     "Tìm kiếm."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 20,
+    "de": "Phương án nào sau đây mô tả đặc trưng của Trí tuệ nhân tạo tạo sinh?",
+    "loi_giai": "**Đáp án: A**\n\n- **A đúng:** AI tạo sinh có khả năng tạo nội dung mới như văn bản, hình ảnh, âm thanh hoặc mã nguồn dựa trên mẫu đã học.\n- **B sai:** Chỉ tìm và trả về thông tin có sẵn là đặc trưng của hệ thống truy xuất/tìm kiếm, không phải bản chất của AI tạo sinh.\n- **C sai:** Dự đoán hoặc phân loại là nhiệm vụ điển hình của nhiều mô hình học máy phân biệt.\n- **D sai:** Xác thực sinh trắc học là một ứng dụng nhận dạng, không phải đặc trưng cốt lõi của AI tạo sinh.",
+    "lua_chon": [
+     "Tạo ra các nội dung mới như văn bản, hình ảnh, mã nguồn.",
+     "Tìm kiếm và trả về thông tin có sẵn từ cơ sở dữ liệu lớn.",
+     "Phân tích dữ liệu để đưa ra dự đoán hoặc phân loại đối tượng.",
+     "Xác thực danh tính người dùng thông qua sinh trắc học."
+    ],
+    "dap_an": "A"
+   },
+   {
+    "so": 21,
+    "de": "Người quản trị cơ sở dữ liệu cần làm công việc nào sau đây để xác định quyền truy cập đối với từng nhóm người dùng khác nhau?",
+    "loi_giai": "**Đáp án: D**\n\n- **A sai:** Sao lưu dữ liệu nhằm phục hồi và bảo đảm an toàn dữ liệu, không trực tiếp xác định quyền truy cập.\n- **B sai:** Điều chỉnh cấu trúc cơ sở dữ liệu liên quan đến thiết kế/bảo trì cấu trúc.\n- **C sai:** Tìm kiếm dữ liệu theo yêu cầu là hoạt động khai thác dữ liệu.\n- **D đúng:** Phân quyền truy cập dữ liệu chính là thiết lập người dùng/nhóm nào được phép thực hiện những thao tác nào.",
+    "lua_chon": [
+     "Sao lưu dự phòng dữ liệu.",
+     "Điều chỉnh cấu trúc cơ sở dữ liệu.",
+     "Tìm kiếm dữ liệu theo yêu cầu.",
+     "Phân quyền truy cập dữ liệu."
+    ],
+    "dap_an": "D"
+   },
+   {
+    "so": 22,
+    "de": "Người làm nghề lập trình nhất thiết phải có khả năng nào sau đây?",
+    "loi_giai": "**Đáp án: B**\n\n- **A sai:** Bảo trì cơ sở dữ liệu là năng lực đặc thù hơn của quản trị cơ sở dữ liệu.\n- **B đúng:** Lập trình viên cần biết thiết kế và cài đặt thuật toán để biến lời giải bài toán thành chương trình.\n- **C sai:** Phân tích số liệu thống kê có thể cần trong một số lĩnh vực nhưng không phải năng lực bắt buộc cho mọi lập trình viên.\n- **D sai:** Bảo trì mạng máy tính thuộc nhóm công việc về mạng/hạ tầng.",
+    "lua_chon": [
+     "Bảo trì cơ sở dữ liệu.",
+     "Thiết kế và cài đặt thuật toán.",
+     "Phân tích số liệu thống kê.",
+     "Bảo trì mạng máy tính."
+    ],
+    "dap_an": "B"
+   },
+   {
+    "so": 23,
+    "de": "Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?",
+    "loi_giai": "**Đáp án: C**\n\n- **A sai:** Bảo mật hệ thống thông tin thuộc nhóm chuyên môn kĩ thuật về an toàn thông tin.\n- **B sai:** Quản trị cơ sở dữ liệu thuộc nhóm quản trị hệ thống dữ liệu.\n- **C đúng:** Sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho người dùng và thiết bị.\n- **D sai:** Quản trị mạng máy tính thuộc nhóm quản trị hạ tầng mạng.",
+    "lua_chon": [
+     "Bảo mật hệ thống thông tin.",
+     "Quản trị cơ sở dữ liệu.",
+     "Sửa chữa và bảo trì máy tính.",
+     "Quản trị mạng máy tính."
+    ],
+    "dap_an": "C"
+   },
+   {
+    "so": 24,
+    "de": "Phương án nào sau đây nêu đúng công việc chính của người làm nghề sửa chữa và bảo trì máy tính?",
+    "loi_giai": "**Đáp án: B**\n\n- **A sai:** Quản lí và duy trì hệ thống thông tin là nhiệm vụ rộng hơn của quản trị hệ thống.\n- **B đúng:** Công việc cốt lõi của nghề sửa chữa, bảo trì máy tính là lắp đặt, kiểm tra và sửa chữa phần cứng máy tính.\n- **C sai:** Xây dựng, phát triển hệ thống mạng thuộc nhóm nghề về mạng.\n- **D sai:** Cải thiện hiệu suất hoạt động của hệ thống mạng cũng là nhiệm vụ về quản trị/mạng, không phải trọng tâm của sửa chữa máy tính.",
+    "lua_chon": [
+     "Quản lí và duy trì một hệ thống thông tin.",
+     "Lắp đặt, sửa chữa phần cứng máy tính.",
+     "Xây dựng, phát triển hệ thống mạng máy tính.",
+     "Cải thiện hiệu suất hoạt động hệ thống mạng."
+    ],
+    "dap_an": "B"
+   }
+  ],
+  "II": [
+   {
+    "so": 25,
+    "de": "Một nhóm sinh viên của trường đại học A được cử đến một xã miền núi để thực hiện các hoạt động thiện nguyện. Xã này đã được trang bị đầy đủ hệ thống cáp quang và hạ tầng kết nối Internet. Trước ngày lên đường, Ban giám hiệu giao cho trưởng nhóm hai nhiệm vụ về hoạt động của nhóm: (1) gửi báo cáo vào cuối mỗi ngày đến địa chỉ email `baocao@dha.edu.vn`; (2) ba ngày một lần, đăng các bài viết vào mục được phân công trên website của trường tại địa chỉ `https://dha.edu.vn`. Khi tìm hiểu tình huống trên, có những nhận định sau:",
+    "loi_giai": "- **a) Sai:** `https` là giao thức HTTP có bảo mật dùng để truy cập tài nguyên web, không phải giao thức gửi thư điện tử.\n- **b) Đúng:** Tên miền `dha.edu.vn` là tên dễ nhớ được DNS ánh xạ tới địa chỉ IP của máy chủ web.\n- **c) Đúng:** Khi IP máy chủ thay đổi, nếu bản ghi DNS của tên miền được cập nhật đúng thì người dùng vẫn truy cập bằng tên miền và đăng bài bình thường.\n- **d) Đúng:** Nếu nơi ở chỉ có kết nối mạng có dây, cần thiết bị phát Wi‑Fi như Access Point để máy tính xách tay kết nối không dây.",
+    "menh_de": [
+     "`https` trong địa chỉ website `https://dha.edu.vn` là giao thức gửi thư điện tử.",
+     "Tên miền website của trường đại học A đóng vai trò là một địa chỉ thay thế cho địa chỉ IP của máy chủ web.",
+     "Trong trường hợp máy chủ web của trường đại học A thay đổi địa chỉ IP, trưởng nhóm vẫn có thể đăng bài viết thành công lên website của trường.",
+     "Trong trường hợp nơi cư trú của nhóm chỉ được trang bị hạ tầng kết nối Internet có dây, nếu trưởng nhóm muốn sử dụng máy tính xách tay để gửi báo cáo và đăng bài lên website thông qua mạng Wi‑Fi thì cần lắp đặt thêm Access Point."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "dh": "chung"
+   },
+   {
+    "so": 26,
+    "de": "Câu lạc bộ Thiết kế đồ họa của một trường trung học phổ thông muốn xây dựng một trang web để quảng bá hoạt động, trong đó có biểu mẫu cho các bạn học sinh đăng kí tham gia. Biểu mẫu được tạo bởi đoạn mã HTML sau:\n\n```html\n<form action=\"dangki.php\">\n  <h3> Đăng kí thành viên Câu lạc bộ Thiết kế đồ họa </h3>\n  Họ tên: <input type=\"text\" name=\"ten\"> <br>\n  Bạn muốn đăng kí:\n  <input type=\"radio\" name=\"optban\" value=\"thietke\"> Ban thiết kế\n  <input type=\"radio\" name=\"optban\" value=\"truyenthong\"> Ban truyền thông <br>\n  <input type=\"submit\" name=\"gui\" value=\"Gửi\">\n</form>\n```\n\nCó một số ý kiến về đoạn mã HTML trên như sau:",
+    "loi_giai": "- **a) Đúng:** `<input type=\"text\">` tạo ô nhập văn bản một dòng.\n- **b) Sai:** `name=\"gui\"` là tên trường khi gửi dữ liệu; chữ hiển thị trên nút được quy định bởi `value=\"Gửi\"`, nên nút hiển thị “Gửi”, không phải “gui”.\n- **c) Đúng:** Hai nút radio có cùng `name=\"optban\"` nên thuộc cùng một nhóm và tại một thời điểm chỉ chọn được một mục.\n- **d) Sai:** Quy tắc `h3.header` chỉ áp dụng cho thẻ `<h3>` có lớp `header`, trong khi thẻ `<h3>` trong mã không có `class=\"header\"`.",
+    "menh_de": [
+     "Biểu mẫu trên có sử dụng một ô nhập văn bản chỉ cho phép nhập một dòng.",
+     "Nhãn của nút lệnh được tạo bởi đoạn mã HTML trên là `gui`.",
+     "Trong các mục chọn của biểu mẫu trên, chỉ được lựa chọn một mục để đăng kí tham gia vào một ban của câu lạc bộ.",
+     "Để dòng chữ trong thẻ `<h3>` hiển thị trên trình duyệt web có chữ màu vàng và nền màu đỏ thì phần đầu của đoạn mã HTML đã cho cần khai báo bộ chọn CSS: `h3.header {color: yellow; background-color: red;}`."
+    ],
+    "dap_an": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "dh": "chung"
+   },
+   {
+    "so": 27,
+    "de": "Cho hàm sau đây được viết bằng ngôn ngữ lập trình Python và C++, trong đó `A` là một mảng gồm `n` số nguyên dương:\n\n```python\ndef F(A, n):\n    j = 0\n    for i in range(n):\n        if A[i] % 2 == 0:\n            if A[j] % 2 != 0:\n                t = A[i]\n                A[i] = A[j]\n                A[j] = t\n            j = j + 1\n    return A[0] + A[n - 1]\n```\n\nSau khi chọn một trong hai ngôn ngữ lập trình Python hoặc C++ để tìm hiểu hàm trên, có các ý kiến sau:",
+    "loi_giai": "- **a) Sai:** Hàm `F` có hai tham số là `A` và `n`.\n- **b) Đúng:** Mỗi khi gặp số chẵn, thuật toán đưa nó về vùng đầu mảng tại vị trí `j`; sau khi kết thúc, các số chẵn nằm trước các số lẻ.\n- **c) Đúng:** Với `A = (5, 6, 7, 4, 2, 3, 1)`, sau xử lí mảng trở thành `(6, 4, 2, 5, 7, 3, 1)`, nên hàm trả `6 + 1 = 7`.\n- **d) Sai:** Kết quả phụ thuộc vào thứ tự tương đối của các phần tử chẵn/lẻ vì hàm trả tổng phần tử đầu và cuối sau khi phân hoạch; hoán vị mảng có thể làm tổng này thay đổi.",
+    "menh_de": [
+     "Hàm `F` có đúng một tham số.",
+     "Sau khi thực hiện hàm `F`, mảng `A` không tồn tại phần tử có giá trị chẵn nào có chỉ số lớn hơn chỉ số của phần tử có giá trị lẻ.",
+     "Nếu nhận vào hai đối số, mảng `A` là `(5, 6, 7, 4, 2, 3, 1)` và `n = 7`, thì hàm `F` trả về giá trị `7`.",
+     "Với mảng `A` bất kì, giả sử mảng `B` được tạo ra bằng cách sao chép mảng `A` rồi hoán đổi vị trí của một số phần tử thì kết quả trả về của hai lần gọi hàm `F(A, n)` và `F(B, n)` là bằng nhau."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "dh": "khoa_hoc_may_tinh"
+   },
+   {
+    "so": 28,
+    "de": "Khoa Tim mạch của một bệnh viện đa khoa lưu trữ hồ sơ của 20 000 người đến khám bệnh trong 5 năm gần nhất. Hồ sơ của mỗi người đến khám bệnh có các thông tin gồm mã hồ sơ, tuổi, giới tính, các triệu chứng lâm sàng, các chỉ số xét nghiệm máu, điện tâm đồ và kết luận chẩn đoán có bệnh tim hoặc không có bệnh tim của bác sĩ. Lãnh đạo bệnh viện muốn sử dụng mô hình học máy để xây dựng một hệ thống tự động sàng lọc người đến khám bệnh tim trong tương lai. Khi xây dựng hệ thống, có một số nhận định như sau:",
+    "loi_giai": "- **a) Đúng:** Dữ liệu đã có nhãn “có bệnh tim/không có bệnh tim”, phù hợp với bài toán học có giám sát.\n- **b) Đúng:** Kết luận chẩn đoán của bác sĩ là biến đích/nhãn mà mô hình cần học để dự đoán.\n- **c) Sai:** Không nên dùng toàn bộ 20 000 hồ sơ để huấn luyện rồi lấy lại một phần chính dữ liệu đó để đánh giá; cần tách dữ liệu huấn luyện và dữ liệu đánh giá độc lập.\n- **d) Sai:** Mô hình được mô tả chỉ học nhiệm vụ sàng lọc có/không bệnh tim, chưa được huấn luyện để phân loại chi tiết loại bệnh tim.",
+    "menh_de": [
+     "Bệnh viện nên sử dụng mô hình học máy có giám sát để xây dựng hệ thống này.",
+     "Kết luận chẩn đoán của bác sĩ đối với mỗi hồ sơ khám bệnh nêu trên là nhãn của dữ liệu.",
+     "Sử dụng toàn bộ 20 000 hồ sơ nói trên để tạo tập dữ liệu huấn luyện mô hình học máy, sau đó sử dụng một phần tập dữ liệu này để đánh giá mô hình.",
+     "Trong trường hợp hệ thống dự đoán một người đến khám là có bệnh tim, bác sĩ có thể tiếp tục sử dụng hệ thống để xác định loại bệnh tim (bệnh van tim, bệnh cơ tim,...) của người đó."
+    ],
+    "dap_an": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "dh": "khoa_hoc_may_tinh"
+   },
+   {
+    "so": 29,
+    "de": "Một công ty vận tải đường bộ quản lí dữ liệu vận chuyển hành khách với cơ sở dữ liệu gồm các bảng sau:\n\n- `HANH_KHACH(maHK, tenHK)` lưu mã hành khách, tên hành khách; mỗi mã hành khách xác định duy nhất một hành khách.\n- `XE(maXe, bienSo, soLuongGhe)` lưu mã xe, biển số xe, số lượng ghế của xe; mỗi mã xe xác định duy nhất một xe. Mỗi xe có một biển số duy nhất được cấp bởi cơ quan có thẩm quyền.\n- `VE_XE(maVe, maHK, maXe, soGhe, ngayDi, gioDi, diemDon, diemTra)` lưu mã vé, mã hành khách, mã xe, số ghế, ngày đi, giờ đi, điểm đón, điểm trả khách; mỗi hành khách đi xe cần mua một vé, mỗi vé có mã duy nhất. Với mỗi vé, hành khách được xếp một ghế ngồi trên xe.\n\nCó một số nhận xét sau về việc sử dụng phần mềm để tạo và khai thác cơ sở dữ liệu trên:",
+    "loi_giai": "- **a) Đúng:** Tạo một bảng mới cần khai báo tên bảng, các trường cùng kiểu dữ liệu và thiết lập khóa chính.\n- **b) Đúng:** `VE_XE` tham chiếu hành khách qua `maHK` và xe qua `maXe`; để bảo đảm toàn vẹn tham chiếu, bản ghi tương ứng ở `HANH_KHACH` và `XE` phải tồn tại trước.\n- **c) Đúng:** `bienSo` là dữ liệu biển số do cơ quan có thẩm quyền cấp, thường là chuỗi kí tự; không phù hợp với thuộc tính tự động tăng. Khóa chính tự tăng nên dùng một mã số riêng như `maXe`.\n- **d) Sai:** Liên kết nêu trong nhận xét bị sai: `HANH_KHACH` không có `maXe`. Phải nối `HANH_KHACH` với `VE_XE` qua `maHK`, rồi nối `VE_XE` với `XE` qua `maXe`, sau đó mới lọc `XE.bienSo` và `VE_XE.diemTra`.",
+    "menh_de": [
+     "Để tạo cấu trúc bảng `HANH_KHACH`, có các thao tác sau cần thực hiện: Tạo bảng mới; Đặt tên bảng; Tạo và xác định kiểu dữ liệu cho các trường; Thiết lập khóa chính.",
+     "Để đảm bảo tính nhất quán của dữ liệu, trước khi nhập dữ liệu cho bảng `VE_XE`, cần nhập dữ liệu cho bảng `HANH_KHACH` và `XE`.",
+     "Trong bảng `XE`, không thể thiết lập `bienSo` làm khóa chính và tự động tăng.",
+     "Để đưa ra thông tin gồm tên và số ghế của hành khách đi xe có biển số “10A-123.45” và có điểm trả là “Hà Nội”, cần thực hiện truy vấn với các thành phần sau:\n- Các trường và bảng được chọn: `HANH_KHACH.tenHK`, `VE_XE.soGhe`.\n- Các cặp bảng được liên kết qua khóa tương ứng: `HANH_KHACH` và `VE_XE` qua `maHK`; `HANH_KHACH` và `XE` qua `maXe`.\n- Điều kiện truy vấn: `XE.bienSo = “10A-123.45”` và `VE_XE.diemTra = “Hà Nội”`."
+    ],
+    "dap_an": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "dh": "tin_hoc_ung_dung"
+   },
+   {
+    "so": 30,
+    "de": "Khoa Mắt của một bệnh viện muốn xây dựng một trang web để giới thiệu các gói phẫu thuật tật khúc xạ mắt. Trang web này cần có một thư viện đa phương tiện gồm ảnh các trang thiết bị hỗ trợ phẫu thuật và video phỏng vấn bệnh nhân đã phục hồi thị lực. Ngoài ra, trang web cũng cần có một biểu mẫu đặt lịch khám trực tuyến để người dùng nhập họ tên, số điện thoại và ngày giờ muốn khám. Phòng công nghệ thông tin của bệnh viện dự định sử dụng một phần mềm để tạo trang web này. Có một số nhận xét sau:",
+    "loi_giai": "- **a) Sai:** Ảnh được chèn vào trang web dưới dạng tệp ảnh phù hợp như JPEG/PNG/WebP; không phải chuyển ảnh thành tệp `.html`.\n- **b) Đúng:** Phần mềm tạo trang web thường cung cấp thành phần biểu mẫu và các trường nhập để xây dựng biểu mẫu đặt lịch.\n- **c) Đúng:** Nội dung đã xuất bản trên máy chủ không tự thay đổi chỉ vì dự án cục bộ được bổ sung video; cần xuất bản/cập nhật lại thì người dùng mới thấy nội dung mới.\n- **d) Đúng:** Giảm kích thước/độ phân giải ảnh trước khi tải lên giúp giảm dung lượng truyền và cải thiện tốc độ tải trang trên thiết bị di động.",
+    "menh_de": [
+     "Để chèn hình ảnh các trang thiết bị y tế vào trang web, tệp ảnh đó bắt buộc phải được chuyển đổi sang tệp có phần mở rộng là `.html`.",
+     "Các phần mềm tạo trang web cung cấp công cụ để thiết kế được biểu mẫu đặt lịch khám với các thông tin đã nêu.",
+     "Sau khi xuất bản, nếu bổ sung thêm các video mới mà không xuất bản lại thì nội dung của trang web vẫn không thay đổi.",
+     "Để trang web tải nhanh ảnh khi xem bằng điện thoại di động, nên sử dụng phần mềm xử lí ảnh chuyên dụng để giảm độ phân giải của ảnh trước khi tải lên thư viện đa phương tiện của trang web."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "dh": "tin_hoc_ung_dung"
+   }
+  ]
+ },
+ "partMax": {
+  "I": 6,
+  "II": 4
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (24 câu · tối đa 6 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "24 câu · 0,25 điểm/câu · tối đa 6 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  }
+ },
+ "totalLabel": "30 câu (thí sinh làm 28 câu)",
+ "orient": {
+  "options": [
+   {
+    "key": "khoa_hoc_may_tinh",
+    "label": "Khoa học máy tính"
+   },
+   {
+    "key": "tin_hoc_ung_dung",
+    "label": "Tin học ứng dụng"
+   }
+  ]
+ },
+ "note": "Đáp án và lời giải do ByteCode biên soạn, đối chiếu với đáp án tham khảo đã công bố — có thể khác cách trình bày của hướng dẫn chấm, không phải hướng dẫn chấm chính thức.",
+ "briefSub": "Đề Tin học kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT. Đề liệt kê 30 câu, thí sinh làm 28 câu: Phần I (24 câu) + Phần II gồm 2 câu chung và 2 câu theo một định hướng tự chọn.",
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 6) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>."
+}
