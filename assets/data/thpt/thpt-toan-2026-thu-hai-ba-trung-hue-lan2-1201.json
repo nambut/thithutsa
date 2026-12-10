@@ -1,0 +1,272 @@
+{
+ "id": "thpt-toan-2026-thu-hai-ba-trung-hue-lan2-1201",
+ "title": "Thi thử TN THPT 2026 (Lần 2) — Trường THPT Hai Bà Trưng, Sở GD&ĐT TP Huế — Mã 1201",
+ "durationMinutes": 90,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Trong không gian $Oxyz$, cho hai điểm $A(3;-2;3)$ và $B(-1;2;5)$. Tìm tọa độ trung điểm $I$ của đoạn thẳng $AB$.",
+    "lua_chon": [
+     "$I(-2;2;1)$.",
+     "$I(1;0;4)$.",
+     "$I(2;0;8)$.",
+     "$I(2;-2;-1)$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Trung điểm I của đoạn thẳng AB có tọa độ là trung bình cộng tọa độ hai đầu mút: I = ((3 + (-1))/2; (-2 + 2)/2; (3 + 5)/2) = (1; 0; 4). Vậy chọn đáp án B."
+   },
+   {
+    "so": 2,
+    "de": "Cho khối chóp $S.ABC$ có đáy $ABC$ là tam giác vuông cân tại $B$ và $AC = a\\sqrt{2}$, cạnh bên $SA$ vuông góc với mặt phẳng đáy và $SA = a$. Tính thể tích $V$ của khối chóp đã cho. [Hình: khối chóp $S.ABC$ với $S$ ở phía trên, $A$ và $C$ ở hai đầu cạnh đáy $AC$ vẽ nét đứt, $B$ ở phía trước; các cạnh bên $SA$, $SB$, $SC$ và cạnh đáy $AB$, $BC$ vẽ nét liền.]",
+    "lua_chon": [
+     "$V = \\frac{a^3}{3}$.",
+     "$V = \\frac{a^3}{6}$.",
+     "$V = a^3$.",
+     "$V = \\frac{a^3}{2}$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Tam giác ABC vuông cân tại B và AC = a√2 nên AB = BC = AC/√2 = a. Diện tích đáy S_ABC = (1/2)·AB·BC = (1/2)·a·a = a²/2. Vì SA vuông góc với mặt phẳng đáy nên SA là chiều cao của khối chóp, SA = a. Thể tích khối chóp V = (1/3)·SA·S_ABC = (1/3)·a·(a²/2) = a³/6. Vậy chọn đáp án B."
+   },
+   {
+    "so": 3,
+    "de": "Khảo sát thời gian chơi thể thao trong một ngày của 40 học sinh lớp 12A, giáo viên thu được mẫu số liệu ghép nhóm như sau: [Bảng: Thời gian (phút): [30;40), [40;50), [50;60), [60;70), [70;80), [80;90); Số học sinh tương ứng: 2, 10, 16, 8, 2, 2.] Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là",
+    "lua_chon": [
+     "$\\Delta Q = 17$.",
+     "$\\Delta Q = 14$.",
+     "$\\Delta Q = 14,5$.",
+     "$\\Delta Q = 17,5$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Cỡ mẫu n = 2 + 10 + 16 + 8 + 2 + 2 = 40. Tần số tích lũy của các nhóm [30;40), [40;50), [50;60), [60;70), [70;80), [80;90) lần lượt là 2, 12, 28, 36, 38, 40. Tứ phân vị thứ nhất Q1: n/4 = 10, giá trị thứ 10 thuộc nhóm [40;50) nên Q1 = 40 + ((10 - 2)/10)·10 = 48. Tứ phân vị thứ ba Q3: 3n/4 = 30, giá trị thứ 30 thuộc nhóm [60;70) (vì 28 < 30 ≤ 36) nên Q3 = 60 + ((30 - 28)/8)·10 = 62,5. Khoảng tứ phân vị ΔQ = Q3 - Q1 = 62,5 - 48 = 14,5. Vậy chọn đáp án C."
+   },
+   {
+    "so": 4,
+    "de": "Tìm nguyên hàm của hàm số $f(x) = x^2 - \\frac{2}{x^2}$.",
+    "lua_chon": [
+     "$\\int f(x)dx = \\frac{x^3}{3} - \\frac{1}{x} + C$.",
+     "$\\int f(x)dx = \\frac{x^3}{3} - \\frac{2}{x} + C$.",
+     "$\\int f(x)dx = \\frac{x^3}{3} + \\frac{1}{x} + C$.",
+     "$\\int f(x)dx = \\frac{x^3}{3} + \\frac{2}{x} + C$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "∫f(x)dx = ∫(x² - 2/x²)dx = x³/3 - 2·∫x⁻²dx = x³/3 - 2·(-1/x) + C = x³/3 + 2/x + C. Vậy chọn đáp án D."
+   },
+   {
+    "so": 5,
+    "de": "Trong không gian $Oxyz$, đường thẳng $d: \\frac{x+3}{1} = \\frac{y-1}{-1} = \\frac{z-5}{2}$ có một vectơ chỉ phương là",
+    "lua_chon": [
+     "$\\vec{u}_1 = (3;-1;5)$.",
+     "$\\vec{u}_3 = (1;-1;-2)$.",
+     "$\\vec{u}_2 = (-3;1;5)$.",
+     "$\\vec{u}_4 = (1;-1;2)$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Đường thẳng d có phương trình chính tắc (x + 3)/1 = (y - 1)/(-1) = (z - 5)/2 nên một vectơ chỉ phương của d là (1; -1; 2), tức là vectơ u4 = (1; -1; 2). Vậy chọn đáp án D."
+   },
+   {
+    "so": 6,
+    "de": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$. Gọi $S$ là diện tích hình phẳng giới hạn bởi các đường $y = f(x)$, $y = 0$, $x = -1$ và $x = 4$. Mệnh đề nào dưới đây đúng? [Đồ thị: đường cong $y = f(x)$ cắt trục hoành tại $x = -1$, $x = 1$ và $x = 4$; trên đoạn $[-1;1]$ đồ thị nằm phía trên trục hoành, trên đoạn $[1;4]$ đồ thị nằm phía dưới trục hoành; hai phần hình phẳng giới hạn bởi đồ thị và trục hoành trên $[-1;1]$ và $[1;4]$ được tô gạch chéo.]",
+    "lua_chon": [
+     "$S = -\\int_{-1}^{1} f(x)dx + \\int_{1}^{4} f(x)dx$.",
+     "$S = \\int_{-1}^{1} f(x)dx + \\int_{1}^{4} f(x)dx$.",
+     "$S = -\\int_{-1}^{1} f(x)dx - \\int_{1}^{4} f(x)dx$.",
+     "$S = \\int_{-1}^{1} f(x)dx - \\int_{1}^{4} f(x)dx$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Từ đồ thị, trên đoạn [-1; 1] đồ thị hàm số nằm phía trên trục hoành (f(x) ≥ 0), còn trên đoạn [1; 4] đồ thị nằm phía dưới trục hoành (f(x) ≤ 0). Do đó diện tích hình phẳng giới hạn bởi y = f(x), y = 0, x = -1 và x = 4 là S = ∫ từ -1 đến 1 của f(x)dx - ∫ từ 1 đến 4 của f(x)dx (phần diện tích phía dưới trục hoành lấy dấu âm của tích phân đổi thành dương). Vậy chọn đáp án D."
+   },
+   {
+    "so": 7,
+    "de": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $BA'$ và $CD$ bằng [Hình: hình lập phương $ABCD.A'B'C'D'$ với mặt đáy $ABCD$ ($B$, $C$ ở phía trước, $A$, $D$ ở phía sau) và mặt trên $A'B'C'D'$; cạnh $AA'$ và $AD$ vẽ nét đứt.]",
+    "lua_chon": [
+     "$45^\\circ$.",
+     "$60^\\circ$.",
+     "$90^\\circ$.",
+     "$30^\\circ$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Trong hình lập phương ABCD.A'B'C'D', cạnh CD song song với cạnh AB nên góc giữa hai đường thẳng BA' và CD bằng góc giữa BA' và AB, tức là góc A'BA. Tam giác ABA' vuông tại A (AA' vuông góc với mặt phẳng đáy) và có AA' = AB (cạnh hình lập phương) nên là tam giác vuông cân, suy ra góc A'BA = 45°. Vậy góc giữa BA' và CD bằng 45°, chọn đáp án A."
+   },
+   {
+    "so": 8,
+    "de": "Nghiệm của phương trình $\\log_2(x+3) = 5$ là",
+    "lua_chon": [
+     "$x = 7$.",
+     "$x = 29$.",
+     "$x = 13$.",
+     "$x = 35$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Điều kiện: x + 3 > 0, tức là x > -3. Phương trình log₂(x + 3) = 5 tương đương với x + 3 = 2⁵ = 32, tức là x = 29 (thỏa mãn điều kiện). Vậy chọn đáp án B."
+   },
+   {
+    "so": 9,
+    "de": "Trong không gian $Oxyz$, cho hai điểm $A(0;0;1)$ và $B(2;1;3)$. Mặt phẳng đi qua $A$ và vuông góc với $AB$ có phương trình là",
+    "lua_chon": [
+     "$2x + y + 4z - 4 = 0$.",
+     "$2x + y + 2z - 11 = 0$.",
+     "$2x + y + 2z - 2 = 0$.",
+     "$2x + y + 4z - 17 = 0$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Vectơ AB = (2 - 0; 1 - 0; 3 - 1) = (2; 1; 2). Mặt phẳng đi qua A(0; 0; 1) và vuông góc với AB nhận vectơ AB làm vectơ pháp tuyến nên có phương trình 2(x - 0) + 1(y - 0) + 2(z - 1) = 0, tức là 2x + y + 2z - 2 = 0. Vậy chọn đáp án C."
+   },
+   {
+    "so": 10,
+    "de": "Cho cấp số nhân $(u_n)$ với $u_1 = 2$ và $u_2 = 6$. Giá trị của $u_3$ bằng",
+    "lua_chon": [
+     "18.",
+     "10.",
+     "3.",
+     "24."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Cấp số nhân (u_n) có u1 = 2 và u2 = 6 nên công bội q = u2/u1 = 6/2 = 3. Do đó u3 = u2·q = 6·3 = 18. Vậy chọn đáp án A."
+   },
+   {
+    "so": 11,
+    "de": "Tập nghiệm của phương trình $\\tan x = \\sqrt{3}$ là",
+    "lua_chon": [
+     "$S = \\{\\frac{\\pi}{3} + k\\pi \\mid k \\in \\mathbb{Z}\\}$.",
+     "$S = \\{\\frac{\\pi}{3} + k2\\pi \\mid k \\in \\mathbb{Z}\\}$.",
+     "$S = \\{\\frac{\\pi}{6} + k2\\pi \\mid k \\in \\mathbb{Z}\\}$.",
+     "$S = \\{\\frac{\\pi}{6} + k\\pi \\mid k \\in \\mathbb{Z}\\}$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Phương trình tan x = √3 tương đương với x = π/3 + kπ, k ∈ Z (vì tan(π/3) = √3 và hàm tan tuần hoàn với chu kỳ π). Vậy tập nghiệm là S = {π/3 + kπ | k ∈ Z}, chọn đáp án A."
+   },
+   {
+    "so": 12,
+    "de": "Đường tiệm cận đứng của đồ thị hàm số $y = \\frac{2x-3}{x+1}$ có phương trình là",
+    "lua_chon": [
+     "$y = 2$.",
+     "$x = 1$.",
+     "$x = -1$.",
+     "$y = -3$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Hàm số y = (2x - 3)/(x + 1) xác định khi x ≠ -1. Khi x → -1, tử số tiến tới -5 ≠ 0 còn mẫu số tiến tới 0 nên |y| → +∞. Vậy đường thẳng x = -1 là đường tiệm cận đứng của đồ thị hàm số. Chọn đáp án C."
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Cho hàm số $f(x) = x^4 - 8x^2 + 3$.",
+    "menh_de": [
+     "a) Hàm số đã cho có đạo hàm là $f'(x) = 4x^3 - 16x$.",
+     "b) Hàm số $f(x)$ đồng biến trên các khoảng $(-2;0)$ và $(2;+\\infty)$.",
+     "c) Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[1;3]$ bằng 12.",
+     "d) Gọi $A$, $B$, $C$ là ba điểm cực trị của đồ thị hàm số đã cho. Diện tích tam giác $ABC$ bằng 16 (đvdt)."
+    ],
+    "dap_an": "ĐĐĐS",
+    "loi_giai": "f(x) = x^4 − 8x^2 + 3.\na) Đúng: f'(x) = 4x^3 − 16x = 4x(x − 2)(x + 2).\nb) Đúng: f'(x) > 0 khi x ∈ (−2; 0) ∪ (2; +∞) nên f đồng biến trên các khoảng (−2; 0) và (2; +∞).\nc) Đúng: trên đoạn [1; 3], f'(x) = 0 tại x = 2; f(1) = −4, f(2) = −13, f(3) = 12 nên giá trị lớn nhất của f trên [1; 3] bằng 12 (đạt tại x = 3).\nd) Sai: ba điểm cực trị của đồ thị là (0; 3), (−2; −13), (2; −13). Tam giác tạo bởi ba điểm này có đáy bằng 4 (khoảng cách giữa (−2; −13) và (2; −13)) và chiều cao bằng 3 − (−13) = 16 nên diện tích bằng (1/2)·4·16 = 32 (đvdt), không phải 16.\nĐáp án: Đ-Đ-Đ-S."
+   },
+   {
+    "so": 2,
+    "de": "Để thúc đẩy kinh tế số, một tỉnh phê duyệt gói ngân sách 20 tỷ đồng để xây dựng hạ tầng công nghệ cho dự án Công viên phần mềm trong vòng 20 tháng. Gọi $t$ (tháng) là thời gian tính từ lúc bắt đầu tự án $(0 \\le t \\le 20)$ và $V(t)$ (triệu đồng) là số tiền còn lại chưa giải ngân tại thời điểm $t$. Biết rằng tốc độ giải ngân $V'(t)$ tại thời điểm $t$ là $V'(t) = k.e^{0,1t}$, trong đó $k$ là hệ số tỉ lệ $(k < 0)$. Toàn bộ số tiền 20 tỷ đồng được giải ngân vừa hết sau đúng 20 tháng.",
+    "menh_de": [
+     "a) $V(t)$ là một nguyên hàm của hàm số $V'(t) = k.e^{0,1t}$.",
+     "b) Hệ số tỉ lệ $k = \\frac{2000}{1-e^2}$.",
+     "c) Sau 10 tháng, số tiền còn lại chưa giải ngân là 5,4 tỷ đồng (làm tròn kết quả đến hàng phần chục).",
+     "d) Có duy nhất một thời điểm $t_0 \\in (0;20)$ mà tại đó tốc độ giải ngân đúng bằng tốc độ giải ngân trung bình của cả dự án. Khi đó $t_0 > 12$."
+    ],
+    "dap_an": "ĐĐSS",
+    "loi_giai": "Gọi V(t) (triệu đồng) là số tiền còn lại chưa giải ngân tại thời điểm t (tháng), 0 ≤ t ≤ 20. Ta có V(0) = 20000 (20 tỷ đồng), V(20) = 0 và V'(t) = k·e^(0,1t) với k < 0.\na) Đúng: V(t) là một nguyên hàm của V'(t) = k·e^(0,1t) theo định nghĩa đạo hàm.\nb) Đúng: V(t) = ∫k·e^(0,1t)dt = 10k·e^(0,1t) + C. Từ V(20) − V(0) = 10k(e^2 − 1) = −20000 suy ra k = −2000/(e^2 − 1) = 2000/(1 − e^2) (≈ −313,04).\nc) Sai: số tiền còn lại sau 10 tháng là V(10) = 20000 + 10k(e − 1) = 20000 − 20000/(e + 1) = 20000e/(e + 1) ≈ 14621 triệu đồng ≈ 14,6 tỷ đồng, không phải 5,4 tỷ đồng (5,4 tỷ đồng là số tiền đã giải ngân sau 10 tháng).\nd) Sai: tốc độ giải ngân trung bình của cả dự án là (V(20) − V(0))/20 = −1000 triệu đồng/tháng. Phương trình V'(t0) = −1000, tức k·e^(0,1t0) = −1000, có nghiệm duy nhất t0 = 10·ln(1000/|k|) ≈ 11,6 ∈ (0; 20) nhưng t0 ≈ 11,6 < 12 nên khẳng định t0 > 12 là sai.\nĐáp án: Đ-Đ-S-S."
+   },
+   {
+    "so": 3,
+    "de": "Trên mặt đất bằng phẳng có ba chiếc cọc thẳng đứng, với ba chân cọc $A$, $B$, $C$ tạo thành một tam giác vuông cân tại $A$ và $AB = 60cm$. Ba đỉnh cọc $A'$, $B'$, $C'$ có độ cao lần lượt là $50cm$, $50cm$ và $120$ cm. Phía trên đầu cọc, người ta đặt một quả cầu trang trí sao cho mặt cầu tiếp xúc với cả ba đỉnh $A'$, $B'$, $C'$. Chọn hệ trục tọa độ $Oxyz$ sao cho $A$ là gốc tọa độ, $AB$ là trục $Ox$, $AC$ là trục $Oy$ và $AA'$ là trục cao (xem hình vẽ) (đơn vị trên mỗi trục là cm). [Hình: ba cọc thẳng đứng $AA'$, $BB'$, $CC'$ cắm trên một đế tròn nằm ngang, quả cầu trang trí đặt phía trên tiếp xúc với ba đỉnh cọc; hệ trục $Oxyz$ với gốc tại $A$, trục $Ox$ hướng về phía $B$, trục $Oy$ hướng về phía $C$, trục $Oz$ hướng lên.]",
+    "menh_de": [
+     "a) $A'(0;0;120)$.",
+     "b) Mặt phẳng $(A'BC)$ có phương trình $5x + 5y + 6z - 300 = 0$.",
+     "c) Đường thẳng $A'C'$ tạo với mặt đất một góc $41^\\circ$ (làm tròn kết quả đến hàng đơn vị).",
+     "d) Người ta muốn thay quả cầu hiện tại bằng một quả cầu mới có kích thước nhỏ nhất có thể sao cho mặt cầu này vẫn chạm được vào cả ba đỉnh cọc $A'$, $B'$, $C'$ (để không bị lọt hẳn xuống dưới). Khi đó bán kính của quả cầu mới này bằng $55cm$."
+    ],
+    "dap_an": "SĐSĐ",
+    "loi_giai": "Chọn hệ trục Oxyz với A là gốc tọa độ, AB là trục Ox, AC là trục Oy, AA' là trục Oz (đơn vị cm). Tam giác ABC vuông cân tại A, AB = 60 nên AC = 60. Ta có A(0; 0; 0), B(60; 0; 0), C(0; 60; 0) và các đỉnh cọc A'(0; 0; 50), B'(60; 0; 50), C'(0; 60; 120).\na) Sai: A' có độ cao 50 cm nên A'(0; 0; 50), không phải (0; 0; 120) (120 cm là độ cao của C').\nb) Đúng: mặt phẳng (A'BC) đi qua A'(0; 0; 50), B(60; 0; 0), C(0; 60; 0) có phương trình đoạn chắn x/60 + y/60 + z/50 = 1, tức 5x + 5y + 6z − 300 = 0.\nc) Sai: đường thẳng A'C' có vectơ chỉ phương A'C' = (0; 60; 70). Góc φ giữa A'C' và mặt đất (mặt phẳng Oxy) thỏa sin φ = 70/√(60^2 + 70^2) = 70/√8500 ≈ 0,759 nên φ ≈ 49°, không phải 41° (41° là góc giữa A'C' và phương thẳng đứng).\nd) Đúng: A'B' = 60, A'C' = √(60^2 + 70^2) = √8500, B'C' = √(60^2 + 60^2 + 70^2) = 110. Vì 60^2 + (√8500)^2 = 3600 + 8500 = 12100 = 110^2 nên tam giác A'B'C' vuông tại A'. Quả cầu nhỏ nhất vẫn chạm cả ba đỉnh A', B', C' là quả cầu có mặt cầu đi qua ba điểm này với tâm nằm trong mặt phẳng (A'B'C'), tức tâm là trung điểm của cạnh huyền B'C' và bán kính bằng B'C'/2 = 55 cm.\nĐáp án: S-Đ-S-Đ."
+   },
+   {
+    "so": 4,
+    "de": "Một hệ thống bán lẻ nhập khẩu điện thoại từ hai nhà máy A và B. Biết rằng nhà máy A cung cấp 60% số lượng, nhà máy B cung cấp 40% số lượng. Tỉ lệ điện thoại đạt chuẩn của nhà máy A là 95%, của nhà máy B là 90%. Khi có đơn đặt hàng online, hệ thống sẽ xuất ngẫu nhiên 1 chiếc điện thoại để giao. Quy trình xuất kho như sau: Nếu đơn hàng là giao hoả tốc, hệ thống chỉ xuất điện thoại từ kho của nhà máy A. Còn nếu đơn hàng là giao tiêu chuẩn, hệ thống xuất ngẫu nhiên 1 chiếc điện thoại bất kỳ trong kho chung của cả 2 nhà máy (xác suất chọn các máy là như nhau). Biết 20% đơn hàng của hệ thống là giao hoả tốc, 80% đơn hàng là giao tiêu chuẩn.",
+    "menh_de": [
+     "a) Xác suất để chiếc điện thoại được xuất kho thuộc nhà máy A là 0,48.",
+     "b) Xác suất để chiếc điện thoại được xuất kho là của nhà máy B và đạt chuẩn là 0,288.",
+     "c) Xác suất chiếc điện thoại được xuất kho là điện thoại đạt chuẩn bằng 0,744.",
+     "d) Giả sử chiếc điện thoại được giao cho khách không đạt chuẩn. Xác suất để chiếc điện thoại đó do nhà máy B sản xuất là $\\frac{17}{33}$."
+    ],
+    "dap_an": "SĐSS",
+    "loi_giai": "Đơn hàng giao hoả tốc chiếm 20% (chỉ xuất điện thoại nhà máy A), giao tiêu chuẩn chiếm 80% (xuất ngẫu nhiên trong kho chung: A chiếm 60%, B chiếm 40%).\na) Sai: xác suất điện thoại xuất kho thuộc nhà máy A là 0,2·1 + 0,8·0,6 = 0,68, không phải 0,48.\nb) Đúng: xác suất điện thoại thuộc nhà máy B là 0,8·0,4 = 0,32; tỉ lệ đạt chuẩn của B là 90% nên xác suất điện thoại của B và đạt chuẩn bằng 0,32·0,9 = 0,288.\nc) Sai: xác suất điện thoại xuất kho đạt chuẩn bằng 0,68·0,95 + 0,32·0,90 = 0,646 + 0,288 = 0,934, không phải 0,744.\nd) Sai: xác suất điện thoại không đạt chuẩn là 1 − 0,934 = 0,066; xác suất điện thoại của B và không đạt chuẩn là 0,32·0,10 = 0,032. Theo công thức Bayes, xác suất điện thoại không đạt chuẩn do nhà máy B sản xuất bằng 0,032/0,066 = 16/33, không phải 17/33.\nĐáp án: S-Đ-S-S."
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác cân tại $B$ với $BA = BC = a$, $\\widehat{ABC} = 120^\\circ$. Tam giác $SAC$ là tam giác đều và nằm trong mặt phẳng vuông góc với đáy. Tính số đo của góc nhị diện $[A;SB;C]$ (đơn vị độ và làm tròn kết quả đến hàng đơn vị).",
+    "dap_an": "123",
+    "loi_giai": "Đáy ABC cân tại B, BA = BC = a, góc ABC = 120° nên AC = √(a^2 + a^2 − 2a^2·cos120°) = a√3. Tam giác SAC đều cạnh a√3 và nằm trong mặt phẳng vuông góc với đáy. Gọi M là trung điểm của AC; khi đó SM ⊥ AC và do (SAC) ⊥ (ABC) nên SM ⊥ (ABC); SM = (a√3·√3)/2 = 3a/2, BM = a·cos60° = a/2.\nChọn hệ trục tọa độ với M là gốc, A(−a√3/2; 0; 0), C(a√3/2; 0; 0), B(0; a/2; 0), S(0; 0; 3a/2). Góc nhị diện [A; SB; C] là góc giữa hai nửa mặt phẳng (SBA) và (SBC) dọc theo cạnh SB. Chiếu các vectơ BA và BC lên mặt phẳng vuông góc với SB rồi tính góc giữa hai hình chiếu, ta được cos của góc nhị diện xấp xỉ −0,538, tương ứng góc ≈ 122,58°.\nCụ thể (lấy a = 1): vectơ đơn vị dọc SB là u = (0; 1; −3)/√10; hình chiếu của BA = (−√3/2; −1/2; 0) và BC = (√3/2; −1/2; 0) lên mặt phẳng vuông góc với SB có cosin góc giữa chúng xấp xỉ −0,538, tương ứng góc ≈ 122,58°. Làm tròn đến hàng đơn vị được 123°.\nĐáp án: 123.",
+    "don_vi": "độ"
+   },
+   {
+    "so": 2,
+    "de": "Một hợp tác xã nông nghiệp dự định đầu tư hệ thống nhà màng trồng dưa lưới công nghệ cao với tổng diện tích là $x$ (đơn vị: $1000$ $m^2$). Qua khảo sát thị trường và kỹ thuật, các chỉ số tài chính được dự báo như sau: - Chi phí đầu tư ban đầu (xây dựng nhà màng, hệ thống tưới): $C_1(x) = 500 + 120x$ (triệu đồng). - Doanh thu dự kiến hàng năm: $R(x) = 60x - 0,5x^2$ (triệu đồng/năm). - Chi phí vận hành hàng năm (cây giống, phân bón, điện nước, nhân công): $C_2(x) = 8 + 4x + 0,1x^2$ (triệu đồng/năm). Hãy xác định diện tích $x$ (làm tròn kết quả đến hàng phần chục) để tối đa hóa tỷ lệ lợi nhuận hàng năm trên chi phí đầu tư ban đầu. [Hình minh họa: bên trong nhà màng trồng cây.]",
+    "dap_an": "16,3",
+    "loi_giai": "Lợi nhuận hàng năm (triệu đồng/năm) là L(x) = R(x) − C2(x) = (60x − 0,5x^2) − (8 + 4x + 0,1x^2) = −0,6x^2 + 56x − 8, với x là diện tích (đơn vị 1000 m^2), x > 0. Tỷ lệ lợi nhuận hàng năm trên chi phí đầu tư ban đầu là f(x) = L(x)/C1(x) = (−0,6x^2 + 56x − 8)/(500 + 120x).\nf'(x) = [(−1,2x + 56)(500 + 120x) − 120(−0,6x^2 + 56x − 8)]/(500 + 120x)^2. Tử số của f'(x) bằng −72x^2 − 600x + 28960 = −8(9x^2 + 75x − 3620). f'(x) = 0 khi 9x^2 + 75x − 3620 = 0, nghiệm dương x = [−75 + √(75^2 + 4·9·3620)]/(2·9) ≈ 16,32. f' đổi dấu từ dương sang âm tại điểm này nên f đạt giá trị lớn nhất tại x ≈ 16,32.\nLàm tròn đến hàng phần chục: x ≈ 16,3 (nghìn m^2).\nĐáp án: 16,3.",
+    "don_vi": "nghìn m²"
+   },
+   {
+    "so": 3,
+    "de": "Đầu tháng, một người mở tài khoản tiết kiệm trực tuyến tại một ngân hàng với số tiền 500 triệu đồng, lãi suất tiền gửi là 0,6% mỗi tháng theo hình thức lãi kép. Cuối mỗi tháng, người đó đều đặn chuyển khoản gửi thêm vào tài khoản này số tiền 10 triệu đồng. Biết rằng lãi suất không thay đổi trong suốt quá trình gửi. Hỏi sau ít nhất bao nhiêu tháng (kể từ lần gửi đầu tiên), tổng số tiền người đó tích lũy được lớn hơn 1 tỷ đồng?",
+    "dap_an": "35",
+    "loi_giai": "Lãi suất 0,6%/tháng, lãi kép. Gửi ban đầu 500 triệu đồng; cuối mỗi tháng gửi thêm 10 triệu đồng. Sau n tháng, số tiền tích lũy (triệu đồng) là T(n) = 500·(1,006)^n + 10·[1 + 1,006 + … + (1,006)^(n−1)] = 500·(1,006)^n + 10·[(1,006)^n − 1]/0,006.\nCần T(n) > 1000 (1 tỷ đồng). Tính trực tiếp: T(34) ≈ 988,69 triệu đồng < 1000; T(35) ≈ 1004,63 triệu đồng > 1000. Vì T(n) tăng theo n nên số tháng ít nhất cần là 35 tháng.\nĐáp án: 35.",
+    "don_vi": "tháng"
+   },
+   {
+    "so": 4,
+    "de": "Hai bạn An và Bình tham gia trò chơi với một hộp chứa 10 tấm thẻ được đánh số từ 1 đến 10. Trò chơi có quy tắc như sau: • Bước 1: An lấy ngẫu nhiên 1 tấm thẻ từ hộp, xem số rồi bỏ lại vào hộp. Nếu An lấy được số nguyên tố, An cho thêm vào hộp hai tấm thẻ số 11 và 12. Nếu An lấy được số không phải số nguyên tố, An cho thêm vào hộp ba tấm thẻ số 13, 14 và 15. • Bước 2: Bình lấy ngẫu nhiên đồng thời 3 tấm thẻ từ hộp. Bình thắng cuộc nếu ba tấm thẻ Bình lấy ra lập thành một cấp số cộng. Tính xác suất để Bình thắng cuộc (làm tròn kết quả đến hàng phần trăm). [Hình minh họa: hộp thẻ ghi '1-10' chứa các tấm thẻ đánh số.]",
+    "dap_an": "0,12",
+    "loi_giai": "Các số nguyên tố từ 1 đến 10 là 2, 3, 5, 7 (4 số); các số không phải số nguyên tố là 1, 4, 6, 8, 9, 10 (6 số).\nTrường hợp 1 (xác suất 4/10 = 0,4): An lấy được số nguyên tố, hộp có các thẻ 1, 2, …, 12. Số bộ ba lập thành cấp số cộng trong {1; …; 12} là: với công sai d = 1, 2, 3, 4, 5 số bộ ba lần lượt là 10, 8, 6, 4, 2, tổng cộng 30 bộ. Bình lấy 3 thẻ trong 12 thẻ có C(12,3) = 220 cách nên xác suất thắng trong trường hợp này là 30/220.\nTrường hợp 2 (xác suất 6/10 = 0,6): An lấy được số không phải số nguyên tố, hộp có các thẻ {1; 2; …; 10; 13; 14; 15} (13 thẻ). Đếm các bộ ba (a; b; c) với a < b < c và a + c = 2b trong tập này được 31 bộ. Bình lấy 3 thẻ trong 13 thẻ có C(13,3) = 286 cách nên xác suất thắng là 31/286.\nXác suất Bình thắng cuộc là P = 0,4·(30/220) + 0,6·(31/286) ≈ 0,1196. Làm tròn đến hàng phần trăm được 0,12.\nĐáp án: 0,12.",
+    "don_vi": ""
+   },
+   {
+    "so": 5,
+    "de": "Một khu công viên dự định thiết kế một bồn hoa nghệ thuật có ranh giới là một tam giác đều $ABC$ với cạnh dài $6$ $m$. Bên trong bồn hoa, người ta xây hai bờ kè phân cách có hình dạng là hai đường parabol bằng nhau đi qua $B$ và $C$, có trục đối xứng lần lượt song song với $BA$ và $CA$. Hai bờ kè này giao nhau tại một đài phun nước ở vị trí $D$. Biết rằng đường mép $BC$ của bồn hoa tiếp xúc với cả hai đường bờ kè parabol này và khoảng cách từ đỉnh $A$ của bồn hoa đến đài phun nước $D$ là $1,4$ $m$. Phần diện tích giới hạn bởi hai bờ kè parabol và đoạn $BC$ (phần tô màu đen) được dùng để trồng hoa hồng. Tính diện tích phần đất trồng hoa hồng theo đơn vị $m^2$ (làm tròn kết quả đến hàng phần chục). [Hình: tam giác đều $ABC$ với $A$ ở đỉnh trên, $BC = 6m$ là cạnh đáy; điểm $D$ nằm trên trục đối xứng của tam giác, phía dưới $A$, $AD = 1,4m$ (đoạn nét đứt); hai đường parabol đối xứng nhau qua trục đối xứng của tam giác, một đường đi qua $B$ và $D$, một đường đi qua $C$ và $D$, cả hai tiếp xúc với $BC$; phần giới hạn bởi hai parabol và đoạn $BC$ được tô màu đen.]",
+    "dap_an": "10,4",
+    "loi_giai": "Đặt hệ trục tọa độ với B(0; 0), C(6; 0), A(3; 3√3) (tam giác đều cạnh 6 m). Do tính đối xứng, đài phun nước D nằm trên trục đối xứng x = 3 và AD = 1,4 m nên D(3; 3√3 − 1,4).\nXét parabol bờ kè qua B: trục đối xứng song song với BA (hướng 60°) và đường thẳng BC (trục hoành) tiếp xúc với parabol tại B. Dùng tọa độ quay (s; t) với s dọc trục parabol (hướng (1/2; √3/2)) và t vuông góc với trục (hướng (−√3/2; 1/2)), parabol có phương trình s = αt^2 + βt. Điều kiện tiếp tuyến tại B là trục hoành cho β = −1/√3. Điểm D có tọa độ quay s_D = 6 − 0,7√3, t_D = −0,7; thay vào phương trình được α = (s_D − βt_D)/t_D^2 ≈ 8,946.\nPhần đất trồng hoa hồng là miền giới hạn bởi hai parabol và đoạn BC; do đối xứng qua x = 3, diện tích của nó bằng hai lần diện tích phần bên trái. Tính diện tích bằng tích phân đường (công thức diện tích qua tham số t của parabol) cho kết quả S ≈ 10,37 m^2.\nLàm tròn đến hàng phần chục: 10,4 m^2.\nĐáp án: 10,4.",
+    "don_vi": "m²"
+   },
+   {
+    "so": 6,
+    "de": "Để chuẩn bị cho lễ kỷ niệm 110 năm ngày thành lập trường THPT Hai Bà Trưng, Đoàn trường thiết kế một bảng trang trí gồm 12 ô vuông xếp thành lưới như hình vẽ. Các học sinh lớp 12A4 được giao nhiệm vụ gắn các chữ cái bằng đèn led lên bảng, bao gồm: 2 chữ H, 1 chữ B và 3 chữ T (viết tắt của cụm từ \\\"Hai Bà Trưng\\\"). [Hình: bảng gồm 3 hàng, mỗi hàng 4 ô vuông, các hàng xếp lệch nhau: hàng trên cùng gồm 4 ô ở các cột 1–4, hàng giữa gồm 4 ô ở các cột 2–5 (lệch sang phải 1 ô so với hàng trên), hàng dưới cùng gồm 4 ô ở các cột 3–6 (lệch sang phải 2 ô so với hàng trên).] Biết mỗi ô vuông chỉ gắn tối đa một chữ cái. Hỏi có bao nhiêu cách sắp xếp các chữ cái này sao cho trên bảng xuất hiện ít nhất một dòng chữ HBT (theo hàng từ trái qua phải hoặc theo cột từ trên xuống dưới) và không có hàng nào bị trống?",
+    "dap_an": "1642",
+    "loi_giai": "Bảng gồm 12 ô vuông xếp thành 3 hàng, mỗi hàng 4 ô, hàng sau lệch phải 1 ô so với hàng trước: hàng 1 gồm các cột 1–4, hàng 2 gồm các cột 2–5, hàng 3 gồm các cột 3–6. Cần gắn 6 chữ cái gồm 2 chữ H, 1 chữ B, 3 chữ T, mỗi ô tối đa một chữ, sao cho xuất hiện ít nhất một dòng chữ HBT (3 ô liên tiếp theo hàng từ trái qua phải hoặc theo cột từ trên xuống dưới) và không hàng nào trống.\nCác vị trí có thể xuất hiện HBT: 6 bộ ba ô liên tiếp theo hàng (2 bộ ba ở mỗi hàng) và 2 bộ ba ô theo cột (cột 3 và cột 4, là hai cột có đủ 3 ô), tổng cộng 8 vị trí.\nĐếm bằng nguyên lí bao hàm – loại trừ trên 8 vị trí HBT, đồng thời trừ các cách xếp có một hàng trống, ta được số cách xếp thỏa mãn là 1642 cách (kiểm chứng bằng liệt kê toàn bộ các cách xếp 2H, 1B, 3T vào 12 ô).\nĐáp án: 1642.",
+    "don_vi": "cách"
+   }
+  ]
+ },
+ "partMax": {
+  "I": 3,
+  "II": 4,
+  "III": 3
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (12 câu · tối đa 3 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "12 câu · 0,25 điểm/câu · tối đa 3 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 3 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,5 điểm/câu · tối đa 3 điểm"
+  }
+ },
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>.",
+ "briefSub": "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT.",
+ "ghi_chu": "Nguồn: file PDF gốc (md5 623b8cc5, 5 trang) — đề mã 1201 ở tr.1–4 (Kỳ thi thử tốt nghiệp THPT năm 2026 Lần 2, 90 phút), bảng đáp án cho 4 mã 1201–1204 ở tr.5; chỉ tách mã 1201. Đề bài gõ lại từ ảnh render 150 dpi trang 1–4 đối chiếu lớp text PDF. Đáp án + lời giải lấy nguyên văn từ file lời giải đã phản biện (PB Toán 4: Đúng 22/22, Sai 0 — không cần sửa); đáp án đã đối chiếu khớp 22/22 với bảng đáp án in mã 1201 (cả Phần I, II, III). Hình/bảng mô tả bằng chữ: Phần I Câu 2 hình chóp S.ABC, Câu 3 bảng số liệu ghép nhóm, Câu 6 đồ thị y = f(x), Câu 7 hình lập phương; Phần II Câu 3 hình ba cọc và quả cầu; Phần III Câu 5 hình bồn hoa tam giác đều với hai bờ kè parabol, Câu 6 lưới 12 ô vuông xếp lệch hàng. Lỗi in giữ nguyên văn: Phần II Câu 2 in 'từ lúc bắt đầu tự án' (lẽ ra là 'dự án')."
+}
