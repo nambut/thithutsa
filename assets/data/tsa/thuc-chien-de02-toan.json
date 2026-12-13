@@ -1,0 +1,1275 @@
+{
+ "id": "thuc-chien-de02-toan",
+ "examId": "thucchiende02toan",
+ "code": "TCDE02TOAN",
+ "name": "Đề 02 - Thực chiến luyện đề TSA - Tư duy Toán học",
+ "durationMinutes": null,
+ "typeCounts": {
+  "single": 30,
+  "drag": 1,
+  "tf": 3,
+  "input": 5,
+  "multi": 1
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) có đạo hàm trên ℝ. Đồ thị của hàm số y = f'(x) trên đoạn [−2; 2] là đường cong hình bên. Mệnh đề nào dưới đây đúng? [Hình (PDF tr.27): đồ thị y = f'(x) trên đoạn [−2; 2]; tại x = −2, f'(x) đạt giá trị dương lớn nhất; đồ thị giảm dần, cắt trục hoành tại x = 1, và tại x = 2 đạt giá trị âm nhỏ nhất.]",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "max_{[−2;2]} f(x) = f(2)."
+    },
+    {
+     "label": "B",
+     "text": "min_{[−2;2]} f(x) = f(1)."
+    },
+    {
+     "label": "C",
+     "text": "max_{[−2;2]} f(x) = f(1)."
+    },
+    {
+     "label": "D",
+     "text": "max_{[−2;2]} f(x) = f(−2)."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "single",
+   "text": "Mệnh đề nào sau đây là sai?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "∫[f₁(x) + f₂(x)]dx = ∫f₁(x)dx + ∫f₂(x)dx."
+    },
+    {
+     "label": "B",
+     "text": "Nếu F(x) và G(x) đều là nguyên hàm của hàm số f(x) thì F(x) = G(x)."
+    },
+    {
+     "label": "C",
+     "text": "∫kf(x)dx = k∫f(x)dx (k là hằng số và k ≠ 0)."
+    },
+    {
+     "label": "D",
+     "text": "Nếu ∫f(x)dx = F(x) + C thì ∫f(u)du = F(u) + C."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho hai hàm số y = f(x) và y = g(x) liên tục trên đoạn [a; b] với a < b. Kí hiệu S₁ là diện tích hình phẳng giới hạn bởi các đường y = 3f(x), y = 3g(x), x = a, x = b; S₂ là diện tích hình phẳng giới hạn bởi các đường y = f(x) − 2, y = g(x) − 2, x = a, x = b. Tỉ số S₁/S₂ bằng [[input:ans1]].",
+   "code": "TCDE02TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "single",
+   "text": "Xét đồ thị hàm số y = sin x với x ∈ [π, 2π]. Khẳng định nào sau đây đúng?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đồ thị hàm số có một cực đại tại x = π."
+    },
+    {
+     "label": "B",
+     "text": "Đồ thị hàm số có một cực tiểu tại x = 2π."
+    },
+    {
+     "label": "C",
+     "text": "Đồ thị hàm số có một cực tiểu tại x = 3π/2."
+    },
+    {
+     "label": "D",
+     "text": "Hàm số đồng biến trên [π, 2π]."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Ký hiệu S = (a; b) là tập hợp tất cả các giá trị m để phương trình log₃(9^x + 9m³) = x có hai nghiệm thực phân biệt. Tính giá trị của biểu thức a + 72b³.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "4."
+    },
+    {
+     "label": "B",
+     "text": "2."
+    },
+    {
+     "label": "C",
+     "text": "1."
+    },
+    {
+     "label": "D",
+     "text": "5"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị của tham số m để đồ thị hàm số y = (2x² − 4x + 3m + 2)/(x − 1) không có đường tiệm cận xiên?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "1."
+    },
+    {
+     "label": "B",
+     "text": "0."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "Vô số."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Số thập phân vô hạn tuần hoàn gọi là “tạp” nếu chu kì không bắt đầu ngay sau dấu phẩy. Phần thập phân đứng trước chu kì gọi là phần bất thường. Ví dụ: 0,2(11) trong đó chữ số 2 là phần bất thường.\nNgười ta đã chứng minh rằng: Muốn viết phần thập phân của số thập phân vô hạn tuần hoàn tạp dưới dạng phân số, ta lấy số gồm phần bất thường và chu kì trừ đi phần bất thường làm tử, còn mẫu là một số gồm các chữ số 9 và 0 trong đó số chữ số 0 bằng số chữ số của phần bất thường, số chữ số 9 bằng số chữ số của chu kì.\nSố thập phân vô hạn tuần hoàn có phần nguyên bằng 0, phần bất thường bằng 1 và chu kì bằng 55 được viết dưới dạng phân số tối giản là: a/b (a, b ∈ ℕ*). Tính tổng a + b.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "49."
+    },
+    {
+     "label": "B",
+     "text": "50."
+    },
+    {
+     "label": "C",
+     "text": "51."
+    },
+    {
+     "label": "D",
+     "text": "52."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Chu kì của hàm số y = sin 3x + 2017cos 2x là",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "T = π."
+    },
+    {
+     "label": "B",
+     "text": "T = π/2."
+    },
+    {
+     "label": "C",
+     "text": "T = 2π."
+    },
+    {
+     "label": "D",
+     "text": "T = π/4."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm nguyên hàm F(x) của hàm số f(x) = 1/(x² + x − 2), biết rằng đồ thị của hàm số y = F(x) cắt trục tung tại điểm có tung độ bằng (2/3)ln 2.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "F(x) = (1/3).ln|(x − 1)/(x + 2)| + ln 2."
+    },
+    {
+     "label": "B",
+     "text": "F(x) = (1/3).ln|(x + 2)/(x − 1)| + ln 2."
+    },
+    {
+     "label": "C",
+     "text": "F(x) = (1/3).ln|(x − 1)/(x + 2)|."
+    },
+    {
+     "label": "D",
+     "text": "F(x) = ln|(x − 1)/(x + 2)| + ln 2."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = x³ − 2x² + x − 1 có đồ thị (C) và đường thẳng d: y = m.\nKéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nĐường thẳng d cắt (C) tại tối đa [[1]] giao điểm.\nCó [[2]] giá trị nguyên của m để d cắt (C) tại 2 điểm phân biệt.",
+   "code": "TCDE02TOAN",
+   "bank": [
+    "1",
+    "−1",
+    "2",
+    "3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho hàm số f(x) liên tục với mọi x ≠ 0 thỏa mãn: f(x) + 3f(1/x) = 4x với x ≠ 0. Thể tích vật thể tròn xoay khi quay quanh Ox bởi hình phẳng giới hạn bởi đồ thị hàm số y = f(x), trục Ox, và hai đường thẳng x = 1; x = 2 có dạng aπ/b, trong đó a, b ∈ ℤ và a/b tối giản.\nGiá trị của a + b = [[input:ans1]].",
+   "code": "TCDE02TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "multi",
+   "text": "Trong các hàm số sau, hàm số nào có tập xác định là ℝ?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "(x² + 4)^0,1."
+    },
+    {
+     "label": "B",
+     "text": "(x + 4)^(1/2)."
+    },
+    {
+     "label": "C",
+     "text": "((x − 1)/2)^2024."
+    },
+    {
+     "label": "D",
+     "text": "(x² + 2x − 3)^(−2)."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nSố nguyên tố Mersenne là một số nguyên tố có giá trị bằng 2^n − 1. Ví dụ 31 = 2^5 − 1. Gọi S là tập hợp tất cả các số nguyên tố Mersenne không vượt quá 3000. Khi đó tổng giá trị các phần tử của S bằng [[input:ans1]].",
+   "code": "TCDE02TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nSố giờ có ánh sáng mặt trời của một thành phố A ở vĩ độ 40° Bắc trong ngày thứ t của một năm không nhuận được cho bởi hàm số sau:\nd(t) = 3sin[(π/182)(t − 80)] + 12 với t ∈ ℤ và 0 < t ≤ 365\n(Nguồn: Đại số và Giải tích 11 Nâng cao)\n- Thành phố A có đúng 12 giờ có ánh sáng mặt trời vào ngày thứ [[input:ans1]] và [[input:ans2]] trong năm.\n- Vào ngày thứ [[input:ans3]] trong năm thành phố A có đúng 9 giờ có ánh sáng mặt trời.\n- Vào ngày [[input:ans4]] trong năm thì thành phố A có đúng 15 giờ có ánh sáng mặt trời.",
+   "code": "TCDE02TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans3",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans4",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số (u_n) với u_n = (−1)^n/(n + 1). Khẳng định nào sau đây là sai?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "Số hạng thứ 8 của dãy số là 1/9."
+    },
+    {
+     "label": "B",
+     "text": "Dãy số (u_n) là một dãy số giảm."
+    },
+    {
+     "label": "C",
+     "text": "Dãy số (u_n) bị chặn."
+    },
+    {
+     "label": "D",
+     "text": "Số hạng thứ 10 của dãy số là 1/11."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "single",
+   "text": "Lúc đầu trong ao có một số con ếch. Người ta ghi nhận số lượng ếch trong 5 năm đầu như hình bên dưới. [Hình (PDF tr.30): đồ thị số lượng ếch n theo thời gian t (năm); trục t có các mốc 0; 0,5; 1; 1,5; 2; 2,5; 3; 3,5; 4; 4,5; 5, trục n có các mốc 100; 200; 300; 400; 500; 600; 700; đường cong tăng dần, đi qua điểm (0; 100) và điểm được đánh dấu (2, 200), tại t = 5 đạt khoảng 650.]\nGiả sử số lượng ếch tăng theo hàm số n(t) = C.a^t. Khi đó, hàm số biểu diễn số lượng ếch sau t năm kể từ khi chúng xuất hiện trong ao là",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "n(t) = 196.2^(t/2)."
+    },
+    {
+     "label": "B",
+     "text": "n(t) = 200.2^(t/2)."
+    },
+    {
+     "label": "C",
+     "text": "n(t) = 100.2^(t/2)."
+    },
+    {
+     "label": "D",
+     "text": "n(t) = 2^(t/2)."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình chóp tứ giác đều S.ABCD, các cạnh bên bằng √3 và có số đo góc [S, CD, B] bằng 45°. Gọi O là tâm của đáy.\nTrong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TCDE02TOAN",
+   "statements": [
+    "Độ dài chiều cao hình chóp là 1.",
+    "Thể tích khối chóp S.ABC là 4/3."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Hình vẽ sau là đồ thị của hàm số y = sin(ax + πb). [Hình (PDF tr.30): đồ thị hàm số y = sin(ax + πb); trục hoành có các mốc −3π; −2π; −π; O; π; 2π; 3π, trục tung có các mốc 1 và −1 với hai đường đứt nét y = 1 và y = −1; đồ thị đạt cực đại 1 tại x = 0, cắt trục hoành tại x = π, đạt cực tiểu −1 tại x = 2π, cắt trục hoành tại x = 3π; phía âm: cắt trục hoành tại x = −π, đạt cực tiểu −1 tại x = −2π, cắt trục hoành tại x = −3π.]\nBiết a, b > 0 và b nhỏ nhất, giá trị của biểu thức P = a + b là",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "0."
+    },
+    {
+     "label": "B",
+     "text": "1."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "3."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Cho đoạn thẳng AB = 2^100 (cm). Gọi M₁ là trung điểm của AB. Gọi M_{k+1} là trung điểm của M_kB (k = 1, 2, …, 99). Tính độ dài đoạn thẳng M₁M₁₀₀.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "2^99 − 1 (cm)."
+    },
+    {
+     "label": "B",
+     "text": "2^99 + 1 (cm)."
+    },
+    {
+     "label": "C",
+     "text": "2^99 − 2 (cm)."
+    },
+    {
+     "label": "D",
+     "text": "2^98 (cm)."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho một đa giác đều n đỉnh, n ∈ ℕ, n ≥ 3. Tìm n biết rằng đa giác đã cho có 27 đường chéo.\nTrong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TCDE02TOAN",
+   "statements": [
+    "Số đường thẳng tạo thành từ n đỉnh của đa giác là C_n^3.",
+    "Số đường chéo của đa giác là C_n^2 − n.",
+    "Với n = 8 thì đa giác có 27 đường chéo."
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Đạo hàm của hàm số f(x) = { (√(x³ + x² + 1) − 1)/x khi x ≠ 0; 0 khi x = 0 } tại x = 0 bằng:",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/2."
+    },
+    {
+     "label": "B",
+     "text": "1."
+    },
+    {
+     "label": "C",
+     "text": "3/2."
+    },
+    {
+     "label": "D",
+     "text": "Không tồn tại đạo hàm."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nXét các số nguyên dương chia hết cho 3. Tổng số 10 số nguyên dương đầu tiên đó là: [[input:ans1]].",
+   "code": "TCDE02TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Cho các số thực a, b, c thỏa mãn c² + a = 18 và lim_{x→+∞} (√(ax² + bx) − cx) = −2. Tính giá trị biểu thức P = a + b + 5c.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "P = 18."
+    },
+    {
+     "label": "B",
+     "text": "P = 12."
+    },
+    {
+     "label": "C",
+     "text": "P = 9."
+    },
+    {
+     "label": "D",
+     "text": "P = 5."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Bất phương trình ln(1 + x²) < x² có bao nhiêu nghiệm nguyên thuộc khoảng (−2021; 2022)?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "4042."
+    },
+    {
+     "label": "B",
+     "text": "4040."
+    },
+    {
+     "label": "C",
+     "text": "4041."
+    },
+    {
+     "label": "D",
+     "text": "4039."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm hạng tử đứng giữa của khai triển (1/⁵√x + ∛x)^10.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "252∛(x²)."
+    },
+    {
+     "label": "B",
+     "text": "126∛(x²)."
+    },
+    {
+     "label": "C",
+     "text": "63∛(x²)."
+    },
+    {
+     "label": "D",
+     "text": "506∛(x²)."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Tính số các số có năm chữ số được viết bởi đúng năm chữ số 1, 2, 3, 4, 5 trong đó ba chữ số đầu là ba chữ số lẻ và hai chữ số cuối là hai chữ số chẵn.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "2."
+    },
+    {
+     "label": "B",
+     "text": "12."
+    },
+    {
+     "label": "C",
+     "text": "6."
+    },
+    {
+     "label": "D",
+     "text": "8."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Cho tứ diện ABCD có AC = a, BD = 3a. Gọi M, N lần lượt là trung điểm của AD và BC. Biết AC vuông góc với BD. Tính MN.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "MN = a√6/3."
+    },
+    {
+     "label": "B",
+     "text": "MN = a√10/2."
+    },
+    {
+     "label": "C",
+     "text": "MN = 2a√3/3."
+    },
+    {
+     "label": "D",
+     "text": "MN = 3a√2/2."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Cho tứ diện ABCD có thể tích bằng 12 và G là trọng tâm của tam giác BCD. Tính thể tích V của khối chóp A.GBC.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = 3."
+    },
+    {
+     "label": "B",
+     "text": "V = 5."
+    },
+    {
+     "label": "C",
+     "text": "V = 6."
+    },
+    {
+     "label": "D",
+     "text": "V = 4."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "single",
+   "text": "Số nghiệm nguyên bất phương trình 3^(x² − 8) < 3 là",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "9."
+    },
+    {
+     "label": "B",
+     "text": "7."
+    },
+    {
+     "label": "C",
+     "text": "5."
+    },
+    {
+     "label": "D",
+     "text": "11."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình hộp chữ nhật có diện tích ba mặt cùng xuất phát từ cùng một đỉnh là 10 cm², 20 cm², 32 cm². Tính thể tích V của hình hộp chữ nhật đã cho.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = 80 cm³."
+    },
+    {
+     "label": "B",
+     "text": "V = 160 cm³."
+    },
+    {
+     "label": "C",
+     "text": "V = 40 cm³."
+    },
+    {
+     "label": "D",
+     "text": "V = 64 cm³."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình lập phương ABCD.A'B'C'D' cạnh a. Gọi M, N, P lần lượt là trung điểm các cạnh AB, BC, C'D'. Xác định góc giữa hai đường thẳng MN và AP.",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "30°."
+    },
+    {
+     "label": "B",
+     "text": "90°."
+    },
+    {
+     "label": "C",
+     "text": "45°."
+    },
+    {
+     "label": "D",
+     "text": "60°."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Điểm kiểm tra của một lớp 24 học sinh được ghi lại trong bảng sau: [Bảng (PDF tr.32): bảng 4 hàng × 6 cột; hàng 1: 7, 2, 3, 5, 2, 8; hàng 2: 8, 4, 5, 8, 9, 6; hàng 3: 6, 1, 3, 6, 7, 9; hàng 4: 6, 3, 7, 2, 6, 9.]\nĐiểm trung bình của cả lớp là:",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "5."
+    },
+    {
+     "label": "B",
+     "text": "5,5."
+    },
+    {
+     "label": "C",
+     "text": "6."
+    },
+    {
+     "label": "D",
+     "text": "6,5."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Vân tham gia một khóa học, để được tốt nghiệp thì cần phải trải qua 5 lần kiểm tra trắc nghiệm, thang điểm mỗi lần kiểm tra là 100 điểm và phải đạt điểm trung bình từ 65 trở lên. Qua 4 lần thi thì Vân đạt điểm trung bình là 60,5 điểm. Hỏi trong lần kiểm tra cuối cùng Vân phải đạt ít nhất là bao nhiêu điểm để được tốt nghiệp?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "81."
+    },
+    {
+     "label": "B",
+     "text": "82."
+    },
+    {
+     "label": "C",
+     "text": "83."
+    },
+    {
+     "label": "D",
+     "text": "84."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Có tất cả bao nhiêu số nguyên tố p sao cho tổng tất cả các ước tự nhiên của p^4 là một số chính phương?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "3."
+    },
+    {
+     "label": "B",
+     "text": "2."
+    },
+    {
+     "label": "C",
+     "text": "0."
+    },
+    {
+     "label": "D",
+     "text": "1."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình chóp S.ABCD, đáy là hình vuông ABCD tâm O có cạnh bằng 2, SA ⊥ (ABCD) và SA = 1. Giả sử (α) là mặt phẳng đi qua A và vuông góc với SC, (α) cắt SC tại I. Mặt phẳng (α) chia khối chóp thành 2 phần với thể tích lần lượt là V₁ và V₂, trong đó V₁ là thể tích phần chứa S và V₂ là thể tích phần không chứa S.\nTrong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TCDE02TOAN",
+   "statements": [
+    "Mặt phẳng (SBD) vuông góc với mặt phẳng (SAC).",
+    "Đường thẳng BD song song với mặt phẳng (α).",
+    "V₁/V₂ = 1/45."
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các số nguyên dương có đúng 3 chữ số, có bao nhiêu số chia hết cho 3 và 5?",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "75."
+    },
+    {
+     "label": "B",
+     "text": "60."
+    },
+    {
+     "label": "C",
+     "text": "225."
+    },
+    {
+     "label": "D",
+     "text": "675."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) = x³ + ax² + bx + c với a, b, c là các số thực. Biết hàm số g(x) = f(x) + f'(x) + f''(x) có hai giá trị cực trị là −3 và 6. Diện tích hình phẳng giới hạn bởi các đường y = f(x)/(g(x) + 6) và y = 1 bằng",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "2ln 3."
+    },
+    {
+     "label": "B",
+     "text": "ln 3."
+    },
+    {
+     "label": "C",
+     "text": "ln 18."
+    },
+    {
+     "label": "D",
+     "text": "2ln 2."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABC có AB = a, BC = a√3, ABC = 60°. Hình chiếu vuông góc của S lên mặt phẳng (ABC) là một điểm thuộc cạnh BC. Góc giữa đường thẳng SA và mặt phẳng (ABC) bằng 45°. Thể tích khối chóp S.ABC đạt giá trị nhỏ nhất bằng",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "a³√3/12."
+    },
+    {
+     "label": "B",
+     "text": "a³√3/8."
+    },
+    {
+     "label": "C",
+     "text": "a³√3/6."
+    },
+    {
+     "label": "D",
+     "text": "a³√3/3."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) có đồ thị (P) như hình bên và đường thẳng Δ: y = 2x − 2 là tiếp tuyến của (P) tại điểm A. Xét hàm số g(x) = f(x)/x. Tính g'(2).",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "g'(2) = 1/2."
+    },
+    {
+     "label": "B",
+     "text": "g'(2) = 1/4."
+    },
+    {
+     "label": "C",
+     "text": "g'(2) = −1/4."
+    },
+    {
+     "label": "D",
+     "text": "g'(2) = −1/2."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị nguyên m ∈ (−20; 20) để phương trình 3^x + m = log₃(x − m) có nghiệm",
+   "code": "TCDE02TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "20."
+    },
+    {
+     "label": "B",
+     "text": "19."
+    },
+    {
+     "label": "C",
+     "text": "9."
+    },
+    {
+     "label": "D",
+     "text": "21."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-thucchiende02toan",
+  "short_code": "TCDE02TOAN",
+  "title": "Đề 02 - Thực chiến luyện đề TSA - Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": "3",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "drag",
+    "correct": [
+     "3",
+     "1"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "fill",
+    "correct": "29",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "multi",
+    "correct": [
+     "A",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "fill",
+    "correct": "168",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "fill",
+    "correct": [
+     "80",
+     "262",
+     "353",
+     "171"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "fill",
+    "correct": "165",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": null,
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Từ đồ thị y = f'(x) trên đoạn [-2; 2]: f'(x) > 0 trên [-2; 1), f'(1) = 0 và f'(x) < 0 trên (1; 2]. Do đó f đồng biến trên [-2; 1] và nghịch biến trên [1; 2], nên f đạt giá trị lớn nhất trên [-2; 2] tại x = 1, tức là max_{[-2;2]} f(x) = f(1). Các mệnh đề còn lại sai vì f(2) < f(1), f(-2) < f(1) và f(1) là giá trị lớn nhất chứ không phải nhỏ nhất.\nĐáp án: C.",
+  "2": "Hai nguyên hàm của cùng một hàm số trên một khoảng chỉ sai khác nhau một hằng số: F(x) = G(x) + C, không nhất thiết F(x) = G(x). Vậy mệnh đề B sai. Các mệnh đề A, C, D là các tính chất đúng của nguyên hàm.\nĐáp án: B.",
+  "3": "S1 = tích phân từ a đến b của |3f(x) - 3g(x)|dx = 3 nhân tích phân từ a đến b của |f(x) - g(x)|dx. S2 = tích phân từ a đến b của |(f(x) - 2) - (g(x) - 2)|dx = tích phân từ a đến b của |f(x) - g(x)|dx. Do đó S1/S2 = 3.\nĐáp án: 3.",
+  "4": "Trên đoạn [pi; 2pi], hàm số y = sin x nghịch biến trên [pi; 3pi/2] và đồng biến trên [3pi/2; 2pi], đạt giá trị nhỏ nhất -1 tại x = 3pi/2. Vậy đồ thị hàm số có một cực tiểu tại x = 3pi/2. Các khẳng định A, B, D đều sai (x = pi và x = 2pi là các đầu mút, hàm số không đồng biến trên toàn đoạn).\nĐáp án: C.",
+  "5": "Phương trình log_3(9^x + 9m^3) = x tương đương với 9^x + 9m^3 = 3^x. Đặt t = 3^x > 0, ta được t^2 - t + 9m^3 = 0. Phương trình ban đầu có hai nghiệm thực phân biệt khi và chỉ khi phương trình theo t có hai nghiệm dương phân biệt, tức là: biệt thức 1 - 36m^3 > 0, tích hai nghiệm 9m^3 > 0 và tổng hai nghiệm bằng 1 > 0. Từ đó 0 < m^3 < 1/36, hay m thuộc (0; 1/căn bậc ba của 36). Vậy a = 0, b^3 = 1/36 và a + 72b^3 = 72/36 = 2.\nĐáp án: B.",
+  "6": "Chia đa thức: (2x^2 - 4x + 3m + 2)/(x - 1) = 2x - 2 + 3m/(x - 1). Nếu m khác 0 thì đường thẳng y = 2x - 2 là tiệm cận xiên của đồ thị. Nếu m = 0 thì hàm số trở thành y = 2x - 2 (x khác 1), đồ thị là đường thẳng bỏ đi một điểm nên không có tiệm cận xiên. Vậy có đúng 1 giá trị của m.\nĐáp án: A.",
+  "7": "Số thập phân cần viết là 0,1(55). Theo quy tắc đã nêu: tử số bằng 155 - 1 = 154; mẫu số gồm hai chữ số 9 (chu kì có hai chữ số) và một chữ số 0 (phần bất thường có một chữ số), tức là 990. Vậy số đó bằng 154/990 = 7/45, là phân số tối giản với a = 7, b = 45. Tổng a + b = 52.\nĐáp án: D.",
+  "8": "Hàm số y = sin 3x có chu kì 2pi/3, hàm số y = 2017cos 2x có chu kì pi. Chu kì của tổng là bội chung nhỏ nhất của 2pi/3 và pi, tức là 2pi (kiểm tra: sin 3(x + 2pi) = sin 3x, cos 2(x + 2pi) = cos 2x, và không có số dương nhỏ hơn nào thỏa mãn đồng thời cả hai).\nĐáp án: C.",
+  "9": "Ta có 1/(x^2 + x - 2) = 1/((x - 1)(x + 2)) = (1/3)[1/(x - 1) - 1/(x + 2)], nên F(x) = (1/3)ln|(x - 1)/(x + 2)| + C. Đồ thị y = F(x) cắt trục tung tại điểm có tung độ (2/3)ln 2, tức là F(0) = (1/3)ln(1/2) + C = -(1/3)ln 2 + C = (2/3)ln 2, suy ra C = ln 2. Vậy F(x) = (1/3)ln|(x - 1)/(x + 2)| + ln 2.\nĐáp án: A.",
+  "10": "y' = 3x^2 - 4x + 1 = (3x - 1)(x - 1), hàm số đạt cực đại tại x = 1/3 với y = -23/27 và cực tiểu tại x = 1 với y = -1. Đường thẳng ngang y = m cắt đồ thị hàm bậc ba tại tối đa 3 giao điểm. Đường thẳng d cắt (C) tại đúng 2 điểm phân biệt khi m bằng giá trị cực đại hoặc cực tiểu, tức là m = -23/27 hoặc m = -1; trong hai giá trị này chỉ có m = -1 là số nguyên. Vậy hai ô lần lượt điền 3 và 1.\nĐáp án: 3; 1.",
+  "11": "Từ f(x) + 3f(1/x) = 4x, thay x bằng 1/x được f(1/x) + 3f(x) = 4/x. Giải hệ hai phương trình theo f(x) và f(1/x): nhân phương trình đầu với 3 rồi trừ đi phương trình thứ hai được 8f(1/x) = 12x - 4/x, từ đó f(x) = 4x - 3f(1/x) = -x/2 + 3/(2x). Thể tích cần tính là V = pi nhân tích phân từ 1 đến 2 của f(x)^2 dx. Vì f(x)^2 = (1/4)(x^2 - 6 + 9/x^2) nên tích phân từ 1 đến 2 của f(x)^2 dx = (1/4)[x^3/3 - 6x - 9/x] từ 1 đến 2 = 5/24. Vậy V = 5pi/24, a + b = 5 + 24 = 29.\nĐáp án: 29.",
+  "12": "A: cơ số x^2 + 4 > 0 với mọi x nên (x^2 + 4)^0,1 xác định trên toàn bộ R. B: (x + 4)^(1/2) = căn(x + 4) chỉ xác định khi x >= -4. C: ((x - 1)/2)^2024 là lũy thừa với số mũ nguyên dương nên xác định trên toàn bộ R. D: (x^2 + 2x - 3)^(-2) không xác định tại x = 1 và x = -3. Vậy các hàm số có tập xác định là R là A và C.\nĐáp án: A, C.",
+  "13": "Các số nguyên tố Mersenne có dạng 2^n - 1 với n là số nguyên tố. Không vượt quá 3000 ta có: 2^2 - 1 = 3, 2^3 - 1 = 7, 2^5 - 1 = 31, 2^7 - 1 = 127 (2^11 - 1 = 2047 = 23 x 89 không phải số nguyên tố, 2^13 - 1 = 8191 > 3000). Vậy S = {3; 7; 31; 127} và tổng các phần tử của S bằng 3 + 7 + 31 + 127 = 168.\nĐáp án: 168.",
+  "14": "d(t) = 3sin[(pi/182)(t - 80)] + 12. Có đúng 12 giờ ánh sáng khi sin[(pi/182)(t - 80)] = 0, tức là t - 80 = 182k, với 0 < t <= 365 được t = 80 và t = 262. Có đúng 9 giờ ánh sáng khi sin[(pi/182)(t - 80)] = -1, tức là (pi/182)(t - 80) = -pi/2 + 2kpi, hay t = -11 + 364k; với 0 < t <= 365 được t = 353. Có đúng 15 giờ ánh sáng khi sin[(pi/182)(t - 80)] = 1, tức là t - 80 = 91, hay t = 171. Vậy bốn ô lần lượt điền 80; 262; 353; 171.\nĐáp án: 80; 262; 353; 171.",
+  "15": "u_8 = (-1)^8/9 = 1/9 và u_10 = 1/11 nên A, D đúng. |u_n| = 1/(n + 1) <= 1/2 nên dãy bị chặn, C đúng. Tuy nhiên u_1 = -1/2 < u_2 = 1/3 nên dãy không giảm; khẳng định B sai.\nĐáp án: B.",
+  "16": "Từ đồ thị, tại t = 0 số lượng ếch là 100 nên C = 100; đồ thị đi qua điểm (2; 200) nên 100.a^2 = 200, suy ra a^2 = 2, a = căn 2 = 2^(1/2) (a > 0). Vậy n(t) = 100.2^(t/2).\nĐáp án: C.",
+  "17": "Gọi cạnh đáy hình vuông là s, M là trung điểm của CD. Góc nhị diện [S, CD, B] là góc giữa mặt bên (SCD) và mặt đáy, bằng góc SMO = 45 độ, nên chiều cao SO = OM = s/2. Mặt khác SO^2 + OC^2 = SC^2, tức là s^2/4 + s^2/2 = 3, suy ra s^2 = 4, s = 2 và SO = 1. Phát biểu 1 đúng. Thể tích khối chóp S.ABCD bằng (1/3).4.1 = 4/3, nên thể tích khối chóp S.ABC bằng một nửa, tức là 2/3, khác 4/3. Phát biểu 2 sai.\nĐáp án: Đúng; Sai.",
+  "18": "Từ đồ thị, hàm số đạt cực đại 1 tại x = 0, cắt trục hoành tại x = pi, đạt cực tiểu -1 tại x = 2pi, nên chu kì là 4pi và a = 2pi/(4pi) = 1/2. Hàm số là y = sin(x/2 + pi.b) đạt cực đại tại x = 0 nên pi.b = pi/2 + 2kpi, tức là b = 1/2 + 2k; với b > 0 và b nhỏ nhất thì b = 1/2. Vậy P = a + b = 1.\nĐáp án: B.",
+  "19": "M1 là trung điểm của AB nên M1B = 2^99. Mỗi bước tiếp theo, M_{k+1} là trung điểm của M_kB nên M_{k+1}B = M_kB/2; do đó M_100B = 2^99/2^99 = 1. Vậy M1M100 = M1B - M100B = 2^99 - 1 (cm).\nĐáp án: A.",
+  "20": "Số đường thẳng tạo thành từ n đỉnh là C_n^2 (chọn 2 đỉnh), không phải C_n^3, nên phát biểu 1 sai. Số đường chéo bằng tổng số đoạn thẳng nối hai đỉnh trừ đi n cạnh, tức là C_n^2 - n, phát biểu 2 đúng. Với n = 8, số đường chéo là C_8^2 - 8 = 28 - 8 = 20, khác 27, nên phát biểu 3 sai. (Đa giác có 27 đường chéo khi C_n^2 - n = 27, tức là n = 9.)\nĐáp án: Sai; Đúng; Sai.",
+  "21": "f'(0) = lim_{x tiến tới 0} [f(x) - f(0)]/x = lim_{x tiến tới 0} (căn(x^3 + x^2 + 1) - 1)/x^2. Nhân liên hợp: (căn(x^3 + x^2 + 1) - 1)/x^2 = (x^3 + x^2)/(x^2(căn(x^3 + x^2 + 1) + 1)) = (x + 1)/(căn(x^3 + x^2 + 1) + 1), tiến tới 1/2 khi x tiến tới 0. Vậy f'(0) = 1/2.\nĐáp án: A.",
+  "22": "Mười số nguyên dương đầu tiên chia hết cho 3 là 3; 6; 9; ...; 30. Tổng của chúng bằng 3(1 + 2 + ... + 10) = 3.55 = 165.\nĐáp án: 165.",
+  "23": "Để giới hạn lim_{x tiến tới +vô cùng} (căn(ax^2 + bx) - cx) hữu hạn, cần a = c^2 và c >= 0. Khi đó nhân liên hợp: căn(c^2x^2 + bx) - cx = bx/(căn(c^2x^2 + bx) + cx), tiến tới b/(2c) = -2, nên b = -4c. Từ c^2 + a = 18 và a = c^2 được 2c^2 = 18, c = 3 (vì c >= 0), a = 9, b = -12. Vậy P = a + b + 5c = 9 - 12 + 15 = 12.\nĐáp án: B.",
+  "24": "Với t > 0 ta có ln(1 + t) < t, nên với x khác 0, ln(1 + x^2) < x^2; tại x = 0 bất đẳng thức trở thành 0 < 0, sai. Vậy nghiệm của bất phương trình là mọi x khác 0. Các số nguyên thuộc khoảng (-2021; 2022) là -2020; -2019; ...; 2021, gồm 4042 số, bỏ đi số 0 còn 4041 nghiệm nguyên.\nĐáp án: C.",
+  "25": "Khai triển (1/căn bậc năm của x + căn bậc ba của x)^10 có 11 hạng tử, hạng tử đứng giữa là hạng tử thứ 6, ứng với k = 5 trong công thức nhị thức: C(10;5).(x^(-1/5))^5.(x^(1/3))^5 = 252.x^(-1 + 5/3) = 252.x^(2/3) = 252.căn bậc ba của (x^2).\nĐáp án: A.",
+  "26": "Số có năm chữ số được viết bởi đúng năm chữ số 1; 2; 3; 4; 5, ba chữ số đầu là ba chữ số lẻ 1; 3; 5 và hai chữ số cuối là hai chữ số chẵn 2; 4. Ba chữ số đầu có 3! = 6 cách xếp, hai chữ số cuối có 2! = 2 cách xếp, tổng cộng 6.2 = 12 số.\nĐáp án: B.",
+  "27": "Đặt vectơ AC = u, vectơ BD = v. M là trung điểm của AD, N là trung điểm của BC nên vectơ MN = (vectơ AB + vectơ DC)/2 = (u - v)/2. Vì AC vuông góc với BD nên u.v = 0, do đó |MN|^2 = (|u|^2 + |v|^2)/4 = (a^2 + 9a^2)/4 = 10a^2/4. Vậy MN = a.căn 10/2.\nĐáp án: B.",
+  "28": "Hai khối chóp A.GBC và A.BCD có cùng chiều cao từ A xuống mặt phẳng (BCD), nên tỉ số thể tích bằng tỉ số diện tích hai đáy GBC và BCD. G là trọng tâm tam giác BCD nên diện tích tam giác GBC bằng 1/3 diện tích tam giác BCD. Vậy V = 12/3 = 4.\nĐáp án: D.",
+  "29": "3^(x^2 - 8) < 3 tương đương với x^2 - 8 < 1, tức là x^2 < 9, hay -3 < x < 3. Các nghiệm nguyên là -2; -1; 0; 1; 2, gồm 5 nghiệm.\nĐáp án: C.",
+  "30": "Gọi ba kích thước của hình hộp là x; y; z. Ba mặt cùng xuất phát từ một đỉnh có diện tích xy = 10, yz = 20, zx = 32 (cm^2). Nhân ba đẳng thức: (xyz)^2 = 10.20.32 = 6400, nên thể tích V = xyz = 80 cm^3.\nĐáp án: A.",
+  "31": "M, N là trung điểm của AB, BC nên MN song song với AC; góc giữa MN và AP bằng góc giữa AC và AP. Đặt hệ tọa độ với A(0;0;0), B(a;0;0), C(a;a;0), C'(a;a;a), D'(0;a;a); P là trung điểm của C'D' nên P(a/2;a;a). Vectơ AC = (a;a;0), vectơ AP = (a/2;a;a). Cosin góc giữa chúng bằng (a^2/2 + a^2)/(a.căn 2.3a/2) = 1/căn 2, nên góc bằng 45 độ.\nĐáp án: C.",
+  "32": "Tổng điểm của 24 học sinh trong bảng là 27 + 40 + 32 + 33 = 132 (cộng theo từng hàng). Điểm trung bình của cả lớp là 132/24 = 5,5.\nĐáp án: B.",
+  "33": "Để đạt điểm trung bình từ 65 trở lên sau 5 lần kiểm tra, tổng điểm phải ít nhất là 65.5 = 325. Bốn lần đầu Vân đạt tổng 60,5.4 = 242 điểm, nên lần cuối phải đạt ít nhất 325 - 242 = 83 điểm.\nĐáp án: C.",
+  "34": "Tổng các ước tự nhiên của p^4 là S = 1 + p + p^2 + p^3 + p^4. Với p = 2, S = 31, không phải số chính phương. Với p = 3, S = 121 = 11^2, là số chính phương. Với p > 3 (p lẻ), ta có (p^2 + (p - 1)/2)^2 < S < (p^2 + (p + 1)/2)^2: thật vậy, hiệu S - (p^2 + (p - 1)/2)^2 = (7p^2 + 6p + 3)/4 > 0 và hiệu (p^2 + (p + 1)/2)^2 - S = (p^2 - 2p - 3)/4 = (p - 3)(p + 1)/4 > 0. Hai số p^2 + (p - 1)/2 và p^2 + (p + 1)/2 là hai số nguyên liên tiếp nên S không thể là số chính phương. Vậy chỉ có đúng 1 số nguyên tố thỏa mãn là p = 3.\nĐáp án: D.",
+  "35": "Phát biểu 1: BD vuông góc với AC (hai đường chéo hình vuông) và BD vuông góc với SA (SA vuông góc với mặt đáy) nên BD vuông góc với mặt phẳng (SAC), do đó (SBD) vuông góc với (SAC). Đúng. Phát biểu 2: BD vuông góc với (SAC) nên BD vuông góc với SC; mặt phẳng (alpha) cũng vuông góc với SC và BD không nằm trong (alpha) (nếu BD nằm trong (alpha) thì (alpha) chứa A, B, D, tức là mặt đáy, mâu thuẫn vì mặt đáy không vuông góc với SC), vậy BD song song với (alpha). Đúng. Phát biểu 3: đặt hệ tọa độ A(0;0;0), B(2;0;0), C(2;2;0), D(0;2;0), S(0;0;1); mặt phẳng (alpha) qua A và vuông góc với SC có phương trình 2x + 2y - z = 0, cắt SB tại E(2/5;0;4/5), SC tại I(2/9;2/9;8/9), SD tại F(0;2/5;4/5). Phần chứa S là khối đa diện S.AEIF, thể tích V1 = V(S.AEI) + V(S.AIF) = 2/135 + 2/135 = 4/135. Thể tích toàn bộ khối chóp là (1/3).4.1 = 4/3 nên V2 = 4/3 - 4/135 = 176/135 và V1/V2 = 4/176 = 1/44, khác 1/45. Sai.\nĐáp án: Đúng; Đúng; Sai.",
+  "36": "Số chia hết cho cả 3 và 5 là số chia hết cho 15. Các số có đúng ba chữ số chia hết cho 15 là 105; 120; ...; 990, gồm (990 - 105)/15 + 1 = 60 số.\nĐáp án: B.",
+  "37": "Đặt h(x) = g(x) + 6. Vì g = f + f' + f'' nên g' = f' + f'' + f''' = f' + f'' + 6, do đó h'(x) = f'(x) + f''(x) + 6 và f(x) = h(x) - h'(x). Vậy f(x)/(g(x) + 6) = 1 - h'(x)/h(x), tức là 1 - f(x)/(g(x) + 6) là đạo hàm của ln|h(x)|. Hai đường y = f(x)/(g(x) + 6) và y = 1 cắt nhau khi h'(x) = 0, tức là g'(x) = 0, tại hai điểm cực trị x1 < x2 của g. Vì g là hàm bậc ba hệ số dẫn đầu dương nên g đạt cực đại 6 tại x1 và cực tiểu -3 tại x2; trên (x1; x2), h giảm từ 12 xuống 3 (luôn dương) nên f(x)/(g(x) + 6) > 1. Diện tích hình phẳng giới hạn bởi hai đường bằng tích phân từ x1 đến x2 của [f(x)/(g(x) + 6) - 1]dx = -[ln h(x)] từ x1 đến x2 = -(ln 3 - ln 12) = ln 4 = 2ln 2.\nĐáp án: D.",
+  "38": "Gọi H là hình chiếu vuông góc của S lên (ABC), H thuộc cạnh BC. Góc giữa SA và (ABC) là góc SAH = 45 độ nên SH = AH. Thể tích khối chóp V = (1/3).SH.diện tích ABC = (1/3).AH.(1/2).AB.BC.sin 60 độ = (1/3).AH.(1/2).a.a.căn 3.(căn 3/2) = a^2.AH/4. V nhỏ nhất khi AH nhỏ nhất, tức là H là chân đường vuông góc hạ từ A xuống BC (chân này nằm trên đoạn BC vì BH = AB.cos 60 độ = a/2 < BC), khi đó AH = AB.sin 60 độ = a.căn 3/2. Vậy thể tích nhỏ nhất bằng a^2/4.a.căn 3/2 = a^3.căn 3/8.\nĐáp án: B.",
+  "39": "Câu này chưa có đáp án vì sách không in hình: đề bài nhắc đồ thị (P) như hình bên nhưng trang in (PDF tr.33) không có hình kèm theo. Muốn tính g'(2) = [2f'(2) - f(2)]/4 cần biết f(2) và f'(2); dữ kiện đường thẳng Delta: y = 2x - 2 là tiếp tuyến của (P) tại A chỉ cho biết f'(x_A) = 2 và f(x_A) = 2x_A - 2 tại hoành độ tiếp điểm x_A chưa biết, không suy ra được f(2) và f'(2) nếu không có hình cho biết vị trí điểm A. Vì vậy không chốt được đáp án, không đoán theo đáp án in.\nĐáp án: chưa có đáp án (sách thiếu hình đồ thị (P), không xác định được f(2) và f'(2)).",
+  "40": "Đặt y = log_3(x - m) thì x - m = 3^y và phương trình trở thành 3^x + m = y, tức là y - m = 3^x. Trừ hai đẳng thức: x - y = 3^y - 3^x. Nếu x > y thì vế trái dương còn vế phải âm, mâu thuẫn; nếu x < y cũng mâu thuẫn tương tự. Vậy x = y và phương trình tương đương với m = x - 3^x. Xét hàm số phi(x) = x - 3^x: phi'(x) = 1 - 3^x.ln 3 = 0 tại x0 = -log_3(ln 3), phi đạt giá trị lớn nhất phi(x0) xấp xỉ -0,996 và tiến tới -vô cùng ở hai đầu. Phương trình có nghiệm khi và chỉ khi m <= phi(x0), với m nguyên tức là m <= -1. Các giá trị nguyên m thuộc (-20; 20) thỏa mãn là -19; -18; ...; -1, gồm 19 giá trị.\nĐáp án: B."
+ },
+ "meta": {
+  "id": "thuc-chien-de02-toan",
+  "code": "TCDE02TOAN",
+  "de": "THUC-CHIEN-DE02-TOAN",
+  "ten_de": "Đề 02 - Thực chiến luyện đề TSA - Tư duy Toán học",
+  "nguon": "Sách Thực chiến luyện đề TSA (Tuyensinh247)",
+  "phan": "Tư duy Toán học (40 câu)",
+  "so_cau": 40,
+  "file_goc": "~/workspace/thuc-chien-luyen-de/sach.pdf",
+  "file_goc_md5": "3b33dece6d562ccb141b4b4c97cb23d1",
+  "trang_de_pdf": "27-33",
+  "trang_dap_an_pdf": 278,
+  "luu_y": [
+   "Câu 5, 6, 7, 27, 28, 31, 34 (PDF tr.28, 32): mép phải trang bị cắt nhẹ khi scan, vài chữ cuối dòng bị cụt; đã khôi phục theo ngữ cảnh rõ ràng (vd Câu 5 'có hai nghiệm thực phân biệt', Câu 27 'trung điểm của AD và BC'), cần đối chiếu bản in sạch nếu có.",
+   "Câu 12: đề in 4 phương án dạng ô checkbox ☐ không ghi nhãn A–D; đã gán nhãn A–D theo thứ tự in, đáp án in ☑☐☑☐ ánh xạ thành [A, C].",
+   "Câu 13: đáp án in là 17, nghi sai — các số nguyên tố Mersenne không vượt quá 3000 là 3, 7, 31, 127, tổng bằng 168. Giữ nguyên đáp án in, không tự sửa.",
+   "Câu 25: phương án D in '506∛(x²)' (đọc từ bản scan), nghi lỗi in (hệ số khai triển thường là 504); giữ nguyên văn.",
+   "Câu 39: đề nhắc đồ thị (P) 'như hình bên' nhưng trang in PDF tr.33 không có hình kèm theo; đã ghi nguyên văn, không mô tả hình.",
+   "Câu 21: biểu thức f(x) viết dạng phân đoạn trong text; phương án B là '1.' (bị watermark che một phần nhưng đọc được).",
+   "Câu 18: phần cuối đề bài nằm đầu PDF tr.31, chữ mờ; đọc là 'Biết a, b > 0 và b nhỏ nhất, giá trị của biểu thức P = a + b là' với các phương án 0/1/2/3."
+  ],
+  "xuat_ngay": "2026-12-10",
+  "combo_ngau_nhien": false,
+  "trung_lap": "Đối chiếu 2026-12-10: không trùng kho web (≥0,6) ở phần này. Giữ nguyên cấu trúc đề, không vào combo ngẫu nhiên. Báo cáo: thuc-chien-luyen-de/doi-chieu-trung.md",
+  "ghep_loi_giai": {
+   "nguon": "nhom-giai-de/thuc-chien-luyen-de/loi-giai/de02-toan.json",
+   "ngay": "2026-12-11",
+   "ghi_chu_cau": {
+    "12": "Đề in 4 phương án dạng ô checkbox không ghi nhãn A-D; đã gán nhãn theo thứ tự in như file trích xuất.",
+    "13": "Đáp án in cuối sách là 17, sai; đáp án đúng là 168 (đã chứng minh trong lời giải).",
+    "25": "File trích xuất ghi nhầm biểu thức thành (1/căn bậc ba của x + căn bậc ba của x)^10; sách in (PDF tr.31) là 1/căn bậc năm của x. Phương án D in 506.căn bậc ba của (x^2), nghi lỗi in của 504, không ảnh hưởng đáp án.",
+    "39": "Đáp án in cuối sách là A (g'(2) = 1/2), tương ứng với trường hợp điểm tiếp xúc A(2;2) (khi đó f(2) = 2, f'(2) = 2); nhưng sách không in hình nên không kiểm chứng được, để null chờ bản in có hình."
+   }
+  },
+  "sua_extract": [
+   "Q25: số hạng đầu căn bậc ba → căn bậc năm theo sách in (1/⁵√x+∛x)^10 (hub chốt 2026-12-11)."
+  ]
+ }
+}
