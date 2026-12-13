@@ -1,0 +1,1261 @@
+{
+ "id": "thuc-chien-de03-toan",
+ "examId": "tcde03toan",
+ "code": "TCDE03TOAN",
+ "name": "Đề 03 – Tư duy Toán học (Thực chiến luyện đề TSA)",
+ "durationMinutes": null,
+ "typeCounts": {
+  "single": 25,
+  "drag": 2,
+  "tf": 2,
+  "input": 10,
+  "multi": 1
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "single",
+   "text": "Người ta quy ước log x là giá trị của log₁₀ x. Trong lĩnh vực toán học, người ta còn sử dụng log x để tìm xem một số nguyên dương nào đó có bao nhiêu chữ số. Ví dụ số A có n chữ số thì n = [log A] + 1 với [log A] là số nguyên lớn nhất không vượt quá A. Hỏi 2017^2017 có bao nhiêu chữ số?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "9999 chữ số."
+    },
+    {
+     "label": "B",
+     "text": "6666 chữ số."
+    },
+    {
+     "label": "C",
+     "text": "6665 chữ số."
+    },
+    {
+     "label": "D",
+     "text": "6699 chữ số."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) xác định, liên tục trên đoạn [−2;2], f(x) = 3 ∀x ∈ [0;1] và có đồ thị như hình vẽ bên. Mệnh đề nào dưới đây đúng?\n[Hình: Đồ thị y = f(x) trên đoạn [−2;2] gồm các đoạn thẳng nối tiếp: từ điểm (−2;2) đi xuống điểm (−1;0), rồi đi lên điểm (0;3), nằm ngang ở y = 3 từ x = 0 đến x = 1, rồi đi xuống điểm (2;−2).]",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nếu x ∈ (0;1) thì f'(x) = 0."
+    },
+    {
+     "label": "B",
+     "text": "Nếu x ∈ (−2;0) thì f'(x) > 0."
+    },
+    {
+     "label": "C",
+     "text": "Nếu x ∈ (−2;0) thì f'(x) < 0."
+    },
+    {
+     "label": "D",
+     "text": "Nếu x ∈ (0;2) thì f'(x) < 0."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho tập hợp X = {1;2;3;4;5;6;7;8;9;10;11;12}. Lấy ngẫu nhiên một số thuộc tập X. Gọi A là biến cố: “Lấy được một số lẻ”, B là biến cố: “Lấy được số lớn hơn 9”, C là biến cố: “Lấy được số chính phương”. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TCDE03TOAN",
+   "statements": [
+    "P(C) = 1/6.",
+    "Biến cố B = {9;10;11;12}.",
+    "A và B xung khắc.",
+    "Biến cố A = {2;4;6;8;10;12}."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình chóp S.ABC có đáy ABC là tam giác vuông tại A, AB = a, AC = √3a. SA = 2a và SA vuông góc với mặt phẳng đáy. Gọi α là góc giữa (SBC) và (ABC). Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TCDE03TOAN",
+   "statements": [
+    "Thể tích khối chóp đã cho bằng 2√3a³/3.",
+    "SB vuông góc với AC.",
+    "Góc giữa SC và mặt phẳng (ABC) bằng 45°.",
+    "tan α = 2√3/3."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Nếu chu kì tuần hoàn của hàm số y = sin(πx/a) là 4 thì",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "a = ±2."
+    },
+    {
+     "label": "B",
+     "text": "a = ±4."
+    },
+    {
+     "label": "C",
+     "text": "a = 2."
+    },
+    {
+     "label": "D",
+     "text": "a = ±1."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nTrong khai triển (2x² − 1/x)^100 có tất cả [[input:ans1]] số hạng.",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Hàm số y = sin x đạt cực tiểu tại điểm nào sau đây?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "x = π/2."
+    },
+    {
+     "label": "B",
+     "text": "x = π."
+    },
+    {
+     "label": "C",
+     "text": "x = 0."
+    },
+    {
+     "label": "D",
+     "text": "x = −π/2."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Biết rằng x.e^x là một nguyên hàm của hàm số f(−x). Gọi F(x) là một nguyên hàm của f'(x).e^x thỏa mãn F(0) = 1. Tính giá trị của F(1).",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "F(1) = (1 − e)/2."
+    },
+    {
+     "label": "B",
+     "text": "F(1) = (1 + e)/2."
+    },
+    {
+     "label": "C",
+     "text": "F(1) = −1/2."
+    },
+    {
+     "label": "D",
+     "text": "F(1) = 1/2."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các phát biểu sau phát biểu nào là đúng?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nếu hàm số y = f(x) không liên tục tại x₀ thì nó có đạo hàm tại điểm đó."
+    },
+    {
+     "label": "B",
+     "text": "Nếu hàm số y = f(x) có đạo hàm tại x₀ thì nó không liên tục tại điểm đó."
+    },
+    {
+     "label": "C",
+     "text": "Nếu hàm số y = f(x) có đạo hàm tại x₀ thì nó liên tục tại điểm đó."
+    },
+    {
+     "label": "D",
+     "text": "Nếu hàm số y = f(x) liên tục tại x₀ thì nó có đạo hàm tại điểm đó."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình lăng trụ đều ABCD.A'B'C'D' có cạnh đáy AB = a và cạnh bên AA' = h. Đường chéo A'C theo a và h là",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "√(h² + a²)."
+    },
+    {
+     "label": "B",
+     "text": "√(h² + 2a²)."
+    },
+    {
+     "label": "C",
+     "text": "√(h² + 4a²)."
+    },
+    {
+     "label": "D",
+     "text": "√(h² + 6a²)."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Cho F(x) là một nguyên hàm của hàm số f(x). Khi đó hiệu số F(0) − F(1) bằng",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "∫₀¹ f(x)dx."
+    },
+    {
+     "label": "B",
+     "text": "∫₀¹ −F(x)dx."
+    },
+    {
+     "label": "C",
+     "text": "∫₀¹ F(x)dx."
+    },
+    {
+     "label": "D",
+     "text": "∫₀¹ −f(x)dx."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nTrong không gian với hệ trục tọa độ Oxyz, cho tứ diện ABCD có A(2;−1;1), B(3;0;−1), C(2;−1;3), D ∈ Oy và có thể tích bằng 5. Tổng tung độ của các điểm D là [[input:ans1]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Người ta xếp các hình vuông kề với nhau như trong hình dưới đây, mỗi hình vuông có độ dài cạnh bằng nửa độ dài cạnh của hình vuông trước nó. Nếu hình vuông đầu tiên có cạnh dài 10 cm thì trên tia Ax cần có một đoạn thẳng dài bao nhiêu xentimet để có thể xếp được tất cả các hình vuông đó?\n[Hình: Các hình vuông xếp kề nhau trên tia Ax, hình vuông đầu tiên ở phía trái tại điểm A, các hình vuông tiếp theo nhỏ dần (cạnh bằng nửa hình trước) xếp nối tiếp sang phải dọc theo tia Ax.]",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "22."
+    },
+    {
+     "label": "B",
+     "text": "15."
+    },
+    {
+     "label": "C",
+     "text": "20."
+    },
+    {
+     "label": "D",
+     "text": "18."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nTính diện tích mặt xung quanh của một chiếc bát sứ có mặt cắt của như hình bên dưới. Biết rằng diện tích mặt tròn xoay tạo thành khi xoay y = f(x) quanh Ox giới hạn giữa hai mặt phẳng x = a và x = b là ∫ₐᵇ 2π|f(x)|√([f'(x)]² + 1)dx. Làm tròn đến hàng phần chục sau dấu “,”.\n[Hình: Đồ thị đường cong y = 6/x trong hệ trục Oxy, xét từ x = 1 (y = 6) đến x = 5 (y = 6/5), có các đường đứt nét đứng tại x = 1 và x = 5.] Đáp án: [[input:ans1]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "single",
+   "text": "Khi bạn nhân một số với 4 rồi trừ 7, kết quả sẽ giống như khi bạn trừ 7 từ chính số đó rồi nhân với 11. Số đó là gì?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "10."
+    },
+    {
+     "label": "B",
+     "text": "13."
+    },
+    {
+     "label": "C",
+     "text": "19."
+    },
+    {
+     "label": "D",
+     "text": "23."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho H là hình chiếu của A(1;0;3) đến Ox. K là điểm đối xứng của A qua Oy. Khi đó H([[input:ans1]];[[input:ans2]];[[input:ans3]]) và K([[input:ans4]];[[input:ans5]];[[input:ans6]]).",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans3",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans4",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans5",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans6",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu hình vuông trong hình sau:\n[Hình: Lưới ô vuông gồm 6 cột và 6 hàng ô vuông nhỏ bằng nhau (36 ô vuông đơn vị).]",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "55."
+    },
+    {
+     "label": "B",
+     "text": "91."
+    },
+    {
+     "label": "C",
+     "text": "36."
+    },
+    {
+     "label": "D",
+     "text": "30."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nMột công viên hình tam giác được trồng cây xanh theo hàng có quy luật của một cấp số cộng như sau: Hàng thứ nhất có 9 cây, hàng thứ 10 có 54 cây, hàng cuối cùng có 2014 cây. Công viên đó có tất cả [[input:ans1]] hàng cây.",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Một khách sạn có 50 phòng, người ta tính rằng nếu mỗi phòng cho thuê với giá 400 nghìn đồng một ngày thì tất cả các phòng đều hết. Biết rằng cứ mỗi lần tăng giá thêm 20 nghìn đồng thì có thêm 2 phòng trống. Hỏi người quản lý phải quyết định giá phòng là bao nhiêu để thu nhập của khách sạn trong ngày là lớn nhất?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "440 nghìn đồng."
+    },
+    {
+     "label": "B",
+     "text": "450 nghìn đồng."
+    },
+    {
+     "label": "C",
+     "text": "430 nghìn đồng."
+    },
+    {
+     "label": "D",
+     "text": "460 nghìn đồng."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCó 5 đoạn thẳng có độ dài lần lượt là 2cm, 4cm, 6cm, 8cm và 10cm. Lấy ngẫu nhiên 3 đoạn thẳng trong 5 đoạn thẳng trên, xác suất để 3 đoạn thẳng lấy ra lập thành một tam giác là a/b với a,b ∈ N* và (a,b) = 1. Khi đó a² + b² bằng [[input:ans1]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Hàm số y = f(x) đồng biến và có đạo hàm liên tục trên R thỏa mãn [f'(x)]² = f(x).e^x và f(0) = 2. Khi đó f(2) thuộc khoảng nào?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "(12;13)."
+    },
+    {
+     "label": "B",
+     "text": "(9;10)."
+    },
+    {
+     "label": "C",
+     "text": "(11;12)."
+    },
+    {
+     "label": "D",
+     "text": "(13;14)."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "single",
+   "text": "Cho f(x) = x.e^(−3x). Tập nghiệm của bất phương trình f'(x) > 0 là",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−∞;1/3)."
+    },
+    {
+     "label": "B",
+     "text": "(0;1/3)."
+    },
+    {
+     "label": "C",
+     "text": "(1/3;+∞)."
+    },
+    {
+     "label": "D",
+     "text": "(0;1)."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số (u_n) được xác định bởi u₁ = 1; u_{n+1} = 3u_n + 10, với mọi n ≥ 1. Biết rằng tồn tại a,b ∈ R sao cho u_n = a3^(n−1) + b với mọi n ≥ 2. Tính T = a² + b²",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "36."
+    },
+    {
+     "label": "B",
+     "text": "29."
+    },
+    {
+     "label": "C",
+     "text": "25."
+    },
+    {
+     "label": "D",
+     "text": "61."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABCD với đáy ABCD là hình thang vuông tại A và D, có AD = CD = a, AB = 2a. Cạnh bên SA vuông góc với đáy (ABCD), E là trung điểm của AB. Chỉ ra mệnh đề sai trong các mệnh đề sau:",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "CE ⊥ (SAB)."
+    },
+    {
+     "label": "B",
+     "text": "CB ⊥ (SAC)."
+    },
+    {
+     "label": "C",
+     "text": "Tam giác SDC vuông tại D."
+    },
+    {
+     "label": "D",
+     "text": "CE ⊥ (SDC)."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = (x + m²)/(x + 1) với m là tham số thực. Có tất cả bao nhiêu giá trị nguyên của m ∈ (0;2020) để hàm số nghịch biến trên mỗi khoảng xác định.",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "1."
+    },
+    {
+     "label": "B",
+     "text": "2018."
+    },
+    {
+     "label": "C",
+     "text": "0."
+    },
+    {
+     "label": "D",
+     "text": "2019."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian với hệ tọa độ Oxyz, viết phương trình mặt phẳng (P) đi qua điểm M(3;−4;7) và chứa trục Oz.",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "(P): 4x + 3y = 0."
+    },
+    {
+     "label": "B",
+     "text": "(P): 3x + 4y = 0."
+    },
+    {
+     "label": "C",
+     "text": "(P): 4y + 3z = 0."
+    },
+    {
+     "label": "D",
+     "text": "(P): 3x + 4z = 0."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Để lập 650 bảng đăng kí khác nhau, mỗi bảng gồm ba chữ số, cần phải dùng ít nhất bao nhiêu chữ số nếu các chữ số không được trùng nhau trong một bảng?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "10."
+    },
+    {
+     "label": "B",
+     "text": "9."
+    },
+    {
+     "label": "C",
+     "text": "8."
+    },
+    {
+     "label": "D",
+     "text": "7"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Một hộp đựng chín quả cầu giống nhau được đánh số từ 1 đến 9. Hỏi phải lấy ít nhất bao nhiêu quả cầu để xác suất “có ít nhất một quả ghi số chia hết cho 4” lớn hơn 35/36?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "6."
+    },
+    {
+     "label": "B",
+     "text": "7."
+    },
+    {
+     "label": "C",
+     "text": "8."
+    },
+    {
+     "label": "D",
+     "text": "9."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nGiá trị của x thỏa mãn 1 + 6 + 11 + 16 + 21 + ... + x = 970 bằng [[input:ans1]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Một chiếc cổng hình parabol khi đưa vào hệ trục tọa độ Oxy nó có dạng y = −0,25x² có chiều rộng d = AB = 8m.\n[Hình: Parabol y = −0,25x² đỉnh tại gốc O, mở xuống dưới; hai chân cổng A (bên trái) và B (bên phải) đối xứng qua trục Oy, mỗi chân cách trục Oy 4m, AB = 8m.]\nChiều cao của cổng là:",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "4(m)."
+    },
+    {
+     "label": "B",
+     "text": "6(m)."
+    },
+    {
+     "label": "C",
+     "text": "8(m)."
+    },
+    {
+     "label": "D",
+     "text": "10(m)."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nTính giới hạn lim (x→−∞) (ax + √(4x² + bx + 1)) = 1. Khi đó a + b = [[input:ans1]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Ông A có một mảnh vườn hình elip có độ dài trục lớn bằng 16m và độ dài trục bé bằng 10m. Ông muốn trồng hoa trên một dải đất rộng 8m và nhận trục bé của elip làm trục đối xứng (như hình vẽ). Biết kinh phí để trồng hoa là 120.000 đồng/1m². Hỏi ông A cần bao nhiêu tiền để trồng hoa trên dải đất đó? (Số tiền được làm tròn đến hàng nghìn).\n[Hình: Elip nằm ngang, trục lớn 16m, trục bé 10m; dải đất là phần elip nằm giữa hai đường thẳng đứng cách nhau 8m, đối xứng qua trục bé.]",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "9.813.000 đồng."
+    },
+    {
+     "label": "B",
+     "text": "9.853.000 đồng."
+    },
+    {
+     "label": "C",
+     "text": "9.183.000 đồng."
+    },
+    {
+     "label": "D",
+     "text": "9.831.000 đồng."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Cho khối chóp S.ABCD có đáy ABCD là hình vuông cạnh a, SA vuông góc với đáy và khoảng cách từ A đến mặt phẳng (SBC) bằng a√2/2. Tính thể tích V của khối chóp đã cho.",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = a³/2."
+    },
+    {
+     "label": "B",
+     "text": "V = a³."
+    },
+    {
+     "label": "C",
+     "text": "V = √3a³/9."
+    },
+    {
+     "label": "D",
+     "text": "V = a³/3."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho hai điểm A(1;2;2), B(5;4;4) và mặt phẳng (P): 2x + y − z + 6 = 0. Tọa độ điểm M nằm trên (P) sao cho MA² + MB² nhỏ nhất là:",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "M(0;−5;1)."
+    },
+    {
+     "label": "B",
+     "text": "M(−1;1;5)."
+    },
+    {
+     "label": "C",
+     "text": "M(2;1;5)."
+    },
+    {
+     "label": "D",
+     "text": "M(−1;3;5)."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho A = 33…3² + 55…544…4² (số 33…3 gồm n chữ số 3; phần 55…5 gồm n−1 chữ số 5, phần 44…4 gồm n chữ số 4). Chọn các khẳng định đúng.",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "A là số chẵn."
+    },
+    {
+     "label": "B",
+     "text": "A là số lẻ."
+    },
+    {
+     "label": "C",
+     "text": "A là số chính phương."
+    },
+    {
+     "label": "D",
+     "text": "A không là số chính phương."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "drag",
+   "text": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nLàm tròn đến hàng phần chục sau dấu “,”.\nCho hàm số f(x) = e^x + e^(2x) − m. Khi đó:\nHàm số [[1]] f(x) trên (1;2).\nSố nguyên lớn nhất của m để hàm số y = |f(x)| đồng biến trên (1;2) là: [[2]].",
+   "code": "TCDE03TOAN",
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ],
+   "bank": [
+    "đồng biến",
+    "nghịch biến",
+    "e + e²",
+    "10",
+    "9"
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nMột cái cột có các kích thước được cho trong hình dưới đây.\n[Hình: Mặt cắt dọc của cột có dạng ngũ giác đối xứng: đáy rộng 4cm, hai cạnh đứng cao 5cm, phía trên là mái nhọn cân với cạnh xiên dài √13 cm; đường thẳng đứng ở giữa nối đỉnh mái với trung điểm của đáy.]\nThể tích của cột là: [[input:ans1]] (cm³).\nLàm tròn đến hàng phần trăm sau dấu “,”.",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho hai biến cố độc lập A và B. Biết P(A) = 0,5 và P(AB) = 0,4. Khi đó:\nP(B) = [[input:ans1]] và P(B̄) = [[input:ans2]].",
+   "code": "TCDE03TOAN",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) có liên tục trên đoạn [−2;4] và có đồ thị như hình sau:\n[Hình: Đồ thị y = f(x) trên đoạn [−2;4]: f(−2) = −3, hàm số tăng đến giá trị lớn nhất f(0) = 4, giảm xuống f(2) = −3, rồi tăng đến f(4) = 2; đồ thị cắt đường thẳng y = 2 tại x = −1, x = 1 và x = 4.]\nCó bao nhiêu số nguyên m để phương trình f(3−x) = f(m) có 2 nghiệm thuộc đoạn [−1;5]?",
+   "code": "TCDE03TOAN",
+   "options": [
+    {
+     "label": "A",
+     "text": "2."
+    },
+    {
+     "label": "B",
+     "text": "3."
+    },
+    {
+     "label": "C",
+     "text": "5."
+    },
+    {
+     "label": "D",
+     "text": "0."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "drag",
+   "text": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nÔng Hùng sở hữu một ao nuôi cá. Sau một thời gian nuôi cá trong ao, ông Hùng nhận ra nếu số cá trong ao là x (con) thì khối lượng trung bình của mỗi con cá trong ao được tính theo công thức sau:\nm(x) = ln(−10^(−4)x² + 0,1x) + 3 − 2ln 4 (kg)\nBiết rằng để đảm bảo chất lượng ao cá, số cá trong ao của ông Hùng luôn không ít hơn 100 con và không nhiều hơn 900 con.\nKhối lượng trung bình của mỗi con cá trong ao là lớn nhất khi số cá trong ao là [[1]] con.\nTổng khối lượng cá trong ao là lớn nhất khi số cá trong ao là [[2]] con.\nHiện tại cá có giá 50000 đồng/kg. Khi số cá trong ao đạt 600 con, ông Hùng bắt toàn bộ số cá trong ao và mang đi bán. Nếu ông Hùng đợi tổng khối lượng cá trong ao đạt giá trị lớn nhất và bán thì ông Hùng sẽ thu được thêm [[3]] triệu đồng. (Làm tròn kết quả đến chữ số thập phân thứ nhất)",
+   "code": "TCDE03TOAN",
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ],
+   "bank": [
+    "17,8",
+    "500",
+    "600",
+    "700",
+    "800",
+    "102,2"
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-tcde03toan",
+  "short_code": "TCDE03TOAN",
+  "title": "Đề 03 – Tư duy Toán học (Thực chiến luyện đề TSA)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "fill",
+    "correct": "101",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "-6",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "fill",
+    "correct": "132,4",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "fill",
+    "correct": [
+     "1",
+     "0",
+     "0",
+     "-1",
+     "0",
+     "-3"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "fill",
+    "correct": "402",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "fill",
+    "correct": "109",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "fill",
+    "correct": "96",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "fill",
+    "correct": "-2",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "multi",
+    "correct": [
+     "B",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "drag",
+    "correct": [
+     "đồng biến",
+     "10"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "fill",
+    "correct": "75,40",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "fill",
+    "correct": [
+     "0,8",
+     "0,2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "drag",
+    "correct": [
+     "500",
+     "800",
+     "17,8"
+    ],
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Số chữ số của 2017^2017 là [2017·log 2017] + 1.\nlog 2017 ≈ 3,3047 nên 2017·log 2017 ≈ 6665,59, phần nguyên là 6665.\nVậy 2017^2017 có 6665 + 1 = 6666 chữ số.\nĐáp án: B.",
+  "2": "Trên khoảng (0;1) đồ thị là đoạn thẳng nằm ngang y = 3 nên f'(x) = 0 với x ∈ (0;1).\nCác mệnh đề còn lại sai: trên (−2;0) hàm số giảm trên (−2;−1) rồi tăng trên (−1;0); trên (0;2) hàm số không đổi trên (0;1) rồi giảm trên (1;2).\nĐáp án: A.",
+  "3": "A = {1;3;5;7;9;11} (số lẻ), B = {10;11;12} (số lớn hơn 9), C = {1;4;9} (số chính phương).\nP(C) = 3/12 = 1/4, khác 1/6 nên phát biểu 1 sai.\nB = {10;11;12}, khác {9;10;11;12} nên phát biểu 2 sai.\nA ∩ B = {11} ≠ ∅ nên A và B không xung khắc, phát biểu 3 sai.\nA = {1;3;5;7;9;11}, khác {2;4;6;8;10;12} nên phát biểu 4 sai.\nĐáp án: Sai/Sai/Sai/Sai.",
+  "4": "Đáy ABC vuông tại A, AB = a, AC = √3a nên BC = 2a và diện tích đáy là √3a²/2.\nThể tích V = (1/3)·SA·S_đáy = (1/3)·2a·√3a²/2 = √3a³/3, khác 2√3a³/3 nên phát biểu 1 sai.\nAC ⊥ AB và AC ⊥ SA nên AC ⊥ (SAB), suy ra AC ⊥ SB: phát biểu 2 đúng.\nGóc giữa SC và (ABC) là góc SCA với tan = SA/AC = 2/√3, góc ≈ 49,1° ≠ 45° nên phát biểu 3 sai.\nKẻ AH ⊥ BC thì góc α giữa (SBC) và (ABC) thỏa tan α = SA/AH. AH = AB·AC/BC = √3a/2 nên tan α = 2a/(√3a/2) = 4√3/3, khác 2√3/3 nên phát biểu 4 sai.\nĐáp án: Sai/Đúng/Sai/Sai.",
+  "5": "Hàm số y = sin(πx/a) có chu kì T = 2π/(π/|a|) = 2|a|.\nT = 4 ⇔ |a| = 2 ⇔ a = ±2.\nĐáp án: A.",
+  "6": "Khai triển nhị thức (2x² − 1/x)^100 có 100 + 1 = 101 số hạng.\nĐáp án: 101.",
+  "7": "y = sin x đạt cực tiểu (giá trị −1) tại x = −π/2 + k2π, trong các điểm đã cho là x = −π/2.\nĐáp án: D.",
+  "8": "x·e^x là nguyên hàm của f(−x) nên f(−x) = (x·e^x)' = (1 + x)e^x, suy ra f(t) = (1 − t)e^(−t).\nf'(t) = −e^(−t) − (1 − t)e^(−t) = (t − 2)e^(−t), do đó F'(x) = f'(x)·e^x = x − 2.\nF(x) = x²/2 − 2x + C; F(0) = 1 nên C = 1. Vậy F(1) = 1/2 − 2 + 1 = −1/2.\nĐáp án: C.",
+  "9": "Hàm số có đạo hàm tại x₀ thì liên tục tại x₀. Các mệnh đề còn lại đều sai (liên tục chưa chắc có đạo hàm).\nĐáp án: C.",
+  "10": "Lăng trụ đều nên AA' ⊥ (ABCD). Đường chéo đáy AC = a√2.\nA'C = √(AA'² + AC²) = √(h² + 2a²).\nĐáp án: B.",
+  "11": "F(0) − F(1) = −[F(1) − F(0)] = −∫₀¹ f(x)dx = ∫₀¹ −f(x)dx.\nĐáp án: D.",
+  "12": "D ∈ Oy nên D(0;t;0). AB = (1;1;−2), AC = (0;0;2), AD = (−2;t+1;−1).\nAB × AC = (2;−2;0) nên thể tích tứ diện V = (1/6)|(AB × AC)·AD| = |−2t − 6|/6.\nV = 5 ⇔ |2t + 6| = 30 ⇔ t = 12 hoặc t = −18. Tổng tung độ các điểm D là 12 + (−18) = −6.\nĐáp án: −6.",
+  "13": "Các hình vuông có cạnh 10; 5; 5/2; … lập thành cấp số nhân lùi vô hạn với công bội 1/2.\nTổng độ dài cần trên tia Ax là 10/(1 − 1/2) = 20 (cm).\nĐáp án: C.",
+  "14": "Diện tích mặt xung quanh là diện tích mặt tròn xoay khi quay y = 6/x quanh Ox từ x = 1 đến x = 5:\nS = ∫₁⁵ 2π·(6/x)·√(1 + 36/x⁴) dx ≈ 132,38 ≈ 132,4.\nĐáp án: 132,4.",
+  "15": "Gọi số cần tìm là x: 4x − 7 = 11(x − 7) ⇔ 7x = 70 ⇔ x = 10.\nĐáp án: A.",
+  "16": "Hình chiếu của A(1;0;3) lên Ox là H(1;0;0).\nĐiểm đối xứng của A qua Oy là K(−1;0;−3).\nĐáp án: H(1;0;0), K(−1;0;−3).",
+  "17": "Lưới 6×6 ô đơn vị: số hình vuông cạnh k ô là (7 − k)² với k = 1,…,6.\nTổng số hình vuông: 6² + 5² + 4² + 3² + 2² + 1² = 36 + 25 + 16 + 9 + 4 + 1 = 91.\nĐáp án: B.",
+  "18": "Số cây mỗi hàng lập thành cấp số cộng: u₁ = 9, u₁₀ = 54 nên công sai d = (54 − 9)/9 = 5.\nHàng cuối có 2014 cây: 9 + 5(n − 1) = 2014 ⇔ n − 1 = 401 ⇔ n = 402 hàng.\nĐáp án: 402.",
+  "19": "Gọi giá phòng là 400 + 20k (nghìn đồng) thì số phòng cho thuê được là 50 − 2k.\nThu nhập một ngày: R(k) = (400 + 20k)(50 − 2k) = −40k² + 200k + 20000, đạt lớn nhất tại k = 200/80 = 2,5.\nGiá phòng tối ưu là 400 + 20·2,5 = 450 nghìn đồng.\nĐáp án: B.",
+  "20": "Chọn 3 trong 5 đoạn thẳng có C(5,3) = 10 cách. Ba đoạn lập thành tam giác khi tổng hai đoạn ngắn hơn lớn hơn đoạn dài nhất: các bộ (4;6;8), (4;8;10), (6;8;10) — 3 bộ.\nXác suất là 3/10 nên a = 3, b = 10, a² + b² = 9 + 100 = 109.\nĐáp án: 109.",
+  "21": "f đồng biến nên f'(x) = √(f(x)·e^x) > 0. Tách biến: df/√f = e^(x/2)dx, tích phân hai vế được 2√f(x) = 2e^(x/2) + C.\nf(0) = 2 nên C = 2√2 − 2. Tại x = 2: √f(2) = e + √2 − 1 ≈ 3,13 nên f(2) ≈ 9,81 ∈ (9;10).\nĐáp án: B.",
+  "22": "f'(x) = e^(−3x) − 3x·e^(−3x) = e^(−3x)(1 − 3x) > 0 ⇔ x < 1/3.\nTập nghiệm là (−∞;1/3).\nĐáp án: A.",
+  "23": "u_{n+1} + 5 = 3(u_n + 5) nên u_n + 5 = 3^(n−1)(u₁ + 5) = 6·3^(n−1), tức u_n = 6·3^(n−1) − 5.\nVậy a = 6, b = −5, T = a² + b² = 36 + 25 = 61.\nĐáp án: D.",
+  "24": "Đặt A(0;0;0), B(2a;0;0), D(0;a;0), C(a;a;0), E(a;0;0), S(0;0;h).\nA đúng: CE = (0;−a;0) vuông góc với mặt phẳng (SAB) (mặt phẳng y = 0).\nB đúng: CB = (a;−a;0) vuông góc với SA và AC nên CB ⊥ (SAC).\nC đúng: DS = (0;−a;h) vuông góc với DC = (a;0;0) nên tam giác SDC vuông tại D.\nD sai: CE·DS = a² ≠ 0 nên CE không vuông góc với (SDC).\nĐáp án: D.",
+  "25": "y' = (1 − m²)/(x + 1)². Hàm số nghịch biến trên mỗi khoảng xác định ⇔ 1 − m² < 0 ⇔ |m| > 1.\nm nguyên thuộc (0;2020) và |m| > 1 là m = 2,…,2019: có 2018 giá trị.\nĐáp án: B.",
+  "26": "Mặt phẳng chứa trục Oz có dạng ax + by = 0. Đi qua M(3;−4;7): 3a − 4b = 0, chọn a = 4, b = 3.\n(P): 4x + 3y = 0.\nĐáp án: A.",
+  "27": "Với n chữ số khác nhau, số bảng gồm ba chữ số không trùng nhau là n(n − 1)(n − 2).\nCần n(n − 1)(n − 2) ≥ 650: n = 9 cho 504 < 650, n = 10 cho 720 ≥ 650. Vậy cần ít nhất 10 chữ số.\nĐáp án: A.",
+  "28": "Trong 9 quả có 2 quả ghi số chia hết cho 4 (4 và 8), 7 quả còn lại. Lấy k quả:\nP(có ít nhất một quả chia hết cho 4) = 1 − C(7,k)/C(9,k) = 1 − (9 − k)(8 − k)/72 > 35/36 ⇔ (9 − k)(8 − k) < 2.\nk = 7 cho (2)(1) = 2 (chưa đủ), k = 8 cho 0 < 2. Vậy phải lấy ít nhất 8 quả.\nĐáp án: C.",
+  "29": "Dãy 1; 6; 11; 16; … là cấp số cộng công sai 5, số hạng thứ n là 1 + 5(n − 1).\nTổng n số hạng đầu: n(5n − 3)/2 = 970 ⇔ 5n² − 3n − 1940 = 0 ⇔ n = 20.\nx là số hạng thứ 20: x = 1 + 5·19 = 96.\nĐáp án: 96.",
+  "30": "Cổng rộng AB = 8m nên hai chân cổng tại x = ±4, tại đó y = −0,25·16 = −4.\nĐỉnh parabol tại gốc O nên chiều cao của cổng là 4m.\nĐáp án: A.",
+  "31": "Khi x → −∞, √(4x² + bx + 1) = −2x√(1 + b/(4x) + 1/(4x²)) = −2x − b/4 + o(1).\nBiểu thức ≈ (a − 2)x − b/4. Giới hạn hữu hạn bằng 1 nên a = 2 và −b/4 = 1, tức b = −4.\na + b = 2 − 4 = −2.\nĐáp án: −2.",
+  "32": "Elip có bán trục lớn 8m, bán trục nhỏ 5m: x²/64 + y²/25 = 1. Dải đất là phần |x| ≤ 4.\nDiện tích dải đất: S = ∫₋₄⁴ 10√(1 − x²/64) dx = 40π/3 + 20√3 ≈ 76,53 (m²).\nSố tiền: 76,53 × 120.000 ≈ 9.183.470 đồng ≈ 9.183.000 đồng.\nĐáp án: C.",
+  "33": "Đặt SA = h. Kẻ AH ⊥ SB. Vì BC ⊥ AB và BC ⊥ SA nên BC ⊥ (SAB), suy ra AH ⊥ BC; cùng với AH ⊥ SB được AH ⊥ (SBC).\nVậy khoảng cách từ A đến (SBC) là AH = SA·AB/SB = ha/√(h² + a²) = a√2/2, suy ra h = a.\nThể tích V = (1/3)·a²·h = a³/3.\nĐáp án: D.",
+  "34": "MA² + MB² nhỏ nhất khi M là hình chiếu của trung điểm I(3;3;3) của AB lên (P) (vì MA² + MB² = 2MI² + AB²/2).\nĐường qua I theo pháp tuyến (2;1;−1): (3 + 2t; 3 + t; 3 − t). Thay vào (P): 12 + 6t = 0 nên t = −2.\nM(−1;1;5).\nĐáp án: B.",
+  "35": "Đặt t = 10^n. Số gồm n chữ số 3 là (t − 1)/3. Số gồm n − 1 chữ số 5 rồi n chữ số 4 là (t²/2 − t − 4)/9.\nA = [(t − 1)/3]² + [(t²/2 − t − 4)/9]² = [(t²/2 − t + 5)/9]² (khai triển kiểm chứng trực tiếp), nên A là số chính phương.\nA = (số lẻ)² + (số chẵn)² là số lẻ.\nĐáp án: B và C.",
+  "36": "f'(x) = e^x + 2e^(2x) > 0 nên f đồng biến trên (1;2).\ny = |f(x)| đồng biến trên (1;2) khi và chỉ khi f(x) ≥ 0 trên (1;2) (nếu f đổi dấu hoặc âm hẳn thì |f| không đồng biến), tức f(1) = e + e² − m ≥ 0 ⇔ m ≤ e + e² ≈ 10,11.\nSố nguyên lớn nhất của m là 10.\nĐáp án: đồng biến; 10.",
+  "37": "Mặt cắt dọc của cột là ngũ giác đối xứng: đáy rộng 4cm nên cột là khối tròn xoay gồm hình trụ bán kính 2cm, cao 5cm và hình nón bán kính đáy 2cm, đường sinh √13 cm.\nChiều cao hình nón: √(13 − 2²) = 3cm.\nThể tích cột: V = π·2²·5 + (1/3)π·2²·3 = 20π + 4π = 24π ≈ 75,40 (cm³).\nĐáp án: 75,40.",
+  "38": "A và B độc lập nên P(AB) = P(A)·P(B), suy ra P(B) = 0,4/0,5 = 0,8 và P(B̄) = 1 − 0,8 = 0,2.\nĐáp án: 0,8 và 0,2.",
+  "39": "Đặt t = 3 − x; x ∈ [−1;5] ⇔ t ∈ [−2;4]. Số nghiệm của phương trình bằng số điểm t ∈ [−2;4] mà f(t) = f(m).\nTừ đồ thị: f(−2) = −3, f tăng tới f(0) = 4, giảm tới f(2) = −3, tăng tới f(4) = 2; đường y = 2 cắt đồ thị tại x = −1, 1, 4.\nGiá trị có đúng 2 tiền ảnh là −3 (t = −2 và t = 2) và các giá trị thuộc (2;4). Với m nguyên thuộc [−2;4]: f(−2) = f(2) = −3 cho 2 nghiệm; f(−1) = f(1) = f(4) = 2 cho 3 nghiệm; f(0) = 4 cho 1 nghiệm; f(3) ∈ (−3;2) cho 3 nghiệm.\nVậy có 2 số nguyên m (−2 và 2).\nĐáp án: A.",
+  "40": "m(x) = ln(−10^(−4)x² + 0,1x) + 3 − 2ln 4, x ∈ [100;900]. Biểu thức trong ln là parabol đạt lớn nhất tại x = 0,1/(2·10^(−4)) = 500, nên khối lượng trung bình mỗi con lớn nhất khi có 500 con.\nTổng khối lượng T(x) = x·m(x). T'(x) = m(x) + x·(−2·10^(−4)x + 0,1)/(−10^(−4)x² + 0,1x); T'(x) = 0 tại x = 800 (kiểm tra: m(800) = ln 16 + 3 − 2ln 4 = 3 và T tăng trước, giảm sau điểm này trên [100;900]), nên tổng khối lượng lớn nhất khi có 800 con, T(800) = 2400 kg.\nT(600) = 600·(ln 24 + 3 − 2ln 4) = 600·(3 + ln(3/2)) ≈ 2043,3 kg. Chênh lệch ≈ 356,7 kg, nhân giá 50.000 đồng/kg được ≈ 17,8 triệu đồng.\nĐáp án: 500; 800; 17,8."
+ },
+ "meta": {
+  "de": "THUC-CHIEN-DE03-TOAN",
+  "ten_de": "Đề 03 – Tư duy Toán học (Thực chiến luyện đề TSA)",
+  "tac_gia": "Tuyensinh247",
+  "nguon": "Sách Thực chiến luyện đề TSA (Tuyensinh247), Đề 03, Phần 1 Tư duy Toán học, PDF tr.54–61, đáp án PDF tr.281",
+  "phan": "Phần 1: Tư duy Toán học (40 câu)",
+  "mon": "Toán",
+  "subject": "math",
+  "so_cau": 40,
+  "thoi_gian_phut": null,
+  "thoi_gian_ghi_chu": "Đầu phần trong sách không in thời gian làm bài, không tự điền",
+  "file_goc": "~/workspace/thuc-chien-luyen-de/sach.pdf",
+  "file_goc_md5": "3b33dece6d562ccb141b4b4c97cb23d1",
+  "file_goc_bytes": 132663687,
+  "file_goc_trang": 304,
+  "kiem_tra": "Trích nguyên văn từ ảnh render 150 dpi PDF tr.54–61, đáp án đối chiếu từng câu với bảng in PDF tr.281. Đủ 40 câu: single 25, tf 2, input 10, multi 1, drag 2. _solutions để chuỗi rỗng chờ Nhóm Giải Đề.",
+  "luu_y": [
+   "Câu 1: đề in '[log A] là số nguyên lớn nhất không vượt quá A' — nghi in thiếu chữ 'log' (phải là không vượt quá log A); giữ nguyên văn.",
+   "Câu 3: bảng đáp án in Đ/S/S/S, tức coi P(C) = 1/6 là Đúng; tính trực tiếp C = {1;4;9} cho P(C) = 1/4 (chỉ đúng 1/6 nếu không coi 1 là số chính phương). Giữ đáp án in, không tự sửa.",
+   "Câu 14: đề in 'có mặt cắt của như hình bên dưới' (thừa chữ 'của'); giữ nguyên văn. Đáp án in 132,4 khớp tích phân ∫₁⁵ 2π(6/x)√(1+36/x⁴)dx ≈ 132,38.",
+   "Câu 27: phương án D in '7' không có dấu chấm cuối như các phương án khác; giữ nguyên văn.",
+   "Câu 33: bảng đáp án in A (V = a³/2); tính trực tiếp từ khoảng cách a√2/2 được SA = a và V = a³/3 (phương án D). Nghi đáp án in sai; giữ nguyên đáp án in, không tự sửa.",
+   "Câu 35: các khẳng định in dạng ô checkbox không có chữ cái; đã gán nhãn A–D theo thứ tự in, dãy ô in ☐☑☑☐ ánh xạ thành correct [\"B\",\"C\"]. Số chữ số n/(n−1) in dạng móc dưới công thức, đã diễn đạt bằng chữ trong text.",
+   "Câu 36: dòng 'Làm tròn đến hàng phần chục sau dấu \",\".' in ngay dưới yêu cầu kéo thả nhưng không liên quan nội dung câu; giữ nguyên văn. Cụm 'Hàm số ____ f(x) trên (1;2)' giữ đúng vị trí ô trống như bản in.",
+   "Câu 37: bảng đáp án in 40,84 (= 13π). Nếu hiểu cột gồm hình trụ bán kính 2cm cao 5cm + hình nón bán kính 2cm cao 3cm (cạnh xiên √13) thì thể tích = 24π ≈ 75,40, không khớp đáp án in. Nghi đáp án in sai hoặc hình hiểu khác; giữ nguyên đáp án in, không tự sửa.",
+   "Câu 40: mép trái trang scan cắt mất chữ 's' của 'sẽ thu được thêm'; đã ghi 'sẽ' theo ngữ cảnh."
+  ],
+  "xuat_ngay": "2026-12-10",
+  "ghi_chu_xuat": "Theo schema file mẫu tsa-kh-sinh-de2.json (questions + _frame + _solutions + meta) và quy ước chung của sách (code TCDE03TOAN). Hình/đồ thị mô tả bằng chữ kèm số liệu trong text. Đáp án lấy nguyên từ bảng in cuối sách.",
+  "combo_ngau_nhien": false,
+  "trung_lap": "Gần trùng kho web: Q33↔pimax-202 Q7/pimax-203 Q26; nội bộ Q20≈Đề 04 Q20 (0,922, khác số liệu). Không vào combo ngẫu nhiên.",
+  "ghep_loi_giai": {
+   "nguon": "nhom-giai-de/thuc-chien-luyen-de/loi-giai/de03-toan.json",
+   "ngay": "2026-12-11",
+   "ghi_chu_cau": {
+    "1": "Đề in '[log A] là số nguyên lớn nhất không vượt quá A', đúng ra phải là 'không vượt quá log A' (thiếu chữ log); không ảnh hưởng đáp án.",
+    "3": "Đáp án in trong sách là Đúng/Sai/Sai/Sai, coi P(C) = 1/6 là đúng. Điều này sai vì 1 = 1² là số chính phương nên C = {1;4;9}, P(C) = 3/12 = 1/4. Chốt theo lý lẽ: cả 4 phát biểu đều Sai.",
+    "33": "Đáp án in trong sách là A (V = a³/2) — sai. Từ khoảng cách a√2/2 suy ra SA = a và V = a³/3 (phương án D). Chốt D theo lý lẽ.",
+    "36": "Dòng 'Làm tròn đến hàng phần chục sau dấu \",\".' in trong đề không liên quan nội dung câu này (lỗi in của sách).",
+    "37": "Đáp án in trong sách là 40,84 (= 13π) — sai: riêng phần hình trụ đã có thể tích 20π ≈ 62,83 > 40,84. Thể tích đúng là 24π ≈ 75,40 cm³. Chốt 75,40 theo lý lẽ (đã đọc lại hình in trong sách: đáy 4cm, cạnh đứng 5cm, cạnh xiên √13 cm)."
+   }
+  }
+ }
+}
