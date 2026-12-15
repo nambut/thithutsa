@@ -1,0 +1,364 @@
+{
+ "id": "thpt-vat-ly-2026-thu-que-vo-1-lan1",
+ "title": "Thi thử TN THPT 2026 (Lần 1) — Trường THPT Quế Võ 1 (Bắc Ninh)",
+ "durationMinutes": 50,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Nhiệt lượng cần cung cấp cho vật khi vật bắt đầu nóng chảy tới khi vật nóng chảy hoàn toàn phụ thuộc vào",
+    "lua_chon": [
+     "khối lượng của vật và tính chất của chất làm vật.",
+     "khối lượng của vật và nhiệt độ nóng chảy của chất làm vật.",
+     "nhiệt độ nóng chảy của chất làm vật và thời gian cung cấp năng lượng nhiệt cho vật.",
+     "tính chất của chất làm vật và nhiệt độ nóng chảy của chất làm vật."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Nhiệt lượng cần để vật nóng chảy hoàn toàn ở nhiệt độ nóng chảy là Q = λm, trong đó λ là nhiệt nóng chảy riêng (phụ thuộc tính chất của chất) và m là khối lượng của vật. Vậy nhiệt lượng này phụ thuộc vào khối lượng của vật và tính chất của chất làm vật. Đáp án: A."
+   },
+   {
+    "so": 2,
+    "de": "Trong một xilanh hình trụ đặt thẳng đứng, piston có diện tích S = 200 cm², có chứa đầy nước đóng băng ở nhiệt độ t = 0°C (áp suất 1 atm). Trong xilanh có một thiết bị làm nóng có công suất tỏa nhiệt P = 1 kW. Sau khi thiết bị được bật, piston bắt đầu hạ xuống. Khối lượng riêng của nước và nước đá lần lượt là D_r = 1000 kg/m³ và D_d = 910 kg/m³, nhiệt nóng chảy riêng của nước đá là λ = 3,4.10⁵ J/kg. Bỏ qua sự trao đổi nhiệt của nước, nước đá với piston, xilanh và môi trường. Hỏi piston hạ xuống với tốc độ trung bình gần nhất với giá trị nào sau đây?",
+    "lua_chon": [
+     "0,98 mm/phút",
+     "0,91 mm/phút",
+     "0,87 mm/phút",
+     "0,62 mm/phút"
+    ],
+    "dap_an": "C",
+    "loi_giai": "Trong 1 phút, thiết bị tỏa nhiệt lượng Q = Pt = 1000 × 60 = 60000 J, làm tan khối lượng đá Δm = Q/λ = 60000/(3,4.10⁵) ≈ 0,176 kg. Thể tích giảm đi ΔV = Δm(1/D_đá − 1/D_nước) = 0,176 × (1/910 − 1/1000) ≈ 1,74.10⁻⁵ m³. Piston hạ xuống Δh = ΔV/S = 1,74.10⁻⁵/0,02 ≈ 8,7.10⁻⁴ m ≈ 0,87 mm trong 1 phút. Đáp án: C."
+   },
+   {
+    "so": 3,
+    "de": "Nguyên nhân nào sau đây là áp suất chất khí?",
+    "lua_chon": [
+     "Do các phân tử khí chuyển động va chạm vào thành bình.",
+     "Do chất khí có khối lượng nhỏ.",
+     "Do các phân tử khí có kích thước nhỏ so với khoảng cách giữa chúng.",
+     "Do giữa các phân tử khí có lực tương tác phân tử."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Áp suất chất khí gây ra bởi các phân tử khí chuyển động hỗn loạn va chạm vào thành bình, truyền xung lượng cho thành bình. Đáp án: A."
+   },
+   {
+    "so": 4,
+    "de": "Vận động viên điền kinh bị mất rất nhiều nước trong khi thi đấu. Các vận động viên thường chỉ có thể chuyển hoá khoảng 20% năng lượng từ nội năng cơ thể thành năng lượng dùng cho các hoạt động của cơ thể. Phần năng lượng còn lại chuyển thành nhiệt thải ra ngoài nhờ sự bay hơi của nước qua hô hấp và da để giữ cho nhiệt độ cơ thể không đổi. Nếu vận động viên dùng hết 10800 kJ trong cuộc thi thì có khoảng bao nhiêu lít nước đã thoát ra ngoài cơ thể? Coi nhiệt độ cơ thể của vận động viên hoàn toàn không đổi và nhiệt hoá hơi riêng của nước ở nhiệt độ cơ thể của vận động viên là 2,4.10⁶ J/kg. Biết khối lượng riêng của nước là 1,0.10³ kg/m³.",
+    "lua_chon": [
+     "1,6 (l)",
+     "4,6 (l)",
+     "3,51 (l)",
+     "3,6 (l)"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Phần năng lượng chuyển thành nhiệt thải ra ngoài là 80% của 10800 kJ, tức 8640 kJ = 8,64.10⁶ J. Khối lượng nước bay hơi m = Q/L = 8,64.10⁶/(2,4.10⁶) = 3,6 kg, tương ứng 3,6 lít nước. Đáp án: D."
+   },
+   {
+    "so": 5,
+    "de": "Nội năng của vật trong hình nào sau đây đang giảm? [Hình: Hình 1: mối hàn kim loại đang mài nhẵn; Hình 2: ly đá đặt trong không khí; Hình 3: ấm đun sôi trên bếp; Hình 4: tô phở đặt trong không khí.]",
+    "lua_chon": [
+     "Hình 1",
+     "Hình 2",
+     "Hình 3",
+     "Hình 4"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Hình 1 mối hàn đang mài nên nóng lên, nội năng tăng; Hình 2 ly đá đặt trong không khí nhận nhiệt từ môi trường, nội năng tăng; Hình 3 ấm đun sôi trên bếp nhận nhiệt, nội năng tăng; Hình 4 tô phở nóng đặt trong không khí tỏa nhiệt ra môi trường, nhiệt độ giảm nên nội năng giảm. Đáp án: D."
+   },
+   {
+    "so": 6,
+    "de": "Hai cốc A và cốc B trong hình bên đang ở trạng thái cân bằng nhiệt, đều chứa nước và nước đá. So với nhiệt độ của nước trong cốc B thì nhiệt độ của nước trong cốc A [Hình: cốc A chứa nước với ít viên đá nổi trên mặt nước; cốc B chứa nước với nhiều viên đá hơn.]",
+    "lua_chon": [
+     "thấp hơn",
+     "đang tăng nhanh hơn",
+     "là bằng nhau",
+     "cao hơn"
+    ],
+    "dap_an": "C",
+    "loi_giai": "Cả hai cốc đều chứa nước và nước đá đang ở trạng thái cân bằng nhiệt, nên nhiệt độ của nước trong cả hai cốc đều bằng nhiệt độ nóng chảy của nước đá (0 °C), bất kể lượng đá nhiều hay ít. Đáp án: C."
+   },
+   {
+    "so": 7,
+    "de": "Khi nhiệt độ tuyệt đối tăng thêm 6K thì nhiệt độ Celsius tăng thêm bao nhiêu độ?",
+    "lua_chon": [
+     "nhiệt độ Celsius giảm thêm 6°C",
+     "nhiệt độ Celsius tăng thêm 6°C",
+     "nhiệt độ Celsius tăng thêm 267°C",
+     "nhiệt độ Celsius tăng thêm 279°C"
+    ],
+    "dap_an": "B",
+    "loi_giai": "Nhiệt độ tuyệt đối T = t + 273 nên độ tăng của T bằng độ tăng của t: T tăng 6 K thì nhiệt độ Celsius tăng thêm 6 °C. Đáp án: B."
+   },
+   {
+    "so": 8,
+    "de": "Hình bên dưới là các dụng cụ để đo nhiệt dung riêng của nước. Dụng cụ số (1) là gì? [Hình: bộ dụng cụ đo nhiệt dung riêng của nước gồm (5) cân điện tử ở phía trái, (1) hộp thiết bị có núm điều chỉnh và các đầu nối dây ở giữa, (2) đồng hồ đo điện, (4) bình chứa màu vàng ở phía phải và (3) nhiệt kế điện tử cắm vào bình (4).]",
+    "lua_chon": [
+     "cân điện tử",
+     "nhiệt lượng kế",
+     "nhiệt kế điện tử",
+     "biến thế nguồn"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Trong bộ dụng cụ đo nhiệt dung riêng của nước: (5) là cân điện tử, (3) là nhiệt kế điện tử, (4) là nhiệt lượng kế, còn (1) là hộp nguồn/biến thế nguồn cấp điện cho dây đốt. Đáp án: D."
+   },
+   {
+    "so": 9,
+    "de": "Khi một chất lỏng đang sôi thì năng lượng mà các phân tử chất lỏng nhận được lúc này được dùng để làm gì?",
+    "lua_chon": [
+     "phá vỡ các liên kết với các phân tử xung quanh",
+     "giảm nhiệt độ của chất lỏng",
+     "tạo ra lực liên kết với các phân tử xung quanh",
+     "tăng nhiệt độ của chất lỏng"
+    ],
+    "dap_an": "A",
+    "loi_giai": "Khi chất lỏng đang sôi, nhiệt độ không đổi; năng lượng các phân tử nhận được dùng để phá vỡ các liên kết với các phân tử xung quanh, thắng lực hút phân tử để chuyển thành thể khí. Đáp án: A."
+   },
+   {
+    "so": 10,
+    "de": "Trong khoảng thời gian từ phút thứ 5 đến phút thứ 9, chì đang ở trạng thái nào? [Bảng: thời gian (phút) 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 tương ứng nhiệt độ (°C) 20, 81, 142, 203, 264, 327, 327, 327, 327, 327, 340.]",
+    "lua_chon": [
+     "rắn",
+     "rắn và lỏng",
+     "khí",
+     "lỏng"
+    ],
+    "dap_an": "B",
+    "loi_giai": "Bảng số liệu cho thấy từ phút thứ 5 đến phút thứ 9 nhiệt độ của chì giữ nguyên 327 °C, đúng nhiệt độ nóng chảy của chì. Trong quá trình nóng chảy, chì tồn tại đồng thời ở thể rắn và thể lỏng. Đáp án: B."
+   },
+   {
+    "so": 11,
+    "de": "Trong một nhiệt lượng kế bằng nhôm khối lượng m_Al = 300 g có một cục nước đá nặng m_dd gam. Nhiệt độ của nhiệt lượng kế và nước đá là t = -5°C. Sau đó, người ta cho m_hm gam hơi nước ở t = 100°C vào nhiệt lượng kế và khi đạt cân bằng nhiệt độ thì nhiệt độ nhiệt lượng kế là t = 25°C. Lúc đó, trong nhiệt lượng kế có 500 gam nước. Cho biết nhiệt hoá hơi riêng của nước L = 2,26.10³ J/g, nhiệt nóng chảy riêng của nước đá λ = 334 J/g, nhiệt dung riêng của nhôm, của nước đá và của nước lần lượt là c_Al = 0,88 J/g.K, c_dd = 2,09 J/g.K và c_n = 4,19 J/g.K. Giá trị của (m_nd+3m_hn) gần giá trị nào nhất?",
+    "lua_chon": [
+     "226 gam",
+     "269 gam",
+     "192 gam",
+     "653,8 gam"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Gọi m_đđ là khối lượng nước đá và m_hn là khối lượng hơi nước; khi cân bằng có 500 g nước nên m_đđ + m_hn = 500. Nhiệt thu vào: nhiệt lượng kế nhôm nóng từ −5 °C lên 25 °C: 300 × 0,88 × 30 = 7920 J; nước đá nóng từ −5 °C lên 0 °C, nóng chảy rồi nước nóng lên 25 °C: m_đđ(2,09 × 5 + 334 + 4,19 × 25) = 449,2·m_đđ. Nhiệt tỏa ra: hơi nước ngưng tụ rồi nguội từ 100 °C xuống 25 °C: m_hn(2260 + 4,19 × 75) = 2574,25·m_hn. Cân bằng nhiệt: 449,2·m_đđ + 7920 = 2574,25·m_hn, kết hợp m_đđ = 500 − m_hn cho m_hn ≈ 76,9 g và m_đđ ≈ 423,1 g. Vậy m_đđ + 3m_hn ≈ 423,1 + 3 × 76,9 ≈ 653,8 g. Đáp án: D."
+   },
+   {
+    "so": 12,
+    "de": "Năm 1827 Robert Brown làm thí nghiệm để quan sát chuyển động nhiệt của hạt phấn hoa trong cốc chứa nước bằng kính hiển vi. Nhận xét nào sau đây không đúng?",
+    "lua_chon": [
+     "Các hạt phấn hoa chuyển động hỗn loạn, không ngừng.",
+     "Nhiệt độ càng cao thì hạt phấn hoa chuyển động càng chậm.",
+     "Các hạt phấn hoa bị các phân tử nước va đập vào.",
+     "Quỹ đạo của hạt phấn hoa có dạng gấp khúc và không theo quy luật."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Trong chuyển động Brown, các hạt phấn hoa chuyển động hỗn loạn không ngừng theo quỹ đạo gấp khúc do bị các phân tử nước va đập; nhiệt độ càng cao, các phân tử nước chuyển động càng nhanh nên hạt phấn hoa chuyển động càng nhanh, không phải càng chậm. Nhận xét không đúng là B. Đáp án: B."
+   },
+   {
+    "so": 13,
+    "de": "Khi thép đang nóng cháy được làm nguội nhanh về nhiệt độ phòng sẽ giúp tăng độ cứng cho thép và cách làm như vậy sẽ được gọi là tôi thép. Người ta có thể sử dụng nước để làm hạ nhiệt độ nhanh cho thép đang nóng đỏ vì",
+    "lua_chon": [
+     "nhiệt độ nóng chảy của nước thấp hơn nhiều so với thép.",
+     "sử dụng nước là do thói quen vì thật ra có thể để thép nóng đỏ trong không khí thì thép cũng hạ nhanh về nhiệt độ phòng.",
+     "nhiệt dung riêng của nước cao hơn nhiều so với thép trong khi đó nhiệt độ sôi của nước lại thấp hơn nhiều so với nhiệt độ nóng chảy của thép.",
+     "nước có khả năng bốc hơi rất nhanh khi gặp kim loại nóng."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Nước có nhiệt dung riêng cao hơn nhiều so với thép nên hấp thụ được lượng nhiệt lớn, đồng thời nhiệt độ sôi của nước thấp hơn nhiều so với nhiệt độ nóng chảy của thép nên nước sôi và bay hơi, mang nhiệt đi, giúp thép hạ nhiệt nhanh khi tôi. Đáp án: C."
+   },
+   {
+    "so": 14,
+    "de": "Hai chất có cùng khối lượng, được cung cấp cùng một nhiệt lượng như nhau. Chất nào có nhiệt dung riêng lớn hơn?",
+    "lua_chon": [
+     "Chất cần tốn nhiều nhiệt lượng hơn khối chi.",
+     "Khối chi cần nhiều nhiệt lượng hơn khối đồng.",
+     "Cả hai khối đều cần nhiệt lượng như nhau.",
+     "Không khẳng định được."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Đề chỉ cho hai chất cùng khối lượng, được cung cấp cùng một nhiệt lượng, nhưng không cho độ tăng nhiệt độ của mỗi chất (và các phương án nhắc tới khối chì, khối đồng không có trong dữ kiện), nên không đủ cơ sở để so sánh nhiệt dung riêng. Đáp án: D (không khẳng định được)."
+   },
+   {
+    "so": 15,
+    "de": "Cho đồ thị nhiệt độ theo thời gian của một chất như hình. Biết ban đầu chất ở thể rắn. Hỏi thời gian nóng chảy của lượng chất trong hình bằng bao nhiêu? [Đồ thị: nhiệt độ t (°C) theo thời gian t (phút): đường tăng tuyến tính từ 0 °C, qua 40 °C ở phút thứ 5, tới 80 °C ở phút thứ 10; nằm ngang ở 80 °C từ phút thứ 10 đến phút thứ 25; sau đó tăng tiếp.]",
+    "lua_chon": [
+     "5 phút",
+     "10 phút",
+     "15 phút",
+     "25 phút"
+    ],
+    "dap_an": "C",
+    "loi_giai": "Đồ thị cho thấy chất rắn nóng lên tới 80 °C ở phút thứ 10, sau đó nhiệt độ giữ nguyên 80 °C đến phút thứ 25 (đoạn nằm ngang là quá trình nóng chảy), rồi mới tăng tiếp. Thời gian nóng chảy là 25 − 10 = 15 phút. Đáp án: C."
+   },
+   {
+    "so": 16,
+    "de": "Hơ nóng một khối khí trong ống nghiệm có nút đậy kín (không quá chặt) như hình a và kết quả nút bật ra khỏi ống nghiệm (hình b). Chọn câu sai. [Hình: hình a: ống nghiệm đậy nút, kẹp trên giá và hơ nóng trên đèn cồn; hình b: nút bị bật ra khỏi miệng ống nghiệm khi tiếp tục đun.]",
+    "lua_chon": [
+     "Khi bị đốt nóng, nội năng của khí trong ống nghiệm tăng lên.",
+     "Nội năng của khí trong ống nghiệm tăng là do thế năng của các phân tử khí tăng còn động năng của các phân tử khí không tăng.",
+     "Khi nhiệt độ tăng thì các phân tử khí va chạm với thành bình nhiều và mạnh hơn.",
+     "Áp suất khí trong ống tăng lên tạo ra lực đẩy đủ lớn làm bật nút đậy ra khỏi ống nghiệm."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Khi bị đốt nóng, nhiệt độ khí tăng nên động năng trung bình của các phân tử khí tăng, nội năng tăng; các phân tử va chạm thành bình nhiều và mạnh hơn làm áp suất tăng, đẩy bật nút. Phát biểu B sai vì nói động năng của các phân tử khí không tăng. Đáp án: B."
+   },
+   {
+    "so": 17,
+    "de": "Quy ước về dấu nào sau đây phù hợp với công thức ΔU = A + Q của nguyên lí I NĐLH?",
+    "lua_chon": [
+     "Vật nhận công A < 0; vật nhận nhiệt Q < 0.",
+     "Vật thực hiện công A > 0; vật truyền nhiệt Q > 0.",
+     "Vật thực hiện công A > 0; vật nhận nhiệt Q < 0.",
+     "Vật nhận công A > 0; vật nhận nhiệt Q > 0."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Theo nguyên lí I nhiệt động lực học ΔU = A + Q với quy ước: vật nhận công thì A > 0, vật thực hiện công thì A < 0; vật nhận nhiệt thì Q > 0, vật truyền nhiệt thì Q < 0. Đáp án: D."
+   },
+   {
+    "so": 18,
+    "de": "Bảng dưới đây ghi tên các loại nhiệt kế và nhiệt độ ghi trên thang đo của chúng. Để đo nhiệt độ của cơ thể người ta cần dùng nhiệt kế nào? [Bảng: loại nhiệt kế và thang nhiệt độ — Thủy ngân: từ -10°C đến 110°C; Rượu: từ -30°C đến 60°C; Kim loại: từ 0°C đến 400°C; Y tế: từ 34°C đến 42°C.]",
+    "lua_chon": [
+     "nhiệt kế thủy ngân",
+     "nhiệt kế kim loại",
+     "nhiệt kế y tế",
+     "nhiệt kế rượu"
+    ],
+    "dap_an": "C",
+    "loi_giai": "Nhiệt độ cơ thể người khoảng 37 °C, nằm trong thang đo 34 °C đến 42 °C của nhiệt kế y tế, là loại nhiệt kế chuyên dùng để đo nhiệt độ cơ thể. Đáp án: C."
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Một học sinh pha một cốc trà nóng. Sau một lúc, học sinh này thêm một số viên đá vào trà. Học sinh sử dụng cảm biến nhiệt độ để đo nhiệt độ của trà. Hình dưới đây cho thấy biểu đồ nhiệt độ - thời gian thu được. [Đồ thị: nhiệt độ (°C) theo thời gian (phút): điểm M ở khoảng 80 °C tại thời điểm 0; nhiệt độ giảm dần tới điểm N (khoảng 8 phút, khoảng 46 °C), sau đó giảm nhanh xuống điểm P (khoảng 13 phút, khoảng 6 °C, nhiệt độ thấp nhất), rồi tăng dần tới điểm Q (40 phút, khoảng 29 °C) và gần như nằm ngang ở khoảng 27–29 °C.]",
+    "menh_de": [
+     "Thời điểm thả các viên đá vào ứng với điểm N trên đồ thị.",
+     "Thời điểm đá tan hết ứng với điểm P trên đồ thị.",
+     "Khi thả viên đá vào, để quá trình trao đổi nhiệt diễn ra nhanh hơn học sinh phải khuấy liên tục cốc trà.",
+     "Nhiệt độ môi trường xung quanh cốc trà khoảng 29°C."
+    ],
+    "dap_an": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "loi_giai": "a) Đúng: tại điểm N nhiệt độ bắt đầu giảm nhanh đột ngột, ứng với thời điểm thả các viên đá vào trà. b) Đúng: tại điểm P nhiệt độ đạt thấp nhất rồi bắt đầu tăng trở lại, ứng với thời điểm đá tan hết. c) Đúng: khuấy liên tục giúp trà và đá tiếp xúc đều, quá trình trao đổi nhiệt diễn ra nhanh hơn. d) Đúng: sau khi đá tan hết, nhiệt độ trà tăng dần và tiến tới cân bằng với môi trường ở khoảng 29 °C (đoạn đồ thị tiệm cận mức 29 °C tại điểm Q). Đáp án: ĐĐĐĐ."
+   },
+   {
+    "so": 2,
+    "de": "Một nhóm học sinh thực hiện dự án chưng cất tinh dầu bạc hà bằng phương pháp \"lôi cuốn hơi nước\" với hệ thống như hình bên. Qui trình thực hiện như sau: Nước trong bình (2) nhận nhiệt từ nguồn nhiệt (1), hóa hơi và đi qua nguyên liệu (3), cuốn theo tinh dầu bạc hà; Hỗn hợp hơi nước - tinh dầu (4) đi qua ống dẫn (5) vào bình ngưng (6) được làm nguội và ngưng tụ thành hỗn hợp lỏng và thu vào bình chứa (7); Sau đó dùng kĩ thuật tách để lấy tinh dầu khỏi nước. Nhóm sử dụng bình ngưng chứa 5,0 lít nước ban đầu ở 15,0°C và không thay nước trong cả quá trình. Sau 4 giờ thì hoàn thành quá trình chưng cất, khi đó nước trong bình ngưng có nhiệt độ 40,0°C. Bỏ qua sự quá trình truyền nhiệt của hệ thống ra môi trường, khối lượng riêng và nhiệt dung riêng của nước là D_n = 0,997 g/cm³, c_n = 4,180 J/(g · K). [Hình: hệ thống chưng cất gồm nguồn nhiệt (1) ở dưới bình chứa nước (2) và nguyên liệu (3), khoang hơi (4) phía trên, ống dẫn hơi (5) sang bình ngưng có ống xoắn (6), hỗn hợp lỏng chảy xuống bình chứa (7).]",
+    "menh_de": [
+     "Khi đi qua bình ngưng, hỗn hợp hơi nước - tinh dầu đã truyền nhiệt cho nước và ngưng tụ.",
+     "Nhiệt lượng mà nước trong bình ngưng đã nhận từ hỗn hợp hơi là 521 kJ.",
+     "Thực tế, để đảm bảo hiệu suất ngưng tụ, nhiệt độ bình ngưng không được vượt quá 25,0°C; với điều kiện tốc độ cung cấp nhiệt lượng của hơi cho nước ổn định thì cứ khoảng 1,6 giờ các bạn cần thay nước cho bình lạnh một lần.",
+     "Tốc độ trao đổi nhiệt giữa hỗn hơi và nước trong bình ngưng tăng khi nhiệt độ của bình ngưng tăng lên."
+    ],
+    "dap_an": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "a) Đúng: hỗn hợp hơi nước – tinh dầu đi qua bình ngưng truyền nhiệt cho nước lạnh và ngưng tụ thành lỏng. b) Đúng: khối lượng nước trong bình ngưng m = 5,0 × 0,997 ≈ 4,985 kg; nhiệt lượng nước nhận Q = mcΔt = 4985 × 4,180 × (40,0 − 15,0) ≈ 520700 J ≈ 521 kJ. c) Đúng: nước nóng từ 15,0 °C lên 40,0 °C (tăng 25,0 °C) trong 4 giờ; để nhiệt độ không vượt quá 25,0 °C (tăng tối đa 10,0 °C) với tốc độ cung cấp nhiệt ổn định, thời gian tối đa là 4 × 10,0/25,0 = 1,6 giờ. d) Sai: khi nhiệt độ bình ngưng tăng, độ chênh lệch nhiệt độ giữa hỗn hợp hơi và nước giảm nên tốc độ trao đổi nhiệt giảm. Đáp án: ĐĐĐS."
+   },
+   {
+    "so": 3,
+    "de": "Người ta cung cấp nhiệt lượng 20,6 J cho một lượng khí trong xilanh đặt nằm ngang. Lượng khí nở ra đẩy pittông di chuyển đều được 4 cm. Cho lực ma sát giữa pittông và xilanh là 15 N. Q và A là nhiệt lượng và công mà hệ nội trên nhận từ vật khác hoặc truyền cho vật khác, Q và A tuân theo quy ước dấu của định luật I của nhiệt động lực học.",
+    "menh_de": [
+     "Độ biến thiên nội năng của khí là 21,2 J.",
+     "Độ lớn của công mà chất khí thực hiện để pittông chuyển động đều là 0,6 J.",
+     "Quá trình trên hệ nhận nhiệt lượng nên Q > 0.",
+     "Quá trình trên khí thực hiện công nên A > 0."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "Khí nở ra đẩy pittông chuyển động đều, thắng lực ma sát 15 N trên quãng đường 4 cm nên công khí thực hiện là 15 × 0,04 = 0,6 J; theo quy ước dấu, công khí nhận A = −0,6 J. a) Sai: ΔU = Q + A = 20,6 − 0,6 = 20,0 J, không phải 21,2 J. b) Đúng: độ lớn công khí thực hiện là 0,6 J. c) Đúng: hệ nhận nhiệt lượng 20,6 J nên Q > 0. d) Sai: khí thực hiện công nên A < 0. Đáp án: SĐĐS."
+   },
+   {
+    "so": 4,
+    "de": "Có hai bình cách nhiệt. Bình thứ nhất đựng 5 lít nước ở nhiệt độ t₁ = 60°C, bình thứ hai chứa 1 lít nước ở nhiệt độ t₂ = 20°C. Đầu tiên, rót một phần nước từ bình thứ nhất sang bình thứ hai, sau khi bình thứ hai đã cân bằng nhiệt, người ta lại rót trở lại từ bình thứ hai sang bình thứ nhất một lượng nước để cho trong hai bình có dung tích nước bằng như lúc đầu. Sau các thao tác đó nhiệt độ nước trong bình thứ nhất là t₁' = 59°C. Cho biết khối lượng riêng của nước là 1000 kg/m³, nhiệt dung riêng của nước là 4200 J/kg.K.",
+    "menh_de": [
+     "Sau khi rót nước lần thứ 2 thì khối lượng nước ở 2 bình đã thay đổi.",
+     "Sau 2 lần rót nước, nhiệt độ của bình 2 là 25°C.",
+     "Khối lượng nước đã rót là 1/7 kg.",
+     "Sau 2 lần rót nước, nước ở bình 1 đã nhận 1 nhiệt lượng 21 kJ."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "Gọi x (kg) là khối lượng nước rót mỗi lần. Sau lần rót thứ nhất, nhiệt độ bình 2 là t₂' = (20 + 60x)/(1 + x). Sau lần rót trở lại, bình 1 có 5 kg ở 59 °C: [(5 − x).60 + x.t₂']/5 = 59, tức x(60 − t₂') = 5. Mà 60 − t₂' = 40/(1 + x) nên 40x/(1 + x) = 5, suy ra x = 1/7 kg và t₂' = 25 °C. a) Sai: sau hai lần rót, khối lượng nước ở hai bình trở lại như ban đầu (5 kg và 1 kg). b) Đúng: nhiệt độ bình 2 là 25 °C. c) Đúng: khối lượng nước đã rót là 1/7 kg. d) Sai: nước ở bình 1 nguội từ 60 °C xuống 59 °C, tức đã tỏa ra nhiệt lượng 5 × 4200 × 1 = 21 kJ chứ không nhận 21 kJ. Đáp án: SĐĐS."
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Người ta thả một miếng đồng khối lượng 0,50 kg vào 0,50 kg nước. Miếng đồng nguội đi từ 80°C xuống 20°C. Hỏi nước nóng lên thêm bao nhiêu °C (làm tròn kết quả đến chữ số hàng phần mười)? Biết nhiệt dung riêng của đồng là c₁ = 380 J/(kg.K), nhiệt dung riêng của nước là c₂ = 4200 J/(kg.K). [Hình: tay cầm dây thả miếng đồng màu đen vào bình chứa nước.]",
+    "dap_an": "5,4",
+    "loi_giai": "Nhiệt lượng miếng đồng tỏa ra khi nguội từ 80 °C xuống 20 °C: Q = 0,50 × 380 × 60 = 11400 J. Nhiệt lượng này làm nước nóng lên Δt = Q/(0,50 × 4200) = 11400/2100 ≈ 5,4 °C. Đáp án: 5,4.",
+    "don_vi": "°C"
+   },
+   {
+    "so": 2,
+    "de": "Cho ba bình nhiệt lượng kế. Trong mỗi bình chứa cùng một lượng nước như nhau. Bình 1 chứa nước ở nhiệt độ t₁ = 40°C, bình hai ở t₂ = 35°C, còn nhiệt độ ở 3 là chưa biết. Lần lượt đổ khối lượng nước Δm từ bình 1 sang bình 2 sau đó Δm từ bình 2 sang bình 3 và cuối cùng Δm từ bình 3 trở lại bình 1. Khi cân bằng nhiệt thì hai trong ba bình có nhiệt độ là t = 36°C. Bỏ qua mọi hao phí nhiệt. Việc đo nhiệt thực hiện sau khi có cân bằng nhiệt ở các bình. Giá trị t₃ bằng bao nhiêu độ C?",
+    "dap_an": null,
+    "loi_giai": "Đề không cho tỉ lệ giữa khối lượng nước đổ Δm và khối lượng nước ban đầu m trong mỗi bình, trong khi nhiệt độ cuối của ba bình phụ thuộc vào tỉ lệ này. Chẳng hạn nếu Δm = m/4 thì bình 2 kết thúc ở 36 °C và điều kiện 'hai bình ở 36 °C' cho t₃ = 36 °C hoặc t₃ = 21 °C tùy bình thứ hai đạt 36 °C; nếu đổ toàn bộ nước (Δm = m) thì t₃ = 34,5 °C. Thiếu dữ kiện Δm/m nên không chốt được t₃. Đáp án: chưa chốt (thiếu dữ kiện).",
+    "don_vi": "°C"
+   },
+   {
+    "so": 3,
+    "de": "Bản tin dự báo thời tiết khu vực Đông Bắc Bộ có đoạn như sau: nhiệt độ thấp nhất trong ngày là 23°C, nhiệt độ cao nhất trong ngày là 34°C. Độ chênh lệch giữa nhiệt độ cao nhất và nhiệt độ thấp nhất trong ngày ở khu vực Đông Bắc Bộ bằng bao nhiêu Kelvin?",
+    "dap_an": "11",
+    "loi_giai": "Độ chênh lệch nhiệt độ là 34 − 23 = 11 °C, tương ứng 11 K vì độ lớn của 1 °C bằng 1 K. Đáp án: 11.",
+    "don_vi": "K"
+   },
+   {
+    "so": 4,
+    "de": "Một khối khí có thể tích V₁ = 2,5 lít, được cung cấp một nhiệt lượng Q = 450 J thì nó giãn nở ở áp suất không đổi p = 10⁵ Pa đến thể tích V₂ = 4,0 lít. Nội năng của khối khí này tăng thêm bao nhiêu J? (lấy đến chữ số hàng đơn vị).",
+    "dap_an": "300",
+    "loi_giai": "Khí giãn nở đẳng áp từ 2,5 lít đến 4,0 lít nên công khí thực hiện là pΔV = 10⁵ × 1,5.10⁻³ = 150 J, tức công khí nhận A = −150 J. Độ biến thiên nội năng ΔU = Q + A = 450 − 150 = 300 J. Đáp án: 300.",
+    "don_vi": "J"
+   },
+   {
+    "so": 5,
+    "de": "Dẫn m₁ = 0,3 kg hơi nước ở nhiệt độ t₁ = 100°C từ một lò hơi vào một bình chứa m₂ = 0,6 kg nước đã ở t₀ = 0°C. Cho biết nhiệt dung riêng của nước c = 4200 J/(kg.K), nhiệt hoá hơi riêng của nước là L = 2,3.10⁶ J/kg và nhiệt nóng chảy riêng của nước đá là λ = 3,4.10⁵ J/kg (Bỏ qua sự hấp thụ nhiệt của bình chứa). Khi có cân bằng nhiệt, khối lượng nước có trong bình khi đó là bao nhiêu kg (làm tròn đến 1 chữ số sau dấu phẩy)?",
+    "dap_an": "0,7",
+    "loi_giai": "Để 0,6 kg nước ở 0 °C nóng lên 100 °C cần nhiệt lượng 0,6 × 4200 × 100 = 252000 J. Hơi nước ngưng tụ tỏa nhiệt L = 2,3.10⁶ J/kg nên khối lượng hơi ngưng tụ là 252000/(2,3.10⁶) ≈ 0,11 kg, nhỏ hơn 0,3 kg hơi dẫn vào; cân bằng nhiệt đạt ở 100 °C và vẫn còn hơi chưa ngưng tụ. Khối lượng nước trong bình là 0,6 + 0,11 ≈ 0,7 kg. Đáp án: 0,7.",
+    "don_vi": "kg"
+   },
+   {
+    "so": 6,
+    "de": "Một ấm đun nước có công suất P = 500 W đun m = 300 g nước ở 20°C. Cho nhiệt dung riêng của nước lần lượt là c = 4180 J/(kg.K). Cần bao nhiêu phút để đun nước trong ấm đạt đến nhiệt độ sôi (100°C) (làm tròn kết quả đến một chữ số thập phân)?",
+    "dap_an": "3,3",
+    "loi_giai": "Nhiệt lượng cần để đun 300 g nước từ 20 °C đến 100 °C: Q = 0,300 × 4180 × 80 = 100320 J. Với công suất 500 W, thời gian đun t = Q/P = 100320/500 ≈ 200,6 s ≈ 3,3 phút. Đáp án: 3,3.",
+    "don_vi": "phút"
+   }
+  ]
+ },
+ "partMax": {
+  "I": 4.5,
+  "II": 4,
+  "III": 1.5
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (18 câu · tối đa 4,5 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "18 câu · 0,25 điểm/câu · tối đa 4,5 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 1,5 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,25 điểm/câu · tối đa 1,5 điểm"
+  }
+ },
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 4,5) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,25 điểm/câu (tối đa 1,5). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>.",
+ "briefSub": "Đề Vật lý kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT.",
+ "ghi_chu": "Nguồn: HTML đã lưu (md5 2f874558) — đề thi thử tốt nghiệp THPT môn Vật lý Trường THPT Quế Võ 1, Bắc Ninh, lần 1 năm 2026, 28 câu, 50 phút, mã đề chưa xác minh (trang không in mã đề của đề này; các mã 0230/0211 trong HTML là đề tương tự ở mục gợi ý). Đề bài trích trực tiếp từ HTML gốc (công thức ở thuộc tính data-latex, 80 công thức) và 10 ảnh gốc trên hoclieusteam đọc trực tiếp, hình/bảng/đồ thị mô tả bằng chữ trong đề bài. Đáp án và lời giải lấy nguyên văn từ file lời giải đã giải và phản biện Đúng 28/28. Phần III Câu 2 chưa có đáp án (dap_an null): đề không cho tỉ lệ Δm/m nên nhiệt độ t₃ không xác định duy nhất, không đoán đáp án. Lỗi/bất nhất trong đề giữ nguyên văn: Phần I Câu 11 kí hiệu khối lượng nước đá và hơi nước ghi m_dd, m_hm nhưng biểu thức cần tính ghi (m_nd+3m_hn); Câu 14 đề thiếu dữ kiện so sánh nhiệt độ tăng của hai chất, các phương án nhắc tới khối chì/khối đồng không có trong dữ kiện (phương án in \"khối chi\"); Câu 3 hỏi \"Nguyên nhân nào sau đây là áp suất chất khí?\"; Phần II Câu 2 ghi \"Bỏ qua sự quá trình truyền nhiệt\"."
+}
