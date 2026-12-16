@@ -275,6 +275,8 @@
       .exam-card:hover { border-color: var(--blue); box-shadow: var(--shadow); }
       .exam-card .t { font-weight: 700; font-size: 16px; color: var(--blue-dark); }
       .exam-card .s { color: var(--muted); font-size: 12.5px; }
+      .full3-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+      .full3-actions .btn { padding: 6px 10px; font-size: 13px; }
       .wide-card {
         display: flex; flex-wrap: wrap; align-items: center; gap: 18px;
         background: var(--surface); border: 1.5px solid var(--red); border-radius: var(--radius);
@@ -829,7 +831,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       </div>
       <div class="home-head">
         <h1>Chọn đề thi</h1>
-        <p>Tuyển tập đề thi thử TSA của PimaX — gồm <span id="intro-toan-count">12</span> đề Toán, mỗi đề 40 câu làm trong 60 phút. Chọn một đề để vào phòng thi: câu hỏi bên trái, cột thông tin thí sinh — đồng hồ — bảng câu hỏi bên phải.</p>
+        <p>Đề TSA đầy đủ 3 phần như thi thật (Toán 60 phút · Đọc hiểu 30 phút · Khoa học 60 phút) cùng các bộ lẻ từng phần chưa có đủ 3 phần. Chọn một đề để vào phòng thi: câu hỏi bên trái, cột thông tin thí sinh — đồng hồ — bảng câu hỏi bên phải.</p>
       </div>
       <p id="home-search-empty" hidden style="display:none;margin:14px 0 0;padding:12px 16px;background:#FFF3E0;border:1px solid #FFCC80;border-radius:10px;color:#7a4a00;font-size:14.5px">Không tìm thấy đề nào khớp với từ khóa — thử từ khóa khác hoặc xóa ô tìm kiếm để xem tất cả đề.</p>
 
@@ -864,11 +866,25 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <button class="btn btn-red btn-lg" id="btn-random" type="button">Làm đề TSA ngẫu nhiên</button>
         </div>
           <div class="collection-body" id="collection-body-de-thi-tsa" hidden>
+      <section class="section-block" aria-labelledby="h-full3">
+        <button class="collection-toggle" type="button" data-collection="de-du-3-phan" aria-expanded="false" aria-controls="collection-body-de-du-3-phan">
+          <span class="collection-toggle-text">
+            <span class="collection-title" id="h-full3">Đề TSA đầy đủ 3 phần</span>
+            <span class="collection-meta">10 đề · 1.000 câu</span>
+          </span>
+          <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="collection-body" id="collection-body-de-du-3-phan" hidden>
+          <div class="exam-grid" id="grid-full3"></div>
+          <span class="data-note" style="margin-top:12px">10 đề của sách “Thực chiến luyện đề TSA” (Tuyensinh247), mỗi đề đủ 3 phần như thi thật: Toán 40 câu/60 phút → Đọc hiểu 20 câu/30 phút → Khoa học 40 câu/60 phút, mỗi phần tính giờ riêng và không quay lại phần đã qua. Nộp bài xong có điểm mô phỏng IRT từng phần (Toán /40 · Đọc hiểu /20 · Khoa học /40) và tổng gộp /100. Muốn luyện riêng một phần thì bấm nút phần tương ứng trên thẻ đề. Các bộ còn lại ở 3 mục dưới là bộ lẻ từng phần (chưa có đủ 3 phần của cùng một đề) nên vẫn giữ thẻ riêng.</span>
+        </div>
+      </section>
+
       <section class="section-block" aria-labelledby="h-pimax">
         <button class="collection-toggle" type="button" data-collection="toan" aria-expanded="false" aria-controls="collection-body-toan">
           <span class="collection-toggle-text">
-            <span class="collection-title" id="h-pimax">Tuyển tập đề Toán</span>
-            <span class="collection-meta">31 đề · 1.168 câu</span>
+            <span class="collection-title" id="h-pimax">Bộ lẻ — Tư duy Toán học</span>
+            <span class="collection-meta">21 bộ · 768 câu</span>
           </span>
           <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
         </button>
@@ -884,28 +900,28 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       <section class="section-block" aria-labelledby="h-reading">
         <button class="collection-toggle" type="button" data-collection="doc-hieu" aria-expanded="false" aria-controls="collection-body-doc-hieu">
           <span class="collection-toggle-text">
-            <span class="collection-title" id="h-reading">Tuyển tập đề Đọc hiểu</span>
-            <span class="collection-meta">30 đề · 600 câu</span>
+            <span class="collection-title" id="h-reading">Bộ lẻ — Đọc hiểu</span>
+            <span class="collection-meta">20 bộ · 400 câu</span>
           </span>
           <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
         </button>
         <div class="collection-body" id="collection-body-doc-hieu" hidden>
           <div class="exam-grid" id="grid-reading"></div>
-          <span class="data-note" style="margin-top:12px">Đã nạp đủ <b>600/600 câu</b> Đọc hiểu (Trắc nghiệm 268 · Chọn nhiều đáp án 39 · Đúng/Sai 103 · Điền đáp án 95 · Kéo thả 95), trong đó <b>594 câu đã có đáp án chốt</b> và được chấm ngay khi nộp bài (điểm thô /20 và điểm mô phỏng IRT Đọc hiểu /20 với 20 đề Đề 11–30). <b>6 câu chưa có đáp án</b> (Đề 18 câu 6 và 5 câu trong sách “Thực chiến luyện đề TSA” — đề in lỗi) vẫn làm được bình thường, hiện nhãn “Chưa có đáp án” và không tính điểm. 10 bộ Đọc hiểu của sách “Thực chiến luyện đề TSA” (Tuyensinh247) chấm thô theo số câu có đáp án của từng bộ. Kho đáp án đã có lời giải chi tiết (596/600 câu) nên màn xem lại hiện cả lời giải từng câu.</span>
+          <span class="data-note" style="margin-top:12px">Đã nạp đủ <b>600/600 câu</b> Đọc hiểu (Trắc nghiệm 268 · Chọn nhiều đáp án 39 · Đúng/Sai 103 · Điền đáp án 95 · Kéo thả 95), trong đó <b>594 câu đã có đáp án chốt</b> và được chấm ngay khi nộp bài (điểm thô /20 và điểm mô phỏng IRT Đọc hiểu /20 với 20 đề Đề 11–30). <b>6 câu chưa có đáp án</b> (Đề 18 câu 6 và 5 câu trong sách “Thực chiến luyện đề TSA” — đề in lỗi) vẫn làm được bình thường, hiện nhãn “Chưa có đáp án” và không tính điểm. 10 bộ Đọc hiểu của sách “Thực chiến luyện đề TSA” (Tuyensinh247) nay nằm trong mục “Đề TSA đầy đủ 3 phần” ở trên (làm đủ 3 phần hoặc bấm nút Đọc hiểu trên thẻ đề để làm riêng phần này). Kho đáp án đã có lời giải chi tiết (596/600 câu) nên màn xem lại hiện cả lời giải từng câu.</span>
         </div>
       </section>
 
       <section class="section-block" aria-labelledby="h-science">
         <button class="collection-toggle" type="button" data-collection="khoa-hoc" aria-expanded="false" aria-controls="collection-body-khoa-hoc">
           <span class="collection-toggle-text">
-            <span class="collection-title" id="h-science">Tuyển tập đề Khoa học</span>
-            <span class="collection-meta">36 đề · 1.316 câu</span>
+            <span class="collection-title" id="h-science">Bộ lẻ — Khoa học</span>
+            <span class="collection-meta">26 bộ · 916 câu</span>
           </span>
           <span class="collection-chevron" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
         </button>
         <div class="collection-body" id="collection-body-khoa-hoc" hidden>
           <div class="exam-grid" id="grid-science"></div>
-          <span class="data-note" style="margin-top:12px">Đã nạp đủ <b>1.316/1.316 câu</b> Khoa học (Trắc nghiệm 678 · Chọn nhiều đáp án 63 · Đúng/Sai 239 · Điền đáp án 214 · Kéo thả 122), trong đó <b>1.309 câu đã có đáp án chốt</b> (7 câu trong sách “Thực chiến luyện đề TSA” là đề in lỗi, chưa có đáp án, không tính điểm). 840 câu của 21 đề chuẩn (Đề 10–30) được chấm mô phỏng IRT /40 ngay khi nộp bài; thêm 36 câu bộ lẻ — Sinh học Đề 1 (10 câu), Sinh học Đề 2 (8 câu), Vật lý Đề 1 (6 câu) và Vật lý Đề 2 (12 câu) — chấm thô theo số câu của bộ, đáp án là lời giải in của nguồn, chưa qua phản biện độc lập. Thêm 400 câu của 10 bộ Khoa học sách “Thực chiến luyện đề TSA” (Tuyensinh247, đã ghép lời giải + phản biện) và 40 câu bộ Khoa học của tailieuonthi.org (đáp án + lời giải của nguồn, chưa qua phản biện độc lập), chấm thô theo số câu có đáp án của từng bộ. Toàn bộ câu từng chờ cắt ảnh nay đã có ảnh Hình/Bảng theo cụm hoặc ảnh trong nút phương án gắn kèm (Đề 10, 19, 22, 24, 27, 28, 30), hiện cả khi làm bài và khi xem lại.</span>
+          <span class="data-note" style="margin-top:12px">Đã nạp đủ <b>1.316/1.316 câu</b> Khoa học (Trắc nghiệm 678 · Chọn nhiều đáp án 63 · Đúng/Sai 239 · Điền đáp án 214 · Kéo thả 122), trong đó <b>1.309 câu đã có đáp án chốt</b> (7 câu trong sách “Thực chiến luyện đề TSA” là đề in lỗi, chưa có đáp án, không tính điểm). 840 câu của 21 đề chuẩn (Đề 10–30) được chấm mô phỏng IRT /40 ngay khi nộp bài; thêm 36 câu bộ lẻ — Sinh học Đề 1 (10 câu), Sinh học Đề 2 (8 câu), Vật lý Đề 1 (6 câu) và Vật lý Đề 2 (12 câu) — chấm thô theo số câu của bộ, đáp án là lời giải in của nguồn, chưa qua phản biện độc lập. 10 bộ Khoa học của sách “Thực chiến luyện đề TSA” (Tuyensinh247, đã ghép lời giải + phản biện) nay nằm trong mục “Đề TSA đầy đủ 3 phần” ở trên (làm đủ 3 phần hoặc bấm nút Khoa học trên thẻ đề để làm riêng phần này); bộ Khoa học của tailieuonthi.org (40 câu, đáp án + lời giải của nguồn, chưa qua phản biện độc lập) là bộ lẻ chỉ có phần Khoa học nên vẫn ở mục này. Toàn bộ câu từng chờ cắt ảnh nay đã có ảnh Hình/Bảng theo cụm hoặc ảnh trong nút phương án gắn kèm (Đề 10, 19, 22, 24, 27, 28, 30), hiện cả khi làm bài và khi xem lại.</span>
         </div>
       </section>
           </div>
@@ -2466,6 +2482,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     function buildHome() {
       var gp = $("grid-pimax");
       (window.TSA_PIMAX_EXAMS || []).forEach(function (ex) {
+        // Toán Thực chiến đã gom vào thẻ đề đủ 3 phần (#grid-full3),
+        // không hiện thẻ lẻ ở lưới Toán nữa (làm riêng phần qua nút
+        // trên thẻ đề gộp). Dữ liệu/id bộ cũ giữ nguyên.
+        if (/^thuc-chien-de\d+-toan$/.test(ex.id)) return;
         var b = document.createElement("button");
         b.type = "button"; b.className = "exam-card";
         var c = ex.counts || {};
@@ -4392,14 +4412,20 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
  *   a, b theo cấu trúc (dạng câu + vị trí trong phần + số ý/ô) + nhiễu
  *   nhỏ tất định theo mã câu — cùng một câu luôn có cùng a, b ở mọi lượt.
  *   theta ước lượng bằng EAP (lưới -5..5 bước 0,1, tiên nghiệm N(0,1)).
- *   Score(theta) = kẹp(55,2 + 8,6·theta, 0, 100), trên theta 2,4 dốc 22.
+ *   Score(theta) = kẹp(55,2 + 8,5·theta, 0, 100), trên theta 2,4 dốc 18;
+ *   vá v2.1 (2026-12-16, DAC-TA-IRT-V2-1.md): dưới theta -2 gãy khúc
+ *   (v2.2: 38,2 + 17,8·(theta + 2)); đúng 0 câu -> điểm phần 0 + CI
+ *   [0, 0], toàn bài đúng 0 câu -> tổng 0 (bài trống không còn ~22).
+ *   V2.2 (2026-12-16, DAC-TA-IRT-V2-2.md): tăng phân hóa độ khó —
+ *   SLOPE/TAIL ×1,5, gradient a 0,65 + 0,8·r, B0 = -0,58; đúng câu
+ *   khó cho nhiều điểm hơn hẳn câu dễ, neo theta 0 -> 55,2 giữ nguyên.
  *   Điểm phần = maxScore · Score(theta phần)/100 (Toán /40, Đọc hiểu
  *   /20, Khoa học /40 — cùng hiệu chuẩn tỉ lệ, đúng hết một phần riêng
  *   chỉ ~33,5/40); điểm tổng = Score(theta gộp mọi câu chấm được),
  *   KHÔNG cộng 3 phần (3 thang riêng như đề thật).
  *   HUST KHÔNG công bố a, b thật, nên đây là MÔ PHỎNG, không phải
- *   điểm TSA chính thức. Lượt làm mới ghi irtVersion: 2 vào lịch sử;
- *   lượt cũ tính lại theo v2 từ đáp án đã lưu khi hiển thị (xem
+ *   điểm TSA chính thức. Lượt làm mới ghi irtVersion: 2.2 vào lịch sử;
+ *   lượt cũ tính lại theo v2.2 từ đáp án đã lưu khi hiển thị (xem
  *   rescoreHistory), không còn đáp án thì giữ điểm cũ kèm nhãn thang cũ.
  *
  * Khác web cũ: module này KHÔNG đọc EXAM_DATA toàn cục, KHÔNG tự tách
@@ -4430,16 +4456,18 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
   var HISTORY_KEY = 'tsa_pimax_irt_history_v1';
   var SIM_NOTE = 'Điểm mô phỏng IRT, không phải điểm chính thức của TSA.';
 
-  /* ---------------- Tham số a, b v2 (cấu trúc + nhiễu tất định) ----
-   * Đặc tả DAC-TA-IRT-V2.md mục 3: độ khó tăng theo vị trí trong phần
-   * (SLOPE, cộng TAIL ở 25% câu cuối Toán/Khoa học), theo dạng câu
-   * (TYPE_B/TYPE_A) và số ý/ô (partsAdj); B0 = -0,45 hiệu chuẩn để
-   * thí sinh theta = 0 đúng thô kỳ vọng 55/100. Nhiễu dùng đúng hash
-   * cũ (u1, u3; bỏ u2) nên mỗi câu giữ danh tính ổn định giữa các lượt. */
+  /* ---------------- Tham số a, b v2.2 (cấu trúc + nhiễu tất định) ----
+   * Đặc tả DAC-TA-IRT-V2.md mục 3 + tăng phân hóa độ khó v2.2
+   * (DAC-TA-IRT-V2-2.md §4.1, 2026-12-16): SLOPE/TAIL ×1,5 (dốc độ
+   * khó b theo vị trí giãn ra), gradient a 0,65 + 0,8·r (câu cuối
+   * phần phân biệt mạnh, câu đầu yếu), B0 = -0,58 hiệu chuẩn để thí
+   * sinh theta = 0 đúng thô kỳ vọng 55/100. TYPE_B/TYPE_A, partsAdj,
+   * nhiễu hash (u1, u3; bỏ u2) giữ nguyên nên mỗi câu giữ danh tính
+   * ổn định giữa các lượt, chỉ thang a/b giãn ra. */
   var IRT_V2 = {
-    B0: -0.45, JB: 0.35, JA: 0.12,
-    SLOPE: { math: 2.6, reading: 0.9, science: 2.2 },
-    TAIL: { math: 1.0, reading: 0.0, science: 0.7 },
+    B0: -0.58, JB: 0.35, JA: 0.12,
+    SLOPE: { math: 3.9, reading: 1.35, science: 3.3 },
+    TAIL: { math: 1.5, reading: 0.0, science: 1.05 },
     TYPE_B: { tf_single: -0.55, single: 0.0, drag: 0.20, fill: 0.30, tf_multi: 0.35, multi: 0.45 },
     TYPE_A: { tf_single: 0.70, single: 1.00, drag: 1.15, fill: 1.10, tf_multi: 1.20, multi: 1.25 }
   };
@@ -4507,9 +4535,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     var b = IRT_V2.B0 + IRT_V2.SLOPE[section] * (r - 0.5) + IRT_V2.TYPE_B[type] +
       irtPartsAdj(type, irtParts(q)) + (u1 - 0.5) * 2 * IRT_V2.JB;
     if (r > 0.75) { var t = (r - 0.75) / 0.25; b += IRT_V2.TAIL[section] * t * t; }
-    var a = IRT_V2.TYPE_A[type] * (0.9 + 0.3 * r) + (u3 - 0.5) * 2 * IRT_V2.JA;
-    b = clampNum(b, -2.5, 3.0);
-    a = clampNum(a, 0.5, 1.8);
+    var a = IRT_V2.TYPE_A[type] * (0.65 + 0.8 * r) + (u3 - 0.5) * 2 * IRT_V2.JA;
+    b = clampNum(b, -3.0, 3.5);
+    a = clampNum(a, 0.4, 2.2);
     return { a: Math.round(a * 100) / 100, b: Math.round(b * 100) / 100 };
   }
   function irtDifficultyLabel(b) {
@@ -4533,11 +4561,17 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     return x > 0 ? 1 - p : p;
   }
   // Quy đổi theta -> điểm thang 100, hiệu chuẩn phân phối thật
-  // (đặc tả mục 5): Score = kẹp(55,2 + 8,6·theta, 0, 100), trên
-  // theta = 2,4 dốc hơn (22) để đuôi trên khớp tỉ lệ ≥70/≥80/≥90 thật.
+  // (đặc tả v2 mục 5 + vá v2.1 gãy khúc + hiệu chuẩn lại v2.2 §4.2):
+  // Score = kẹp(55,2 + 8,5·theta, 0, 100); trên theta = 2,4 dốc hơn
+  // (18) để đuôi trên khớp tỉ lệ ≥70/≥80/≥90 thật; dưới theta = -2
+  // gãy khúc 38,2 + 17,8·(theta + 2) chạm ~0 tại theta bài trống
+  // toàn bài (-4,14). Neo theta = 0 -> 55,20 giữ nguyên.
   // Điểm phần/tổng tỉ lệ theo maxScore: maxScore · Score(theta)/100.
   function scoreFromTheta(theta, maxScore) {
-    var s = theta <= 2.4 ? 55.2 + 8.6 * theta : 55.2 + 8.6 * 2.4 + 22 * (theta - 2.4);
+    var s;
+    if (theta < -2) s = 38.2 + 17.8 * (theta + 2);
+    else if (theta <= 2.4) s = 55.2 + 8.5 * theta;
+    else s = 55.2 + 8.5 * 2.4 + 18 * (theta - 2.4);
     return maxScore * clampNum(s, 0, 100) / 100;
   }
   function round2(x) { return Math.round(x * 100) / 100; }
@@ -4572,9 +4606,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
   function scorePooled(items, maxScore) {
     if (!items || !items.length) return null;
     var est = eapTheta(items);
+    // V2.1 §4.3: toàn bộ câu trong tổng đúng 0 câu -> tổng 0 điểm
+    // (theta/SE vẫn tính như cũ). Một phần đúng 0 câu nhưng phần khác
+    // có điểm: tổng vẫn từ theta gộp như cũ.
+    var totalCorrect = 0;
+    items.forEach(function (item) { if (item.correct) totalCorrect++; });
     return {
       theta: round2(est.theta), se: round2(est.se),
-      score: round2(scoreFromTheta(est.theta, maxScore)), maxScore: maxScore
+      score: totalCorrect === 0 ? 0 : round2(scoreFromTheta(est.theta, maxScore)),
+      maxScore: maxScore
     };
   }
 
@@ -4592,7 +4632,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (item.correct) correct++;
     });
     var se = est.se;
-    var score = scoreFromTheta(theta, def.maxScore);
+    // V2.1 §4.2: đúng 0 câu chấm được (trống/sai hết) -> điểm phần 0,
+    // CI [0, 0]; theta/SE/percentile vẫn tính và hiển thị như cũ.
+    var score = correct === 0 ? 0 : scoreFromTheta(theta, def.maxScore);
+    var ciLow = correct === 0 ? 0 : round2(scoreFromTheta(theta - 1.96 * se, def.maxScore));
+    var ciHigh = correct === 0 ? 0 : round2(scoreFromTheta(theta + 1.96 * se, def.maxScore));
     var rawScaled = def.maxScore * correct / items.length;
     function topNums(list, n) {
       return list.slice(0, n).map(function (x) { return x.number; });
@@ -4604,8 +4648,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       score: round2(score),
       rawScaled: round2(rawScaled),
       delta: round2(score - rawScaled),
-      ciLow: round2(scoreFromTheta(theta - 1.96 * se, def.maxScore)),
-      ciHigh: round2(scoreFromTheta(theta + 1.96 * se, def.maxScore)),
+      ciLow: ciLow,
+      ciHigh: ciHigh,
       percentile: Math.round(irtPhi(theta) * 1000) / 10,
       hardestCorrect: topNums(items.filter(function (x) { return x.correct === 1; }).sort(function (x, y) { return y.b - x.b; }), 3),
       easiestWrong: topNums(items.filter(function (x) { return x.correct === 0; }).sort(function (x, y) { return x.b - y.b; }), 3),
@@ -5001,7 +5045,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       total: null, totalMax: 100,
       totalNote: '',
       gradedCount: 0, totalCount: 0, ungradedCount: 0,
-      irtVersion: 2,
+      irtVersion: 2.2,
       note: SIM_NOTE, review: []
     };
     var totalCount = 0, ungradedCount = 0, allItems = [];
@@ -5207,11 +5251,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     entry = {
       examId: result.examId, examTitle: result.examTitle, submittedAt: result.submittedAt,
       status: result.status, total: result.total,
-      // Thang IRT v2 (2026-12-14): lượt mới ghi rõ phiên bản thang để
-      // màn Lịch sử phân biệt với lượt cũ (thang cũ, không có trường
-      // này) — lượt cũ được tính lại theo v2 từ đáp án đã lưu khi
-      // hiển thị, không sửa bản ghi đã lưu.
-      irtVersion: 2,
+      // Thang IRT v2.2 (2026-12-16, vá v2.1 trống = 0 + tăng phân hóa
+      // độ khó trên nền v2 2026-12-14): lượt mới ghi rõ phiên bản thang
+      // để màn Lịch sử phân biệt với lượt cũ — lượt cũ được tính lại
+      // theo v2.2 từ đáp án đã lưu khi hiển thị (bài trống cũ thành 0
+      // điểm, a/b đổi nên điểm tính lại lệch nhẹ), không sửa bản ghi.
+      irtVersion: 2.2,
       sections: {}
     };
     // Đề ngẫu nhiên: lưu kèm tổ hợp 3 đề thành phần (mã từng đề) và nhãn
@@ -5286,8 +5331,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     return memoryHistory.slice();
   }
 
-  /* Tính lại điểm theo thang v2 cho 1 bản ghi lịch sử CŨ (chưa có
-   * irtVersion: 2) từ đáp án đã lưu trong review [{s, n, t, u, ok, c}]
+  /* Tính lại điểm theo thang v2.2 cho 1 bản ghi lịch sử CŨ (irtVersion
+   * chưa phải 2.2) từ đáp án đã lưu trong review [{s, n, t, u, ok, c}]
    * — chỉ tính lúc hiển thị, KHÔNG ghi đè bản ghi, không sửa đáp án.
    * frameIds: mã khung từng phần {math: 'pimax-wtt11', reading:
    * 'dochieu-dh22', science: 'khoahoc-kh24'} (đề ngẫu nhiên do màn
@@ -7700,6 +7745,17 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // Tên từng đề thành phần của 1 đề ngẫu nhiên, suy từ randomCombo
       // đã lưu trong mục lịch sử (mã đề Toán / Đọc hiểu / Khoa học),
       // đặt tên bằng đúng hàm của khung PimaxRandom như màn kết quả.
+      // Tên hiển thị lịch sử: lượt bộ lẻ Thực chiến cũ hiện kèm tên đề
+      // gộp đủ 3 phần tương ứng (bản ghi đã lưu không sửa).
+      function historyTitle(en) {
+        var id = String((en && en.examId) || "");
+        var m = /^pimax-thucchiende(\d+)(toan|dochieu|khoahoc)$/.exec(id);
+        if (m) {
+          var part = m[2] === "toan" ? "Toán" : m[2] === "dochieu" ? "Đọc hiểu" : "Khoa học";
+          return "Thực chiến Đề " + m[1] + " — phần " + part + " (đề đủ 3 phần)";
+        }
+        return (en && (en.examTitle || en.examId)) || "Bài làm";
+      }
       function partNamesForCombo(combo) {
         var names = {};
         if (!combo) return names;
@@ -7751,6 +7807,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
         var id = String((en && en.examId) || "");
         var m;
+        // Đề gộp đủ 3 phần (thuc-chien-deNN-full): mã từng phần suy từ số đề.
+        if ((m = /^thuc-chien-de(\d+)-full$/.exec(id))) {
+          codes.math = "TCDE" + m[1] + "TOAN";
+          codes.reading = "TCDE" + m[1] + "DOCHIEU";
+          codes.science = "TCDE" + m[1] + "KHOAHOC";
+          return codes;
+        }
         if ((m = /^pimax-(.+)$/i.exec(id))) {
           var fe = null;
           ((window.TSA_FRAMES && window.TSA_FRAMES.exams) || []).forEach(function (e) { if (e && e.id === id) fe = e; });
@@ -7791,25 +7854,29 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           return tm ? { text: tm } : {};
         }
         if (r.s === "reading") {
-          var tr = ((window.TSA_READING_SOLUTIONS || {})[code] || {})[r.n];
+          var tr = ((window.TSA_READING_SOLUTIONS || {})[code] || {})[r.n]
+            || ((window.TSA_PIMAX_SOLUTIONS || {})[code] || {})[r.n];
           return tr ? { text: tr } : {};
         }
         if (r.s === "science") {
-          var ts = ((window.TSA_SCIENCE_SOLUTIONS || {})[code] || {})[r.n];
+          var ts = ((window.TSA_SCIENCE_SOLUTIONS || {})[code] || {})[r.n]
+            || ((window.TSA_PIMAX_SOLUTIONS || {})[code] || {})[r.n];
           if (ts) return { text: ts };
           var im = ((window.TSA_SCIENCE_SOL_IMG || {})[code] || {})[r.n];
           if (im) return { img: im };
         }
         return {};
       }
-      // Điểm hiển thị của 1 bản ghi TSA theo thang IRT v2: lượt mới
-      // (irtVersion: 2) hiện điểm đã lưu; lượt cũ còn đáp án đã lưu
-      // (review) thì tính lại theo v2 lúc hiển thị qua
+      // Điểm hiển thị của 1 bản ghi TSA theo thang IRT v2.2: lượt mới
+      // (irtVersion: 2.2) hiện điểm đã lưu; lượt cũ (v2.1/v2/trước) còn
+      // đáp án đã lưu (review) thì tính lại theo v2.2 lúc hiển thị qua
       // TSA_IRT.rescoreHistory (không ghi đè bản ghi); không tính lại
       // được thì giữ điểm cũ kèm nhãn thang cũ — không trộn hai thang
       // không ghi chú. Trả null với bản ghi THPT/HSA/V-ACT (không IRT).
       var SCALE_LABEL = {
-        recomputed: "điểm đã tính lại theo thang IRT v2 từ đáp án đã lưu",
+        recomputed: "điểm đã tính lại theo thang IRT v2.2 từ đáp án đã lưu",
+        "v2.1": "điểm theo thang IRT v2.1",
+        v2: "điểm theo thang IRT v2",
         old: "điểm theo thang IRT cũ"
       };
       function historyFrameIds(en) {
@@ -7836,7 +7903,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               ["math", "reading", "science"].filter(function (k) { return !!en.sections[k]; }));
           }
         } catch (e) { misSec = null; }
-        if (en.irtVersion === 2 && !misSec) return { sections: en.sections, total: en.total, scale: "v2" };
+        if (en.irtVersion === 2.2 && !misSec) return { sections: en.sections, total: en.total, scale: "v2.2" };
         var re = null;
         try {
           if (window.TSA_IRT && typeof window.TSA_IRT.rescoreHistory === "function") {
@@ -7846,6 +7913,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         if (re && (en.total === null || en.total === undefined || re.total !== null)) {
           return { sections: re.sections, total: (en.total === null || en.total === undefined) ? en.total : re.total, scale: "recomputed" };
         }
+        if (en.irtVersion === 2.2) return { sections: en.sections, total: en.total, scale: "v2.2" };
+        if (en.irtVersion === 2.1) return { sections: en.sections, total: en.total, scale: "v2.1" };
         if (en.irtVersion === 2) return { sections: en.sections, total: en.total, scale: "v2" };
         return { sections: en.sections, total: en.total, scale: "old" };
       }
@@ -7867,6 +7936,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           return ids;
         }
         var id = String(en.examId || "");
+        var mf = /^thuc-chien-de(\d+)-full$/.exec(id);
+        if (mf) {
+          return ["thuc-chien-de" + mf[1] + "-toan", "thuc-chien-de" + mf[1] + "-doc-hieu", "thuc-chien-de" + mf[1] + "-khoa-hoc"];
+        }
         if (id === "tsa-de6" || id === "tsa-dot1" || id === "tsa-de1" || id === "tsa-de2" || id === "tsa-de3" || id === "tsa-dot1-toan3" || id === "tsa-de4" || id === "tsa-so13" || id === "tsa-so9" || id === "tsa-khoa-hoc-sinh-de1" || id === "tsa-khoa-hoc-ly-de1" || id === "tsa-kh-sinh-de2" || id === "tsa-kh-ly-de2" || /^pimax-\d+$/.test(id) || /^rs-/.test(id) || /^kh-/.test(id)) { ids.push(id); return ids; }
         var cat = (window.TSA_CATALOG && window.TSA_CATALOG.tsa) || [];
         var m = /^pimax-(.+)$/i.exec(id) || /^dochieu-(.+)$/i.exec(id) || /^khoahoc-(.+)$/i.exec(id);
@@ -7914,7 +7987,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var body = $("hist-review-body");
         if (!sub || !body || !en) return;
         var disp = historyDisplay(en);
-        sub.textContent = (en.examTitle || en.examId || "Bài làm") + " · Nộp lúc: " + fmtDate(en.submittedAt)
+        sub.textContent = historyTitle(en) + " · Nộp lúc: " + fmtDate(en.submittedAt)
           + (disp && SCALE_LABEL[disp.scale] ? " · " + SCALE_LABEL[disp.scale] : "");
         var solCodes = historySolCodes(en);
         var isCombo = !!en.randomCombo;
@@ -8104,7 +8177,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           var txt = document.createElement("div");
           txt.className = "wc-text";
           var h = document.createElement("h3");
-          h.textContent = en.examTitle || en.examId || "Bài làm";
+          h.textContent = historyTitle(en);
           txt.appendChild(h);
           // Đề ngẫu nhiên: ghi rõ các đề thành phần ngay dưới tên đề.
           var compNames = partNamesForCombo(en.randomCombo);
@@ -12111,6 +12184,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         DE1_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSADE1"; })) fr.exams.push(loaded._frame);
@@ -12158,6 +12232,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         DE2_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSADE2"; })) fr.exams.push(loaded._frame);
@@ -12205,6 +12280,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         DE3_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSADE3"; })) fr.exams.push(loaded._frame);
@@ -12306,6 +12382,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         DE4_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSADE4"; })) fr.exams.push(loaded._frame);
@@ -12358,6 +12435,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         SO13_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSASO13"; })) fr.exams.push(loaded._frame);
@@ -12409,6 +12487,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         SO9_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           var fr = window.TSA_FRAMES || (window.TSA_FRAMES = { exams: [] });
           if (!fr.exams.some(function (e) { return e && e.short_code === "TSASO9"; })) fr.exams.push(loaded._frame);
@@ -12807,6 +12886,61 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           "6": { "f": [["TSATOANMINHHOASO2_Q06_BangBienThien.png", "Bảng biến thiên"]] }
         }
       };
+      // Đợt 2026-12-15 (user báo TSADE4 Toán Câu 7 hiện mô tả chữ bảng
+      // biến thiên): dựng bảng thật cho mọi mô tả [Bảng biến thiên...]/
+      // [Bảng: ...] đủ dữ kiện còn lại của TSA — bảng biến thiên SGK
+      // (mũi tên chéo, 0 tại điểm tới hạn, vạch đôi tại điểm không xác
+      // định) + bảng số liệu, số liệu khớp nguyên văn mô tả. Cùng cơ chế
+      // TC_FIGS + _img ở trên; spec này dùng chung cho Thực chiến (kể cả
+      // Khoa học, ngữ liệu chung lặp theo câu) và các bộ lẻ Toán
+      // (Đề 1/2/3/4, Số 13, Số 9 — register của chúng gọi
+      // TSA_APPLY_BANG_FIGS). Câu PimaX đã có ảnh crop thật nên chỉ bỏ
+      // mô tả chữ trong stem, không thêm spec. Giữ nguyên mô tả chữ:
+      // TCDE02KHOAHOC Câu 6 (ô kéo thả [[n]] nằm trong bảng) và 3 đoạn
+      // trong lời giải (TSADE4 Câu 6/28, TSASO13 Câu 18 — gắn ảnh vào
+      // câu sẽ lộ lời giải khi thi).
+      var BANG_FIGS = {};
+      function bangRange(code, from, to, f) {
+        var m = BANG_FIGS[code] || (BANG_FIGS[code] = {});
+        for (var n = from; n <= to; n++) m[n] = { "f": f };
+      }
+      bangRange("TCDE01KHOAHOC", 8, 14, [["TCDE01KHOAHOC_Q08_Bang1.png", "Bảng 1"], ["TCDE01KHOAHOC_Q08_Bang2.png", "Bảng 2"]]);
+      bangRange("TCDE01KHOAHOC", 15, 21, [["TCDE01KHOAHOC_Q15_Bang1.png", "Bảng 1. Sự vận chuyển của một số phân tử qua màng tế bào"], ["TCDE01KHOAHOC_Q15_Bang2.png", "Bảng 2. Tính chất hóa học cơ bản của một phân tử"]]);
+      bangRange("TCDE01KHOAHOC", 34, 40, [["TCDE01KHOAHOC_Q34_Bang.png", "Bảng số liệu thí nghiệm 1"]]);
+      bangRange("TCDE02KHOAHOC", 1, 7, [["TCDE02KHOAHOC_Q01_Bang1.png", "Bảng 1"]]);
+      bangRange("TCDE02KHOAHOC", 23, 28, [["TCDE02KHOAHOC_Q23_Bang1.png", "Bảng 1. Sự tăng trưởng của thực vật (in)"], ["TCDE02KHOAHOC_Q23_Bang2.png", "Bảng 2. Thông tin về các loài cây được nghiên cứu"]]);
+      bangRange("TCDE07KHOAHOC", 20, 23, [["TCDE07KHOAHOC_Q20_Bang1.png", "Bảng 1. Khối lượng khô trung bình của các cây"]]);
+      bangRange("TCDE07KHOAHOC", 27, 33, [["TCDE07KHOAHOC_Q27_Bang.png", "Bảng chất chỉ thị"]]);
+      bangRange("TCDE08KHOAHOC", 15, 18, [["TCDE08KHOAHOC_Q15_Bang.png", "So sánh dữ liệu của R. invadens và G. tebygi"]]);
+      bangRange("TCDE09KHOAHOC", 7, 12, [["TCDE09KHOAHOC_Q07_Bang1.png", "Bảng 1"], ["TCDE09KHOAHOC_Q07_Bang2.png", "Bảng 2"]]);
+      bangRange("TCDE09KHOAHOC", 26, 26, [["TCDE09KHOAHOC_Q26_Bang.png", "Kết quả thay đổi thời gian chiếu sáng"]]);
+      bangRange("TCDE09KHOAHOC", 27, 33, [["TCDE09KHOAHOC_Q27_Bang.png", "Bảng số liệu các nguyên tố"]]);
+      bangRange("TCDE10TOAN", 14, 14, [["TCDE10TOAN_Q14_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSADE1", 1, 1, [["TSADE1_Q01_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSADE1", 2, 2, [["TSADE1_Q02_Bang6.png", "Bảng 6 (lớp 12A)"], ["TSADE1_Q02_Bang7.png", "Bảng 7 (lớp 12B)"]]);
+      bangRange("TSADE2", 5, 5, [["TSADE2_Q05_Bang.png", "Bảng số liệu khối lượng trứng (gam)"]]);
+      bangRange("TSADE3", 4, 4, [["TSADE3_Q04_Bang.png", "Lượng nước tiêu thụ trong một tháng (m³)"]]);
+      bangRange("TSADE3", 16, 16, [["TSADE3_Q16_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSADE4", 7, 7, [["TSADE4_Q07_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSADE4", 16, 16, [["TSADE4_Q16_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSADE4", 27, 27, [["TSADE4_Q27_Bang.png", "Thời gian sử dụng liên tục của pin"]]);
+      bangRange("TSASO13", 19, 19, [["TSASO13_Q19_BangBienThien.png", "Bảng biến thiên"]]);
+      bangRange("TSASO9", 36, 36, [["TSASO9_Q36_BangBienThien.png", "Bảng biến thiên"]]);
+      // Gán q.imgs/q.imgCaps từ BANG_FIGS + _img cho các bộ lẻ Toán
+      // (register riêng từng đề, không qua build() của Thực chiến).
+      window.TSA_APPLY_BANG_FIGS = function (loaded, ex) {
+        if (!loaded || !loaded._img || !ex || !ex.questions) return;
+        var byCode = BANG_FIGS[loaded.code] || {};
+        ex.questions.forEach(function (q) {
+          var spec = byCode[q.n];
+          if (!spec) return;
+          var imgs = [], caps = [];
+          (spec.f || []).forEach(function (fc) {
+            if (loaded._img[fc[0]]) { imgs.push(loaded._img[fc[0]]); caps.push(fc[1] || ""); }
+          });
+          if (imgs.length) { q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0]; }
+        });
+      };
       function isMine(id) { return typeof id === "string" && (id.indexOf("thuc-chien-") === 0 || id === "tsa-kh-tailieuonthi" || id === "tsa-toan-minh-hoa-so2"); }
       function webAnswer(fq, q) {
         if (!fq || fq.correct === null || fq.correct === undefined) return null;
@@ -12848,6 +12982,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       function build(loaded) {
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
+        // Làm riêng từng phần: JSON bộ lẻ để durationMinutes null nên
+        // phòng thi mặc định 150' (giờ của đề đủ 3 phần) — gán đúng giờ
+        // từng phần như thi thật/luồng đủ 3 phần: Toán 60', Đọc hiểu 30',
+        // Khoa học 60' (kể cả bộ lẻ Khoa học tailieuonthi còn thẻ riêng).
+        // Bộ đã có giờ sẵn (minh họa Toán số 2: 60') giữ nguyên. Gán ở
+        // register nên mọi đường vào bộ lẻ đều đúng briefing + đồng hồ.
+        if (!ex.durationMinutes) ex.durationMinutes = /-doc-hieu$/.test(ex.id) ? 30 : 60;
         var fqByNo = {}, wqByNo = {};
         (loaded._frame ? loaded._frame.questions : []).forEach(function (fq) { fqByNo[fq.number] = fq; });
         ex.questions.forEach(function (q) { wqByNo[q.n] = q; });
@@ -12868,7 +13009,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           // Ảnh đồ thị/bảng vẽ lại (TC_FIGS + _img, mẫu Khoa học): gán
           // q.imgs/q.imgCaps; khóa thiếu trong _img thì bỏ qua, không
           // hiện ảnh hỏng.
-          var spec = (TC_FIGS[loaded.code] || {})[q.n];
+          var spec = (TC_FIGS[loaded.code] || {})[q.n] || (BANG_FIGS[loaded.code] || {})[q.n];
           if (spec && loaded._img) {
             var imgs = [], caps = [];
             (spec.f || []).forEach(function (fc) {
@@ -12938,13 +13079,16 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var cat = (window.TSA_CATALOG && window.TSA_CATALOG.tsa) || [];
         cat.forEach(function (c) {
           if (!isMine(c.id) || c.mon === "toan") return;
+          // Đọc hiểu/Khoa học Thực chiến đã gom vào thẻ đề đủ 3 phần
+          // (#grid-full3); chỉ bộ lẻ tailieuonthi còn thẻ ở lưới này.
+          if (/^thuc-chien-de\d+-(doc-hieu|khoa-hoc)$/.test(c.id)) return;
           var grid = document.getElementById(c.mon === "doc-hieu-thuc-chien" ? "grid-reading" : "grid-science");
           if (!grid) return;
           var cnt = c.counts || {};
           var b = document.createElement("button");
           b.type = "button"; b.className = "exam-card";
           b.innerHTML = '<span class="t">' + c.ten + '</span>'
-            + '<span class="s">' + c.soCau + ' câu · Chưa rõ thời gian</span>'
+            + '<span class="s">' + c.soCau + ' câu · ' + (c.id === "tsa-kh-tailieuonthi" ? '60 phút' : 'Chưa rõ thời gian') + '</span>'
             + '<span class="s">TN ' + (cnt.single || 0) + ' · Nhiều ĐA ' + (cnt.multi || 0) + ' · Đ/S ' + (cnt.tf || 0) + ' · Điền ' + (cnt.input || 0) + ' · Kéo thả ' + (cnt.drag || 0) + '</span>'
             + (c.id === "tsa-kh-tailieuonthi"
               ? '<span class="s">Nguồn: tailieuonthi.org · đáp án + lời giải của nguồn, chưa qua phản biện độc lập</span>'
@@ -12974,6 +13118,225 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       });
     })();
 
+    </script>
+    <script>
+    /* =====================================================================
+       ĐỀ TSA ĐẦY ĐỦ 3 PHẦN (2026-12-15, user yêu cầu không chia đề thành
+       từng phần nữa mà gộp thành đề có đủ 3 phần sẵn).
+       Chỉ gom các bộ CHẮC CHẮN cùng một đề gốc: 10 đề sách "Thực chiến
+       luyện đề TSA" (Đề 01–10, mỗi đề có Toán + Đọc hiểu + Khoa học).
+       Bộ lõi PimaX Toán / DH11–30 / KH10–30 là kho bốc ngẫu nhiên, không
+       có căn cứ cùng đề gốc theo số nên KHÔNG ghép bừa — giữ thẻ bộ lẻ
+       ghi rõ phần ở 3 mục dưới; bộ lẻ thật (tailieuonthi Khoa học, minh
+       họa Toán số 2, Số 9/13, Đề 6, Đợt 1, Sinh/Lý lẻ...) cũng giữ thẻ
+       riêng. Gom ở tầng thẻ/luồng thi: JSON + id bộ cũ giữ nguyên nên
+       lịch sử cũ, thi ngẫu nhiên và pool Ôn tập Toán không đổi.
+       Làm đủ 3 phần tái dùng cơ chế thi theo phần (exam.stages) của đề
+       ngẫu nhiên: Toán 60' -> Đọc hiểu 30' -> Khoa học 60', nộp cuối
+       chấm IRT v2 từng phần qua đúng frame/section của từng bộ thành
+       phần (scoreWebExam như bộ lẻ) + tổng gộp pooled /100, 1 bản ghi
+       lịch sử cho cả đề gộp. Nút trên thẻ cho làm riêng từng phần qua
+       lối vào bộ lẻ sẵn có (chấm + lịch sử như lượt bộ lẻ).
+       ===================================================================== */
+    (function () {
+      "use strict";
+      var PARTS = [
+        { section: "math", secKey: "math", label: "Toán", suffix: "toan", codeSuffix: "TOAN", minutes: 60 },
+        { section: "read", secKey: "reading", label: "Đọc hiểu", suffix: "doc-hieu", codeSuffix: "DOCHIEU", minutes: 30 },
+        { section: "sci", secKey: "science", label: "Khoa học", suffix: "khoa-hoc", codeSuffix: "KHOAHOC", minutes: 60 }
+      ];
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+      function defOf(n) {
+        var nn = pad(n);
+        return {
+          id: "thuc-chien-de" + nn + "-full",
+          name: "Thực chiến Đề " + nn + " — Đủ 3 phần",
+          parts: PARTS.map(function (p) {
+            return {
+              id: "thuc-chien-de" + nn + "-" + p.suffix,
+              code: "TCDE" + nn + p.codeSuffix,
+              section: p.section, secKey: p.secKey, label: p.label, minutes: p.minutes
+            };
+          })
+        };
+      }
+      function openPart(id) {
+        var ex = (typeof window.TSA_GET_EXAM === "function") ? window.TSA_GET_EXAM(id) : null;
+        if (ex) { if (typeof window.TSA_LOAD_EXAM === "function") window.TSA_LOAD_EXAM(ex); return; }
+        if (window.TSA_LOADER) window.TSA_LOADER.ensure("tsa", id).then(function () {
+          var e2 = window.TSA_GET_EXAM(id);
+          if (e2 && typeof window.TSA_LOAD_EXAM === "function") window.TSA_LOAD_EXAM(e2);
+        }).catch(function () {});
+      }
+      function openFull(def) {
+        var load = function () {
+          var exams = def.parts.map(function (p) { return window.TSA_GET_EXAM(p.id); });
+          if (exams.some(function (e) { return !e; })) return;
+          var questions = [], offset = 0, typeCounts = {};
+          exams.forEach(function (ex) {
+            ex.questions.forEach(function (q) {
+              var c = {};
+              Object.keys(q).forEach(function (k) { c[k] = q[k]; });
+              c.srcNumber = q.n;
+              c.n = offset + q.n;
+              questions.push(c);
+              typeCounts[q.type] = (typeCounts[q.type] || 0) + 1;
+            });
+            offset += ex.questions.length;
+          });
+          if (typeof window.TSA_LOAD_EXAM === "function") {
+            window.TSA_LOAD_EXAM({
+              id: def.id,
+              code: def.id.toUpperCase().replace(/-/g, ""),
+              name: def.name + " (Toán + Đọc hiểu + Khoa học)",
+              durationMinutes: 150,
+              stages: PARTS.map(function (p) { return { section: p.section, minutes: p.minutes }; }),
+              mergedParts: def.parts,
+              questions: questions,
+              typeCounts: typeCounts
+            });
+          }
+        };
+        if (window.TSA_LOADER) {
+          Promise.all(def.parts.map(function (p) {
+            return window.TSA_LOADER.ensure("tsa", p.id).catch(function () { return null; });
+          })).then(load);
+        } else load();
+      }
+      document.addEventListener("DOMContentLoaded", function () {
+        var grid = document.getElementById("grid-full3");
+        if (!grid) return;
+        for (var n = 1; n <= 10; n++) {
+          (function (def) {
+            var card = document.createElement("div");
+            card.className = "exam-card";
+            card.innerHTML = '<span class="t">' + def.name + '</span>'
+              + '<span class="s">100 câu · Toán 40 câu/60 phút · Đọc hiểu 20 câu/30 phút · Khoa học 40 câu/60 phút</span>'
+              + '<span class="s">Sách “Thực chiến luyện đề TSA” (Tuyensinh247)</span>'
+              + '<span class="full3-actions">'
+              + '<button type="button" class="btn btn-blue" data-full="1">Làm đủ 3 phần</button>'
+              + def.parts.map(function (p, i) {
+                  return '<button type="button" class="btn" data-part="' + i + '">' + p.label + '</button>';
+                }).join("")
+              + '</span>';
+            card.querySelector("[data-full]").addEventListener("click", function () { openFull(def); });
+            card.querySelectorAll("[data-part]").forEach(function (b) {
+              b.addEventListener("click", function () { openPart(def.parts[Number(b.getAttribute("data-part"))].id); });
+            });
+            grid.appendChild(card);
+          })(defOf(n));
+        }
+      });
+
+      /* ---------- Móc nộp bài đề gộp: chấm IRT từng phần + tổng /100 ---------- */
+      function escHtml(s) {
+        return String(s === null || s === undefined ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function fmt2(x) { return (typeof x === "number" && isFinite(x)) ? x.toFixed(2) : "—"; }
+      var prevSubmit = (typeof window.TSA_ON_SUBMIT === "function") ? window.TSA_ON_SUBMIT : null;
+      window.TSA_ON_SUBMIT = function (result) {
+        var S = window.S;
+        var exam = S && S.exam;
+        if (!exam || !exam.mergedParts || !result || result.examId !== exam.id) {
+          if (prevSubmit) prevSubmit(result);
+          return;
+        }
+        var AD = window.TSA_IRT_WEB;
+        var frames = {};
+        ((window.TSA_FRAMES && window.TSA_FRAMES.exams) || []).forEach(function (e) { frames[e.short_code] = e; });
+        var bySec = {}, hSecs = {}, hPresent = [], reviewAll = [], items = [];
+        exam.mergedParts.forEach(function (part) {
+          var fe = frames[part.code];
+          var partExam = (typeof window.TSA_GET_EXAM === "function") ? window.TSA_GET_EXAM(part.id) : null;
+          if (!fe || !partExam || !AD || typeof AD.scoreWebExam !== "function") return;
+          var ans = {};
+          exam.questions.forEach(function (q) {
+            if (q.code === part.code) ans[q.srcNumber] = result.answers[q.n];
+          });
+          var irt = null;
+          try {
+            irt = AD.scoreWebExam(fe, {
+              id: part.id, code: part.code, durationMinutes: part.minutes, questions: partExam.questions
+            }, ans, result.usedSeconds);
+          } catch (err) { irt = null; }
+          if (!irt) return;
+          var solMap = (window.TSA_PIMAX_SOLUTIONS || {})[part.code] || {};
+          (irt.review || []).forEach(function (r) {
+            r.explanation = (r.hasAnswerKey && solMap[r.number]) ? solMap[r.number] : null;
+          });
+          bySec[part.secKey] = irt;
+          reviewAll = reviewAll.concat(irt.review || []);
+          var sec = irt.sections && irt.sections[part.secKey];
+          if (sec && typeof sec.score === "number") {
+            hSecs[part.secKey] = sec;
+            hPresent.push(part.secKey);
+            if (Array.isArray(sec.items)) items = items.concat(sec.items);
+          }
+        });
+        window.TSA_IRT_RESULT = null;
+        window.TSA_IRT_RESULT_FULL = { math: bySec.math || null, reading: bySec.reading || null, science: bySec.science || null };
+        var total = null;
+        try {
+          if (items.length && window.TSA_IRT && typeof window.TSA_IRT.scorePooled === "function") {
+            var pooled = window.TSA_IRT.scorePooled(items, 100);
+            total = pooled ? pooled.score : null;
+          }
+        } catch (err) { total = null; }
+        // 1 bản ghi lịch sử cho cả đề gộp (id thuc-chien-deNN-full suy ra
+        // được 3 bộ thành phần; không dùng randomCombo để không đụng cơ
+        // chế chống trùng của thi ngẫu nhiên).
+        try {
+          if (hPresent.length && window.TSA_IRT && typeof window.TSA_IRT.saveHistory === "function") {
+            window.TSA_IRT.saveHistory({
+              examId: exam.id,
+              examTitle: exam.name,
+              submittedAt: new Date().toISOString(),
+              status: hPresent.length === 3 ? "FULL" : "PARTIAL",
+              total: hPresent.length === 3 ? total : null,
+              presentSections: hPresent,
+              sections: hSecs,
+              randomSource: "Toán + Đọc hiểu + Khoa học — sách “Thực chiến luyện đề TSA” (Tuyensinh247)",
+              review: reviewAll
+            });
+          }
+        } catch (err) {}
+        setTimeout(function () {
+          var host = document.getElementById("res-irt");
+          if (!host) return;
+          var SEC_FULL = { math: "Toán học", reading: "Đọc hiểu", science: "Khoa học" };
+          var html = '<div class="irt-panel"><h3>Điểm mô phỏng IRT theo phần — ' + escHtml(exam.name) + '</h3>'
+            + '<p class="irt-note" style="margin-top:0"><b>Điểm mô phỏng IRT, không phải điểm chính thức của TSA.</b></p>';
+          ["math", "reading", "science"].forEach(function (k) {
+            var sec = hSecs[k];
+            if (!sec) return;
+            html += '<div class="irt-score-row">'
+              + '<div class="irt-big">' + fmt2(sec.score) + ' <small>/ ' + sec.maxScore + '</small></div>'
+              + '<div class="irt-stat"><span>' + SEC_FULL[k] + '</span><b>' + sec.correct + ' / ' + sec.total + ' câu có đáp án</b></div>'
+              + '<div class="irt-stat"><span>Năng lực θ (sai số SE)</span><b>' + fmt2(sec.theta) + ' (' + fmt2(sec.se) + ')</b></div>'
+              + '</div>';
+          });
+          if (total !== null && hPresent.length === 3) {
+            html += '<div class="irt-score-row">'
+              + '<div class="irt-big">' + fmt2(total) + ' <small>/ 100</small></div>'
+              + '<div class="irt-stat"><span>Tổng gộp 3 phần</span><b>Toán ' + fmt2(hSecs.math.score) + '/40 · Đọc hiểu '
+              + fmt2(hSecs.reading.score) + '/20 · Khoa học ' + fmt2(hSecs.science.score) + '/40</b></div>'
+              + '</div>'
+              + '<p class="irt-note">Tổng /100 tính từ năng lực θ gộp cả 100 câu, không cộng điểm 3 phần (3 phần trên 3 thang riêng như đề thật).</p>';
+          }
+          html += '</div>';
+          host.innerHTML = html;
+          // Điền cột điểm IRT trong bảng phần thi (hàng theo thứ tự Toán/Đọc/Khoa).
+          var rows = document.querySelectorAll("#res-sections tr");
+          ["math", "reading", "science"].forEach(function (k, i) {
+            var tr = rows[i], sec = hSecs[k];
+            if (!tr || !sec) return;
+            var tds = tr.querySelectorAll("td");
+            if (tds.length) tds[tds.length - 1].textContent = fmt2(sec.score);
+          });
+        }, 0);
+      };
+    })();
     </script>
 <script>
     /* =====================================================================
@@ -13305,6 +13668,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   }
   /* Bìa màu thẻ đề theo môn */
   var COVERS = {
+    "grid-full3": ["TSA · Đủ 3 phần", "linear-gradient(120deg,#145DA0,#1E90D6)"],
     "grid-pimax": ["TSA · Tư duy Toán học", "linear-gradient(120deg,#145DA0,#1E90D6)"],
     "grid-reading": ["TSA · Đọc hiểu", "linear-gradient(120deg,#145DA0,#1E90D6)"],
     "grid-science": ["TSA · Khoa học", "linear-gradient(120deg,#145DA0,#1E90D6)"],
@@ -13332,7 +13696,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   function updatePill() {
     var pill = document.getElementById("hero-pill");
     if (!pill) return;
-    var tsa = countIn("grid-pimax") + countIn("grid-reading") + countIn("grid-science");
+    var tsa = countIn("grid-full3") + countIn("grid-pimax") + countIn("grid-reading") + countIn("grid-science");
     var hsa = countIn("grid-hsa"), thpt = 0, vact = countIn("grid-vact");
     document.querySelectorAll('[id^="grid-thpt-"]').forEach(function (g) { thpt += g.querySelectorAll(".exam-card").length; });
     pill.textContent = (tsa + hsa + thpt + vact) + " đề thi · TSA " + tsa + " đề · HSA " + hsa + " đề · THPT " + thpt + " đề" + (vact ? " · V-ACT " + vact + " đề" : "");
@@ -13341,7 +13705,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     if (tsaMeta) tsaMeta.textContent = tsa + " đề · " + (((window.TSA_CATALOG && window.TSA_CATALOG.tsa) || []).reduce(function (s, c) { return s + (c.soCau || 0); }, 0)).toLocaleString("vi-VN") + " câu";
     var introN = document.getElementById("intro-toan-count"); if (introN) introN.textContent = nToan;
     var dlT = document.getElementById("dl-toan-count"); if (dlT) dlT.textContent = ((window.TSA_CATALOG && window.TSA_CATALOG.tsa) || []).filter(function (c) { return c.mon === "toan"; }).reduce(function (s, c) { return s + (c.soCau || 0); }, 0);
-    var dlD = document.getElementById("dl-doc-count"); if (dlD) dlD.textContent = nDoc * 20;
+    var dlD = document.getElementById("dl-doc-count"); if (dlD) dlD.textContent = ((window.TSA_CATALOG && window.TSA_CATALOG.tsa) || []).filter(function (c) { return c.mon === "doc-hieu" || c.mon === "doc-hieu-thuc-chien"; }).reduce(function (s, c) { return s + (c.soCau || 0); }, 0);
     var dlK = document.getElementById("dl-kh-count"); if (dlK) dlK.textContent = ((window.TSA_CATALOG && window.TSA_CATALOG.tsa) || []).filter(function (c) { return c.mon === "khoa-hoc" || c.mon === "khoa-hoc-sinh" || c.mon === "khoa-hoc-ly" || c.mon === "khoa-hoc-thuc-chien"; }).reduce(function (s, c) { return s + (c.soCau || 0); }, 0);
   }
   /* Mở các khối thu gọn chứa phần tử rồi cuộn tới */
