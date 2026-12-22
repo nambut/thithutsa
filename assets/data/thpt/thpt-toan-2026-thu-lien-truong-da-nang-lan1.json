@@ -1,0 +1,290 @@
+{
+ "id": "thpt-toan-2026-thu-lien-truong-da-nang-lan1",
+ "title": "Thi thử TN THPT 2026 (Lần 1) — Liên trường THPT Đà Nẵng",
+ "durationMinutes": 90,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Một hộp chứa $10$ tấm thẻ cùng loại được đánh số từ $1$ đến $10$. Bạn Bình lấy ra lần lượt $2$ tấm thẻ từ hộp. Thẻ lấy ra lần thứ nhất không được trả lại hộp. Xác suất của biến cố “Tổng các số trên $2$ tấm thẻ bằng $12$” bằng",
+    "lua_chon": [
+     "$\\dfrac{1}{12}$",
+     "$\\dfrac{1}{10}$",
+     "$\\dfrac{2}{15}$",
+     "$\\dfrac{4}{45}$"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Số phần tử của không gian mẫu là $n(\\Omega) = A_{10}^2 = 90$. Biến cố $A$: “Tổng các số trên $2$ tấm thẻ bằng $12$”, các cặp số thỏa mãn (có thứ tự) là $(2;10), (3;9), (4;6), (5;7), (7;5), (8;4), (9;3), (10;2)$ nên $n(A) = 8$. Xác suất $P(A) = \\dfrac{n(A)}{n(\\Omega)} = \\dfrac{8}{90} = \\dfrac{4}{45}$. Chọn D."
+   },
+   {
+    "so": 2,
+    "de": "Số nghiệm của phương trình $\\log_2(x-4) = \\log_2(x^2-5x+4)$ là:",
+    "lua_chon": [
+     "$1$",
+     "$2$",
+     "$0$",
+     "$3$"
+    ],
+    "dap_an": "C",
+    "loi_giai": "$\\log_2(x-4) = \\log_2(x^2-5x+4) \\Leftrightarrow \\begin{cases} x-4 > 0 \\\\ x-4 = x^2-5x+4 \\end{cases} \\Leftrightarrow \\begin{cases} x > 4 \\\\ x^2-6x+8 = 0 \\end{cases}$, hai nghiệm $x = 4$, $x = 2$ đều không thỏa mãn $x > 4$. Phương trình vô nghiệm. Chọn C."
+   },
+   {
+    "so": 3,
+    "de": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau [Bảng biến thiên: $x$ từ $-\\infty$ đến $2$ rồi đến $+\\infty$; $f'(x)$ âm trên cả hai khoảng; $f(x)$ giảm từ $1$ xuống $-\\infty$ khi $x \\to 2^-$, từ $+\\infty$ giảm xuống $1$ khi $x$ từ $2^+$ đến $+\\infty$]. Đường tiệm cận đứng, tiệm cận ngang của đồ thị hàm số đã cho là",
+    "lua_chon": [
+     "$x = 1;\\ y = 2$",
+     "$x = 2;\\ y = 1$",
+     "$x = 2;\\ y = 2$",
+     "$x = 1;\\ y = 1$"
+    ],
+    "dap_an": "B",
+    "loi_giai": "$\\lim\\limits_{x \\to -\\infty} f(x) = \\lim\\limits_{x \\to +\\infty} f(x) = 1$; $\\lim\\limits_{x \\to 2^-} f(x) = -\\infty$, $\\lim\\limits_{x \\to 2^+} f(x) = +\\infty$. Đường tiệm cận ngang là $y = 1$, đường tiệm cận đứng là $x = 2$. Chọn B."
+   },
+   {
+    "so": 4,
+    "de": "Trong không gian $Oxyz$, cho điểm $A(3;2;-5)$ và $B$ là điểm đối xứng của $A$ qua mặt phẳng $(yOz)$. Tọa độ điểm $B$ là",
+    "lua_chon": [
+     "$(-3;2;-5)$",
+     "$(0;2;-5)$",
+     "$(3;-2;5)$",
+     "$(3;0;0)$"
+    ],
+    "dap_an": "A",
+    "loi_giai": "$B$ đối xứng với $A$ qua mặt phẳng $(yOz)$ nên $B(-3;2;-5)$. Chọn A."
+   },
+   {
+    "so": 5,
+    "de": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(4-x)$ với mọi $x \\in \\mathbb{R}$. Khẳng định nào sau đây đúng?",
+    "lua_chon": [
+     "$f(3) > f(4)$",
+     "$f(5) < f(6)$",
+     "$f(0) > f(2)$",
+     "$f(-1) > f(0)$"
+    ],
+    "dap_an": "D",
+    "loi_giai": "$f'(x) = 0 \\Leftrightarrow x = 0$ hoặc $x = 4$; $f$ nghịch biến trên $(-\\infty;0)$ và $(4;+\\infty)$, đồng biến trên $(0;4)$. Do đó $f(-1) > f(0)$; các khẳng định còn lại sai vì $f(3) < f(4)$, $f(5) > f(6)$, $f(0) < f(2)$. Chọn D."
+   },
+   {
+    "so": 6,
+    "de": "Để chuẩn bị cho tiết học “Mạng xã hội: lợi và hại” (Hoạt động thực hành trải nghiệm môn Toán, lớp 10), cô A đã khảo sát thời gian sử dụng mạng xã hội trong một ngày của học sinh trong lớp 10B và thu được mẫu số liệu như sau: [Bảng: Thời gian sử dụng mạng xã hội (phút) $[10;20)$, $[20;30)$, $[30;40)$, $[40;50)$, $[50;60)$, $[60;70)$; Số học sinh tương ứng $5$, $7$, $15$, $6$, $5$, $4$]. Thời gian trung bình sử dụng mạng xã hội trong một ngày của học sinh lớp 10B xấp xỉ bằng",
+    "lua_chon": [
+     "$38$",
+     "$32,6$",
+     "$36,7$",
+     "$37,6$"
+    ],
+    "dap_an": "D",
+    "loi_giai": "Giá trị đại diện các nhóm là $15, 25, 35, 45, 55, 65$; cỡ mẫu $n = 5+7+15+6+5+4 = 42$. Thời gian trung bình $\\bar{x} = \\dfrac{15 \\cdot 5 + 25 \\cdot 7 + 35 \\cdot 15 + 45 \\cdot 6 + 55 \\cdot 5 + 65 \\cdot 4}{42} = \\dfrac{790}{21} \\approx 37,6$ (phút). Chọn D."
+   },
+   {
+    "so": 7,
+    "de": "Đường cong cho trong hình vẽ sau là đồ thị của hàm số nào trong các hàm số dưới đây? [Hình: đồ thị hàm bậc ba đi qua $(0;1)$, $(1;-1)$, $(2;3)$, cực đại tại $x = -1$ với giá trị $3$, cực tiểu tại $x = 1$ với giá trị $-1$]",
+    "lua_chon": [
+     "$y = x^3-3x+1$",
+     "$y = 2x^3-6x+1$",
+     "$y = -x^3+3x+1$",
+     "$y = -x^3+2x-1$"
+    ],
+    "dap_an": "A",
+    "loi_giai": "Đồ thị đi qua các điểm $(0;1)$, $(1;-1)$, $(2;3)$ nên là đồ thị của $y = x^3-3x+1$. Chọn A."
+   },
+   {
+    "so": 8,
+    "de": "Cho hình hộp $ABCD.A'B'C'D'$. Mệnh đề nào dưới đây là sai?",
+    "lua_chon": [
+     "$\\overrightarrow{AB'} + \\overrightarrow{BC} = \\overrightarrow{AC}$",
+     "$\\overrightarrow{AC} + \\overrightarrow{DD'} = \\overrightarrow{AC'}$",
+     "$\\overrightarrow{A'B'} + \\overrightarrow{AD} = \\overrightarrow{AC}$",
+     "$\\overrightarrow{AD} + \\overrightarrow{CC'} = \\overrightarrow{AD'}$"
+    ],
+    "dap_an": "A",
+    "loi_giai": "$\\overrightarrow{AB'} + \\overrightarrow{BC} = \\overrightarrow{AB'} + \\overrightarrow{AD} = \\overrightarrow{AC'}$ (vì $ADC'B'$ là hình bình hành), không bằng $\\overrightarrow{AC}$. Chọn A."
+   },
+   {
+    "so": 9,
+    "de": "Giá trị lớn nhất của hàm số $f(x) = 2026+2x-2e^x$ trên đoạn $[0;2]$ bằng",
+    "lua_chon": [
+     "$2026$",
+     "$2024$",
+     "$2028-2e$",
+     "$2030-2e^2$"
+    ],
+    "dap_an": "B",
+    "loi_giai": "$f'(x) = -2e^x+2 = 0 \\Leftrightarrow e^x = 1 \\Leftrightarrow x = 0$. $f(0) = 2024$, $f(2) = 2030-2e^2$. Giá trị lớn nhất trên $[0;2]$ là $f(0) = 2024$. Chọn B."
+   },
+   {
+    "so": 10,
+    "de": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = (3;-1;2)$. Độ dài của vectơ $\\vec{a}$ bằng",
+    "lua_chon": [
+     "$\\sqrt{6}$",
+     "$\\sqrt{14}$",
+     "$2$",
+     "$4$"
+    ],
+    "dap_an": "B",
+    "loi_giai": "$|\\vec{a}| = \\sqrt{3^2+(-1)^2+2^2} = \\sqrt{14}$. Chọn B."
+   },
+   {
+    "so": 11,
+    "de": "Cho hàm số $f(x)$ có bảng biến thiên như hình vẽ dưới đây [Bảng biến thiên: $x$ từ $-\\infty$ đến $-2$ đến $3$ đến $+\\infty$; $f'(x)$: $+$, $0$, $-$, $0$, $+$; $f(x)$ tăng từ $-\\infty$ lên $4$, giảm xuống $-1$, tăng lên $+\\infty$]. Giá trị cực tiểu của hàm số đã cho là",
+    "lua_chon": [
+     "$3$",
+     "$4$",
+     "$-1$",
+     "$-2$"
+    ],
+    "dap_an": "C",
+    "loi_giai": "Từ bảng biến thiên, giá trị cực tiểu của hàm số là $-1$ (đạt tại $x = 3$). Chọn C."
+   },
+   {
+    "so": 12,
+    "de": "Trong không gian $Oxyz$, cho tam giác $MNP$ có $M(2;3;4)$, $N(-1;2;3)$ và $P(3;2;-3)$, $\\vec{u} = 2\\overrightarrow{MN} - \\overrightarrow{NP}$ có tọa độ là",
+    "lua_chon": [
+     "$(-10;-2;4)$",
+     "$(-2;-2;-4)$",
+     "$(10;2;-4)$",
+     "$(5;1;-2)$"
+    ],
+    "dap_an": "A",
+    "loi_giai": "$\\overrightarrow{MN} = (-3;-1;-1)$, $\\overrightarrow{NP} = (4;0;-6)$ nên $\\vec{u} = 2\\overrightarrow{MN} - \\overrightarrow{NP} = (-10;-2;4)$. Chọn A."
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Cho một tấm nhôm hình vuông cạnh $12\\,(cm)$. Người ta cắt ở bốn góc của tấm nhôm đó bốn hình vuông bằng nhau, mỗi hình vuông có cạnh $x\\,(cm)$, rồi gập tấm nhôm lại để được cái hộp không nắp.",
+    "menh_de": [
+     "Cái hộp có thể tích lớn nhất khi $x = 2$.",
+     "Đạo hàm của hàm thể tích là $V'(x) = 12x^2-96x+144$.",
+     "Độ dài cạnh đáy của cái hộp là $(12-2x)\\,(cm)$.",
+     "Thể tích cái hộp được tính theo công thức $V(x) = 4x^3+144x$."
+    ],
+    "dap_an": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "c) Đúng: cạnh đáy là $(12-2x)\\,(cm)$ với $0 < x < 6$, diện tích đáy $S = (12-2x)^2$. d) Sai: $V(x) = S \\cdot h = x(12-2x)^2 = 4x^3-48x^2+144x$. b) Đúng: $V'(x) = 12x^2-96x+144$. a) Đúng: $V'(x) = 0 \\Leftrightarrow x = 2$ hoặc $x = 6$; theo bảng biến thiên thể tích lớn nhất khi $x = 2$."
+   },
+   {
+    "so": 2,
+    "de": "Qua khảo sát, thời gian hoàn thành một bài thi thử tốt nghiệp của một số học sinh lớp 12 của hai trường X và Y được ghi lại ở bảng sau: [Bảng: Thời gian (phút) $[65;70)$, $[70;75)$, $[75;80)$, $[80;85)$, $[85;90]$; Số học sinh trường X: $7$, $10$, $15$, $30$, $45$; Số học sinh trường Y: $5$, $13$, $18$, $35$, $31$].",
+    "menh_de": [
+     "Phương sai của mẫu số liệu ghép nhóm của trường X (làm tròn đến chữ số hàng phần chục) là $37,8$.",
+     "Nếu so sánh theo khoảng tứ phân vị thì học sinh trường Y có tốc độ làm bài đồng đều hơn.",
+     "Độ lệch chuẩn của mẫu số liệu ghép nhóm của trường Y (làm tròn đến chữ số hàng phần chục) là $33,9$.",
+     "Khoảng biến thiên của mẫu số liệu trên bằng $25$."
+    ],
+    "dap_an": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "loi_giai": "a) Đúng: $\\bar{x}_X = \\dfrac{67,5 \\cdot 7 + 72,5 \\cdot 10 + 77,5 \\cdot 15 + 82,5 \\cdot 30 + 87,5 \\cdot 45}{107} \\approx 81,98$, phương sai $s_X^2 \\approx 37,82 \\approx 37,8$. b) Sai: khoảng tứ phân vị trường X $\\Delta_Q \\approx 8,778$, trường Y $\\Delta_Q \\approx 8,804$, nên trường X đồng đều hơn. c) Sai: $\\bar{x}_Y \\approx 81,13$, $s_Y^2 \\approx 33,9$ nên độ lệch chuẩn $s_Y \\approx 5,8$. d) Đúng: $R = 90-65 = 25$."
+   },
+   {
+    "so": 3,
+    "de": "Cho tứ diện đều $ABCD$, gọi $M$ là trung điểm của cạnh $BC$.",
+    "menh_de": [
+     "Gọi $G$ là trọng tâm tam giác $BCD$ và $I$ là điểm thuộc đoạn thẳng $AG$ sao cho $AI = 3IG$. Khi đó $\\overrightarrow{IA} + \\overrightarrow{IB} + \\overrightarrow{IC} + \\overrightarrow{ID} = \\vec{0}$.",
+     "$\\cos(\\overrightarrow{AB}, \\overrightarrow{DM}) = \\dfrac{\\sqrt{3}}{6}$.",
+     "$\\overrightarrow{AB} + \\overrightarrow{AD} = 2\\overrightarrow{AM}$.",
+     "Có $4$ vectơ có điểm đầu là $A$ và điểm cuối là một trong các đỉnh còn lại của tứ diện."
+    ],
+    "dap_an": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "loi_giai": "a) Đúng: $\\overrightarrow{IB} + \\overrightarrow{IC} + \\overrightarrow{ID} = 3\\overrightarrow{IG} = -\\overrightarrow{IA}$ nên tổng bằng $\\vec{0}$. b) Đúng: đặt $AB = a$, $DM = \\dfrac{a\\sqrt{3}}{2}$, $\\overrightarrow{AB} \\cdot \\overrightarrow{DM} = \\dfrac{a^2}{4}$ nên $\\cos(\\overrightarrow{AB}, \\overrightarrow{DM}) = \\dfrac{\\sqrt{3}}{6}$. c) Sai: $\\overrightarrow{AB} + \\overrightarrow{AD} = 2\\overrightarrow{AN}$ với $N$ là trung điểm $BD$. d) Sai: chỉ có ba vectơ $\\overrightarrow{AB}$, $\\overrightarrow{AC}$, $\\overrightarrow{AD}$."
+   },
+   {
+    "so": 4,
+    "de": "Cho hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và $f'(x)$ là hàm số bậc ba có đồ thị là đường cong trong hình vẽ [Hình: đồ thị $f'(x)$ chạm trục hoành tại $x = -2$ (cực đại, giá trị $0$), cắt trục hoành tại $x = 1$, $f'(-3) = -4$, $f'(0) = -4$, $f'(-1) = -2$].",
+    "menh_de": [
+     "Hàm số $y = f(x)$ có hai điểm cực trị.",
+     "Đồ thị hàm số $g(x) = \\dfrac{\\sqrt{x}}{f'(x)+2}$ có $3$ đường tiệm cận đứng.",
+     "Hàm số $y = f(x)$ đồng biến trên khoảng $(2;+\\infty)$.",
+     "$f'(2) = 16$."
+    ],
+    "dap_an": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "loi_giai": "a) Sai: $f'(x) = 0 \\Leftrightarrow x = -2$ hoặc $x = 1$, nhưng $x = -2$ là nghiệm kép nên $y = f(x)$ có $1$ điểm cực trị. b) Sai: $f'(x)+2 = 0 \\Leftrightarrow f'(x) = -2$ có ba nghiệm phân biệt, một dương và hai âm, nên đồ thị $g(x)$ có một đường tiệm cận đứng. c) Đúng: trên $(2;+\\infty)$ đồ thị $f'(x)$ nằm phía trên trục hoành. d) Đúng: $f'(x) = a(x-1)(x+2)^2$ và $f'(-1) = -2$ nên $a = 1$, $f'(x) = (x-1)(x+2)^2$, $f'(2) = 16$."
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Một cái bể nước hình nón để ngược như hình vẽ, có chiều cao $51\\,cm$, bán kính đáy bằng $50\\,cm$. Một vòi nước chảy vào bể sao cho sau mỗi giây chiều cao mực nước tăng đều lên $2\\,cm$ cho đến khi đầy bể. Hãy tính tốc độ tăng thể tích $(m^3/s)$ của nước trong khoảng thời gian một giây ngay trước khi bể đầy. (Kết quả làm tròn đến hàng phần trăm).",
+    "dap_an": "0,02",
+    "loi_giai": "Gọi $h(t)\\,(cm)$, $r(t)\\,(cm)$ là chiều cao mực nước và bán kính mặt nước tại thời điểm $t$ (giây). $\\dfrac{r(t)}{h(t)} = \\dfrac{50}{51}$ nên $r(t) = \\dfrac{50}{51}h(t)$, $V(t) = \\dfrac{1}{3}\\pi r^2(t)h(t) = \\dfrac{2500}{7803}\\pi h^3(t)\\,(cm^3)$. Khi đầy bể $h(t_0) = 51\\,cm$, một giây trước đó $h(t_0-1) = 49\\,cm$. Tốc độ tăng thể tích $\\dfrac{\\Delta V}{\\Delta t} = \\dfrac{2500}{7803}\\pi(51^3-49^3) \\approx 15100,02\\,(cm^3/s) \\approx 0,02\\,(m^3/s)$. Đáp án: 0,02.",
+    "don_vi": "m^3/s"
+   },
+   {
+    "so": 2,
+    "de": "Trong không gian với hệ tọa độ $Oxyz$, cho hình thang $ABCD$ vuông tại $A$ và $B$. Biết $A(1;2;1)$, $B(2;0;3)$, $C(6;1;2)$ và hình thang có diện tích bằng $12\\sqrt{2}$. Giả sử đỉnh $D(a;b;c)$, tìm $a+b+c$? (Kết quả làm tròn đến chữ số hàng phần chục).",
+    "dap_an": "10,7",
+    "loi_giai": "$\\overrightarrow{AB} = (1;-2;2)$ nên $AB = 3$; $\\overrightarrow{BC} = (4;1;-1)$ nên $BC = 3\\sqrt{2}$. Diện tích $\\dfrac{1}{2}AB(AD+BC) = 12\\sqrt{2}$ cho $AD = 5\\sqrt{2} = \\dfrac{5}{3}BC$, suy ra $\\overrightarrow{AD} = \\dfrac{5}{3}\\overrightarrow{BC}$. Với $D(a;b;c)$: $a-1 = \\dfrac{20}{3}$, $b-2 = \\dfrac{5}{3}$, $c-1 = -\\dfrac{5}{3}$ nên $a+b+c \\approx 10,7$. Đáp án: 10,7."
+   },
+   {
+    "so": 3,
+    "de": "Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước (mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo trên mỗi trục lấy theo kilômét), một chiếc máy bay đang di chuyển với hướng bay không đổi từ điểm $M(-50;30;10)$ đến vị trí hạ cánh là $N(2;3;0)$. Đường bay của máy bay hợp với phương thẳng đứng một góc $\\alpha^\\circ$. Tìm $\\alpha$? (Làm tròn kết quả đến hàng đơn vị).",
+    "dap_an": "80",
+    "loi_giai": "$\\alpha$ là góc giữa vectơ $\\overrightarrow{NM} = (-52;27;10)$ và vectơ $\\vec{j} = (0;0;1)$: $\\cos\\alpha = \\dfrac{\\overrightarrow{NM} \\cdot \\vec{j}}{|\\overrightarrow{NM}| \\cdot |\\vec{j}|} = \\dfrac{10}{\\sqrt{52^2+27^2+10^2}} = \\dfrac{10}{\\sqrt{3533}}$ nên $\\alpha \\approx 80^\\circ$. Đáp án: 80.",
+    "don_vi": "độ"
+   },
+   {
+    "so": 4,
+    "de": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi tâm $O$, cạnh $a$, $\\widehat{ABC} = 60^\\circ$. Biết rằng $SO \\perp (ABCD)$, $SO = \\dfrac{3a}{2}$. Khoảng cách từ $A$ đến mặt phẳng $(SCD)$ bằng $\\dfrac{ma\\sqrt{13}}{n}$ với $\\dfrac{m}{n}$ là phân số tối giản, $m > 0$, $n > 0$. Giá trị $m+n$ bằng bao nhiêu?",
+    "dap_an": "16",
+    "loi_giai": "Gọi $K$ là hình chiếu của $O$ lên $CD$, $H$ là hình chiếu của $O$ lên $SK$. $CD \\perp OH$ và $OH \\perp SK$ nên $OH \\perp (SCD)$, $d(O,(SCD)) = OH$; $d(A,(SCD)) = 2OH$. Tam giác $ABC$ đều cạnh $a$ nên $OC = \\dfrac{a}{2}$, $OD = \\dfrac{a\\sqrt{3}}{2}$; $\\dfrac{1}{OK^2} = \\dfrac{1}{OC^2} + \\dfrac{1}{OD^2} = \\dfrac{16}{3a^2}$, $\\dfrac{1}{OH^2} = \\dfrac{1}{OS^2} + \\dfrac{1}{OK^2} = \\dfrac{52}{9a^2}$ nên $OH = \\dfrac{3\\sqrt{13}a}{26}$, $d(A,(SCD)) = \\dfrac{3\\sqrt{13}a}{13}$. Vậy $m+n = 3+13 = 16$. Đáp án: 16."
+   },
+   {
+    "so": 5,
+    "de": "Để chuẩn bị cho hành trình học đại học sau khi tốt nghiệp phổ thông, ngay từ đầu năm lớp 10, được sự đồng ý của cha mẹ, bạn Hùng vừa đi học vừa đi làm thêm để có thể giảm gánh nặng kinh tế cho gia đình. Tháng đầu tiên đi làm, bạn Hùng được ông chủ trả $3$ triệu đồng, nhờ siêng năng làm việc nên cứ mỗi tháng ông chủ lại tăng $7\\%$ lương so với tiền lương tháng liền trước. Mỗi khi lĩnh lương, bạn Hùng đều cất đi phần lương tăng so với tháng trước. Hỏi sau $3$ năm kể từ khi bắt đầu đi làm thêm thì bạn Hùng tiết kiệm được bao nhiêu triệu đồng? (Kết quả làm tròn đến chữ số hàng đơn vị).",
+    "dap_an": "29",
+    "loi_giai": "Lương mỗi tháng lập thành cấp số nhân $(u_n)$ với $u_1 = 3$ (triệu đồng), công bội $q = 1,07$. Số tiền tiết kiệm trong $3$ năm ($36$ tháng) là tổng phần tăng của $35$ tháng sau: $T = 0,07(u_1+u_2+\\ldots+u_{35}) = 0,07 \\cdot 3 \\cdot \\dfrac{1-1,07^{35}}{1-1,07} \\approx 29$ (triệu đồng). Đáp án: 29.",
+    "don_vi": "triệu đồng"
+   },
+   {
+    "so": 6,
+    "de": "Có một hòn đảo nằm trong một vịnh biển, giả sử rằng đường bao sát biển của hòn đảo được mô hình hóa vào hệ trục tọa độ $Oxy$ là một phần bên phải trục tung của đồ thị hàm số bậc ba $y = f(x) = -x^3+3x^2+2$ và giả sử một con đường trong đất liền chạy trên một đường thẳng có phương trình là $y = -9x+60$ như hình vẽ, với đơn vị trên mỗi trục tọa độ là $100\\,m$. Tập đoàn đầu tư du lịch ST muốn làm một cây cầu vượt biển có dạng một đoạn thẳng nối từ con đường trong đất liền ra hòn đảo để khai thác du lịch sinh thái. Tính độ dài ngắn nhất (đơn vị: mét) của cây cầu cần làm? (Kết quả làm tròn đến hàng đơn vị).",
+    "dap_an": "342",
+    "loi_giai": "$f'(x) = -3x^2+6x$. Cầu ngắn nhất khi tiếp tuyến của đồ thị $y = f(x)$ tại tiếp điểm $M(x_0;-x_0^3+3x_0^2+2)$ ($x_0 > 0$) song song với đường $y = -9x+60$: $f'(x_0) = -9 \\Leftrightarrow x_0 = 3$ (loại $x_0 = -1$), $M(3;2)$. Độ dài ngắn nhất bằng khoảng cách từ $M$ đến đường thẳng $9x+y-60 = 0$: $h = \\dfrac{|9 \\cdot 3+2-60|}{\\sqrt{9^2+1^2}} \\approx 3,423$; đơn vị trục là $100\\,m$ nên cầu dài $342\\,m$. Đáp án: 342.",
+    "don_vi": "mét"
+   }
+  ]
+ },
+ "partMax": {
+  "I": 3.0,
+  "II": 4,
+  "III": 3.0
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (12 câu · tối đa 3 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "12 câu · 0,25 điểm/câu · tối đa 3 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 3 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,5 điểm/câu · tối đa 3 điểm"
+  }
+ },
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>. Đáp án và lời giải của hướng dẫn giải kèm đề, chưa qua phản biện độc lập.",
+ "briefSub": "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT. Đáp án và lời giải của hướng dẫn giải kèm đề, chưa qua phản biện độc lập.",
+ "ghi_chu": "Đề thi thử THPT quốc gia lần 1 năm học 2025–2026 môn Toán, Liên trường THPT Hồ Nghinh – Lê Hồng Phong – Nguyễn Hiền (DX) – Sào Nam, Sở GDĐT thành phố Đà Nẵng, 90 phút, không in mã đề. Nguồn: file docx gốc (md5 bd6fb829, công thức MathType OLE) kèm hướng dẫn giải 22 câu — đề, đáp án (tô màu trong HDG) và lời giải chép từ bản dựng PDF của chính docx đó; bảng biến thiên, bảng số liệu và hình vẽ mô tả bằng lời trong trường de. Chưa qua phản biện độc lập. Phần III Câu 2: lời giải trong HDG có chỗ viết diện tích 6√2 nhưng phép tính dùng 12√2 như đề bài, đáp án 10,7 giữ nguyên."
+}

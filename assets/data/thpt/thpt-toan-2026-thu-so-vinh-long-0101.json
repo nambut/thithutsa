@@ -1,0 +1,291 @@
+{
+ "id": "thpt-toan-2026-thu-so-vinh-long-0101",
+ "title": "Thi thử TN THPT 2026 — Sở GD&ĐT Vĩnh Long — Mã 0101",
+ "durationMinutes": null,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Cho $\\int_0^2 f(x)\\,dx = 3$. Tính $I = \\int_0^2 (1 + 2f(x))\\,dx$.",
+    "lua_chon": [
+     "$I = 7$.",
+     "$I = 4$.",
+     "$I = 8$.",
+     "$I = 6$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "$I = \\int_0^2 dx + 2\\int_0^2 f(x)\\,dx = 2 + 2 \\cdot 3 = 8$. Chọn đáp án C."
+   },
+   {
+    "so": 2,
+    "de": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật tâm $I$ và cạnh bên $SA$ vuông góc với đáy. Khẳng định nào sau đây đúng?",
+    "lua_chon": [
+     "$(SCD) \\perp (SAD)$.",
+     "$(SBD) \\perp (SAC)$.",
+     "$(SBC) \\perp (SIA)$.",
+     "$(SDC) \\perp (SAI)$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "$SA \\perp (ABCD)$ nên $SA \\perp CD$; lại có $AD \\perp CD$ nên $CD \\perp (SAD)$. Vì $CD \\subset (SCD)$ nên $(SCD) \\perp (SAD)$. Chọn đáp án A."
+   },
+   {
+    "so": 3,
+    "de": "Trong không gian $Oxyz$, đường thẳng $d: \\begin{cases} x = 5 + t \\\\ y = 7 + 2t \\\\ z = 9 + 3t \\end{cases}$ có một vectơ chỉ phương là",
+    "lua_chon": [
+     "$\\overrightarrow{u_4} = (5; 7; 9)$.",
+     "$\\overrightarrow{u_2} = (3; 2; 1)$.",
+     "$\\overrightarrow{u_3} = (1; 2; 3)$.",
+     "$\\overrightarrow{u_1} = (1; 3; 2)$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Đường thẳng có vectơ chỉ phương là hệ số của $t$: $\\overrightarrow{u_3} = (1; 2; 3)$. Chọn đáp án C."
+   },
+   {
+    "so": 4,
+    "de": "Cho bảng số liệu sau đây. [Bảng: Nhóm [1,5; 2,5) tần số 2; [2,5; 3,5) tần số 3; [3,5; 4,5) tần số 7; [4,5; 5,5) tần số 2; [5,5; 6,5) tần số 1] Khoảng biến thiên của mẫu số liệu cho bởi bảng trên là:",
+    "lua_chon": [
+     "$2$.",
+     "$5$.",
+     "$3$.",
+     "$4$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Khoảng biến thiên $R = 6,5 - 1,5 = 5$ (đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu). Chọn đáp án B."
+   },
+   {
+    "so": 5,
+    "de": "Diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$ liên tục trên $[a; b]$, trục hoành và hai đường thẳng $x = a$, $x = b$ ($a < b$) được cho bởi công thức nào sau đây?",
+    "lua_chon": [
+     "$S = \\pi \\int_a^b f^2(x)\\,dx$.",
+     "$S = \\int_a^b |f(x)|\\,dx$.",
+     "$S = \\int_a^b f(x)\\,dx$.",
+     "$S = \\pi \\int_a^b |f(x)|\\,dx$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "Công thức diện tích hình phẳng: $S = \\int_a^b |f(x)|\\,dx$. Chọn đáp án B."
+   },
+   {
+    "so": 6,
+    "de": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 2$ và công sai $d = 5$. Giá trị của $u_4$ bằng:",
+    "lua_chon": [
+     "$22$.",
+     "$17$.",
+     "$12$.",
+     "$250$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "$u_4 = u_1 + 3d = 2 + 3 \\cdot 5 = 17$. Chọn đáp án B."
+   },
+   {
+    "so": 7,
+    "de": "Với mọi số thực dương $a$, $\\log_3(27a) - \\log_3 a$ bằng:",
+    "lua_chon": [
+     "$3$.",
+     "$3 - 2\\log_3 a$.",
+     "$9$.",
+     "$\\log_3(26a)$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "$\\log_3(27a) - \\log_3 a = \\log_3 \\frac{27a}{a} = \\log_3 27 = 3$. Chọn đáp án A."
+   },
+   {
+    "so": 8,
+    "de": "Nghiệm của phương trình $\\left(\\frac{1}{5}\\right)^{x^2 - 2x - 3} = 5^{x + 1}$ là:",
+    "lua_chon": [
+     "$x = -1; x = 2$.",
+     "Vô nghiệm.",
+     "$x = 1; x = 2$.",
+     "$x = 1; x = -2$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Đưa về cùng cơ số $\\frac{1}{5}$: $x^2 - 2x - 3 = -x - 1 \\Leftrightarrow x^2 - x - 2 = 0 \\Leftrightarrow x = -1$ hoặc $x = 2$. Chọn đáp án A."
+   },
+   {
+    "so": 9,
+    "de": "Trong không gian với hệ trục tọa độ $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 3)^2 = 9$. Tọa độ tâm của mặt cầu $(S)$ là:",
+    "lua_chon": [
+     "$(1; -2; 3)$.",
+     "$(1; 2; 3)$.",
+     "$(1; -2; -3)$.",
+     "$(1; 2; -3)$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Mặt cầu $(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2$ có tâm $(a; b; c)$, ở đây là $(1; 2; -3)$. Chọn đáp án D."
+   },
+   {
+    "so": 10,
+    "de": "Cho hàm số $y = \\frac{ax + b}{cx + d}$ ($ac \\ne 0$, $ad - bc \\ne 0$) có bảng biến thiên như dưới đây. [Bảng biến thiên: $x$ từ $-\\infty$ đến $-2$ rồi đến $+\\infty$; $y' < 0$ trên cả hai khoảng; $y$ giảm từ $1$ xuống $-\\infty$ khi $x \\to -2^-$, từ $+\\infty$ giảm xuống $1$ khi $x \\to +\\infty$] Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là:",
+    "lua_chon": [
+     "$y = 1$.",
+     "$x = 1$.",
+     "$y = -2$.",
+     "$x = -2$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Từ bảng biến thiên, $\\lim_{x \\to -2^-} y = -\\infty$ và $\\lim_{x \\to -2^+} y = +\\infty$ nên tiệm cận đứng là $x = -2$. Chọn đáp án D."
+   },
+   {
+    "so": 11,
+    "de": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (-1; 0; 2)$ và $\\vec{b} = (2; 3; 2)$. Giá trị của $\\vec{a} \\cdot \\vec{b}$ bằng:",
+    "lua_chon": [
+     "$2$.",
+     "$-6$.",
+     "$-3$.",
+     "$-4$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "$\\vec{a} \\cdot \\vec{b} = (-1) \\cdot 2 + 0 \\cdot 3 + 2 \\cdot 2 = 2$. Chọn đáp án A."
+   },
+   {
+    "so": 12,
+    "de": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông cân tại $B$, $SA \\perp (ABC)$, $AB = BC = a$, $SA = a\\sqrt{3}$. Tính thể tích $V$ của khối chóp nói trên.",
+    "lua_chon": [
+     "$V = \\frac{a^3}{6}$.",
+     "$V = \\frac{a^3\\sqrt{3}}{2}$.",
+     "$V = \\frac{a^3\\sqrt{3}}{6}$.",
+     "$V = a^3\\sqrt{3}$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "$V = \\frac{1}{3} \\cdot SA \\cdot S_{ABC} = \\frac{1}{3} \\cdot a\\sqrt{3} \\cdot \\frac{1}{2}a \\cdot a = \\frac{a^3\\sqrt{3}}{6}$. Chọn đáp án C."
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Một chuyên gia kinh tế nghiên cứu tốc độ thay đổi lượng điện tiêu thụ của hai khu vực công nghiệp A và B từ đầu năm 2020 đến đầu năm 2024. Tốc độ thay đổi lượng điện tiêu thụ (đơn vị: triệu kWh/năm) của khu vực A và khu vực B lần lượt được mô tả bởi các hàm số: $E_A'(t) = 2^t + 8$ và $E_B'(t) = 3,75t + n$ ($n$ là một hằng số), trong đó $t$ là số năm kể từ đầu năm 2020 ($0 \\le t \\le 4$). Biết rằng tại thời điểm bắt đầu khảo sát ($t = 0$) và đầu năm 2024 ($t = 4$), tốc độ thay đổi lượng điện tiêu thụ của cả hai khu vực là bằng nhau (như hình vẽ).",
+    "menh_de": [
+     "Tổng lượng điện tiêu thụ tăng thêm của khu vực A sau 4 năm đầu khảo sát xấp xỉ bằng 53,64 triệu kWh.",
+     "Gọi $t_0$ là mốc thời gian mà tại đó tốc độ thay đổi lượng điện tiêu thụ của khu vực A đạt 12 triệu kWh/năm. Khi đó $t_0 = 2,5$.",
+     "Tại thời điểm $t = 3$, tốc độ thay đổi lượng điện tiêu thụ của khu vực A là 16 triệu kWh/năm.",
+     "Trong giai đoạn 4 năm đầu khảo sát (từ đầu năm 2020 đến đầu năm 2024), tổng lượng điện tiêu thụ tăng thêm của khu vực B nhiều hơn khu vực A một lượng xấp xỉ 10,93 triệu kWh."
+    ],
+    "dap_an": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "loi_giai": "a) Đúng: $\\Delta E_A = \\int_0^4 (2^t + 8)\\,dt = \\frac{15}{\\ln 2} + 32 \\approx 53,64$ triệu kWh. b) Sai: $2^t + 8 = 12 \\Leftrightarrow 2^t = 4 \\Leftrightarrow t_0 = 2$. c) Đúng: $E_A'(3) = 2^3 + 8 = 16$ triệu kWh/năm. d) Sai: tại $t = 0$ hai khu vực bằng nhau nên $n = 2^0 + 8 = 9$; chênh lệch $\\int_0^4 [(3,75t + 9) - (2^t + 8)]\\,dt = 34 - \\frac{15}{\\ln 2} \\approx 12,36$ triệu kWh, không phải 10,93. Đáp án: ĐSĐS."
+   },
+   {
+    "so": 2,
+    "de": "Trong một đợt khảo sát về hành vi người dùng trên ứng dụng ngân hàng số của một ngân hàng thương mại, bộ phận dữ liệu nhận thấy: xác suất để một khách hàng có sử dụng dịch vụ thanh toán hóa đơn bằng mã QR là 0,7; xác suất để khách hàng có sử dụng dịch vụ gửi tiết kiệm trực tuyến là 0,5 và xác suất để khách hàng sử dụng cả hai dịch vụ này là 0,3.",
+    "menh_de": [
+     "Khảo sát ngẫu nhiên 10 khách hàng, xác suất để có đúng 3 người sử dụng cả hai dịch vụ xấp xỉ bằng 0,27.",
+     "Chọn ngẫu nhiên một khách hàng, xác suất để khách hàng này sử dụng dịch vụ thanh toán hóa đơn bằng mã QR, biết rằng khách hàng này có sử dụng dịch vụ gửi tiết kiệm trực tuyến, bằng 0,6.",
+     "Nghiên cứu thêm về tính năng \"Hoàn tiền\" (Cashback), ngân hàng nhận thấy: tỷ lệ khách hàng được hoàn tiền nếu sử dụng cả hai dịch vụ là 60%, còn với nhóm khách hàng không sử dụng đồng thời cả hai dịch vụ này thì tỷ lệ được hoàn tiền chỉ là 10%. Biết rằng một khách hàng vừa nhận được tin nhắn hoàn tiền từ hệ thống, xác suất để khách hàng đó thuộc nhóm sử dụng cả hai dịch vụ là 0,25.",
+     "Chọn ngẫu nhiên một khách hàng, xác suất để khách hàng này có sử dụng ít nhất một trong hai dịch vụ trên là 0,9."
+    ],
+    "dap_an": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "loi_giai": "Gọi A là biến cố dùng QR ($P(A) = 0,7$), B là biến cố gửi tiết kiệm trực tuyến ($P(B) = 0,5$), $P(A \\cap B) = 0,3$. a) Đúng: $C_{10}^3 (0,3)^3 (0,7)^7 \\approx 0,2668 \\approx 0,27$. b) Đúng: $P(A \\mid B) = \\frac{0,3}{0,5} = 0,6$. c) Sai: $P(\\text{hoàn tiền}) = 0,3 \\cdot 0,6 + 0,7 \\cdot 0,1 = 0,25$, nên xác suất thuộc nhóm dùng cả hai khi biết được hoàn tiền là $\\frac{0,3 \\cdot 0,6}{0,25} = 0,72$, không phải 0,25. d) Đúng: $P(A \\cup B) = 0,7 + 0,5 - 0,3 = 0,9$. Đáp án: ĐĐSĐ."
+   },
+   {
+    "so": 3,
+    "de": "Để thực hiện công tác bảo trì cầu Mỹ Thuận 2, các kỹ sư sử dụng hệ thống máy bay không người lái (UAV) tích hợp công nghệ Bathymetric LiDAR. Hệ thống này phát ra các xung laser xanh lá (green laser) theo đường thẳng từ điểm $C(20; 60; 50)$ nằm trên đỉnh tháp cầu, đi qua phao tiêu quan trắc $B(a; b; c)$ trên mặt nước và chiếu đến mục tiêu $A(15; 10; -50)$ nằm trên bề mặt lớp cát bồi lắng ở chân trụ cầu. Hệ trục tọa độ $Oxyz$ có gốc $O$ tại mặt nước, mặt phẳng $(Oxy)$ là mặt nước sông, trục $Oz$ hướng thẳng đứng lên trên (đơn vị: mét).",
+    "menh_de": [
+     "Đường thẳng $AC$ biểu diễn quỹ đạo của tia laser có phương trình chính tắc là: $\\frac{x - 20}{1} = \\frac{y - 60}{10} = \\frac{z - 50}{20}$.",
+     "Sau khi xác định mục tiêu $A$, các kỹ sư vận hành một robot dò tìm chạy trên một thanh ray bảo trì $d$ nằm song song với mặt nước, cách mặt nước 5 m. Biết rằng hình chiếu vuông góc của thanh ray $d$ lên mặt nước là một đường thẳng đi qua phao tiêu $B$ và có vectơ chỉ phương $\\vec{u} = (2; 1; 0)$. Để nhận được tín hiệu mạnh nhất từ mục tiêu $A$, robot cần di chuyển đến vị trí $M(a'; b'; c')$ trên thanh ray $d$ sao cho khoảng cách $AM$ ngắn nhất. Khi đó $a' + b' - c' = 34$.",
+     "Tọa độ phao tiêu $B$ thỏa mãn $a + b + c = 52,5$.",
+     "Khi xung laser truyền trong nước, vận tốc của nó thay đổi theo thời gian $t$ (đơn vị: ns) bởi hàm số $v(t) = 0,22 + 0,01t$ (m/ns), với $t \\ge 0$ là thời gian tính từ thời điểm xung laser chạm mặt nước. Khi đó, quãng đường tia laser đã đi được trong nước sau 10 ns kể từ khi chạm mặt nước là 2,475 mét."
+    ],
+    "dap_an": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "loi_giai": "a) Đúng: $\\overrightarrow{AC} = (5; 50; 100)$ nên vectơ chỉ phương $(1; 10; 20)$; đường thẳng qua $C(20; 60; 50)$ có phương trình chính tắc như đã cho. b) Sai: $B(17,5; 35; 0)$ nên $d: x = 17,5 + 2t$, $y = 35 + t$, $z = 5$; $AM$ ngắn nhất khi $\\overrightarrow{AM} \\perp \\vec{u}$, được $t = -6$, $M(5,5; 29; 5)$, $a' + b' - c' = 29,5 \\ne 34$. c) Đúng: $B$ là giao của $AC$ với $(Oxy)$: $z = 50 + 20t = 0 \\Rightarrow t = -2,5$, $B(17,5; 35; 0)$, $a + b + c = 52,5$. d) Sai: quãng đường $\\int_0^{10} (0,22 + 0,01t)\\,dt = 2,7$ m, không phải 2,475 m. Đáp án: ĐSĐS."
+   },
+   {
+    "so": 4,
+    "de": "Cho hàm số $f(x) = \\frac{4}{x} + x + 1$ với $x \\ne 0$.",
+    "menh_de": [
+     "$f(-4) = 2$.",
+     "Đạo hàm của hàm số đã cho là $f'(x) = \\frac{x^2 - 4}{x^2}$ với $x \\ne 0$.",
+     "Hàm số $f(x)$ có giá trị lớn nhất và giá trị nhỏ nhất trên đoạn $[1; 3]$ lần lượt bằng $M$, $m$. Khi đó $M - m = 1$.",
+     "Tổng các nghiệm của phương trình $f'(x) = 0$ bằng 4."
+    ],
+    "dap_an": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "a) Sai: $f(-4) = -1 - 4 + 1 = -4 \\ne 2$. b) Đúng: $f'(x) = -\\frac{4}{x^2} + 1 = \\frac{x^2 - 4}{x^2}$. c) Đúng: $f(1) = 6$, $f(2) = 5$, $f(3) = \\frac{16}{3}$ nên $M = 6$, $m = 5$, $M - m = 1$. d) Sai: $f'(x) = 0 \\Leftrightarrow x = \\pm 2$, tổng các nghiệm bằng 0. Đáp án: SĐĐS."
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Trong không gian $Oxyz$ (đơn vị trên các trục là mét), một kiến trúc sư cần lắp đặt một đèn chiếu sáng tại vị trí $A$ cho một phòng triển lãm. Điểm $A$ thay đổi trên một khung thép hình tròn là giao tuyến của mặt phẳng $(\\alpha): x + y - z + 4 = 0$ và mặt cầu $(S): (x - 1)^2 + (y - 1)^2 + (z - 2)^2 = 6$. Đèn phát ra luồng sáng có dạng hình nón với góc ở đỉnh bằng $60^\\circ$, trục của hình nón luôn vuông góc với mặt sàn $(P): x - 2y + 2z + 10 = 0$. Để đảm bảo mật độ ánh sáng tập trung cao nhất cho khu vực trưng bày dưới sàn, kiến trúc sư cần điều chỉnh đèn đến vị trí sao cho diện tích vùng chiếu sáng trên mặt sàn $(P)$ là nhỏ nhất. Hãy tính diện tích vùng chiếu sáng nhỏ nhất đó. (Không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười của m²).",
+    "dap_an": "26,2",
+    "loi_giai": "Mặt cầu tâm $I(1; 1; 2)$, $R = \\sqrt{6}$; $d(I, (\\alpha)) = \\frac{4}{\\sqrt{3}}$ nên đường tròn khung thép có bán kính $r = \\sqrt{6 - \\frac{16}{3}} = \\sqrt{\\frac{2}{3}}$, tâm $H\\left(-\\frac{1}{3}; -\\frac{1}{3}; \\frac{10}{3}\\right)$. Bán kính vùng sáng $R_s = h \\tan 30^\\circ = \\frac{h}{\\sqrt{3}}$ với $h = d(A, (P))$, diện tích $S = \\frac{\\pi h^2}{3}$. $d(H, (P)) = \\frac{17}{3}$; góc giữa $(\\alpha)$ và $(P)$ có $\\cos\\varphi = \\frac{1}{3}$, $\\sin\\varphi = \\frac{2\\sqrt{2}}{3}$ nên $h_{\\min} = \\frac{17}{3} - r\\sin\\varphi = \\frac{17}{3} - \\frac{2}{3} = 5$. Vậy $S_{\\min} = \\frac{25\\pi}{3} \\approx 26,2$ m². Đáp án: 26,2.",
+    "don_vi": "m²"
+   },
+   {
+    "so": 2,
+    "de": "Một nghệ nhân làm gốm thủ công tại địa phương đang sản xuất một dòng bình hoa gốm đặc biệt. Mỗi ngày, nghệ nhân này có thể sản xuất $x$ chiếc bình hoa ($1 \\le x \\le 18$, $x \\in \\mathbb{N}$). Tổng chi phí sản xuất $x$ bình hoa trong một ngày (bao gồm nguyên liệu, công thợ và lò nung), tính bằng đơn vị nghìn đồng, được xác định bởi hàm chi phí: $C(x) = x^3 - 3x^2 + 40x + 500$. Giả sử toàn bộ số bình hoa sản xuất ra trong ngày đều được các cửa hàng lưu niệm thu mua hết với giá cố định là 280 nghìn đồng/bình. Để đạt được lợi nhuận cao nhất, nghệ nhân này nên sản xuất bao nhiêu bình hoa mỗi ngày?",
+    "dap_an": "10",
+    "loi_giai": "Lợi nhuận $L(x) = 280x - C(x) = -x^3 + 3x^2 + 240x - 500$ (nghìn đồng). $L'(x) = -3x^2 + 6x + 240 = 0 \\Leftrightarrow x = 10$ (nhận) hoặc $x = -8$ (loại). $L(1) = -258$, $L(10) = 1200$, $L(18) = -1040$ nên lợi nhuận cao nhất khi sản xuất 10 bình mỗi ngày. Đáp án: 10.",
+    "don_vi": "bình"
+   },
+   {
+    "so": 3,
+    "de": "Cho dãy số $(u_n)$ với $u_n = C_{n+3}^{4}$ ($n = 1, 2, \\ldots, 80$). Người ta chọn ngẫu nhiên lần lượt hai bộ $A$ và $B$, mỗi bộ gồm ba số hạng liên tiếp của dãy số trên sao cho hai bộ không có chỉ số chung. Bộ $A$ được điền vào cột 1 và bộ $B$ được điền vào cột 2 của một bảng ô vuông kích thước $3 \\times 2$ sao cho các số hạng trong mỗi cột có chỉ số tăng dần từ trên xuống dưới. Biết xác suất để tổng các số hạng ở mỗi cột đều là số lẻ bằng $\\frac{a}{b}$ ($\\frac{a}{b}$ là phân số tối giản), hãy tính $a + b$.",
+    "dap_an": "1781",
+    "loi_giai": "Xét tính chẵn lẻ của $C_{n+3}^4$: trong mỗi chu kỳ 8 chỉ số, 4 số đầu là số lẻ, 4 số sau là số chẵn. Tổng ba số liên tiếp $S_k = u_k + u_{k+1} + u_{k+2}$ lẻ khi $k$ ở vị trí 1, 2, 4, 7 trong chu kỳ; có $3 \\cdot 10 + 9 = 39$ bộ ba có tổng lẻ. Số cách chọn lần lượt hai bộ ba rời nhau: $n(\\Omega) = 5700$; số cách chọn hai bộ đều có tổng lẻ và rời nhau là $A_{39}^2 - 29 \\cdot 2 = 1424$. Xác suất $= \\frac{1424}{5700} = \\frac{356}{1425}$ nên $a + b = 356 + 1425 = 1781$. Đáp án: 1781."
+   },
+   {
+    "so": 4,
+    "de": "Một khối đá có dạng hình lăng trụ tam giác đều $ABC.A'B'C'$ với cạnh đáy bằng 2 dm, khoảng cách từ điểm $A'$ đến mặt phẳng $(AB'C')$ bằng $\\frac{\\sqrt{3}}{2}$ dm. Tìm khoảng cách giữa hai mặt phẳng đáy của khối đá hình lăng trụ đã cho theo đơn vị dm.",
+    "dap_an": "1",
+    "loi_giai": "Kẻ $A'H \\perp B'C'$ tại $H$ và $A'K \\perp AH$ tại $K$ thì $A'K \\perp (AB'C')$ nên $A'K = \\frac{\\sqrt{3}}{2}$. Tam giác $A'B'C'$ đều cạnh 2 có $A'H = \\sqrt{3}$. Tam giác $AA'H$ vuông tại $A'$ với đường cao $A'K$: $\\frac{1}{A'K^2} = \\frac{1}{A'H^2} + \\frac{1}{AA'^2}$ cho $AA' = 1$ dm, cũng là khoảng cách giữa hai mặt đáy. Đáp án: 1.",
+    "don_vi": "dm"
+   },
+   {
+    "so": 5,
+    "de": "Để chuẩn bị quà tặng sinh nhật đặc biệt cho các thành viên trong câu lạc bộ nghệ thuật, người ta đặt hàng chế tác một vật phẩm chặn giấy bằng hợp kim cao cấp. Bề mặt của vật phẩm có dạng hai hình elip bằng nhau xếp chồng lên nhau. Biết mỗi elip có độ dài trục lớn bằng 8 cm, độ dài trục nhỏ bằng $\\frac{8}{\\sqrt{3}}$ cm; trục lớn của elip này vuông góc với trục lớn của elip kia tại giao điểm $O$ của chúng. Đường tròn $(O)$ đi qua các giao điểm của hai elip được vẽ lên bề mặt để phân chia các khu vực trang trí (như hình vẽ). Phần lõi bên trong đường tròn được dát đồng để khắc tên và lời chúc sinh nhật với chi phí 5000 đồng/cm². Các phần cánh hoa nằm phía ngoài đường tròn được đính đá Sapphire nhân tạo với chi phí 15000 đồng/cm². Hỏi tổng chi phí nguyên vật liệu để chế tác một vật phẩm quà tặng này là bao nhiêu nghìn đồng? (Không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+    "dap_an": "329",
+    "loi_giai": "Đặt hệ trục với elip $(E_1): \\frac{x^2}{16} + \\frac{3y^2}{16} = 1$. Giao điểm hai elip nằm trên $y = x$, hoành độ $x = \\pm 2$; đường tròn qua các giao điểm có $R^2 = 8$, diện tích lõi $S_1 = 8\\pi$ cm². Diện tích 4 cánh hoa $S_2 = 8\\left(\\int_2^4 \\sqrt{\\frac{16 - x^2}{3}}\\,dx - \\int_{\\sqrt{2}}^2 \\sqrt{8 - x^2}\\,dx\\right) \\approx 13,5616$ cm². Tổng chi phí $5000 \\cdot 8\\pi + 15000 \\cdot 13,5616 \\approx 329088$ đồng $\\approx 329$ nghìn đồng. Đáp án: 329.",
+    "don_vi": "nghìn đồng"
+   },
+   {
+    "so": 6,
+    "de": "Bác Minh mua một chiếc ti vi tại một cửa hàng với giá 21,5 triệu đồng và đã trả trước 10 triệu đồng ngay khi nhận ti vi. Số tiền còn lại bác lựa chọn trả góp trong vòng 12 tháng với lãi suất 3,5%/tháng theo hình thức lãi kép trên dư nợ giảm dần, tiền lãi được tính dựa trên số dư nợ thực tế tại thời điểm tính lãi. Biết rằng, vào cuối mỗi tháng, bác Minh phải trả cho cửa hàng một số tiền không đổi là $m$ triệu đồng để sau đúng 12 tháng thì hết nợ. Giá trị của $m$ bằng bao nhiêu? (Không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm).",
+    "dap_an": "1,19",
+    "loi_giai": "Số tiền vay $A = 11,5$ triệu đồng, lãi suất $r = 3,5\\%$/tháng. Dư nợ sau 12 tháng: $T_{12} = A(1+r)^{12} - m \\cdot \\frac{(1+r)^{12} - 1}{r} = 0$ nên $m = \\frac{A(1+r)^{12} r}{(1+r)^{12} - 1} \\approx 1,19$ triệu đồng. Đáp án: 1,19.",
+    "don_vi": "triệu đồng"
+   }
+  ]
+ },
+ "partMax": {
+  "I": 3.0,
+  "II": 4,
+  "III": 3.0
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (12 câu · tối đa 3 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "12 câu · 0,25 điểm/câu · tối đa 3 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 3 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,5 điểm/câu · tối đa 3 điểm"
+  }
+ },
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>. Đáp án và lời giải: loigiaihay.com (nguồn trung gian), chưa qua phản biện độc lập.",
+ "briefSub": "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT. Đáp án và lời giải: loigiaihay.com (nguồn trung gian), chưa qua phản biện độc lập.",
+ "ghi_chu": "Đề thi thử tốt nghiệp THPT năm 2026 môn Toán, Sở GD&ĐT Vĩnh Long, mã 0101 theo tên file/brief (trang bìa PDF không in mã đề và thời gian làm bài nên thoi_gian_phut để null), 22 câu (Phần I 12 câu, Phần II 4 câu, Phần III 6 câu). Nguồn: file PDF gốc (md5 820f06b4, 21 trang) do loigiaihay.com sưu tầm, gồm đề và hướng dẫn giải chi tiết của loigiaihay; đáp án lấy từ bảng đáp án trong phần hướng dẫn giải, lời giải rút gọn theo hướng dẫn đó. Chưa qua phản biện độc lập. Lưu ý Phần III Câu 2: bảng đáp án ghi 10 (số bình mỗi ngày), dòng \"Đáp án: 1200\" trong lời giải là lợi nhuận cao nhất (nghìn đồng) — file ghi đáp án 10 theo câu hỏi."
+}

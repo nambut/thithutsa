@@ -1,0 +1,290 @@
+{
+ "id": "thpt-toan-2026-thu-so-tuyen-quang-lan1",
+ "title": "Thi thử TN THPT 2026 (Lần 1) — Sở GD&ĐT Tuyên Quang",
+ "durationMinutes": null,
+ "parts": {
+  "I": [
+   {
+    "so": 1,
+    "de": "Cho hình chóp $SABC$ có $SA$ vuông góc với mặt phẳng $(ABC)$, $SA = a\\sqrt{2}$, $AB = a\\sqrt{2}$ (xem hình dưới). Góc giữa đường thẳng $SB$ và mặt phẳng $(ABC)$ bằng",
+    "lua_chon": [
+     "$45^\\circ$.",
+     "$30^\\circ$.",
+     "$90^\\circ$.",
+     "$60^\\circ$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "$AB$ là hình chiếu của $SB$ lên $(ABC)$ nên góc cần tìm là $\\widehat{SBA}$; tam giác $SAB$ vuông tại $A$ có $\\tan\\widehat{SBA} = \\frac{SA}{AB} = 1$ nên góc bằng $45^\\circ$. Chọn đáp án A."
+   },
+   {
+    "so": 2,
+    "de": "Tập xác định của hàm số $y = \\tan x$ là",
+    "lua_chon": [
+     "$\\mathbb{R} \\setminus \\{0\\}$.",
+     "$\\mathbb{R}$.",
+     "$\\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$.",
+     "$\\mathbb{R} \\setminus \\{k\\pi \\mid k \\in \\mathbb{Z}\\}$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "$y = \\tan x = \\frac{\\sin x}{\\cos x}$ xác định khi $\\cos x \\ne 0 \\Leftrightarrow x \\ne \\frac{\\pi}{2} + k\\pi$. Chọn đáp án C."
+   },
+   {
+    "so": 3,
+    "de": "Tiệm cận xiên của đồ thị hàm số $y = x + 1 - \\frac{1}{x - 2}$ là đường thẳng có phương trình",
+    "lua_chon": [
+     "$y = x$.",
+     "$x = 2$.",
+     "$y = 1$.",
+     "$y = x + 1$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "$\\lim_{x \\to \\pm\\infty} [y - (x + 1)] = \\lim_{x \\to \\pm\\infty} \\frac{-1}{x - 2} = 0$ nên tiệm cận xiên là $y = x + 1$. Chọn đáp án D."
+   },
+   {
+    "so": 4,
+    "de": "Cho hai vectơ $\\vec{a}$ và $\\vec{b}$ cùng hướng và khác vectơ $\\vec{0}$. Phát biểu nào sau đây là đúng?",
+    "lua_chon": [
+     "$\\vec{a} \\cdot \\vec{b} = -1$.",
+     "$\\vec{a} \\cdot \\vec{b} = 0$.",
+     "$\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}|$.",
+     "$\\vec{a} \\cdot \\vec{b} = -|\\vec{a}| \\cdot |\\vec{b}|$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Hai vectơ cùng hướng nên góc giữa chúng bằng $0^\\circ$: $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos 0^\\circ = |\\vec{a}||\\vec{b}|$. Chọn đáp án C."
+   },
+   {
+    "so": 5,
+    "de": "Họ nguyên hàm của hàm số $f(x) = 2^x - x$ là",
+    "lua_chon": [
+     "$\\frac{2^{x+1}}{x+1} - \\frac{x^2}{2} + C$.",
+     "$\\frac{2^x}{\\ln 2} - \\frac{x^2}{2} + C$.",
+     "$x \\cdot 2^{x-1} - \\frac{x^2}{2} + C$.",
+     "$\\frac{2^x}{x} - \\frac{x^2}{2} + C$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "$\\int (2^x - x)\\,dx = \\frac{2^x}{\\ln 2} - \\frac{x^2}{2} + C$. Chọn đáp án B."
+   },
+   {
+    "so": 6,
+    "de": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau. [Bảng biến thiên: $x$ từ $-\\infty$ đến $-1$, đến $3$, đến $+\\infty$; $y'$ dương trên $(-\\infty; -1)$, bằng 0 tại $x = -1$, âm trên $(-1; 3)$, bằng 0 tại $x = 3$, dương trên $(3; +\\infty)$; $y$ tăng từ $-\\infty$ lên $6$, giảm xuống $-26$, rồi tăng lên $+\\infty$] Hàm số đã cho nghịch biến trên khoảng nào sau đây?",
+    "lua_chon": [
+     "$(-26; 6)$.",
+     "$(-\\infty; -1)$.",
+     "$(3; +\\infty)$.",
+     "$(-1; 2)$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Hàm số nghịch biến trên $(-1; 3)$ (nơi $y' < 0$), nên cũng nghịch biến trên khoảng con $(-1; 2)$. Chọn đáp án D."
+   },
+   {
+    "so": 7,
+    "de": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt phẳng $(\\alpha): 3x + 2y - 4z + 1 = 0$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $(\\alpha)$?",
+    "lua_chon": [
+     "$\\overrightarrow{n_3} = (-3; 2; -4)$.",
+     "$\\overrightarrow{n_2} = (3; 2; 4)$.",
+     "$\\overrightarrow{n_1} = (3; -2; -4)$.",
+     "$\\overrightarrow{n_4} = (3; 2; -4)$."
+    ],
+    "dap_an": "D",
+    "loi_giai": "Mặt phẳng $ax + by + cz + d = 0$ có vectơ pháp tuyến $(a; b; c)$, ở đây là $(3; 2; -4)$. Chọn đáp án D."
+   },
+   {
+    "so": 8,
+    "de": "Thống kê điểm thi đánh giá năng lực của 120 học sinh một trường THPT được cho ở bảng sau. [Bảng: Điểm [0; 20) có 25 học sinh; [20; 40) có 35; [40; 60) có 37; [60; 80) có 15; [80; 100) có 8] Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên thuộc nửa khoảng nào sau đây?",
+    "lua_chon": [
+     "$[40; 60)$.",
+     "$[20; 40)$.",
+     "$[60; 80)$.",
+     "$[0; 20)$."
+    ],
+    "dap_an": "B",
+    "loi_giai": "$120 : 4 = 30$ và $25 < 30 < 25 + 35$ nên tứ phân vị thứ nhất thuộc nửa khoảng $[20; 40)$. Chọn đáp án B."
+   },
+   {
+    "so": 9,
+    "de": "Cho cấp số cộng $(u_n)$ có $u_1 = 1$ và công sai $d = 3$. Giá trị của $u_4$ bằng",
+    "lua_chon": [
+     "$10$.",
+     "$13$.",
+     "$27$.",
+     "$4$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "$u_4 = u_1 + 3d = 1 + 3 \\cdot 3 = 10$. Chọn đáp án A."
+   },
+   {
+    "so": 10,
+    "de": "Tập nghiệm $S$ của phương trình $\\sin x = 1$ là",
+    "lua_chon": [
+     "$S = \\{k2\\pi \\mid k \\in \\mathbb{Z}\\}$.",
+     "$S = \\{k\\pi \\mid k \\in \\mathbb{Z}\\}$.",
+     "$S = \\left\\{\\frac{\\pi}{2} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$.",
+     "$S = \\left\\{-\\frac{\\pi}{2} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "$\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2} + k2\\pi$, $k \\in \\mathbb{Z}$. Chọn đáp án C."
+   },
+   {
+    "so": 11,
+    "de": "Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(2; -4; 3)$ và $B(2; 2; 9)$. Trung điểm của đoạn $AB$ có tọa độ là",
+    "lua_chon": [
+     "$(2; -1; 6)$.",
+     "$(0; 6; 6)$.",
+     "$(4; -2; 12)$.",
+     "$(0; 3; 3)$."
+    ],
+    "dap_an": "A",
+    "loi_giai": "Trung điểm $I\\left(\\frac{2+2}{2}; \\frac{-4+2}{2}; \\frac{3+9}{2}\\right) = (2; -1; 6)$. Chọn đáp án A."
+   },
+   {
+    "so": 12,
+    "de": "Trong mặt phẳng với hệ tọa độ $Oxy$, diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = x^2 - 2x$, trục hoành và hai đường thẳng $x = -1$, $x = 3$ được xác định bằng công thức",
+    "lua_chon": [
+     "$S = \\pi \\int_{-1}^{3} |x^2 - 2x|\\,dx$.",
+     "$S = \\pi \\int_{-1}^{3} (x^2 - 2x)^2\\,dx$.",
+     "$S = \\int_{-1}^{3} |x^2 - 2x|\\,dx$.",
+     "$S = \\left|\\int_{-1}^{3} (x^2 - 2x)\\,dx\\right|$."
+    ],
+    "dap_an": "C",
+    "loi_giai": "Diện tích hình phẳng $S = \\int_{-1}^{3} |x^2 - 2x|\\,dx$. Chọn đáp án C."
+   }
+  ],
+  "II": [
+   {
+    "so": 1,
+    "de": "Một hộp chứa các viên bi có kích thước và khối lượng như nhau gồm 5 viên bi trắng, 6 viên bi đỏ và 8 viên bi xanh. Lấy ngẫu nhiên đồng thời 5 viên bi từ hộp, trong đó có $x$ viên bi trắng, $y$ viên bi đỏ và $z$ viên bi xanh.",
+    "menh_de": [
+     "Số phần tử của không gian mẫu là $n(\\Omega) = C_{19}^{5}$.",
+     "Xác suất lấy được 5 viên bi đều màu xanh là $\\frac{1}{2907}$.",
+     "Xác suất lấy được 5 viên bi có ít nhất một viên bi màu xanh nhỏ hơn 0,94.",
+     "Xác suất lấy được 5 viên đủ cả ba màu, đồng thời ba số $x - y$, $y - z$, $z - x$ theo thứ tự lập thành cấp số cộng bằng $\\frac{215}{969}$."
+    ],
+    "dap_an": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "loi_giai": "a) Đúng: hộp có $5 + 6 + 8 = 19$ viên, $n(\\Omega) = C_{19}^{5}$. b) Sai: xác suất 5 viên đều xanh là $\\frac{C_8^5}{C_{19}^5} = \\frac{14}{2907}$. c) Sai: xác suất không có viên xanh là $\\frac{C_{11}^5}{C_{19}^5} = \\frac{77}{1938}$ nên xác suất ít nhất một viên xanh $\\approx 0,96 > 0,94$. d) Đúng: cấp số cộng cho $2(y - z) = (x - y) + (z - x)$, tức $y = z$; cùng $x + y + z = 5$ được $(x; y; z) = (3; 1; 1)$ hoặc $(1; 2; 2)$, số cách $480 + 2100 = 2580$, xác suất $\\frac{2580}{C_{19}^5} = \\frac{215}{969}$. Đáp án: ĐSSĐ."
+   },
+   {
+    "so": 2,
+    "de": "Cho hàm số $f(x) = 2x^3 - 3x^2 + 1$.",
+    "menh_de": [
+     "Diện tích hình phẳng giới hạn bởi đồ thị hàm số đã cho, trục hoành và hai đường thẳng $x = 0$, $x = 2$ bằng 2.",
+     "Hàm số đã cho có một nguyên hàm là hàm số $G(x) = \\frac{x^4}{2} - x^3 + x$.",
+     "$F(x)$ là một nguyên hàm của hàm số đã cho thoả mãn $F(2) = 2$, khi đó $F(-1) = \\frac{1}{2}$.",
+     "Với $a \\in [-1; 2]$, hàm số $H(a) = \\int_{-1}^{a} f(x)\\,dx$ đạt giá trị lớn nhất tại $a = 1$."
+    ],
+    "dap_an": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "loi_giai": "a) Đúng: $S = \\int_0^2 |2x^3 - 3x^2 + 1|\\,dx = 2$. b) Đúng: $\\int f(x)\\,dx = \\frac{x^4}{2} - x^3 + x + C$. c) Đúng: $F(2) = 2$ cho $C = 0$ nên $F(-1) = \\frac{1}{2} + 1 - 1 = \\frac{1}{2}$. d) Sai: $H(a) = \\frac{a^4}{2} - a^3 + a - \\frac{1}{2}$, $H(-1) = 0$, $H(1) = 0$, $H(2) = \\frac{3}{2}$ nên giá trị lớn nhất đạt tại $a = 2$. Đáp án: ĐĐĐS."
+   },
+   {
+    "so": 3,
+    "de": "Mô hình toán học sau đây được sử dụng trong quan sát chuyển động của một vật. Trong không gian với hệ tọa độ $Oxyz$ có $\\vec{i}$, $\\vec{j}$, $\\vec{k}$ lần lượt là các vectơ đơn vị trên các trục $Ox$, $Oy$, $Oz$ và độ dài của mỗi vectơ đơn vị đó bằng 1 kilômét. Một tên lửa phóng từ vị trí gốc toạ độ $O$ theo hướng và vận tốc không đổi. Tên lửa bay từ điểm $O(0; 0; 0)$ đến điểm $A(140; 60; 6)$ trong 8 phút.",
+    "menh_de": [
+     "Sau 8 phút kể từ lúc phóng, tên lửa bay được quãng đường 152,4 km (làm tròn kết quả đến hàng phần chục).",
+     "Sau đúng 4 phút kể từ lúc phóng, độ cao của tên lửa là 3 km.",
+     "Tọa độ của tên lửa sau 12 phút kể từ lúc phóng là $(210; 90; 12)$.",
+     "Gọi $(P)$ là mặt phẳng chứa quỹ đạo bay của tên lửa và vuông góc với mặt phẳng $Oxy$. Phương trình mặt phẳng $P$ là $3x - 8y = 0$."
+    ],
+    "dap_an": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "loi_giai": "a) Đúng: $OA = \\sqrt{140^2 + 60^2 + 6^2} \\approx 152,4$ km. b) Đúng: sau 4 phút tên lửa ở trung điểm $I(70; 30; 3)$ của $OA$, độ cao 3 km. c) Sai: sau 12 phút tọa độ là $\\frac{3}{2}(140; 60; 6) = (210; 90; 9)$. d) Sai: $(P)$ chứa hướng $(70; 30; 3)$ và $\\vec{k}$ nên pháp tuyến $[\\vec{u}, \\vec{k}] = (-30; 70; 0)$, phương trình $3x - 7y = 0$. Đáp án: ĐĐSS."
+   },
+   {
+    "so": 4,
+    "de": "Cho hàm số $f(x) = 92 - 20\\ln(x + 1)$.",
+    "menh_de": [
+     "Tập xác định của hàm số đã cho là $D = (-1; +\\infty)$.",
+     "Bất phương trình $f(x) \\ge 36$ có đúng 15 nghiệm nguyên.",
+     "Hàm số đã cho đồng biến trên khoảng $(-1; +\\infty)$.",
+     "Giá trị lớn nhất của hàm số $g(x) = f(x) + 5x$ trên đoạn $[1; 4]$ bằng $107 - 40\\ln 2$."
+    ],
+    "dap_an": [
+     true,
+     false,
+     false,
+     false
+    ],
+    "loi_giai": "a) Đúng: điều kiện $x + 1 > 0$. b) Sai: $f(x) \\ge 36 \\Leftrightarrow \\ln(x + 1) \\le \\frac{14}{5} \\Leftrightarrow x \\le e^{14/5} - 1 \\approx 15,4$, có 16 nghiệm nguyên từ 0 đến 15. c) Sai: $f'(x) = \\frac{-20}{x + 1} < 0$ nên hàm số nghịch biến. d) Sai: $g'(x) = 0$ tại $x = 3$; $g(1) \\approx 83,1$, $g(3) \\approx 79,3$, $g(4) \\approx 79,8$ nên giá trị lớn nhất là $g(1) = 97 - 20\\ln 2$. Đáp án: ĐSSS."
+   }
+  ],
+  "III": [
+   {
+    "so": 1,
+    "de": "Ông An đang xây một ngôi nhà, trong quá trình xây phải đổ bê tông cho một mái vát để lợp ngói. Ông tính toán việc ghép cốt pha đi qua điểm $B$ trên một chân tường và điểm $C$ trên cột góc nhà, đồng thời mặt ghép cốt pha phải đi qua điểm $A$ trên chân tường còn lại cách điểm $O$ ở góc giao hai chân tường một khoảng 5 m, ông cũng tận dụng một chiếc cột có sẵn để chống mặt ghép (xem hình dưới). Biết rằng hai bức tường được xây vuông góc với nhau, mỗi bức tường đều vuông góc với sàn mái nhà, cột có chiều cao 1 m và cách hai bức tường với cùng khoảng cách 1 m (đỉnh cột là điểm $M$). Diện tích nhỏ nhất của khung ghép cốt pha $ABC$ là bao nhiêu mét vuông (làm tròn kết quả đến hàng phần trăm)?",
+    "dap_an": "9,38",
+    "loi_giai": "Đặt hệ trục $Oxyz$ với $A(5; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$, $M(1; 1; 1)$. Mặt phẳng $(ABC)$: $\\frac{x}{5} + \\frac{y}{b} + \\frac{z}{c} = 1$; $M \\in (ABC)$ cho $c = \\frac{5b}{4b - 5}$. Diện tích $S_{ABC} = \\frac{1}{2}\\sqrt{(bc)^2 + 25c^2 + 25b^2}$ đạt nhỏ nhất tại $b = 2,5$, $S = 9,375 \\approx 9,38$ m². Đáp án: 9,38.",
+    "don_vi": "m²"
+   },
+   {
+    "so": 2,
+    "de": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$, $BC = 2\\sqrt{3}$, $AB = \\sqrt{3}$. Khoảng cách giữa đường thẳng $AA'$ và mặt phẳng $(BCC'B')$ bằng bao nhiêu?",
+    "dap_an": "1,5",
+    "loi_giai": "Tam giác $ABC$ vuông tại $A$: $AC = \\sqrt{BC^2 - AB^2} = \\sqrt{12 - 3} = 3$. Đường cao $AH$ của tam giác vuông thỏa $AH \\perp (BCC'B')$ và $AA' \\parallel (BCC'B')$ nên khoảng cách cần tìm là $AH = \\frac{AB \\cdot AC}{BC} = \\frac{\\sqrt{3} \\cdot 3}{2\\sqrt{3}} = 1,5$. Đáp án: 1,5."
+   },
+   {
+    "so": 3,
+    "de": "Để gây quỹ từ thiện, câu lạc bộ thiện nguyện của một trường THPT tổ chức hoạt động bán hàng với hai mặt hàng là trà sữa và bánh ngọt. Câu lạc bộ thiết kế hai thực đơn. Thực đơn 1 có giá 40 nghìn đồng, bao gồm hai ly trà sữa và một chiếc bánh ngọt. Thực đơn 2 có giá 65 nghìn đồng, bao gồm ba ly trà sữa và hai chiếc bánh ngọt. Biết rằng câu lạc bộ chỉ làm được không quá 180 ly trà sữa và 110 chiếc bánh ngọt. Số tiền lớn nhất mà câu lạc bộ có thể nhận được sau khi bán hết hàng bằng bao nhiêu nghìn đồng?",
+    "dap_an": "3800",
+    "loi_giai": "Gọi $x$, $y$ là số thực đơn 1, 2 bán được: $x, y \\ge 0$, $2x + 3y \\le 180$, $x + 2y \\le 110$. Miền nghiệm là tứ giác với các đỉnh $(0; 0)$, $(0; 55)$, $(30; 40)$, $(90; 0)$; tiền thu $F = 40x + 65y$ đạt lớn nhất $F(30; 40) = 3800$ nghìn đồng. Đáp án: 3800.",
+    "don_vi": "nghìn đồng"
+   },
+   {
+    "so": 4,
+    "de": "Người ta dự định trồng hoa để trang trí vào phần tô đậm trong hình vẽ dưới đây. Biết rằng phần tô đậm là diện tích hình phẳng giới hạn bởi đồ thị hai hàm số $y = f(x) = ax^3 + bx^2 + cx + 6$ và $y = g(x) = -bx^2 + mx + n$ trong đó $a, b, c, m, n \\in \\mathbb{R}$. Biết đồ thị hai hàm số đã cho cắt nhau tại các điểm có hoành độ lần lượt bằng $-2$; $1$; $3$. Chi phí trồng hoa là 150000 đồng/m² và đơn vị trên mỗi trục tọa độ là mét. Tổng chi phí để trồng hoa theo dự định là bao nhiêu nghìn đồng (làm tròn kết quả đến hàng đơn vị)?",
+    "dap_an": "3163",
+    "loi_giai": "Hiệu $h(x) = f(x) - g(x) = ax^3 + 2bx^2 + (c - m)x + (6 - n) = a(x + 2)(x - 1)(x - 3)$ nên $6 - n = 6a$. Đồ thị $g$ đi qua gốc tọa độ nên $n = 0$, suy ra $a = 1$, $h(x) = x^3 - 2x^2 - 5x + 6$. Diện tích phần tô đậm $\\int_{-2}^{3} |h(x)|\\,dx \\approx 21,08$ m², chi phí $150 \\times 21,08 \\approx 3163$ nghìn đồng. Đáp án: 3163.",
+    "don_vi": "nghìn đồng"
+   },
+   {
+    "so": 5,
+    "de": "Một khu chung cư có 120 căn hộ cho thuê. Người quản lí của khu chung cư nhận thấy rằng nếu giá thuê một căn hộ là 7 triệu đồng một tháng thì tất cả các căn hộ đều sẽ có người thuê. Một cuộc khảo sát thị trường cho thấy, trung bình cứ mỗi lần tăng giá thuê một căn hộ mỗi tháng thêm 250 nghìn đồng thì sẽ có thêm ba căn hộ bị bỏ trống. Người quản lí nên đặt giá thuê mỗi căn hộ là bao nhiêu triệu đồng một tháng để doanh thu một tháng là lớn nhất?",
+    "dap_an": "8,5",
+    "loi_giai": "Sau $x$ lần tăng giá: giá thuê $7 + 0,25x$ triệu đồng, số căn cho thuê $120 - 3x$, doanh thu $D(x) = (7 + 0,25x)(120 - 3x) = -0,75x^2 + 9x + 840$ đạt lớn nhất tại $x = 6$. Giá thuê nên đặt là $7 + 0,25 \\cdot 6 = 8,5$ triệu đồng/tháng. Đáp án: 8,5.",
+    "don_vi": "triệu đồng"
+   },
+   {
+    "so": 6,
+    "de": "Gọi $S$ là tập hợp tất cả các số tự nhiên có 6 chữ số khác nhau được lập từ các chữ số 1, 2, 3, 4, 5, 6. Lấy ngẫu nhiên một số thuộc $S$, gọi $T$ là xác suất số lấy được là số lẻ đồng thời tổng của ba chữ số đầu lớn hơn tổng của ba chữ số cuối một đơn vị. Giá trị của $230T$ bằng bao nhiêu?",
+    "dap_an": "23",
+    "loi_giai": "$n(S) = 6! = 720$. Tổng ba chữ số đầu $X$ và ba chữ số cuối $Y$ thỏa $X + Y = 21$, $X = Y + 1$ nên $X = 11$, $Y = 10$. Liệt kê theo chữ số cuối lẻ (1, 3, 5) được 6 bộ ba chữ số cuối có tổng 10, mỗi bộ cho $3! \\cdot 2! = 12$ số, tổng 72 số. $T = \\frac{72}{720} = \\frac{1}{10}$ nên $230T = 23$. Đáp án: 23."
+   }
+  ]
+ },
+ "partMax": {
+  "I": 3.0,
+  "II": 4,
+  "III": 3.0
+ },
+ "partInfo": {
+  "I": {
+   "full": "Phần I — Trắc nghiệm (12 câu · tối đa 3 điểm)",
+   "short": "Phần I — Trắc nghiệm",
+   "desc": "12 câu · 0,25 điểm/câu · tối đa 3 điểm"
+  },
+  "II": {
+   "full": "Phần II — Đúng / Sai (4 câu · tối đa 4 điểm)",
+   "short": "Phần II — Đúng / Sai",
+   "desc": "4 câu, mỗi câu 4 ý · đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm · tối đa 4 điểm"
+  },
+  "III": {
+   "full": "Phần III — Trả lời ngắn (6 câu · tối đa 3 điểm)",
+   "short": "Phần III — Trả lời ngắn",
+   "desc": "6 câu · 0,5 điểm/câu · tối đa 3 điểm"
+  }
+ },
+ "scoreNote": "Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>. Đáp án và lời giải: loigiaihay.com (nguồn trung gian), chưa qua phản biện độc lập.",
+ "briefSub": "Đề Toán kỳ thi tốt nghiệp THPT năm 2026 — chấm theo thang điểm 10 của kỳ thi TN THPT, không chấm IRT. Đáp án và lời giải: loigiaihay.com (nguồn trung gian), chưa qua phản biện độc lập.",
+ "ghi_chu": "Đề thi thử tốt nghiệp THPT lần 1 năm 2026 môn Toán, Sở GD&ĐT Tuyên Quang, 22 câu (Phần I 12 câu, Phần II 4 câu, Phần III 6 câu). Nguồn: file PDF gốc (md5 6d22b432, 20 trang) do loigiaihay.com sưu tầm, gồm đề và hướng dẫn giải chi tiết của loigiaihay; đáp án lấy từ bảng đáp án trong phần hướng dẫn giải, lời giải rút gọn theo hướng dẫn đó. Bìa PDF không in mã đề và thời gian làm bài nên ma_de để trống, thoi_gian_phut để null. Chưa qua phản biện độc lập. Lưu ý Phần III Câu 2: bảng đáp án in \"1,51\" (lỗi in), dòng Đáp án trong lời giải là 1,5 — file ghi 1,5."
+}
