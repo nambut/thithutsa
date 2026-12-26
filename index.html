@@ -679,6 +679,29 @@
       .thpt-matrix { display: inline-block; vertical-align: middle; border-left: 2px solid currentColor; border-right: 2px solid currentColor; border-radius: 6px; padding: 2px 8px; margin: 0 2px; text-align: left; }
       .thpt-case-row { display: block; }
       .thpt-vec { text-decoration: overline; }
+      /* Vectơ: mũi tên vẽ bằng CSS trên chữ (không phụ thuộc glyph
+         U+20D7 của font — font thiếu glyph thì mũi tên lệch/mất). */
+      .math-vec { position: relative; display: inline-block; padding-top: .42em; line-height: 1.05; white-space: nowrap; }
+      .math-vec::before { content: ""; position: absolute; top: .16em; left: 0; right: .1em; border-top: 1.5px solid currentColor; }
+      .math-vec::after { content: ""; position: absolute; top: .015em; right: 0; border-left: .34em solid currentColor; border-top: .17em solid transparent; border-bottom: .17em solid transparent; }
+      .math-over { text-decoration: overline; }
+      .math-under { text-decoration: underline; }
+      /* Tổ hợp/chỉnh hợp C_n^k, A_n^k: chỉ số trên/dưới thẳng cột. */
+      .math-comb { display: inline-flex; align-items: center; white-space: nowrap; }
+      .math-comb-scripts { display: inline-flex; flex-direction: column; line-height: 1.05; font-size: .74em; margin-left: 1px; text-align: left; }
+      .math-comb-scripts sup, .math-comb-scripts sub { font-size: 1em; line-height: 1.05; }
+      .math-overset { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.05; vertical-align: middle; }
+      .math-overset sup { font-size: .72em; line-height: 1; }
+      .math-binom { display: inline-flex; align-items: center; white-space: nowrap; }
+      /* Bảng thật + ảnh THPT (cơ chế bang/anh trong JSON đề). */
+      .thpt-table-wrap { overflow-x: auto; margin: 10px 0 14px; }
+      .thpt-table { border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+      .thpt-table caption { text-align: left; font-weight: 700; padding: 0 0 6px; }
+      .thpt-table th, .thpt-table td { border: 1px solid var(--line, #cbd5e1); padding: 6px 10px; text-align: center; vertical-align: middle; }
+      .thpt-table th { background: rgba(20,93,160,.08); font-weight: 700; }
+      .thpt-table td:first-child, .thpt-table th:first-child { text-align: left; }
+      .thpt-fig { margin: 10px 0 14px; }
+      .thpt-fig figcaption { font-size: 13.5px; color: var(--muted, #64748b); margin-top: 4px; }
       .thpt-input-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
       .thpt-input-row .fill-input { flex: 1 1 220px; width: auto; }
       .thpt-unit { color: var(--muted); font-weight: 700; font-size: 15px; }
@@ -2114,9 +2137,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
        nên an toàn như trước. */
     var MATH_GREEK = {
       alpha: "α", beta: "β", gamma: "γ", theta: "θ", lambda: "λ",
-      Delta: "Δ", delta: "δ", phi: "φ", pi: "π", omega: "ω", mu: "μ", sigma: "σ"
+      Delta: "Δ", delta: "δ", phi: "φ", pi: "π", omega: "ω", mu: "μ", sigma: "σ",
+      epsilon: "ε", rho: "ρ", nu: "ν", xi: "ξ", tau: "τ", chi: "χ", psi: "ψ",
+      zeta: "ζ", eta: "η", kappa: "κ", Phi: "Φ", Omega: "Ω", Gamma: "Γ",
+      Lambda: "Λ", Sigma: "Σ", Theta: "Θ", Psi: "Ψ"
     };
-    var MATH_SYMBOLS = "√∫ΣπΔαβγθλφ∈∀≤≥≠∞·×→←±°";
+    var MATH_SYMBOLS = "√∫ΣπΔαβγθλφ∈∉∀∃≤≥≠∞·×→←↑↓↗↘±°∏∑⊥∥∠∪∩⊂⊃⊆⊇∅⇔⇒⟶′∝∇∂∨∧ℓℝℕℤℚℂΩΦ";
     function mathReadGroup(s, i, open, close) {
       var depth = 0;
       for (var j = i; j < s.length; j++) {
@@ -2310,7 +2336,303 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       return out;
     }
-    function fmtMath(text) {
+    /* ===== LaTeX dùng chung (26/12): $...$ / $$...$$ / lệnh trần =====
+       Trước đây chỉ thptFmt (THPT) dịch LaTeX; fmtMath (TSA/HSA/V-ACT/
+       Học Toán/Học Lý/Ôn tập/bot) để nguyên $ \frac \overrightarrow…
+       nên V-ACT + mọi câu LaTeX ngoài THPT hiện thô. Nay một bộ dịch
+       duy nhất nằm ở đây, fmtMath bọc quanh fmtMathPlain, thptFmt
+       ủy quyền về fmtMath — mọi đường hiển thị hưởng cùng cơ chế.
+       Vectơ vẽ mũi tên CSS (.math-vec), tổ hợp/chỉnh hợp thẳng cột
+       (.math-comb), PUA font Symbol map sang Unicode. */
+    var MATH_PUA = {
+      "\uF02B": "+", "\uF02D": "−", "\uF03D": "=", "\uF03C": "<", "\uF03E": ">",
+      "\uF028": "(", "\uF029": ")", "\uF05B": "[", "\uF05D": "]",
+      "\uF07B": "{", "\uF07D": "}", "\uF07C": "|", "\uF02F": "/", "\uF05C": "\\",
+      "\uF061": "α", "\uF062": "β", "\uF067": "γ", "\uF064": "δ", "\uF065": "ε",
+      "\uF07A": "ζ", "\uF068": "η", "\uF071": "θ", "\uF06C": "λ", "\uF06D": "μ",
+      "\uF06E": "ν", "\uF078": "ξ", "\uF070": "π", "\uF072": "ρ", "\uF073": "σ",
+      "\uF074": "τ", "\uF075": "υ", "\uF066": "φ", "\uF063": "χ", "\uF079": "ψ",
+      "\uF077": "ω", "\uF044": "Δ", "\uF046": "Φ", "\uF047": "Γ", "\uF04C": "Λ",
+      "\uF050": "Π", "\uF053": "Σ", "\uF051": "Θ", "\uF058": "Ξ", "\uF059": "Ψ",
+      "\uF057": "Ω", "\uF0A3": "≤", "\uF0B3": "≥", "\uF0B9": "≠", "\uF0BB": "≈",
+      "\uF0BA": "≡", "\uF0A5": "∞", "\uF0CE": "∈", "\uF0CF": "∉", "\uF022": "∀",
+      "\uF024": "∃", "\uF0D6": "√", "\uF0F2": "∫", "\uF0E5": "∑", "\uF0D5": "∏",
+      "\uF0DE": "⇒", "\uF0DB": "⇔", "\uF0AE": "→", "\uF0AC": "←", "\uF0AD": "↑",
+      "\uF0AF": "↓", "\uF0AB": "↔", "\uF0A1": "⊥", "\uF0D7": "·", "\uF0B4": "×",
+      "\uF0B1": "±", "\uF0B8": "÷", "\uF0C7": "∩", "\uF0C8": "∪", "\uF0CC": "⊂",
+      "\uF0C9": "⊃", "\uF0CD": "⊆", "\uF0CA": "⊇", "\uF0C6": "∅", "\uF0D0": "∠",
+      "\uF0B0": "°", "\uF0A2": "′", "\uF0B7": "•", "\uF0BC": "…", "\uF0D1": "∇",
+      "\uF0B6": "∂", "\uF0C4": "⊗", "\uF0C5": "⊕", "\uF0DF": "∝",
+      "\uF0E6": "(", "\uF0E7": "(", "\uF0E8": "(", "\uF0E9": "[", "\uF0EA": "[",
+      "\uF0EB": "[", "\uF0EC": "{", "\uF0ED": "{", "\uF0EE": "{", "\uF0EF": "|",
+      "\uF0F6": ")", "\uF0F7": ")", "\uF0F8": ")", "\uF0F9": "]", "\uF0FA": "]",
+      "\uF0FB": "]", "\uF0FC": "}", "\uF0FD": "}", "\uF0FE": "}", "\uF0FF": "|"
+    };
+    function mathPuaFix(s) {
+      return String(s).replace(/[\uF000-\uF8FF]/g, function (c) {
+        return Object.prototype.hasOwnProperty.call(MATH_PUA, c) ? MATH_PUA[c] : "";
+      });
+    }
+    var LATEX_SYMBOLS_ALL = {
+      alpha: "α", beta: "β", gamma: "γ", delta: "δ", Delta: "Δ", epsilon: "ε",
+      varepsilon: "ε", zeta: "ζ", eta: "η", theta: "θ", vartheta: "ϑ",
+      iota: "ι", kappa: "κ", lambda: "λ", mu: "μ", nu: "ν", xi: "ξ", pi: "π",
+      varpi: "ϖ", rho: "ρ", sigma: "σ", tau: "τ", upsilon: "υ", phi: "φ",
+      varphi: "φ", chi: "χ", psi: "ψ", omega: "ω", Gamma: "Γ", Lambda: "Λ",
+      Pi: "Π", Sigma: "Σ", Theta: "Θ", Xi: "Ξ", Phi: "Φ", Psi: "Ψ", Omega: "Ω",
+      cdot: "·", cdotp: "·", times: "×", div: "÷", pm: "±", mp: "∓",
+      le: "≤", leq: "≤", leqslant: "≤", ge: "≥", geq: "≥", geqslant: "≥",
+      ne: "≠", neq: "≠", approx: "≈", simeq: "≃", cong: "≅", equiv: "≡",
+      sim: "~", propto: "∝", infty: "∞", in: "∈", notin: "∉", ni: "∋",
+      forall: "∀", exists: "∃", nexists: "∄", varnothing: "∅", emptyset: "∅",
+      rightarrow: "→", to: "→", leftarrow: "←", leftrightarrow: "↔",
+      Rightarrow: "⇒", Leftarrow: "⇐", Leftrightarrow: "⇔", iff: "⇔",
+      Longrightarrow: "⟹", longrightarrow: "⟶", Longleftarrow: "⟸",
+      uparrow: "↑", downarrow: "↓", nearrow: "↗", searrow: "↘",
+      nwarrow: "↖", swarrow: "↙", rightleftharpoons: "⇌", leftrightharpoons: "⇋",
+      perp: "⊥", parallel: "∥", nparallel: "∦", angle: "∠", triangle: "△",
+      circ: "°", degree: "°", ldots: "…", dots: "…", cdots: "⋯", vdots: "⋮",
+      ddots: "⋱", mid: "|", nmid: "∤", setminus: "∖", subset: "⊂",
+      subseteq: "⊆", supset: "⊃", supseteq: "⊇", cup: "∪", cap: "∩",
+      int: "∫", iint: "∬", oint: "∮", sum: "∑", prod: "∏", partial: "∂",
+      nabla: "∇", ast: "∗", star: "⋆", bullet: "•", ell: "ℓ", prime: "′",
+      frown: "⌢", smile: "⌣", lor: "∨", land: "∧", neg: "¬", otimes: "⊗",
+      oplus: "⊕", checkmark: "✓", square: "□", diamond: "◇", hbar: "ħ",
+      Re: "ℜ", Im: "ℑ", aleph: "ℵ", wp: "℘", therefore: "∴", because: "∵",
+      lesssim: "≲", gtrsim: "≳", prec: "≺", succ: "≻", ll: "≪", gg: "≫"
+    };
+    var LATEX_FUNCS_ALL = {
+      sin: "sin", cos: "cos", tan: "tan", cot: "cot", sec: "sec", csc: "csc",
+      sinh: "sinh", cosh: "cosh", tanh: "tanh", arcsin: "arcsin",
+      arccos: "arccos", arctan: "arctan", log: "log", ln: "ln", lg: "lg",
+      lim: "lim", limsup: "lim sup", liminf: "lim inf", min: "min", max: "max",
+      sup: "sup", inf: "inf", exp: "exp", det: "det", dim: "dim", ker: "ker",
+      gcd: "gcd", lcm: "lcm", deg: "deg", arg: "arg", mod: "mod"
+    };
+    var LATEX_BB = { R: "ℝ", N: "ℕ", Z: "ℤ", Q: "ℚ", C: "ℂ", P: "ℙ", H: "ℍ" };
+    function mathVecHtml(inner) {
+      return '<span class="math math-vec">' + inner + "</span>";
+    }
+    function mathCombHtml(letter, sub, sup) {
+      return '<span class="math math-comb">' + esc(letter)
+        + '<span class="math-comb-scripts"><sup>' + sup + "</sup><sub>" + sub
+        + "</sub></span></span>";
+    }
+    function latexRawArgAll(st) {
+      while (st.i < st.s.length && st.s.charAt(st.i) === " ") st.i++;
+      if (st.s.charAt(st.i) === "{") {
+        var depth = 0, start = st.i + 1, j = st.i;
+        for (; j < st.s.length; j++) {
+          if (st.s.charAt(j) === "{") depth++;
+          else if (st.s.charAt(j) === "}") { depth--; if (depth === 0) break; }
+        }
+        var raw = st.s.slice(start, j);
+        st.i = Math.min(j + 1, st.s.length);
+        return raw;
+      }
+      var c = st.s.charAt(st.i) || "";
+      if (c === "\\") { var m = st.s.slice(st.i).match(/^\\[a-zA-Z]+/); if (m) { st.i += m[0].length; return m[0]; } }
+      if (c) st.i++;
+      return c;
+    }
+    function latexArgAll(st) {
+      while (st.i < st.s.length && st.s.charAt(st.i) === " ") st.i++;
+      if (st.i >= st.s.length) return "";
+      var c = st.s.charAt(st.i);
+      if (c === "{") { st.i++; return latexRunAll(st, true); }
+      if (c === "\\") return latexCmdAll(st);
+      if (c === "√") { st.i++; return mathRadHtml(latexArgAll(st)); }
+      st.i++;
+      return esc(c === "-" ? "−" : c);
+    }
+    // Đọc 1 script (_… / ^…) trong luồng LaTeX; null nếu không có.
+    function latexScriptAll(st, want) {
+      if (st.s.charAt(st.i) !== want) return null;
+      st.i++;
+      return latexArgAll(st);
+    }
+    function latexRunAll(st, inGroup) {
+      var out = "";
+      while (st.i < st.s.length) {
+        var c = st.s.charAt(st.i);
+        if (c === "}") { st.i++; if (inGroup) return out; continue; }
+        if (c === "{") { st.i++; out += latexRunAll(st, true); continue; }
+        if (c === "\\") { out += latexCmdAll(st); continue; }
+        // Tổ hợp/chỉnh hợp C_n^k, A_{n}^{k}, C^k_n: thẳng cột.
+        if ((c === "C" || c === "A") && (st.s.charAt(st.i + 1) === "_" || st.s.charAt(st.i + 1) === "^")) {
+          var saveC = st.i; st.i++;
+          var subC = latexScriptAll(st, "_"), supC = latexScriptAll(st, "^");
+          if (subC == null && supC != null) subC = latexScriptAll(st, "_");
+          if (subC != null && supC != null) { out += mathCombHtml(c, subC, supC); continue; }
+          st.i = saveC;
+        }
+        if (c === "^" || c === "_") {
+          var sup = c === "^"; st.i++;
+          var arg = latexArgAll(st);
+          out += sup ? "<sup>" + arg + "</sup>" : "<sub>" + arg + "</sub>";
+          continue;
+        }
+        // Vectơ dạng chữ + U+20D7 ghép (AB⃗, a⃗): về mũi tên CSS.
+        var vm = st.s.slice(st.i).match(/^[A-Za-z0-9](?:'?[A-Za-z0-9]){0,2}'?[₀-₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ]*\u20D7/);
+        if (vm) {
+          out += mathVecHtml(esc(vm[0].slice(0, -1)));
+          st.i += vm[0].length; continue;
+        }
+        if (c === "\u20D7") { st.i++; continue; }
+        if (c === "√") { st.i++; out += mathRadHtml(latexArgAll(st)); continue; }
+        if (c === "~") { out += " "; st.i++; continue; }
+        if (c === "*") { out += "·"; st.i++; continue; }
+        out += esc(c === "-" ? "−" : c); st.i++;
+      }
+      return out;
+    }
+    function latexCmdAll(st) {
+      var m = st.s.slice(st.i).match(/^\\([a-zA-Z]+)/);
+      if (!m) {
+        var c2 = st.s.charAt(st.i + 1);
+        st.i += 2;
+        if (c2 === "\\") return "<br>";
+        if (c2 === "," || c2 === ";" || c2 === " " || c2 === ":" || c2 === "!") return " ";
+        if (c2 === "%") return "%";
+        if (c2 === "$") return "$";
+        if (c2 === "|") return "‖";
+        return esc(c2 || "");
+      }
+      var name = m[1];
+      st.i += m[0].length;
+      if (name === "frac" || name === "dfrac" || name === "tfrac" || name === "cfrac") {
+        var num = latexArgAll(st), den = latexArgAll(st);
+        return '<span class="thpt-frac"><span class="thpt-frac-num">' + num
+          + '</span><span class="thpt-frac-den">' + den + "</span></span>";
+      }
+      if (name === "binom" || name === "dbinom" || name === "tbinom") {
+        var bn = latexArgAll(st), bk = latexArgAll(st);
+        return '<span class="math math-binom">(<span class="thpt-frac"><span class="thpt-frac-num">'
+          + bn + '</span><span class="thpt-frac-den">' + bk + "</span></span>)</span>";
+      }
+      if (name === "sqrt") {
+        var nth = "";
+        if (st.s.charAt(st.i) === "[") {
+          var close = st.s.indexOf("]", st.i);
+          if (close >= 0) { nth = st.s.slice(st.i + 1, close); st.i = close + 1; }
+        }
+        return mathRadHtml(latexArgAll(st), nth ? latexToHtmlAll(nth) : "");
+      }
+      if (name === "overrightarrow" || name === "vec" || name === "overleftarrow") {
+        var rawV = latexRawArgAll(st);
+        var splitV = rawV.match(/^([A-Za-z0-9']+)([_^][\s\S]*)$/);
+        if (splitV) return mathVecHtml(latexToHtmlAll(splitV[1])) + latexToHtmlAll(splitV[2]);
+        return mathVecHtml(latexToHtmlAll(rawV));
+      }
+      if (name === "overline" || name === "bar") {
+        return '<span class="math math-over">' + latexToHtmlAll(latexRawArgAll(st)) + "</span>";
+      }
+      if (name === "underline") {
+        return '<span class="math math-under">' + latexToHtmlAll(latexRawArgAll(st)) + "</span>";
+      }
+      if (name === "widehat" || name === "hat") {
+        return '<span class="math">' + latexToHtmlAll(latexRawArgAll(st)) + "\u0302</span>";
+      }
+      if (name === "widetilde" || name === "tilde") {
+        return '<span class="math">' + latexToHtmlAll(latexRawArgAll(st)) + "\u0303</span>";
+      }
+      if (name === "dot") return '<span class="math">' + latexToHtmlAll(latexRawArgAll(st)) + "\u0307</span>";
+      if (name === "ddot") return '<span class="math">' + latexToHtmlAll(latexRawArgAll(st)) + "\u0308</span>";
+      if (name === "overset" || name === "stackrel") {
+        var top = latexArgAll(st), base = latexArgAll(st);
+        return '<span class="math math-overset"><sup>' + top + "</sup><span>" + base + "</span></span>";
+      }
+      if (name === "underset") {
+        var bot = latexArgAll(st), base2 = latexArgAll(st);
+        return '<span class="math math-overset"><span>' + base2 + "</span><sup>" + bot + "</sup></span>";
+      }
+      if (name === "xrightarrow" || name === "xleftarrow") {
+        var lab = latexArgAll(st);
+        return '<span class="math math-overset"><sup>' + lab + "</sup><span>"
+          + (name === "xrightarrow" ? "⟶" : "⟵") + "</span></span>";
+      }
+      if (name === "mathbb") {
+        var rawBb = latexRawArgAll(st);
+        return LATEX_BB[rawBb] || esc(rawBb);
+      }
+      if (name === "text" || name === "textbf" || name === "textit" || name === "textrm"
+        || name === "mathrm" || name === "operatorname" || name === "textnormal") {
+        var rawT = latexRawArgAll(st);
+        return name === "textbf" ? "<b>" + latexToHtmlAll(rawT) + "</b>" : latexToHtmlAll(rawT);
+      }
+      if (name === "mathbf" || name === "boldsymbol" || name === "bm") {
+        return "<b>" + latexToHtmlAll(latexRawArgAll(st)) + "</b>";
+      }
+      if (name === "mathit" || name === "mathcal" || name === "mathscr" || name === "mathfrak") {
+        return "<i>" + latexToHtmlAll(latexRawArgAll(st)) + "</i>";
+      }
+      if (name === "boxed") {
+        return '<span class="math" style="border:1px solid currentColor;border-radius:4px;padding:0 4px">'
+          + latexToHtmlAll(latexRawArgAll(st)) + "</span>";
+      }
+      if (name === "color" || name === "textcolor") {
+        latexRawArgAll(st);
+        return name === "textcolor" ? latexArgAll(st) : "";
+      }
+      if (name === "begin") {
+        var env = latexRawArgAll(st);
+        if (env === "array") { // bỏ spec cột {cc…} nếu có
+          if (st.s.charAt(st.i) === "{") latexRawArgAll(st);
+          env = "matrix";
+        }
+        if (env === "cases" || env === "bmatrix" || env === "matrix" || env === "pmatrix"
+          || env === "vmatrix" || env === "Bmatrix" || env === "aligned" || env === "align"
+          || env === "equation" || env === "gathered") {
+          var endTag = "\\end{" + (env === "matrix" ? "array" : env) + "}";
+          var endIdx = st.s.indexOf(endTag, st.i);
+          if (endIdx < 0 && env === "matrix") { endTag = "\\end{matrix}"; endIdx = st.s.indexOf(endTag, st.i); }
+          var body = endIdx >= 0 ? st.s.slice(st.i, endIdx) : st.s.slice(st.i);
+          st.i = endIdx >= 0 ? endIdx + endTag.length : st.s.length;
+          var cls = env === "cases" ? "thpt-cases" : "thpt-matrix";
+          return '<span class="' + cls + '">' + body.split("\\\\").map(function (row) {
+            return '<span class="thpt-case-row">' + row.split("&").map(function (cell) {
+              return latexToHtmlAll(cell.replace(/^\s+|\s+$/g, ""));
+            }).join(" ") + "</span>";
+          }).join("") + "</span>";
+        }
+        return "";
+      }
+      if (name === "end") { latexRawArgAll(st); return ""; }
+      if (name === "left" || name === "right" || name === "big" || name === "Big"
+        || name === "bigg" || name === "Bigg" || name === "bigl" || name === "bigr"
+        || name === "Bigl" || name === "Bigr") {
+        var nc = st.s.charAt(st.i);
+        if (nc === "\\") { // \left\{ \right\} \left\|
+          var nc2 = st.s.charAt(st.i + 1);
+          st.i += 2;
+          return nc2 === "|" ? "‖" : esc(nc2 || "");
+        }
+        if (nc) { st.i++; return nc === "." ? "" : esc(nc); }
+        return "";
+      }
+      if (name === "not") {
+        var saveN = st.i;
+        var inner = latexCmdAll(st);
+        if (inner === "⊂") return "⊄";
+        if (inner === "∈") return "∉";
+        if (inner === "=") return "≠";
+        if (st.i === saveN) return "̸";
+        return inner + "̸";
+      }
+      if (name === "limits" || name === "nolimits" || name === "displaystyle"
+        || name === "textstyle" || name === "scriptstyle" || name === "limits") return "";
+      if (name === "quad" || name === "qquad" || name === "enspace" || name === "thinspace") return " ";
+      if (name === "hspace" || name === "vspace") { latexRawArgAll(st); return " "; }
+      if (Object.prototype.hasOwnProperty.call(LATEX_SYMBOLS_ALL, name)) return LATEX_SYMBOLS_ALL[name];
+      if (Object.prototype.hasOwnProperty.call(LATEX_FUNCS_ALL, name)) return LATEX_FUNCS_ALL[name];
+      return esc(name);
+    }
+    function latexToHtmlAll(src) {
+      var st = { s: String(src == null ? "" : src), i: 0 };
+      return latexRunAll(st, false);
+    }
+    window.latexToHtmlAll = latexToHtmlAll;
+    function fmtMathPlain(text) {
       if (text == null) return "";
       /* Chuẩn hoá chữ trước khi định dạng: dữ liệu trích xuất từ đề in còn
          lỗi cách dấu — dấu câu bị tách khỏi chữ đứng trước ("t , tính",
@@ -2353,7 +2675,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
         // vec a → a có mũi tên vectơ ở trên
         if (wordAt("vec") && chAt(i + 3) === " " && /[A-Za-z]/.test(chAt(i + 4)) && !/[A-Za-z]/.test(chAt(i + 5))) {
-          out += '<span class="math"><i>' + esc(chAt(i + 4)) + "</i>\u20D7</span>";
+          out += mathVecHtml("<i>" + esc(chAt(i + 4)) + "</i>");
           i += 5; continue;
         }
         // Tích phân: int_0^1 / ∫_a^b → ∫ kèm cận dưới–trên
@@ -2400,6 +2722,36 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             + (supLog ? "<sup>" + supLog + "</sup>" : "") + (subLog ? "<sub>" + subLog + "</sub>" : "") + "</span>";
           i = jLog; continue;
         }
+        // Lệnh LaTeX trần ngoài $...$ (\frac, \pi, \overrightarrow{AB}…):
+        // dịch bằng bộ LaTeX dùng chung, không để sót dấu \.
+        if (s.charAt(i) === "\\" && /[A-Za-z%$_#&]/.test(chAt(i + 1))) {
+          var stBare = { s: s, i: i };
+          out += latexCmdAll(stBare);
+          i = stBare.i; continue;
+        }
+        // Tổ hợp/chỉnh hợp dạng chữ thường C_{19}^{5}, A_16^4: thẳng cột.
+        if ((s.charAt(i) === "C" || s.charAt(i) === "A")
+          && (chAt(i + 1) === "_" || chAt(i + 1) === "^")) {
+          var jComb = i + 1, subComb = null, supComb = null, okComb = true;
+          for (var kComb = 0; kComb < 2; kComb++) {
+            if (chAt(jComb) !== "_" && chAt(jComb) !== "^") break;
+            var scComb = mathReadScript(s, jComb);
+            if (!scComb) { okComb = false; break; }
+            if (s.charAt(jComb) === "_") subComb = scComb.html; else supComb = scComb.html;
+            jComb = scComb.next;
+          }
+          if (okComb && subComb != null && supComb != null) {
+            out += mathCombHtml(s.charAt(i), subComb, supComb);
+            i = jComb; continue;
+          }
+        }
+        // Vectơ chữ + U+20D7 ghép (AB\u20D7, a\u20D7): mũi tên CSS.
+        var vmPlain = s.slice(i).match(/^[A-Za-z0-9](?:'?[A-Za-z0-9]){0,2}'?[₀-₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ]*\u20D7/);
+        if (vmPlain) {
+          out += mathVecHtml(esc(vmPlain[0].slice(0, -1)));
+          i += vmPlain[0].length; continue;
+        }
+        if (s.charAt(i) === "\u20D7") { i++; continue; }
         // Tên chữ Hy Lạp viết bằng chữ Latin: alpha, beta, pi, Delta…
         var greekHit = null;
         for (var gw in MATH_GREEK) {
@@ -2420,6 +2772,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           }
         }
         // Dấu nhân viết dạng * → ·
+        if (s.charAt(i) === "*" && chAt(i + 1) === "*") { out += "**"; i += 2; continue; }
         if (s.charAt(i) === "*") { out += '<span class="math">·</span>'; i++; continue; }
         // Ký tự √ lẻ: √2, √(x+1), √√3… → dấu căn CSS phủ hết phần trong căn
         if (s.charAt(i) === "√") {
@@ -2434,7 +2787,39 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       return out;
     }
-    window.fmtMath = fmtMath; // cho khối lời giải (Agent 7) dùng chung cơ chế font + chuẩn hoá dấu ở trên
+    /* fmtMath = cửa dùng chung mọi khối: tách $...$ / $$...$$ dịch
+       LaTeX, phần còn lại qua fmtMathPlain (mũ/chỉ số/phân số/căn dạng
+       chữ thường). Dấu $ lẻ (tiền "500$.", "$1,200/tháng") giữ nguyên:
+       chỉ ghép cặp khi có dấu đóng và nội dung không phải văn xuôi
+       tiếng Việt có dấu cách mà không có lệnh LaTeX nào. */
+    function fmtMath(text) {
+      if (text == null) return "";
+      var s = mathPuaFix(String(text)), out = "", i = 0;
+      while (i < s.length) {
+        if (s.charAt(i) === "$") {
+          var dbl = s.charAt(i + 1) === "$";
+          var start = i + (dbl ? 2 : 1);
+          var end = dbl ? s.indexOf("$$", start) : s.indexOf("$", start);
+          if (end > start) {
+            var content = s.slice(start, end);
+            var prose = !/\\[a-zA-Z]/.test(content) && content.indexOf(" ") > 0
+              && /[\u00C0-\u024F\u1E00-\u1EFF]/.test(content);
+            if (!prose && content.indexOf("\n\n") < 0) {
+              out += latexToHtmlAll(content);
+              i = end + (dbl ? 2 : 1);
+              continue;
+            }
+          }
+          out += "$"; i++; continue;
+        }
+        var next = s.indexOf("$", i);
+        if (next < 0) next = s.length;
+        out += fmtMathPlain(s.slice(i, next));
+        i = next;
+      }
+      return out;
+    }
+    window.fmtMath = fmtMath; // dùng chung mọi khối: đề/phương án/mệnh đề/lời giải/xem lại/bot
     function show(viewId) {
       ["view-home", "view-brief", "view-exam", "view-result", "view-review", "view-history", "view-history-review", "view-stagebreak", "view-hsa-stagebreak"].forEach(function (v) {
         $(v).classList.toggle("hidden", v !== viewId);
@@ -6720,6 +7105,21 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       function fmt2(x) { return (typeof x === "number" && isFinite(x)) ? x.toFixed(2) : "—"; }
 
       /* ---------- Chuyển đổi câu: dữ liệu gọn -> câu web + câu khung ---------- */
+        // Figfix 26/12: KH11 Q30, KH16 Q35-40 (ảnh đã có trong _img,
+        // thiếu spec), KH26 Q28-34 (vẽ mới) — gộp, không ghi đè spec cũ.
+        (function () {
+          var add = {"KH11": {"30": {"f": [["KH11_C5_HinhQ30.png", "Hình cấu trúc đơn phân nucleotit"]]}}, "KH16": {"35": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}, "36": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}, "37": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}, "38": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}, "39": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}, "40": {"f": [["KH16_C6_p127_1.png", "Hình 1"]]}}, "KH26": {"28": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "29": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "30": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "31": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "32": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "33": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}, "34": {"f": [["KH26_Q28_Hinh1.png", "Hình 1. Sơ đồ hệ thống phát thanh và thu thanh"]]}}};
+          Object.keys(add).forEach(function (code) {
+            var m = SCI_FIGS[code] || (SCI_FIGS[code] = {});
+            Object.keys(add[code]).forEach(function (qn) {
+              if (!m[qn]) m[qn] = add[code][qn];
+              else (add[code][qn].f || []).forEach(function (fc) {
+                m[qn].f = m[qn].f || [];
+                if (!m[qn].f.some(function (x) { return x[0] === fc[0]; })) m[qn].f.push(fc);
+              });
+            });
+          });
+        })();
       function convertQuestion(exam, w) {
         var q = {
           n: w.n, section: "sci",
@@ -9242,8 +9642,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
        tên HT_* -> VL_*), dùng CHUNG view phòng luyện #view-hoctoan nhưng
        thẻ câu dùng thuộc tính data-vl-* riêng nên hai khung không chạm
        handler của nhau. Không đồng hồ, không nộp bài, không IRT, không
-       ghi lịch sử. Hình trong đề là mô tả text "[Hình (PDF tr.N): ...]"
-       nằm nguyên trong trường "de" — không có ảnh crop (_img rỗng).
+       ghi lịch sử. Hình/bảng nạp 26/12 theo cùng cơ chế THPT: q.anh =
+       mảng khóa trong _img của JSON phần (data URI WebP, loader điền
+       TSA_HOCVATLY_IMG), q.bang = {headers, rows} render bằng
+       window.TSA_THPT_TABLE_HTML; mô tả chữ tương ứng đã bỏ khỏi "de".
+       Câu chờ nguồn giữ nguyên mô tả "[Hình (PDF tr.N): ...]" trong "de".
        ════════════════════════════════════════════════════════════════════ */
     (function () {
       "use strict";
@@ -9258,6 +9661,29 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       function vlImgRaw(html) {
         return String(html).replace(/\[hinh:\s*([^\]]+)\]/g, function (m, p) { return vlImgTag(String(p).trim()); });
+      }
+      /* Ảnh/bảng câu hỏi (nạp 26/12, mẫu THPT anh/bang/_img): anh là
+         khóa trong TSA_HOCVATLY_IMG | data URI | mảng các khóa; bang là
+         {headers, rows} (hoặc mảng các bảng) render bằng đúng hàm bảng
+         THPT window.TSA_THPT_TABLE_HTML — không dựng hệ bảng thứ hai.
+         Hàm THPT nạp sau khối này nhưng chỉ được gọi lúc dựng thẻ câu,
+         khi mọi script đã chạy xong. */
+      function vlResolveImg(key) {
+        if (!key) return null;
+        var src = (window.TSA_HOCVATLY_IMG || {})[key];
+        return src || String(key);
+      }
+      function vlAnhList(q) {
+        if (!q.anh) return [];
+        return (Array.isArray(q.anh) ? q.anh : [q.anh]).map(vlResolveImg).filter(Boolean);
+      }
+      function vlFigHtml(q) {
+        if (typeof window.TSA_FIG_HTML !== "function") return "";
+        return window.TSA_FIG_HTML({ anh: vlAnhList(q), bang: q.bang, so: q.id || q.so || "" });
+      }
+      function vlBangText(q) {
+        if (typeof window.TSA_FIG_BOT !== "function") return "";
+        return window.TSA_FIG_BOT(q).bangText;
       }
       function math(t) {
         var s = String(t === null || t === undefined ? "" : t);
@@ -9309,6 +9735,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         q.de = raw.de !== null && raw.de !== undefined ? String(raw.de) : String(raw.text || "");
         q.doan = raw.doan || raw.passage || "";
         q.anh = raw.anh || raw.img || "";
+        q.bang = raw.bang || null;
         var lc = raw.lua_chon || raw.options || null;
         q.options = [];
         if (Array.isArray(lc)) {
@@ -9546,8 +9973,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       function widgetHtml(q, a) {
         var html = "";
         if (q.doan) html += '<div class="passage">' + String(q.doan).split(/\n\n/).map(function (p) { return "<p>" + math(p) + "</p>"; }).join("") + "</div>";
-        if (q.anh) html += '<img class="q-img" src="' + esc(q.anh) + '" alt="Hình câu hỏi ' + esc(q.id || "") + '" />';
         html += stemHtml(q, a);
+        html += vlFigHtml(q);
         if (q.loai === "single" || q.loai === "multi") {
           html += '<div class="options">';
           q.options.forEach(function (opt) {
@@ -9605,12 +10032,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           pushImg((window.TSA_HOCVATLY_IMG || {})[String(p).trim()]);
           return m;
         });
-        if (q.anh && String(q.anh).indexOf("data:") === 0) pushImg(String(q.anh));
+        vlAnhList(q).forEach(function (src) {
+          if (String(src).indexOf("data:") === 0) pushImg(String(src));
+        });
+        var bangText = vlBangText(q);
         return window.TSA_BOT_ASK_HTML({
           label: "Câu " + (q.so !== null && q.so !== undefined ? q.so : "—") + " · Học Vật lý" + (q.id ? " · Mã " + q.id : ""),
           ht: true,
           passage: q.doan || "",
-          text: q.de || "",
+          text: (q.de || "") + (bangText ? "\n[Bảng]\n" + bangText : ""),
           options: q.options.map(function (o) { return o.label + ". " + (o.text || ""); }),
           statements: q.statements || [],
           correct: (key === undefined || key === null || key === "") ? "" : fmtKey(q, map),
@@ -10451,25 +10881,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
          ra window de khoi bot goi duoc (khong doi hanh vi xem lai). */
       window.thptFmt = thptFmt;
       function thptFmtText(s) {
-        var out = "", buf = "", inMath = false, i = 0;
-        function flush() {
-          if (!buf) return;
-          out += inMath ? latexToHtml(buf) : fmtPlain(buf);
-          buf = "";
-        }
-        while (i < s.length) {
-          var c = s.charAt(i);
-          if (c === "$") {
-            flush();
-            inMath = !inMath;
-            i++;
-            if (s.charAt(i) === "$") i++;
-            continue;
-          }
-          buf += c; i++;
-        }
-        flush();
-        return out;
+        // 26/12: ủy quyền về fmtMath dùng chung (dịch $...$/$$...$$,
+        // lệnh LaTeX trần, vectơ CSS, tổ hợp thẳng cột, PUA) — chỉ giữ
+        // mã nội dòng `...` ở đây. Bộ latex* cũ phía trên không còn
+        // được gọi từ đường hiển thị.
+        return fmtPlain(s);
       }
       function fmtPlain(t) {
         return String(t).split(/`([^`]+)`/).map(function (piece, idx) {
@@ -10511,6 +10927,87 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // orientKey: định hướng đã chọn (đề Tin học) — câu Phần II mang
       // trường dh chỉ vào danh sách khi là câu chung hoặc thuộc đúng
       // định hướng đó; chưa chọn (không truyền) -> chỉ câu chung.
+      function thptResolveImg(exam, key) {
+        if (!key) return null;
+        if (exam && exam._img && exam._img[key]) return exam._img[key];
+        return String(key);
+      }
+      function thptResolveImgs(exam, anh) {
+        if (!anh) return [];
+        return (Array.isArray(anh) ? anh : [anh]).map(function (k) {
+          return thptResolveImg(exam, k);
+        }).filter(Boolean);
+      }
+      // Bảng thật từ dữ liệu có cấu trúc; ô qua thptFmt (toán trong ô
+      // dịch như đề). bang: {tieu_de, cot, hang, nguon} | [[...],...].
+      function thptTableHtml(bang) {
+        if (!bang) return "";
+        var cot = null, hang = null, tieuDe = "", nguon = "";
+        if (Array.isArray(bang)) { cot = bang[0] || []; hang = bang.slice(1); }
+        else { cot = bang.cot || bang.headers || null; hang = bang.hang || bang.rows || []; tieuDe = bang.tieu_de || bang.title || ""; nguon = bang.nguon || ""; }
+        if (!hang.length && !cot) return "";
+        var html = '<div class="thpt-table-wrap"><table class="thpt-table">';
+        if (tieuDe) html += "<caption>" + thptFmt(tieuDe) + "</caption>";
+        if (cot && cot.length) {
+          html += "<thead><tr>" + cot.map(function (c) { return "<th>" + thptFmt(c) + "</th>"; }).join("") + "</tr></thead>";
+        }
+        html += "<tbody>" + hang.map(function (row) {
+          return "<tr>" + (Array.isArray(row) ? row : [row]).map(function (c) {
+            return "<td>" + thptFmt(c == null ? "" : c) + "</td>";
+          }).join("") + "</tr>";
+        }).join("") + "</tbody></table>";
+        if (nguon) html += '<div class="thpt-fig"><figcaption>' + thptFmt(nguon) + "</figcaption></div>";
+        return html + "</div>";
+      }
+      /* Hình/bảng dùng chung mọi phòng (THPT/Học Vật lý/HSA/V-ACT):
+         anh = [data URI] (THPT flatQuestions đã tra _img, Học đã tra
+         TSA_HOCVATLY_IMG) | [{src: data URI WebP, chu_thich}] (file vá
+         HSA/V-ACT 26/12) | data URI đơn; bang = {headers, rows} |
+         {cot, hang} | mảng các bảng đó — render thptTableHtml, ô qua
+         thptFmt. Một cơ chế duy nhất, các phòng chỉ giữ anh/bang ở
+         adapter rồi gọi window.TSA_FIG_HTML(q). */
+      function figHtml(q) {
+        var html = "";
+        var anh = !q.anh ? [] : (Array.isArray(q.anh) ? q.anh : [q.anh]);
+        anh.forEach(function (it) {
+          var src = it && typeof it === "object" ? it.src : it;
+          if (!src) return;
+          var cap = it && typeof it === "object" ? (it.chu_thich || "") : "";
+          html += '<figure class="thpt-fig"><img class="q-img" src="' + esc(src)
+            + '" alt="' + esc(cap || ("Hình minh họa câu " + (q.so != null ? q.so : q.cau != null ? q.cau : ""))) + '" loading="lazy" />'
+            + (cap ? "<figcaption>" + thptFmt(cap) + "</figcaption>" : "") + "</figure>";
+        });
+        if (Array.isArray(q.bang)) q.bang.forEach(function (b) { html += thptTableHtml(b); });
+        else html += thptTableHtml(q.bang);
+        return html;
+      }
+      function thptFigHtml(q) { return figHtml(q); }
+      /* Ngữ cảnh bot cho câu có hình/bảng (mô tả chữ đã bỏ khỏi stem):
+         ảnh data URI + bảng dạng text hàng | cột. */
+      function figBot(q) {
+        var imgs = [];
+        var anh = !q.anh ? [] : (Array.isArray(q.anh) ? q.anh : [q.anh]);
+        anh.forEach(function (it) {
+          var src = it && typeof it === "object" ? it.src : it;
+          if (src && String(src).indexOf("data:") === 0 && imgs.indexOf(src) < 0) imgs.push(String(src));
+        });
+        var bangText = "";
+        if (q.bang) {
+          bangText = (Array.isArray(q.bang) ? q.bang : [q.bang]).map(function (b) {
+            var rows = [];
+            var head = b && (b.headers || b.cot);
+            if (head && head.length) rows.push(head.join(" | "));
+            ((b && (b.rows || b.hang)) || []).forEach(function (r) {
+              rows.push((Array.isArray(r) ? r : [r]).join(" | "));
+            });
+            return rows.join("\n");
+          }).filter(Boolean).join("\n");
+        }
+        return { imgs: imgs, bangText: bangText };
+      }
+      window.TSA_THPT_TABLE_HTML = thptTableHtml;
+      window.TSA_FIG_HTML = figHtml;
+      window.TSA_FIG_BOT = figBot;
       function flatQuestions(exam, orientKey) {
         var flat = [];
         ["I", "II", "III"].forEach(function (p) {
@@ -10520,6 +11017,14 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               menh_de: q.menh_de || null, dap_an: (p === "II" && typeof q.dap_an === "string") ? q.dap_an.split("").map(function (c) { return c === "Đ"; }) : q.dap_an, loi_giai: q.loi_giai,
               don_vi: q.don_vi || null, ngu_lieu: q.ngu_lieu || null,
               diem: q.diem != null ? q.diem : null, dh: q.dh || null,
+              // Bảng/ảnh THPT (26/12, mẫu TSA _img): anh = khóa trong
+              // exam._img | data URI/đường dẫn | mảng các khóa; bang =
+              // {tieu_de?, cot:[...], hang:[[...],...], nguon?} hoặc
+              // mảng hàng (hàng đầu là tiêu đề cột); lua_chon_anh /
+              // menh_de_anh = mảng khóa ảnh theo từng phương án/mệnh đề.
+              anh: thptResolveImgs(exam, q.anh), bang: q.bang || null,
+              lua_chon_anh: (q.lua_chon_anh || []).map(function (k) { return thptResolveImg(exam, k); }),
+              menh_de_anh: (q.menh_de_anh || []).map(function (k) { return thptResolveImg(exam, k); }),
               essay: !!exam.tuLuan });
           });
         });
@@ -10758,6 +11263,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         if (passage) html += '<div class="thpt-passage">' + passageHtml(passage) + "</div>";
         if (T.exam.choBiet && i === 0) html += '<div class="thpt-passage"><p><b>Cho biết:</b> ' + thptFmt(T.exam.choBiet) + "</p></div>";
         html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+        html += thptFigHtml(q);
         if (q.essay) {
           html += '<textarea class="thpt-essay" id="thpt-essay-input" rows="10" placeholder="Gõ bài làm của bạn vào đây…" aria-label="Ô gõ bài làm tự luận">' + esc(a || "") + "</textarea>";
           html += '<p class="fill-hint">Câu tự luận — bài làm không được chấm tự động và không tính điểm. Sau khi nộp, đối chiếu bài làm với đáp án mẫu và hướng dẫn chấm ở màn xem lại.</p>';
@@ -10767,14 +11273,14 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             var label = "ABCD"[oi];
             html += '<button type="button" class="opt' + (a === label ? " selected" : "") + '" data-thpt-opt="' + label + '">'
               + '<span class="mark"><span>' + label + "</span></span>"
-              + "<span>" + thptFmt(optText) + "</span></button>";
+              + "<span>" + thptFmt(optText) + (q.lua_chon_anh && q.lua_chon_anh[oi] ? '<img class="opt-img" src="' + esc(q.lua_chon_anh[oi]) + '" alt="Hình đáp án ' + label + '" loading="lazy" />' : "") + "</span></button>";
           });
           html += "</div>";
         } else if (q.part === "II") {
           html += '<div class="tf-list">';
           (q.menh_de || []).forEach(function (st, si) {
             var v = Array.isArray(a) ? a[si] : null;
-            html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + "</div>"
+            html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + (q.menh_de_anh && q.menh_de_anh[si] ? '<img class="opt-img" src="' + esc(q.menh_de_anh[si]) + '" alt="Hình mệnh đề ' + "abcd"[si] + '" loading="lazy" />' : "") + "</div>"
               + '<div class="tf-btns">'
               + '<button type="button" class="tf-btn' + (v === true ? " selected-true" : "") + '" data-thpt-tf="' + si + ':true">Đúng</button>'
               + '<button type="button" class="tf-btn' + (v === false ? " selected-false" : "") + '" data-thpt-tf="' + si + ':false">Sai</button>'
@@ -11093,6 +11599,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               + (q.diem != null ? '<span class="badge" style="margin-left:auto">' + fmtPts(q.diem) + " điểm</span>" : "")
               + "</div>";
             html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+            html += thptFigHtml(q);
             html += '<p class="ans-line" style="margin-bottom:6px"><b>Bài làm của bạn:</b></p>';
             html += (typeof a === "string" && a.trim())
               ? '<div class="thpt-essay-view">' + esc(a) + "</div>"
@@ -11117,6 +11624,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             + "</div>";
           if (q.ngu_lieu) html += '<div class="thpt-passage">' + passageHtml(q.ngu_lieu) + "</div>";
           html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
+          html += thptFigHtml(q);
           if (q.part === "I") {
             html += '<div class="options">';
             (q.lua_chon || []).forEach(function (optText, oi) {
@@ -11124,7 +11632,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               var isCorrect = Array.isArray(q.dap_an) ? q.dap_an.indexOf(label) >= 0 : q.dap_an === label;
               var isPick = a === label;
               html += '<div class="opt' + (isCorrect ? " correct" : "") + (isPick && !isCorrect ? " wrongpick" : "") + (isPick && isCorrect ? "" : "") + '">'
-                + '<span class="mark"><span>' + label + "</span></span><span>" + thptFmt(optText) + "</span></div>";
+                + '<span class="mark"><span>' + label + "</span></span><span>" + thptFmt(optText) + (q.lua_chon_anh && q.lua_chon_anh[oi] ? '<img class="opt-img" src="' + esc(q.lua_chon_anh[oi]) + '" alt="Hình đáp án ' + label + '" loading="lazy" />' : "") + "</span></div>";
             });
             html += "</div>";
           } else if (q.part === "II") {
@@ -11136,7 +11644,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
                 ? '<span class="badge none thpt-tf-mark">Chưa chọn</span>'
                 : itemOk ? '<span class="badge ok thpt-tf-mark">Ý đúng</span>'
                 : '<span class="badge bad thpt-tf-mark">Ý sai</span>';
-              html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + "</div>"
+              html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + (q.menh_de_anh && q.menh_de_anh[si] ? '<img class="opt-img" src="' + esc(q.menh_de_anh[si]) + '" alt="Hình mệnh đề ' + "abcd"[si] + '" loading="lazy" />' : "") + "</div>"
                 + '<div class="tf-btns">'
                 + '<span class="tf-btn' + (v === true ? " selected-true" : "") + '" style="display:flex;align-items:center;justify-content:center">Đúng</span>'
                 + '<span class="tf-btn' + (v === false ? " selected-false" : "") + '" style="display:flex;align-items:center;justify-content:center">Sai</span>'
@@ -11424,6 +11932,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             qs.push({
               part: pk, pos: idx, cau: q.c, moon: q.m, type: type, excluded: excluded,
               text: q.b || "", options: q.p || null, answer: q.d, giai: q.g || "", lyDo: q.l || null,
+              anh: q.anh || null, bang: q.bang || null,
               noKey: q.d === null || q.d === undefined
             });
           });
@@ -11715,6 +12224,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           + (H.flags[i] ? "Đã đánh dấu" : "Đánh dấu") + "</button>";
         html += "</div>";
         html += stemHtml(q.text);
+        if (typeof window.TSA_FIG_HTML === "function") html += window.TSA_FIG_HTML(q);
         if (q.excluded) {
           if (q.options && q.options.length) {
             html += '<div class="options">';
@@ -11936,6 +12446,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.cau + "</span>"
           + '<span class="q-section-tag">' + esc(PART_BY_K[q.part].label) + "</span>" + badge + "</div>";
         html += stemHtml(q.text);
+        if (typeof window.TSA_FIG_HTML === "function") html += window.TSA_FIG_HTML(q);
         if (q.options && q.options.length && q.type !== "fill") {
           html += '<div class="options">';
           q.options.forEach(function (t, oi) {
@@ -11954,7 +12465,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + fmtM(correctText(q)) + "</b></p>";
         }
         if (q.giai) html += '<div class="expl"><b>Lời giải</b>' + solHtml(q.giai) + "</div>";
-        if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: q.text || "", options: (q.options || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }), yours: q.excluded ? "" : answerText(q, a), correct: q.excluded ? "" : correctText(q), expl: q.giai || "" });
+        if (typeof window.TSA_BOT_ASK_HTML === "function") {
+          var fbHsa = typeof window.TSA_FIG_BOT === "function" ? window.TSA_FIG_BOT(q) : { imgs: [], bangText: "" };
+          html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: (q.text || "") + (fbHsa.bangText ? "\n[Bảng]\n" + fbHsa.bangText : ""), options: (q.options || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }), yours: q.excluded ? "" : answerText(q, a), correct: q.excluded ? "" : correctText(q), expl: q.giai || "", imgs: fbHsa.imgs });
+        }
         html += "</article>";
         return html;
       }
@@ -11998,6 +12512,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             part: r.s, pos: r.i, cau: src.c, moon: src.m, excluded: excluded,
             type: excluded ? "none" : (src.p ? "single" : "fill"),
             text: src.b || "", options: src.p || null, answer: src.d,
+            anh: src.anh || null, bang: src.bang || null,
             giai: src.g || "", lyDo: src.l || null, noKey: src.d === null || src.d === undefined
           };
         });
@@ -12580,6 +13095,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         SINH1_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           // Bộ lẻ Khoa học: gắn section 'science' cho frame (frame gốc
           // không mang section, adapter sẽ mặc định 'math' — chấm sai
@@ -12653,6 +13169,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         LY1_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           // Bộ lẻ Khoa học: gắn section 'science' cho frame (frame gốc
           // không mang section, adapter sẽ mặc định 'math' — chấm sai
@@ -12726,6 +13243,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         SINH2_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           // Bộ lẻ Khoa học: gắn section 'science' cho frame (frame gốc
           // không mang section, adapter sẽ mặc định 'math' — chấm sai
@@ -12799,6 +13317,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var ex = {};
         Object.keys(loaded).forEach(function (k) { if (k.charAt(0) !== "_") ex[k] = loaded[k]; });
         LY2_EXAM = ex;
+        if (window.TSA_APPLY_BANG_FIGS) window.TSA_APPLY_BANG_FIGS(loaded, ex);
         if (loaded._frame) {
           // Bộ lẻ Khoa học: gắn section 'science' cho frame (frame gốc
           // không mang section, adapter sẽ mặc định 'math' — chấm sai
@@ -12969,9 +13488,29 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       bangRange("TSASO9", 36, 36, [["TSASO9_Q36_BangBienThien.png", "Bảng biến thiên"]]);
       // Gán q.imgs/q.imgCaps từ BANG_FIGS + _img cho các bộ lẻ Toán
       // (register riêng từng đề, không qua build() của Thực chiến).
+      // Figfix TSA 26/12 (spec-figs.js md5 3977f5df, 114 câu vẽ mới
+      // + 7 câu spec thiếu): gộp vào TC_FIGS (Thực chiến/Đề 4-2024/
+      // minh họa số 2, qua build()) và BANG_FIGS (bộ lẻ, qua
+      // TSA_APPLY_BANG_FIGS), không ghi đè spec cũ, trùng khóa thì
+      // chỉ thêm ảnh chưa có.
+      (function () {
+        var add = {"TCDE01TOAN": {"2": {"f": [["TCDE01TOAN_Q02_Hinh.png", "Hình quạt POQ tô đậm"]]}, "10": {"f": [["TCDE01TOAN_Q10_DoThi.png", "Đồ thị y = f(x)"]]}, "14": {"f": [["TCDE01TOAN_Q14_DoThi.png", "Đồ thị y = f(x)"]]}, "22": {"f": [["TCDE01TOAN_Q22_DoThi.png", "Đồ thị y = f′(x)"]]}, "30": {"f": [["TCDE01TOAN_Q30_Hinh.png", "Ngũ giác đều ABCDE và ngôi sao 5 cánh"]]}, "37": {"f": [["TCDE01TOAN_Q37_BieuDo.png", "Biểu đồ cột số người đến thư viện"]]}}, "TCDE02TOAN": {"1": {"f": [["TCDE02TOAN_Q01_DoThi.png", "Đồ thị y = f′(x) trên đoạn [−2; 2]"]]}, "16": {"f": [["TCDE02TOAN_Q16_DoThi.png", "Đồ thị số lượng ếch n theo thời gian t"]]}, "18": {"f": [["TCDE02TOAN_Q18_DoThi.png", "Đồ thị hàm số y = sin(ax + πb)"]]}}, "TCDE03KHOAHOC": {"9": {"f": [["TCDE03KHOAHOC_Q09_Hinh.png", "Con lắc đơn (L = 125 cm, α = 10°, M = 150 g)"], ["TCDE03KHOAHOC_Q09_ConLac.png", "Con lắc đơn"], ["TCDE03KHOAHOC_Q09_Hinh1.png", "Hình 1. Chu kì T theo khối lượng M"], ["TCDE03KHOAHOC_Q09_Hinh2.png", "Hình 2. Chu kì T theo chiều dài L"], ["TCDE03KHOAHOC_Q09_Hinh3.png", "Hình 3. Chu kì T theo góc thả α"]]}}, "TCDE03TOAN": {"13": {"f": [["TCDE03TOAN_Q13_Hinh.png", "Các hình vuông xếp kề nhau trên tia Ax"]]}, "17": {"f": [["TCDE03TOAN_Q17_Hinh.png", "Lưới ô vuông 6×6"]]}, "32": {"f": [["TCDE03TOAN_Q32_Hinh.png", "Vườn elip và dải đất trồng hoa"]]}, "37": {"f": [["TCDE03TOAN_Q37_Hinh.png", "Mặt cắt dọc của cột"]]}}, "TCDE04KHOAHOC": {"3": {"f": [["TCDE04KHOAHOC_Q03_Hinh1.png", "Các vectơ lực tại bàn chân khi bước đi"], ["TCDE04KHOAHOC_Q03_Hinh2.png", "Đẩy thùng gỗ: lực F và ma sát nghỉ Fmsn"], ["TCDE04KHOAHOC_Q03_Hinh3.png", "Khối hộp trượt: vận tốc v và ma sát trượt Fmst"]]}, "5": {"f": [["TCDE04KHOAHOC_Q05_Hinh1.png", "Vật trên mặt phẳng nghiêng"], ["TCDE04KHOAHOC_Q05_Hinh2.png", "Đẩy thùng gỗ: lực F và ma sát nghỉ Fmsn"], ["TCDE04KHOAHOC_Q05_Hinh3.png", "Khối hộp trượt: vận tốc v và ma sát trượt Fmst"]]}, "7": {"f": [["TCDE04KHOAHOC_Q07_Hinh1.png", "Li đặt trên tờ giấy được kéo"], ["TCDE04KHOAHOC_Q07_Hinh2.png", "Đẩy thùng gỗ: lực F và ma sát nghỉ Fmsn"], ["TCDE04KHOAHOC_Q07_Hinh3.png", "Khối hộp trượt: vận tốc v và ma sát trượt Fmst"]]}, "9": {"f": [["TCDE04KHOAHOC_Q09_Hinh1.png", "Nam châm treo gần ống dây: Trước và Sau"], ["TCDE04KHOAHOC_Q09_Hinh2.png", "Đường sức từ của ống dây solenoid"]]}}, "TCDE04TOAN": {"10": {"f": [["TCDE04TOAN_Q10_Hinh.png", "Khối cầu bị cắt bởi hai mặt phẳng song song"]]}, "14": {"f": [["TCDE04TOAN_Q14_BieuDo.png", "Biểu đồ hình quạt tròn tỉ lệ nhân viên theo bộ phận"]]}, "22": {"f": [["TCDE04TOAN_Q22_Hinh.png", "Hình a: tấm bìa cắt bốn góc; Hình b: hộp không nắp"]]}, "32": {"f": [["TCDE04TOAN_Q32_BangBienThien.png", "Bảng biến thiên"]]}, "36": {"f": [["TCDE04TOAN_Q36_DoThi.png", "Đồ thị hàm số y = f′(x)"]]}}, "TCDE05TOAN": {"15": {"f": [["TCDE05TOAN_Q15_DoThi.png", "Đồ thị y = 2cos²x và đường thẳng y = 1/2"]]}, "40": {"f": [["TCDE05TOAN_Q40_DoThi.png", "Đồ thị y = f(x)"]]}}, "TCDE06TOAN": {"2": {"f": [["TCDE06TOAN_Q02_DoThi.png", "Đồ thị y = f′(x)"]]}, "7": {"f": [["TCDE06TOAN_Q07_DoThi.png", "Đồ thị hai sóng y₁, y₂"]]}, "8": {"f": [["TCDE06TOAN_Q08_DoThi.png", "Đồ thị y = logₐx, y = bˣ, y = cˣ"]]}, "15": {"f": [["TCDE06TOAN_Q15_DoThi.png", "Parabol y = f(x), đồ thị y = g(x), diện tích S"]]}, "16": {"f": [["TCDE06TOAN_Q16_Hinh1.png", "Tấm tôn ABCD cắt theo đường hình sin M–E–N"]]}, "34": {"f": [["TCDE06TOAN_Q34_Hinh1.png", "Mặt cắt ngang móng băng"]]}, "36": {"f": [["TCDE06TOAN_Q36_Hinh1.png", "Hệ tọa độ Oxyz"]]}}, "TCDE07KHOAHOC": {"17": {"f": [["TCDE07KHOAHOC_Q17_Hinh.png", "Đơn vị tái bản với hai chạc chữ Y"], ["TCDE07KHOAHOC_Q17_Hinh1.png", "Hình 1. Quá trình nhân đôi ADN"]]}}, "TCDE07TOAN": {"15": {"f": [["TCDE07TOAN_Q15_DoThi.png", "Đồ thị ba hàm logarit"]]}, "17": {"f": [["TCDE07TOAN_Q17_DoThi.png", "Đồ thị y₁ và y₂ theo t"]]}, "19": {"f": [["TCDE07TOAN_Q19_Hinh.png", "Hình vành khăn tâm O, bán kính R₁ và R₂"]]}, "20": {"f": [["TCDE07TOAN_Q20_DoThi.png", "Đồ thị hàm bậc ba và vùng gạch chéo"]]}, "32": {"f": [["TCDE07TOAN_Q32_Hinh.png", "Hình chóp S.ABCD"]]}, "33": {"f": [["TCDE07TOAN_Q33_Hinh.png", "Mặt cắt dọc của bể bơi"]]}, "38": {"f": [["TCDE07TOAN_Q38_Hinh.png", "Quỹ đạo elip của Trái đất quanh Mặt trời"]]}}, "TCDE08TOAN": {"6": {"f": [["TCDE08TOAN_Q06_DoThi.png", "Đồ thị hàm số y = f(x)"]]}, "14": {"f": [["TCDE08TOAN_Q14_DoThi.png", "Đồ thị y = a sin bx và đường thẳng y = 3/5"]]}, "19": {"f": [["TCDE08TOAN_Q19_Hinh.png", "Mảnh vườn ABCD, đường trung bình MN và đường hình sin"]]}, "20": {"f": [["TCDE08TOAN_Q20_DoThi.png", "Đồ thị y = f₁(x), y = f₂(x) và miền S"]]}, "32": {"f": [["TCDE08TOAN_Q32_DoThi.png", "Đồ thị hàm số y = f′(x)"]]}, "33": {"f": [["TCDE08TOAN_Q33_Hinh.png", "Bàn tròn và 6 miếng vải hình chữ nhật"]]}, "38": {"f": [["TCDE08TOAN_Q38_Hinh.png", "Hình chóp S.ABCD"]]}}, "TCDE09TOAN": {"3": {"f": [["TCDE09TOAN_Q03_DoThi.png", "Đồ thị hàm số y = f(x)"]]}, "4": {"f": [["TCDE09TOAN_Q04_Hinh1.png", "Hình 1"], ["TCDE09TOAN_Q04_Hinh2.png", "Hình 2"], ["TCDE09TOAN_Q04_Hinh3.png", "Hình 3"], ["TCDE09TOAN_Q04_Hinh4.png", "Hình 4"]]}}, "TCDE10KHOAHOC": {"29": {"f": [["TCDE10KHOAHOC_Q29_Hinh.png", "Công thức cấu tạo 2-methylbut-1-ene"], ["TCDE10KHOAHOC_Q29_Hinh2.png", "Minh họa phương pháp thế với 2-methylpropene"]]}, "31": {"f": [["TCDE10KHOAHOC_Q31_Hinh.png", "Công thức cấu tạo 4-methylphenol"], ["TCDE10KHOAHOC_Q31_Hinh2.png", "Minh họa phương pháp thế với 2-methylpropene"]]}}, "TCDE10TOAN": {"5": {"f": [["TCDE10TOAN_Q05_DoThi.png", "Đồ thị y = f′(x)"]]}, "7": {"f": [["TCDE10TOAN_Q07_DoThi.png", "Đồ thị y = f(x)"]]}, "15": {"f": [["TCDE10TOAN_Q15_DoThi.png", "Đồ thị y = f(x) trên [0;3], phần gạch chéo phía trên đồ thị"]]}, "16": {"f": [["TCDE10TOAN_Q16_DoThi.png", "Đồ thị y = f′(x), diện tích các phần 20; 6; 4"]]}, "18": {"f": [["TCDE10TOAN_Q18_Hinh.png", "Ruộng bậc thang hình quạt đỉnh S"]]}, "28": {"f": [["TCDE10TOAN_Q28_HinhHop.png", "Hình hộp ABCD.A′B′C′D′ và các đường chéo"]]}}, "TSADE1": {"17": {"f": [["TSADE1_Q17_DoThi.png", "Đồ thị y = f′(x) cắt trục Ox tại a, b, c"]]}, "20": {"f": [["TSADE1_Q20_DoThi.png", "Đồ thị hàm số, cực đại (−2; 4), cực tiểu (2; −4)"]]}, "22": {"f": [["TSADE1_Q22_Hinh.png", "Hình hộp ABCD.A′B′C′D′ và khối chóp M.NPD′"]]}, "26": {"f": [["TSADE1_Q26_Hinh.png", "Mẫu trải phẳng hộp không nắp: đáy cạnh x, chiều cao h"]]}, "32": {"f": [["TSADE1_Q32_Hinh.png", "Hình giới hạn bởi hai nửa đường tròn đường kính BC, CD và đoạn AB, trục quay AE"]]}}, "TSADE2": {"10": {"f": [["TSADE2_Q10_DoThi.png", "Đồ thị hàm số"]]}, "19": {"f": [["TSADE2_Q19_Hinh.png", "Miền nghiệm tứ giác OABC"]]}, "23": {"f": [["TSADE2_Q23_Hinh.png", "Đoạn đường AB qua điểm M"]]}, "24": {"f": [["TSADE2_Q24_Hinh.png", "Hình vuông OABC với hai đường cong y = x³ và y = ∛x"]]}, "28": {"f": [["TSADE2_Q28_Hinh.png", "Hình chóp S.ABCD với hệ trục tọa độ tại A"]]}, "32": {"f": [["TSADE2_Q32_Hinh.png", "Thiết bị kim loại: hộp chữ nhật và chóp tứ giác đều"]]}}, "TSADE3": {"1": {"f": [["TSADE3_Q01_DoThi.png", "Đồ thị hàm bậc ba"]]}, "7": {"f": [["TSADE3_Q07_DoThi.png", "Đồ thị y = sin x trên [−π; π]"]]}, "13": {"f": [["TSADE3_Q13_DoThi.png", "Đồ thị y = f(x)"]]}, "17": {"f": [["TSADE3_Q17_Hinh.png", "Vật nặng treo bởi ba sợi dây"]]}, "22": {"f": [["TSADE3_Q22_Hinh.png", "Các hình vuông lồng nhau"]]}, "30": {"f": [["TSADE3_Q30_Hinh.png", "Tấm bìa hình vuông và đường cắt"]]}, "35": {"f": [["TSADE3_Q35_Hinh.png", "Hai xã A, B và trạm nước M trên bờ sông"]]}, "37": {"f": [["TSADE3_Q37_Hinh.png", "Cổng parabol và cửa CDEF"]]}}, "TSADE4": {"3": {"f": [["TSADE4_Q03_HinhLapPhuong.png", "Hình lập phương ABCD.A′B′C′D′ trong Oxyz"]]}, "26": {"f": [["TSADE4_Q26_QuyDao.png", "Quỹ đạo parabol của viên đạn"]]}, "29": {"f": [["TSADE4_Q29_Hinh.png", "Hải đăng A, bờ biển BC, điểm M"]]}}, "TSADE42024KHOAHOC": {"37": {"f": [["TSADE42024KHOAHOC_Q37_Hinh.png", "Bốn hình a, b, c, d: kim cân A và B"]]}}, "TSADOT1": {"5": {"f": [["TSADOT1_Q05_Hinh1.png", "Lưới ô vuông 5×5"]]}, "15": {"f": [["TSADOT1_Q15_Hinh1.png", "Đường tròn bán kính 2, các điểm A, B, C, M"]]}, "16": {"f": [["TSADOT1_Q16_Hinh1.png", "Hình trụ nội tiếp hình cầu"]]}}, "TSAKHLYDE2": {"12": {"f": [["TSAKHLYDE2_Q12_DoThi.png", "Đồ thị T² theo Δm"]]}}, "TSAKHSINHDE2": {"5": {"f": [["TSAKHSINHDE2_Q05_BieuDo.png", "Nồng độ hormone X (nét liền) và Y (nét đứt) theo ngày"]]}}, "TSAKHSINHDE3": {"3": {"f": [["TSAKHSINHDE3_Q03_SoDo.png", "Cơ chế điều hòa operon lac"]]}}, "TSAKHSINHDE4": {"5": {"f": [["TSAKHSINHDE4_Q05_Hinh.png", "Các giai đoạn nguyên phân (Hình 1–4)"]]}, "6": {"f": [["TSAKHSINHDE4_Q06_DoThi.png", "Số lượng bạch cầu của bốn bệnh nhân W, X, Y, Z trong 20 tuần"]]}, "7": {"f": [["TSAKHSINHDE4_Q07_SoDo.png", "Sơ đồ quy trình nhân bản cừu Dolly"]]}, "8": {"f": [["TSAKHSINHDE4_Q08_SoDo.png", "Quy trình xử lí nước thải qua 3 giai đoạn"]]}}, "TSAKHOAHOCLYDE1": {"5": {"f": [["TSAKHOAHOCLYDE1_Q05_Hinh.png", "Khung dây trong từ trường nam châm"]]}, "6": {"f": [["TSAKHOAHOCLYDE1_Q06_DoThi.png", "Đồ thị mức cường độ âm L theo I"]]}}, "TSAKHOAHOCSINHDE1": {"7": {"f": [["TSAKHOAHOCSINHDE1_Q07_Hinh.png", "Bốn lưới thức ăn"]]}, "10": {"f": [["TSAKHOAHOCSINHDE1_Q10_DoThi.png", "Sinh khối tối đa theo độ mặn"]]}}, "TSASO13": {"22": {"f": [["TSASO13_Q22_DoThi.png", "Đồ thị hàm trùng phương"]]}, "26": {"f": [["TSASO13_Q26_BongTuyetKoch.png", "Các bước dựng bông tuyết Koch"]]}, "30": {"f": [["TSASO13_Q30_BanCo.png", "Quân vua ở ô giữa và 8 ô xung quanh"]]}, "35": {"f": [["TSASO13_Q35_DoThi.png", "Đồ thị y = f′(x)"]]}, "37": {"f": [["TSASO13_Q37_DoThi.png", "Đồ thị hàm bậc ba y = f(x)"]]}}, "TSASO9": {"4": {"f": [["TSASO9_Q04_Hinh1.png", "Lon nước hình trụ và cốc hình nón cụt"]]}, "6": {"f": [["TSASO9_Q06_Hinh1.png", "Bốn khối Hình 1–4"]]}, "8": {"f": [["TSASO9_Q08_Hinh1.png", "Mặt cắt nhà xưởng"]]}, "19": {"f": [["TSASO9_Q19_Hinh1.png", "Cốc hình nón cụt và cốc hình chóp cụt đều"]]}, "27": {"f": [["TSASO9_Q27_Hinh1.png", "Khối trụ kim loại và vòng cao su"]]}, "29": {"f": [["TSASO9_Q29_DoThi.png", "Đồ thị y = f(x)"]]}}, "TSATOANMINHHOASO2": {"15": {"f": [["TSATOANMINHHOASO2_Q15_Hinh1.png", "Cái trống"]]}, "30": {"f": [["TSATOANMINHHOASO2_Q30_Hinh1.png", "Mặt cắt dọc cầu bê tông"]]}}};
+        Object.keys(add).forEach(function (code) {
+          var target = (code.indexOf("TCDE") === 0 || code === "TSADE42024KHOAHOC"
+            || code === "TSATOANMINHHOASO2") ? TC_FIGS : BANG_FIGS;
+          var m = target[code] || (target[code] = {});
+          Object.keys(add[code]).forEach(function (qn) {
+            if (!m[qn]) m[qn] = add[code][qn];
+            else (add[code][qn].f || []).forEach(function (fc) {
+              m[qn].f = m[qn].f || [];
+              if (!m[qn].f.some(function (x) { return x[0] === fc[0]; })) m[qn].f.push(fc);
+            });
+          });
+        });
+      })();
       window.TSA_APPLY_BANG_FIGS = function (loaded, ex) {
         if (!loaded || !loaded._img || !ex || !ex.questions) return;
-        var byCode = BANG_FIGS[loaded.code] || {};
+        var byCode = BANG_FIGS[loaded.code] || TC_FIGS[loaded.code] || {};
         ex.questions.forEach(function (q) {
           var spec = byCode[q.n];
           if (!spec) return;
@@ -15215,7 +15754,9 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 /* ═══ PHÒNG THI V-ACT — 1 lượt duy nhất, 150 phút, 120 câu trắc nghiệm, chấm điểm thô.
    Dữ liệu: TSA_LOADER.ensure("vact", id) -> assets/data/vact/<id>.json (schema
    ten/nam/loai/thoi_gian_phut/tong_cau/nguon/phan1/phan2/phan3/ghi_chu; câu
-   {so, de, lua_chon[4, đã có tiền tố "A. "…], dap_an "A"–"D", loi_giai}).
+   {so, de, lua_chon[4, đã có tiền tố "A. "…], dap_an "A"–"D", loi_giai,
+   anh?: [{src, chu_thich}], bang?: [{headers, rows}]} — hình/bảng nạp
+   26/12 render qua window.TSA_FIG_HTML chung với THPT/HSA/Học Vật lý.
    Xem lại sau nộp dùng TSA_REVIEW_BROWSER dùng chung. Lịch sử: bản ghi
    {examId:"vact-<id>", status:"V-ACT", vact:true, vactParts, vactTotal,
    review:[{s:"phan1"|"phan2"|"phan3", n:câu, i:chỉ số trong phần, t:"single",
@@ -15244,7 +15785,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var out = [];
     ["phan1", "phan2", "phan3"].forEach(function (pk) {
       (data[pk] || []).forEach(function (q, i) {
-        out.push({ cau: q.so, part: pk, partIdx: i, text: q.de, options: q.lua_chon || [], answer: q.dap_an, giai: q.loi_giai, type: "single" });
+        out.push({ cau: q.so, part: pk, partIdx: i, text: q.de, options: q.lua_chon || [], answer: q.dap_an, giai: q.loi_giai, type: "single", anh: q.anh || null, bang: q.bang || null });
       });
     });
     return out;
@@ -15332,6 +15873,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     html += '<button type="button" class="flag-btn' + (V.flags[i] ? " active" : "") + '" id="vact-btn-flag">' + (V.flags[i] ? "Đã đánh dấu" : "Đánh dấu") + "</button>";
     html += "</div>";
     html += '<div class="q-stem">' + fmtM(q.text) + "</div>";
+    if (typeof window.TSA_FIG_HTML === "function") html += window.TSA_FIG_HTML(q);
     html += '<div class="options">';
     (q.options || []).forEach(function (t, oi) {
       var lb = "ABCD"[oi];
@@ -15469,6 +16011,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + q.cau + "</span>"
       + '<span class="q-section-tag">' + esc(PART_BY_K[q.part].label) + "</span>" + vactBadge(q, a, ok) + "</div>";
     html += '<div class="q-stem">' + fmtM(q.text) + "</div>";
+    if (typeof window.TSA_FIG_HTML === "function") html += window.TSA_FIG_HTML(q);
     html += '<div class="options">';
     (q.options || []).forEach(function (t, oi) {
       var lb = "ABCD"[oi];
@@ -15480,7 +16023,10 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false ? "yours-wrong" : "") + '">' + esc(a == null ? "Chưa trả lời" : a) + "</span></p>";
     if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + esc(q.answer) + "</b></p>";
     if (q.giai) html += '<div class="expl"><b>Lời giải</b><p>' + fmtM(q.giai) + "</p></div>";
-    if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: q.text || "", options: (q.options || []).map(function (t) { return t; }), yours: a == null ? "" : a, correct: q.answer, expl: q.giai || "" });
+    if (typeof window.TSA_BOT_ASK_HTML === "function") {
+      var fbVact = typeof window.TSA_FIG_BOT === "function" ? window.TSA_FIG_BOT(q) : { imgs: [], bangText: "" };
+      html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: (q.text || "") + (fbVact.bangText ? "\n[Bảng]\n" + fbVact.bangText : ""), options: (q.options || []).map(function (t) { return t; }), yours: a == null ? "" : a, correct: q.answer, expl: q.giai || "", imgs: fbVact.imgs });
+    }
     html += "</article>";
     return html;
   }
