@@ -1,0 +1,1202 @@
+{
+ "id": "tsa-toan-so11",
+ "examId": "tsatoanso11",
+ "code": "TSATOANSO11",
+ "name": "TSA Toán Số 11",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 16,
+  "drag": 4,
+  "tf": 4,
+  "input": 12,
+  "multi": 4
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "single",
+   "text": "Tính tổng T tất cả các nghiệm thuộc đoạn [0; 200π] của phương trình cos2x − 3cosx − 4 = 0.",
+   "code": "TSATOANSO11-Q01",
+   "options": [
+    {
+     "label": "A",
+     "text": "T = 9801π."
+    },
+    {
+     "label": "B",
+     "text": "T = 5100π."
+    },
+    {
+     "label": "C",
+     "text": "T = 10100π."
+    },
+    {
+     "label": "D",
+     "text": "T = 10000π."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho tứ diện ABCD, gọi M, N, P lần lượt là trung điểm các cạnh AB, AC, AD và O là trọng tâm tam giác BCD. Tỉ số thể tích V_OMNP/V_ABCD = [[input:ans1]] (nhập kết quả dưới dạng số thập phân)",
+   "code": "TSATOANSO11-Q02",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nNgười ta dùng máy đào hầm để đào hai đường hầm hình trụ tròn xoay đường kính 12 m, mỗi đường hầm đều có chiều dài bằng 20 m, có hai trục cắt nhau và vuông góc với nhau. [Hình: hai hình trụ tròn xoay giao nhau, hai trục cắt nhau và vuông góc, phần giao ở giữa] Thể tích khối đất đào được là [[input:ans1]] m³. (kết quả làm tròn đến hàng phần trăm)",
+   "code": "TSATOANSO11-Q03",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "multi",
+   "text": "Chọn các đáp án đúng.\nDãy số nào sau đây là cấp số nhân?",
+   "code": "TSATOANSO11-Q04",
+   "options": [
+    {
+     "label": "A",
+     "text": "1; 2; 3; 4; 5"
+    },
+    {
+     "label": "B",
+     "text": "1; 2; 4; 8; 16"
+    },
+    {
+     "label": "C",
+     "text": "1; 3; 9; 27; 81"
+    },
+    {
+     "label": "D",
+     "text": "1; -2; 4; -8; 16"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho H là hình chiếu của A(2; 1; 2) đến Ox. K là điểm đối xứng của A qua Oy. Khi đó H([[input:ans1]]; [[input:ans2]]; [[input:ans3]]) và K([[input:ans4]]; [[input:ans5]]; [[input:ans6]])",
+   "code": "TSATOANSO11-Q05",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans3",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans4",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans5",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans6",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho bảng tần số ghép nhóm cho mẫu số liệu về cân nặng của 40 bạn học sinh như hình dưới đây: [Bảng: Nhóm [40; 45), [45; 50), [50; 55), [55; 60), [60; 65), [65; 70); Tần số 4, 11, 7, 8, 8, 2] Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nSố trung bình cộng của mẫu số liệu ghép nhóm trên là [[1]]\nTứ phân vị thứ nhất là [[2]]\nMốt là [[3]]",
+   "code": "TSATOANSO11-Q06",
+   "bank": [
+    "47,7",
+    "53,6",
+    "61",
+    "53,9",
+    "60",
+    "48,2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Số nghiệm nguyên của bất phương trình (2^(x²) − 16)(x² − 5x + 4) ≤ 0 là:",
+   "code": "TSATOANSO11-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "4."
+    },
+    {
+     "label": "B",
+     "text": "3."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "1."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho tam giác ABC có AB = 8, BC = 7, AC = 13. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "TSATOANSO11-Q08",
+   "statements": [
+    "Số đo của góc ABC là 60°.",
+    "Diện tích tam giác ABC bằng 14.",
+    "Bán kính đường tròn nội tiếp tam giác ABC bằng √3."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCho hàm số y = f(x) có đạo hàm cấp 2 trên ℝ và có đồ thị f'(x) là đường cong trong hình vẽ bên. Đặt g(x) = f(f'(x) − 1). Gọi S là tập nghiệm của phương trình g'(x) = 0. [Hình: đồ thị y = f'(x) cắt trục Ox tại x = −1, x = 1 (tiếp xúc, cực đại cục bộ bằng 0) và x = 2; cực tiểu −3 tại x = −1/3, f'(0) = −2; hai nhánh đi lên +∞] Tập S có [[input:ans1]] phần tử.",
+   "code": "TSATOANSO11-Q09",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Số cách xếp 8 người vào bàn tròn có 10 ghế?",
+   "code": "TSATOANSO11-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "45."
+    },
+    {
+     "label": "B",
+     "text": "40320."
+    },
+    {
+     "label": "C",
+     "text": "181440."
+    },
+    {
+     "label": "D",
+     "text": "362880."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "multi",
+   "text": "Chọn các đáp án đúng\nHàm số nào dưới đây có tập xác định trên ℝ.",
+   "code": "TSATOANSO11-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = x³ − 3x + 4."
+    },
+    {
+     "label": "B",
+     "text": "y = ln(x − 3)."
+    },
+    {
+     "label": "C",
+     "text": "y = (x − 1)/(x² + 2)."
+    },
+    {
+     "label": "D",
+     "text": "y = sin(5x − 1)."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nCặp số nguyên tố p và q gọi là sinh đôi nếu p − q = 2. Cho T là tổng của p + q. Có [[input:ans1]] cặp số nguyên tố sinh đôi thỏa mãn T < 100.",
+   "code": "TSATOANSO11-Q12",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Cho x, y là các số thực dương. Xét khối chóp S.ABC có SA = x, BC = y, các cạnh còn lại đều bằng 1. Khi x, y thay đổi, thể tích khối chóp S.ABC có giá trị lớn nhất bằng?",
+   "code": "TSATOANSO11-Q13",
+   "options": [
+    {
+     "label": "A",
+     "text": "√2/12."
+    },
+    {
+     "label": "B",
+     "text": "1/8."
+    },
+    {
+     "label": "C",
+     "text": "√3/8."
+    },
+    {
+     "label": "D",
+     "text": "2√3/27."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Cho x thỏa mãn (log₂x − 1)·log_(x/2)(3x − 20) = 2. Giá trị của A = 8^(log_x 3) + x bằng",
+   "code": "TSATOANSO11-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "20."
+    },
+    {
+     "label": "B",
+     "text": "29."
+    },
+    {
+     "label": "C",
+     "text": "30."
+    },
+    {
+     "label": "D",
+     "text": "11."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "multi",
+   "text": "Biết hàm số y = f'(x) có đồ thị như hình vẽ bên. Biết f(0) = 3, f(−2) = f(2) = 0. Phát biểu nào dưới đây đúng về hàm số g(x) = f(x + 2) − 3? [Hình: đồ thị y = f'(x) là đường cong bậc ba đi lên, cắt trục Ox tại x = −2, x = 0 và x = 2; cực đại tại x = −1, cực tiểu tại x = 1]",
+   "code": "TSATOANSO11-Q15",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đồ thị hàm số g(x) có 2 điểm cực đại."
+    },
+    {
+     "label": "B",
+     "text": "Hàm số g(x) có giá trị cực tiểu bằng -3."
+    },
+    {
+     "label": "C",
+     "text": "Đồ thị hàm số g(x) có trục đối xứng là x = −2."
+    },
+    {
+     "label": "D",
+     "text": "Hàm số g(x) đồng biến trên khoảng (−4; 0)."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nChọn ngẫu nhiên ba số a, b, c trong tập S = {1; 2; 3; …; 19; 20}. Xác suất để ba số tìm được thỏa mãn a² + b² + c² chia hết cho 3 là x/y, với x/y là phân số tối giản. Khi đó T = y − x = [[input:ans1]].",
+   "code": "TSATOANSO11-Q16",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "single",
+   "text": "Tính tổng S = 1 + 2·2 + 3·2² + 4·2³ + … + 2025·2^2024",
+   "code": "TSATOANSO11-Q17",
+   "options": [
+    {
+     "label": "A",
+     "text": "S = 2024·2^2025 + 1."
+    },
+    {
+     "label": "B",
+     "text": "S = 2024·2^2025."
+    },
+    {
+     "label": "C",
+     "text": "S = 2025·2^2025."
+    },
+    {
+     "label": "D",
+     "text": "S = 2026·2^2025 + 1."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Một người gửi 15 triệu đồng vào ngân hàng theo thể thức lãi kép, kỳ hạn quý với lãi suất 1,65%/quý. Hỏi sau ít nhất bao lâu thì người đó nhận được 20 triệu đồng (cả vốn lẫn lãi) từ số vốn ban đầu? (Giả sử lãi suất không thay đổi).",
+   "code": "TSATOANSO11-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "5 năm."
+    },
+    {
+     "label": "B",
+     "text": "4 năm 2 quý."
+    },
+    {
+     "label": "C",
+     "text": "3 năm 2 quý."
+    },
+    {
+     "label": "D",
+     "text": "4 năm."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = (x − 1)/(x − 2) có đồ thị (C). Viết phương trình tiếp tuyến của (C) tại điểm M có hoành độ không nhỏ hơn 3, biết tiếp tuyến cắt hai tia Ox, Oy lần lượt tại hai điểm A, B sao cho tam giác OAB cân.",
+   "code": "TSATOANSO11-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = x − 5."
+    },
+    {
+     "label": "B",
+     "text": "y = −x + 5."
+    },
+    {
+     "label": "C",
+     "text": "y = x − 1."
+    },
+    {
+     "label": "D",
+     "text": "y = −x + 1."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nMột xưởng in có 8 máy in, mỗi máy in được 4000 bản in khổ giấy A4 trong một giờ. Chi phí để bảo trì, vận hành một máy trong mỗi lần in là 50000 đồng. Chi phí in ấn của n máy chạy trong một giờ là 20(3n + 5) nghìn đồng. Nếu in 50000 bản in khổ giấy A4 thì phải sử dụng [[input:ans1]] máy để thu được nhiều lãi nhất.",
+   "code": "TSATOANSO11-Q20",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Biết min trên [−3; 0] của (−(1/3)x³ + x² − x + m) = 2, giá trị của m bằng",
+   "code": "TSATOANSO11-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "-2."
+    },
+    {
+     "label": "B",
+     "text": "23."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "-19."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\nCho đường thẳng d: 2x − y + 1 = 0 và điểm A(3; 2). Gọi Δ là đường thẳng qua A và vuông góc với d.",
+   "code": "TSATOANSO11-Q22",
+   "statements": [
+    "Đường thẳng Δ có phương trình là x + 2y − 5 = 0.",
+    "Điểm đối xứng của A qua đường thẳng d có tọa độ là (1; 4)."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống.\nChữ số tận cùng của S = 3 × 13 × 23 × … × 2023 là [[input:ans1]]",
+   "code": "TSATOANSO11-Q23",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\nXét một hộp bóng bàn có dạng hình hộp chữ nhật. Biết rằng hộp chứa vừa khít ba quả bóng bàn được xếp theo chiều dọc, các quả bóng bàn có kích thước như nhau. Phần không gian còn trống trong hộp chiếm [[input:ans1]] %. Biết thể tích khối cầu là V = (4/3)πr³ với r là bán kính hình cầu. (kết quả làm tròn đến hàng phần trăm)",
+   "code": "TSATOANSO11-Q24",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "drag",
+   "text": "Một vật chuyển động theo quy luật s = −(1/2)t³ + 3t² + 20 với t (giây) là khoảng thời gian tính từ khi vật bắt đầu chuyển động và s (mét) là tọa độ của vật tại thời điểm đó. Kéo thả số thích hợp vào ô trống:\na) Tọa độ của vật tính từ lúc xuất phát đến lúc vật đạt vận tốc lớn nhất bằng [[1]] m.\nb) Tọa độ của vật từ lúc xuất phát đến lúc vật dừng hẳn bằng [[2]] m.",
+   "code": "TSATOANSO11-Q25",
+   "bank": [
+    "36",
+    "48",
+    "24",
+    "28"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm a để hàm số f(x) = {5ax² + 3x + 2a + 1 khi x ≥ 0; 1 + x + √(x² + x + 2) khi x < 0} có giới hạn khi x → 0.",
+   "code": "TSATOANSO11-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "1."
+    },
+    {
+     "label": "B",
+     "text": "−√2/2."
+    },
+    {
+     "label": "C",
+     "text": "1/2."
+    },
+    {
+     "label": "D",
+     "text": "√2/2."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số f(x) = sinx liên tục trên ℝ. Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nf(x) + f'(x) + f''(x) + f⁽³⁾(x) = [[1]]\nf⁽⁵⁾(x) tại x = 0 là [[2]]",
+   "code": "TSATOANSO11-Q27",
+   "bank": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình mặt phẳng đi qua M(−2; 3; 0) và vuông góc với đường thẳng Δ: {x = 1 + 3t; y = 2 − t; z = −3 + 2t} là",
+   "code": "TSATOANSO11-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "3x − y + 2z = 0."
+    },
+    {
+     "label": "B",
+     "text": "3x − y − 2z + 9 = 0."
+    },
+    {
+     "label": "C",
+     "text": "3x − y + 2z + 9 = 0."
+    },
+    {
+     "label": "D",
+     "text": "−3x + y + 2z + 9 = 0."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "input",
+   "text": "Điền đáp án vào chỗ trống:\nMột quyển sách có 2000 trang. Cần dùng [[input:ans1]] chữ số để đánh số trang quyển sách đó.",
+   "code": "TSATOANSO11-Q29",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Cho khối chóp S.ABCD có SA = SC, SB = SD, ABCD là hình chữ nhật có AB = 2a, AD = a, hai mặt phẳng (SAB) và (SCD) cùng vuông góc với nhau. Gọi I là trung điểm của AB, góc giữa đường thẳng DI và mặt phẳng (SCD) bằng 30°. Thể tích khối chóp đã cho bằng",
+   "code": "TSATOANSO11-Q30",
+   "options": [
+    {
+     "label": "A",
+     "text": "(2√3/3)a³."
+    },
+    {
+     "label": "B",
+     "text": "a³/3."
+    },
+    {
+     "label": "C",
+     "text": "2a³."
+    },
+    {
+     "label": "D",
+     "text": "(16√3/3)a³."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) xác định trên ℝ\\{1} thỏa mãn f'(x) = 1/(x − 1) và f(0) = 2024; f(2) = 2025. Tính S = f(3) − f(−1).",
+   "code": "TSATOANSO11-Q31",
+   "options": [
+    {
+     "label": "A",
+     "text": "2ln2 + 4039."
+    },
+    {
+     "label": "B",
+     "text": "4039."
+    },
+    {
+     "label": "C",
+     "text": "-1."
+    },
+    {
+     "label": "D",
+     "text": "1."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho hình lăng trụ ABC.A'B'C' có tọa độ các đỉnh A(0; 0; 0), B(0; a; 0), C(a√3/2; a/2; 0) và A'(0; 0; 2a). Gọi D là trung điểm cạnh BB' và M di động trên cạnh AA'. Diện tích nhỏ nhất của tam giác MDC' là.",
+   "code": "TSATOANSO11-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "a²√3/4."
+    },
+    {
+     "label": "B",
+     "text": "a²√5/4."
+    },
+    {
+     "label": "C",
+     "text": "a²√6/4."
+    },
+    {
+     "label": "D",
+     "text": "a²√15/4."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+   "code": "TSATOANSO11-Q33",
+   "statements": [
+    "Hàm số y = 3sin(x/2) tuần hoàn với chu kì π.",
+    "Tập giá trị của hàm số y = 3sinx − cosx − 2 là [−4; 0]."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "multi",
+   "text": "Chọn các đáp án đúng.\nHàm số nào dưới đây liên tục tại điểm x = 1.",
+   "code": "TSATOANSO11-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = x"
+    },
+    {
+     "label": "B",
+     "text": "y = −x² − 2x"
+    },
+    {
+     "label": "C",
+     "text": "y = (x − 2)/(x − 1)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "single",
+   "text": "Gieo một con súc sắc cân đối đồng chất một lần. Tính xác suất để xuất hiện mặt có số chấm là một số nguyên tố.",
+   "code": "TSATOANSO11-Q35",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/4."
+    },
+    {
+     "label": "B",
+     "text": "1/2."
+    },
+    {
+     "label": "C",
+     "text": "2/3."
+    },
+    {
+     "label": "D",
+     "text": "1/3."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+   "code": "TSATOANSO11-Q36",
+   "statements": [
+    "Số 529 không là số chính phương.",
+    "Số C = 11…1 (2024 chữ số 1) + 44…4 (1012 chữ số 4) + 1 là số chính phương."
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống\n2^n + 9 là số chính phương. Khi đó n = [[input:ans1]].",
+   "code": "TSATOANSO11-Q37",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho đường thẳng d: (x − 1)/1 = (y − 2)/1 = (z − 1)/2 và điểm A(2; 1; 4). Gọi H(a; b; c) là điểm thuộc d sao cho AH có độ dài nhỏ nhất. Tính T = a³ + b³ + c³.",
+   "code": "TSATOANSO11-Q38",
+   "options": [
+    {
+     "label": "A",
+     "text": "T = 8."
+    },
+    {
+     "label": "B",
+     "text": "T = 62."
+    },
+    {
+     "label": "C",
+     "text": "T = √5."
+    },
+    {
+     "label": "D",
+     "text": "T = 13."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hình lập phương ABCD.A'B'C'D' cạnh a. Gọi M, N, P lần lượt là trung điểm các cạnh AB, BC, C'D'. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nĐộ dài đoạn thẳng AP là [[1]]\nGóc giữa hai đường thẳng MN và AP là [[2]]\nKhoảng cách giữa hai đường thẳng MN và AP là [[3]]",
+   "code": "TSATOANSO11-Q39",
+   "bank": [
+    "60°",
+    "45°",
+    "2a/3",
+    "a/3",
+    "3a/2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "input",
+   "text": "Gọi S là tập hợp các giá trị của tham số m để hàm số y = (mx + m + 2)/(x + m) nghịch biến trên (−1; +∞). Tập hợp S = [ [[input:ans1]] ; [[input:ans2]] )",
+   "code": "TSATOANSO11-Q40",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-tsa-toan-so11",
+  "short_code": "TSATOANSO11",
+  "title": "TSA Toán Số 11",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "fill",
+    "correct": "0,125",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": "3371,89",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "multi",
+    "correct": [
+     "B",
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "fill",
+    "correct": {
+     "ans1": "2",
+     "ans2": "0",
+     "ans3": "0",
+     "ans4": "-2",
+     "ans5": "1",
+     "ans6": "-2"
+    },
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "drag",
+    "correct": [
+     "53,9",
+     "47,7",
+     "48,2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "fill",
+    "correct": "9",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "multi",
+    "correct": [
+     "A",
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "6",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "multi",
+    "correct": [
+     "B",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "fill",
+    "correct": "63",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "fill",
+    "correct": "5",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "fill",
+    "correct": "7",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "fill",
+    "correct": "47,64",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "28",
+     "36"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "drag",
+    "correct": [
+     "0",
+     "1"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "fill",
+    "correct": "6893",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "fill",
+    "correct": "4",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "drag",
+    "correct": [
+     "3a/2",
+     "45°",
+     "a/3"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "fill",
+    "correct": {
+     "ans1": "1",
+     "ans2": "2"
+    },
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "cos2x − 3cosx − 4 = 0 ⇔ 2cos²x − 3cosx − 5 = 0 ⇔ cosx = −1 (cosx = 5/2 loại).\nx = π + 2kπ ∈ [0;200π] với k = 0, 1, …, 99: có 100 nghiệm.\nT = Σ(π + 2kπ) = 100π + 2π·(99·100/2) = 10000π.\nĐáp án: D.",
+  "2": "Đặt A làm gốc, các vectơ AB, AC, AD là b, c, d. Khi đó M = b/2, N = c/2, P = d/2, O = (b + c + d)/3.\nCác vectơ OM, ON, OP lần lượt là (b − 2c − 2d)/6, (−2b + c − 2d)/6, (−2b − 2c + d)/6, định thức của chúng bằng −27/216 = −1/8 lần định thức của (b, c, d).\nVậy V_OMNP/V_ABCD = 1/8 = 0,125.\nĐáp án: 0,125.",
+  "3": "Mỗi đường hầm là hình trụ bán kính 6m, dài 20m, thể tích π·6²·20 = 720π m³.\nPhần giao của hai hình trụ bằng nhau, trục cắt nhau vuông góc (khối Steinmetz) có thể tích 16r³/3 = 16·6³/3 = 1152 m³.\nThể tích đất đào được: 2·720π − 1152 = 1440π − 1152 ≈ 3371,89 m³.\nĐáp án: 3371,89.",
+  "4": "1; 2; 3; 4; 5 là cấp số cộng, không phải cấp số nhân.\nBa dãy còn lại là cấp số nhân với công bội lần lượt 2, 3, −2.\nĐáp án: 1;2;4;8;16 — 1;3;9;27;81 — 1;−2;4;−8;16.",
+  "5": "Hình chiếu của A(2;1;2) lên Ox là H(2;0;0).\nĐiểm đối xứng của A qua Oy là K(−2;1;−2).\nĐáp án: H(2;0;0), K(−2;1;−2).",
+  "6": "Giá trị đại diện các nhóm: 42,5; 47,5; 52,5; 57,5; 62,5; 67,5 với tần số 4; 11; 7; 8; 8; 2.\nSố trung bình: (4·42,5 + 11·47,5 + 7·52,5 + 8·57,5 + 8·62,5 + 2·67,5)/40 = 2155/40 = 53,875 ≈ 53,9.\nTứ phân vị thứ nhất: n/4 = 10 thuộc nhóm [45;50) (tần số tích lũy trước đó là 4), Q₁ = 45 + ((10 − 4)/11)·5 ≈ 47,7.\nMốt thuộc nhóm [45;50): M_o = 45 + ((11 − 4)/(2·11 − 4 − 7))·5 ≈ 48,2.\nĐáp án: 53,9; 47,7; 48,2.",
+  "7": "Điều kiện: 2^(x²) − 16 ≥ 0 ⇔ |x| ≥ 2. Căn thức không âm nên bất phương trình đúng khi căn thức bằng 0 (x = ±2) hoặc x² − 5x + 4 ≤ 0 (1 ≤ x ≤ 4) kết hợp |x| ≥ 2.\nTập nghiệm là {−2} ∪ [2;4], các nghiệm nguyên là −2, 2, 3, 4: có 4 nghiệm nguyên.\nĐáp án: A.",
+  "8": "cos B = (AB² + BC² − AC²)/(2·AB·BC) = (64 + 49 − 169)/112 = −1/2 nên góc ABC bằng 120°, không phải 60°: phát biểu 1 sai.\nDiện tích: (1/2)·8·7·sin120° = 14√3, khác 14: phát biểu 2 sai.\nNửa chu vi s = 14, bán kính nội tiếp r = S/s = 14√3/14 = √3: phát biểu 3 đúng.\nĐáp án: Sai/Sai/Đúng.",
+  "9": "g'(x) = f'(f'(x) − 1)·f''(x). Từ đồ thị f': f' triệt tiêu tại x = −1, 1, 2; f' đạt cực tiểu −3 tại x = −1/3, cực đại địa phương 0 tại x = 1 và cực tiểu địa phương tại một điểm thuộc (1;2).\nf''(x) = 0 tại 3 điểm: x = −1/3, x = 1 và một điểm trong (1;2).\nf'(f'(x) − 1) = 0 khi f'(x) ∈ {0; 2; 3}: f'(x) = 0 có 3 nghiệm x = −1, 1, 2; f'(x) = 2 có 2 nghiệm; f'(x) = 3 có 2 nghiệm.\nĐiểm x = 1 chung cho hai trường hợp, các nghiệm còn lại phân biệt. Tổng số phần tử của S là 3 + 3 + 2 + 2 − 1 = 9.\nĐáp án: 9.",
+  "10": "Xếp 8 người phân biệt và 2 ghế trống giống nhau quanh bàn tròn 10 ghế, các cách quay vòng coi là một: (10 − 1)!/2! = 181440 cách.\nĐáp án: C.",
+  "11": "y = x³ − 3x² − 9x + 5 xác định trên ℝ; y = ln(x − 3) chỉ xác định khi x > 3; y = (x − 1)/(x² + 2) xác định trên ℝ vì x² + 2 > 0; y = sin(5x − 1) xác định trên ℝ.\nĐáp án: ba hàm số thứ nhất, thứ ba, thứ tư.",
+  "12": "Các cặp nguyên tố sinh đôi (q; p) với p = q + 2 và p + q < 100 là (3;5), (5;7), (11;13), (17;19), (29;31), (41;43).\nCó 6 cặp.\nĐáp án: 6.",
+  "13": "Đặt B, C đối xứng qua gốc tọa độ trên trục hoành, BC = y. Vì AB = AC = SB = SC = 1, A và S nằm trong mặt phẳng trung trực của BC, trên đường tròn bán kính r = √(1 − y²/4).\nThể tích tứ diện S.ABC bằng y·r²·sinφ/6, trong đó φ là góc giữa hai bán kính tới A và S; lớn nhất theo φ khi sinφ = 1: V = y(1 − y²/4)/6.\nHàm số này lớn nhất khi y = 2/√3, giá trị lớn nhất V = 2√3/27.\nĐáp án: D.",
+  "14": "Điều kiện x > 20/3. log₂x − 1 = log₂(x/2) và log_{x/2}(3x − 20) = ln(3x − 20)/ln(x/2) nên tích ở vế trái bằng log₂(3x − 20).\nlog₂(3x − 20) = 2 ⇔ 3x − 20 = 4 ⇔ x = 8.\nA = 8^(log₈3) + 8 = 3 + 8 = 11.\nĐáp án: D.",
+  "15": "Từ đồ thị f': f' triệt tiêu tại −2, 0, 2; f đạt cực tiểu tại x = −2 và x = 2 (giá trị 0), cực đại tại x = 0 (giá trị 3).\ng(x) = f(x + 2) − 3 là đồ thị f tịnh tiến trái 2, xuống 3: g đạt cực tiểu −3 tại x = −4 và x = 0, cực đại 0 tại x = −2 (chỉ một điểm cực đại).\nĐồ thị f đối xứng qua trục x = 0 nên đồ thị g đối xứng qua x = −2. g đồng biến trên (−4;−2) và nghịch biến trên (−2;0) nên không đồng biến trên (−4;0).\nĐáp án: phát biểu thứ hai và thứ ba.",
+  "16": "Số chính phương chia cho 3 dư 0 nếu số chia hết cho 3, dư 1 nếu không. a² + b² + c² chia hết cho 3 khi cả ba số cùng chia hết cho 3 hoặc cả ba cùng không chia hết cho 3.\nTrong {1;…;20} có 6 số chia hết cho 3 và 14 số không chia hết cho 3.\nXác suất: [C(6;3) + C(14;3)]/C(20;3) = (20 + 364)/1140 = 384/1140 = 32/95.\nT = 95 − 32 = 63.\nĐáp án: 63.",
+  "17": "S = Σ_{k=1}^{2025} k·2^(k−1). Xét 2S − S = 2025·2^2025 − (1 + 2 + 2² + … + 2^2024) = 2025·2^2025 − (2^2025 − 1).\nS = 2024·2^2025 + 1.\nĐáp án: A.",
+  "18": "Sau n quý, số tiền là 15·(1,0165)^n triệu đồng. Cần 15·(1,0165)^n ≥ 20 ⇔ n ≥ ln(4/3)/ln(1,0165) ≈ 17,58.\nÍt nhất 18 quý, tức 4 năm 2 quý.\nĐáp án: B.",
+  "19": "y' = −1/(x − 2)² < 0. Tiếp tuyến cắt hai tia Ox, Oy tại A, B và tam giác OAB vuông cân tại O nên hệ số góc tiếp tuyến bằng −1.\n−1/(x_M − 2)² = −1 ⇔ x_M = 3 (vì x_M ≥ 3). Điểm tiếp xúc M(3;2), tiếp tuyến y = −(x − 3) + 2 = −x + 5.\nĐáp án: B.",
+  "20": "Dùng n máy in 50000 bản mất 50000/(4000n) = 12,5/n giờ.\nTổng chi phí (nghìn đồng): bảo trì vận hành 50n cộng chi phí in ấn 20(3n + 5)·12,5/n = 750 + 1250/n, tức C(n) = 50n + 750 + 1250/n.\nC(n) nhỏ nhất khi n = 5 (C(5) = 1250, nhỏ hơn C(4) = 1262,5 và C(6) ≈ 1258,3), lãi lớn nhất.\nĐáp án: 5 máy.",
+  "21": "h(x) = −x³/3 + x² − x có h'(x) = −x² + 2x − 1 = −(x − 1)² ≤ 0, nghịch biến trên [−3;0].\nGiá trị nhỏ nhất trên [−3;0] đạt tại x = 0: h(0) + m = m = 2.\nĐáp án: C.",
+  "22": "Δ qua A(3;2) vuông góc với d: 2x − y + 1 = 0 nên Δ có pháp tuyến (1;2): (x − 3) + 2(y − 2) = 0, tức x + 2y − 7 = 0, không phải x + 2y − 5 = 0: phát biểu 1 sai.\nHình chiếu của A lên d là H(1;3) nên điểm đối xứng của A qua d là (−1;4), không phải (1;4): phát biểu 2 sai.\nĐáp án: Sai/Sai.",
+  "23": "S là tích của 203 số đều tận cùng bằng 3, nên chữ số tận cùng của S là chữ số tận cùng của 3^203.\nChu kì tận cùng của lũy thừa của 3 là 3, 9, 7, 1; 203 chia 4 dư 3 nên chữ số tận cùng là 7.\nĐáp án: 7.",
+  "24": "Hộp có kích thước 2r × 2r × 6r, thể tích 24r³. Ba quả bóng có thể tích 3·(4/3)πr³ = 4πr³.\nPhần trống chiếm 1 − 4π/24 = 1 − π/6 ≈ 47,64%.\nĐáp án: 47,64.",
+  "25": "v(t) = s'(t) = −3t²/2 + 6t, lớn nhất tại t = 2 (gia tốc đổi dấu). s(2) = −4 + 12 + 20 = 28 m.\nVật dừng khi v(t) = 0, t > 0 cho t = 4. s(4) = −32 + 48 + 20 = 36 m.\nĐáp án: a) 28, b) 36.",
+  "26": "Giới hạn phải tại 0: 2a + 1. Giới hạn trái tại 0: 1 + 0 + √(0 + 0 + 2) = 1 + √2.\nHàm số có giới hạn khi x → 0 khi 2a + 1 = 1 + √2, tức a = √2/2.\nĐáp án: D.",
+  "27": "f(x) = sinx, f'(x) = cosx, f''(x) = −sinx, f⁽³⁾(x) = −cosx nên tổng bằng 0.\nf⁽⁵⁾(x) = cosx, tại x = 0 bằng 1.\nĐáp án: 0; 1.",
+  "28": "Đường thẳng Δ có vectơ chỉ phương (3;−1;2), là pháp tuyến của mặt phẳng cần tìm.\nMặt phẳng qua M(−2;3;0): 3(x + 2) − (y − 3) + 2z = 0, tức 3x − y + 2z + 9 = 0.\nĐáp án: C.",
+  "29": "Trang 1–9: 9 chữ số; 10–99: 90·2 = 180; 100–999: 900·3 = 2700; 1000–2000: 1001·4 = 4004.\nTổng số chữ số: 9 + 180 + 2700 + 4004 = 6893.\nĐáp án: 6893.",
+  "30": "SA = SC và SB = SD nên hình chiếu của S lên mặt đáy là tâm O của hình chữ nhật; đặt S = (0;0;h) với A(−a;−a/2;0), B(a;−a/2;0), C(a;a/2;0), D(−a;a/2;0).\nPháp tuyến của (SAB) và (SCD) lần lượt cùng phương (0;−2h;a) và (0;2h;a); hai mặt phẳng vuông góc nên a² − 4h² = 0, h = a/2 (kiểm tra lại cho góc giữa DI và (SCD) đúng 30°).\nThể tích: (1/3)·(2a·a)·(a/2) = a³/3.\nĐáp án: B.",
+  "31": "f(x) = ln|x − 1| + C₁ trên (−∞;1) và ln|x − 1| + C₂ trên (1;+∞).\nf(0) = C₁ = 2024; f(2) = C₂ = 2025.\nS = f(3) − f(−1) = (ln2 + 2025) − (ln2 + 2024) = 1.\nĐáp án: D.",
+  "32": "B' = (0;a;2a), C' = (a√3/2;a/2;2a), D = (0;a;a), M = (0;0;t) với t ∈ [0;2a].\nDM = (0;−a;t − a), DC' = (a√3/2;−a/2;a). Đặt u = t − a, |DM × DC'|² = a²(u² − au + a²) + 3a⁴/4, nhỏ nhất tại u = a/2.\nDiện tích nhỏ nhất: (1/2)·a²√(3/2) = a²√6/4.\nĐáp án: C.",
+  "33": "y = 3sin(x/2) tuần hoàn với chu kì 4π, không phải π: khẳng định 1 sai.\ny = √3 sinx − cosx − 2 = 2sin(x − π/6) − 2 có tập giá trị [−4;0]: khẳng định 2 đúng.\nĐáp án: Sai/Đúng.",
+  "34": "y = x và y = −x² − 2x là đa thức, liên tục tại x = 1. y = (x − 2)/(x − 1) không xác định tại x = 1 nên không liên tục tại đó.\nĐáp án: hai hàm số đầu.",
+  "35": "Mặt có số chấm nguyên tố là 2, 3, 5: xác suất 3/6 = 1/2.\nĐáp án: B.",
+  "36": "529 = 23² là số chính phương nên khẳng định 1 sai.\nĐặt n = 1012. C = (10^(2n) − 1)/9 + 4(10^n − 1)/9 + 1 = (10^(2n) + 4·10^n + 4)/9 = ((10^n + 2)/3)² là số chính phương: khẳng định 2 đúng.\nĐáp án: Sai/Đúng.",
+  "37": "2^n + 9 = k² với k nguyên dương lẻ. k² − 9 = 2^n, tức (k − 3)(k + 3) = 2^n.\nHai thừa số đều là lũy thừa của 2, hơn kém nhau 6, nên k − 3 = 2 và k + 3 = 8, k = 5, 2^n = 16.\nn = 4 (kiểm tra n = 0, 1, 2, 3 không thỏa mãn).\nĐáp án: 4.",
+  "38": "H thuộc d: H(1 + t; 2 + t; 1 + 2t). AH ngắn nhất khi AH vuông góc với d (chỉ phương (1;1;2)):\n(t − 1) + (t + 1) + 2(2t − 3) = 0 ⇔ t = 1. H(2;3;3).\nT = 2³ + 3³ + 3³ = 62.\nĐáp án: B.",
+  "39": "Đặt A(0;0;0), B(a;0;0), C(a;a;0), D(0;a;0), C'(a;a;a), D'(0;a;a). M(a/2;0;0), N(a;a/2;0), P(a/2;a;a).\nAP = √(a²/4 + a² + a²) = 3a/2.\nMN cùng phương (1;1;0), AP cùng phương (1;2;2); cosin góc giữa chúng là 3/(√2·3) = 1/√2, góc bằng 45°.\nKhoảng cách giữa MN và AP: pháp tuyến chung (2;−2;1), khoảng cách bằng |(a/2;0;0)·(2;−2;1)|/3 = a/3.\nĐáp án: 3a/2; 45°; a/3.",
+  "40": "y' = (m² − m − 2)/(x + m)². Hàm số nghịch biến trên (−1;+∞) khi −m ≤ −1 (m ≥ 1) và m² − m − 2 < 0 (−1 < m < 2).\nS = [1;2).\nĐáp án: 1; 2."
+ },
+ "meta": {
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-29/tsa-toan-so11-de-bai.pdf",
+  "file_goc_md5": "ebe182e902869bb828f7dfc456d822a8",
+  "so_cau": 40,
+  "phan": "Tư duy Toán học",
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Giải + phản biện độc lập 40/40 (nhom-giai-de/tsa-so11-tailieuonthi/loi-giai/toan.json md5 6f400cc9), đề gốc không in đáp án",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-29",
+  "ghi_chu": [
+   "Câu 25: lời đề gốc gọi s là quãng đường nhưng s(0)=20; đã sửa thành s là tọa độ của vật, đáp án [28, 36] giữ nguyên theo phản biện.",
+   "Câu 11: phương án đầu in y = x³ − 3x + 4 (file lời giải ghi x³ − 3x² − 9x + 5); giữ nguyên văn đề in, đáp án chọn không đổi.",
+   "Câu 15: đề in \"trụ đối xứng\", đã sửa thành \"trục đối xứng\"."
+  ],
+  "dedupe": "Pool Toán web 1328 câu, ngưỡng 0,6: 7 cặp — Q33 trùng nguyên văn tsa-de4-2024-toan Q7 (1,0); Q5/Q27/Q12 gần trùng Thực chiến Đề 03 Q16 (0,956)/Đề 10 Q22 (0,946)/Đề 01 Q5 (0,909); Q6 vs TC Đề 07 Q31 (0,795, khác số liệu); Q7 vs tsa-de1 Q10 (0,611); Q40 vs TC Đề 05 Q31 (0,603). Không trùng nguyên bộ; sẵn sàng build, giữ cả hai.",
+  "trung_lap": {
+   "Q33": "tsa-de4-2024-toan Q7 (1,0)",
+   "Q5": "thuc-chien-de03-toan Q16 (0,956)",
+   "Q27": "thuc-chien-de10-toan Q22 (0,946)",
+   "Q12": "thuc-chien-de01-toan Q5 (0,909)"
+  }
+ }
+}
