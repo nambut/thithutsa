@@ -421,8 +421,9 @@
       }
       .blank.filled { border-style: solid; border-color: var(--blue); background: var(--blue-soft); color: var(--blue-dark); cursor: pointer; }
       .blank.empty-hint { color: var(--muted); font-weight: 500; font-size: 13.5px; }
-      .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-      .bank-chip { min-height: 42px; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 15px; border: 1.5px solid var(--line); background: var(--surface); }
+      .bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; align-items: center; }
+      .bank .slots-label { font-weight: 700; color: var(--blue-dark); }
+      .bank-chip { display: inline-flex; align-items: center; min-height: 42px; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 15px; border: 1.5px solid var(--line); background: var(--surface); }
       .bank-chip:hover { border-color: var(--blue); }
       .bank-chip.used { opacity: .35; pointer-events: none; }
 
@@ -499,6 +500,78 @@
         .q-timer { gap: 5px; } .q-timer b { font-size: 15px; }
       }
 
+      /* ---------- Phòng thi nhóm dữ kiện chung kiểu IZ (Đọc hiểu/Khoa học) ----------
+         3 cột: trái bài đọc hồng phấn cuộn riêng, giữa chỉ câu của
+         nhóm đang mở, phải cố định (thẻ người thi/đồng hồ/lưới số).
+         Màu crimson #d9043d. Chỉ bật khi câu hiện tại thuộc nhóm dữ
+         kiện chung (class .iz-reading trên #view-exam). */
+      #view-exam.iz-reading .exam-layout { max-width: 1520px; grid-template-columns: minmax(0, 1fr) 325px; }
+      #view-exam.iz-reading .q-card { background: transparent; border: 0; padding: 0; }
+      .iz-cols { display: grid; grid-template-columns: minmax(280px, 36%) minmax(0, 1fr); gap: 18px; align-items: start; }
+      .iz-passage {
+        position: sticky; top: 76px; max-height: calc(100vh - 168px); overflow-y: auto;
+        background: #fdf0f3; border: 1px solid #f3c2cd; border-radius: var(--radius); padding: 18px 20px;
+        font-family: "Noto Serif", "Be Vietnam Pro", Georgia, serif; font-size: 16px; line-height: 1.75;
+      }
+      .iz-passage-badge {
+        display: inline-block; background: #d9043d; color: #fff; font-family: "Be Vietnam Pro", sans-serif;
+        font-size: 12.5px; font-weight: 800; letter-spacing: .03em; border-radius: 999px; padding: 4px 12px; margin-bottom: 14px;
+      }
+      .iz-passage p { margin: 0 0 12px; }
+      .iz-passage p:last-child { margin-bottom: 0; }
+      .iz-para-num { font-weight: 800; color: #d9043d; margin-right: 6px; }
+      .iz-qs { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+      .iz-q { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; scroll-margin-top: 84px; }
+      .iz-q.current { border-color: #d9043d; box-shadow: 0 0 0 2px rgba(217, 4, 61, .18); }
+      .iz-q .q-num { color: #d9043d; text-transform: uppercase; letter-spacing: .02em; }
+      .iz-q .flag-btn.active { color: #9a5b00; border-color: #e8b93e; background: #fdf6e0; }
+      .iz-q .opt:hover { border-color: #d9043d; }
+      .iz-q .opt.selected { border-color: #d9043d; background: #fdf0f3; }
+      .iz-q .opt.selected .mark { border-color: #d9043d; background: #d9043d; color: #fff; }
+      .iz-q .opt.selected .mark::after { content: none; }
+      .iz-q .opt.selected .mark span { visibility: visible; display: inline; }
+      .iz-q .opt.multi.selected .mark { background: #d9043d; }
+      .iz-q .bank { border: 1.5px dashed #93a5ba; border-radius: 10px; padding: 12px; background: #f6f8fa; }
+      .iz-q .bank-chip { border-color: var(--blue); color: var(--blue-dark); background: var(--blue-soft); font-weight: 700; }
+      .iz-q .bank-chip.used { opacity: .35; }
+      .iz-q .blank.filled { border-color: var(--blue); background: var(--blue-soft); color: var(--blue-dark); }
+      .iz-q .tf-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; }
+      .iz-q .tf-stmt { margin-bottom: 0; }
+      .iz-q .tf-btns { width: 190px; flex: none; }
+      .iz-q .tf-btn { border-radius: 999px; }
+      #view-exam.iz-reading .big-timer .bt-time { color: #d9043d; }
+      #view-exam.iz-reading #btn-submit { background: #d9043d; border-color: #d9043d; }
+      #view-exam.iz-reading .pal-grid { grid-template-columns: repeat(6, 1fr); }
+      #view-exam.iz-reading .pal-btn.answered { background: #d9043d; border-color: #d9043d; color: #fff; }
+      #view-exam.iz-reading .pal-btn.flagged { border-color: #e8b93e; box-shadow: inset 0 0 0 1.5px #e8b93e; }
+      #view-exam.iz-reading .pal-btn.in-group { border-color: #8f0229; box-shadow: inset 0 0 0 1.5px #8f0229; }
+      #view-exam.iz-reading .pal-btn.current { background: #fff; color: #d9043d; border-color: #d9043d; box-shadow: 0 0 0 2px rgba(217, 4, 61, .35); }
+      #view-exam.iz-reading .pal-btn.current.answered { background: #d9043d; color: #fff; }
+      #view-exam.iz-reading .legend .sw.done { background: #d9043d; border-color: #d9043d; }
+      #view-exam.iz-reading .legend .sw.now { background: #fff; border-color: #d9043d; box-shadow: inset 0 0 0 1.5px #d9043d; }
+      #view-exam.iz-reading .legend .sw.flagsw { border-color: #e8b93e; box-shadow: inset 0 0 0 1.5px #e8b93e; }
+      .iz-pal-count { font-size: 14.5px; font-weight: 700; color: var(--ink); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+      .iz-pal-progress { height: 9px; border-radius: 999px; background: #f3d9e0; overflow: hidden; margin-bottom: 14px; }
+      .iz-pal-bar { height: 100%; background: #d9043d; border-radius: 999px; transition: width .3s ease; }
+      .qt-remain { margin-left: 14px; }
+      @media (max-width: 900px) {
+        .iz-cols { grid-template-columns: minmax(0, 1fr); }
+        .iz-passage { position: static; max-height: 42vh; }
+        .iz-q { padding: 16px; }
+        .iz-q .tf-row { grid-template-columns: minmax(0, 1fr); }
+        .iz-q .tf-btns { width: 100%; }
+      }
+
+      .iz-instruction { font-weight: 800; color: var(--ink); margin: 0 0 12px; font-size: 15.5px; }
+      .iz-passage table { display: block; overflow-x: auto; border-collapse: collapse; max-width: 100%; }
+      .iz-passage img, .iz-q img { cursor: zoom-in; }
+      .iz-q .tf-btn { min-height: 46px; font-size: 15.5px; }
+      .iz-lightbox {
+        position: fixed; inset: 0; z-index: 120; background: rgba(9, 25, 43, .82);
+        display: flex; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+      }
+      .iz-lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; border-radius: 10px; }
+
       /* ---------- Modal ---------- */
       .modal-overlay { position: fixed; inset: 0; z-index: 90; background: rgba(9, 25, 43, .55); display: flex; align-items: center; justify-content: center; padding: 16px; }
       .modal { background: var(--surface); border-radius: 12px; padding: 24px; max-width: 450px; width: 100%; box-shadow: var(--shadow); }
@@ -562,26 +635,107 @@
       .badge.bad { background: var(--bad-soft); color: var(--bad); }
       .badge.none { background: #eef1f5; color: var(--muted); }
       .badge.wait { background: var(--blue-soft); color: var(--blue-dark); }
-      /* ---------- Xem lại dạng danh sách câu gọn + chi tiết 1 câu ----------
-         Mọi màn xem lại (sau khi nộp + từ Lịch sử, TSA/THPT/HSA) mở đầu ở
-         trạng thái danh sách: mỗi dòng 1 câu (số câu + trạng thái đúng màu
-         như badge cũ + điểm câu đó nếu có), bấm vào dòng mở chi tiết đúng
-         câu đó kèm nút quay lại danh sách. */
-      .rv-list { display: flex; flex-direction: column; }
-      .rv-row {
-        display: flex; align-items: center; gap: 12px; width: 100%;
-        padding: 11px 14px; text-align: left; cursor: pointer; font: inherit;
-        background: var(--surface); border: 0; border-bottom: 1px solid var(--line);
+      /* ---------- Xem lại toàn bộ (bố cục 2 cột kiểu IZ School) ----------
+         Mọi màn xem lại (sau khi nộp + từ Lịch sử, TSA/THPT/HSA/V-ACT):
+         cột trái ~68% cuộn liên tục mọi câu đủ đề bài + phương án +
+         đáp án đúng + bài làm + lời giải (không bấm mở từng câu); cột
+         phải ~325px cố định: "Bạn trả lời đúng x/y" + thanh tiến trình
+         + lưới ô số 6 cột (xanh đúng / đỏ sai / trắng trống), bấm ô để
+         cuộn tới câu, chú thích ở cuối thanh. Câu nhóm dữ kiện chung:
+         thêm cột dữ kiện hồng phấn bên trái nhãn đỏ "DỮ KIỆN CHUNG".
+         content-visibility giúp đề dài (HSA 235 câu) không treo. */
+      .rv-shell {
+        width: min(1440px, calc(100vw - 24px)); margin-left: 50%; transform: translateX(-50%);
+        display: grid; grid-template-columns: minmax(0, 1fr) 325px; gap: 20px; align-items: start;
+        margin-top: 16px;
       }
-      .rv-row:last-child { border-bottom: 0; }
-      .rv-row:hover { background: #f6f8fa; }
-      .rv-row:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
-      .rv-num { font-weight: 800; color: var(--blue-dark); font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .rv-status { display: inline-flex; align-items: center; }
-      .rv-pts { margin-left: auto; color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .rv-status + .rv-go { margin-left: auto; }
-      .rv-go { color: var(--muted); font-size: 20px; line-height: 1; flex: none; }
-      .rv-detail-bar { margin-top: 16px; }
+      .rv-main { min-width: 0; }
+      .rv-side {
+        position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto;
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 18px;
+      }
+      .rv-side-title { font-size: 16px; font-weight: 700; color: var(--ink); }
+      .rv-side-title b { color: var(--ok); font-variant-numeric: tabular-nums; }
+      .rv-progress { height: 10px; border-radius: 999px; background: #eef1f5; margin: 12px 0 16px; overflow: hidden; }
+      .rv-progress-bar { height: 100%; background: var(--ok); border-radius: 999px; }
+      .rv-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; }
+      .rv-grid-label { grid-column: 1 / -1; font-size: 13px; font-weight: 800; color: var(--blue-dark); margin-top: 10px; }
+      .rv-grid-label:first-child { margin-top: 0; }
+      .rv-chip {
+        min-height: 38px; padding: 6px 2px; border-radius: 7px;
+        font: inherit; font-weight: 700; font-size: 13.5px; cursor: pointer;
+        border: 1.5px solid var(--line); background: #fff; color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      .rv-chip.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
+      .rv-chip.bad { background: var(--bad); border-color: var(--bad); color: #fff; }
+      .rv-chip.none { background: #fff; color: var(--muted); }
+      .rv-chip.wait { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
+      .rv-chip:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+      .rv-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
+      .rv-legend span { display: inline-flex; align-items: center; gap: 6px; }
+      .rv-dot { width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--line); background: #fff; flex: none; }
+      .rv-dot.ok { background: var(--ok); border-color: var(--ok); }
+      .rv-dot.bad { background: var(--bad); border-color: var(--bad); }
+      .rv-sec-head { margin: 26px 0 4px; display: flex; align-items: baseline; gap: 8px 14px; flex-wrap: wrap; }
+      .rv-sec-head:first-child { margin-top: 0; }
+      .rv-sec-title { font-size: 19px; font-weight: 800; color: var(--blue-dark); }
+      .rv-sec-meta { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+      .rv-item { content-visibility: auto; contain-intrinsic-size: auto 720px; scroll-margin-top: 84px; }
+      .rv-group { display: grid; grid-template-columns: minmax(230px, 38%) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 16px; }
+      .rv-data {
+        position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto;
+        background: #fdf0f3; border: 1px solid #f3c2cd; border-radius: var(--radius); padding: 16px 18px;
+      }
+      .rv-data-label { font-size: 12.5px; font-weight: 800; letter-spacing: .04em; color: var(--red); margin-bottom: 10px; }
+      .rv-data .passage, .rv-data .thpt-passage { background: transparent; border: 0; padding: 0; margin: 0; }
+      .rv-group-qs { min-width: 0; }
+      .rv-group-qs .review-item:first-child { margin-top: 0; }
+      /* Thẻ câu kiểu IZ: "CÂU N" đỏ đậm, phương án lưới 2 cột, ô chữ
+         cái vuông bo góc; đúng nền xanh lá nhạt/viền xanh, chọn sai
+         nền hồng/viền đỏ. Chỉ áp trong màn xem lại (.rv-shell). */
+      .rv-shell .review-item { margin-top: 16px; }
+      .rv-shell .r-head .q-num { color: var(--red); font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+      .rv-time { margin-left: auto; color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .rv-shell .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .rv-shell .opt .mark { border-radius: 7px; }
+      .rv-shell .opt.correct .mark { background: var(--ok); border-color: var(--ok); color: #fff; }
+      .rv-shell .opt.correct .mark::after { content: none; }
+      .rv-shell .opt.correct .mark span { visibility: visible; display: inline; }
+      .rv-shell .opt.wrongpick .mark { background: var(--bad); border-color: var(--bad); color: #fff; }
+      .rv-shell .opt.wrongpick .mark::after { content: none; }
+      .rv-shell .opt.wrongpick .mark span { visibility: visible; display: inline; }
+      .rv-shell .opt.selected .mark { background: var(--blue); border-color: var(--blue); color: #fff; }
+      .rv-shell .opt.selected .mark::after { content: none; }
+      .rv-shell .opt.selected .mark span { visibility: visible; display: inline; }
+      .rv-shell .tf-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; }
+      .rv-shell .tf-stmt { margin-bottom: 0; }
+      .rv-shell .tf-btns { width: 190px; flex: none; }
+      .rv-shell .tf-btn { border-radius: 999px; min-height: 38px; display: flex; align-items: center; justify-content: center; }
+      .rv-shell .tf-btn.selected-true { background: var(--ok); border-color: var(--ok); color: #fff; }
+      .rv-shell .tf-btn.selected-false { background: var(--bad); border-color: var(--bad); color: #fff; }
+      .rv-shell .thpt-tf-mark { grid-column: 1 / -1; margin-left: 0; justify-self: start; }
+      .rv-shell .blank-ok, .rv-shell .fill-ok { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+      .rv-shell .blank-bad, .rv-shell .fill-bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+      .rv-shell .bank-chip { min-height: 36px; }
+      .rv-shell .ans-correct {
+        background: #f6f8fa; border: 1px solid var(--line); border-radius: 8px;
+        padding: 10px 14px; font-weight: 700;
+      }
+      .rv-shell .expl b { color: var(--blue-dark); }
+      @media (max-width: 980px) {
+        .rv-shell { grid-template-columns: minmax(0, 1fr); }
+        .rv-side { position: static; max-height: none; order: -1; }
+        .rv-group { grid-template-columns: minmax(0, 1fr); }
+        .rv-data { position: static; max-height: none; }
+      }
+      @media (max-width: 640px) {
+        .rv-shell .options { grid-template-columns: 1fr; }
+        .rv-shell .tf-row { grid-template-columns: minmax(0, 1fr); }
+        .rv-shell .tf-btns { width: 100%; }
+        .review-item { padding: 16px; }
+      }
       .review-item .opt { cursor: default; }
       .review-item .opt.correct { border-color: var(--ok); background: var(--ok-soft); }
       .review-item .opt.correct .mark { border-color: var(--ok); }
@@ -1654,7 +1808,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           </div>
 
           <div class="side-panel">
-            <h3>Bảng câu hỏi</h3>
+            <h3 id="palette-title">Bảng câu hỏi</h3>
+            <div class="iz-pal-count" id="iz-pal-count" hidden></div>
+            <div class="iz-pal-progress" id="iz-pal-progress" hidden><div class="iz-pal-bar" id="iz-pal-bar"></div></div>
             <div id="palette-body"></div>
           </div>
         </aside>
@@ -1666,6 +1822,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <span class="q-timer">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
             <span class="qt-label">Thời gian câu này:</span> <b id="q-timer-text">00:00</b>
+            <span class="qt-remain" id="q-remain-wrap" hidden><span class="qt-label">Còn lại:</span> <b id="q-remain-text">00:00</b></span>
           </span>
           <button class="btn btn-pal-mobile" id="btn-pal-mobile" type="button">Bảng câu hỏi</button>
           <button class="btn" id="btn-prev" type="button">← Câu trước</button>
@@ -1700,7 +1857,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         <p class="irt-note">Số câu đúng ở trên là <b>điểm thô</b>. Ngay bên dưới là <b>điểm mô phỏng IRT</b> tính từ đáp án đã chốt của đề — <b>điểm mô phỏng IRT, không phải điểm chính thức của TSA</b>.</p>
         <div id="res-irt"></div>
         <div id="res-topics"></div>
-        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm vào một câu để xem lại</h3>
+        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm số câu để xem lại câu đó (đề, đáp án và lời giải hiện đủ)</h3>
         <div class="legend" style="display:flex;gap:16px;margin-top:10px;font-size:13px;color:var(--muted)">
           <span><i class="sw" style="background:var(--ok);border-color:var(--ok)"></i> Đúng</span>
           <span><i class="sw" style="background:var(--bad);border-color:var(--bad)"></i> Sai</span>
@@ -1869,7 +2026,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <tbody id="thpt-res-parts"></tbody>
         </table>
         <p class="irt-note" id="thpt-res-note">Chấm theo đúng thang điểm kỳ thi tốt nghiệp THPT: <b>Phần I</b> 0,25 điểm/câu (tối đa 3) · <b>Phần II</b> mỗi câu: đúng 1 ý 0,1 — 2 ý 0,25 — 3 ý 0,5 — cả 4 ý 1 điểm (tối đa 4) · <b>Phần III</b> 0,5 điểm/câu (tối đa 3). Tổng điểm tối đa 10 — đề này <b>không chấm IRT</b>.</p>
-        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm vào một câu để xem lại</h3>
+        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm số câu để xem lại câu đó (đề, đáp án và lời giải hiện đủ)</h3>
         <div class="legend" style="display:flex;gap:16px;margin-top:10px;font-size:13px;color:var(--muted)">
           <span><i class="sw" style="background:var(--ok);border-color:var(--ok)"></i> Đúng trọn vẹn</span>
           <span><i class="sw" style="background:#e8a13a;border-color:#e8a13a"></i> Đúng một phần (Phần II)</span>
@@ -2015,7 +2172,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <tbody id="hsa-res-parts"></tbody>
         </table>
         <p class="irt-note" id="hsa-res-note">Kết quả trên là <b>điểm thô</b> (số câu đúng / tổng số câu được chấm) — <b>không quy đổi</b> sang thang điểm 150 của kỳ thi HSA chính thức.</p>
-        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm vào một câu để xem lại</h3>
+        <h3 style="margin:22px 0 0;font-size:16px;color:var(--blue-dark)">Danh sách câu hỏi — bấm số câu để xem lại câu đó (đề, đáp án và lời giải hiện đủ)</h3>
         <div class="legend" style="display:flex;gap:16px;margin-top:10px;font-size:13px;color:var(--muted)">
           <span><i class="sw" style="background:var(--ok);border-color:var(--ok)"></i> Đúng</span>
           <span><i class="sw" style="background:var(--bad);border-color:var(--bad)"></i> Sai</span>
@@ -2095,50 +2252,108 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     }
     window.TSA_SEC_GROUP = { head: secGroupHead, tail: secGroupTail, fmtScore: secScoreText, single: secSingleSection };
 
-    /* ---------- Trình xem lại 2 trạng thái (dùng chung mọi màn xem lại) ----------
-       groups: [{ title, meta, expanded, headHtml?, items: [{ key, num,
-       status (HTML badge giữ đúng màu/trạng thái của renderer gốc), pts
-       (chuỗi điểm của câu nếu renderer có tính, không thì ""), detail
-       (HTML chi tiết nguyên văn của câu đó, gồm nút "Hỏi bot") }] }].
-       Trạng thái mặc định: danh sách gọn theo từng khối phần thi (đúng
-       khối thu gọn secGroupHead như trước). Bấm 1 dòng -> chỉ hiện chi
-       tiết câu đó + nút quay lại danh sách (trong cùng view, không đổi
-       điều hướng). TSA_REVIEW_OPEN(hostId, key) mở thẳng chi tiết của
-       câu có key đó (lưới trạng thái ở màn kết quả dùng). */
+    /* ---------- Trình xem lại toàn bộ (dùng chung mọi màn xem lại) ----------
+       groups: [{ title, meta, headHtml?, items: [{ key, num, status
+       (HTML badge giữ đúng màu/trạng thái của renderer gốc), pts (chuỗi
+       điểm của câu nếu renderer có tính, không thì ""), detail (HTML
+       chi tiết nguyên văn của câu đó: đề bài + phương án + đáp án đúng
+       + bài làm + lời giải + nút "Hỏi bot"), passageKey?, passageHtml?
+       (dữ kiện chung của nhóm câu, nếu renderer tách riêng) }] }].
+       Bố cục 2 cột kiểu IZ School: trái cuộn liên tục mọi câu hiện đủ
+       ngay (không bấm mở từng câu), phải cố định "Bạn trả lời đúng
+       x/y" + thanh tiến trình + lưới ô số 6 cột xanh đúng/đỏ sai/
+       trắng trống, bấm ô cuộn tới câu, chú thích cuối thanh. Câu
+       cùng passageKey liên tiếp gom thành nhóm 3 cột: cột dữ kiện
+       hồng phấn trái nhãn đỏ "DỮ KIỆN CHUNG · CÂU a–b" + các câu cạnh
+       dữ kiện. TSA_REVIEW_OPEN(hostId, key) cuộn tới câu có key đó
+       (lưới trạng thái ở màn kết quả dùng) và làm nổi thẻ câu. */
     window.TSA_REVIEW_BROWSER = function (host, groups, opts) {
       if (!host) return null;
       opts = opts || {};
       var inst = { groups: groups || [] };
-      function listHtml() {
-        var out = opts.before || "", any = false;
+      function chipCls(status) {
+        var m = /badge (ok|bad|none|wait)/.exec(status || "")
+          || /r-(ok|bad|none)/.exec(status || "");
+        return m ? m[1] : "none";
+      }
+      function cardHtml(it, gi, ii) {
+        return '<div class="rv-item" data-rv-item="' + gi + ":" + ii + '">' + it.detail + "</div>";
+      }
+      function groupCardsHtml(g, gi) {
+        var out = "", i = 0;
+        while (i < g.items.length) {
+          var it = g.items[i];
+          if (it.passageKey && it.passageHtml) {
+            var j = i;
+            while (j + 1 < g.items.length && g.items[j + 1].passageKey === it.passageKey) j++;
+            var label = j > i
+              ? "DỮ KIỆN CHUNG · CÂU " + g.items[i].num + "–" + g.items[j].num
+              : "DỮ KIỆN CHUNG · CÂU " + it.num;
+            var cards = "";
+            for (var k = i; k <= j; k++) cards += cardHtml(g.items[k], gi, k);
+            out += '<div class="rv-group"><aside class="rv-data">'
+              + '<div class="rv-data-label">' + esc(label) + "</div>" + it.passageHtml
+              + '</aside><div class="rv-group-qs">' + cards + "</div></div>";
+            i = j + 1;
+          } else {
+            out += cardHtml(it, gi, i);
+            i++;
+          }
+        }
+        return out;
+      }
+      function allHtml() {
+        var main = "", grid = "", any = false;
+        var counts = { ok: 0, bad: 0, none: 0, wait: 0 }, total = 0;
         inst.groups.forEach(function (g, gi) {
           if (!g.items || !g.items.length) return;
           any = true;
-          var rows = g.items.map(function (it, ii) {
-            return '<button type="button" class="rv-row" data-rv-open="' + gi + ":" + ii + '">'
-              + '<span class="rv-num">Câu ' + it.num + "</span>"
-              + '<span class="rv-status">' + it.status + "</span>"
-              + (it.pts ? '<span class="rv-pts">' + it.pts + "</span>" : "")
-              + '<span class="rv-go" aria-hidden="true">›</span></button>';
-          }).join("");
-          out += secGroupHead(g.title, g.meta, g.expanded) + (g.headHtml || "")
-            + '<div class="rv-list">' + rows + "</div>" + secGroupTail();
+          main += '<div class="rv-sec-head"><span class="rv-sec-title">' + esc(g.title) + "</span>"
+            + (g.meta ? '<span class="rv-sec-meta">' + esc(g.meta) + "</span>" : "") + "</div>"
+            + (g.headHtml || "") + groupCardsHtml(g, gi);
+          grid += '<div class="rv-grid-label">' + esc(g.title) + "</div>";
+          g.items.forEach(function (it, ii) {
+            var cls = chipCls(it.status);
+            counts[cls]++; total++;
+            grid += '<button type="button" class="rv-chip ' + cls
+              + '" data-rv-jump="' + gi + ":" + ii + '" aria-label="Tới câu ' + it.num + '"'
+              + (it.pts ? ' title="Câu ' + it.num + " · " + it.pts + '"' : "")
+              + ">" + it.num + "</button>";
+          });
         });
-        return any ? out : (opts.empty || '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào.</div>');
+        if (!any) return opts.empty || '<div class="panel" style="text-align:center;color:var(--muted)">Không có câu nào.</div>';
+        var pct = total ? Math.round(counts.ok / total * 100) : 0;
+        var side = '<aside class="rv-side" aria-label="Bảng câu hỏi">'
+          + '<div class="rv-side-title">Bạn trả lời đúng <b>' + counts.ok + "/" + total + "</b> câu</div>"
+          + '<div class="rv-progress" role="progressbar" aria-valuenow="' + pct + '" aria-valuemin="0" aria-valuemax="100" aria-label="Tỉ lệ câu đúng">'
+          + '<div class="rv-progress-bar" style="width:' + pct + '%"></div></div>'
+          + '<div class="rv-grid">' + grid + "</div>"
+          + '<div class="rv-legend">'
+          + '<span><i class="rv-dot ok"></i>Đúng (' + counts.ok + ")</span>"
+          + '<span><i class="rv-dot bad"></i>Sai (' + counts.bad + ")</span>"
+          + '<span><i class="rv-dot"></i>Chưa làm / chưa có đáp án (' + (counts.none + counts.wait) + ")</span>"
+          + "</div></aside>";
+        return (opts.before || "") + '<div class="rv-shell"><div class="rv-main">' + main + "</div>" + side + "</div>";
       }
-      inst.showList = function () { host.innerHTML = listHtml(); };
-      inst.showDetail = function (gi, ii) {
-        var g = inst.groups[gi];
-        if (!g || !g.items || !g.items[ii]) return;
-        host.innerHTML = '<div class="rv-detail-bar"><button type="button" class="btn" data-rv-back>← Quay lại danh sách câu hỏi</button></div>'
-          + g.items[ii].detail;
-        window.scrollTo(0, 0);
+      inst.showList = function () { host.innerHTML = allHtml(); };
+      inst.jumpTo = function (gi, ii) {
+        var el = host.querySelector('[data-rv-item="' + gi + ":" + ii + '"]');
+        if (!el) return false;
+        if (el.scrollIntoView) el.scrollIntoView({ block: "start" });
+        var card = el.querySelector ? el.querySelector(".review-item") : null;
+        if (card && card.classList) {
+          card.classList.add("flash");
+          setTimeout(function () { card.classList.remove("flash"); }, 2400);
+        }
+        return true;
       };
+      // Tương thích ngược: nơi gọi cũ "mở chi tiết 1 câu" nay cuộn tới câu đó.
+      inst.showDetail = function (gi, ii) { inst.jumpTo(gi, ii); };
       inst.openKey = function (key) {
         for (var gi = 0; gi < inst.groups.length; gi++) {
           var items = inst.groups[gi].items || [];
           for (var ii = 0; ii < items.length; ii++) {
-            if (String(items[ii].key) === String(key)) { inst.showDetail(gi, ii); return true; }
+            if (String(items[ii].key) === String(key)) return inst.jumpTo(gi, ii);
           }
         }
         return false;
@@ -2149,11 +2364,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         host.addEventListener("click", function (e) {
           var cur = host._rvInst;
           if (!cur || !e.target || !e.target.closest) return;
-          if (e.target.closest("[data-rv-back]")) { cur.showList(); return; }
-          var row = e.target.closest("[data-rv-open]");
-          if (row) {
-            var p = String(row.getAttribute("data-rv-open")).split(":");
-            cur.showDetail(parseInt(p[0], 10), parseInt(p[1], 10));
+          var chip = e.target.closest("[data-rv-jump]");
+          if (chip) {
+            var p = String(chip.getAttribute("data-rv-jump")).split(":");
+            cur.jumpTo(parseInt(p[0], 10), parseInt(p[1], 10));
           }
         });
       }
@@ -3195,6 +3409,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // Đồng hồ từng câu
       var elapsed = S.timePer[S.current] * 1000 + (Date.now() - S.qStartAt);
       $("q-timer-text").textContent = fmt(elapsed);
+      var remainEl = $("q-remain-text");
+      if (remainEl) remainEl.textContent = fmt(remain);
       if (remain <= 0) {
         // Hết giờ: chặng chưa cuối -> tự nộp chặng, hiện màn chuyển chặng;
         // chặng cuối -> nộp bài như cũ.
@@ -3272,7 +3488,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         else {
           var bi = parseInt(parts[i], 10);
           var val = a && a[bi] ? a[bi] : null;
-          if (reviewMode) html += '<span class="blank filled">' + fmtMath(val || "—") + "</span>";
+          if (reviewMode) {
+            var bCls = hasKey(q) && Array.isArray(q.answer)
+              ? (val && val === q.answer[bi] ? " blank-ok" : " blank-bad") : "";
+            html += '<span class="blank filled' + bCls + '">' + fmtMath(val || "—") + "</span>";
+          }
           else if (val) html += '<button type="button" class="blank filled" data-blank="' + bi + '" title="Nhấn để xoá">' + fmtMath(val) + "</button>";
           else html += '<span class="blank empty-hint">ô trống ' + (bi + 1) + "</span>";
         }
@@ -3290,7 +3510,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           // Ô giả (vd WTT41-37: 3 ô đầu là dấu "…" bị trích xuất nhầm thành ô nhập):
           // chỉ ẩn ở tầng hiển thị, hiện lại dấu "…" — dữ liệu gốc không đổi.
           if (f.fake) html += '<span aria-hidden="true">…</span>';
-          else if (reviewMode) html += '<span class="fill-inline-val">' + esc(String(val).trim() || "—") + "</span>";
+          else if (reviewMode) {
+            var fCls = hasKey(q) && Array.isArray(q.answer)
+              ? (String(val).trim() && normText(val) === normText(q.answer[i] || "") ? " fill-ok" : " fill-bad") : "";
+            html += '<span class="fill-inline-val' + fCls + '">' + esc(String(val).trim() || "—") + "</span>";
+          }
           else html += '<input class="fill-inline" data-field="' + i + '" type="text" autocomplete="off" inputmode="decimal" placeholder="' + esc(f.placeholder || "Nhập đáp án") + '" value="' + esc(val) + '" aria-label="Ô điền đáp án ' + (i + 1) + '" />';
         }
       }
@@ -3416,8 +3640,75 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       return html;
     }
-    function renderQuestion() {
-      var i = S.current, q = S.exam.questions[i], a = S.answers[i];
+    /* ---------- Phòng thi nhóm dữ kiện chung kiểu IZ ----------
+       Câu Đọc hiểu/Khoa học có passage: hiện 3 cột — trái bài đọc
+       hồng phấn cuộn riêng, giữa chỉ các câu của nhóm dữ kiện đang
+       mở, phải là cột cố định sẵn có (người thi/đồng hồ/lưới số).
+       Câu không thuộc nhóm dữ kiện giữ nguyên phòng thi 1 câu như cũ.
+       Đáp án/đánh dấu/timer/chấm không đổi: vẫn S.answers/S.flags,
+       S.current là câu đang tương tác (bấm vào thẻ câu nào thì câu
+       đó thành câu hiện tại để tính thời gian từng câu). */
+    function izSection(q) {
+      return !!q && (q.section === "read" || q.section === "reading" || q.section === "sci" || q.section === "science");
+    }
+    function izGroupRange(i) {
+      if (!S || !S.exam.questions[i]) return null;
+      var q = S.exam.questions[i];
+      if (!izSection(q) || !q.passage || q.qimg) return null;
+      var lo = stageLo(), hi = stageHi(), a = i, b = i;
+      while (a - 1 >= lo && S.exam.questions[a - 1].passage === q.passage
+        && S.exam.questions[a - 1].section === q.section) a--;
+      while (b + 1 < hi && S.exam.questions[b + 1].passage === q.passage
+        && S.exam.questions[b + 1].section === q.section) b++;
+      return { from: a, to: b + 1 };
+    }
+    function izSubjectLabel(q) {
+      if (!q || (q.section !== "sci" && q.section !== "science")) return "";
+      var name = String((S.exam && S.exam.name) || "");
+      if (/sinh học/i.test(name)) return "Sinh học · ";
+      if (/vật lý/i.test(name)) return "Vật lý · ";
+      if (/hóa học/i.test(name)) return "Hóa học · ";
+      return "Khoa học · ";
+    }
+    function izPassageHtml(q, range) {
+      var first = S.exam.questions[range.from], last = S.exam.questions[range.to - 1];
+      var a = first.n != null ? first.n : range.from + 1;
+      var b = last.n != null ? last.n : range.to;
+      var paras = String(q.passage).split("\n\n").map(function (pp, pi) {
+        return '<p><span class="iz-para-num">[' + (pi + 1) + "]</span>" + fmtMath(pp) + "</p>";
+      }).join("");
+      return '<aside class="iz-passage" aria-label="Dữ kiện chung">'
+        + '<span class="iz-passage-badge">' + izSubjectLabel(q) + 'Dữ kiện chung · Câu ' + a + (b > a ? "–" + b : "") + "</span>"
+        + paras + "</aside>";
+    }
+    function izInstruction(q) {
+      switch (q.type) {
+        case "tf": return "Phát biểu sau đúng hay sai?";
+        case "multi": return "Chọn các đáp án đúng.";
+        case "drag": return "Kéo thả từ vào chỗ trống.";
+        case "input": case "fill": return "Điền đáp án vào ô trống.";
+        default: return "Chọn một đáp án đúng.";
+      }
+    }
+    function syncIzChrome(range) {
+      var view = $("view-exam");
+      if (view) view.classList.toggle("iz-reading", !!range);
+      var cnt = $("iz-pal-count"), prog = $("iz-pal-progress"), remain = $("q-remain-wrap");
+      if (cnt) cnt.hidden = !range;
+      if (prog) prog.hidden = !range;
+      if (remain) remain.hidden = !range;
+      var title = $("palette-title");
+      if (title) title.textContent = range ? "Danh sách câu hỏi" : "Bảng câu hỏi";
+      if (range) {
+        $("btn-submit").textContent = "Nộp phần thi";
+        $("btn-next").textContent = "Câu tiếp →";
+      } else if (S) {
+        $("btn-submit").textContent = S.staged && S.stageIdx < S.stages.length - 1 ? "Nộp phần này" : "Nộp bài";
+        $("btn-next").textContent = "Câu sau →";
+      }
+    }
+    function questionCardHtml(i, inGroup) {
+      var q = S.exam.questions[i], a = S.answers[i];
       var html = "";
       html += '<div class="q-meta">';
       html += '<span class="q-num">Câu ' + (q.n != null ? q.n : i + 1) + "</span>";
@@ -3427,21 +3718,17 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (q.qimg) html += '<span class="img-tag">Ảnh đề gốc</span>';
       else if (q.uncertain) html += '<span class="uncertain-tag">Cần đối chiếu ảnh gốc</span>';
       if (q.noKey) html += '<span class="uncertain-tag">Chưa có đáp án — không tính điểm</span>';
-      html += '<button type="button" class="flag-btn' + (S.flags[i] ? " active" : "") + '" id="btn-flag">'
-        + '<svg width="15" height="15" viewBox="0 0 24 24" fill="' + (S.flags[i] ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg>'
+      html += '<button type="button" class="flag-btn' + (S.flags[i] ? " active" : "") + '" data-flag="' + i + '" aria-pressed="' + (S.flags[i] ? "true" : "false") + '">'
+        + '<span aria-hidden="true">⚑</span>'
         + (S.flags[i] ? "Đã đánh dấu" : "Đánh dấu") + "</button>";
       html += "</div>";
+      if (inGroup) html += '<p class="iz-instruction">' + izInstruction(q) + "</p>";
       if (q.qimg) {
         html += renderQimgStack(q, i, false);
         html += renderImageControls(q, a);
-        $("q-card").innerHTML = html;
-        bindQuestionEvents(q);
-        markPaletteCurrent();
-        $("btn-prev").disabled = i === stageLo();
-        $("btn-next").textContent = "Câu sau →";
-        return;
+        return html;
       }
-      if (q.passage) html += '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>";
+      if (q.passage && !inGroup) html += '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>";
       if (q.imgs && q.imgs.length) { q.imgs.forEach(function (src, si) { var cap = (q.imgCaps && q.imgCaps[si]) || ""; html += '<figure class="q-fig"><img class="q-img" src="' + esc(src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (q.code ? " (" + esc(q.code) + ")" : "") + (cap ? " — " + esc(cap) : "") + '" loading="lazy" />' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>"; }); } else if (q.img) html += '<img class="q-img" src="' + esc(q.img) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (q.code ? " (" + esc(q.code) + ")" : "") + '" loading="lazy" />';
       if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + esc(q.uncertain) + (q.img ? " Hãy đối chiếu với ảnh gốc của câu ở trên." : "") + "</div>";
       if (q.type === "input") {
@@ -3455,10 +3742,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           html += '<button type="button" class="bank-chip' + (used.indexOf(w) >= 0 ? " used" : "") + '" data-word="' + esc(w) + '">' + fmtMath(w) + "</button>";
         });
         html += "</div>";
-        html += '<p class="fill-hint">Bấm vào một từ trong ngân hàng từ để điền vào ô trống tiếp theo; bấm vào ô đã điền để xoá. (Kéo–thả thật do Agent Trả lời Câu hỏi nâng cấp sau.)</p>';
+        html += '<p class="fill-hint">Bấm vào một từ trong ngân hàng từ để điền vào ô trống tiếp theo; bấm vào ô đã điền để xoá.</p>';
         if (q.bankMismatch) {
-          // Ngân hàng từ in trong đề gốc THIẾU đáp án đúng (lỗi in): ngoài
-          // chip ngân hàng, luôn có ô gõ tay cho từng ô trống.
           html += '<div class="input-fields">';
           blankCount(q).forEach(function (_, bi) {
             var val = a && a[bi] != null ? a[bi] : "";
@@ -3492,20 +3777,56 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         });
         html += "</div>";
       } else if (q.type === "fill") {
-        html += '<input class="fill-input" id="fill-input" type="text" autocomplete="off" placeholder="Nhập đáp án của bạn…" value="' + esc(a || "") + '" />';
+        html += '<input class="fill-input" data-fill="1" type="text" autocomplete="off" placeholder="Nhập đáp án của bạn…" value="' + esc(a || "") + '" />';
         html += '<p class="fill-hint">Đáp án được ghi nhận khi bạn nhập.</p>';
       }
-      $("q-card").innerHTML = html;
-      bindQuestionEvents(q);
+      return html;
+    }
+    function renderQuestion() {
+      var range = izGroupRange(S.current);
+      syncIzChrome(range);
+      if (range) {
+        var cards = "";
+        for (var i = range.from; i < range.to; i++) {
+          cards += '<section class="iz-q' + (i === S.current ? " current" : "") + '" data-iz-q="' + i + '">'
+            + questionCardHtml(i, true) + "</section>";
+        }
+        $("q-card").innerHTML = '<div class="iz-cols">'
+          + izPassageHtml(S.exam.questions[S.current], range)
+          + '<div class="iz-qs">' + cards + "</div></div>";
+        $("q-card").querySelectorAll("[data-iz-q]").forEach(function (card) {
+          bindCardEvents(card, parseInt(card.getAttribute("data-iz-q"), 10));
+        });
+      } else {
+        $("q-card").innerHTML = questionCardHtml(S.current, false);
+        bindCardEvents($("q-card"), S.current);
+      }
+      markPaletteCurrent();
+      $("btn-prev").disabled = S.current === stageLo();
+    }
+    function setCurrent(i) {
+      if (i === S.current) return;
+      settleQuestionTime();
+      S.current = i;
+      $("q-card").querySelectorAll("[data-iz-q]").forEach(function (card) {
+        card.classList.toggle("current", parseInt(card.getAttribute("data-iz-q"), 10) === i);
+      });
       markPaletteCurrent();
       $("btn-prev").disabled = i === stageLo();
-      $("btn-next").textContent = i === S.exam.questions.length - 1 ? "Câu sau →" : "Câu sau →";
     }
-    function bindQuestionEvents(q) {
-      var i = S.current;
-      $("btn-flag").addEventListener("click", function () { S.flags[i] = !S.flags[i]; renderQuestion(); buildPalette(); });
-      $("q-card").querySelectorAll("[data-opt]").forEach(function (btn) {
+    function bindCardEvents(card, i) {
+      var q = S.exam.questions[i];
+      var flagBtn = card.querySelector("[data-flag]");
+      if (flagBtn) flagBtn.addEventListener("click", function () {
+        setCurrent(i);
+        S.flags[i] = !S.flags[i];
+        var y = window.scrollY || 0;
+        renderQuestion(); buildPalette();
+        window.scrollTo(0, y);
+      });
+      card.querySelectorAll("[data-opt]").forEach(function (btn) {
         btn.addEventListener("click", function () {
+          setCurrent(i);
           var lb = btn.getAttribute("data-opt");
           if (q.type === "single") S.answers[i] = lb;
           else {
@@ -3517,8 +3838,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           afterAnswer();
         });
       });
-      $("q-card").querySelectorAll("[data-tf]").forEach(function (btn) {
+      card.querySelectorAll("[data-tf]").forEach(function (btn) {
         btn.addEventListener("click", function () {
+          setCurrent(i);
           var parts = btn.getAttribute("data-tf").split(":");
           var si = parseInt(parts[0], 10), val = parts[1] === "true";
           var arr = Array.isArray(S.answers[i]) ? S.answers[i].slice() : (q.statements || []).map(function () { return null; });
@@ -3527,10 +3849,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           afterAnswer();
         });
       });
-      var fi = $("fill-input");
-      if (fi) fi.addEventListener("input", function () { S.answers[i] = fi.value; buildPalette(); updateProgress(); });
-      $("q-card").querySelectorAll("[data-field]").forEach(function (inp) {
+      var fi = card.querySelector("[data-fill]");
+      if (fi) {
+        fi.addEventListener("focus", function () { setCurrent(i); });
+        fi.addEventListener("input", function () { setCurrent(i); S.answers[i] = fi.value; buildPalette(); updateProgress(); });
+      }
+      card.querySelectorAll("[data-field]").forEach(function (inp) {
+        inp.addEventListener("focus", function () { setCurrent(i); });
         inp.addEventListener("input", function () {
+          setCurrent(i);
           var idx = parseInt(inp.getAttribute("data-field"), 10);
           var arr = Array.isArray(S.answers[i]) ? S.answers[i].slice() : (q.fields || [{}]).map(function () { return ""; });
           arr[idx] = inp.value;
@@ -3538,8 +3865,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           buildPalette(); updateProgress();
         });
       });
-      $("q-card").querySelectorAll("[data-word]").forEach(function (chip) {
+      card.querySelectorAll("[data-word]").forEach(function (chip) {
         chip.addEventListener("click", function () {
+          setCurrent(i);
           var word = chip.getAttribute("data-word");
           var arr = Array.isArray(S.answers[i]) ? S.answers[i].slice() : blankCount(q).map(function () { return null; });
           var slot = arr.findIndex(function (v) { return !v; });
@@ -3549,8 +3877,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           afterAnswer();
         });
       });
-      $("q-card").querySelectorAll("[data-dragfield]").forEach(function (inp) {
+      card.querySelectorAll("[data-dragfield]").forEach(function (inp) {
+        inp.addEventListener("focus", function () { setCurrent(i); });
         inp.addEventListener("input", function () {
+          setCurrent(i);
           var bi = parseInt(inp.getAttribute("data-dragfield"), 10);
           var arr = Array.isArray(S.answers[i]) ? S.answers[i].slice() : blankCount(q).map(function () { return null; });
           arr[bi] = inp.value.trim() === "" ? null : inp.value;
@@ -3558,24 +3888,73 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           buildPalette(); updateProgress();
         });
       });
-      $("q-card").querySelectorAll("[data-blank]").forEach(function (bl) {
+      card.querySelectorAll("[data-blank]").forEach(function (bl) {
         bl.addEventListener("click", function () {
+          setCurrent(i);
           var bi = parseInt(bl.getAttribute("data-blank"), 10);
           var arr = S.answers[i].slice(); arr[bi] = null; S.answers[i] = arr;
           afterAnswer();
         });
       });
     }
-    function afterAnswer() { renderQuestion(); buildPalette(); updateProgress(); }
+    function afterAnswer() {
+      var y = window.scrollY || 0;
+      renderQuestion(); buildPalette(); updateProgress();
+      if (izGroupRange(S.current)) window.scrollTo(0, y);
+    }
+    // Phóng to hình dữ kiện/hình câu trong phòng thi nhóm: bấm hình
+    // mở lớp phủ, bấm bất cứ đâu hoặc Esc để đóng, đáp án giữ nguyên.
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t || t.tagName !== "IMG") return;
+      var view = $("view-exam");
+      if (!view || !view.classList.contains("iz-reading") || view.classList.contains("hidden")) return;
+      if (!t.closest || !t.closest("#q-card")) return;
+      e.stopPropagation();
+      e.preventDefault();
+      var box = document.createElement("div");
+      box.className = "iz-lightbox";
+      box.setAttribute("role", "dialog");
+      box.setAttribute("aria-label", "Hình phóng to — bấm để đóng");
+      box.innerHTML = '<img src="' + esc(t.getAttribute("src") || "") + '" alt="' + esc(t.getAttribute("alt") || "Hình phóng to") + '" />';
+      box.addEventListener("click", function () { box.remove(); });
+      document.body.appendChild(box);
+    }, true);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        var box = document.querySelector(".iz-lightbox");
+        if (box) box.remove();
+      }
+    });
+    function scrollToIzCard(i) {
+      var card = $("q-card").querySelector('[data-iz-q="' + i + '"]');
+      if (card && card.scrollIntoView) card.scrollIntoView({ block: "start" });
+      else window.scrollTo(0, 0);
+    }
     function goTo(i) {
       // Đề làm từng phần: chỉ di chuyển TRONG chặng đang làm — không có
       // cách nào mở lại câu của chặng đã qua.
-      if (!S || i < stageLo() || i >= stageHi() || i === S.current) { if (S && i === S.current) $("side").classList.remove("open"); return; }
+      if (!S || i < stageLo() || i >= stageHi()) return;
+      $("side").classList.remove("open");
+      if (i === S.current) { if (izGroupRange(i)) scrollToIzCard(i); return; }
+      var oldRange = izGroupRange(S.current), newRange = izGroupRange(i);
       settleQuestionTime();
       S.current = i;
+      if (oldRange && newRange && oldRange.from === newRange.from) {
+        // Cùng nhóm dữ kiện: giữ nguyên cột bài đọc + các thẻ câu,
+        // chỉ đổi câu hiện tại rồi cuộn tới thẻ câu đó.
+        $("q-card").querySelectorAll("[data-iz-q]").forEach(function (card) {
+          card.classList.toggle("current", parseInt(card.getAttribute("data-iz-q"), 10) === i);
+        });
+        markPaletteCurrent();
+        $("btn-prev").disabled = i === stageLo();
+        scrollToIzCard(i);
+        return;
+      }
       renderQuestion();
-      $("side").classList.remove("open");
-      window.scrollTo(0, 0);
+      buildPalette();
+      if (newRange) scrollToIzCard(i);
+      else window.scrollTo(0, 0);
     }
 
     /* ================= Bảng câu hỏi & tiến độ ================= */
@@ -3583,6 +3962,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (!S) return;
       var html = "", lastSection = null;
       var lo = stageLo(), hi = stageHi(); // từng phần: lưới chỉ hiện câu của chặng đang làm
+      var range = izGroupRange(S.current);
       S.exam.questions.forEach(function (q, i) {
         if (i < lo || i >= hi) return;
         if (q.section !== lastSection) {
@@ -3593,6 +3973,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         html += '<button type="button" class="pal-btn'
           + (isAnswered(q, S.answers[i]) ? " answered" : "")
           + (i === S.current ? " current" : "")
+          + (range && S.flags[i] ? " flagged" : "")
+          + (range && i >= range.from && i < range.to ? " in-group" : "")
           + '" data-goto="' + i + '" aria-label="Đến câu ' + (q.n != null ? q.n : i + 1) + '">'
           + (q.n != null ? q.n : i + 1) + (S.flags[i] ? '<span class="flagdot"></span>' : "") + "</button>";
       });
@@ -3603,8 +3985,14 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       });
     }
     function markPaletteCurrent() {
+      var range = S ? izGroupRange(S.current) : null;
       $("palette-body").querySelectorAll(".pal-btn").forEach(function (b) {
-        b.classList.toggle("current", parseInt(b.getAttribute("data-goto"), 10) === S.current);
+        var idx = parseInt(b.getAttribute("data-goto"), 10);
+        b.classList.toggle("current", idx === S.current);
+        b.classList.toggle("in-group", !!range && idx >= range.from && idx < range.to);
+        if (range && idx === S.current && b.scrollIntoView) {
+          try { b.scrollIntoView({ block: "nearest" }); } catch (e) {}
+        }
       });
     }
     function countAnswered() { return S.exam.questions.reduce(function (n, q, i) { return n + (isAnswered(q, S.answers[i]) ? 1 : 0); }, 0); }
@@ -3612,6 +4000,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       var total = S.exam.questions.length, done = countAnswered();
       $("bt-done").textContent = "Đã làm " + done + "/" + total + " câu";
       $("progress-fill").style.width = (total ? (done / total) * 100 : 0) + "%";
+      // Cột phải kiểu IZ: "Danh sách câu hỏi x/y" theo chặng đang làm.
+      var lo = stageLo(), hi = stageHi(), stageDone = 0;
+      for (var i = lo; i < hi; i++) if (isAnswered(S.exam.questions[i], S.answers[i])) stageDone++;
+      var cnt = $("iz-pal-count"), bar = $("iz-pal-bar");
+      if (cnt) cnt.textContent = stageDone + "/" + (hi - lo) + " câu đã làm";
+      if (bar) bar.style.width = (hi > lo ? (stageDone / (hi - lo)) * 100 : 0) + "%";
       saveStageProgress(); // đề từng phần: lưu tiến độ chặng vào bản ghi đang làm dở (no-op nếu không phải đề từng phần)
     }
 
@@ -3748,11 +4142,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         html += '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + (q.n != null ? q.n : i + 1) + "</span>"
           + '<span class="q-section-tag">' + (SECTION_INFO[q.section] ? SECTION_INFO[q.section].label : esc(q.section || "")) + "</span>"
           + badge
-          + '<span style="margin-left:auto;color:var(--muted);font-size:13px">Thời gian làm câu này: ' + fmt(S.timePer[i] * 1000) + "</span>"
+          + '<span class="rv-time" title="Thời gian làm câu này">' + fmt(S.timePer[i] * 1000) + "</span>"
           + "</div>";
+        var passageHtml = (!q.qimg && q.passage)
+          ? '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>"
+          : "";
         if (q.qimg) html += renderQimgStack(q, i, true);
         else {
-          if (q.passage) html += '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>";
           if (q.imgs && q.imgs.length) { q.imgs.forEach(function (src, si) { var cap = (q.imgCaps && q.imgCaps[si]) || ""; html += '<figure class="q-fig"><img class="q-img" src="' + esc(src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (cap ? " — " + esc(cap) : "") + '" loading="lazy" />' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>"; }); } else if (q.img) html += '<img class="q-img" src="' + esc(q.img) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + '" loading="lazy" />';
           if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + esc(q.uncertain) + "</div>";
         }
@@ -3774,23 +4170,32 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           html += '<div class="tf-list">';
           (q.statements || []).forEach(function (st, si) {
             var v = Array.isArray(a) ? a[si] : null;
+            var key = hasKey(q) && Array.isArray(q.answer) ? q.answer[si] : null;
+            var mark = !hasKey(q) ? ""
+              : v === null || v === undefined ? '<span class="badge none thpt-tf-mark">Chưa chọn · đáp án: ' + (key ? "Đúng" : "Sai") + "</span>"
+              : v === key ? '<span class="badge ok thpt-tf-mark">Ý đúng</span>'
+              : '<span class="badge bad thpt-tf-mark">Ý sai · đáp án: ' + (key ? "Đúng" : "Sai") + "</span>";
             html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + fmtMath(st) + "</div>"
               + '<div class="tf-btns">'
               + '<span class="tf-btn' + (v === true ? " selected-true" : "") + '" style="display:flex;align-items:center;justify-content:center">Đúng</span>'
               + '<span class="tf-btn' + (v === false ? " selected-false" : "") + '" style="display:flex;align-items:center;justify-content:center">Sai</span>'
-              + "</div></div>";
+              + "</div>" + mark + "</div>";
           });
           html += "</div>";
         }
-        html += '<p class="ans-line">Đáp án của bạn: <span class="' + (r === true ? "yours-ok" : r === false ? "yours-wrong" : "") + '">' + fmtMath(answerText(q, a)) + "</span></p>";
-        if (hasKey(q) && r !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + fmtMath(correctText(q)) + "</b></p>";
+        if (!q.qimg && q.type === "drag" && q.bank && q.bank.length) {
+          html += '<div class="bank" role="group" aria-label="Ngân hàng từ"><span class="slots-label">Ngân hàng từ:</span>'
+            + q.bank.map(function (w) { return '<span class="bank-chip">' + fmtMath(w) + "</span>"; }).join("") + "</div>";
+        }
+        html += '<p class="ans-line">Đáp án của bạn: <span class="' + (r === true ? "yours-ok" : r === false && answered ? "yours-wrong" : "") + '">' + fmtMath(answerText(q, a)) + "</span></p>";
+        if (hasKey(q)) html += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + fmtMath(correctText(q)) + "</b></p>";
+        else html += '<p class="ans-line ans-correct">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
         if (q.explanation) html += '<div class="expl"><b>Lời giải</b>' + fmtMath(q.explanation) + "</div>";
-        else if (q.section === "read") html += '<div class="expl"><b>Lời giải</b>Chưa có lời giải chi tiết</div>';
-        else if (q.section === "sci") html += '<div class="expl"><b>Lời giải</b>' + (q.solImg ? '<img class="q-img" src="' + esc(q.solImg) + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy" />' : 'Chưa có lời giải chi tiết') + "</div>";
+        else html += '<div class="expl"><b>Lời giải</b>' + (q.solImg ? '<img class="q-img" src="' + esc(q.solImg) + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy" />' : 'Chưa có lời giải chi tiết') + "</div>";
         if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + (q.n != null ? q.n : i + 1), passage: q.passage || "", text: q.text || "", options: (q.options || []).map(function (o) { return o.label + ". " + (o.text || ""); }), statements: q.statements || [], yours: answerText(q, a), correct: hasKey(q) ? correctText(q) : "", expl: q.explanation || "" });
         html += "</article>";
         if (bucket) {
-          bucket.items.push({ key: i, num: (q.n != null ? q.n : i + 1), status: badge, pts: "", detail: html });
+          bucket.items.push({ key: i, num: (q.n != null ? q.n : i + 1), status: badge, pts: "", detail: html, passageKey: passageHtml ? q.passage : null, passageHtml: passageHtml });
           bucket.shown++;
         }
       });
@@ -3811,10 +4216,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (window.TSA_IRT_RESULT_MR) { takeScores(window.TSA_IRT_RESULT_MR.math); takeScores(window.TSA_IRT_RESULT_MR.reading); }
       if (window.TSA_IRT_RESULT_FULL) { takeScores(window.TSA_IRT_RESULT_FULL.math); takeScores(window.TSA_IRT_RESULT_FULL.reading); takeScores(window.TSA_IRT_RESULT_FULL.science); }
       var groupKeys = SECTION_ORDER.filter(function (k) { return buckets[k].shown > 0; });
-      // Trình bày mới: danh sách câu gọn theo từng phần (mỗi dòng: số câu
-      // + badge trạng thái như cũ), bấm vào dòng mới hiện chi tiết câu đó
-      // (đúng HTML article đã dựng ở trên) — qua TSA_REVIEW_BROWSER dùng
-      // chung với mọi màn xem lại. Đề nhiều phần: khối thu gọn; 1 phần: mở.
+      // Trình bày: mọi câu hiện đủ ngay theo từng phần (đúng HTML
+      // article đã dựng ở trên: đề + phương án + đáp án đúng + bài làm
+      // + lời giải) — qua TSA_REVIEW_BROWSER dùng chung mọi màn xem lại.
       var groups = groupKeys.map(function (k) {
         var b = buckets[k];
         var sc = scores[IRT_KEY[k]];
@@ -8440,10 +8844,158 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         for (var ci = 0; ci < cat.length; ci++) if (cat[ci].id === id) { ids.push(id); return ids; }
         var m = /^pimax-(.+)$/i.exec(id) || /^dochieu-(.+)$/i.exec(id) || /^khoahoc-(.+)$/i.exec(id);
         if (m) {
+          // Mã khung (pimax-thucchiende01dochieu, dochieu-dh11,
+          // khoahoc-kh18...) = code mục lục viết thường -> tra ngược
+          // ra id đề thật để nạp dữ liệu + dựng lại đề bài khi xem lại.
           var code = m[1].toUpperCase();
-          for (var i = 0; i < cat.length; i++) if (cat[i].code === code) { ids.push(cat[i].id); break; }
+          var flat = m[1].toLowerCase().replace(/-/g, "");
+          for (var i = 0; i < cat.length; i++) {
+            // pimax-thucchiende01dochieu -> thuc-chien-de01-doc-hieu
+            // (id bỏ dấu gạch); dochieu-dh11 -> code DH11.
+            if ((cat[i].code && String(cat[i].code).toUpperCase() === code)
+              || String(cat[i].id).toLowerCase().replace(/-/g, "") === flat) { ids.push(cat[i].id); break; }
+          }
         }
         return ids;
+      }
+      // Tra lại câu hỏi gốc của 1 bản ghi lịch sử TSA từ các đề thành
+      // phần đã nạp (TSA_GET_EXAM sau khi loader ensure ở
+      // openHistoryReview): khóa "phần:số câu gốc" -> câu web (đề bài,
+      // ngữ liệu, hình, phương án/mệnh đề/ngân hàng từ). Bản ghi cũ của
+      // bộ Đọc hiểu/Khoa học qua frames bị lưu s='math' nên khóa math
+      // cũng trỏ tới câu của bộ lẻ đó nếu chưa có câu Toán thật.
+      function histQuestionMap(en) {
+        var map = {};
+        tsaIdsForHistory(en).forEach(function (id) {
+          var ex = null;
+          try { ex = typeof window.TSA_GET_EXAM === "function" ? window.TSA_GET_EXAM(id) : null; } catch (e) { ex = null; }
+          if (!ex || !Array.isArray(ex.questions)) return;
+          ex.questions.forEach(function (q) {
+            if (!q || q.n == null) return;
+            var sec = (q.section === "read" || q.section === "reading") ? "reading"
+              : (q.section === "sci" || q.section === "science") ? "science" : "math";
+            if (!map[sec + ":" + q.n]) map[sec + ":" + q.n] = q;
+            if (!map["math:" + q.n]) map["math:" + q.n] = q;
+          });
+        });
+        return map;
+      }
+      function histAnswered(u) {
+        if (u === null || u === undefined || u === "") return false;
+        if (Array.isArray(u)) return u.some(function (v) { return v !== null && v !== undefined && v !== ""; });
+        if (typeof u === "object") return Object.keys(u).some(function (k) { return histAnswered(u[k]); });
+        return true;
+      }
+      function histTfArr(v) {
+        if (Array.isArray(v)) return v;
+        if (v && typeof v === "object") return Object.keys(v).sort().map(function (k) { return v[k]; });
+        return v === true || v === false ? [v] : [];
+      }
+      // Đề bài + phương án của 1 câu lịch sử, tô bài làm (r.u) và đáp
+      // án đúng (r.c) như màn xem lại ngay sau khi nộp.
+      function histStemHtml(q, r) {
+        if (!q) return "";
+        var fm = typeof window.fmtMath === "function" ? window.fmtMath : escHtml;
+        var html = "";
+        var qimgs = Array.isArray(q.qimgs) && q.qimgs.length ? q.qimgs : (q.qimg ? [q.qimg] : []);
+        if (qimgs.length) {
+          html += '<div class="q-img-stack">' + qimgs.map(function (src, si) {
+            return '<img class="q-full-img" src="' + escHtml(src) + '" alt="Ảnh đề gốc câu ' + q.n
+              + (qimgs.length > 1 ? " — đoạn " + (si + 1) + "/" + qimgs.length : "") + '" loading="lazy" />';
+          }).join("") + "</div>";
+        } else {
+          // Ngữ liệu chung tách thành cột dữ kiện (histPassageHtml), không lặp trong thẻ câu.
+          if (q.imgs && q.imgs.length) {
+            q.imgs.forEach(function (src, si) {
+              var cap = (q.imgCaps && q.imgCaps[si]) || "";
+              html += '<figure class="q-fig"><img class="q-img" src="' + escHtml(src) + '" alt="Ảnh gốc câu ' + q.n
+                + (cap ? " — " + escHtml(cap) : "") + '" loading="lazy" />'
+                + (cap ? "<figcaption>" + escHtml(cap) + "</figcaption>" : "") + "</figure>";
+            });
+          } else if (q.img) {
+            html += '<img class="q-img" src="' + escHtml(q.img) + '" alt="Ảnh gốc câu ' + q.n + '" loading="lazy" />';
+          }
+          if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + escHtml(q.uncertain) + "</div>";
+        }
+        var u = r.u, c = ("c" in r) ? r.c : null, hasC = "c" in r;
+        if (q.type === "drag") {
+          var parts = String(q.text || "").split(/\{\{(\d+)\}\}/);
+          var stem = "";
+          for (var i = 0; i < parts.length; i++) {
+            if (i % 2 === 0) stem += fm(parts[i]);
+            else {
+              var bi = parseInt(parts[i], 10);
+              var bVal = Array.isArray(u) ? u[bi] : null;
+              var bCls = hasC && Array.isArray(c) ? (bVal && bVal === c[bi] ? " blank-ok" : " blank-bad") : "";
+              stem += '<span class="blank filled' + bCls + '">' + fm(bVal || "—") + "</span>";
+            }
+          }
+          html += '<p class="q-stem">' + stem + "</p>";
+          if (q.bank && q.bank.length) {
+            html += '<div class="bank" role="group" aria-label="Ngân hàng từ"><span class="slots-label">Ngân hàng từ:</span>'
+              + q.bank.map(function (w) { return '<span class="bank-chip">' + fm(w) + "</span>"; }).join("") + "</div>";
+          }
+        } else if (q.type === "input" || q.type === "fill") {
+          var segs = String(q.text || "").split(/\[\[input:[^\]]+\]\]/);
+          if (segs.length > 1) {
+            var stem2 = "";
+            segs.forEach(function (seg, si) {
+              stem2 += fm(seg);
+              if (si < segs.length - 1) {
+                var f = (q.fields || [])[si] || {};
+                var iVal = Array.isArray(u) ? u[si] : u;
+                var iCls = hasC && Array.isArray(c)
+                  ? (String(iVal == null ? "" : iVal).trim() && String(iVal).trim().toLowerCase().replace(",", ".") === String(c[si] == null ? "" : c[si]).trim().toLowerCase().replace(",", ".") ? " fill-ok" : " fill-bad") : "";
+                stem2 += f.fake ? '<span aria-hidden="true">…</span>'
+                  : '<span class="fill-inline-val' + iCls + '">' + escHtml(String(iVal == null ? "" : iVal).trim() || "—") + "</span>";
+              }
+            });
+            html += '<p class="q-stem">' + stem2 + "</p>";
+          } else {
+            html += '<p class="q-stem">' + fm(q.text || "") + "</p>";
+          }
+        } else {
+          html += '<p class="q-stem">' + fm(q.text || "") + "</p>";
+        }
+        if ((q.type === "single" || q.type === "multi") && q.options && q.options.length) {
+          html += '<div class="options">';
+          q.options.forEach(function (opt) {
+            var label = typeof opt === "string" ? "" : (opt.label || "");
+            var otext = typeof opt === "string" ? opt : (opt.text || "");
+            var isCorrect = hasC && (Array.isArray(c) ? c.indexOf(label) >= 0 : c === label);
+            var isPick = Array.isArray(u) ? u.indexOf(label) >= 0 : u === label;
+            html += '<div class="opt' + (q.type === "multi" ? " multi" : "")
+              + (isCorrect ? " correct" : "") + (isPick && !isCorrect && hasC ? " wrongpick" : "")
+              + (isPick && !hasC ? " selected" : "") + '">'
+              + '<span class="mark"><span>' + escHtml(label) + "</span></span><span>" + fm(otext)
+              + (opt && opt.img ? '<img class="opt-img" src="' + escHtml(opt.img) + '" alt="Hình đáp án ' + escHtml(label) + '" loading="lazy" />' : "")
+              + "</span></div>";
+          });
+          html += "</div>";
+        }
+        if (q.type === "tf" && q.statements && q.statements.length) {
+          var ua = histTfArr(u), ca = histTfArr(c);
+          html += '<div class="tf-list">';
+          q.statements.forEach(function (st, si) {
+            var v = ua[si], key = ca[si];
+            var mark = !hasC ? ""
+              : v === null || v === undefined ? '<span class="badge none thpt-tf-mark">Chưa chọn · đáp án: ' + (key ? "Đúng" : "Sai") + "</span>"
+              : v === key ? '<span class="badge ok thpt-tf-mark">Ý đúng</span>'
+              : '<span class="badge bad thpt-tf-mark">Ý sai · đáp án: ' + (key ? "Đúng" : "Sai") + "</span>";
+            html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + fm(st) + "</div>"
+              + '<div class="tf-btns">'
+              + '<span class="tf-btn' + (v === true ? " selected-true" : "") + '" style="display:flex;align-items:center;justify-content:center">Đúng</span>'
+              + '<span class="tf-btn' + (v === false ? " selected-false" : "") + '" style="display:flex;align-items:center;justify-content:center">Sai</span>'
+              + "</div>" + mark + "</div>";
+          });
+          html += "</div>";
+        }
+        return html;
+      }
+      function histPassageHtml(q) {
+        if (!q || !q.passage || q.qimg || (Array.isArray(q.qimgs) && q.qimgs.length)) return "";
+        var fm = typeof window.fmtMath === "function" ? window.fmtMath : escHtml;
+        return '<div class="passage">' + String(q.passage).split("\n\n").map(function (pp) { return "<p>" + fm(pp) + "</p>"; }).join("") + "</div>";
       }
       function openHistoryReview(en) {
         // Bài làm V-ACT: dựng màn xem lại dùng chung trong
@@ -8542,15 +9094,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             sec: dispSecs && dispSecs[k]
           };
         }).filter(function (d) { return d.rows.length || d.sec; });
-        // Trình bày mới (dùng chung TSA_REVIEW_BROWSER với mọi màn xem
-        // lại): mỗi phần là 1 danh sách câu gọn — 1 dòng/câu (số câu +
-        // trạng thái đúng màu r-ok/r-bad/r-none như bảng cũ); bấm vào
-        // dòng mở chi tiết đúng câu đó (đáp án của bạn + đáp án đúng +
-        // lời giải tra theo tham chiếu + nút "Hỏi bot") kèm nút quay
-        // lại danh sách. Phần có điểm nhưng không có dòng câu (bản ghi
+        // Trình bày (dùng chung TSA_REVIEW_BROWSER với mọi màn xem
+        // lại): mọi câu hiện đủ ngay theo từng phần — đề bài tra lại từ
+        // đề thành phần đã nạp + phương án + đáp án của bạn + đáp án
+        // đúng + lời giải tra theo tham chiếu + nút "Hỏi bot". Phần có
+        // điểm nhưng không có dòng câu (bản ghi
         // rất cũ) giữ nguyên khối tiêu đề như trước, nối vào cuối phần
         // đầu trang. Số liệu từng câu lấy nguyên từ bản ghi, không tính lại.
         var histGroups = [];
+        var qMap = histQuestionMap(en);
         secData.forEach(function (d) {
           var k = d.k;
           var rows = d.rows;
@@ -8568,30 +9120,37 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             return;
           }
           var items = rows.slice().sort(function (a, b) { return a.n - b.n; }).map(function (r) {
+            var answered = histAnswered(r.u);
             var badge = r.ok === true ? '<span class="r-ok">Đúng</span>'
-              : r.ok === false ? '<span class="r-bad">Sai</span>'
+              : r.ok === false && answered ? '<span class="r-bad">Sai</span>'
+              : r.ok === false ? '<span class="r-none">Chưa trả lời</span>'
               : '<span class="r-none">Chưa có đáp án</span>';
             var pill = r.ok === true ? '<span class="badge ok">Đúng</span>'
-              : r.ok === false ? '<span class="badge bad">Sai</span>'
+              : r.ok === false && answered ? '<span class="badge bad">Sai</span>'
+              : r.ok === false ? '<span class="badge none">Chưa trả lời</span>'
               : '<span class="badge none">Chưa có đáp án</span>';
             var sol = historySolFor(solCodes, r);
+            var hq = qMap[k + ":" + r.n] || qMap[(r.s || k) + ":" + r.n] || null;
             var botBtn = (typeof window.TSA_BOT_ASK_HTML === "function")
-              ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: true, text: "", yours: fmtVal(r.u, r.t), correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
+              ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: !hq, passage: hq ? (hq.passage || "") : "", text: hq ? (hq.text || "") : "", options: hq ? (hq.options || []).map(function (o) { return typeof o === "string" ? o : ((o.label || "") + ". " + (o.text || "")); }) : [], statements: hq ? (hq.statements || []) : [], yours: answered ? fmtVal(r.u, r.t) : "Chưa trả lời", correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
               : "";
             var det = '<article class="review-item">'
               + '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + (r.n + (shift[k] || 0)) + "</span>"
               + '<span class="q-section-tag">' + (SEC_LABEL[k] || "") + "</span>" + pill + "</div>"
-              + '<p class="ans-line">Đáp án của bạn: <b>' + escHtml(fmtVal(r.u, r.t)) + "</b></p>";
-            if ("c" in r) det += '<p class="ans-line">Đáp án đúng: <b>' + escHtml(fmtVal(r.c, r.t)) + "</b></p>";
+              + histStemHtml(hq, r)
+              + '<p class="ans-line">Đáp án của bạn: <span class="' + (r.ok === true ? "yours-ok" : r.ok === false && answered ? "yours-wrong" : "") + '"><b>' + escHtml(answered ? fmtVal(r.u, r.t) : "Chưa trả lời") + "</b></span></p>";
+            if ("c" in r) det += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + escHtml(fmtVal(r.c, r.t)) + "</b></p>";
+            else det += '<p class="ans-line ans-correct">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
             if (sol.text) {
               det += '<div class="expl"><b>Lời giải chi tiết:</b>' + solHtml(sol.text) + "</div>";
             } else if (sol.img) {
               det += '<div class="expl"><b>Lời giải chi tiết:</b><br><img class="q-img" src="' + sol.img + '" alt="Lời giải bằng hình — đồ thị ngưỡng nghe" loading="lazy"></div>';
-            } else if (r.s === "reading" || r.s === "science") {
+            } else {
               det += '<div class="expl"><b>Lời giải chi tiết:</b> Chưa có lời giải chi tiết</div>';
             }
             det += botBtn + "</article>";
-            return { key: k + ":" + r.n, num: (r.n + (shift[k] || 0)), status: badge, pts: "", detail: det };
+            var pHtml = histPassageHtml(hq);
+            return { key: k + ":" + r.n, num: (r.n + (shift[k] || 0)), status: badge, pts: "", detail: det, passageKey: pHtml ? hq.passage : null, passageHtml: pHtml };
           });
           histGroups.push({ title: SEC_FULL[k], meta: meta, expanded: false, items: items });
         });
@@ -11647,8 +12206,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         return answerTextFor(q, q.dap_an);
       }
       // items: [{q, a, r:{ok, pts, correctCount, answered}}] theo từng phần.
-      // Trả về các NHÓM cho TSA_REVIEW_BROWSER (danh sách câu gọn + chi
-      // tiết đúng 1 câu) — dùng chung cho xem lại sau khi nộp và từ Lịch sử.
+      // Trả về các NHÓM cho TSA_REVIEW_BROWSER (mọi câu hiện đủ ngay:
+      // đề + phương án + đáp án đúng + bài làm + lời giải) — dùng chung
+      // cho xem lại sau khi nộp và từ Lịch sử.
+      function passageHtmlOf(t) { return passageHtml(t); }
       function reviewGroups(flat, answers, per, exam) {
         var buckets = { I: [], II: [], III: [] };
         var counts = { I: 0, II: 0, III: 0 };
@@ -11656,6 +12217,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         flat.forEach(function (q, i) {
           counts[q.part]++;
           var a = answers[i], r = per[i];
+          var passageText = q.ngu_lieu || (exam && exam.nguLieu && q.part === "I" ? exam.nguLieu : null);
+          var passageHtml = passageText ? '<div class="thpt-passage">' + passageHtmlOf(passageText) + "</div>" : "";
           var html = "";
           html += '<article class="review-item" id="thpt-review-q-' + i + '">';
           if (q.essay) {
@@ -11673,7 +12236,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             html += '<div class="expl"><b>Hướng dẫn chấm</b>' + thptSolHtml(q.loi_giai) + "</div>";
             if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, text: q.de || "", yours: typeof a === "string" ? a : "", correct: q.dap_an || "", expl: q.loi_giai || "" });
             html += "</article>";
-            buckets[q.part].push({ key: i, num: q.so, status: '<span class="badge none">Tự luận</span>', pts: q.diem != null ? fmtPts(q.diem) + " điểm" : "", detail: html });
+            buckets[q.part].push({ key: i, num: q.so, status: '<span class="badge none">Tự luận</span>', pts: q.diem != null ? fmtPts(q.diem) + " điểm" : "", detail: html, passageKey: passageText, passageHtml: passageHtml });
             return;
           }
           var noAns = q.dap_an === null || q.dap_an === undefined;
@@ -11687,7 +12250,6 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             + badge
             + '<span class="badge" style="margin-left:auto">' + fmtPts(r.pts) + " điểm</span>"
             + "</div>";
-          if (q.ngu_lieu) html += '<div class="thpt-passage">' + passageHtml(q.ngu_lieu) + "</div>";
           html += '<p class="q-stem">' + thptFmt(q.de) + "</p>";
           html += thptFigHtml(q);
           if (q.part === "I") {
@@ -11705,10 +12267,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             (q.menh_de || []).forEach(function (st, si) {
               var v = Array.isArray(a) ? a[si] : null;
               var itemOk = v === q.dap_an[si];
-              var mark = v === null || v === undefined
-                ? '<span class="badge none thpt-tf-mark">Chưa chọn</span>'
+              var mark = noAns ? ""
+                : v === null || v === undefined
+                ? '<span class="badge none thpt-tf-mark">Chưa chọn · đáp án: ' + (q.dap_an[si] ? "Đúng" : "Sai") + "</span>"
                 : itemOk ? '<span class="badge ok thpt-tf-mark">Ý đúng</span>'
-                : '<span class="badge bad thpt-tf-mark">Ý sai</span>';
+                : '<span class="badge bad thpt-tf-mark">Ý sai · đáp án: ' + (q.dap_an[si] ? "Đúng" : "Sai") + "</span>";
               html += '<div class="tf-row"><div class="tf-stmt"><b>' + "abcd"[si] + ")</b>" + thptFmt(st) + (q.menh_de_anh && q.menh_de_anh[si] ? '<img class="opt-img" src="' + esc(q.menh_de_anh[si]) + '" alt="Hình mệnh đề ' + "abcd"[si] + '" loading="lazy" />' : "") + "</div>"
                 + '<div class="tf-btns">'
                 + '<span class="tf-btn' + (v === true ? " selected-true" : "") + '" style="display:flex;align-items:center;justify-content:center">Đúng</span>'
@@ -11717,19 +12280,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             });
             html += "</div>";
           } else {
-            html += '<p class="q-stem"><span class="fill-inline-val">' + esc(String(a == null ? "" : a).trim() || "—") + "</span>"
+            html += '<p class="q-stem"><span class="fill-inline-val' + (noAns ? "" : r.ok ? " fill-ok" : " fill-bad") + '">' + esc(String(a == null ? "" : a).trim() || "—") + "</span>"
               + (q.don_vi ? ' <span class="thpt-unit">' + esc(q.don_vi) + "</span>" : "") + "</p>";
           }
           html += '<p class="ans-line">Đáp án của bạn: <span class="' + (r.ok ? "yours-ok" : r.answered ? "yours-wrong" : "") + '">' + thptFmt(answerTextFor(q, a)) + "</span></p>";
-          if (noAns) html += '<p class="ans-line">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
-          else if (!r.ok) html += '<p class="ans-line">Đáp án đúng: <b>' + thptFmt(correctTextFor(q)) + "</b></p>";
+          if (noAns) html += '<p class="ans-line ans-correct">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
+          else html += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + thptFmt(correctTextFor(q)) + "</b></p>";
           if (q.part === "II" && !noAns) {
             html += '<p class="ans-line">Số ý đúng: <b>' + r.correctCount + "/4</b> — đạt " + fmtPts(r.pts) + " điểm cho câu này.</p>";
           }
-          html += '<div class="expl"><b>Lời giải chi tiết</b>' + thptSolHtml(q.loi_giai) + "</div>";
+          html += '<div class="expl"><b>Lời giải chi tiết</b>' + (q.loi_giai ? thptSolHtml(q.loi_giai) : "Chưa có lời giải chi tiết") + "</div>";
           if (typeof window.TSA_BOT_ASK_HTML === "function") html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.so, passage: q.ngu_lieu || "", text: q.de || "", options: q.part === "I" ? (q.lua_chon || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }) : [], statements: q.part === "II" ? (q.menh_de || []) : [], yours: answerTextFor(q, a), correct: noAns ? "" : correctTextFor(q), expl: q.loi_giai || "" });
           html += "</article>";
-          buckets[q.part].push({ key: i, num: q.so, status: badge, pts: fmtPts(r.pts) + " điểm", detail: html });
+          buckets[q.part].push({ key: i, num: q.so, status: badge, pts: fmtPts(r.pts) + " điểm", detail: html, passageKey: passageText, passageHtml: passageHtml });
         });
         var partScores = { I: 0, II: 0, III: 0 };
         per.forEach(function (r, i) { if (typeof r.pts === "number") partScores[flat[i].part] = round2(partScores[flat[i].part] + r.pts); });
@@ -11737,7 +12300,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         ["I", "II", "III"].forEach(function (p) {
           if (!buckets[p].length) return;
           var meta = tuLuan ? counts[p] + " câu" : counts[p] + " câu · " + fmtPts(partScores[p]) + " điểm";
-          var head = (exam && exam.nguLieu && p === "I") ? '<div class="thpt-passage">' + passageHtml(exam.nguLieu) + "</div>" : "";
+          var head = ""; // ngữ liệu chung đã tách thành cột dữ kiện theo nhóm câu
           if (exam && exam.choBiet && p === "I") head += '<div class="thpt-passage"><p><b>Cho biết:</b> ' + thptFmt(exam.choBiet) + "</p></div>";
           groups.push({ title: partFullOf(exam, p), meta: meta, expanded: false, headHtml: head, items: buckets[p] });
         });
@@ -12523,13 +13086,17 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           });
           html += "</div>";
         }
+        var yoursHsa = q.type !== "none" ? answerText(q, a)
+          : (a == null || a === "" ? "Chưa trả lời"
+            : String(a) + (q.options && q.options["ABCD".indexOf(a)] ? ". " + q.options["ABCD".indexOf(a)] : ""));
+        html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false && isAnswered(q, a) ? "yours-wrong" : "") + '">' + fmtM(yoursHsa) + "</span></p>";
         if (q.excluded) {
+          html += '<p class="ans-line ans-correct">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
           html += '<div class="uncertain-note"><b>Lưu ý:</b> ' + esc(excludedNote(q)) + (q.lyDo ? " " + esc(q.lyDo) : "") + "</div>";
         } else {
-          html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false ? "yours-wrong" : "") + '">' + fmtM(answerText(q, a)) + "</span></p>";
-          if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + fmtM(correctText(q)) + "</b></p>";
+          html += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + fmtM(correctText(q)) + "</b></p>";
         }
-        if (q.giai) html += '<div class="expl"><b>Lời giải</b>' + solHtml(q.giai) + "</div>";
+        html += '<div class="expl"><b>Lời giải</b>' + (q.giai ? solHtml(q.giai) : "Chưa có lời giải chi tiết") + "</div>";
         if (typeof window.TSA_BOT_ASK_HTML === "function") {
           var fbHsa = typeof window.TSA_FIG_BOT === "function" ? window.TSA_FIG_BOT(q) : { imgs: [], bangText: "" };
           html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: (q.text || "") + (fbHsa.bangText ? "\n[Bảng]\n" + fbHsa.bangText : ""), options: (q.options || []).map(function (t, oi) { return "ABCD"[oi] + ". " + t; }), yours: q.excluded ? "" : answerText(q, a), correct: q.excluded ? "" : correctText(q), expl: q.giai || "", imgs: fbHsa.imgs });
@@ -12547,8 +13114,8 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         var correct = per.filter(function (r) { return r === true; }).length;
         var graded = questions.filter(function (q) { return !q.excluded; }).length;
         $("hsa-review-sub").textContent = title + " · " + correct + "/" + graded + " câu đúng (điểm thô)";
-        // Danh sách câu gọn theo từng phần + chi tiết 1 câu khi bấm vào
-        // dòng — qua TSA_REVIEW_BROWSER dùng chung mọi màn xem lại.
+        // Mọi câu hiện đủ ngay theo từng phần — qua TSA_REVIEW_BROWSER
+        // dùng chung mọi màn xem lại.
         var groups = partKeys.map(function (pk) {
           var idxs = byPart[pk];
           var okN = idxs.filter(function (i) { return per[i] === true; }).length;
@@ -15268,11 +15835,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var t = ev.target;
     if (!t || !t.closest) return;
     var num = null;
-    var card = t.closest("[data-ht-q],[data-vl-q],#q-card,#thpt-q-card,#hsa-q-card,#vact-q-card,#ontap-card");
+    var card = t.closest("[data-ht-q],[data-vl-q],.iz-q,#q-card,#thpt-q-card,#hsa-q-card,#vact-q-card,#ontap-card,.review-item");
     if (card) num = botCardNum(card, null);
     if (num == null) {
-      var row = t.closest("[data-rv-open]");
-      if (row) { var rn = row.querySelector(".rv-num"); var m2 = rn ? /(\d+)/.exec(rn.textContent || "") : null; if (m2) num = parseInt(m2[1], 10); }
+      var chip = t.closest("[data-rv-jump]");
+      if (chip) { var m2 = /(\d+)/.exec(chip.textContent || ""); if (m2) num = parseInt(m2[1], 10); }
     }
     if (num == null) return;
     botFocus = { view: botViewNow(), num: num };
@@ -15401,7 +15968,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var viewId = null;
     for (var i = 0; i < views.length; i++) if (vis(views[i])) { viewId = views[i]; break; }
     if (!viewId) return null;
-    var hostIds = ["review-list", "thpt-review-list", "hsa-review-list", "vact-review-list", "hist-review-browser"];
+    var hostIds = ["review-list", "thpt-review-browser", "thpt-review-list", "hsa-review-list", "vact-review-list", "hist-review-browser"];
     var inst = null;
     for (var j = 0; j < hostIds.length; j++) {
       var h = document.getElementById(hostIds[j]);
@@ -16107,9 +16674,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
         + '<span class="mark"><span>' + lb + "</span></span><span>" + fmtM(stripLetter(t)) + "</span></div>";
     });
     html += "</div>";
-    html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false ? "yours-wrong" : "") + '">' + esc(a == null ? "Chưa trả lời" : a) + "</span></p>";
-    if (ok !== true) html += '<p class="ans-line">Đáp án đúng: <b>' + esc(q.answer) + "</b></p>";
-    if (q.giai) html += '<div class="expl"><b>Lời giải</b><p>' + fmtM(q.giai) + "</p></div>";
+    var yoursTxt = a == null ? "Chưa trả lời" : a + ((q.options || [])["ABCD".indexOf(a)] ? ". " + stripLetter(q.options["ABCD".indexOf(a)]) : "");
+    var correctTxt = q.answer + ((q.options || [])["ABCD".indexOf(q.answer)] ? ". " + stripLetter(q.options["ABCD".indexOf(q.answer)]) : "");
+    html += '<p class="ans-line">Đáp án của bạn: <span class="' + (ok === true ? "yours-ok" : ok === false && a != null ? "yours-wrong" : "") + '">' + fmtM(yoursTxt) + "</span></p>";
+    html += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + fmtM(correctTxt) + "</b></p>";
+    html += '<div class="expl"><b>Lời giải</b>' + (q.giai ? "<p>" + fmtM(q.giai) + "</p>" : "Chưa có lời giải chi tiết") + "</div>";
     if (typeof window.TSA_BOT_ASK_HTML === "function") {
       var fbVact = typeof window.TSA_FIG_BOT === "function" ? window.TSA_FIG_BOT(q) : { imgs: [], bangText: "" };
       html += window.TSA_BOT_ASK_HTML({ label: "Câu " + q.cau, text: (q.text || "") + (fbVact.bangText ? "\n[Bảng]\n" + fbVact.bangText : ""), options: (q.options || []).map(function (t) { return t; }), yours: a == null ? "" : a, correct: q.answer, expl: q.giai || "", imgs: fbVact.imgs });
@@ -16148,8 +16717,8 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
      {s, n, i, u, ok, c}) + nội dung đề tra theo (examId -> phanX[i])
      qua TSA_LOADER.ensure("vact", id), trình bày bằng
      TSA_REVIEW_BROWSER dùng chung trong view-history-review như
-     TSA/THPT/HSA: danh sách câu theo 3 phần -> bấm mở chi tiết ->
-     quay lại danh sách. V-ACT không có điểm từng câu (chỉ điểm thô
+     TSA/THPT/HSA: mọi câu hiện đủ ngay theo 3 phần. V-ACT không có
+     điểm từng câu (chỉ điểm thô
      tổng + từng phần ở đầu màn). Bản ghi cũ thiếu trường review thì
      chỉ hiện tổng điểm thô + ghi chú, không dựng được chi tiết. */
   function vactHistoryReviewNow(en, data) {
@@ -16196,7 +16765,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
             var detFb = '<article class="review-item"><div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + r.n + "</span>"
               + '<span class="q-section-tag">' + esc(p.label) + "</span>" + badge + "</div>"
               + '<p class="ans-line">Đáp án của bạn: <b>' + esc(a == null ? "Chưa trả lời" : a) + "</b></p>"
-              + '<p class="ans-line">Đáp án đúng: <b>' + esc(r.c == null ? "—" : r.c) + "</b></p>"
+              + '<p class="ans-line ans-correct">Đáp án đúng: <b>' + esc(r.c == null ? "—" : r.c) + "</b></p>"
               + '<div class="expl"><b>Lời giải chi tiết:</b> Chưa tra được nội dung câu hỏi của đề này.</div></article>';
             return { key: r.s + ":" + r.i, num: r.n, status: badge, pts: "", detail: detFb };
           }
