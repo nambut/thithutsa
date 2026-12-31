@@ -500,16 +500,18 @@
         .q-timer { gap: 5px; } .q-timer b { font-size: 15px; }
       }
 
-      /* ---------- Phòng thi nhóm dữ kiện chung kiểu IZ (Đọc hiểu/Khoa học) ----------
-         3 cột: trái bài đọc hồng phấn cuộn riêng, giữa chỉ câu của
-         nhóm đang mở, phải cố định (thẻ người thi/đồng hồ/lưới số).
-         Màu crimson #d9043d. Chỉ bật khi câu hiện tại thuộc nhóm dữ
-         kiện chung (class .iz-reading trên #view-exam). */
-      #view-exam.iz-reading .exam-layout { max-width: 1520px; grid-template-columns: minmax(0, 1fr) 325px; }
+      /* ---------- Phòng thi Đọc hiểu/Khoa học kiểu IZ ----------
+         2 vùng chính: trái ngữ liệu hồng phấn rộng ~1/3 màn hình cuộn
+         riêng, phải (giữa) chứa TOÀN BỘ câu của nhóm ngữ liệu đang mở
+         xếp dọc cuộn riêng độc lập; cột phụ hẹp cố định bên phải
+         (người thi/đồng hồ/lưới số/nộp phần). Màu crimson #d9043d.
+         Chỉ bật ở phần Đọc hiểu/Khoa học (class .iz-reading). */
+      #view-exam.iz-reading .exam-layout { max-width: 1560px; grid-template-columns: minmax(0, 1fr) 300px; }
       #view-exam.iz-reading .q-card { background: transparent; border: 0; padding: 0; }
-      .iz-cols { display: grid; grid-template-columns: minmax(280px, 36%) minmax(0, 1fr); gap: 18px; align-items: start; }
+      .iz-cols { display: grid; grid-template-columns: minmax(300px, 42%) minmax(0, 1fr); gap: 18px; align-items: start; }
+      .iz-cols.iz-solo { grid-template-columns: minmax(0, 1fr); }
       .iz-passage {
-        position: sticky; top: 76px; max-height: calc(100vh - 168px); overflow-y: auto;
+        position: sticky; top: 76px; max-height: calc(100vh - 168px); overflow-y: auto; overscroll-behavior: contain;
         background: #fdf0f3; border: 1px solid #f3c2cd; border-radius: var(--radius); padding: 18px 20px;
         font-family: "Noto Serif", "Be Vietnam Pro", Georgia, serif; font-size: 16px; line-height: 1.75;
       }
@@ -520,8 +522,12 @@
       .iz-passage p { margin: 0 0 12px; }
       .iz-passage p:last-child { margin-bottom: 0; }
       .iz-para-num { font-weight: 800; color: #d9043d; margin-right: 6px; }
-      .iz-qs { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-      .iz-q { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; scroll-margin-top: 84px; }
+      .iz-qs {
+        display: flex; flex-direction: column; gap: 16px; min-width: 0;
+        max-height: calc(100vh - 168px); overflow-y: auto; overscroll-behavior: contain;
+        padding: 2px 6px 2px 2px;
+      }
+      .iz-q { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; scroll-margin-top: 4px; flex: none; }
       .iz-q.current { border-color: #d9043d; box-shadow: 0 0 0 2px rgba(217, 4, 61, .18); }
       .iz-q .q-num { color: #d9043d; text-transform: uppercase; letter-spacing: .02em; }
       .iz-q .flag-btn.active { color: #9a5b00; border-color: #e8b93e; background: #fdf6e0; }
@@ -557,7 +563,8 @@
       @media (max-width: 900px) {
         .iz-cols { grid-template-columns: minmax(0, 1fr); }
         .iz-passage { position: static; max-height: 42vh; }
-        .iz-q { padding: 16px; }
+        .iz-qs { max-height: none; overflow-y: visible; padding: 0; }
+        .iz-q { padding: 16px; scroll-margin-top: 84px; }
         .iz-q .tf-row { grid-template-columns: minmax(0, 1fr); }
         .iz-q .tf-btns { width: 100%; }
       }
@@ -3640,11 +3647,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       return html;
     }
-    /* ---------- Phòng thi nhóm dữ kiện chung kiểu IZ ----------
-       Câu Đọc hiểu/Khoa học có passage: hiện 3 cột — trái bài đọc
-       hồng phấn cuộn riêng, giữa chỉ các câu của nhóm dữ kiện đang
-       mở, phải là cột cố định sẵn có (người thi/đồng hồ/lưới số).
-       Câu không thuộc nhóm dữ kiện giữ nguyên phòng thi 1 câu như cũ.
+    /* ---------- Phòng thi Đọc hiểu/Khoa học kiểu IZ ----------
+       2 vùng chính: trái ngữ liệu hồng phấn cuộn riêng, phải chứa
+       TOÀN BỘ câu của nhóm ngữ liệu đang mở xếp dọc cuộn riêng;
+       cột phụ hẹp cố định (người thi/đồng hồ/lưới số/nộp phần).
+       Câu lẻ không ngữ liệu (hoặc ảnh gốc): không cột trái rỗng —
+       toàn bộ dãy câu lẻ liên tiếp cùng phần xếp dọc ở vùng phải.
        Đáp án/đánh dấu/timer/chấm không đổi: vẫn S.answers/S.flags,
        S.current là câu đang tương tác (bấm vào thẻ câu nào thì câu
        đó thành câu hiện tại để tính thời gian từng câu). */
@@ -3654,12 +3662,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     function izGroupRange(i) {
       if (!S || !S.exam.questions[i]) return null;
       var q = S.exam.questions[i];
-      if (!izSection(q) || !q.passage || q.qimg) return null;
+      if (!izSection(q)) return null;
       var lo = stageLo(), hi = stageHi(), a = i, b = i;
+      if (!q.passage || q.qimg) {
+        // Câu lẻ không ngữ liệu: gom dãy câu lẻ liên tiếp cùng phần.
+        var lone = function (x) { return x.section === q.section && (!x.passage || x.qimg); };
+        while (a - 1 >= lo && lone(S.exam.questions[a - 1])) a--;
+        while (b + 1 < hi && lone(S.exam.questions[b + 1])) b++;
+        return { from: a, to: b + 1, solo: true };
+      }
       while (a - 1 >= lo && S.exam.questions[a - 1].passage === q.passage
-        && S.exam.questions[a - 1].section === q.section) a--;
+        && S.exam.questions[a - 1].section === q.section && !S.exam.questions[a - 1].qimg) a--;
       while (b + 1 < hi && S.exam.questions[b + 1].passage === q.passage
-        && S.exam.questions[b + 1].section === q.section) b++;
+        && S.exam.questions[b + 1].section === q.section && !S.exam.questions[b + 1].qimg) b++;
       return { from: a, to: b + 1 };
     }
     function izSubjectLabel(q) {
@@ -3786,17 +3801,27 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       var range = izGroupRange(S.current);
       syncIzChrome(range);
       if (range) {
+        // Vẽ lại cùng nhóm (chọn đáp án/đánh dấu): giữ vị trí cuộn
+        // của cả vùng ngữ liệu trái lẫn vùng câu phải.
+        var oldCols = $("q-card").querySelector(".iz-cols"), keepQ = 0, keepP = 0;
+        if (oldCols && parseInt(oldCols.getAttribute("data-iz-from"), 10) === range.from) {
+          var oldQs = oldCols.querySelector(".iz-qs"), oldP = oldCols.querySelector(".iz-passage");
+          if (oldQs) keepQ = oldQs.scrollTop;
+          if (oldP) keepP = oldP.scrollTop;
+        }
         var cards = "";
         for (var i = range.from; i < range.to; i++) {
           cards += '<section class="iz-q' + (i === S.current ? " current" : "") + '" data-iz-q="' + i + '">'
             + questionCardHtml(i, true) + "</section>";
         }
-        $("q-card").innerHTML = '<div class="iz-cols">'
-          + izPassageHtml(S.exam.questions[S.current], range)
+        $("q-card").innerHTML = '<div class="iz-cols' + (range.solo ? " iz-solo" : "") + '" data-iz-from="' + range.from + '">'
+          + (range.solo ? "" : izPassageHtml(S.exam.questions[S.current], range))
           + '<div class="iz-qs">' + cards + "</div></div>";
         $("q-card").querySelectorAll("[data-iz-q]").forEach(function (card) {
           bindCardEvents(card, parseInt(card.getAttribute("data-iz-q"), 10));
         });
+        if (keepQ) $("q-card").querySelector(".iz-qs").scrollTop = keepQ;
+        if (keepP) { var newP = $("q-card").querySelector(".iz-passage"); if (newP) newP.scrollTop = keepP; }
       } else {
         $("q-card").innerHTML = questionCardHtml(S.current, false);
         bindCardEvents($("q-card"), S.current);
@@ -3928,7 +3953,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     });
     function scrollToIzCard(i) {
       var card = $("q-card").querySelector('[data-iz-q="' + i + '"]');
-      if (card && card.scrollIntoView) card.scrollIntoView({ block: "start" });
+      var box = $("q-card").querySelector(".iz-qs");
+      if (card && box && box.scrollHeight > box.clientHeight) {
+        // Cuộn trong vùng câu phải, không kéo cả trang/ngữ liệu trái.
+        box.scrollTop += card.getBoundingClientRect().top - box.getBoundingClientRect().top - 4;
+      } else if (card && card.scrollIntoView) card.scrollIntoView({ block: "start" });
       else window.scrollTo(0, 0);
     }
     function goTo(i) {
