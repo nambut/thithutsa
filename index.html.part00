@@ -572,6 +572,15 @@
       .iz-instruction { font-weight: 800; color: var(--ink); margin: 0 0 12px; font-size: 15.5px; }
       .iz-passage table { display: block; overflow-x: auto; border-collapse: collapse; max-width: 100%; }
       .iz-passage img, .iz-q img { cursor: zoom-in; }
+      /* Hình/bảng thuộc ngữ liệu Khoa học: hiện một lần trong cột
+         ngữ liệu trái (phòng thi) / cột dữ kiện (xem lại), ngay dưới
+         nhãn dữ kiện chung, bấm phóng to như hình trong thẻ câu. */
+      .iz-passage .q-fig, .rv-data .q-fig { margin: 0 0 14px; }
+      .iz-passage .q-fig .q-img, .rv-data .q-fig .q-img { margin-bottom: 6px; background: #fff; }
+      .iz-passage figcaption, .rv-data figcaption {
+        font-size: 13px; font-weight: 700; color: #8f0229; text-align: center;
+        font-family: "Be Vietnam Pro", sans-serif;
+      }
       .iz-q .tf-btn { min-height: 46px; font-size: 15.5px; }
       .iz-lightbox {
         position: fixed; inset: 0; z-index: 120; background: rgba(9, 25, 43, .82);
@@ -3312,6 +3321,11 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       tick();
       S.timerId = setInterval(tick, 250);
       show("view-exam");
+      // Toàn màn hình bắt buộc khi thi (đề DEMO chỉ kiểm tra khung nên trừ).
+      if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.begin({
+        kind: "tsa", examId: pendingExam.id || null, title: pendingExam.name || "Đề thi TSA",
+        stop: function () { if (window.__TSA_STOP_TSA) window.__TSA_STOP_TSA(); }
+      });
     }
     function stopTimer() { if (S && S.timerId) { clearInterval(S.timerId); S.timerId = null; } }
     // Móc dừng phiên TSA cho window.TSA_STOP_EXAM (nút thoát phòng thi):
@@ -3394,6 +3408,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       tick();
       S.timerId = setInterval(tick, 250);
       show("view-exam");
+      if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.resumeStage();
       saveStageProgress();
     }
     function fmt(ms) {
@@ -3685,7 +3700,57 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       if (/hóa học/i.test(name)) return "Hóa học · ";
       return "Khoa học · ";
     }
-    function izPassageHtml(q, range) {
+    /* Hình/bảng thuộc ngữ liệu Khoa học (2026-12-31, user kèm ảnh
+       Câu 61 KH13-Q01): hình dữ kiện chung của nhóm hiện MỘT LẦN ở
+       cột ngữ liệu trái, không lặp trong từng thẻ câu. Phân biệt:
+       - q.groupImgs: spec hình theo cụm (SCI_FIGS f của KH10–30,
+         TC_FIGS/BANG_FIGS f của Thực chiến/Sinh/Lý lẻ/Số 12/Số 3/
+         tailieuonthi) được gắn nhãn lúc nạp đề -> cột trái.
+       - Hình lặp ở >= 2 câu cùng nhóm (vd q.img của KH13 lặp cả
+         nhóm) -> cột trái dù không có nhãn spec.
+       - Hình riêng từng câu giữ trong thẻ câu: ảnh phương án
+         (opt.img), ảnh thân câu (SCI_FIGS s, vd KH30 Q7), hình chỉ
+         1 câu dùng không thuộc spec cụm (vd KH11 Q9/Q33, KH12 Q25),
+         câu lẻ không ngữ liệu (không có cột trái). */
+    function sciFigList(q) {
+      var out = [];
+      if (!q) return out;
+      var group = q.groupImgs || [];
+      if (q.imgs && q.imgs.length) {
+        q.imgs.forEach(function (src, si) {
+          if (!src || out.some(function (f) { return f.src === src; })) return;
+          out.push({ src: src, cap: (q.imgCaps && q.imgCaps[si]) || "", group: group.indexOf(src) >= 0 });
+        });
+      } else if (q.img) {
+        out.push({ src: q.img, cap: "", group: group.indexOf(q.img) >= 0 });
+      }
+      return out;
+    }
+    function sciGroupFigs(qs) {
+      var counts = {}, order = [], bySrc = {};
+      (qs || []).forEach(function (q) {
+        if (!q || (q.section !== "sci" && q.section !== "science")) return;
+        sciFigList(q).forEach(function (f) {
+          if (!bySrc[f.src]) { bySrc[f.src] = { src: f.src, cap: f.cap || "", group: !!f.group }; order.push(f.src); }
+          if (f.cap && !bySrc[f.src].cap) bySrc[f.src].cap = f.cap;
+          if (f.group) bySrc[f.src].group = true;
+          counts[f.src] = (counts[f.src] || 0) + 1;
+        });
+      });
+      return order.filter(function (src) { return bySrc[src].group || counts[src] >= 2; })
+        .map(function (src) { return { src: src, cap: bySrc[src].cap }; });
+    }
+    function sciGroupFigHtml(figs, cls) {
+      return (figs || []).map(function (f) {
+        return '<figure class="q-fig ' + cls + '"><img class="q-img" src="' + esc(f.src)
+          + '" alt="' + esc(f.cap || "Hình/bảng dữ kiện chung của nhóm câu") + '" loading="lazy" />'
+          + (f.cap ? "<figcaption>" + esc(f.cap) + "</figcaption>" : "") + "</figure>";
+      }).join("");
+    }
+    // Màn xem lại từ lịch sử (script riêng) dùng chung đúng quy tắc trên.
+    window.TSA_SCI_GROUP_FIGS = sciGroupFigs;
+    window.TSA_SCI_GROUP_FIG_HTML = sciGroupFigHtml;
+    function izPassageHtml(q, range, groupFigs) {
       var first = S.exam.questions[range.from], last = S.exam.questions[range.to - 1];
       var a = first.n != null ? first.n : range.from + 1;
       var b = last.n != null ? last.n : range.to;
@@ -3694,6 +3759,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }).join("");
       return '<aside class="iz-passage" aria-label="Dữ kiện chung">'
         + '<span class="iz-passage-badge">' + izSubjectLabel(q) + 'Dữ kiện chung · Câu ' + a + (b > a ? "–" + b : "") + "</span>"
+        + sciGroupFigHtml(groupFigs, "iz-passage-fig")
         + paras + "</aside>";
     }
     function izInstruction(q) {
@@ -3722,7 +3788,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         $("btn-next").textContent = "Câu sau →";
       }
     }
-    function questionCardHtml(i, inGroup) {
+    function questionCardHtml(i, inGroup, suppressFigs) {
       var q = S.exam.questions[i], a = S.answers[i];
       var html = "";
       html += '<div class="q-meta">';
@@ -3744,7 +3810,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         return html;
       }
       if (q.passage && !inGroup) html += '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>";
-      if (q.imgs && q.imgs.length) { q.imgs.forEach(function (src, si) { var cap = (q.imgCaps && q.imgCaps[si]) || ""; html += '<figure class="q-fig"><img class="q-img" src="' + esc(src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (q.code ? " (" + esc(q.code) + ")" : "") + (cap ? " — " + esc(cap) : "") + '" loading="lazy" />' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>"; }); } else if (q.img) html += '<img class="q-img" src="' + esc(q.img) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (q.code ? " (" + esc(q.code) + ")" : "") + '" loading="lazy" />';
+      // Hình dữ kiện chung đã hiện ở cột ngữ liệu trái (suppressFigs)
+      // thì không lặp trong thẻ câu; hình riêng của câu vẫn hiện tại đây.
+      sciFigList(q).forEach(function (f) {
+        if (suppressFigs && suppressFigs[f.src]) return;
+        html += '<figure class="q-fig"><img class="q-img" src="' + esc(f.src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (q.code ? " (" + esc(q.code) + ")" : "") + (f.cap ? " — " + esc(f.cap) : "") + '" loading="lazy" />' + (f.cap ? "<figcaption>" + esc(f.cap) + "</figcaption>" : "") + "</figure>";
+      });
       if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + esc(q.uncertain) + (q.img ? " Hãy đối chiếu với ảnh gốc của câu ở trên." : "") + "</div>";
       if (q.type === "input") {
         html += '<p class="q-stem">' + renderStemWithInputs(q, a, false) + "</p>";
@@ -3809,13 +3880,22 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           if (oldQs) keepQ = oldQs.scrollTop;
           if (oldP) keepP = oldP.scrollTop;
         }
+        // Hình/bảng dữ kiện chung Khoa học: gom một lần cho cột trái,
+        // thẻ câu bỏ lặp đúng các hình đó (câu lẻ không cột trái thì
+        // giữ nguyên hình trong thẻ câu).
+        var groupFigs = range.solo ? [] : sciGroupFigs(S.exam.questions.slice(range.from, range.to));
+        var suppressFigs = null;
+        if (groupFigs.length) {
+          suppressFigs = {};
+          groupFigs.forEach(function (f) { suppressFigs[f.src] = true; });
+        }
         var cards = "";
         for (var i = range.from; i < range.to; i++) {
           cards += '<section class="iz-q' + (i === S.current ? " current" : "") + '" data-iz-q="' + i + '">'
-            + questionCardHtml(i, true) + "</section>";
+            + questionCardHtml(i, true, suppressFigs) + "</section>";
         }
         $("q-card").innerHTML = '<div class="iz-cols' + (range.solo ? " iz-solo" : "") + '" data-iz-from="' + range.from + '">'
-          + (range.solo ? "" : izPassageHtml(S.exam.questions[S.current], range))
+          + (range.solo ? "" : izPassageHtml(S.exam.questions[S.current], range, groupFigs))
           + '<div class="iz-qs">' + cards + "</div></div>";
         $("q-card").querySelectorAll("[data-iz-q]").forEach(function (card) {
           bindCardEvents(card, parseInt(card.getAttribute("data-iz-q"), 10));
@@ -4068,6 +4148,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       settleQuestionTime();
       S.submitted = true;
       stopTimer();
+      if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
       S.usedMs = S.staged
         ? S.priorMs + (S.autoSubmitted ? S.stages[S.stageIdx].minutes * 60 * 1000 : Date.now() - S.stageStartedAt)
         : (S.autoSubmitted ? (S.exam.durationMinutes || 150) * 60 * 1000 : Date.now() - S.startedAt);
@@ -4154,6 +4235,27 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       // điểm IRT của phần). Nội dung từng câu giữ nguyên như trước.
       var buckets = {};
       SECTION_ORDER.forEach(function (k) { buckets[k] = { items: [], shown: 0, total: 0, correct: 0 }; });
+      // Hình/bảng dữ kiện chung Khoa học: gom theo nhóm ngữ liệu
+      // (cùng passage liên tiếp) để hiện một lần ở cột dữ kiện xem
+      // lại, thẻ câu bỏ lặp — nhất quán với phòng thi. Tính trên
+      // toàn bộ nhóm trước khi lọc đúng/sai.
+      var rvGroupFigs = {}, rvSuppressFigs = {};
+      for (var gi = 0; gi < S.exam.questions.length; gi++) {
+        var gq = S.exam.questions[gi];
+        if (!gq || (gq.section !== "sci" && gq.section !== "science") || !gq.passage || gq.qimg) continue;
+        var gj = gi;
+        while (gj + 1 < S.exam.questions.length
+          && S.exam.questions[gj + 1].passage === gq.passage
+          && S.exam.questions[gj + 1].section === gq.section
+          && !S.exam.questions[gj + 1].qimg) gj++;
+        var gfigs = sciGroupFigs(S.exam.questions.slice(gi, gj + 1));
+        if (gfigs.length) {
+          var gsup = {};
+          gfigs.forEach(function (f) { gsup[f.src] = true; });
+          for (var gk = gi; gk <= gj; gk++) { rvGroupFigs[gk] = gfigs; rvSuppressFigs[gk] = gsup; }
+        }
+        gi = gj;
+      }
       S.exam.questions.forEach(function (q, i) {
         var bucket = buckets[q.section] || null;
         if (bucket) { bucket.total++; if (S.results[i] === true) bucket.correct++; }
@@ -4174,11 +4276,15 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           + '<span class="rv-time" title="Thời gian làm câu này">' + fmt(S.timePer[i] * 1000) + "</span>"
           + "</div>";
         var passageHtml = (!q.qimg && q.passage)
-          ? '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>"
+          ? sciGroupFigHtml(rvGroupFigs[i], "rv-data-fig")
+            + '<div class="passage">' + String(q.passage).split("\n\n").map(function (p) { return "<p>" + fmtMath(p) + "</p>"; }).join("") + "</div>"
           : "";
         if (q.qimg) html += renderQimgStack(q, i, true);
         else {
-          if (q.imgs && q.imgs.length) { q.imgs.forEach(function (src, si) { var cap = (q.imgCaps && q.imgCaps[si]) || ""; html += '<figure class="q-fig"><img class="q-img" src="' + esc(src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (cap ? " — " + esc(cap) : "") + '" loading="lazy" />' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>"; }); } else if (q.img) html += '<img class="q-img" src="' + esc(q.img) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + '" loading="lazy" />';
+          sciFigList(q).forEach(function (f) {
+            if (rvSuppressFigs[i] && rvSuppressFigs[i][f.src]) return;
+            html += '<figure class="q-fig"><img class="q-img" src="' + esc(f.src) + '" alt="Ảnh gốc câu ' + (q.n != null ? q.n : i + 1) + (f.cap ? " — " + esc(f.cap) : "") + '" loading="lazy" />' + (f.cap ? "<figcaption>" + esc(f.cap) + "</figcaption>" : "") + "</figure>";
+          });
           if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + esc(q.uncertain) + "</div>";
         }
         if (q.qimg) html += renderImageReview(q, a);
@@ -5181,7 +5287,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             hist = JSON.parse(localStorage.getItem("tsa_pimax_irt_history_v1") || "[]");
           }
           (hist || []).forEach(function (en) {
-            if (en && en.randomCombo && en.randomCombo.math != null) {
+            if (en && !en.cancelled && en.randomCombo && en.randomCombo.math != null) {
               out.push({ status: "submitted", combo: en.randomCombo, examId: en.examId || null });
             }
           });
@@ -6154,7 +6260,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
     // THPT đồng bộ sang máy khác như bài TSA. Entry TSA không mang cờ
     // thpt nên nhánh này không đổi hành vi của chúng.
     var entry;
-    if (result && (result.thpt === true || result.hsa === true || result.vact === true)) {
+    if (result && (result.thpt === true || result.hsa === true || result.vact === true || result.cancelled === true)) {
       entry = result;
     } else {
     entry = {
@@ -7668,16 +7774,20 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         // (KH30 Q7: công thức elip, khác Hình 1 cụm là sơ đồ tầng khí quyển).
         var spec = (SCI_FIGS[exam.code] || {})[w.n];
         if (spec) {
-          var imgs = [], caps = [], missing = false;
+          var imgs = [], caps = [], groupImgs = [], missing = false;
           (spec.f || []).forEach(function (fc) {
-            if (IMG[fc[0]]) { imgs.push(IMG[fc[0]]); caps.push(fc[1] || ""); }
+            // f = Hình/Bảng theo cụm (thuộc ngữ liệu): gắn q.groupImgs
+            // để phòng thi/xem lại hiện một lần ở cột dữ kiện trái.
+            if (IMG[fc[0]]) { imgs.push(IMG[fc[0]]); caps.push(fc[1] || ""); groupImgs.push(IMG[fc[0]]); }
             else missing = true;
           });
           (spec.s || []).forEach(function (fn) {
+            // s = ảnh thân câu riêng (KH30 Q7): không gắn groupImgs,
+            // giữ trong thẻ câu.
             if (IMG[fn]) { imgs.push(IMG[fn]); caps.push(fn === "KH30_Q07.png" ? "Công thức elip trong thân câu 7" : ""); }
             else missing = true;
           });
-          if (imgs.length) { q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0]; }
+          if (imgs.length) { q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0]; if (groupImgs.length) q.groupImgs = groupImgs; }
           if (spec.o && q.options) {
             q.options.forEach(function (op) {
               var ofn = spec.o[op.label];
@@ -7808,10 +7918,19 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             else card.insertBefore(note, card.firstChild);
           }
           if (q && q.missingFig && !card.querySelector(".sci-missing")) {
-            var meta2 = card.querySelector(".q-meta");
+            // Hình thiếu là hình dữ kiện chung của nhóm: nhãn nằm ở
+            // cột ngữ liệu trái (dưới badge) như hình nhóm thật.
             var noteM = missingNote(q, false);
-            if (meta2 && meta2.parentNode) meta2.parentNode.insertBefore(noteM, meta2.nextSibling);
-            else card.insertBefore(noteM, card.firstChild);
+            var passageEl = card.querySelector(".iz-passage");
+            if (passageEl) {
+              var badgeEl = passageEl.querySelector(".iz-passage-badge");
+              if (badgeEl && badgeEl.nextSibling) passageEl.insertBefore(noteM, badgeEl.nextSibling);
+              else passageEl.appendChild(noteM);
+            } else {
+              var meta2 = card.querySelector(".q-meta");
+              if (meta2 && meta2.parentNode) meta2.parentNode.insertBefore(noteM, meta2.nextSibling);
+              else card.insertBefore(noteM, card.firstChild);
+            }
           }
         }
         var list = document.getElementById("review-list");
@@ -8922,7 +9041,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       }
       // Đề bài + phương án của 1 câu lịch sử, tô bài làm (r.u) và đáp
       // án đúng (r.c) như màn xem lại ngay sau khi nộp.
-      function histStemHtml(q, r) {
+      function histStemHtml(q, r, suppressFigs) {
         if (!q) return "";
         var fm = typeof window.fmtMath === "function" ? window.fmtMath : escHtml;
         var html = "";
@@ -8933,15 +9052,18 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               + (qimgs.length > 1 ? " — đoạn " + (si + 1) + "/" + qimgs.length : "") + '" loading="lazy" />';
           }).join("") + "</div>";
         } else {
-          // Ngữ liệu chung tách thành cột dữ kiện (histPassageHtml), không lặp trong thẻ câu.
+          // Ngữ liệu chung + hình/bảng dữ kiện chung Khoa học tách
+          // thành cột dữ kiện (histPassageHtml), không lặp trong thẻ
+          // câu; hình riêng của câu vẫn hiện tại đây.
           if (q.imgs && q.imgs.length) {
             q.imgs.forEach(function (src, si) {
+              if (suppressFigs && suppressFigs[src]) return;
               var cap = (q.imgCaps && q.imgCaps[si]) || "";
               html += '<figure class="q-fig"><img class="q-img" src="' + escHtml(src) + '" alt="Ảnh gốc câu ' + q.n
                 + (cap ? " — " + escHtml(cap) : "") + '" loading="lazy" />'
                 + (cap ? "<figcaption>" + escHtml(cap) + "</figcaption>" : "") + "</figure>";
             });
-          } else if (q.img) {
+          } else if (q.img && !(suppressFigs && suppressFigs[q.img])) {
             html += '<img class="q-img" src="' + escHtml(q.img) + '" alt="Ảnh gốc câu ' + q.n + '" loading="lazy" />';
           }
           if (q.uncertain) html += '<div class="uncertain-note"><b>Lưu ý khi tách dữ liệu:</b> ' + escHtml(q.uncertain) + "</div>";
@@ -9021,10 +9143,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
         return html;
       }
-      function histPassageHtml(q) {
+      function histPassageHtml(q, groupFigs) {
         if (!q || !q.passage || q.qimg || (Array.isArray(q.qimgs) && q.qimgs.length)) return "";
         var fm = typeof window.fmtMath === "function" ? window.fmtMath : escHtml;
-        return '<div class="passage">' + String(q.passage).split("\n\n").map(function (pp) { return "<p>" + fm(pp) + "</p>"; }).join("") + "</div>";
+        var figs = (groupFigs && groupFigs.length && typeof window.TSA_SCI_GROUP_FIG_HTML === "function")
+          ? window.TSA_SCI_GROUP_FIG_HTML(groupFigs, "rv-data-fig") : "";
+        return figs + '<div class="passage">' + String(q.passage).split("\n\n").map(function (pp) { return "<p>" + fm(pp) + "</p>"; }).join("") + "</div>";
       }
       function openHistoryReview(en) {
         // Bài làm V-ACT: dựng màn xem lại dùng chung trong
@@ -9148,7 +9272,27 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               + (G ? G.tail() : "</div>") + '</div>';
             return;
           }
-          var items = rows.slice().sort(function (a, b) { return a.n - b.n; }).map(function (r) {
+          var sortedRows = rows.slice().sort(function (a, b) { return a.n - b.n; });
+          var hqs = sortedRows.map(function (r) { return qMap[k + ":" + r.n] || qMap[(r.s || k) + ":" + r.n] || null; });
+          // Hình/bảng dữ kiện chung Khoa học theo nhóm ngữ liệu:
+          // hiện một lần ở cột dữ kiện, thẻ câu bỏ lặp (như phòng thi).
+          var histGroupFigs = {}, histSuppressFigs = {};
+          if (k === "science" && typeof window.TSA_SCI_GROUP_FIGS === "function") {
+            for (var hi = 0; hi < hqs.length; hi++) {
+              var hq0 = hqs[hi];
+              if (!hq0 || !hq0.passage || hq0.qimg) continue;
+              var hj = hi;
+              while (hj + 1 < hqs.length && hqs[hj + 1] && hqs[hj + 1].passage === hq0.passage && !hqs[hj + 1].qimg) hj++;
+              var hfigs = window.TSA_SCI_GROUP_FIGS(hqs.slice(hi, hj + 1));
+              if (hfigs.length) {
+                var hsup = {};
+                hfigs.forEach(function (f) { hsup[f.src] = true; });
+                for (var hk = hi; hk <= hj; hk++) { histGroupFigs[hk] = hfigs; histSuppressFigs[hk] = hsup; }
+              }
+              hi = hj;
+            }
+          }
+          var items = sortedRows.map(function (r, ri) {
             var answered = histAnswered(r.u);
             var badge = r.ok === true ? '<span class="r-ok">Đúng</span>'
               : r.ok === false && answered ? '<span class="r-bad">Sai</span>'
@@ -9159,14 +9303,14 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               : r.ok === false ? '<span class="badge none">Chưa trả lời</span>'
               : '<span class="badge none">Chưa có đáp án</span>';
             var sol = historySolFor(solCodes, r);
-            var hq = qMap[k + ":" + r.n] || qMap[(r.s || k) + ":" + r.n] || null;
+            var hq = hqs[ri];
             var botBtn = (typeof window.TSA_BOT_ASK_HTML === "function")
               ? window.TSA_BOT_ASK_HTML({ label: "Câu " + (r.n + (shift[k] || 0)) + " (" + (SEC_LABEL[k] || "") + ")", hist: !hq, passage: hq ? (hq.passage || "") : "", text: hq ? (hq.text || "") : "", options: hq ? (hq.options || []).map(function (o) { return typeof o === "string" ? o : ((o.label || "") + ". " + (o.text || "")); }) : [], statements: hq ? (hq.statements || []) : [], yours: answered ? fmtVal(r.u, r.t) : "Chưa trả lời", correct: ("c" in r) ? fmtVal(r.c, r.t) : "", expl: sol.text || "" })
               : "";
             var det = '<article class="review-item">'
               + '<div class="r-head"><span class="q-num" style="font-size:16px">Câu ' + (r.n + (shift[k] || 0)) + "</span>"
               + '<span class="q-section-tag">' + (SEC_LABEL[k] || "") + "</span>" + pill + "</div>"
-              + histStemHtml(hq, r)
+              + histStemHtml(hq, r, histSuppressFigs[ri])
               + '<p class="ans-line">Đáp án của bạn: <span class="' + (r.ok === true ? "yours-ok" : r.ok === false && answered ? "yours-wrong" : "") + '"><b>' + escHtml(answered ? fmtVal(r.u, r.t) : "Chưa trả lời") + "</b></span></p>";
             if ("c" in r) det += '<p class="ans-line ans-correct">Đáp án đúng: <b>' + escHtml(fmtVal(r.c, r.t)) + "</b></p>";
             else det += '<p class="ans-line ans-correct">Đáp án đúng: <b>Chưa có đáp án</b> — câu này không tính điểm.</p>';
@@ -9178,7 +9322,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
               det += '<div class="expl"><b>Lời giải chi tiết:</b> Chưa có lời giải chi tiết</div>';
             }
             det += botBtn + "</article>";
-            var pHtml = histPassageHtml(hq);
+            var pHtml = histPassageHtml(hq, histGroupFigs[ri]);
             return { key: k + ":" + r.n, num: (r.n + (shift[k] || 0)), status: badge, pts: "", detail: det, passageKey: pHtml ? hq.passage : null, passageHtml: pHtml };
           });
           histGroups.push({ title: SEC_FULL[k], meta: meta, expanded: false, items: items });
@@ -9328,8 +9472,9 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             });
             if (en.hsaTotal) parts.push("Tổng: đúng " + en.hsaTotal.correct + "/" + en.hsaTotal.total + " câu (điểm thô)");
           }
+          if (en.cancelled) parts.push("Đã hủy bài thi — thoát toàn màn hình / chuyển tab quá 3 lần (không chấm điểm)");
           var p = document.createElement("p");
-          var line = "Nộp lúc: " + fmtDate(en.submittedAt);
+          var line = (en.cancelled ? "Hủy lúc: " : "Nộp lúc: ") + fmtDate(en.submittedAt);
           if (parts.length) line += " · " + parts.join(" · ");
           var dispTotal = disp ? disp.total : en.total;
           if (!en.thpt && dispTotal !== null && dispTotal !== undefined) line += " · Tổng: " + fmtScore(dispTotal) + "/100";
@@ -11867,6 +12012,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         thptTick();
         T.timerId = setInterval(thptTick, 250);
         thptShow("view-thpt-exam");
+        if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.begin({
+          kind: "thpt", examId: exam.id, title: exam.title, flags: { thpt: true },
+          stop: function () { if (window.__TSA_STOP_THPT) window.__TSA_STOP_THPT(); }
+        });
       }
       function stopThptTimer() { if (T && T.timerId) { clearInterval(T.timerId); T.timerId = null; } }
       // Móc dừng phiên THPT cho window.TSA_STOP_EXAM (nút thoát phòng thi).
@@ -12126,6 +12275,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         settleThptTime();
         T.submitted = true;
         stopThptTimer();
+        if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
         T.usedMs = T.autoSubmitted && T.exam.durationMinutes ? T.exam.durationMinutes * 60 * 1000 : Date.now() - T.startedAt;
         T.graded = gradeFlat(T.exam, T.flat, T.answers);
         var g = T.graded;
@@ -12766,6 +12916,13 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         hsaTick();
         H.timerId = setInterval(hsaTick, 250);
         hsaShow("view-hsa-exam");
+        // Chỉ thi đủ mới ép toàn màn hình; luyện từng phần không tính thi.
+        if (pending.mode !== "practice" && window.TSA_FS_GUARD) window.TSA_FS_GUARD.begin({
+          kind: "hsa", examId: "hsa-" + pending.code + "-" + pending.mode,
+          title: H.title + " (" + examTitle(pending.code) + ")",
+          flags: { hsa: true, hsaExam: pending.code, hsaMode: pending.mode },
+          stop: function () { if (window.__TSA_STOP_HSA) window.__TSA_STOP_HSA(); }
+        });
       }
       function stopHsaTimer() { if (H && H.timerId) { clearInterval(H.timerId); H.timerId = null; } }
       // Móc dừng phiên HSA cho window.TSA_STOP_EXAM (nút thoát phòng thi).
@@ -12838,6 +12995,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         hsaTick();
         H.timerId = setInterval(hsaTick, 250);
         hsaShow("view-hsa-exam");
+        if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.resumeStage();
       }
       function hsaTick() {
         if (!H || H.submitted || H.exited) return;
@@ -13020,6 +13178,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         settleHsaTime();
         H.submitted = true;
         stopHsaTimer();
+        if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
         H.usedMs = H.staged
           ? H.priorMs + (H.autoSubmitted ? H.stages[H.stageIdx].minutes * 60 * 1000 : Date.now() - H.stageStartedAt)
           : (H.autoSubmitted && H.endAt ? FULL_MINUTES * 60 * 1000 : Date.now() - H.startedAt);
@@ -13206,7 +13365,7 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         try {
           var hist = (window.TSA_IRT && typeof window.TSA_IRT.getHistory === "function") ? window.TSA_IRT.getHistory() || [] : [];
           hist.forEach(function (en) {
-            if (en && en.hsa && en.hsaMode === mode && en.hsaExam) done[en.hsaExam] = true;
+            if (en && en.hsa && !en.cancelled && en.hsaMode === mode && en.hsaExam) done[en.hsaExam] = true;
           });
         } catch (e) {}
         var pool = EXAM_CODES.filter(function (c) { return !done[c]; });
@@ -14179,7 +14338,12 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           (spec.f || []).forEach(function (fc) {
             if (loaded._img[fc[0]]) { imgs.push(loaded._img[fc[0]]); caps.push(fc[1] || ""); }
           });
-          if (imgs.length) { q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0]; }
+          if (imgs.length) {
+            q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0];
+            // Khoa học: spec f thuộc ngữ liệu/nhóm -> cột trái phòng
+            // thi (câu lẻ không ngữ liệu vẫn hiện trong thẻ câu).
+            if (q.section === "sci" || q.section === "science") q.groupImgs = imgs.slice();
+          }
         });
       };
       function isMine(id) { return typeof id === "string" && (id.indexOf("thuc-chien-") === 0 || id.indexOf("tsa-de4-2024-") === 0 || id === "tsa-kh-tailieuonthi" || id === "tsa-kh-so1-tailieuonthi" || id === "tsa-kh-sinh-de3" || id === "tsa-kh-sinh-de4" || id === "tsa-kh-ly-de3" || id === "tsa-kh-ly-de4" || id === "tsa-toan-minh-hoa-so2" || id.indexOf("tsa-toan-so1") === 0 || id === "tsa-toan-so23" || id.indexOf("tsa-so12-") === 0 || id === "tsa-khoa-hoc-so3"); }
@@ -14250,14 +14414,18 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           if (sol[q.n]) q.explanation = sol[q.n];
           // Ảnh đồ thị/bảng vẽ lại (TC_FIGS + _img, mẫu Khoa học): gán
           // q.imgs/q.imgCaps; khóa thiếu trong _img thì bỏ qua, không
-          // hiện ảnh hỏng.
+          // hiện ảnh hỏng. Khoa học: spec f thuộc ngữ liệu/nhóm nên
+          // gắn q.groupImgs để hiện một lần ở cột trái phòng thi.
           var spec = (TC_FIGS[loaded.code] || {})[q.n] || (BANG_FIGS[loaded.code] || {})[q.n];
           if (spec && loaded._img) {
             var imgs = [], caps = [];
             (spec.f || []).forEach(function (fc) {
               if (loaded._img[fc[0]]) { imgs.push(loaded._img[fc[0]]); caps.push(fc[1] || ""); }
             });
-            if (imgs.length) { q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0]; }
+            if (imgs.length) {
+              q.imgs = imgs; q.imgCaps = caps; q.img = imgs[0];
+              if (q.section === "sci" || q.section === "science") q.groupImgs = imgs.slice();
+            }
           }
         });
         if (loaded._frame) FRAMES[loaded.id] = frameForWeb(loaded, wqByNo);
@@ -15306,7 +15474,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   function visX(id) { var el = document.getElementById(id); return !!el && !el.classList.contains("hidden"); }
   function examInProgress() { return IN_EXAM_VIEWS.some(visX); }
   window.TSA_STOP_EXAM = function () {
-    ["__TSA_STOP_TSA", "__TSA_STOP_THPT", "__TSA_STOP_HSA"].forEach(function (k) {
+    ["__TSA_STOP_TSA", "__TSA_STOP_THPT", "__TSA_STOP_HSA", "__TSA_STOP_VACT"].forEach(function (k) {
       if (typeof window[k] === "function") { try { window[k](); } catch (e) {} }
     });
   };
@@ -15322,7 +15490,11 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     setView("home");
     window.scrollTo(0, 0);
   }
-  function shellExitExam() { window.TSA_STOP_EXAM(); shellShowHome(); }
+  window.__TSA_SHOW_HOME = shellShowHome; // cho hủy bài toàn màn hình về trang chủ
+  function shellExitExam() {
+    if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
+    window.TSA_STOP_EXAM(); shellShowHome();
+  }
   function shellConfirmExit() {
     var mr = document.getElementById("modal-root");
     if (!mr) { shellExitExam(); return; }
@@ -15439,7 +15611,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     var done = {};
     try {
       var hist = (window.TSA_IRT && typeof window.TSA_IRT.getHistory === "function") ? window.TSA_IRT.getHistory() || [] : [];
-      hist.forEach(function (en) { if (en && en.thpt && en.examId) done[en.examId] = true; });
+      hist.forEach(function (en) { if (en && en.thpt && !en.cancelled && en.examId) done[en.examId] = true; });
     } catch (e) {}
     var pool = ids.filter(function (id) { return !done[id]; });
     if (!pool.length) pool = ids;
@@ -16526,7 +16698,17 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     if (V.timer) clearInterval(V.timer);
     V.timer = setInterval(tickVact, 250);
     vactShow("view-vact-exam");
+    if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.begin({
+      kind: "vact", examId: "vact-" + V.id, title: V.title,
+      flags: { vact: true, vactExam: V.id },
+      stop: function () { if (window.__TSA_STOP_VACT) window.__TSA_STOP_VACT(); }
+    });
   }
+  // Móc dừng phiên V-ACT cho TSA_STOP_EXAM + hủy bài do vi phạm toàn màn hình.
+  window.__TSA_STOP_VACT = function () {
+    if (V && V.timer) clearInterval(V.timer);
+    if (V) { V.timer = null; V.submitted = true; V.endAt = 0; }
+  };
   function tickVact() {
     if (!V || !V.endAt) return;
     var left = V.endAt - Date.now();
@@ -16627,6 +16809,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     $("vact-m-cancel").addEventListener("click", vactCloseModal);
     $("vact-m-confirm").addEventListener("click", function () {
       vactCloseModal();
+      if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
       if (V.timer) clearInterval(V.timer);
       V = null;
       vactShow("view-home");
@@ -16646,6 +16829,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
   function doVactSubmit(auto) {
     if (!V || V.submitted) return;
     V.submitted = true;
+    if (window.TSA_FS_GUARD) window.TSA_FS_GUARD.end();
     if (V.timer) clearInterval(V.timer);
     V.timer = null;
     var g = gradeVact();
@@ -16831,7 +17015,7 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
     try {
       var hist = (window.TSA_IRT && typeof window.TSA_IRT.getHistory === "function") ? window.TSA_IRT.getHistory() || [] : [];
       hist.forEach(function (en) {
-        if (!en || !en.vact) return;
+        if (!en || !en.vact || en.cancelled) return;
         var id = en.vactExam || String(en.examId || "").replace(/^vact-/, "");
         if (id) done[id] = true;
       });
@@ -16867,6 +17051,386 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
 })();
 </script>
 
+<script>
+/* ════════════════════════════════════════════════════════════════════
+   TOÀN MÀN HÌNH BẮT BUỘC KHI THI (user 31/12/2026)
+   Áp dụng phòng thi mọi khối: TSA (Toán/Đọc hiểu/Khoa học, gồm đề
+   gộp staged từng phần), THPT, HSA thi đủ, V-ACT. KHÔNG áp dụng:
+   đề DEMO, HSA luyện từng phần, Ôn tập, Học/luyện tập.
+   Cơ chế: nút Bắt đầu (thao tác người dùng) gọi begin() -> yêu cầu
+   Fullscreen API ngay trong lượt bấm; chưa vào được toàn màn hình
+   thì màn chờ phủ phòng thi, bắt buộc bấm vào toàn màn hình mới
+   thấy/làm bài. Thoát toàn màn hình (fullscreenchange) hoặc chuyển
+   tab/ẩn trang (visibilitychange) khi đang thi = 1 lần vi phạm:
+   cảnh báo + khóa làm bài tới khi quay lại toàn màn hình, đáp án
+   giữ nguyên, đồng hồ VẪN chạy. Tối đa 3 lần cảnh báo; lần thứ 4
+   hủy bài ngay: dừng đồng hồ, không chấm/không IRT, ghi Lịch sử
+   bản ghi cancelled (không điểm, không review), thoát về trang chủ
+   và thông báo lý do. Một lần thoát chỉ đếm 1: fullscreenchange +
+   visibilitychange của cùng sự kiện gộp trong cửa sổ 1,2 giây.
+   Chuyển phần staged không thoát toàn màn hình nên không tính;
+   nộp bài/thoát chủ động có xác nhận gọi end() trước nên không tính.
+   GIỚI HẠN TRÌNH DUYỆT (ghi rõ ở màn giới thiệu + cảnh báo): không
+   khóa tuyệt đối được Esc / Alt+Tab / chuyển ứng dụng / đóng tab —
+   cơ chế là PHÁT HIỆN + ĐẾM + HỦY, không ngăn vật lý. Thiết bị/
+   trình duyệt không hỗ trợ Fullscreen API (vd iPhone Safari) hoặc
+   khung nhúng không cho phép: không ép được toàn màn hình, cho thi
+   thường kèm thông báo và VẪN đếm lần chuyển tab/ẩn trang, quá 3
+   lần vẫn hủy — chọn cách ít phá vỡ nhất thay vì chặn thi hẳn.
+   Móc ở từng engine: begin() lúc bắt đầu, resumeStage() lúc sang
+   phần staged, end() lúc nộp/thoát chủ động; stop() do engine cấp
+   để hủy bài dừng đúng đồng hồ của khối đó.
+   ════════════════════════════════════════════════════════════════════ */
+(function () {
+  "use strict";
+  var MAX_WARN = 3;
+  var DEDUPE_MS = 1200;
+  var EXAM_VIEWS = ["view-exam", "view-stagebreak", "view-thpt-exam",
+    "view-hsa-exam", "view-hsa-stagebreak", "view-vact-exam"];
+  var state = null;      // phiên thi đang được canh; null = không canh
+  var overlayMode = null; // waiting | warning | unsupported | cancelled
+  var overlay = null, cardTitle = null, cardBody = null, cardBtn = null, chip = null;
+
+  function fsElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+  function fsSupported() {
+    var el = document.documentElement;
+    if (!el || !(el.requestFullscreen || el.webkitRequestFullscreen)) return false;
+    // Khung nhúng không cấp quyền toàn màn hình -> fullscreenEnabled false.
+    if (document.fullscreenEnabled === false) return false;
+    if (document.webkitFullscreenEnabled === false) return false;
+    return true;
+  }
+  function requestFs() {
+    var el = document.documentElement;
+    try {
+      var p = el.requestFullscreen ? el.requestFullscreen()
+        : (el.webkitRequestFullscreen ? el.webkitRequestFullscreen() : null);
+      if (p && typeof p.catch === "function") p.catch(function () { onRequestFail(); });
+    } catch (e) { onRequestFail(); }
+  }
+  function exitFs() {
+    if (!fsElement()) return;
+    try {
+      var p = document.exitFullscreen ? document.exitFullscreen()
+        : (document.webkitExitFullscreen ? document.webkitExitFullscreen() : null);
+      if (p && typeof p.catch === "function") p.catch(function () {});
+    } catch (e) {}
+  }
+  function onRequestFail() {
+    if (!state || state.cancelling) return;
+    if (!fsSupported()) { markUnsupported(); return; }
+    if (!fsElement()) showWaiting();
+  }
+
+  /* ---------- Giao diện: màn chờ/cảnh báo/hủy + chip số lần còn lại ---------- */
+  function ensureUi() {
+    if (overlay) return;
+    var style = document.createElement("style");
+    style.textContent =
+      ".fs-guard-overlay{position:fixed;inset:0;z-index:500;background:rgba(9,25,43,.72);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}"
+      + ".fs-guard-overlay[hidden]{display:none!important}"
+      + ".fs-guard-card{background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(11,42,76,.28);max-width:460px;width:100%;padding:26px 24px;box-sizing:border-box;text-align:center}"
+      + ".fs-guard-card h2{margin:0 0 10px;font-size:20px;font-weight:800;color:#0B4E8F;line-height:1.35}"
+      + ".fs-guard-card h2.danger{color:#b00020}"
+      + ".fs-guard-card p{margin:0 0 18px;color:#33475e;font-size:15px;line-height:1.6;text-align:left}"
+      + ".fs-guard-card button{width:100%;border:0;cursor:pointer;background:#145DA0;color:#fff;font:inherit;font-weight:700;font-size:15.5px;border-radius:10px;padding:12px}"
+      + ".fs-guard-card button:hover{background:#0B4E8F}"
+      + ".fs-guard-chip{position:fixed;left:12px;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:85;pointer-events:none;max-width:calc(100vw - 24px);background:rgba(11,42,76,.92);color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:7px 12px;box-shadow:0 6px 18px rgba(11,42,76,.25)}"
+      + ".fs-guard-chip[hidden]{display:none!important}"
+      + ".fs-guard-chip.danger{background:#b00020}"
+      + ".fs-guard-note{margin:16px 0;padding:12px 14px;background:#fff7e6;border:1px solid #f0d9a8;border-radius:10px;color:#5f4300;font-size:14px;line-height:1.55;text-align:left}";
+    document.head.appendChild(style);
+
+    overlay = document.getElementById("tsa-fs-guard") || document.createElement("div");
+    overlay.className = "fs-guard-overlay";
+    overlay.id = "tsa-fs-guard";
+    overlay.setAttribute("role", "alertdialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.hidden = true;
+    overlay.innerHTML = '<div class="fs-guard-card"><h2 id="tsa-fs-guard-title"></h2>'
+      + '<p id="tsa-fs-guard-body"></p>'
+      + '<button type="button" id="tsa-fs-guard-btn"></button></div>';
+    document.body.appendChild(overlay);
+    cardTitle = overlay.querySelector("#tsa-fs-guard-title");
+    cardBody = overlay.querySelector("#tsa-fs-guard-body");
+    cardBtn = overlay.querySelector("#tsa-fs-guard-btn");
+    cardBtn.addEventListener("click", onOverlayBtn);
+
+    chip = document.getElementById("tsa-fs-chip") || document.createElement("div");
+    chip.className = "fs-guard-chip";
+    chip.id = "tsa-fs-chip";
+    chip.hidden = true;
+    document.body.appendChild(chip);
+  }
+  function showOverlay(mode, title, danger, bodyHtml, btnText) {
+    ensureUi();
+    overlayMode = mode;
+    cardTitle.textContent = title;
+    cardTitle.className = danger ? "danger" : "";
+    cardBody.innerHTML = bodyHtml;
+    cardBtn.textContent = btnText;
+    overlay.hidden = false;
+    try { cardBtn.focus(); } catch (e) {}
+  }
+  function hideOverlay() {
+    overlayMode = null;
+    if (overlay) overlay.hidden = true;
+  }
+  function remaining() { return Math.max(0, MAX_WARN - (state ? state.violations : 0)); }
+  function updateChip() {
+    ensureUi();
+    if (!state) { chip.hidden = true; return; }
+    var r = remaining();
+    if (state.unsupported) {
+      chip.textContent = "Không hỗ trợ toàn màn hình · còn " + r + " lần chuyển tab";
+    } else if (state.violations === 0) {
+      chip.textContent = "Toàn màn hình · còn " + r + " lần thoát";
+    } else if (r > 0) {
+      chip.textContent = "Đã thoát " + state.violations + " lần · còn " + r + " lần";
+    } else {
+      chip.textContent = "Đã thoát 3 lần · thoát nữa sẽ hủy bài";
+    }
+    chip.classList.toggle("danger", r === 0);
+    chip.hidden = false;
+  }
+  function showWaiting() {
+    showOverlay("waiting", "Phòng thi yêu cầu toàn màn hình", false,
+      "Bấm nút dưới để vào <b>toàn màn hình</b> và làm bài. Trong lúc thi, thoát toàn màn hình "
+      + "hoặc chuyển tab sẽ bị ghi nhận: tối đa <b>3 lần cảnh báo</b>, lần thứ 4 bài thi bị "
+      + "<b>hủy và không chấm điểm</b>. Đồng hồ vẫn chạy trong lúc chờ này.",
+      "Vào toàn màn hình để làm bài");
+  }
+  function showWarning(source) {
+    var r = remaining();
+    var what = source === "tab"
+      ? "Bạn đã <b>chuyển tab / ẩn trang thi</b>."
+      : "Bạn đã <b>thoát chế độ toàn màn hình</b>.";
+    var tail = r > 0
+      ? "Bạn còn <b>" + r + " lần cảnh báo</b> nữa; thoát lần thứ 4 bài thi sẽ bị hủy và không chấm điểm."
+      : "<b>Đây là lần cảnh báo cuối</b> — thoát thêm một lần nữa bài thi sẽ bị hủy ngay và không chấm điểm.";
+    showOverlay("warning", "Cảnh báo: đã thoát khỏi màn hình thi", true,
+      what + " Đây là lần vi phạm thứ <b>" + state.violations + "</b>. " + tail
+      + " Đồng hồ vẫn chạy, đáp án đã làm được giữ nguyên. Quay lại toàn màn hình để làm tiếp.",
+      (state.unsupported || fsElement()) ? "Làm tiếp" : "Quay lại toàn màn hình");
+  }
+  function markUnsupported() {
+    if (!state) return;
+    state.unsupported = true;
+    state.locked = true;
+    updateChip();
+    showOverlay("unsupported", "Thiết bị không hỗ trợ toàn màn hình", false,
+      "Trình duyệt/thiết bị này không mở được chế độ toàn màn hình cho phòng thi (vd iPhone Safari), "
+      + "nên bài thi chạy ở màn hình thường. Hệ thống vẫn ghi nhận mỗi lần <b>chuyển tab / ẩn trang</b>: "
+      + "tối đa <b>3 lần cảnh báo</b>, lần thứ 4 bài thi bị <b>hủy và không chấm điểm</b>. Đồng hồ vẫn chạy.",
+      "Đã hiểu, làm bài");
+  }
+  function onOverlayBtn() {
+    if (overlayMode === "cancelled" || !state) { hideOverlay(); return; }
+    if (overlayMode === "unsupported" || (state && state.unsupported)) {
+      state.locked = false;
+      hideOverlay();
+      return;
+    }
+    if (fsElement()) {
+      state.locked = false;
+      hideOverlay();
+      return;
+    }
+    requestFs();
+  }
+
+  /* ---------- Đếm vi phạm + hủy bài ---------- */
+  function violation(source) {
+    if (!state || state.cancelling) return;
+    var now = Date.now();
+    if (now - state.lastAt < DEDUPE_MS) return; // cùng một lần thoát: chỉ đếm 1
+    state.lastAt = now;
+    state.violations++;
+    updateChip();
+    if (state.violations > MAX_WARN) { cancelExam(); return; }
+    state.locked = true;
+    showWarning(source);
+  }
+  function onFsChange() {
+    if (!state || state.cancelling) return;
+    if (fsElement()) {
+      state.entered = true;
+      if (state.locked) { state.locked = false; hideOverlay(); }
+      updateChip();
+    } else if (state.entered) {
+      violation("fullscreen");
+    } else if (!state.unsupported) {
+      showWaiting(); // chưa vào được lần nào: giữ màn chờ, chưa tính vi phạm
+    }
+  }
+  document.addEventListener("fullscreenchange", onFsChange);
+  document.addEventListener("webkitfullscreenchange", onFsChange);
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden || document.visibilityState === "hidden") {
+      violation("tab");
+    } else if (state && state.locked && overlayMode === "warning" && cardBtn) {
+      // Đã quay lại tab mà vẫn còn toàn màn hình (Alt+Tab): nút thành "Làm tiếp".
+      cardBtn.textContent = fsElement() ? "Làm tiếp" : "Quay lại toàn màn hình";
+    }
+  });
+
+  function goHome() {
+    if (typeof window.__TSA_SHOW_HOME === "function") {
+      try { window.__TSA_SHOW_HOME(); } catch (e) {}
+    }
+    document.querySelectorAll('[id^="view-"]').forEach(function (el) {
+      el.classList.toggle("hidden", el.id !== "view-home");
+    });
+    var pt = document.getElementById("progress-track");
+    if (pt) pt.classList.add("hidden");
+    var tt = document.getElementById("topbar-timer");
+    if (tt) tt.classList.add("hidden");
+    var sub = document.getElementById("topbar-sub");
+    if (sub) sub.textContent = "Hệ thống luyện thi trực tuyến";
+    var mr = document.getElementById("modal-root");
+    if (mr) mr.innerHTML = "";
+    if (typeof window.TSA_SET_VIEW === "function") {
+      try { window.TSA_SET_VIEW("home"); } catch (e) {}
+    }
+    window.scrollTo(0, 0);
+  }
+  function cancelExam() {
+    var st = state;
+    if (!st) return;
+    st.cancelling = true;
+    // Bản ghi lịch sử hủy: không điểm, không review; cờ khối (thpt/hsa/
+    // vact) giữ để lọc Lịch sử đúng mục. Không kèm randomCombo để combo
+    // ngẫu nhiên không bị tính là "đã nộp"; các bộ bốc đề bỏ qua cancelled.
+    var entry = {
+      examId: st.examId || null,
+      examTitle: st.title || "Bài thi",
+      submittedAt: new Date().toISOString(),
+      status: "HUY",
+      cancelled: true,
+      cancelReason: "fullscreen",
+      violations: st.violations,
+      sections: {},
+      total: null
+    };
+    if (st.flags) {
+      for (var k in st.flags) {
+        if (Object.prototype.hasOwnProperty.call(st.flags, k)) entry[k] = st.flags[k];
+      }
+    }
+    try {
+      if (window.TSA_IRT && typeof window.TSA_IRT.saveHistory === "function") {
+        window.TSA_IRT.saveHistory(entry);
+      } else {
+        var list = JSON.parse(localStorage.getItem("tsa_pimax_irt_history_v1") || "[]");
+        list.push(entry);
+        localStorage.setItem("tsa_pimax_irt_history_v1", JSON.stringify(list));
+      }
+    } catch (e) {}
+    try { if (typeof st.stop === "function") st.stop(); } catch (e) {}
+    state = null;
+    ensureUi();
+    chip.hidden = true;
+    exitFs();
+    goHome();
+    showOverlay("cancelled", "Bài thi đã bị hủy", true,
+      "Bạn đã thoát toàn màn hình / chuyển tab <b>quá 3 lần</b> (lần thứ 4) trong lúc thi "
+      + "<b>" + String(st.title || "bài thi").replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</b>. "
+      + "Bài thi đã bị <b>hủy, không chấm điểm</b> và được ghi vào Lịch sử với trạng thái hủy.",
+      "Đã hiểu");
+  }
+
+  /* ---------- API cho các engine ---------- */
+  function begin(info) {
+    info = info || {};
+    ensureUi();
+    state = {
+      kind: info.kind || "",
+      examId: info.examId || null,
+      title: info.title || "Bài thi",
+      flags: info.flags || null,
+      stop: info.stop || null,
+      violations: 0,
+      entered: !!fsElement(),
+      locked: true,
+      unsupported: !fsSupported(),
+      lastAt: 0,
+      cancelling: false
+    };
+    updateChip();
+    if (state.unsupported) { markUnsupported(); return; }
+    if (fsElement()) { state.locked = false; hideOverlay(); return; }
+    showWaiting();
+    requestFs(); // vẫn trong lượt bấm Bắt đầu -> đủ quyền người dùng
+  }
+  function end() {
+    if (!state) return;
+    state = null;
+    hideOverlay();
+    ensureUi();
+    chip.hidden = true;
+    exitFs();
+  }
+  function resumeStage() {
+    if (!state || state.unsupported || state.cancelling) return;
+    if (!fsElement()) {
+      state.locked = true;
+      showWaiting();
+      requestFs(); // lượt bấm "Sang phần tiếp theo"
+    }
+  }
+  window.TSA_FS_GUARD = {
+    begin: begin,
+    end: end,
+    resumeStage: resumeStage,
+    state: function () {
+      return state ? {
+        kind: state.kind, violations: state.violations,
+        locked: state.locked, unsupported: state.unsupported,
+        entered: state.entered
+      } : null;
+    }
+  };
+
+  /* Phòng thi đóng bằng đường khác (thoát chủ động qua bản port, về
+     trang chủ...) mà engine chưa gọi end(): gỡ canh, không đếm nữa. */
+  if (window.MutationObserver) {
+    var mo = new MutationObserver(function () {
+      if (!state || state.cancelling) return;
+      var home = document.getElementById("view-home");
+      if (!home || home.classList.contains("hidden")) return;
+      var inExam = EXAM_VIEWS.some(function (id) {
+        var el = document.getElementById(id);
+        return !!el && !el.classList.contains("hidden");
+      });
+      if (!inExam) end();
+    });
+    document.querySelectorAll('[id^="view-"]').forEach(function (el) {
+      mo.observe(el, { attributes: true, attributeFilter: ["class"] });
+    });
+  }
+
+  /* Thông báo quy định ở màn giới thiệu mọi khối (ghi rõ giới hạn
+     trình duyệt + ngoại lệ luyện tập). */
+  var NOTE = "<b>Phòng thi toàn màn hình:</b> bấm Bắt đầu làm bài sẽ mở chế độ toàn màn hình. "
+    + "Thoát toàn màn hình hoặc chuyển tab bị ghi nhận — tối đa <b>3 lần cảnh báo</b>, lần thứ 4 bài thi bị "
+    + "<b>hủy và không chấm điểm</b> (ghi vào Lịch sử). Đồng hồ vẫn chạy trong lúc cảnh báo; đáp án đã làm "
+    + "được giữ nguyên khi quay lại. Trình duyệt không khóa tuyệt đối phím Esc / Alt+Tab / chuyển ứng dụng — "
+    + "hệ thống phát hiện, đếm lần và hủy bài. Thiết bị không hỗ trợ toàn màn hình (vd iPhone Safari) vẫn thi "
+    + "được ở màn hình thường nhưng vẫn đếm lần chuyển tab. Luyện từng phần, Ôn tập và Học không áp dụng.";
+  ["btn-start", "thpt-btn-start", "hsa-btn-start", "vact-btn-start"].forEach(function (id) {
+    var btn = document.getElementById(id);
+    if (!btn || !btn.parentNode || !btn.parentNode.parentNode) return;
+    if (btn.parentNode.parentNode.querySelector(".fs-guard-note")) return;
+    var note = document.createElement("div");
+    note.className = "fs-guard-note";
+    note.innerHTML = NOTE;
+    btn.parentNode.parentNode.insertBefore(note, btn.parentNode);
+  });
+  ensureUi();
+})();
+</script>
 <!-- TSA-FIREBASE-BEGIN -->
 <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
