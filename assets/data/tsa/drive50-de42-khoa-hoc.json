@@ -1,0 +1,1359 @@
+{
+ "id": "drive50-de42-khoa-hoc",
+ "examId": "drive50de42khoahoc",
+ "code": "DRIVE50DE42KHOAHOC",
+ "name": "Drive TSA Đề 42 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "tf": 7,
+  "drag": 5
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phản ánh đúng nội dung ngữ liệu?",
+   "code": "DRIVE50DE42KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 CHIP QUANG TỬ VÀ KHẢ NĂNG PHÂN TÁCH ÁNH SÁNG KẾT HỢP MỘT PHẦN Camera thông thường ghi nhận ánh sáng thông qua năng lượng mà các điểm ảnh tiếp nhận. Tuy nhiên, những thông tin liên quan đến pha và mối tương quan giữa các thành phần sóng ánh sáng không nhất thiết được thể hiện đầy đủ trên hình ảnh thu được. Các nhà nghiên cứu tại Đại học Stanford và Viện Khoa học và Công nghệ Áo đã phát triển một chip quang tử có khả năng phân tách ánh sáng kết hợp một phần thành những thành phần không tương quan với nhau.\nCông nghệ này sử dụng mạng lưới giao thoa quang học tích hợp để xử lý và điều hướng ánh sáng. Khả năng phân tách các thành phần ánh sáng có thể mở ra những phương pháp mới trong quan sát bằng kính hiển vi, xử lý tín hiệu và nhận dạng nguồn sáng.\nĐể khảo sát tính kết hợp của hai chùm sáng, xét một mô hình giao thoa đơn giản. Hai chùm sáng có công suất lần lượt là P1 và P2 được đưa đến bộ thu. Khi thay đổi độ lệch pha φ giữa hai chùm, công suất tổng hợp tại bộ thu được mô tả bởi:\nP = P1 + P2 + 2γ√(P1P2) cosφ Trong đó, γ là hệ số kết hợp, nhận giá trị từ 0 đến 1. Để định lượng mức độ biến thiên của tín hiệu, người ta sử dụng độ tương phản giao thoa V: Pmax −Pmin V= Pmax +Pmin Khi hai chùm sáng có công suất bằng nhau, độ tương phản giao thoa bằng hệ số kết hợp. Trong trường hợp công suất không bằng nhau, độ tương phản còn phụ thuộc vào mức độ chênh lệch công suất giữa hai chùm.\nSố liệu bảng, mô hình giao thoa và các tình huống xử lý tín hiệu do người biên soạn xây dựng nhằm phục vụ bài thi, không phải dữ liệu thực nghiệm của công trình được giới thiệu trong bài báo.\n[Bảng 1. Công suất giả định của các chùm sáng và tín hiệu giao thoa: Phép đo A: P1 = 5 μW, P2 = 5 μW, Pmax = 18 μW, Pmin = 2 μW, hệ số truyền phụ τ = 1,00. Phép đo B: P1 = 3 μW, P2 = 12 μW, Pmax = 20 μW, Pmin = 10 μW, τ = 0,50. Phép đo C: P1 = 4 μW, P2 = 4 μW, Pmax = 12 μW, Pmin = 4 μW, τ = 0,75.]\nKhi tín hiệu đi qua một bộ suy hao có hệ số truyền công suất τ, mọi giá trị công suất tại đầu ra đều bằng giá trị tương ứng tại đầu vào nhân với τ. Nếu cộng tín hiệu từ nhiều bộ giao thoa độc lập bằng một bộ xử lý điện tử, công suất tương đương bằng tổng các công suất thành phần. Độ tương phản của tín hiệu tổng hợp cần được tính lại từ các giá trị cực đại và cực tiểu, thay vì lấy trung bình cộng độ tương phản của từng tín hiệu.\nNguồn tham khảo: Tia Sáng: “Chip quang tử bằng móng tay bóc tách những thông tin ẩn trong ánh sáng” (10/11/2026). https://tiasang.com.vn/chip-quang-tu-bang-mong-tay-boc-tach-nhung-thong-tin-an-trong- anh-sang-5142731.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai chùm sáng có cùng công suất thì nhất thiết có tính kết hợp hoàn toàn."
+    },
+    {
+     "label": "B",
+     "text": "Chip quang tử có thể khai thác những đặc tính của ánh sáng không được thể hiện trực tiếp trong ảnh cường độ thông thường."
+    },
+    {
+     "label": "C",
+     "text": "Camera thông thường luôn xác định đầy đủ pha của mọi thành phần ánh sáng tới."
+    },
+    {
+     "label": "D",
+     "text": "Độ tương phản giao thoa chỉ phụ thuộc vào tổng công suất của hai chùm sáng."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Độ tương phản giao thoa của phép đo A bằng bao nhiêu?",
+   "code": "DRIVE50DE42KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 CHIP QUANG TỬ VÀ KHẢ NĂNG PHÂN TÁCH ÁNH SÁNG KẾT HỢP MỘT PHẦN Camera thông thường ghi nhận ánh sáng thông qua năng lượng mà các điểm ảnh tiếp nhận. Tuy nhiên, những thông tin liên quan đến pha và mối tương quan giữa các thành phần sóng ánh sáng không nhất thiết được thể hiện đầy đủ trên hình ảnh thu được. Các nhà nghiên cứu tại Đại học Stanford và Viện Khoa học và Công nghệ Áo đã phát triển một chip quang tử có khả năng phân tách ánh sáng kết hợp một phần thành những thành phần không tương quan với nhau.\nCông nghệ này sử dụng mạng lưới giao thoa quang học tích hợp để xử lý và điều hướng ánh sáng. Khả năng phân tách các thành phần ánh sáng có thể mở ra những phương pháp mới trong quan sát bằng kính hiển vi, xử lý tín hiệu và nhận dạng nguồn sáng.\nĐể khảo sát tính kết hợp của hai chùm sáng, xét một mô hình giao thoa đơn giản. Hai chùm sáng có công suất lần lượt là P1 và P2 được đưa đến bộ thu. Khi thay đổi độ lệch pha φ giữa hai chùm, công suất tổng hợp tại bộ thu được mô tả bởi:\nP = P1 + P2 + 2γ√(P1P2) cosφ Trong đó, γ là hệ số kết hợp, nhận giá trị từ 0 đến 1. Để định lượng mức độ biến thiên của tín hiệu, người ta sử dụng độ tương phản giao thoa V: Pmax −Pmin V= Pmax +Pmin Khi hai chùm sáng có công suất bằng nhau, độ tương phản giao thoa bằng hệ số kết hợp. Trong trường hợp công suất không bằng nhau, độ tương phản còn phụ thuộc vào mức độ chênh lệch công suất giữa hai chùm.\nSố liệu bảng, mô hình giao thoa và các tình huống xử lý tín hiệu do người biên soạn xây dựng nhằm phục vụ bài thi, không phải dữ liệu thực nghiệm của công trình được giới thiệu trong bài báo.\n[Bảng 1. Công suất giả định của các chùm sáng và tín hiệu giao thoa: Phép đo A: P1 = 5 μW, P2 = 5 μW, Pmax = 18 μW, Pmin = 2 μW, hệ số truyền phụ τ = 1,00. Phép đo B: P1 = 3 μW, P2 = 12 μW, Pmax = 20 μW, Pmin = 10 μW, τ = 0,50. Phép đo C: P1 = 4 μW, P2 = 4 μW, Pmax = 12 μW, Pmin = 4 μW, τ = 0,75.]\nKhi tín hiệu đi qua một bộ suy hao có hệ số truyền công suất τ, mọi giá trị công suất tại đầu ra đều bằng giá trị tương ứng tại đầu vào nhân với τ. Nếu cộng tín hiệu từ nhiều bộ giao thoa độc lập bằng một bộ xử lý điện tử, công suất tương đương bằng tổng các công suất thành phần. Độ tương phản của tín hiệu tổng hợp cần được tính lại từ các giá trị cực đại và cực tiểu, thay vì lấy trung bình cộng độ tương phản của từng tín hiệu.\nNguồn tham khảo: Tia Sáng: “Chip quang tử bằng móng tay bóc tách những thông tin ẩn trong ánh sáng” (10/11/2026). https://tiasang.com.vn/chip-quang-tu-bang-mong-tay-boc-tach-nhung-thong-tin-an-trong- anh-sang-5142731.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20%"
+    },
+    {
+     "label": "B",
+     "text": "88,89%"
+    },
+    {
+     "label": "C",
+     "text": "90%"
+    },
+    {
+     "label": "D",
+     "text": "80%"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ số kết hợp của hai chùm sáng trong phép đo B bằng bao nhiêu? Làm tròn kết quả đến ba chữ số thập phân.",
+   "code": "DRIVE50DE42KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 CHIP QUANG TỬ VÀ KHẢ NĂNG PHÂN TÁCH ÁNH SÁNG KẾT HỢP MỘT PHẦN Camera thông thường ghi nhận ánh sáng thông qua năng lượng mà các điểm ảnh tiếp nhận. Tuy nhiên, những thông tin liên quan đến pha và mối tương quan giữa các thành phần sóng ánh sáng không nhất thiết được thể hiện đầy đủ trên hình ảnh thu được. Các nhà nghiên cứu tại Đại học Stanford và Viện Khoa học và Công nghệ Áo đã phát triển một chip quang tử có khả năng phân tách ánh sáng kết hợp một phần thành những thành phần không tương quan với nhau.\nCông nghệ này sử dụng mạng lưới giao thoa quang học tích hợp để xử lý và điều hướng ánh sáng. Khả năng phân tách các thành phần ánh sáng có thể mở ra những phương pháp mới trong quan sát bằng kính hiển vi, xử lý tín hiệu và nhận dạng nguồn sáng.\nĐể khảo sát tính kết hợp của hai chùm sáng, xét một mô hình giao thoa đơn giản. Hai chùm sáng có công suất lần lượt là P1 và P2 được đưa đến bộ thu. Khi thay đổi độ lệch pha φ giữa hai chùm, công suất tổng hợp tại bộ thu được mô tả bởi:\nP = P1 + P2 + 2γ√(P1P2) cosφ Trong đó, γ là hệ số kết hợp, nhận giá trị từ 0 đến 1. Để định lượng mức độ biến thiên của tín hiệu, người ta sử dụng độ tương phản giao thoa V: Pmax −Pmin V= Pmax +Pmin Khi hai chùm sáng có công suất bằng nhau, độ tương phản giao thoa bằng hệ số kết hợp. Trong trường hợp công suất không bằng nhau, độ tương phản còn phụ thuộc vào mức độ chênh lệch công suất giữa hai chùm.\nSố liệu bảng, mô hình giao thoa và các tình huống xử lý tín hiệu do người biên soạn xây dựng nhằm phục vụ bài thi, không phải dữ liệu thực nghiệm của công trình được giới thiệu trong bài báo.\n[Bảng 1. Công suất giả định của các chùm sáng và tín hiệu giao thoa: Phép đo A: P1 = 5 μW, P2 = 5 μW, Pmax = 18 μW, Pmin = 2 μW, hệ số truyền phụ τ = 1,00. Phép đo B: P1 = 3 μW, P2 = 12 μW, Pmax = 20 μW, Pmin = 10 μW, τ = 0,50. Phép đo C: P1 = 4 μW, P2 = 4 μW, Pmax = 12 μW, Pmin = 4 μW, τ = 0,75.]\nKhi tín hiệu đi qua một bộ suy hao có hệ số truyền công suất τ, mọi giá trị công suất tại đầu ra đều bằng giá trị tương ứng tại đầu vào nhân với τ. Nếu cộng tín hiệu từ nhiều bộ giao thoa độc lập bằng một bộ xử lý điện tử, công suất tương đương bằng tổng các công suất thành phần. Độ tương phản của tín hiệu tổng hợp cần được tính lại từ các giá trị cực đại và cực tiểu, thay vì lấy trung bình cộng độ tương phản của từng tín hiệu.\nNguồn tham khảo: Tia Sáng: “Chip quang tử bằng móng tay bóc tách những thông tin ẩn trong ánh sáng” (10/11/2026). https://tiasang.com.vn/chip-quang-tu-bang-mong-tay-boc-tach-nhung-thong-tin-an-trong- anh-sang-5142731.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,417"
+    },
+    {
+     "label": "B",
+     "text": "0,333"
+    },
+    {
+     "label": "C",
+     "text": "0,833"
+    },
+    {
+     "label": "D",
+     "text": "0,625"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1 và mô hình giao thoa đã cho, xác định tính đúng hoặc sai của các phát biểu sau.",
+   "code": "DRIVE50DE42KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 CHIP QUANG TỬ VÀ KHẢ NĂNG PHÂN TÁCH ÁNH SÁNG KẾT HỢP MỘT PHẦN Camera thông thường ghi nhận ánh sáng thông qua năng lượng mà các điểm ảnh tiếp nhận. Tuy nhiên, những thông tin liên quan đến pha và mối tương quan giữa các thành phần sóng ánh sáng không nhất thiết được thể hiện đầy đủ trên hình ảnh thu được. Các nhà nghiên cứu tại Đại học Stanford và Viện Khoa học và Công nghệ Áo đã phát triển một chip quang tử có khả năng phân tách ánh sáng kết hợp một phần thành những thành phần không tương quan với nhau.\nCông nghệ này sử dụng mạng lưới giao thoa quang học tích hợp để xử lý và điều hướng ánh sáng. Khả năng phân tách các thành phần ánh sáng có thể mở ra những phương pháp mới trong quan sát bằng kính hiển vi, xử lý tín hiệu và nhận dạng nguồn sáng.\nĐể khảo sát tính kết hợp của hai chùm sáng, xét một mô hình giao thoa đơn giản. Hai chùm sáng có công suất lần lượt là P1 và P2 được đưa đến bộ thu. Khi thay đổi độ lệch pha φ giữa hai chùm, công suất tổng hợp tại bộ thu được mô tả bởi:\nP = P1 + P2 + 2γ√(P1P2) cosφ Trong đó, γ là hệ số kết hợp, nhận giá trị từ 0 đến 1. Để định lượng mức độ biến thiên của tín hiệu, người ta sử dụng độ tương phản giao thoa V: Pmax −Pmin V= Pmax +Pmin Khi hai chùm sáng có công suất bằng nhau, độ tương phản giao thoa bằng hệ số kết hợp. Trong trường hợp công suất không bằng nhau, độ tương phản còn phụ thuộc vào mức độ chênh lệch công suất giữa hai chùm.\nSố liệu bảng, mô hình giao thoa và các tình huống xử lý tín hiệu do người biên soạn xây dựng nhằm phục vụ bài thi, không phải dữ liệu thực nghiệm của công trình được giới thiệu trong bài báo.\n[Bảng 1. Công suất giả định của các chùm sáng và tín hiệu giao thoa: Phép đo A: P1 = 5 μW, P2 = 5 μW, Pmax = 18 μW, Pmin = 2 μW, hệ số truyền phụ τ = 1,00. Phép đo B: P1 = 3 μW, P2 = 12 μW, Pmax = 20 μW, Pmin = 10 μW, τ = 0,50. Phép đo C: P1 = 4 μW, P2 = 4 μW, Pmax = 12 μW, Pmin = 4 μW, τ = 0,75.]\nKhi tín hiệu đi qua một bộ suy hao có hệ số truyền công suất τ, mọi giá trị công suất tại đầu ra đều bằng giá trị tương ứng tại đầu vào nhân với τ. Nếu cộng tín hiệu từ nhiều bộ giao thoa độc lập bằng một bộ xử lý điện tử, công suất tương đương bằng tổng các công suất thành phần. Độ tương phản của tín hiệu tổng hợp cần được tính lại từ các giá trị cực đại và cực tiểu, thay vì lấy trung bình cộng độ tương phản của từng tín hiệu.\nNguồn tham khảo: Tia Sáng: “Chip quang tử bằng móng tay bóc tách những thông tin ẩn trong ánh sáng” (10/11/2026). https://tiasang.com.vn/chip-quang-tu-bang-mong-tay-boc-tach-nhung-thong-tin-an-trong- anh-sang-5142731.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hệ số kết hợp của phép đo A lớn hơn hệ số kết hợp của phép đo C.",
+    "Hệ số kết hợp của phép đo B lớn hơn hệ số kết hợp của phép đo C.",
+    "Nếu tín hiệu đầu ra của phép đo C đi qua bộ suy hao có hệ số truyền phụ trong bảng thì độ tương phản giao thoa không thay đổi.",
+    "Nếu tăng đồng thời công suất của cả hai chùm sáng trong phép đo A lên cùng một số lần, giữ nguyên hệ số kết hợp, thì độ tương phản cũng tăng lên cùng số lần."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai tín hiệu giao thoa A và B được đưa qua các bộ suy hao có hệ số truyền phụ tương ứng trong Bảng 1 rồi cộng bằng một bộ xử lý điện tử. Hệ thống được điều khiển sao cho hai tín hiệu cùng đạt cực đại và cùng đạt cực tiểu tại các thời điểm tương ứng.\nĐộ tương phản của tín hiệu tổng hợp lớn hơn độ tương phản của phép đo C ban đầu bao nhiêu phần trăm, lấy độ tương phản của C làm mốc so sánh?",
+   "code": "DRIVE50DE42KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 CHIP QUANG TỬ VÀ KHẢ NĂNG PHÂN TÁCH ÁNH SÁNG KẾT HỢP MỘT PHẦN Camera thông thường ghi nhận ánh sáng thông qua năng lượng mà các điểm ảnh tiếp nhận. Tuy nhiên, những thông tin liên quan đến pha và mối tương quan giữa các thành phần sóng ánh sáng không nhất thiết được thể hiện đầy đủ trên hình ảnh thu được. Các nhà nghiên cứu tại Đại học Stanford và Viện Khoa học và Công nghệ Áo đã phát triển một chip quang tử có khả năng phân tách ánh sáng kết hợp một phần thành những thành phần không tương quan với nhau.\nCông nghệ này sử dụng mạng lưới giao thoa quang học tích hợp để xử lý và điều hướng ánh sáng. Khả năng phân tách các thành phần ánh sáng có thể mở ra những phương pháp mới trong quan sát bằng kính hiển vi, xử lý tín hiệu và nhận dạng nguồn sáng.\nĐể khảo sát tính kết hợp của hai chùm sáng, xét một mô hình giao thoa đơn giản. Hai chùm sáng có công suất lần lượt là P1 và P2 được đưa đến bộ thu. Khi thay đổi độ lệch pha φ giữa hai chùm, công suất tổng hợp tại bộ thu được mô tả bởi:\nP = P1 + P2 + 2γ√(P1P2) cosφ Trong đó, γ là hệ số kết hợp, nhận giá trị từ 0 đến 1. Để định lượng mức độ biến thiên của tín hiệu, người ta sử dụng độ tương phản giao thoa V: Pmax −Pmin V= Pmax +Pmin Khi hai chùm sáng có công suất bằng nhau, độ tương phản giao thoa bằng hệ số kết hợp. Trong trường hợp công suất không bằng nhau, độ tương phản còn phụ thuộc vào mức độ chênh lệch công suất giữa hai chùm.\nSố liệu bảng, mô hình giao thoa và các tình huống xử lý tín hiệu do người biên soạn xây dựng nhằm phục vụ bài thi, không phải dữ liệu thực nghiệm của công trình được giới thiệu trong bài báo.\n[Bảng 1. Công suất giả định của các chùm sáng và tín hiệu giao thoa: Phép đo A: P1 = 5 μW, P2 = 5 μW, Pmax = 18 μW, Pmin = 2 μW, hệ số truyền phụ τ = 1,00. Phép đo B: P1 = 3 μW, P2 = 12 μW, Pmax = 20 μW, Pmin = 10 μW, τ = 0,50. Phép đo C: P1 = 4 μW, P2 = 4 μW, Pmax = 12 μW, Pmin = 4 μW, τ = 0,75.]\nKhi tín hiệu đi qua một bộ suy hao có hệ số truyền công suất τ, mọi giá trị công suất tại đầu ra đều bằng giá trị tương ứng tại đầu vào nhân với τ. Nếu cộng tín hiệu từ nhiều bộ giao thoa độc lập bằng một bộ xử lý điện tử, công suất tương đương bằng tổng các công suất thành phần. Độ tương phản của tín hiệu tổng hợp cần được tính lại từ các giá trị cực đại và cực tiểu, thay vì lấy trung bình cộng độ tương phản của từng tín hiệu.\nNguồn tham khảo: Tia Sáng: “Chip quang tử bằng móng tay bóc tách những thông tin ẩn trong ánh sáng” (10/11/2026). https://tiasang.com.vn/chip-quang-tu-bang-mong-tay-boc-tach-nhung-thong-tin-an-trong- anh-sang-5142731.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10%"
+    },
+    {
+     "label": "B",
+     "text": "12%"
+    },
+    {
+     "label": "C",
+     "text": "20%"
+    },
+    {
+     "label": "D",
+     "text": "60%"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, cơ sở quan trọng để hệ thống cảm biến phân biệt các chất là gì?",
+   "code": "DRIVE50DE42KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 CẢM BIẾN QUANG NANO VÀ MÃ VẠCH HẤP THỤ CỦA PHÂN TỬ Các phân tử có khả năng hấp thụ ánh sáng tại những vùng bước sóng đặc trưng liên quan đến cấu trúc và chuyển động của chúng. Phân tích đặc điểm hấp thụ trong vùng hồng ngoại là một phương pháp quan trọng để nhận diện các chất. Tuy nhiên, thiết bị quang phổ truyền thống có thể tương đối cồng kềnh, gây khó khăn cho việc triển khai những hệ thống phân tích nhỏ gọn.\nCác nhà nghiên cứu thuộc Đại học Bách khoa Liên bang Lausanne và Đại học Quốc gia Úc đã phát triển một hệ thống cảm biến quang nano sử dụng những phần tử cộng hưởng có đặc tính khác nhau. Mỗi nhóm phần tử nhạy với một vùng phổ nhất định. Khi mẫu vật tương tác với bề mặt cảm biến, tín hiệu tại các nhóm phần tử thay đổi, tạo nên một tập hợp dữ liệu có thể dùng để nhận dạng phân tử.\nXét mô hình cảm biến gồm ba kênh đo độc lập. Với mỗi kênh, gọi U0 là điện áp khi chưa đưa mẫu vào hệ thống, U là điện áp khi có mẫu và Ud là điện áp nền khi không có ánh sáng tới bộ thu. Giả sử điện áp sau khi loại bỏ thành phần nền tỉ lệ thuận với công suất ánh sáng thu được.\nTỉ phần suy giảm công suất ánh sáng do mẫu tại mỗi kênh được xác định bởi: U−Ud A=1− U0 −Ud Trong khoảng nồng độ khảo sát, mẫu chứa hai chất X và Y có thể được mô tả bằng mô hình tuyến tính gần đúng:\nAi = ai·CX + bi·CY Trong đó, CX, CY là nồng độ của hai chất, còn ai, bi là các hệ số hiệu chuẩn của kênh thứ i. Mô hình chỉ được áp dụng trong miền nồng độ mà các tỉ phần suy giảm tính được nằm trong khoảng từ 0 đến 1.\nSố liệu trong bảng, mô hình điện áp, hệ số hiệu chuẩn và giả thiết tuyến tính theo nồng độ do người biên soạn đặt ra. Bản cập nhật giữ nguyên ngữ liệu và các câu hỏi, riêng giá trị phương án D của câu 10 được hiệu chỉnh từ 112 thành 123 milivôn để khớp với kết quả tính toán chính xác.\n[Bảng 2. Điện áp và hệ số hiệu chuẩn giả định của ba kênh cảm biến: Kênh 1: U0 = 110 mV, Ud = 10 mV, U = 70 mV, a1 = 0,10 L/mmol, b1 = 0,05 L/mmol. Kênh 2: U0 = 90 mV, Ud = 10 mV, U = 62 mV, a2 = 0,05 L/mmol, b2 = 0,10 L/mmol. Kênh 3: U0 = 130 mV, Ud = 10 mV, U = 46 mV, a3 = 0,20 L/mmol, b3 = 0,05 L/mmol.]\nKhi hai chất đều có khả năng gây suy giảm ánh sáng tại một kênh, phép đo riêng lẻ tại kênh đó không đủ để xác định đồng thời hai nồng độ chưa biết. Sử dụng nhiều kênh có hệ số hiệu chuẩn khác nhau cho phép giải hệ phương trình và kiểm tra tính nhất quán của kết quả. Việc loại bỏ điện áp nền cũng đặc biệt quan trọng, bởi nếu bỏ qua thành phần này, tỉ phần suy giảm tính được có thể sai lệch ngay cả khi bộ thu hoạt động ổn định.\nNguồn tham khảo: Tia Sáng: “Bộ cảm biến công nghệ nano biến dấu vân tay phân tử thành mã vạch” (13/6/2018). https://tiasang.com.vn/bo-cam-bien-cong-nghe-nano-bien-dau-van-tay-phan-tu-thanh-ma- vach-5017730.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mọi chất đều hấp thụ ánh sáng như nhau tại tất cả các bước sóng."
+    },
+    {
+     "label": "B",
+     "text": "Điện áp nền của bộ thu chỉ phụ thuộc vào nồng độ của chất cần phát hiện."
+    },
+    {
+     "label": "C",
+     "text": "Các chất có thể tạo ra những đặc điểm suy giảm ánh sáng khác nhau trên các kênh cảm biến."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ cần một kênh đo bất kỳ là luôn xác định được đồng thời nồng độ của mọi chất có trong mẫu."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi hiệu chỉnh điện áp nền, tỉ phần suy giảm công suất ánh sáng tại kênh 3 bằng bao nhiêu?",
+   "code": "DRIVE50DE42KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 CẢM BIẾN QUANG NANO VÀ MÃ VẠCH HẤP THỤ CỦA PHÂN TỬ Các phân tử có khả năng hấp thụ ánh sáng tại những vùng bước sóng đặc trưng liên quan đến cấu trúc và chuyển động của chúng. Phân tích đặc điểm hấp thụ trong vùng hồng ngoại là một phương pháp quan trọng để nhận diện các chất. Tuy nhiên, thiết bị quang phổ truyền thống có thể tương đối cồng kềnh, gây khó khăn cho việc triển khai những hệ thống phân tích nhỏ gọn.\nCác nhà nghiên cứu thuộc Đại học Bách khoa Liên bang Lausanne và Đại học Quốc gia Úc đã phát triển một hệ thống cảm biến quang nano sử dụng những phần tử cộng hưởng có đặc tính khác nhau. Mỗi nhóm phần tử nhạy với một vùng phổ nhất định. Khi mẫu vật tương tác với bề mặt cảm biến, tín hiệu tại các nhóm phần tử thay đổi, tạo nên một tập hợp dữ liệu có thể dùng để nhận dạng phân tử.\nXét mô hình cảm biến gồm ba kênh đo độc lập. Với mỗi kênh, gọi U0 là điện áp khi chưa đưa mẫu vào hệ thống, U là điện áp khi có mẫu và Ud là điện áp nền khi không có ánh sáng tới bộ thu. Giả sử điện áp sau khi loại bỏ thành phần nền tỉ lệ thuận với công suất ánh sáng thu được.\nTỉ phần suy giảm công suất ánh sáng do mẫu tại mỗi kênh được xác định bởi: U−Ud A=1− U0 −Ud Trong khoảng nồng độ khảo sát, mẫu chứa hai chất X và Y có thể được mô tả bằng mô hình tuyến tính gần đúng:\nAi = ai·CX + bi·CY Trong đó, CX, CY là nồng độ của hai chất, còn ai, bi là các hệ số hiệu chuẩn của kênh thứ i. Mô hình chỉ được áp dụng trong miền nồng độ mà các tỉ phần suy giảm tính được nằm trong khoảng từ 0 đến 1.\nSố liệu trong bảng, mô hình điện áp, hệ số hiệu chuẩn và giả thiết tuyến tính theo nồng độ do người biên soạn đặt ra. Bản cập nhật giữ nguyên ngữ liệu và các câu hỏi, riêng giá trị phương án D của câu 10 được hiệu chỉnh từ 112 thành 123 milivôn để khớp với kết quả tính toán chính xác.\n[Bảng 2. Điện áp và hệ số hiệu chuẩn giả định của ba kênh cảm biến: Kênh 1: U0 = 110 mV, Ud = 10 mV, U = 70 mV, a1 = 0,10 L/mmol, b1 = 0,05 L/mmol. Kênh 2: U0 = 90 mV, Ud = 10 mV, U = 62 mV, a2 = 0,05 L/mmol, b2 = 0,10 L/mmol. Kênh 3: U0 = 130 mV, Ud = 10 mV, U = 46 mV, a3 = 0,20 L/mmol, b3 = 0,05 L/mmol.]\nKhi hai chất đều có khả năng gây suy giảm ánh sáng tại một kênh, phép đo riêng lẻ tại kênh đó không đủ để xác định đồng thời hai nồng độ chưa biết. Sử dụng nhiều kênh có hệ số hiệu chuẩn khác nhau cho phép giải hệ phương trình và kiểm tra tính nhất quán của kết quả. Việc loại bỏ điện áp nền cũng đặc biệt quan trọng, bởi nếu bỏ qua thành phần này, tỉ phần suy giảm tính được có thể sai lệch ngay cả khi bộ thu hoạt động ổn định.\nNguồn tham khảo: Tia Sáng: “Bộ cảm biến công nghệ nano biến dấu vân tay phân tử thành mã vạch” (13/6/2018). https://tiasang.com.vn/bo-cam-bien-cong-nghe-nano-bien-dau-van-tay-phan-tu-thanh-ma- vach-5017730.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "70%"
+    },
+    {
+     "label": "B",
+     "text": "64,62%"
+    },
+    {
+     "label": "C",
+     "text": "30%"
+    },
+    {
+     "label": "D",
+     "text": "35,38%"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng riêng dữ liệu của kênh 1 và kênh 2, nồng độ của hai chất X và Y trong mẫu được xác định lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE42KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 CẢM BIẾN QUANG NANO VÀ MÃ VẠCH HẤP THỤ CỦA PHÂN TỬ Các phân tử có khả năng hấp thụ ánh sáng tại những vùng bước sóng đặc trưng liên quan đến cấu trúc và chuyển động của chúng. Phân tích đặc điểm hấp thụ trong vùng hồng ngoại là một phương pháp quan trọng để nhận diện các chất. Tuy nhiên, thiết bị quang phổ truyền thống có thể tương đối cồng kềnh, gây khó khăn cho việc triển khai những hệ thống phân tích nhỏ gọn.\nCác nhà nghiên cứu thuộc Đại học Bách khoa Liên bang Lausanne và Đại học Quốc gia Úc đã phát triển một hệ thống cảm biến quang nano sử dụng những phần tử cộng hưởng có đặc tính khác nhau. Mỗi nhóm phần tử nhạy với một vùng phổ nhất định. Khi mẫu vật tương tác với bề mặt cảm biến, tín hiệu tại các nhóm phần tử thay đổi, tạo nên một tập hợp dữ liệu có thể dùng để nhận dạng phân tử.\nXét mô hình cảm biến gồm ba kênh đo độc lập. Với mỗi kênh, gọi U0 là điện áp khi chưa đưa mẫu vào hệ thống, U là điện áp khi có mẫu và Ud là điện áp nền khi không có ánh sáng tới bộ thu. Giả sử điện áp sau khi loại bỏ thành phần nền tỉ lệ thuận với công suất ánh sáng thu được.\nTỉ phần suy giảm công suất ánh sáng do mẫu tại mỗi kênh được xác định bởi: U−Ud A=1− U0 −Ud Trong khoảng nồng độ khảo sát, mẫu chứa hai chất X và Y có thể được mô tả bằng mô hình tuyến tính gần đúng:\nAi = ai·CX + bi·CY Trong đó, CX, CY là nồng độ của hai chất, còn ai, bi là các hệ số hiệu chuẩn của kênh thứ i. Mô hình chỉ được áp dụng trong miền nồng độ mà các tỉ phần suy giảm tính được nằm trong khoảng từ 0 đến 1.\nSố liệu trong bảng, mô hình điện áp, hệ số hiệu chuẩn và giả thiết tuyến tính theo nồng độ do người biên soạn đặt ra. Bản cập nhật giữ nguyên ngữ liệu và các câu hỏi, riêng giá trị phương án D của câu 10 được hiệu chỉnh từ 112 thành 123 milivôn để khớp với kết quả tính toán chính xác.\n[Bảng 2. Điện áp và hệ số hiệu chuẩn giả định của ba kênh cảm biến: Kênh 1: U0 = 110 mV, Ud = 10 mV, U = 70 mV, a1 = 0,10 L/mmol, b1 = 0,05 L/mmol. Kênh 2: U0 = 90 mV, Ud = 10 mV, U = 62 mV, a2 = 0,05 L/mmol, b2 = 0,10 L/mmol. Kênh 3: U0 = 130 mV, Ud = 10 mV, U = 46 mV, a3 = 0,20 L/mmol, b3 = 0,05 L/mmol.]\nKhi hai chất đều có khả năng gây suy giảm ánh sáng tại một kênh, phép đo riêng lẻ tại kênh đó không đủ để xác định đồng thời hai nồng độ chưa biết. Sử dụng nhiều kênh có hệ số hiệu chuẩn khác nhau cho phép giải hệ phương trình và kiểm tra tính nhất quán của kết quả. Việc loại bỏ điện áp nền cũng đặc biệt quan trọng, bởi nếu bỏ qua thành phần này, tỉ phần suy giảm tính được có thể sai lệch ngay cả khi bộ thu hoạt động ổn định.\nNguồn tham khảo: Tia Sáng: “Bộ cảm biến công nghệ nano biến dấu vân tay phân tử thành mã vạch” (13/6/2018). https://tiasang.com.vn/bo-cam-bien-cong-nghe-nano-bien-dau-van-tay-phan-tu-thanh-ma- vach-5017730.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 mmol/L và 3 mmol/L."
+    },
+    {
+     "label": "B",
+     "text": "3 mmol/L và 2 mmol/L."
+    },
+    {
+     "label": "C",
+     "text": "4 mmol/L và 3 mmol/L."
+    },
+    {
+     "label": "D",
+     "text": "2,5 mmol/L và 2,5 mmol/L."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xác định tính đúng hoặc sai của các nhận định sau về hệ thống cảm biến trong ngữ liệu.",
+   "code": "DRIVE50DE42KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 CẢM BIẾN QUANG NANO VÀ MÃ VẠCH HẤP THỤ CỦA PHÂN TỬ Các phân tử có khả năng hấp thụ ánh sáng tại những vùng bước sóng đặc trưng liên quan đến cấu trúc và chuyển động của chúng. Phân tích đặc điểm hấp thụ trong vùng hồng ngoại là một phương pháp quan trọng để nhận diện các chất. Tuy nhiên, thiết bị quang phổ truyền thống có thể tương đối cồng kềnh, gây khó khăn cho việc triển khai những hệ thống phân tích nhỏ gọn.\nCác nhà nghiên cứu thuộc Đại học Bách khoa Liên bang Lausanne và Đại học Quốc gia Úc đã phát triển một hệ thống cảm biến quang nano sử dụng những phần tử cộng hưởng có đặc tính khác nhau. Mỗi nhóm phần tử nhạy với một vùng phổ nhất định. Khi mẫu vật tương tác với bề mặt cảm biến, tín hiệu tại các nhóm phần tử thay đổi, tạo nên một tập hợp dữ liệu có thể dùng để nhận dạng phân tử.\nXét mô hình cảm biến gồm ba kênh đo độc lập. Với mỗi kênh, gọi U0 là điện áp khi chưa đưa mẫu vào hệ thống, U là điện áp khi có mẫu và Ud là điện áp nền khi không có ánh sáng tới bộ thu. Giả sử điện áp sau khi loại bỏ thành phần nền tỉ lệ thuận với công suất ánh sáng thu được.\nTỉ phần suy giảm công suất ánh sáng do mẫu tại mỗi kênh được xác định bởi: U−Ud A=1− U0 −Ud Trong khoảng nồng độ khảo sát, mẫu chứa hai chất X và Y có thể được mô tả bằng mô hình tuyến tính gần đúng:\nAi = ai·CX + bi·CY Trong đó, CX, CY là nồng độ của hai chất, còn ai, bi là các hệ số hiệu chuẩn của kênh thứ i. Mô hình chỉ được áp dụng trong miền nồng độ mà các tỉ phần suy giảm tính được nằm trong khoảng từ 0 đến 1.\nSố liệu trong bảng, mô hình điện áp, hệ số hiệu chuẩn và giả thiết tuyến tính theo nồng độ do người biên soạn đặt ra. Bản cập nhật giữ nguyên ngữ liệu và các câu hỏi, riêng giá trị phương án D của câu 10 được hiệu chỉnh từ 112 thành 123 milivôn để khớp với kết quả tính toán chính xác.\n[Bảng 2. Điện áp và hệ số hiệu chuẩn giả định của ba kênh cảm biến: Kênh 1: U0 = 110 mV, Ud = 10 mV, U = 70 mV, a1 = 0,10 L/mmol, b1 = 0,05 L/mmol. Kênh 2: U0 = 90 mV, Ud = 10 mV, U = 62 mV, a2 = 0,05 L/mmol, b2 = 0,10 L/mmol. Kênh 3: U0 = 130 mV, Ud = 10 mV, U = 46 mV, a3 = 0,20 L/mmol, b3 = 0,05 L/mmol.]\nKhi hai chất đều có khả năng gây suy giảm ánh sáng tại một kênh, phép đo riêng lẻ tại kênh đó không đủ để xác định đồng thời hai nồng độ chưa biết. Sử dụng nhiều kênh có hệ số hiệu chuẩn khác nhau cho phép giải hệ phương trình và kiểm tra tính nhất quán của kết quả. Việc loại bỏ điện áp nền cũng đặc biệt quan trọng, bởi nếu bỏ qua thành phần này, tỉ phần suy giảm tính được có thể sai lệch ngay cả khi bộ thu hoạt động ổn định.\nNguồn tham khảo: Tia Sáng: “Bộ cảm biến công nghệ nano biến dấu vân tay phân tử thành mã vạch” (13/6/2018). https://tiasang.com.vn/bo-cam-bien-cong-nghe-nano-bien-dau-van-tay-phan-tu-thanh-ma- vach-5017730.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nồng độ hai chất xác định từ kênh 1 và kênh 2 phù hợp hoàn toàn với số liệu đo của kênh 3.",
+    "Kênh 2 nhạy với chất X hơn kênh 3 nếu so sánh dựa trên hệ số hiệu chuẩn đối với X.",
+    "Nếu nồng độ cả hai chất cùng giảm còn một nửa, trong miền áp dụng của mô hình, tỉ phần suy giảm tại mỗi kênh cũng giảm còn một nửa.",
+    "Khi bỏ qua điện áp nền, tỉ phần suy giảm công suất ánh sáng tính được tại kênh 1 lớn hơn giá trị đã hiệu chỉnh."
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Một quy trình xử lý mẫu làm giảm nồng độ chất X xuống còn bằng nồng độ chất Y ban đầu, đồng thời giữ nguyên nồng độ chất Y. Sau khi xử lý, hệ thống được chuyển sang chế độ hoạt động có công suất ánh sáng chiếu tới giảm còn một nửa. Điện áp nền và các hệ số hiệu chuẩn không thay đổi.\nGiả sử mọi điện áp do ánh sáng tạo ra đều giảm theo đúng tỉ lệ thay đổi của công suất chiếu tới. Tổng điện áp có mẫu tại ba kênh sau khi xử lý bằng bao nhiêu?",
+   "code": "DRIVE50DE42KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 CẢM BIẾN QUANG NANO VÀ MÃ VẠCH HẤP THỤ CỦA PHÂN TỬ Các phân tử có khả năng hấp thụ ánh sáng tại những vùng bước sóng đặc trưng liên quan đến cấu trúc và chuyển động của chúng. Phân tích đặc điểm hấp thụ trong vùng hồng ngoại là một phương pháp quan trọng để nhận diện các chất. Tuy nhiên, thiết bị quang phổ truyền thống có thể tương đối cồng kềnh, gây khó khăn cho việc triển khai những hệ thống phân tích nhỏ gọn.\nCác nhà nghiên cứu thuộc Đại học Bách khoa Liên bang Lausanne và Đại học Quốc gia Úc đã phát triển một hệ thống cảm biến quang nano sử dụng những phần tử cộng hưởng có đặc tính khác nhau. Mỗi nhóm phần tử nhạy với một vùng phổ nhất định. Khi mẫu vật tương tác với bề mặt cảm biến, tín hiệu tại các nhóm phần tử thay đổi, tạo nên một tập hợp dữ liệu có thể dùng để nhận dạng phân tử.\nXét mô hình cảm biến gồm ba kênh đo độc lập. Với mỗi kênh, gọi U0 là điện áp khi chưa đưa mẫu vào hệ thống, U là điện áp khi có mẫu và Ud là điện áp nền khi không có ánh sáng tới bộ thu. Giả sử điện áp sau khi loại bỏ thành phần nền tỉ lệ thuận với công suất ánh sáng thu được.\nTỉ phần suy giảm công suất ánh sáng do mẫu tại mỗi kênh được xác định bởi: U−Ud A=1− U0 −Ud Trong khoảng nồng độ khảo sát, mẫu chứa hai chất X và Y có thể được mô tả bằng mô hình tuyến tính gần đúng:\nAi = ai·CX + bi·CY Trong đó, CX, CY là nồng độ của hai chất, còn ai, bi là các hệ số hiệu chuẩn của kênh thứ i. Mô hình chỉ được áp dụng trong miền nồng độ mà các tỉ phần suy giảm tính được nằm trong khoảng từ 0 đến 1.\nSố liệu trong bảng, mô hình điện áp, hệ số hiệu chuẩn và giả thiết tuyến tính theo nồng độ do người biên soạn đặt ra. Bản cập nhật giữ nguyên ngữ liệu và các câu hỏi, riêng giá trị phương án D của câu 10 được hiệu chỉnh từ 112 thành 123 milivôn để khớp với kết quả tính toán chính xác.\n[Bảng 2. Điện áp và hệ số hiệu chuẩn giả định của ba kênh cảm biến: Kênh 1: U0 = 110 mV, Ud = 10 mV, U = 70 mV, a1 = 0,10 L/mmol, b1 = 0,05 L/mmol. Kênh 2: U0 = 90 mV, Ud = 10 mV, U = 62 mV, a2 = 0,05 L/mmol, b2 = 0,10 L/mmol. Kênh 3: U0 = 130 mV, Ud = 10 mV, U = 46 mV, a3 = 0,20 L/mmol, b3 = 0,05 L/mmol.]\nKhi hai chất đều có khả năng gây suy giảm ánh sáng tại một kênh, phép đo riêng lẻ tại kênh đó không đủ để xác định đồng thời hai nồng độ chưa biết. Sử dụng nhiều kênh có hệ số hiệu chuẩn khác nhau cho phép giải hệ phương trình và kiểm tra tính nhất quán của kết quả. Việc loại bỏ điện áp nền cũng đặc biệt quan trọng, bởi nếu bỏ qua thành phần này, tỉ phần suy giảm tính được có thể sai lệch ngay cả khi bộ thu hoạt động ổn định.\nNguồn tham khảo: Tia Sáng: “Bộ cảm biến công nghệ nano biến dấu vân tay phân tử thành mã vạch” (13/6/2018). https://tiasang.com.vn/bo-cam-bien-cong-nghe-nano-bien-dau-van-tay-phan-tu-thanh-ma- vach-5017730.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "82 mV"
+    },
+    {
+     "label": "B",
+     "text": "109 mV"
+    },
+    {
+     "label": "C",
+     "text": "164 mV"
+    },
+    {
+     "label": "D",
+     "text": "123 mV"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE42KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 Ô NHIỄM ÁNH SÁNG VÀ BÀI TOÁN TỐI ƯU HỆ THỐNG CHIẾU SÁNG ĐÔ THỊ Sự phát triển của hệ thống chiếu sáng nhân tạo góp phần nâng cao chất lượng sinh hoạt ban đêm nhưng cũng làm gia tăng ô nhiễm ánh sáng. Ánh sáng phát trực tiếp lên trời hoặc phản xạ từ mặt đất có thể bị các phân tử khí và hạt bụi trong khí quyển tán xạ, làm tăng độ sáng nền của bầu trời. Khi độ sáng nền tăng, khả năng quan sát những ngôi sao có độ sáng biểu kiến thấp bị suy giảm. Điều chỉnh hướng chiếu sáng và hạn chế chiếu sáng quá mức là những biện pháp giúp giảm hiện tượng này.\nXét hệ thống chiếu sáng ngoài trời gồm các đèn có công suất điện định mức P và hiệu suất phát sáng η, tính bằng lumen trên watt. Khi hoạt động ở mức định mức, quang thông phát ra từ mỗi đèn được xác định bởi:\nΦ = ηP Gọi u là tỉ phần quang thông phát trực tiếp lên trời và r là hệ số phản xạ quang thông của mặt đất. Quang thông chiếu tới mặt đất và tổng quang thông hướng lên trời trong mô hình được xác định bởi:\nΦg = (1 − u)Φ Φs = uΦ + r(1 − u)Φ Do đặc tính phổ của nguồn sáng ảnh hưởng đến sự tán xạ trong khí quyển, người ta xây dựng chỉ số ô nhiễm ánh sáng quy ước J = kΦs, trong đó k là hệ số trọng số phổ không có đơn vị. Chỉ số này có đơn vị quy ước và không đồng nhất với độ chói thực tế của bầu trời.\nSố liệu bảng, hệ số trọng số phổ, chỉ số ô nhiễm ánh sáng quy ước, mô hình phản xạ mặt đất và các điều kiện thiết kế do người biên soạn xây dựng. Đây không phải dữ liệu thực nghiệm hoặc tiêu chuẩn chiếu sáng được công bố trong bài báo.\n[Bảng 3. Thông số giả định của ba loại đèn và điều kiện thiết kế: Đèn A: công suất định mức P = 100 W, hiệu suất phát sáng η = 100 lm/W, tỉ phần quang thông hướng trực tiếp lên trời u = 0,20, hệ số phản xạ mặt đất r = 0,20, hệ số trọng số phổ k = 0,50, số lượng hiện có N = 8 đèn, tỉ phần công suất định mức trong giai đoạn giảm sáng a = 0,50. Đèn B: P = 80 W, η = 125 lm/W, u = 0,10, r = 0,20, k = 1,00, N = 6 đèn, a = 0,60. Đèn C: P = 60 W, η = 150 lm/W, u = 0,02, r = 0,20, k = 1,50, N = 4 đèn, a = 0,75. Thời gian giai đoạn chiếu sáng định mức: 4 h; thời gian giai đoạn giảm sáng: 6 h. Quang thông tới mặt đất mục tiêu của phương án điều chỉnh: 110280 lm; chỉ số ô nhiễm ánh sáng mục tiêu của phương án điều chỉnh: 30864. Tổng số đèn của khu vực thiết kế mới: 6 đèn; quang thông tới mặt đất tối thiểu của khu vực thiết kế mới: 51000 lm; chỉ số ô nhiễm ánh sáng tối đa của khu vực thiết kế mới: 15000.]\nKhi giảm công suất điện xuống còn tỉ phần a của công suất định mức, giả sử hiệu suất phát sáng, hệ số phản xạ và đặc tính phổ không thay đổi. Khi đó, quang thông và chỉ số ô nhiễm ánh sáng của mỗi đèn cũng giảm theo tỉ phần a. Đối với nhiều đèn hoạt động đồng\nthời, các quang thông và chỉ số ô nhiễm ánh sáng được cộng trực tiếp. Vì vậy, lựa chọn hệ thống tiết kiệm điện không nhất thiết đồng nghĩa với lựa chọn hệ thống ít gây ô nhiễm ánh sáng nhất.\nNguồn tham khảo: Tia Sáng: “20 năm nữa, trời sao đêm sẽ biến mất do ô nhiễm ánh sáng” (9/6/2023). https://tiasang.com.vn/20-nam-nua-troi-sao-dem-se-bien-mat-do-o-nhiem-anh-sang- 4969572.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nếu toàn bộ ánh sáng của một đèn được hướng xuống mặt đất thì đèn đó chắc chắn không gây ô nhiễm ánh sáng."
+    },
+    {
+     "label": "B",
+     "text": "Hai đèn có cùng quang thông phát ra luôn đóng góp như nhau vào độ sáng nền của bầu trời."
+    },
+    {
+     "label": "C",
+     "text": "Đèn có hiệu suất phát sáng cao hơn luôn gây ô nhiễm ánh sáng ít hơn, bất kể hướng chiếu và đặc tính phổ."
+    },
+    {
+     "label": "D",
+     "text": "Ánh sáng hướng trực tiếp lên trời và ánh sáng phản xạ từ mặt đất đều có thể góp phần gây ô nhiễm ánh sáng."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi một đèn loại C hoạt động ở công suất điện định mức, tổng quang thông hướng lên trời theo mô hình và chỉ số ô nhiễm ánh sáng tương ứng lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE42KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 Ô NHIỄM ÁNH SÁNG VÀ BÀI TOÁN TỐI ƯU HỆ THỐNG CHIẾU SÁNG ĐÔ THỊ Sự phát triển của hệ thống chiếu sáng nhân tạo góp phần nâng cao chất lượng sinh hoạt ban đêm nhưng cũng làm gia tăng ô nhiễm ánh sáng. Ánh sáng phát trực tiếp lên trời hoặc phản xạ từ mặt đất có thể bị các phân tử khí và hạt bụi trong khí quyển tán xạ, làm tăng độ sáng nền của bầu trời. Khi độ sáng nền tăng, khả năng quan sát những ngôi sao có độ sáng biểu kiến thấp bị suy giảm. Điều chỉnh hướng chiếu sáng và hạn chế chiếu sáng quá mức là những biện pháp giúp giảm hiện tượng này.\nXét hệ thống chiếu sáng ngoài trời gồm các đèn có công suất điện định mức P và hiệu suất phát sáng η, tính bằng lumen trên watt. Khi hoạt động ở mức định mức, quang thông phát ra từ mỗi đèn được xác định bởi:\nΦ = ηP Gọi u là tỉ phần quang thông phát trực tiếp lên trời và r là hệ số phản xạ quang thông của mặt đất. Quang thông chiếu tới mặt đất và tổng quang thông hướng lên trời trong mô hình được xác định bởi:\nΦg = (1 − u)Φ Φs = uΦ + r(1 − u)Φ Do đặc tính phổ của nguồn sáng ảnh hưởng đến sự tán xạ trong khí quyển, người ta xây dựng chỉ số ô nhiễm ánh sáng quy ước J = kΦs, trong đó k là hệ số trọng số phổ không có đơn vị. Chỉ số này có đơn vị quy ước và không đồng nhất với độ chói thực tế của bầu trời.\nSố liệu bảng, hệ số trọng số phổ, chỉ số ô nhiễm ánh sáng quy ước, mô hình phản xạ mặt đất và các điều kiện thiết kế do người biên soạn xây dựng. Đây không phải dữ liệu thực nghiệm hoặc tiêu chuẩn chiếu sáng được công bố trong bài báo.\n[Bảng 3. Thông số giả định của ba loại đèn và điều kiện thiết kế: Đèn A: công suất định mức P = 100 W, hiệu suất phát sáng η = 100 lm/W, tỉ phần quang thông hướng trực tiếp lên trời u = 0,20, hệ số phản xạ mặt đất r = 0,20, hệ số trọng số phổ k = 0,50, số lượng hiện có N = 8 đèn, tỉ phần công suất định mức trong giai đoạn giảm sáng a = 0,50. Đèn B: P = 80 W, η = 125 lm/W, u = 0,10, r = 0,20, k = 1,00, N = 6 đèn, a = 0,60. Đèn C: P = 60 W, η = 150 lm/W, u = 0,02, r = 0,20, k = 1,50, N = 4 đèn, a = 0,75. Thời gian giai đoạn chiếu sáng định mức: 4 h; thời gian giai đoạn giảm sáng: 6 h. Quang thông tới mặt đất mục tiêu của phương án điều chỉnh: 110280 lm; chỉ số ô nhiễm ánh sáng mục tiêu của phương án điều chỉnh: 30864. Tổng số đèn của khu vực thiết kế mới: 6 đèn; quang thông tới mặt đất tối thiểu của khu vực thiết kế mới: 51000 lm; chỉ số ô nhiễm ánh sáng tối đa của khu vực thiết kế mới: 15000.]\nKhi giảm công suất điện xuống còn tỉ phần a của công suất định mức, giả sử hiệu suất phát sáng, hệ số phản xạ và đặc tính phổ không thay đổi. Khi đó, quang thông và chỉ số ô nhiễm ánh sáng của mỗi đèn cũng giảm theo tỉ phần a. Đối với nhiều đèn hoạt động đồng\nthời, các quang thông và chỉ số ô nhiễm ánh sáng được cộng trực tiếp. Vì vậy, lựa chọn hệ thống tiết kiệm điện không nhất thiết đồng nghĩa với lựa chọn hệ thống ít gây ô nhiễm ánh sáng nhất.\nNguồn tham khảo: Tia Sáng: “20 năm nữa, trời sao đêm sẽ biến mất do ô nhiễm ánh sáng” (9/6/2023). https://tiasang.com.vn/20-nam-nua-troi-sao-dem-se-bien-mat-do-o-nhiem-anh-sang- 4969572.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "180 lm và 270."
+    },
+    {
+     "label": "B",
+     "text": "1764 lm và 2646."
+    },
+    {
+     "label": "C",
+     "text": "1944 lm và 2916."
+    },
+    {
+     "label": "D",
+     "text": "2160 lm và 3240."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ thống chiếu sáng hiện có gồm toàn bộ số đèn A, B và C được liệt kê trong Bảng 3. Trong giai đoạn thứ nhất, tất cả các đèn hoạt động ở công suất định mức.\nTrong giai đoạn thứ hai, mỗi loại đèn hoạt động ở tỉ phần công suất tương ứng với hàng thông số giảm sáng trong bảng.\nQuy ước tổng mức ô nhiễm ánh sáng tích lũy trong một đêm bằng tổng tích giữa chỉ số ô nhiễm ánh sáng của hệ thống và thời gian hoạt động tương ứng của mỗi giai đoạn. So với phương án cho toàn bộ đèn hoạt động ở công suất định mức trong suốt hai giai đoạn, phương án giảm sáng tiêu thụ bao nhiêu điện năng trong một đêm và làm giảm tổng mức ô nhiễm ánh sáng tích lũy bao nhiêu phần trăm? Làm tròn điện năng đến ba chữ số thập phân và tỉ lệ phần trăm đến hai chữ số thập phân.",
+   "code": "DRIVE50DE42KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 Ô NHIỄM ÁNH SÁNG VÀ BÀI TOÁN TỐI ƯU HỆ THỐNG CHIẾU SÁNG ĐÔ THỊ Sự phát triển của hệ thống chiếu sáng nhân tạo góp phần nâng cao chất lượng sinh hoạt ban đêm nhưng cũng làm gia tăng ô nhiễm ánh sáng. Ánh sáng phát trực tiếp lên trời hoặc phản xạ từ mặt đất có thể bị các phân tử khí và hạt bụi trong khí quyển tán xạ, làm tăng độ sáng nền của bầu trời. Khi độ sáng nền tăng, khả năng quan sát những ngôi sao có độ sáng biểu kiến thấp bị suy giảm. Điều chỉnh hướng chiếu sáng và hạn chế chiếu sáng quá mức là những biện pháp giúp giảm hiện tượng này.\nXét hệ thống chiếu sáng ngoài trời gồm các đèn có công suất điện định mức P và hiệu suất phát sáng η, tính bằng lumen trên watt. Khi hoạt động ở mức định mức, quang thông phát ra từ mỗi đèn được xác định bởi:\nΦ = ηP Gọi u là tỉ phần quang thông phát trực tiếp lên trời và r là hệ số phản xạ quang thông của mặt đất. Quang thông chiếu tới mặt đất và tổng quang thông hướng lên trời trong mô hình được xác định bởi:\nΦg = (1 − u)Φ Φs = uΦ + r(1 − u)Φ Do đặc tính phổ của nguồn sáng ảnh hưởng đến sự tán xạ trong khí quyển, người ta xây dựng chỉ số ô nhiễm ánh sáng quy ước J = kΦs, trong đó k là hệ số trọng số phổ không có đơn vị. Chỉ số này có đơn vị quy ước và không đồng nhất với độ chói thực tế của bầu trời.\nSố liệu bảng, hệ số trọng số phổ, chỉ số ô nhiễm ánh sáng quy ước, mô hình phản xạ mặt đất và các điều kiện thiết kế do người biên soạn xây dựng. Đây không phải dữ liệu thực nghiệm hoặc tiêu chuẩn chiếu sáng được công bố trong bài báo.\n[Bảng 3. Thông số giả định của ba loại đèn và điều kiện thiết kế: Đèn A: công suất định mức P = 100 W, hiệu suất phát sáng η = 100 lm/W, tỉ phần quang thông hướng trực tiếp lên trời u = 0,20, hệ số phản xạ mặt đất r = 0,20, hệ số trọng số phổ k = 0,50, số lượng hiện có N = 8 đèn, tỉ phần công suất định mức trong giai đoạn giảm sáng a = 0,50. Đèn B: P = 80 W, η = 125 lm/W, u = 0,10, r = 0,20, k = 1,00, N = 6 đèn, a = 0,60. Đèn C: P = 60 W, η = 150 lm/W, u = 0,02, r = 0,20, k = 1,50, N = 4 đèn, a = 0,75. Thời gian giai đoạn chiếu sáng định mức: 4 h; thời gian giai đoạn giảm sáng: 6 h. Quang thông tới mặt đất mục tiêu của phương án điều chỉnh: 110280 lm; chỉ số ô nhiễm ánh sáng mục tiêu của phương án điều chỉnh: 30864. Tổng số đèn của khu vực thiết kế mới: 6 đèn; quang thông tới mặt đất tối thiểu của khu vực thiết kế mới: 51000 lm; chỉ số ô nhiễm ánh sáng tối đa của khu vực thiết kế mới: 15000.]\nKhi giảm công suất điện xuống còn tỉ phần a của công suất định mức, giả sử hiệu suất phát sáng, hệ số phản xạ và đặc tính phổ không thay đổi. Khi đó, quang thông và chỉ số ô nhiễm ánh sáng của mỗi đèn cũng giảm theo tỉ phần a. Đối với nhiều đèn hoạt động đồng\nthời, các quang thông và chỉ số ô nhiễm ánh sáng được cộng trực tiếp. Vì vậy, lựa chọn hệ thống tiết kiệm điện không nhất thiết đồng nghĩa với lựa chọn hệ thống ít gây ô nhiễm ánh sáng nhất.\nNguồn tham khảo: Tia Sáng: “20 năm nữa, trời sao đêm sẽ biến mất do ô nhiễm ánh sáng” (9/6/2023). https://tiasang.com.vn/20-nam-nua-troi-sao-dem-se-bien-mat-do-o-nhiem-anh-sang- 4969572.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "11,288 kWh và 23,57%."
+    },
+    {
+     "label": "B",
+     "text": "11,288 kWh và 39,28%."
+    },
+    {
+     "label": "C",
+     "text": "8,680 kWh và 23,57%."
+    },
+    {
+     "label": "D",
+     "text": "15,200 kWh và 25,74%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét một phương án điều chỉnh độc lập với phương án giảm sáng ở câu trước. Hệ thống vẫn sử dụng toàn bộ số đèn hiện có trong Bảng 3.\nTất cả các đèn loại A được điều chỉnh hoạt động ở cùng một tỉ phần công suất định mức x. Tất cả các đèn loại B được điều chỉnh hoạt động ở cùng một tỉ phần công suất định mức y. Các đèn loại C giữ nguyên công suất định mức. Các hệ số quang học không thay đổi. Nhà thiết kế muốn tổng quang thông chiếu tới mặt đất và tổng chỉ số ô nhiễm ánh sáng của hệ thống đồng thời bằng hai giá trị mục tiêu của phương án điều chỉnh trong bảng. Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả điều chỉnh.\nCác đèn loại A phải hoạt động ở [[1]] công suất định mức, còn các đèn loại B phải hoạt động ở [[2]] công suất định mức. Tổng công suất điện của hệ thống sau khi điều chỉnh bằng [[3]] .",
+   "code": "DRIVE50DE42KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 Ô NHIỄM ÁNH SÁNG VÀ BÀI TOÁN TỐI ƯU HỆ THỐNG CHIẾU SÁNG ĐÔ THỊ Sự phát triển của hệ thống chiếu sáng nhân tạo góp phần nâng cao chất lượng sinh hoạt ban đêm nhưng cũng làm gia tăng ô nhiễm ánh sáng. Ánh sáng phát trực tiếp lên trời hoặc phản xạ từ mặt đất có thể bị các phân tử khí và hạt bụi trong khí quyển tán xạ, làm tăng độ sáng nền của bầu trời. Khi độ sáng nền tăng, khả năng quan sát những ngôi sao có độ sáng biểu kiến thấp bị suy giảm. Điều chỉnh hướng chiếu sáng và hạn chế chiếu sáng quá mức là những biện pháp giúp giảm hiện tượng này.\nXét hệ thống chiếu sáng ngoài trời gồm các đèn có công suất điện định mức P và hiệu suất phát sáng η, tính bằng lumen trên watt. Khi hoạt động ở mức định mức, quang thông phát ra từ mỗi đèn được xác định bởi:\nΦ = ηP Gọi u là tỉ phần quang thông phát trực tiếp lên trời và r là hệ số phản xạ quang thông của mặt đất. Quang thông chiếu tới mặt đất và tổng quang thông hướng lên trời trong mô hình được xác định bởi:\nΦg = (1 − u)Φ Φs = uΦ + r(1 − u)Φ Do đặc tính phổ của nguồn sáng ảnh hưởng đến sự tán xạ trong khí quyển, người ta xây dựng chỉ số ô nhiễm ánh sáng quy ước J = kΦs, trong đó k là hệ số trọng số phổ không có đơn vị. Chỉ số này có đơn vị quy ước và không đồng nhất với độ chói thực tế của bầu trời.\nSố liệu bảng, hệ số trọng số phổ, chỉ số ô nhiễm ánh sáng quy ước, mô hình phản xạ mặt đất và các điều kiện thiết kế do người biên soạn xây dựng. Đây không phải dữ liệu thực nghiệm hoặc tiêu chuẩn chiếu sáng được công bố trong bài báo.\n[Bảng 3. Thông số giả định của ba loại đèn và điều kiện thiết kế: Đèn A: công suất định mức P = 100 W, hiệu suất phát sáng η = 100 lm/W, tỉ phần quang thông hướng trực tiếp lên trời u = 0,20, hệ số phản xạ mặt đất r = 0,20, hệ số trọng số phổ k = 0,50, số lượng hiện có N = 8 đèn, tỉ phần công suất định mức trong giai đoạn giảm sáng a = 0,50. Đèn B: P = 80 W, η = 125 lm/W, u = 0,10, r = 0,20, k = 1,00, N = 6 đèn, a = 0,60. Đèn C: P = 60 W, η = 150 lm/W, u = 0,02, r = 0,20, k = 1,50, N = 4 đèn, a = 0,75. Thời gian giai đoạn chiếu sáng định mức: 4 h; thời gian giai đoạn giảm sáng: 6 h. Quang thông tới mặt đất mục tiêu của phương án điều chỉnh: 110280 lm; chỉ số ô nhiễm ánh sáng mục tiêu của phương án điều chỉnh: 30864. Tổng số đèn của khu vực thiết kế mới: 6 đèn; quang thông tới mặt đất tối thiểu của khu vực thiết kế mới: 51000 lm; chỉ số ô nhiễm ánh sáng tối đa của khu vực thiết kế mới: 15000.]\nKhi giảm công suất điện xuống còn tỉ phần a của công suất định mức, giả sử hiệu suất phát sáng, hệ số phản xạ và đặc tính phổ không thay đổi. Khi đó, quang thông và chỉ số ô nhiễm ánh sáng của mỗi đèn cũng giảm theo tỉ phần a. Đối với nhiều đèn hoạt động đồng\nthời, các quang thông và chỉ số ô nhiễm ánh sáng được cộng trực tiếp. Vì vậy, lựa chọn hệ thống tiết kiệm điện không nhất thiết đồng nghĩa với lựa chọn hệ thống ít gây ô nhiễm ánh sáng nhất.\nNguồn tham khảo: Tia Sáng: “20 năm nữa, trời sao đêm sẽ biến mất do ô nhiễm ánh sáng” (9/6/2023). https://tiasang.com.vn/20-nam-nua-troi-sao-dem-se-bien-mat-do-o-nhiem-anh-sang- 4969572.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "75%",
+    "50%",
+    "1080 W",
+    "25%",
+    "840 W"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một khu vực chiếu sáng mới cần lắp đặt đúng số lượng đèn quy định trong Bảng 3. Kỹ sư được phép lựa chọn bất kỳ tổ hợp nào của ba loại đèn A, B và C, kể cả tổ hợp không sử dụng một hoặc hai loại đèn.\nTất cả các đèn được lắp đặt đều hoạt động ở công suất định mức. Giả sử đặc tính phản xạ mặt đất, hiệu suất phát sáng và hệ số trọng số phổ không thay đổi so với bảng. Hệ thống mới phải đồng thời đáp ứng yêu cầu về quang thông tối thiểu chiếu tới mặt đất và chỉ số ô nhiễm ánh sáng tối đa được quy định cho khu vực thiết kế mới. Trong tất cả các tổ hợp đèn có thể lắp đặt, phương án nào đáp ứng đầy đủ các điều kiện và có tổng công suất điện nhỏ nhất?",
+   "code": "DRIVE50DE42KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 Ô NHIỄM ÁNH SÁNG VÀ BÀI TOÁN TỐI ƯU HỆ THỐNG CHIẾU SÁNG ĐÔ THỊ Sự phát triển của hệ thống chiếu sáng nhân tạo góp phần nâng cao chất lượng sinh hoạt ban đêm nhưng cũng làm gia tăng ô nhiễm ánh sáng. Ánh sáng phát trực tiếp lên trời hoặc phản xạ từ mặt đất có thể bị các phân tử khí và hạt bụi trong khí quyển tán xạ, làm tăng độ sáng nền của bầu trời. Khi độ sáng nền tăng, khả năng quan sát những ngôi sao có độ sáng biểu kiến thấp bị suy giảm. Điều chỉnh hướng chiếu sáng và hạn chế chiếu sáng quá mức là những biện pháp giúp giảm hiện tượng này.\nXét hệ thống chiếu sáng ngoài trời gồm các đèn có công suất điện định mức P và hiệu suất phát sáng η, tính bằng lumen trên watt. Khi hoạt động ở mức định mức, quang thông phát ra từ mỗi đèn được xác định bởi:\nΦ = ηP Gọi u là tỉ phần quang thông phát trực tiếp lên trời và r là hệ số phản xạ quang thông của mặt đất. Quang thông chiếu tới mặt đất và tổng quang thông hướng lên trời trong mô hình được xác định bởi:\nΦg = (1 − u)Φ Φs = uΦ + r(1 − u)Φ Do đặc tính phổ của nguồn sáng ảnh hưởng đến sự tán xạ trong khí quyển, người ta xây dựng chỉ số ô nhiễm ánh sáng quy ước J = kΦs, trong đó k là hệ số trọng số phổ không có đơn vị. Chỉ số này có đơn vị quy ước và không đồng nhất với độ chói thực tế của bầu trời.\nSố liệu bảng, hệ số trọng số phổ, chỉ số ô nhiễm ánh sáng quy ước, mô hình phản xạ mặt đất và các điều kiện thiết kế do người biên soạn xây dựng. Đây không phải dữ liệu thực nghiệm hoặc tiêu chuẩn chiếu sáng được công bố trong bài báo.\n[Bảng 3. Thông số giả định của ba loại đèn và điều kiện thiết kế: Đèn A: công suất định mức P = 100 W, hiệu suất phát sáng η = 100 lm/W, tỉ phần quang thông hướng trực tiếp lên trời u = 0,20, hệ số phản xạ mặt đất r = 0,20, hệ số trọng số phổ k = 0,50, số lượng hiện có N = 8 đèn, tỉ phần công suất định mức trong giai đoạn giảm sáng a = 0,50. Đèn B: P = 80 W, η = 125 lm/W, u = 0,10, r = 0,20, k = 1,00, N = 6 đèn, a = 0,60. Đèn C: P = 60 W, η = 150 lm/W, u = 0,02, r = 0,20, k = 1,50, N = 4 đèn, a = 0,75. Thời gian giai đoạn chiếu sáng định mức: 4 h; thời gian giai đoạn giảm sáng: 6 h. Quang thông tới mặt đất mục tiêu của phương án điều chỉnh: 110280 lm; chỉ số ô nhiễm ánh sáng mục tiêu của phương án điều chỉnh: 30864. Tổng số đèn của khu vực thiết kế mới: 6 đèn; quang thông tới mặt đất tối thiểu của khu vực thiết kế mới: 51000 lm; chỉ số ô nhiễm ánh sáng tối đa của khu vực thiết kế mới: 15000.]\nKhi giảm công suất điện xuống còn tỉ phần a của công suất định mức, giả sử hiệu suất phát sáng, hệ số phản xạ và đặc tính phổ không thay đổi. Khi đó, quang thông và chỉ số ô nhiễm ánh sáng của mỗi đèn cũng giảm theo tỉ phần a. Đối với nhiều đèn hoạt động đồng\nthời, các quang thông và chỉ số ô nhiễm ánh sáng được cộng trực tiếp. Vì vậy, lựa chọn hệ thống tiết kiệm điện không nhất thiết đồng nghĩa với lựa chọn hệ thống ít gây ô nhiễm ánh sáng nhất.\nNguồn tham khảo: Tia Sáng: “20 năm nữa, trời sao đêm sẽ biến mất do ô nhiễm ánh sáng” (9/6/2023). https://tiasang.com.vn/20-nam-nua-troi-sao-dem-se-bien-mat-do-o-nhiem-anh-sang- 4969572.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai đèn A và bốn đèn B, tổng công suất điện 520 W."
+    },
+    {
+     "label": "B",
+     "text": "Hai đèn A, ba đèn B và một đèn C, tổng công suất điện 500 W."
+    },
+    {
+     "label": "C",
+     "text": "Một đèn A và năm đèn B, tổng công suất điện 500 W."
+    },
+    {
+     "label": "D",
+     "text": "Hai đèn A, hai đèn B và hai đèn C, tổng công suất điện 480 W."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo thông tin về hai hướng tổng hợp graphene, nhận định nào giải thích đúng nhất vì sao graphene chất lượng cao chưa dễ được sản xuất đại trà?",
+   "code": "DRIVE50DE42KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 GRAPHENE – VẬT LIỆU CARBON TIỀM NĂNG TRONG NGÀNH XÂY DỰNG Graphene là vật liệu carbon có cấu trúc một lớp nguyên tử sắp xếp theo mạng lục giác. Nhờ khối lượng nhỏ, độ bền cơ học cao và khả năng dẫn điện, dẫn nhiệt tốt, graphene được nghiên cứu cho nhiều ứng dụng như bán dẫn, pin nhiên liệu, cảm biến, sơn phủ và vật liệu lọc. Trong xây dựng, graphene có thể làm phụ gia cho xi măng, bê tông hoặc gạch không nung, qua đó hướng tới vật liệu bền hơn và giảm lượng nguyên liệu truyền thống. Tuy vậy, tiềm năng kỹ thuật không đồng nghĩa với việc sản phẩm đã được ứng dụng đại trà: sản xuất graphene chất lượng ổn định ở quy mô thương mại vẫn là thách thức về giá thành, năng lượng và kiểm soát cấu trúc lớp.\nCó hai hướng tổng hợp phổ biến. Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite; phương pháp từ dưới lên, thường gọi là ngưng tụ hơi hóa học (CVD), đưa khí methane tiếp xúc với bề mặt kim loại để carbon lắng đọng và tạo mạng graphene. CVD có thể tạo vật liệu chất lượng cao nhưng tốc độ sản xuất thấp. Tại Việt Nam, một quy trình thương mại được giới thiệu sử dụng muối làm chất xúc tác, xử lý nguyên liệu giàu carbon ở khoảng 600–800 °C. Theo bài báo, cơ sở Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế; một chu kỳ có thể tạo khoảng 6 kg trong hai ngày, với hơn 90% sản phẩm có độ dày 2–5 lớp.\nGiá bán phụ thuộc đáng kể vào chất lượng và dạng vật liệu. Graphene nanoplatelets được nêu ở mức xấp xỉ 0,1 USD/g, trong khi graphene oxide và graphene oxide khử có thể đắt hơn nhiều. Vì thế, lựa chọn vật liệu cho bê tông không nhất thiết phải dùng loại tinh khiết nhất; yêu cầu kỹ thuật và giá thành phải được cân đối. Khi đánh giá tác động môi trường của một quy trình dùng nguyên liệu giàu carbon, có thể xét riêng phần carbon dư được thu gom và đốt có kiểm soát. Mô hình phản ứng đốt hoàn toàn carbon được biểu diễn như sau:\nC + O2 → CO2 Các số liệu mô phỏng trong bảng dưới đây được xây dựng dựa trên quy trình sản xuất graphene từ mỡ động vật tinh chế. Tỉ lệ carbon dư bị đốt được sử dụng để tính lượng khí thải trong một tình huống giả định.\nGiá trị khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế và tỉ lệ trên 90% graphene dày 2–5 lớp được tham khảo từ bài báo.\n[Bảng 1. Dữ liệu mô phỏng quá trình sản xuất graphene từ các lô nguyên liệu — cột: Lô | Mỡ động vật tinh chế (kg) | Graphene thu được (g) | Tỉ lệ graphene 2–5 lớp (%) | Carbon trong phần dư (g) | Tỉ lệ carbon dư bị đốt (%). P: 1,0 | 200 | 91 | 40 | 85. Q: 1,5 | 300 | 92 | 60 | 85. R: 2,0 | 400 | 94 | 80 | 85. S: 1,2 | 240 | 90,5 | 48 | 85.] [Hình 1. Biểu đồ cột so sánh mỡ động vật tinh chế của các lô: P = 1,0 kg, Q = 1,5 kg, R = 2,0 kg, S = 1,2 kg.]\nNguồn tham khảo: Tia Sáng: “Graphene - Vật liệu giúp ngành xây dựng giảm tác động môi trường” (17/3/2024). https://tiasang.com.vn/graphene-vat-lieu-giup-nganh-xay-dung-giam-tac-dong-moi- truong-5035849.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương pháp từ trên xuống không sử dụng nguyên liệu carbon, còn CVD chỉ sử dụng muối làm chất xúc tác."
+    },
+    {
+     "label": "B",
+     "text": "CVD có thể tạo graphene chất lượng cao nhưng tốc độ sản xuất thấp; phương pháp từ trên xuống có sản lượng cao hơn nhưng chất lượng phụ thuộc mức độ bóc tách và bảo toàn cấu trúc lớp."
+    },
+    {
+     "label": "C",
+     "text": "Graphene không có khả năng dẫn điện nên không thể ứng dụng trong vật liệu xây dựng."
+    },
+    {
+     "label": "D",
+     "text": "Hai phương pháp đều tạo graphene có chất lượng hoàn toàn giống nhau, chỉ khác nhau về nhiệt độ sản xuất."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, lô Q thu được bao nhiêu gam graphene có cấu trúc dày từ 2–5 lớp?",
+   "code": "DRIVE50DE42KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 GRAPHENE – VẬT LIỆU CARBON TIỀM NĂNG TRONG NGÀNH XÂY DỰNG Graphene là vật liệu carbon có cấu trúc một lớp nguyên tử sắp xếp theo mạng lục giác. Nhờ khối lượng nhỏ, độ bền cơ học cao và khả năng dẫn điện, dẫn nhiệt tốt, graphene được nghiên cứu cho nhiều ứng dụng như bán dẫn, pin nhiên liệu, cảm biến, sơn phủ và vật liệu lọc. Trong xây dựng, graphene có thể làm phụ gia cho xi măng, bê tông hoặc gạch không nung, qua đó hướng tới vật liệu bền hơn và giảm lượng nguyên liệu truyền thống. Tuy vậy, tiềm năng kỹ thuật không đồng nghĩa với việc sản phẩm đã được ứng dụng đại trà: sản xuất graphene chất lượng ổn định ở quy mô thương mại vẫn là thách thức về giá thành, năng lượng và kiểm soát cấu trúc lớp.\nCó hai hướng tổng hợp phổ biến. Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite; phương pháp từ dưới lên, thường gọi là ngưng tụ hơi hóa học (CVD), đưa khí methane tiếp xúc với bề mặt kim loại để carbon lắng đọng và tạo mạng graphene. CVD có thể tạo vật liệu chất lượng cao nhưng tốc độ sản xuất thấp. Tại Việt Nam, một quy trình thương mại được giới thiệu sử dụng muối làm chất xúc tác, xử lý nguyên liệu giàu carbon ở khoảng 600–800 °C. Theo bài báo, cơ sở Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế; một chu kỳ có thể tạo khoảng 6 kg trong hai ngày, với hơn 90% sản phẩm có độ dày 2–5 lớp.\nGiá bán phụ thuộc đáng kể vào chất lượng và dạng vật liệu. Graphene nanoplatelets được nêu ở mức xấp xỉ 0,1 USD/g, trong khi graphene oxide và graphene oxide khử có thể đắt hơn nhiều. Vì thế, lựa chọn vật liệu cho bê tông không nhất thiết phải dùng loại tinh khiết nhất; yêu cầu kỹ thuật và giá thành phải được cân đối. Khi đánh giá tác động môi trường của một quy trình dùng nguyên liệu giàu carbon, có thể xét riêng phần carbon dư được thu gom và đốt có kiểm soát. Mô hình phản ứng đốt hoàn toàn carbon được biểu diễn như sau:\nC + O2 → CO2 Các số liệu mô phỏng trong bảng dưới đây được xây dựng dựa trên quy trình sản xuất graphene từ mỡ động vật tinh chế. Tỉ lệ carbon dư bị đốt được sử dụng để tính lượng khí thải trong một tình huống giả định.\nGiá trị khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế và tỉ lệ trên 90% graphene dày 2–5 lớp được tham khảo từ bài báo.\n[Bảng 1. Dữ liệu mô phỏng quá trình sản xuất graphene từ các lô nguyên liệu — cột: Lô | Mỡ động vật tinh chế (kg) | Graphene thu được (g) | Tỉ lệ graphene 2–5 lớp (%) | Carbon trong phần dư (g) | Tỉ lệ carbon dư bị đốt (%). P: 1,0 | 200 | 91 | 40 | 85. Q: 1,5 | 300 | 92 | 60 | 85. R: 2,0 | 400 | 94 | 80 | 85. S: 1,2 | 240 | 90,5 | 48 | 85.] [Hình 1. Biểu đồ cột so sánh mỡ động vật tinh chế của các lô: P = 1,0 kg, Q = 1,5 kg, R = 2,0 kg, S = 1,2 kg.]\nNguồn tham khảo: Tia Sáng: “Graphene - Vật liệu giúp ngành xây dựng giảm tác động môi trường” (17/3/2024). https://tiasang.com.vn/graphene-vat-lieu-giup-nganh-xay-dung-giam-tac-dong-moi- truong-5035849.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "270 g"
+    },
+    {
+     "label": "B",
+     "text": "288 g"
+    },
+    {
+     "label": "C",
+     "text": "300 g"
+    },
+    {
+     "label": "D",
+     "text": "276 g"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào bài đọc và Bảng 1, xác định tính đúng hoặc sai của các nhận định sau:",
+   "code": "DRIVE50DE42KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 GRAPHENE – VẬT LIỆU CARBON TIỀM NĂNG TRONG NGÀNH XÂY DỰNG Graphene là vật liệu carbon có cấu trúc một lớp nguyên tử sắp xếp theo mạng lục giác. Nhờ khối lượng nhỏ, độ bền cơ học cao và khả năng dẫn điện, dẫn nhiệt tốt, graphene được nghiên cứu cho nhiều ứng dụng như bán dẫn, pin nhiên liệu, cảm biến, sơn phủ và vật liệu lọc. Trong xây dựng, graphene có thể làm phụ gia cho xi măng, bê tông hoặc gạch không nung, qua đó hướng tới vật liệu bền hơn và giảm lượng nguyên liệu truyền thống. Tuy vậy, tiềm năng kỹ thuật không đồng nghĩa với việc sản phẩm đã được ứng dụng đại trà: sản xuất graphene chất lượng ổn định ở quy mô thương mại vẫn là thách thức về giá thành, năng lượng và kiểm soát cấu trúc lớp.\nCó hai hướng tổng hợp phổ biến. Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite; phương pháp từ dưới lên, thường gọi là ngưng tụ hơi hóa học (CVD), đưa khí methane tiếp xúc với bề mặt kim loại để carbon lắng đọng và tạo mạng graphene. CVD có thể tạo vật liệu chất lượng cao nhưng tốc độ sản xuất thấp. Tại Việt Nam, một quy trình thương mại được giới thiệu sử dụng muối làm chất xúc tác, xử lý nguyên liệu giàu carbon ở khoảng 600–800 °C. Theo bài báo, cơ sở Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế; một chu kỳ có thể tạo khoảng 6 kg trong hai ngày, với hơn 90% sản phẩm có độ dày 2–5 lớp.\nGiá bán phụ thuộc đáng kể vào chất lượng và dạng vật liệu. Graphene nanoplatelets được nêu ở mức xấp xỉ 0,1 USD/g, trong khi graphene oxide và graphene oxide khử có thể đắt hơn nhiều. Vì thế, lựa chọn vật liệu cho bê tông không nhất thiết phải dùng loại tinh khiết nhất; yêu cầu kỹ thuật và giá thành phải được cân đối. Khi đánh giá tác động môi trường của một quy trình dùng nguyên liệu giàu carbon, có thể xét riêng phần carbon dư được thu gom và đốt có kiểm soát. Mô hình phản ứng đốt hoàn toàn carbon được biểu diễn như sau:\nC + O2 → CO2 Các số liệu mô phỏng trong bảng dưới đây được xây dựng dựa trên quy trình sản xuất graphene từ mỡ động vật tinh chế. Tỉ lệ carbon dư bị đốt được sử dụng để tính lượng khí thải trong một tình huống giả định.\nGiá trị khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế và tỉ lệ trên 90% graphene dày 2–5 lớp được tham khảo từ bài báo.\n[Bảng 1. Dữ liệu mô phỏng quá trình sản xuất graphene từ các lô nguyên liệu — cột: Lô | Mỡ động vật tinh chế (kg) | Graphene thu được (g) | Tỉ lệ graphene 2–5 lớp (%) | Carbon trong phần dư (g) | Tỉ lệ carbon dư bị đốt (%). P: 1,0 | 200 | 91 | 40 | 85. Q: 1,5 | 300 | 92 | 60 | 85. R: 2,0 | 400 | 94 | 80 | 85. S: 1,2 | 240 | 90,5 | 48 | 85.] [Hình 1. Biểu đồ cột so sánh mỡ động vật tinh chế của các lô: P = 1,0 kg, Q = 1,5 kg, R = 2,0 kg, S = 1,2 kg.]\nNguồn tham khảo: Tia Sáng: “Graphene - Vật liệu giúp ngành xây dựng giảm tác động môi trường” (17/3/2024). https://tiasang.com.vn/graphene-vat-lieu-giup-nganh-xay-dung-giam-tac-dong-moi- truong-5035849.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Theo bài báo, quy trình của Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế.",
+    "Theo Bảng 1, lô R thu được 376 g graphene có cấu trúc 2–5 lớp.",
+    "Phương pháp CVD là phương pháp bóc tách trực tiếp các lớp carbon từ graphite.",
+    "Giá graphene nanoplatelets được bài báo đề cập vào khoảng 0,1 USD/g và có sự phụ thuộc vào chất lượng vật liệu."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành mô tả sau. Phương pháp tổng hợp graphene từ trên xuống dựa trên quá trình [[1]] ; trong khi phương pháp từ dưới lên (CVD) dựa trên quá trình [[2]] .",
+   "code": "DRIVE50DE42KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 GRAPHENE – VẬT LIỆU CARBON TIỀM NĂNG TRONG NGÀNH XÂY DỰNG Graphene là vật liệu carbon có cấu trúc một lớp nguyên tử sắp xếp theo mạng lục giác. Nhờ khối lượng nhỏ, độ bền cơ học cao và khả năng dẫn điện, dẫn nhiệt tốt, graphene được nghiên cứu cho nhiều ứng dụng như bán dẫn, pin nhiên liệu, cảm biến, sơn phủ và vật liệu lọc. Trong xây dựng, graphene có thể làm phụ gia cho xi măng, bê tông hoặc gạch không nung, qua đó hướng tới vật liệu bền hơn và giảm lượng nguyên liệu truyền thống. Tuy vậy, tiềm năng kỹ thuật không đồng nghĩa với việc sản phẩm đã được ứng dụng đại trà: sản xuất graphene chất lượng ổn định ở quy mô thương mại vẫn là thách thức về giá thành, năng lượng và kiểm soát cấu trúc lớp.\nCó hai hướng tổng hợp phổ biến. Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite; phương pháp từ dưới lên, thường gọi là ngưng tụ hơi hóa học (CVD), đưa khí methane tiếp xúc với bề mặt kim loại để carbon lắng đọng và tạo mạng graphene. CVD có thể tạo vật liệu chất lượng cao nhưng tốc độ sản xuất thấp. Tại Việt Nam, một quy trình thương mại được giới thiệu sử dụng muối làm chất xúc tác, xử lý nguyên liệu giàu carbon ở khoảng 600–800 °C. Theo bài báo, cơ sở Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế; một chu kỳ có thể tạo khoảng 6 kg trong hai ngày, với hơn 90% sản phẩm có độ dày 2–5 lớp.\nGiá bán phụ thuộc đáng kể vào chất lượng và dạng vật liệu. Graphene nanoplatelets được nêu ở mức xấp xỉ 0,1 USD/g, trong khi graphene oxide và graphene oxide khử có thể đắt hơn nhiều. Vì thế, lựa chọn vật liệu cho bê tông không nhất thiết phải dùng loại tinh khiết nhất; yêu cầu kỹ thuật và giá thành phải được cân đối. Khi đánh giá tác động môi trường của một quy trình dùng nguyên liệu giàu carbon, có thể xét riêng phần carbon dư được thu gom và đốt có kiểm soát. Mô hình phản ứng đốt hoàn toàn carbon được biểu diễn như sau:\nC + O2 → CO2 Các số liệu mô phỏng trong bảng dưới đây được xây dựng dựa trên quy trình sản xuất graphene từ mỡ động vật tinh chế. Tỉ lệ carbon dư bị đốt được sử dụng để tính lượng khí thải trong một tình huống giả định.\nGiá trị khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế và tỉ lệ trên 90% graphene dày 2–5 lớp được tham khảo từ bài báo.\n[Bảng 1. Dữ liệu mô phỏng quá trình sản xuất graphene từ các lô nguyên liệu — cột: Lô | Mỡ động vật tinh chế (kg) | Graphene thu được (g) | Tỉ lệ graphene 2–5 lớp (%) | Carbon trong phần dư (g) | Tỉ lệ carbon dư bị đốt (%). P: 1,0 | 200 | 91 | 40 | 85. Q: 1,5 | 300 | 92 | 60 | 85. R: 2,0 | 400 | 94 | 80 | 85. S: 1,2 | 240 | 90,5 | 48 | 85.] [Hình 1. Biểu đồ cột so sánh mỡ động vật tinh chế của các lô: P = 1,0 kg, Q = 1,5 kg, R = 2,0 kg, S = 1,2 kg.]\nNguồn tham khảo: Tia Sáng: “Graphene - Vật liệu giúp ngành xây dựng giảm tác động môi trường” (17/3/2024). https://tiasang.com.vn/graphene-vat-lieu-giup-nganh-xay-dung-giam-tac-dong-moi- truong-5035849.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "lắng đọng methane trên bề mặt kim loại",
+    "bóc tách các lớp carbon từ graphite",
+    "đốt graphite trong oxygen",
+    "hòa tan carbon trong nước"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở lô R, giả sử 85% lượng carbon trong phần dư bị đốt cháy hoàn toàn. Khối lượng carbon dioxide thu được gần bằng bao nhiêu? Cho M(C)=12 g/mol, M(CO2)=44 g/mol.",
+   "code": "DRIVE50DE42KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 GRAPHENE – VẬT LIỆU CARBON TIỀM NĂNG TRONG NGÀNH XÂY DỰNG Graphene là vật liệu carbon có cấu trúc một lớp nguyên tử sắp xếp theo mạng lục giác. Nhờ khối lượng nhỏ, độ bền cơ học cao và khả năng dẫn điện, dẫn nhiệt tốt, graphene được nghiên cứu cho nhiều ứng dụng như bán dẫn, pin nhiên liệu, cảm biến, sơn phủ và vật liệu lọc. Trong xây dựng, graphene có thể làm phụ gia cho xi măng, bê tông hoặc gạch không nung, qua đó hướng tới vật liệu bền hơn và giảm lượng nguyên liệu truyền thống. Tuy vậy, tiềm năng kỹ thuật không đồng nghĩa với việc sản phẩm đã được ứng dụng đại trà: sản xuất graphene chất lượng ổn định ở quy mô thương mại vẫn là thách thức về giá thành, năng lượng và kiểm soát cấu trúc lớp.\nCó hai hướng tổng hợp phổ biến. Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite; phương pháp từ dưới lên, thường gọi là ngưng tụ hơi hóa học (CVD), đưa khí methane tiếp xúc với bề mặt kim loại để carbon lắng đọng và tạo mạng graphene. CVD có thể tạo vật liệu chất lượng cao nhưng tốc độ sản xuất thấp. Tại Việt Nam, một quy trình thương mại được giới thiệu sử dụng muối làm chất xúc tác, xử lý nguyên liệu giàu carbon ở khoảng 600–800 °C. Theo bài báo, cơ sở Graphenel có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế; một chu kỳ có thể tạo khoảng 6 kg trong hai ngày, với hơn 90% sản phẩm có độ dày 2–5 lớp.\nGiá bán phụ thuộc đáng kể vào chất lượng và dạng vật liệu. Graphene nanoplatelets được nêu ở mức xấp xỉ 0,1 USD/g, trong khi graphene oxide và graphene oxide khử có thể đắt hơn nhiều. Vì thế, lựa chọn vật liệu cho bê tông không nhất thiết phải dùng loại tinh khiết nhất; yêu cầu kỹ thuật và giá thành phải được cân đối. Khi đánh giá tác động môi trường của một quy trình dùng nguyên liệu giàu carbon, có thể xét riêng phần carbon dư được thu gom và đốt có kiểm soát. Mô hình phản ứng đốt hoàn toàn carbon được biểu diễn như sau:\nC + O2 → CO2 Các số liệu mô phỏng trong bảng dưới đây được xây dựng dựa trên quy trình sản xuất graphene từ mỡ động vật tinh chế. Tỉ lệ carbon dư bị đốt được sử dụng để tính lượng khí thải trong một tình huống giả định.\nGiá trị khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế và tỉ lệ trên 90% graphene dày 2–5 lớp được tham khảo từ bài báo.\n[Bảng 1. Dữ liệu mô phỏng quá trình sản xuất graphene từ các lô nguyên liệu — cột: Lô | Mỡ động vật tinh chế (kg) | Graphene thu được (g) | Tỉ lệ graphene 2–5 lớp (%) | Carbon trong phần dư (g) | Tỉ lệ carbon dư bị đốt (%). P: 1,0 | 200 | 91 | 40 | 85. Q: 1,5 | 300 | 92 | 60 | 85. R: 2,0 | 400 | 94 | 80 | 85. S: 1,2 | 240 | 90,5 | 48 | 85.] [Hình 1. Biểu đồ cột so sánh mỡ động vật tinh chế của các lô: P = 1,0 kg, Q = 1,5 kg, R = 2,0 kg, S = 1,2 kg.]\nNguồn tham khảo: Tia Sáng: “Graphene - Vật liệu giúp ngành xây dựng giảm tác động môi trường” (17/3/2024). https://tiasang.com.vn/graphene-vat-lieu-giup-nganh-xay-dung-giam-tac-dong-moi- truong-5035849.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "249,3 g"
+    },
+    {
+     "label": "B",
+     "text": "293,3 g"
+    },
+    {
+     "label": "C",
+     "text": "68,0 g"
+    },
+    {
+     "label": "D",
+     "text": "220,0 g"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Kết luận nào được thông tin trong bài báo và dữ liệu thí nghiệm hỗ trợ tốt nhất?",
+   "code": "DRIVE50DE42KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 POLYMER DẪN ĐIỆN PEDOT – ĐẤT ĐIỆN SINH HỌC TRONG NÔNG NGHIỆP THỦY CANH eSoil là một dạng đất điện sinh học được nghiên cứu để hỗ trợ cây trồng trong hệ thống thủy canh, nơi rễ phát triển trong dung dịch dinh dưỡng thay vì đất tự nhiên. Vật liệu được giới thiệu gồm các thành phần hữu cơ và polymer dẫn điện PEDOT. Polymer này còn được sử dụng trong một số linh kiện như cảm biến và màn hình OLED. Điểm khác biệt của eSoil là tạo môi trường có khả năng dẫn điện quanh rễ, cho phép áp dụng một điện áp nhỏ nhằm kích thích hoạt động sinh trưởng; bản thân PEDOT không phải là phân bón cung cấp nitơ hay nguyên tố khoáng cho cây.\nTrong thí nghiệm được Tia Sáng thuật lại, cây lúa mạch được trồng trong hệ thống thủy canh có bổ sung eSoil trong 15 ngày. Khi đặt điện áp tối thiểu khoảng 0,5 V, nhóm nghiên cứu ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng. Quá trình xử lý chất dinh dưỡng, đặc biệt là nitơ, cũng được tăng cường. Tuy nhiên, cơ chế chính xác khiến cây phản ứng với kích thích điện vẫn chưa được làm rõ. Kết quả này vì vậy cho thấy tiềm năng của phương pháp trong điều kiện thử nghiệm, chứ chưa chứng minh hiệu quả giống nhau ở mọi loài cây, mọi nồng độ polymer hay mọi chế độ điện áp.\nVề mặt hóa học, PEDOT được tạo từ monomer EDOT thông qua quá trình trùng hợp oxi hóa. Để phục vụ bài toán định lượng, có thể dùng mô hình giản lược trong đó mỗi mắt xích polymer hình thành từ một phân tử EDOT và giải phóng hai proton cùng hai electron. Khối lượng mol gần đúng của EDOT là 144 g/mol, còn mắt xích lặp lại trong PEDOT là 140 g/mol. Các số liệu ở bảng dưới đây là một bộ thí nghiệm mô phỏng nhằm so sánh ảnh hưởng đồng thời của điện áp và hàm lượng PEDOT; chúng không phải số liệu gốc của bài báo. Mức tăng hấp thu nitơ được biểu diễn tương đối so với đối chứng.\nnC6H6O2S → (C6H4O2S)n + 2nH+ + 2ne− Hiệu suất trùng hợp trong mô hình được giả định là 85%. Khối lượng eSoil và hàm lượng PEDOT trong từng mẫu được trình bày trong Bảng 2, dùng làm cơ sở cho các phép tính về lượng polymer và monomer cần thiết.\nKhối lượng mẻ, hiệu suất trùng hợp và mức tăng hấp thu nitơ được giả định. Phương trình trùng hợp là mô hình giản lược phục vụ tính toán.\n[Bảng 2. Dữ liệu mô phỏng về ảnh hưởng của điện áp và hàm lượng PEDOT đến sinh trưởng của cây — cột: Mẫu | Điện áp (V) | Hàm lượng PEDOT (%) | Khối lượng eSoil (kg) | Hiệu suất trùng hợp (%) | Mức tăng trưởng sau 15 ngày (%) | Mức tăng hấp thu nitơ (%). P: 0,4 | 0,6 | 2,0 | 85 | 20 | 8. Q: 0,5 | 0,8 | 2,5 | 85 | 50 | 18. R: 0,6 | 1,0 | 2,0 | 85 | 55 | 22. S: 0,5 | 1,2 | 2,0 | 85 | 48 | 16.] [Hình 2. Biểu đồ cột so sánh mức tăng trưởng sau 15 ngày của các mẫu: P = 20%, Q = 50%, R = 55%, S = 48%.]\nNguồn tham khảo: Tia Sáng: “Đất điện sinh học” thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50% (12/1/2024). https://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mọi loài thực vật đều tăng trưởng 50% khi bổ sung PEDOT vào môi trường thủy canh."
+    },
+    {
+     "label": "B",
+     "text": "PEDOT trực tiếp cung cấp nitơ cho rễ nên có thể thay thế hoàn toàn dung dịch dinh dưỡng."
+    },
+    {
+     "label": "C",
+     "text": "Kết quả nghiên cứu ủng hộ tiềm năng của eSoil trong điều kiện thử nghiệm, nhưng cơ chế tác động của kích thích điện và khả năng ứng dụng trên các loài cây khác vẫn cần được nghiên cứu thêm."
+    },
+    {
+     "label": "D",
+     "text": "Điện áp 0,4 V đã được chứng minh là ngưỡng tối ưu cho mọi loại cây trồng."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Tính trung bình cộng mức tăng trưởng của ba mẫu Q, R và S theo Bảng 2.",
+   "code": "DRIVE50DE42KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 POLYMER DẪN ĐIỆN PEDOT – ĐẤT ĐIỆN SINH HỌC TRONG NÔNG NGHIỆP THỦY CANH eSoil là một dạng đất điện sinh học được nghiên cứu để hỗ trợ cây trồng trong hệ thống thủy canh, nơi rễ phát triển trong dung dịch dinh dưỡng thay vì đất tự nhiên. Vật liệu được giới thiệu gồm các thành phần hữu cơ và polymer dẫn điện PEDOT. Polymer này còn được sử dụng trong một số linh kiện như cảm biến và màn hình OLED. Điểm khác biệt của eSoil là tạo môi trường có khả năng dẫn điện quanh rễ, cho phép áp dụng một điện áp nhỏ nhằm kích thích hoạt động sinh trưởng; bản thân PEDOT không phải là phân bón cung cấp nitơ hay nguyên tố khoáng cho cây.\nTrong thí nghiệm được Tia Sáng thuật lại, cây lúa mạch được trồng trong hệ thống thủy canh có bổ sung eSoil trong 15 ngày. Khi đặt điện áp tối thiểu khoảng 0,5 V, nhóm nghiên cứu ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng. Quá trình xử lý chất dinh dưỡng, đặc biệt là nitơ, cũng được tăng cường. Tuy nhiên, cơ chế chính xác khiến cây phản ứng với kích thích điện vẫn chưa được làm rõ. Kết quả này vì vậy cho thấy tiềm năng của phương pháp trong điều kiện thử nghiệm, chứ chưa chứng minh hiệu quả giống nhau ở mọi loài cây, mọi nồng độ polymer hay mọi chế độ điện áp.\nVề mặt hóa học, PEDOT được tạo từ monomer EDOT thông qua quá trình trùng hợp oxi hóa. Để phục vụ bài toán định lượng, có thể dùng mô hình giản lược trong đó mỗi mắt xích polymer hình thành từ một phân tử EDOT và giải phóng hai proton cùng hai electron. Khối lượng mol gần đúng của EDOT là 144 g/mol, còn mắt xích lặp lại trong PEDOT là 140 g/mol. Các số liệu ở bảng dưới đây là một bộ thí nghiệm mô phỏng nhằm so sánh ảnh hưởng đồng thời của điện áp và hàm lượng PEDOT; chúng không phải số liệu gốc của bài báo. Mức tăng hấp thu nitơ được biểu diễn tương đối so với đối chứng.\nnC6H6O2S → (C6H4O2S)n + 2nH+ + 2ne− Hiệu suất trùng hợp trong mô hình được giả định là 85%. Khối lượng eSoil và hàm lượng PEDOT trong từng mẫu được trình bày trong Bảng 2, dùng làm cơ sở cho các phép tính về lượng polymer và monomer cần thiết.\nKhối lượng mẻ, hiệu suất trùng hợp và mức tăng hấp thu nitơ được giả định. Phương trình trùng hợp là mô hình giản lược phục vụ tính toán.\n[Bảng 2. Dữ liệu mô phỏng về ảnh hưởng của điện áp và hàm lượng PEDOT đến sinh trưởng của cây — cột: Mẫu | Điện áp (V) | Hàm lượng PEDOT (%) | Khối lượng eSoil (kg) | Hiệu suất trùng hợp (%) | Mức tăng trưởng sau 15 ngày (%) | Mức tăng hấp thu nitơ (%). P: 0,4 | 0,6 | 2,0 | 85 | 20 | 8. Q: 0,5 | 0,8 | 2,5 | 85 | 50 | 18. R: 0,6 | 1,0 | 2,0 | 85 | 55 | 22. S: 0,5 | 1,2 | 2,0 | 85 | 48 | 16.] [Hình 2. Biểu đồ cột so sánh mức tăng trưởng sau 15 ngày của các mẫu: P = 20%, Q = 50%, R = 55%, S = 48%.]\nNguồn tham khảo: Tia Sáng: “Đất điện sinh học” thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50% (12/1/2024). https://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "51%"
+    },
+    {
+     "label": "B",
+     "text": "50%"
+    },
+    {
+     "label": "C",
+     "text": "52%"
+    },
+    {
+     "label": "D",
+     "text": "49%"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào Bảng 2, xác định tính đúng hoặc sai của các nhận định sau:",
+   "code": "DRIVE50DE42KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 POLYMER DẪN ĐIỆN PEDOT – ĐẤT ĐIỆN SINH HỌC TRONG NÔNG NGHIỆP THỦY CANH eSoil là một dạng đất điện sinh học được nghiên cứu để hỗ trợ cây trồng trong hệ thống thủy canh, nơi rễ phát triển trong dung dịch dinh dưỡng thay vì đất tự nhiên. Vật liệu được giới thiệu gồm các thành phần hữu cơ và polymer dẫn điện PEDOT. Polymer này còn được sử dụng trong một số linh kiện như cảm biến và màn hình OLED. Điểm khác biệt của eSoil là tạo môi trường có khả năng dẫn điện quanh rễ, cho phép áp dụng một điện áp nhỏ nhằm kích thích hoạt động sinh trưởng; bản thân PEDOT không phải là phân bón cung cấp nitơ hay nguyên tố khoáng cho cây.\nTrong thí nghiệm được Tia Sáng thuật lại, cây lúa mạch được trồng trong hệ thống thủy canh có bổ sung eSoil trong 15 ngày. Khi đặt điện áp tối thiểu khoảng 0,5 V, nhóm nghiên cứu ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng. Quá trình xử lý chất dinh dưỡng, đặc biệt là nitơ, cũng được tăng cường. Tuy nhiên, cơ chế chính xác khiến cây phản ứng với kích thích điện vẫn chưa được làm rõ. Kết quả này vì vậy cho thấy tiềm năng của phương pháp trong điều kiện thử nghiệm, chứ chưa chứng minh hiệu quả giống nhau ở mọi loài cây, mọi nồng độ polymer hay mọi chế độ điện áp.\nVề mặt hóa học, PEDOT được tạo từ monomer EDOT thông qua quá trình trùng hợp oxi hóa. Để phục vụ bài toán định lượng, có thể dùng mô hình giản lược trong đó mỗi mắt xích polymer hình thành từ một phân tử EDOT và giải phóng hai proton cùng hai electron. Khối lượng mol gần đúng của EDOT là 144 g/mol, còn mắt xích lặp lại trong PEDOT là 140 g/mol. Các số liệu ở bảng dưới đây là một bộ thí nghiệm mô phỏng nhằm so sánh ảnh hưởng đồng thời của điện áp và hàm lượng PEDOT; chúng không phải số liệu gốc của bài báo. Mức tăng hấp thu nitơ được biểu diễn tương đối so với đối chứng.\nnC6H6O2S → (C6H4O2S)n + 2nH+ + 2ne− Hiệu suất trùng hợp trong mô hình được giả định là 85%. Khối lượng eSoil và hàm lượng PEDOT trong từng mẫu được trình bày trong Bảng 2, dùng làm cơ sở cho các phép tính về lượng polymer và monomer cần thiết.\nKhối lượng mẻ, hiệu suất trùng hợp và mức tăng hấp thu nitơ được giả định. Phương trình trùng hợp là mô hình giản lược phục vụ tính toán.\n[Bảng 2. Dữ liệu mô phỏng về ảnh hưởng của điện áp và hàm lượng PEDOT đến sinh trưởng của cây — cột: Mẫu | Điện áp (V) | Hàm lượng PEDOT (%) | Khối lượng eSoil (kg) | Hiệu suất trùng hợp (%) | Mức tăng trưởng sau 15 ngày (%) | Mức tăng hấp thu nitơ (%). P: 0,4 | 0,6 | 2,0 | 85 | 20 | 8. Q: 0,5 | 0,8 | 2,5 | 85 | 50 | 18. R: 0,6 | 1,0 | 2,0 | 85 | 55 | 22. S: 0,5 | 1,2 | 2,0 | 85 | 48 | 16.] [Hình 2. Biểu đồ cột so sánh mức tăng trưởng sau 15 ngày của các mẫu: P = 20%, Q = 50%, R = 55%, S = 48%.]\nNguồn tham khảo: Tia Sáng: “Đất điện sinh học” thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50% (12/1/2024). https://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẫu P được thử nghiệm ở điện áp 0,4 V và có mức tăng trưởng 20%.",
+    "Mẫu Q có điện áp 0,5 V và mức tăng trưởng 50%.",
+    "Trung bình cộng mức tăng trưởng của các mẫu Q, R và S đúng bằng 50%.",
+    "Mức tăng trưởng của mẫu S thấp hơn mức tăng trưởng của mẫu Q."
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành nhận định về phương trình trùng hợp PEDOT.\nTheo phương trình mô hình, khi có n mol monomer EDOT tham gia phản ứng, số mol proton được giải phóng là [[1]] và số mol electron được giải phóng là [[2]] .",
+   "code": "DRIVE50DE42KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 POLYMER DẪN ĐIỆN PEDOT – ĐẤT ĐIỆN SINH HỌC TRONG NÔNG NGHIỆP THỦY CANH eSoil là một dạng đất điện sinh học được nghiên cứu để hỗ trợ cây trồng trong hệ thống thủy canh, nơi rễ phát triển trong dung dịch dinh dưỡng thay vì đất tự nhiên. Vật liệu được giới thiệu gồm các thành phần hữu cơ và polymer dẫn điện PEDOT. Polymer này còn được sử dụng trong một số linh kiện như cảm biến và màn hình OLED. Điểm khác biệt của eSoil là tạo môi trường có khả năng dẫn điện quanh rễ, cho phép áp dụng một điện áp nhỏ nhằm kích thích hoạt động sinh trưởng; bản thân PEDOT không phải là phân bón cung cấp nitơ hay nguyên tố khoáng cho cây.\nTrong thí nghiệm được Tia Sáng thuật lại, cây lúa mạch được trồng trong hệ thống thủy canh có bổ sung eSoil trong 15 ngày. Khi đặt điện áp tối thiểu khoảng 0,5 V, nhóm nghiên cứu ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng. Quá trình xử lý chất dinh dưỡng, đặc biệt là nitơ, cũng được tăng cường. Tuy nhiên, cơ chế chính xác khiến cây phản ứng với kích thích điện vẫn chưa được làm rõ. Kết quả này vì vậy cho thấy tiềm năng của phương pháp trong điều kiện thử nghiệm, chứ chưa chứng minh hiệu quả giống nhau ở mọi loài cây, mọi nồng độ polymer hay mọi chế độ điện áp.\nVề mặt hóa học, PEDOT được tạo từ monomer EDOT thông qua quá trình trùng hợp oxi hóa. Để phục vụ bài toán định lượng, có thể dùng mô hình giản lược trong đó mỗi mắt xích polymer hình thành từ một phân tử EDOT và giải phóng hai proton cùng hai electron. Khối lượng mol gần đúng của EDOT là 144 g/mol, còn mắt xích lặp lại trong PEDOT là 140 g/mol. Các số liệu ở bảng dưới đây là một bộ thí nghiệm mô phỏng nhằm so sánh ảnh hưởng đồng thời của điện áp và hàm lượng PEDOT; chúng không phải số liệu gốc của bài báo. Mức tăng hấp thu nitơ được biểu diễn tương đối so với đối chứng.\nnC6H6O2S → (C6H4O2S)n + 2nH+ + 2ne− Hiệu suất trùng hợp trong mô hình được giả định là 85%. Khối lượng eSoil và hàm lượng PEDOT trong từng mẫu được trình bày trong Bảng 2, dùng làm cơ sở cho các phép tính về lượng polymer và monomer cần thiết.\nKhối lượng mẻ, hiệu suất trùng hợp và mức tăng hấp thu nitơ được giả định. Phương trình trùng hợp là mô hình giản lược phục vụ tính toán.\n[Bảng 2. Dữ liệu mô phỏng về ảnh hưởng của điện áp và hàm lượng PEDOT đến sinh trưởng của cây — cột: Mẫu | Điện áp (V) | Hàm lượng PEDOT (%) | Khối lượng eSoil (kg) | Hiệu suất trùng hợp (%) | Mức tăng trưởng sau 15 ngày (%) | Mức tăng hấp thu nitơ (%). P: 0,4 | 0,6 | 2,0 | 85 | 20 | 8. Q: 0,5 | 0,8 | 2,5 | 85 | 50 | 18. R: 0,6 | 1,0 | 2,0 | 85 | 55 | 22. S: 0,5 | 1,2 | 2,0 | 85 | 48 | 16.] [Hình 2. Biểu đồ cột so sánh mức tăng trưởng sau 15 ngày của các mẫu: P = 20%, Q = 50%, R = 55%, S = 48%.]\nNguồn tham khảo: Tia Sáng: “Đất điện sinh học” thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50% (12/1/2024). https://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "2n mol",
+    "n mol",
+    "4n mol",
+    "n/2 mol"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào mẫu Q trong Bảng 2, một mẻ eSoil có khối lượng 2,5 kg và chứa 0,8% PEDOT theo khối lượng. Biết hiệu suất trùng hợp là 85%, M(EDOT)=144 g/mol và khối\nlượng mol của mắt xích PEDOT là 140 g/mol. Khối lượng EDOT tối thiểu cần đưa vào phản ứng gần bằng bao nhiêu để thu được lượng PEDOT yêu cầu?",
+   "code": "DRIVE50DE42KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 POLYMER DẪN ĐIỆN PEDOT – ĐẤT ĐIỆN SINH HỌC TRONG NÔNG NGHIỆP THỦY CANH eSoil là một dạng đất điện sinh học được nghiên cứu để hỗ trợ cây trồng trong hệ thống thủy canh, nơi rễ phát triển trong dung dịch dinh dưỡng thay vì đất tự nhiên. Vật liệu được giới thiệu gồm các thành phần hữu cơ và polymer dẫn điện PEDOT. Polymer này còn được sử dụng trong một số linh kiện như cảm biến và màn hình OLED. Điểm khác biệt của eSoil là tạo môi trường có khả năng dẫn điện quanh rễ, cho phép áp dụng một điện áp nhỏ nhằm kích thích hoạt động sinh trưởng; bản thân PEDOT không phải là phân bón cung cấp nitơ hay nguyên tố khoáng cho cây.\nTrong thí nghiệm được Tia Sáng thuật lại, cây lúa mạch được trồng trong hệ thống thủy canh có bổ sung eSoil trong 15 ngày. Khi đặt điện áp tối thiểu khoảng 0,5 V, nhóm nghiên cứu ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng. Quá trình xử lý chất dinh dưỡng, đặc biệt là nitơ, cũng được tăng cường. Tuy nhiên, cơ chế chính xác khiến cây phản ứng với kích thích điện vẫn chưa được làm rõ. Kết quả này vì vậy cho thấy tiềm năng của phương pháp trong điều kiện thử nghiệm, chứ chưa chứng minh hiệu quả giống nhau ở mọi loài cây, mọi nồng độ polymer hay mọi chế độ điện áp.\nVề mặt hóa học, PEDOT được tạo từ monomer EDOT thông qua quá trình trùng hợp oxi hóa. Để phục vụ bài toán định lượng, có thể dùng mô hình giản lược trong đó mỗi mắt xích polymer hình thành từ một phân tử EDOT và giải phóng hai proton cùng hai electron. Khối lượng mol gần đúng của EDOT là 144 g/mol, còn mắt xích lặp lại trong PEDOT là 140 g/mol. Các số liệu ở bảng dưới đây là một bộ thí nghiệm mô phỏng nhằm so sánh ảnh hưởng đồng thời của điện áp và hàm lượng PEDOT; chúng không phải số liệu gốc của bài báo. Mức tăng hấp thu nitơ được biểu diễn tương đối so với đối chứng.\nnC6H6O2S → (C6H4O2S)n + 2nH+ + 2ne− Hiệu suất trùng hợp trong mô hình được giả định là 85%. Khối lượng eSoil và hàm lượng PEDOT trong từng mẫu được trình bày trong Bảng 2, dùng làm cơ sở cho các phép tính về lượng polymer và monomer cần thiết.\nKhối lượng mẻ, hiệu suất trùng hợp và mức tăng hấp thu nitơ được giả định. Phương trình trùng hợp là mô hình giản lược phục vụ tính toán.\n[Bảng 2. Dữ liệu mô phỏng về ảnh hưởng của điện áp và hàm lượng PEDOT đến sinh trưởng của cây — cột: Mẫu | Điện áp (V) | Hàm lượng PEDOT (%) | Khối lượng eSoil (kg) | Hiệu suất trùng hợp (%) | Mức tăng trưởng sau 15 ngày (%) | Mức tăng hấp thu nitơ (%). P: 0,4 | 0,6 | 2,0 | 85 | 20 | 8. Q: 0,5 | 0,8 | 2,5 | 85 | 50 | 18. R: 0,6 | 1,0 | 2,0 | 85 | 55 | 22. S: 0,5 | 1,2 | 2,0 | 85 | 48 | 16.] [Hình 2. Biểu đồ cột so sánh mức tăng trưởng sau 15 ngày của các mẫu: P = 20%, Q = 50%, R = 55%, S = 48%.]\nNguồn tham khảo: Tia Sáng: “Đất điện sinh học” thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50% (12/1/2024). https://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20,57 g"
+    },
+    {
+     "label": "B",
+     "text": "23,53 g"
+    },
+    {
+     "label": "C",
+     "text": "24,00 g"
+    },
+    {
+     "label": "D",
+     "text": "24,20 g"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phản ánh chính xác nhất bản chất và giới hạn của phương pháp xử lý kháng sinh được giới thiệu trong bài báo?",
+   "code": "DRIVE50DE42KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 NANO NHÔM OXIT BIẾN TÍNH POLYMER – HẤP PHỤ KHÁNG SINH TRONG NƯỚC THẢI Một hướng xử lý nước thải y tế là dùng vật liệu rắn có bề mặt hoạt hóa để hấp phụ kháng sinh trước khi thu hồi chất ô nhiễm. Bài viết của Tia Sáng giới thiệu nghiên cứu biến tính bề mặt nano alpha-nhôm oxit bằng polymer polystyrene sulfonat (PSS), nhằm tăng khả năng loại bỏ ciprofloxacin (CIP), một kháng sinh thuộc nhóm fluoroquinolone. Theo nhóm nghiên cứu, nhôm oxit chưa biến tính thường hấp phụ kém chọn lọc hơn do phải cạnh tranh với các chất hòa tan, vi khuẩn và tạp chất khác trong nước. Việc phủ PSS làm thay đổi tính chất bề mặt, giúp tăng khả năng giữ phân tử kháng sinh.\nKhác với phương pháp oxi hóa có thể tạo ra sản phẩm phụ, hấp phụ giữ chất ô nhiễm trên bề mặt vật liệu; sau đó, vật liệu có thể được thu gom để xử lý tập trung. Bài báo cho biết thí nghiệm trong phòng thí nghiệm đạt hiệu quả tới 97,8%, thời gian xử lý khoảng hai giờ; thử nghiệm với nước thải bệnh viện cho hiệu quả trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng, đồng thời được thử nghiệm với nước thải dệt nhuộm và đạt hiệu quả hấp phụ tới 98%. Những con số này phản ánh các điều kiện thí nghiệm cụ thể, không có nghĩa mọi loại nước thải đều đạt cùng hiệu suất.\nĐể xây dựng mô hình tính toán, giả sử môi trường đủ axit để CIP tồn tại chủ yếu ở dạng cation CIP +. Nhóm sulfonate của PSS có thể tham gia trao đổi ion theo phương trình dưới đây; trong mô hình đơn giản, mỗi vị trí sulfonate đang hoạt động giữ tối đa một ion CIP +. Đây là giả định tỉ lượng phục vụ bài toán, không phải mô tả đầy đủ mọi cơ chế hấp phụ thực tế. Khối lượng mol của CIP được lấy bằng 331 g/mol. Bảng 3 là số liệu mô phỏng cho bốn mẫu nước thải và vật liệu, trong đó sức chứa vị trí hoạt động và tỉ lệ còn duy trì sau ba lần tái sử dụng được quy ước để tính toán.\nPSS−SO3 Na+CIP + ⇌PSS−SO− + 3 ⋅CIP +Na +\nTrong mô hình, một mol vị trí sulfonate hoạt động có khả năng liên kết tối đa với một mol CIP. Khi vật liệu được tái sử dụng, sức chứa hấp phụ giảm theo tỉ lệ vị trí hoạt động còn duy trì trong bảng. Có thể sử dụng dữ liệu này để đánh giá lượng kháng sinh bị giữ lại, nồng độ còn dư và liều vật liệu cần thiết để đạt hiệu quả xử lý mục tiêu.\nGiá trị 97,8% được sử dụng làm mốc tham chiếu từ bài báo; liều vật liệu, sức chứa vị trí sulfonate và tỉ lệ duy trì sau tái sử dụng là giả định. Mô hình liên kết 1:1 giữa vị trí sulfonate và CIP chỉ phục vụ tính toán, không đại diện đầy đủ cơ chế hấp phụ thực nghiệm.\n[Bảng 3. Dữ liệu mô phỏng về hấp phụ ciprofloxacin bằng vật liệu nano nhôm oxit biến tính PSS — cột: Mẫu | Thể tích nước thải (L) | Nồng độ CIP ban đầu (mg/L) | Liều vật liệu (g/L) | Hiệu suất hấp phụ lần đầu (%) | Sức chứa vị trí sulfonate (mmol/g) | Tỉ lệ vị trí còn hoạt động sau 3 lần tái sử dụng (%). P: 100 | 80 | 0,40 | 97,8 | 0,60 | 93. Q: 120 | 100 | 0,50 | 97,8 | 0,65 | 91. R: 200 | 150 | 0,60 | 97,8 | 0,75 | 92. S: 250 | 120 | 0,55 | 95,0 | 0,70 | 94.] [Hình 3. Biểu đồ cột so sánh thể tích nước thải của các mẫu: P = 100 L, Q = 120 L, R = 200 L, S = 250 L.]\nNguồn tham khảo: Tia Sáng: “Sinh viên có bài báo về vật liệu mới đăng trên tạp chí Q1” (23/4/2020). https://tiasang.com.vn/sinh-vien-co-bai-bao-ve-vat-lieu-moi-dang-tren-tap-chi-q1- 5024954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương pháp sử dụng phản ứng oxi hóa để phân hủy hoàn toàn CIP thành các chất vô hại nên không cần thu hồi vật liệu."
+    },
+    {
+     "label": "B",
+     "text": "CIP được giữ lại trên bề mặt vật liệu bằng quá trình hấp phụ, sau đó vật liệu có thể được thu gom để xử lý; hiệu suất gần 100% trong phòng thí nghiệm không đồng nghĩa mọi nước thải bệnh viện đều đạt hiệu suất này."
+    },
+    {
+     "label": "C",
+     "text": "Phương pháp vi sinh xử lý nước thải mất khoảng hai giờ, trong khi phương pháp hấp phụ cần khoảng một ngày."
+    },
+    {
+     "label": "D",
+     "text": "Sau ba lần tái sử dụng, vật liệu nano nhôm oxit biến tính mất hoàn toàn khả năng hấp phụ kháng sinh."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, xét mẫu P. Dung lượng hấp phụ trung bình của vật liệu, tính bằng miligam CIP trên mỗi gam vật liệu, gần bằng bao nhiêu? Giả sử hiệu suất hấp phụ lần đầu đúng bằng giá trị ghi trong bảng.",
+   "code": "DRIVE50DE42KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 NANO NHÔM OXIT BIẾN TÍNH POLYMER – HẤP PHỤ KHÁNG SINH TRONG NƯỚC THẢI Một hướng xử lý nước thải y tế là dùng vật liệu rắn có bề mặt hoạt hóa để hấp phụ kháng sinh trước khi thu hồi chất ô nhiễm. Bài viết của Tia Sáng giới thiệu nghiên cứu biến tính bề mặt nano alpha-nhôm oxit bằng polymer polystyrene sulfonat (PSS), nhằm tăng khả năng loại bỏ ciprofloxacin (CIP), một kháng sinh thuộc nhóm fluoroquinolone. Theo nhóm nghiên cứu, nhôm oxit chưa biến tính thường hấp phụ kém chọn lọc hơn do phải cạnh tranh với các chất hòa tan, vi khuẩn và tạp chất khác trong nước. Việc phủ PSS làm thay đổi tính chất bề mặt, giúp tăng khả năng giữ phân tử kháng sinh.\nKhác với phương pháp oxi hóa có thể tạo ra sản phẩm phụ, hấp phụ giữ chất ô nhiễm trên bề mặt vật liệu; sau đó, vật liệu có thể được thu gom để xử lý tập trung. Bài báo cho biết thí nghiệm trong phòng thí nghiệm đạt hiệu quả tới 97,8%, thời gian xử lý khoảng hai giờ; thử nghiệm với nước thải bệnh viện cho hiệu quả trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng, đồng thời được thử nghiệm với nước thải dệt nhuộm và đạt hiệu quả hấp phụ tới 98%. Những con số này phản ánh các điều kiện thí nghiệm cụ thể, không có nghĩa mọi loại nước thải đều đạt cùng hiệu suất.\nĐể xây dựng mô hình tính toán, giả sử môi trường đủ axit để CIP tồn tại chủ yếu ở dạng cation CIP +. Nhóm sulfonate của PSS có thể tham gia trao đổi ion theo phương trình dưới đây; trong mô hình đơn giản, mỗi vị trí sulfonate đang hoạt động giữ tối đa một ion CIP +. Đây là giả định tỉ lượng phục vụ bài toán, không phải mô tả đầy đủ mọi cơ chế hấp phụ thực tế. Khối lượng mol của CIP được lấy bằng 331 g/mol. Bảng 3 là số liệu mô phỏng cho bốn mẫu nước thải và vật liệu, trong đó sức chứa vị trí hoạt động và tỉ lệ còn duy trì sau ba lần tái sử dụng được quy ước để tính toán.\nPSS−SO3 Na+CIP + ⇌PSS−SO− + 3 ⋅CIP +Na +\nTrong mô hình, một mol vị trí sulfonate hoạt động có khả năng liên kết tối đa với một mol CIP. Khi vật liệu được tái sử dụng, sức chứa hấp phụ giảm theo tỉ lệ vị trí hoạt động còn duy trì trong bảng. Có thể sử dụng dữ liệu này để đánh giá lượng kháng sinh bị giữ lại, nồng độ còn dư và liều vật liệu cần thiết để đạt hiệu quả xử lý mục tiêu.\nGiá trị 97,8% được sử dụng làm mốc tham chiếu từ bài báo; liều vật liệu, sức chứa vị trí sulfonate và tỉ lệ duy trì sau tái sử dụng là giả định. Mô hình liên kết 1:1 giữa vị trí sulfonate và CIP chỉ phục vụ tính toán, không đại diện đầy đủ cơ chế hấp phụ thực nghiệm.\n[Bảng 3. Dữ liệu mô phỏng về hấp phụ ciprofloxacin bằng vật liệu nano nhôm oxit biến tính PSS — cột: Mẫu | Thể tích nước thải (L) | Nồng độ CIP ban đầu (mg/L) | Liều vật liệu (g/L) | Hiệu suất hấp phụ lần đầu (%) | Sức chứa vị trí sulfonate (mmol/g) | Tỉ lệ vị trí còn hoạt động sau 3 lần tái sử dụng (%). P: 100 | 80 | 0,40 | 97,8 | 0,60 | 93. Q: 120 | 100 | 0,50 | 97,8 | 0,65 | 91. R: 200 | 150 | 0,60 | 97,8 | 0,75 | 92. S: 250 | 120 | 0,55 | 95,0 | 0,70 | 94.] [Hình 3. Biểu đồ cột so sánh thể tích nước thải của các mẫu: P = 100 L, Q = 120 L, R = 200 L, S = 250 L.]\nNguồn tham khảo: Tia Sáng: “Sinh viên có bài báo về vật liệu mới đăng trên tạp chí Q1” (23/4/2020). https://tiasang.com.vn/sinh-vien-co-bai-bao-ve-vat-lieu-moi-dang-tren-tap-chi-q1- 5024954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "78,24 mg/g"
+    },
+    {
+     "label": "B",
+     "text": "198,6 mg/g"
+    },
+    {
+     "label": "C",
+     "text": "195,6 mg/g"
+    },
+    {
+     "label": "D",
+     "text": "204,4 mg/g"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẫu R. Sau ba lần tái sử dụng, chỉ 92% vị trí sulfonate ban đầu còn hoạt động. Mỗi vị trí còn hoạt động liên kết tối đa với một ion CIP +. Giả sử tất cả vị trí còn hoạt động đều được bão hòa và không có cơ chế hấp phụ khác. Nồng độ CIP còn lại trong nước sau xử lý gần nhất với giá trị nào?",
+   "code": "DRIVE50DE42KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 NANO NHÔM OXIT BIẾN TÍNH POLYMER – HẤP PHỤ KHÁNG SINH TRONG NƯỚC THẢI Một hướng xử lý nước thải y tế là dùng vật liệu rắn có bề mặt hoạt hóa để hấp phụ kháng sinh trước khi thu hồi chất ô nhiễm. Bài viết của Tia Sáng giới thiệu nghiên cứu biến tính bề mặt nano alpha-nhôm oxit bằng polymer polystyrene sulfonat (PSS), nhằm tăng khả năng loại bỏ ciprofloxacin (CIP), một kháng sinh thuộc nhóm fluoroquinolone. Theo nhóm nghiên cứu, nhôm oxit chưa biến tính thường hấp phụ kém chọn lọc hơn do phải cạnh tranh với các chất hòa tan, vi khuẩn và tạp chất khác trong nước. Việc phủ PSS làm thay đổi tính chất bề mặt, giúp tăng khả năng giữ phân tử kháng sinh.\nKhác với phương pháp oxi hóa có thể tạo ra sản phẩm phụ, hấp phụ giữ chất ô nhiễm trên bề mặt vật liệu; sau đó, vật liệu có thể được thu gom để xử lý tập trung. Bài báo cho biết thí nghiệm trong phòng thí nghiệm đạt hiệu quả tới 97,8%, thời gian xử lý khoảng hai giờ; thử nghiệm với nước thải bệnh viện cho hiệu quả trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng, đồng thời được thử nghiệm với nước thải dệt nhuộm và đạt hiệu quả hấp phụ tới 98%. Những con số này phản ánh các điều kiện thí nghiệm cụ thể, không có nghĩa mọi loại nước thải đều đạt cùng hiệu suất.\nĐể xây dựng mô hình tính toán, giả sử môi trường đủ axit để CIP tồn tại chủ yếu ở dạng cation CIP +. Nhóm sulfonate của PSS có thể tham gia trao đổi ion theo phương trình dưới đây; trong mô hình đơn giản, mỗi vị trí sulfonate đang hoạt động giữ tối đa một ion CIP +. Đây là giả định tỉ lượng phục vụ bài toán, không phải mô tả đầy đủ mọi cơ chế hấp phụ thực tế. Khối lượng mol của CIP được lấy bằng 331 g/mol. Bảng 3 là số liệu mô phỏng cho bốn mẫu nước thải và vật liệu, trong đó sức chứa vị trí hoạt động và tỉ lệ còn duy trì sau ba lần tái sử dụng được quy ước để tính toán.\nPSS−SO3 Na+CIP + ⇌PSS−SO− + 3 ⋅CIP +Na +\nTrong mô hình, một mol vị trí sulfonate hoạt động có khả năng liên kết tối đa với một mol CIP. Khi vật liệu được tái sử dụng, sức chứa hấp phụ giảm theo tỉ lệ vị trí hoạt động còn duy trì trong bảng. Có thể sử dụng dữ liệu này để đánh giá lượng kháng sinh bị giữ lại, nồng độ còn dư và liều vật liệu cần thiết để đạt hiệu quả xử lý mục tiêu.\nGiá trị 97,8% được sử dụng làm mốc tham chiếu từ bài báo; liều vật liệu, sức chứa vị trí sulfonate và tỉ lệ duy trì sau tái sử dụng là giả định. Mô hình liên kết 1:1 giữa vị trí sulfonate và CIP chỉ phục vụ tính toán, không đại diện đầy đủ cơ chế hấp phụ thực nghiệm.\n[Bảng 3. Dữ liệu mô phỏng về hấp phụ ciprofloxacin bằng vật liệu nano nhôm oxit biến tính PSS — cột: Mẫu | Thể tích nước thải (L) | Nồng độ CIP ban đầu (mg/L) | Liều vật liệu (g/L) | Hiệu suất hấp phụ lần đầu (%) | Sức chứa vị trí sulfonate (mmol/g) | Tỉ lệ vị trí còn hoạt động sau 3 lần tái sử dụng (%). P: 100 | 80 | 0,40 | 97,8 | 0,60 | 93. Q: 120 | 100 | 0,50 | 97,8 | 0,65 | 91. R: 200 | 150 | 0,60 | 97,8 | 0,75 | 92. S: 250 | 120 | 0,55 | 95,0 | 0,70 | 94.] [Hình 3. Biểu đồ cột so sánh thể tích nước thải của các mẫu: P = 100 L, Q = 120 L, R = 200 L, S = 250 L.]\nNguồn tham khảo: Tia Sáng: “Sinh viên có bài báo về vật liệu mới đăng trên tạp chí Q1” (23/4/2020). https://tiasang.com.vn/sinh-vien-co-bai-bao-ve-vat-lieu-moi-dang-tren-tap-chi-q1- 5024954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,59 mg/L"
+    },
+    {
+     "label": "B",
+     "text": "3,30 mg/L"
+    },
+    {
+     "label": "C",
+     "text": "27,41 mg/L"
+    },
+    {
+     "label": "D",
+     "text": "12,97 mg/L"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét mẫu Q trong Bảng 3. Giả sử sau ba lần tái sử dụng, các vị trí sulfonate còn hoạt động đều liên kết với CIP theo tỉ lệ mol 1:1. Xác định tính đúng hoặc sai của các nhận định sau:",
+   "code": "DRIVE50DE42KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 NANO NHÔM OXIT BIẾN TÍNH POLYMER – HẤP PHỤ KHÁNG SINH TRONG NƯỚC THẢI Một hướng xử lý nước thải y tế là dùng vật liệu rắn có bề mặt hoạt hóa để hấp phụ kháng sinh trước khi thu hồi chất ô nhiễm. Bài viết của Tia Sáng giới thiệu nghiên cứu biến tính bề mặt nano alpha-nhôm oxit bằng polymer polystyrene sulfonat (PSS), nhằm tăng khả năng loại bỏ ciprofloxacin (CIP), một kháng sinh thuộc nhóm fluoroquinolone. Theo nhóm nghiên cứu, nhôm oxit chưa biến tính thường hấp phụ kém chọn lọc hơn do phải cạnh tranh với các chất hòa tan, vi khuẩn và tạp chất khác trong nước. Việc phủ PSS làm thay đổi tính chất bề mặt, giúp tăng khả năng giữ phân tử kháng sinh.\nKhác với phương pháp oxi hóa có thể tạo ra sản phẩm phụ, hấp phụ giữ chất ô nhiễm trên bề mặt vật liệu; sau đó, vật liệu có thể được thu gom để xử lý tập trung. Bài báo cho biết thí nghiệm trong phòng thí nghiệm đạt hiệu quả tới 97,8%, thời gian xử lý khoảng hai giờ; thử nghiệm với nước thải bệnh viện cho hiệu quả trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng, đồng thời được thử nghiệm với nước thải dệt nhuộm và đạt hiệu quả hấp phụ tới 98%. Những con số này phản ánh các điều kiện thí nghiệm cụ thể, không có nghĩa mọi loại nước thải đều đạt cùng hiệu suất.\nĐể xây dựng mô hình tính toán, giả sử môi trường đủ axit để CIP tồn tại chủ yếu ở dạng cation CIP +. Nhóm sulfonate của PSS có thể tham gia trao đổi ion theo phương trình dưới đây; trong mô hình đơn giản, mỗi vị trí sulfonate đang hoạt động giữ tối đa một ion CIP +. Đây là giả định tỉ lượng phục vụ bài toán, không phải mô tả đầy đủ mọi cơ chế hấp phụ thực tế. Khối lượng mol của CIP được lấy bằng 331 g/mol. Bảng 3 là số liệu mô phỏng cho bốn mẫu nước thải và vật liệu, trong đó sức chứa vị trí hoạt động và tỉ lệ còn duy trì sau ba lần tái sử dụng được quy ước để tính toán.\nPSS−SO3 Na+CIP + ⇌PSS−SO− + 3 ⋅CIP +Na +\nTrong mô hình, một mol vị trí sulfonate hoạt động có khả năng liên kết tối đa với một mol CIP. Khi vật liệu được tái sử dụng, sức chứa hấp phụ giảm theo tỉ lệ vị trí hoạt động còn duy trì trong bảng. Có thể sử dụng dữ liệu này để đánh giá lượng kháng sinh bị giữ lại, nồng độ còn dư và liều vật liệu cần thiết để đạt hiệu quả xử lý mục tiêu.\nGiá trị 97,8% được sử dụng làm mốc tham chiếu từ bài báo; liều vật liệu, sức chứa vị trí sulfonate và tỉ lệ duy trì sau tái sử dụng là giả định. Mô hình liên kết 1:1 giữa vị trí sulfonate và CIP chỉ phục vụ tính toán, không đại diện đầy đủ cơ chế hấp phụ thực nghiệm.\n[Bảng 3. Dữ liệu mô phỏng về hấp phụ ciprofloxacin bằng vật liệu nano nhôm oxit biến tính PSS — cột: Mẫu | Thể tích nước thải (L) | Nồng độ CIP ban đầu (mg/L) | Liều vật liệu (g/L) | Hiệu suất hấp phụ lần đầu (%) | Sức chứa vị trí sulfonate (mmol/g) | Tỉ lệ vị trí còn hoạt động sau 3 lần tái sử dụng (%). P: 100 | 80 | 0,40 | 97,8 | 0,60 | 93. Q: 120 | 100 | 0,50 | 97,8 | 0,65 | 91. R: 200 | 150 | 0,60 | 97,8 | 0,75 | 92. S: 250 | 120 | 0,55 | 95,0 | 0,70 | 94.] [Hình 3. Biểu đồ cột so sánh thể tích nước thải của các mẫu: P = 100 L, Q = 120 L, R = 200 L, S = 250 L.]\nNguồn tham khảo: Tia Sáng: “Sinh viên có bài báo về vật liệu mới đăng trên tạp chí Q1” (23/4/2020). https://tiasang.com.vn/sinh-vien-co-bai-bao-ve-vat-lieu-moi-dang-tren-tap-chi-q1- 5024954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng CIP ban đầu trong mẫu Q là 12 g.",
+    "Khối lượng vật liệu nano nhôm oxit biến tính được sử dụng là 50 g.",
+    "Số mol vị trí sulfonate còn hoạt động sau ba lần tái sử dụng là 35,49 mmol, tương ứng khả năng giữ tối đa 11747,19 mg CIP.",
+    "Nồng độ CIP còn lại sau khi các vị trí hoạt động bão hòa nhỏ hơn 2,00 mg/L."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét mẫu S trong Bảng 3. Cần xác định liều vật liệu tối thiểu để đạt hiệu suất loại bỏ 95% khối lượng CIP ban đầu sau ba lần tái sử dụng. Giả sử mỗi vị trí sulfonate còn hoạt động giữ được một ion CIP +, tỉ lệ vị trí còn hoạt động sau ba lần tái sử dụng là 94% và sức chứa ban đầu là giá trị ghi trong bảng. Kéo thả kết quả thích hợp vào các chỗ trống.\nKhối lượng vật liệu tối thiểu cần sử dụng là [[1]] ; liều vật liệu tối thiểu theo thể tích nước là [[2]] ; khối lượng CIP còn lại trong nước sau xử lý là [[3]] .",
+   "code": "DRIVE50DE42KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 NANO NHÔM OXIT BIẾN TÍNH POLYMER – HẤP PHỤ KHÁNG SINH TRONG NƯỚC THẢI Một hướng xử lý nước thải y tế là dùng vật liệu rắn có bề mặt hoạt hóa để hấp phụ kháng sinh trước khi thu hồi chất ô nhiễm. Bài viết của Tia Sáng giới thiệu nghiên cứu biến tính bề mặt nano alpha-nhôm oxit bằng polymer polystyrene sulfonat (PSS), nhằm tăng khả năng loại bỏ ciprofloxacin (CIP), một kháng sinh thuộc nhóm fluoroquinolone. Theo nhóm nghiên cứu, nhôm oxit chưa biến tính thường hấp phụ kém chọn lọc hơn do phải cạnh tranh với các chất hòa tan, vi khuẩn và tạp chất khác trong nước. Việc phủ PSS làm thay đổi tính chất bề mặt, giúp tăng khả năng giữ phân tử kháng sinh.\nKhác với phương pháp oxi hóa có thể tạo ra sản phẩm phụ, hấp phụ giữ chất ô nhiễm trên bề mặt vật liệu; sau đó, vật liệu có thể được thu gom để xử lý tập trung. Bài báo cho biết thí nghiệm trong phòng thí nghiệm đạt hiệu quả tới 97,8%, thời gian xử lý khoảng hai giờ; thử nghiệm với nước thải bệnh viện cho hiệu quả trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng, đồng thời được thử nghiệm với nước thải dệt nhuộm và đạt hiệu quả hấp phụ tới 98%. Những con số này phản ánh các điều kiện thí nghiệm cụ thể, không có nghĩa mọi loại nước thải đều đạt cùng hiệu suất.\nĐể xây dựng mô hình tính toán, giả sử môi trường đủ axit để CIP tồn tại chủ yếu ở dạng cation CIP +. Nhóm sulfonate của PSS có thể tham gia trao đổi ion theo phương trình dưới đây; trong mô hình đơn giản, mỗi vị trí sulfonate đang hoạt động giữ tối đa một ion CIP +. Đây là giả định tỉ lượng phục vụ bài toán, không phải mô tả đầy đủ mọi cơ chế hấp phụ thực tế. Khối lượng mol của CIP được lấy bằng 331 g/mol. Bảng 3 là số liệu mô phỏng cho bốn mẫu nước thải và vật liệu, trong đó sức chứa vị trí hoạt động và tỉ lệ còn duy trì sau ba lần tái sử dụng được quy ước để tính toán.\nPSS−SO3 Na+CIP + ⇌PSS−SO− + 3 ⋅CIP +Na +\nTrong mô hình, một mol vị trí sulfonate hoạt động có khả năng liên kết tối đa với một mol CIP. Khi vật liệu được tái sử dụng, sức chứa hấp phụ giảm theo tỉ lệ vị trí hoạt động còn duy trì trong bảng. Có thể sử dụng dữ liệu này để đánh giá lượng kháng sinh bị giữ lại, nồng độ còn dư và liều vật liệu cần thiết để đạt hiệu quả xử lý mục tiêu.\nGiá trị 97,8% được sử dụng làm mốc tham chiếu từ bài báo; liều vật liệu, sức chứa vị trí sulfonate và tỉ lệ duy trì sau tái sử dụng là giả định. Mô hình liên kết 1:1 giữa vị trí sulfonate và CIP chỉ phục vụ tính toán, không đại diện đầy đủ cơ chế hấp phụ thực nghiệm.\n[Bảng 3. Dữ liệu mô phỏng về hấp phụ ciprofloxacin bằng vật liệu nano nhôm oxit biến tính PSS — cột: Mẫu | Thể tích nước thải (L) | Nồng độ CIP ban đầu (mg/L) | Liều vật liệu (g/L) | Hiệu suất hấp phụ lần đầu (%) | Sức chứa vị trí sulfonate (mmol/g) | Tỉ lệ vị trí còn hoạt động sau 3 lần tái sử dụng (%). P: 100 | 80 | 0,40 | 97,8 | 0,60 | 93. Q: 120 | 100 | 0,50 | 97,8 | 0,65 | 91. R: 200 | 150 | 0,60 | 97,8 | 0,75 | 92. S: 250 | 120 | 0,55 | 95,0 | 0,70 | 94.] [Hình 3. Biểu đồ cột so sánh thể tích nước thải của các mẫu: P = 100 L, Q = 120 L, R = 200 L, S = 250 L.]\nNguồn tham khảo: Tia Sáng: “Sinh viên có bài báo về vật liệu mới đăng trên tạp chí Q1” (23/4/2020). https://tiasang.com.vn/sinh-vien-co-bai-bao-ve-vat-lieu-moi-dang-tren-tap-chi-q1- 5024954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "130,86 g",
+    "0,5234 g/L",
+    "1,50 g",
+    "137,50 g",
+    "0,5500 g/L",
+    "28,50 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, vùng chạng vạng của đại dương có ý nghĩa quan trọng vì",
+   "code": "DRIVE50DE42KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 VÙNG CHẠNG VẠNG CỦA ĐẠI DƯƠNG VÀ SỰ DI CƯ THEO ĐỘ SÂU Vùng chạng vạng của đại dương là nơi sinh sống của giáp xác, sinh vật phù du, sứa, mực và cá; đó là kho sinh khối và đa dạng sinh học rất quan trọng đối với mạng lưới thức ăn của đại dương. Các nhà khoa học dùng vỏ hóa thạch nhỏ ở đáy biển để thấy rằng trong 15 triệu năm qua, nhiều loài đã di cư từ mặt nước xuống vùng sâu hơn. Để mô phỏng, một loài sinh vật phù du có hai chiến lược ở Bảng 1: di cư (ban ngày ở tầng sâu, ban đêm lên tầng mặt kiếm ăn) hoặc ở tầng mặt cả ngày lẫn đêm.\nVùng chạng vạng của đại dương nằm ở độ sâu khoảng vài trăm mét, nơi ánh sáng yếu không đủ cho quang hợp. Ở đây có nhiều sinh vật phát quang và nhiều loài di cư theo ngày đêm: ban đêm chúng lên gần mặt nước để kiếm ăn, ban ngày xuống sâu để tránh kẻ săn mồi. Đây là cuộc di cư theo chiều thẳng đứng lớn nhất trên Trái Đất.\nHoạt động này vận chuyển carbon từ tầng mặt xuống sâu: các sinh vật ăn ở trên, thải phân và hô hấp ở dưới. Vì vậy vùng này góp phần điều hòa carbon của khí quyển. Khi nhiệt độ nước biển tăng, lớp nước phân tầng mạnh hơn và có thể thay đổi sự phân bố của sinh vật. Các nhà nghiên cứu dùng sonar để đo mật độ sinh vật theo độ sâu và thời gian. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng.\nVì khó tiếp cận, vùng chạng vạng còn ít được nghiên cứu so với tầng mặt, và phần lớn sinh vật ở đây chưa được mô tả. Việc đánh bắt thương mại các loài cá nhỏ ở vùng này đang được cân nhắc, nhưng chưa rõ tác động đến chu trình carbon. Vì thế các nhà khoa học đề xuất quản lí thận trọng, dựa trên dữ liệu về sinh khối và tốc độ sinh sản của các loài.\nSố liệu thu được từ sonar và lưới thu mẫu cho biết mật độ sinh vật tại mỗi độ sâu theo giờ trong ngày. Từ đó ta xác định tỉ lệ sinh vật di cư lên tầng mặt vào ban đêm và xuống\nsâu vào ban ngày, qua đó tính được lượng chất hữu cơ vận chuyển xuống tầng sâu. Để đơn giản hóa, bài này dùng số liệu mô phỏng ở bảng bên dưới.\nSố liệu ở Bảng 1 do người biên soạn đặt ra; các khoảng thời gian và các ngày độc lập.\n[Bảng 1. Xác suất bị ăn (số liệu mô phỏng): Ban ngày ở tầng sâu: 0,05. Ban ngày ở tầng mặt: 0,30. Ban đêm ở tầng mặt: 0,10.]\nNguồn tham khảo: Tia Sáng: “Sáng tỏ sự sống ở “vùng chạng vạng” đại dương”\nhttps://tiasang.com.vn/sang-to-su-song-o-vung-chang-vang-dai-duong-4971986.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "là nơi nhiệt độ cao nhất đại dương"
+    },
+    {
+     "label": "B",
+     "text": "không có sinh vật nào sống ở đó"
+    },
+    {
+     "label": "C",
+     "text": "chỉ chứa thực vật quang hợp mạnh"
+    },
+    {
+     "label": "D",
+     "text": "chứa nhiều sinh khối và đa dạng sinh học, góp phần quan trọng vào mạng lưới thức ăn đại dương"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Với chiến lược di cư, xác suất một cá thể sống sót qua một ngày (cả ban ngày và ban đêm) là",
+   "code": "DRIVE50DE42KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 VÙNG CHẠNG VẠNG CỦA ĐẠI DƯƠNG VÀ SỰ DI CƯ THEO ĐỘ SÂU Vùng chạng vạng của đại dương là nơi sinh sống của giáp xác, sinh vật phù du, sứa, mực và cá; đó là kho sinh khối và đa dạng sinh học rất quan trọng đối với mạng lưới thức ăn của đại dương. Các nhà khoa học dùng vỏ hóa thạch nhỏ ở đáy biển để thấy rằng trong 15 triệu năm qua, nhiều loài đã di cư từ mặt nước xuống vùng sâu hơn. Để mô phỏng, một loài sinh vật phù du có hai chiến lược ở Bảng 1: di cư (ban ngày ở tầng sâu, ban đêm lên tầng mặt kiếm ăn) hoặc ở tầng mặt cả ngày lẫn đêm.\nVùng chạng vạng của đại dương nằm ở độ sâu khoảng vài trăm mét, nơi ánh sáng yếu không đủ cho quang hợp. Ở đây có nhiều sinh vật phát quang và nhiều loài di cư theo ngày đêm: ban đêm chúng lên gần mặt nước để kiếm ăn, ban ngày xuống sâu để tránh kẻ săn mồi. Đây là cuộc di cư theo chiều thẳng đứng lớn nhất trên Trái Đất.\nHoạt động này vận chuyển carbon từ tầng mặt xuống sâu: các sinh vật ăn ở trên, thải phân và hô hấp ở dưới. Vì vậy vùng này góp phần điều hòa carbon của khí quyển. Khi nhiệt độ nước biển tăng, lớp nước phân tầng mạnh hơn và có thể thay đổi sự phân bố của sinh vật. Các nhà nghiên cứu dùng sonar để đo mật độ sinh vật theo độ sâu và thời gian. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng.\nVì khó tiếp cận, vùng chạng vạng còn ít được nghiên cứu so với tầng mặt, và phần lớn sinh vật ở đây chưa được mô tả. Việc đánh bắt thương mại các loài cá nhỏ ở vùng này đang được cân nhắc, nhưng chưa rõ tác động đến chu trình carbon. Vì thế các nhà khoa học đề xuất quản lí thận trọng, dựa trên dữ liệu về sinh khối và tốc độ sinh sản của các loài.\nSố liệu thu được từ sonar và lưới thu mẫu cho biết mật độ sinh vật tại mỗi độ sâu theo giờ trong ngày. Từ đó ta xác định tỉ lệ sinh vật di cư lên tầng mặt vào ban đêm và xuống\nsâu vào ban ngày, qua đó tính được lượng chất hữu cơ vận chuyển xuống tầng sâu. Để đơn giản hóa, bài này dùng số liệu mô phỏng ở bảng bên dưới.\nSố liệu ở Bảng 1 do người biên soạn đặt ra; các khoảng thời gian và các ngày độc lập.\n[Bảng 1. Xác suất bị ăn (số liệu mô phỏng): Ban ngày ở tầng sâu: 0,05. Ban ngày ở tầng mặt: 0,30. Ban đêm ở tầng mặt: 0,10.]\nNguồn tham khảo: Tia Sáng: “Sáng tỏ sự sống ở “vùng chạng vạng” đại dương”\nhttps://tiasang.com.vn/sang-to-su-song-o-vung-chang-vang-dai-duong-4971986.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,630"
+    },
+    {
+     "label": "B",
+     "text": "0,900"
+    },
+    {
+     "label": "C",
+     "text": "0,855"
+    },
+    {
+     "label": "D",
+     "text": "0,150"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nBan ngày sinh vật di cư xuống [[1]] để giảm nguy cơ [[2]] ; ban đêm chúng lên [[3]] để kiếm ăn.",
+   "code": "DRIVE50DE42KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 VÙNG CHẠNG VẠNG CỦA ĐẠI DƯƠNG VÀ SỰ DI CƯ THEO ĐỘ SÂU Vùng chạng vạng của đại dương là nơi sinh sống của giáp xác, sinh vật phù du, sứa, mực và cá; đó là kho sinh khối và đa dạng sinh học rất quan trọng đối với mạng lưới thức ăn của đại dương. Các nhà khoa học dùng vỏ hóa thạch nhỏ ở đáy biển để thấy rằng trong 15 triệu năm qua, nhiều loài đã di cư từ mặt nước xuống vùng sâu hơn. Để mô phỏng, một loài sinh vật phù du có hai chiến lược ở Bảng 1: di cư (ban ngày ở tầng sâu, ban đêm lên tầng mặt kiếm ăn) hoặc ở tầng mặt cả ngày lẫn đêm.\nVùng chạng vạng của đại dương nằm ở độ sâu khoảng vài trăm mét, nơi ánh sáng yếu không đủ cho quang hợp. Ở đây có nhiều sinh vật phát quang và nhiều loài di cư theo ngày đêm: ban đêm chúng lên gần mặt nước để kiếm ăn, ban ngày xuống sâu để tránh kẻ săn mồi. Đây là cuộc di cư theo chiều thẳng đứng lớn nhất trên Trái Đất.\nHoạt động này vận chuyển carbon từ tầng mặt xuống sâu: các sinh vật ăn ở trên, thải phân và hô hấp ở dưới. Vì vậy vùng này góp phần điều hòa carbon của khí quyển. Khi nhiệt độ nước biển tăng, lớp nước phân tầng mạnh hơn và có thể thay đổi sự phân bố của sinh vật. Các nhà nghiên cứu dùng sonar để đo mật độ sinh vật theo độ sâu và thời gian. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng.\nVì khó tiếp cận, vùng chạng vạng còn ít được nghiên cứu so với tầng mặt, và phần lớn sinh vật ở đây chưa được mô tả. Việc đánh bắt thương mại các loài cá nhỏ ở vùng này đang được cân nhắc, nhưng chưa rõ tác động đến chu trình carbon. Vì thế các nhà khoa học đề xuất quản lí thận trọng, dựa trên dữ liệu về sinh khối và tốc độ sinh sản của các loài.\nSố liệu thu được từ sonar và lưới thu mẫu cho biết mật độ sinh vật tại mỗi độ sâu theo giờ trong ngày. Từ đó ta xác định tỉ lệ sinh vật di cư lên tầng mặt vào ban đêm và xuống\nsâu vào ban ngày, qua đó tính được lượng chất hữu cơ vận chuyển xuống tầng sâu. Để đơn giản hóa, bài này dùng số liệu mô phỏng ở bảng bên dưới.\nSố liệu ở Bảng 1 do người biên soạn đặt ra; các khoảng thời gian và các ngày độc lập.\n[Bảng 1. Xác suất bị ăn (số liệu mô phỏng): Ban ngày ở tầng sâu: 0,05. Ban ngày ở tầng mặt: 0,30. Ban đêm ở tầng mặt: 0,10.]\nNguồn tham khảo: Tia Sáng: “Sáng tỏ sự sống ở “vùng chạng vạng” đại dương”\nhttps://tiasang.com.vn/sang-to-su-song-o-vung-chang-vang-dai-duong-4971986.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "tầng sâu",
+    "tầng mặt",
+    "kiếm ăn",
+    "sinh sản",
+    "bị ăn"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE42KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 VÙNG CHẠNG VẠNG CỦA ĐẠI DƯƠNG VÀ SỰ DI CƯ THEO ĐỘ SÂU Vùng chạng vạng của đại dương là nơi sinh sống của giáp xác, sinh vật phù du, sứa, mực và cá; đó là kho sinh khối và đa dạng sinh học rất quan trọng đối với mạng lưới thức ăn của đại dương. Các nhà khoa học dùng vỏ hóa thạch nhỏ ở đáy biển để thấy rằng trong 15 triệu năm qua, nhiều loài đã di cư từ mặt nước xuống vùng sâu hơn. Để mô phỏng, một loài sinh vật phù du có hai chiến lược ở Bảng 1: di cư (ban ngày ở tầng sâu, ban đêm lên tầng mặt kiếm ăn) hoặc ở tầng mặt cả ngày lẫn đêm.\nVùng chạng vạng của đại dương nằm ở độ sâu khoảng vài trăm mét, nơi ánh sáng yếu không đủ cho quang hợp. Ở đây có nhiều sinh vật phát quang và nhiều loài di cư theo ngày đêm: ban đêm chúng lên gần mặt nước để kiếm ăn, ban ngày xuống sâu để tránh kẻ săn mồi. Đây là cuộc di cư theo chiều thẳng đứng lớn nhất trên Trái Đất.\nHoạt động này vận chuyển carbon từ tầng mặt xuống sâu: các sinh vật ăn ở trên, thải phân và hô hấp ở dưới. Vì vậy vùng này góp phần điều hòa carbon của khí quyển. Khi nhiệt độ nước biển tăng, lớp nước phân tầng mạnh hơn và có thể thay đổi sự phân bố của sinh vật. Các nhà nghiên cứu dùng sonar để đo mật độ sinh vật theo độ sâu và thời gian. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng.\nVì khó tiếp cận, vùng chạng vạng còn ít được nghiên cứu so với tầng mặt, và phần lớn sinh vật ở đây chưa được mô tả. Việc đánh bắt thương mại các loài cá nhỏ ở vùng này đang được cân nhắc, nhưng chưa rõ tác động đến chu trình carbon. Vì thế các nhà khoa học đề xuất quản lí thận trọng, dựa trên dữ liệu về sinh khối và tốc độ sinh sản của các loài.\nSố liệu thu được từ sonar và lưới thu mẫu cho biết mật độ sinh vật tại mỗi độ sâu theo giờ trong ngày. Từ đó ta xác định tỉ lệ sinh vật di cư lên tầng mặt vào ban đêm và xuống\nsâu vào ban ngày, qua đó tính được lượng chất hữu cơ vận chuyển xuống tầng sâu. Để đơn giản hóa, bài này dùng số liệu mô phỏng ở bảng bên dưới.\nSố liệu ở Bảng 1 do người biên soạn đặt ra; các khoảng thời gian và các ngày độc lập.\n[Bảng 1. Xác suất bị ăn (số liệu mô phỏng): Ban ngày ở tầng sâu: 0,05. Ban ngày ở tầng mặt: 0,30. Ban đêm ở tầng mặt: 0,10.]\nNguồn tham khảo: Tia Sáng: “Sáng tỏ sự sống ở “vùng chạng vạng” đại dương”\nhttps://tiasang.com.vn/sang-to-su-song-o-vung-chang-vang-dai-duong-4971986.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất sống sót một ngày của chiến lược di cư là 0,855.",
+    "Xác suất sống sót một ngày của chiến lược ở tầng mặt cả ngày lẫn đêm là 0,63.",
+    "Xác suất một cá thể di cư sống sót 7 ngày liên tiếp khoảng 0,33.",
+    "Xác suất một cá thể ở tầng mặt cả ngày lẫn đêm sống sót 7 ngày liên tiếp khoảng 0,13."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Mỗi ngày sinh vật phù du sống sót với xác suất (1 − bị ăn ban ngày)(1 − bị ăn ban đêm). Chiến lược di cư (ban ngày tầng sâu 0,05; ban đêm tầng mặt 0,10 bị ăn) so với chiến lược ở tầng mặt cả ngày đêm (0,30 và 0,10 bị ăn). Chiến lược di cư làm giảm sinh sản. Sau 7 ngày, chiến lược di cư có lợi hơn khi mức giảm sinh sản không vượt quá khoảng (cho (0,855/0,63)7 ≈8,5)",
+   "code": "DRIVE50DE42KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 VÙNG CHẠNG VẠNG CỦA ĐẠI DƯƠNG VÀ SỰ DI CƯ THEO ĐỘ SÂU Vùng chạng vạng của đại dương là nơi sinh sống của giáp xác, sinh vật phù du, sứa, mực và cá; đó là kho sinh khối và đa dạng sinh học rất quan trọng đối với mạng lưới thức ăn của đại dương. Các nhà khoa học dùng vỏ hóa thạch nhỏ ở đáy biển để thấy rằng trong 15 triệu năm qua, nhiều loài đã di cư từ mặt nước xuống vùng sâu hơn. Để mô phỏng, một loài sinh vật phù du có hai chiến lược ở Bảng 1: di cư (ban ngày ở tầng sâu, ban đêm lên tầng mặt kiếm ăn) hoặc ở tầng mặt cả ngày lẫn đêm.\nVùng chạng vạng của đại dương nằm ở độ sâu khoảng vài trăm mét, nơi ánh sáng yếu không đủ cho quang hợp. Ở đây có nhiều sinh vật phát quang và nhiều loài di cư theo ngày đêm: ban đêm chúng lên gần mặt nước để kiếm ăn, ban ngày xuống sâu để tránh kẻ săn mồi. Đây là cuộc di cư theo chiều thẳng đứng lớn nhất trên Trái Đất.\nHoạt động này vận chuyển carbon từ tầng mặt xuống sâu: các sinh vật ăn ở trên, thải phân và hô hấp ở dưới. Vì vậy vùng này góp phần điều hòa carbon của khí quyển. Khi nhiệt độ nước biển tăng, lớp nước phân tầng mạnh hơn và có thể thay đổi sự phân bố của sinh vật. Các nhà nghiên cứu dùng sonar để đo mật độ sinh vật theo độ sâu và thời gian. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng.\nVì khó tiếp cận, vùng chạng vạng còn ít được nghiên cứu so với tầng mặt, và phần lớn sinh vật ở đây chưa được mô tả. Việc đánh bắt thương mại các loài cá nhỏ ở vùng này đang được cân nhắc, nhưng chưa rõ tác động đến chu trình carbon. Vì thế các nhà khoa học đề xuất quản lí thận trọng, dựa trên dữ liệu về sinh khối và tốc độ sinh sản của các loài.\nSố liệu thu được từ sonar và lưới thu mẫu cho biết mật độ sinh vật tại mỗi độ sâu theo giờ trong ngày. Từ đó ta xác định tỉ lệ sinh vật di cư lên tầng mặt vào ban đêm và xuống\nsâu vào ban ngày, qua đó tính được lượng chất hữu cơ vận chuyển xuống tầng sâu. Để đơn giản hóa, bài này dùng số liệu mô phỏng ở bảng bên dưới.\nSố liệu ở Bảng 1 do người biên soạn đặt ra; các khoảng thời gian và các ngày độc lập.\n[Bảng 1. Xác suất bị ăn (số liệu mô phỏng): Ban ngày ở tầng sâu: 0,05. Ban ngày ở tầng mặt: 0,30. Ban đêm ở tầng mặt: 0,10.]\nNguồn tham khảo: Tia Sáng: “Sáng tỏ sự sống ở “vùng chạng vạng” đại dương”\nhttps://tiasang.com.vn/sang-to-su-song-o-vung-chang-vang-dai-duong-4971986.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "88%"
+    },
+    {
+     "label": "B",
+     "text": "30%"
+    },
+    {
+     "label": "C",
+     "text": "12%"
+    },
+    {
+     "label": "D",
+     "text": "50%"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Giống lúa địa phương có giá trị trong chọn tạo giống chủ yếu vì",
+   "code": "DRIVE50DE42KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 GIỐNG LÚA ĐỊA PHƯƠNG: NGUỒN GENE CHO CHỌN TẠO GIỐNG THÍCH ỨNG Các nhà nghiên cứu ở Viện Di truyền nông nghiệp hợp tác với Viện Earlham (Anh) giải trình tự hệ gene các giống lúa Việt Nam nhằm xác định giống phát triển tốt trong điều kiện khí hậu thất thường. Những giống lúa địa phương này là nguồn gene tiềm năng với nhiều đặc điểm nông học quan trọng, chưa từng được dùng để tạo giống ưu tú. Để mô phỏng chọn giống, giả sử một giống địa phương chịu mặn (ss) lai với giống năng suất cao không chịu mặn (SS) được F1 (Ss). Cho F1 tự thụ phấn liên tiếp, không chọn lọc. Tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ tự thụ.\nCác giống lúa địa phương được nông dân chọn lọc qua nhiều thế hệ, thích nghi với điều kiện đất, nước và khí hậu của từng vùng. Trong chúng có nhiều allele hiếm, ví dụ allele chịu mặn, chịu hạn hay kháng sâu bệnh, mà các giống năng suất cao hiện đại có thể không có. Vì vậy, đây là nguồn gene quý cho chọn tạo giống.\nQuy trình thông thường là lai giống năng suất cao với giống địa phương mang allele mong muốn, rồi chọn lọc các cây có tổ hợp tính trạng tốt, kết hợp đánh dấu phân tử để nhận biết allele cần thiết. Qua nhiều lần lai trở lại, giống mới giữ được nền di truyền năng suất cao cùng allele thích ứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng suy luận về di truyền và xác suất.\nBảo tồn nguồn gene trong ngân hàng hạt giống giúp tránh mất đi các allele quý khi nông dân chuyển sang giống mới. Mỗi giống địa phương cần được mô tả bằng các tính trạng nông học và dữ liệu di truyền để nhà chọn giống có thể tra cứu. Nhờ đó, khi khí hậu thay đổi, người ta có thể nhanh chóng tìm được allele phù hợp để đưa vào các giống thương mại.\nViệc xác định allele quý bắt đầu bằng đánh giá trực tiếp ngoài đồng: trồng nhiều giống trong cùng điều kiện, theo dõi tỉ lệ sống sót và năng suất khi gặp mặn hoặc hạn. Những giống nổi bật được phân tích di truyền để tìm gene liên quan. Sau đó allele này được chuyển sang giống năng suất cao bằng lai và chọn lọc.\nGiả thiết lai tạo ở Bảng 2 do người biên soạn đặt ra; không xét đột biến, di nhập và chọn lọc; tỉ lệ ss bằng tỉ lệ SS ở mọi thế hệ.\n[Bảng 2. Tỉ lệ dị hợp theo thế hệ tự thụ: số thế hệ tự thụ n = 1 → tỉ lệ dị hợp Ss = 1/2; n = 2 → 1/4; n = 3 → 1/8; n = 4 → 1/16.]\nNguồn tham khảo: Tia Sáng: “Việt Nam có thể cung cấp giống lúa thích ứng với biến đổi khí hậu” https://tiasang.com.vn/viet-nam-co-the-cung-cap-giong-lua-thich-ung-voi-bien-doi-khi- hau-4971724.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "luôn có năng suất cao hơn mọi giống khác"
+    },
+    {
+     "label": "B",
+     "text": "chứa nguồn gene tiềm năng cho các đặc điểm nông học quan trọng"
+    },
+    {
+     "label": "C",
+     "text": "không chứa bất kì gene lặn nào"
+    },
+    {
+     "label": "D",
+     "text": "không cần chọn lọc khi lai"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 3 thế hệ tự thụ, tỉ lệ cây dị hợp Ss là",
+   "code": "DRIVE50DE42KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 GIỐNG LÚA ĐỊA PHƯƠNG: NGUỒN GENE CHO CHỌN TẠO GIỐNG THÍCH ỨNG Các nhà nghiên cứu ở Viện Di truyền nông nghiệp hợp tác với Viện Earlham (Anh) giải trình tự hệ gene các giống lúa Việt Nam nhằm xác định giống phát triển tốt trong điều kiện khí hậu thất thường. Những giống lúa địa phương này là nguồn gene tiềm năng với nhiều đặc điểm nông học quan trọng, chưa từng được dùng để tạo giống ưu tú. Để mô phỏng chọn giống, giả sử một giống địa phương chịu mặn (ss) lai với giống năng suất cao không chịu mặn (SS) được F1 (Ss). Cho F1 tự thụ phấn liên tiếp, không chọn lọc. Tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ tự thụ.\nCác giống lúa địa phương được nông dân chọn lọc qua nhiều thế hệ, thích nghi với điều kiện đất, nước và khí hậu của từng vùng. Trong chúng có nhiều allele hiếm, ví dụ allele chịu mặn, chịu hạn hay kháng sâu bệnh, mà các giống năng suất cao hiện đại có thể không có. Vì vậy, đây là nguồn gene quý cho chọn tạo giống.\nQuy trình thông thường là lai giống năng suất cao với giống địa phương mang allele mong muốn, rồi chọn lọc các cây có tổ hợp tính trạng tốt, kết hợp đánh dấu phân tử để nhận biết allele cần thiết. Qua nhiều lần lai trở lại, giống mới giữ được nền di truyền năng suất cao cùng allele thích ứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng suy luận về di truyền và xác suất.\nBảo tồn nguồn gene trong ngân hàng hạt giống giúp tránh mất đi các allele quý khi nông dân chuyển sang giống mới. Mỗi giống địa phương cần được mô tả bằng các tính trạng nông học và dữ liệu di truyền để nhà chọn giống có thể tra cứu. Nhờ đó, khi khí hậu thay đổi, người ta có thể nhanh chóng tìm được allele phù hợp để đưa vào các giống thương mại.\nViệc xác định allele quý bắt đầu bằng đánh giá trực tiếp ngoài đồng: trồng nhiều giống trong cùng điều kiện, theo dõi tỉ lệ sống sót và năng suất khi gặp mặn hoặc hạn. Những giống nổi bật được phân tích di truyền để tìm gene liên quan. Sau đó allele này được chuyển sang giống năng suất cao bằng lai và chọn lọc.\nGiả thiết lai tạo ở Bảng 2 do người biên soạn đặt ra; không xét đột biến, di nhập và chọn lọc; tỉ lệ ss bằng tỉ lệ SS ở mọi thế hệ.\n[Bảng 2. Tỉ lệ dị hợp theo thế hệ tự thụ: số thế hệ tự thụ n = 1 → tỉ lệ dị hợp Ss = 1/2; n = 2 → 1/4; n = 3 → 1/8; n = 4 → 1/16.]\nNguồn tham khảo: Tia Sáng: “Việt Nam có thể cung cấp giống lúa thích ứng với biến đổi khí hậu” https://tiasang.com.vn/viet-nam-co-the-cung-cap-giong-lua-thich-ung-voi-bien-doi-khi- hau-4971724.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/16"
+    },
+    {
+     "label": "B",
+     "text": "1/4"
+    },
+    {
+     "label": "C",
+     "text": "3/8"
+    },
+    {
+     "label": "D",
+     "text": "1/8"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Hãy xác định tính đúng hoặc sai của các nhận định sau về quần thể F1 tự thụ liên tiếp.",
+   "code": "DRIVE50DE42KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 GIỐNG LÚA ĐỊA PHƯƠNG: NGUỒN GENE CHO CHỌN TẠO GIỐNG THÍCH ỨNG Các nhà nghiên cứu ở Viện Di truyền nông nghiệp hợp tác với Viện Earlham (Anh) giải trình tự hệ gene các giống lúa Việt Nam nhằm xác định giống phát triển tốt trong điều kiện khí hậu thất thường. Những giống lúa địa phương này là nguồn gene tiềm năng với nhiều đặc điểm nông học quan trọng, chưa từng được dùng để tạo giống ưu tú. Để mô phỏng chọn giống, giả sử một giống địa phương chịu mặn (ss) lai với giống năng suất cao không chịu mặn (SS) được F1 (Ss). Cho F1 tự thụ phấn liên tiếp, không chọn lọc. Tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ tự thụ.\nCác giống lúa địa phương được nông dân chọn lọc qua nhiều thế hệ, thích nghi với điều kiện đất, nước và khí hậu của từng vùng. Trong chúng có nhiều allele hiếm, ví dụ allele chịu mặn, chịu hạn hay kháng sâu bệnh, mà các giống năng suất cao hiện đại có thể không có. Vì vậy, đây là nguồn gene quý cho chọn tạo giống.\nQuy trình thông thường là lai giống năng suất cao với giống địa phương mang allele mong muốn, rồi chọn lọc các cây có tổ hợp tính trạng tốt, kết hợp đánh dấu phân tử để nhận biết allele cần thiết. Qua nhiều lần lai trở lại, giống mới giữ được nền di truyền năng suất cao cùng allele thích ứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng suy luận về di truyền và xác suất.\nBảo tồn nguồn gene trong ngân hàng hạt giống giúp tránh mất đi các allele quý khi nông dân chuyển sang giống mới. Mỗi giống địa phương cần được mô tả bằng các tính trạng nông học và dữ liệu di truyền để nhà chọn giống có thể tra cứu. Nhờ đó, khi khí hậu thay đổi, người ta có thể nhanh chóng tìm được allele phù hợp để đưa vào các giống thương mại.\nViệc xác định allele quý bắt đầu bằng đánh giá trực tiếp ngoài đồng: trồng nhiều giống trong cùng điều kiện, theo dõi tỉ lệ sống sót và năng suất khi gặp mặn hoặc hạn. Những giống nổi bật được phân tích di truyền để tìm gene liên quan. Sau đó allele này được chuyển sang giống năng suất cao bằng lai và chọn lọc.\nGiả thiết lai tạo ở Bảng 2 do người biên soạn đặt ra; không xét đột biến, di nhập và chọn lọc; tỉ lệ ss bằng tỉ lệ SS ở mọi thế hệ.\n[Bảng 2. Tỉ lệ dị hợp theo thế hệ tự thụ: số thế hệ tự thụ n = 1 → tỉ lệ dị hợp Ss = 1/2; n = 2 → 1/4; n = 3 → 1/8; n = 4 → 1/16.]\nNguồn tham khảo: Tia Sáng: “Việt Nam có thể cung cấp giống lúa thích ứng với biến đổi khí hậu” https://tiasang.com.vn/viet-nam-co-the-cung-cap-giong-lua-thich-ung-voi-bien-doi-khi- hau-4971724.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Sau 2 thế hệ tự thụ, tỉ lệ cây ss là 3/8.",
+    "Sau 3 thế hệ tự thụ, tỉ lệ cây SS là 7/16.",
+    "Sau 4 thế hệ tự thụ, tỉ lệ cây dị hợp là 1/8.",
+    "Sau 3 thế hệ tự thụ, tổng tỉ lệ cây đồng hợp (SS và ss) là 3/4."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 4 thế hệ tự thụ, chọn ngẫu nhiên 3 cây độc lập. Xác suất có ít nhất 1 cây ss (chịu mặn) xấp xỉ",
+   "code": "DRIVE50DE42KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 GIỐNG LÚA ĐỊA PHƯƠNG: NGUỒN GENE CHO CHỌN TẠO GIỐNG THÍCH ỨNG Các nhà nghiên cứu ở Viện Di truyền nông nghiệp hợp tác với Viện Earlham (Anh) giải trình tự hệ gene các giống lúa Việt Nam nhằm xác định giống phát triển tốt trong điều kiện khí hậu thất thường. Những giống lúa địa phương này là nguồn gene tiềm năng với nhiều đặc điểm nông học quan trọng, chưa từng được dùng để tạo giống ưu tú. Để mô phỏng chọn giống, giả sử một giống địa phương chịu mặn (ss) lai với giống năng suất cao không chịu mặn (SS) được F1 (Ss). Cho F1 tự thụ phấn liên tiếp, không chọn lọc. Tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ tự thụ.\nCác giống lúa địa phương được nông dân chọn lọc qua nhiều thế hệ, thích nghi với điều kiện đất, nước và khí hậu của từng vùng. Trong chúng có nhiều allele hiếm, ví dụ allele chịu mặn, chịu hạn hay kháng sâu bệnh, mà các giống năng suất cao hiện đại có thể không có. Vì vậy, đây là nguồn gene quý cho chọn tạo giống.\nQuy trình thông thường là lai giống năng suất cao với giống địa phương mang allele mong muốn, rồi chọn lọc các cây có tổ hợp tính trạng tốt, kết hợp đánh dấu phân tử để nhận biết allele cần thiết. Qua nhiều lần lai trở lại, giống mới giữ được nền di truyền năng suất cao cùng allele thích ứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng suy luận về di truyền và xác suất.\nBảo tồn nguồn gene trong ngân hàng hạt giống giúp tránh mất đi các allele quý khi nông dân chuyển sang giống mới. Mỗi giống địa phương cần được mô tả bằng các tính trạng nông học và dữ liệu di truyền để nhà chọn giống có thể tra cứu. Nhờ đó, khi khí hậu thay đổi, người ta có thể nhanh chóng tìm được allele phù hợp để đưa vào các giống thương mại.\nViệc xác định allele quý bắt đầu bằng đánh giá trực tiếp ngoài đồng: trồng nhiều giống trong cùng điều kiện, theo dõi tỉ lệ sống sót và năng suất khi gặp mặn hoặc hạn. Những giống nổi bật được phân tích di truyền để tìm gene liên quan. Sau đó allele này được chuyển sang giống năng suất cao bằng lai và chọn lọc.\nGiả thiết lai tạo ở Bảng 2 do người biên soạn đặt ra; không xét đột biến, di nhập và chọn lọc; tỉ lệ ss bằng tỉ lệ SS ở mọi thế hệ.\n[Bảng 2. Tỉ lệ dị hợp theo thế hệ tự thụ: số thế hệ tự thụ n = 1 → tỉ lệ dị hợp Ss = 1/2; n = 2 → 1/4; n = 3 → 1/8; n = 4 → 1/16.]\nNguồn tham khảo: Tia Sáng: “Việt Nam có thể cung cấp giống lúa thích ứng với biến đổi khí hậu” https://tiasang.com.vn/viet-nam-co-the-cung-cap-giong-lua-thich-ung-voi-bien-doi-khi- hau-4971724.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,53"
+    },
+    {
+     "label": "B",
+     "text": "0,47"
+    },
+    {
+     "label": "C",
+     "text": "0,15"
+    },
+    {
+     "label": "D",
+     "text": "0,85"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một dòng lúa bắt đầu từ cây Ss (S: chịu mặn, trội hoàn toàn; ss chết ở vùng nhiễm mặn). Mỗi thế hệ cho tự thụ phấn rồi loại bỏ toàn bộ cây ss. Sau 3 thế hệ tự thụ như vậy, tỉ lệ cây Ss trong số cây còn lại xấp xỉ",
+   "code": "DRIVE50DE42KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 GIỐNG LÚA ĐỊA PHƯƠNG: NGUỒN GENE CHO CHỌN TẠO GIỐNG THÍCH ỨNG Các nhà nghiên cứu ở Viện Di truyền nông nghiệp hợp tác với Viện Earlham (Anh) giải trình tự hệ gene các giống lúa Việt Nam nhằm xác định giống phát triển tốt trong điều kiện khí hậu thất thường. Những giống lúa địa phương này là nguồn gene tiềm năng với nhiều đặc điểm nông học quan trọng, chưa từng được dùng để tạo giống ưu tú. Để mô phỏng chọn giống, giả sử một giống địa phương chịu mặn (ss) lai với giống năng suất cao không chịu mặn (SS) được F1 (Ss). Cho F1 tự thụ phấn liên tiếp, không chọn lọc. Tỉ lệ dị hợp giảm một nửa sau mỗi thế hệ tự thụ.\nCác giống lúa địa phương được nông dân chọn lọc qua nhiều thế hệ, thích nghi với điều kiện đất, nước và khí hậu của từng vùng. Trong chúng có nhiều allele hiếm, ví dụ allele chịu mặn, chịu hạn hay kháng sâu bệnh, mà các giống năng suất cao hiện đại có thể không có. Vì vậy, đây là nguồn gene quý cho chọn tạo giống.\nQuy trình thông thường là lai giống năng suất cao với giống địa phương mang allele mong muốn, rồi chọn lọc các cây có tổ hợp tính trạng tốt, kết hợp đánh dấu phân tử để nhận biết allele cần thiết. Qua nhiều lần lai trở lại, giống mới giữ được nền di truyền năng suất cao cùng allele thích ứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng suy luận về di truyền và xác suất.\nBảo tồn nguồn gene trong ngân hàng hạt giống giúp tránh mất đi các allele quý khi nông dân chuyển sang giống mới. Mỗi giống địa phương cần được mô tả bằng các tính trạng nông học và dữ liệu di truyền để nhà chọn giống có thể tra cứu. Nhờ đó, khi khí hậu thay đổi, người ta có thể nhanh chóng tìm được allele phù hợp để đưa vào các giống thương mại.\nViệc xác định allele quý bắt đầu bằng đánh giá trực tiếp ngoài đồng: trồng nhiều giống trong cùng điều kiện, theo dõi tỉ lệ sống sót và năng suất khi gặp mặn hoặc hạn. Những giống nổi bật được phân tích di truyền để tìm gene liên quan. Sau đó allele này được chuyển sang giống năng suất cao bằng lai và chọn lọc.\nGiả thiết lai tạo ở Bảng 2 do người biên soạn đặt ra; không xét đột biến, di nhập và chọn lọc; tỉ lệ ss bằng tỉ lệ SS ở mọi thế hệ.\n[Bảng 2. Tỉ lệ dị hợp theo thế hệ tự thụ: số thế hệ tự thụ n = 1 → tỉ lệ dị hợp Ss = 1/2; n = 2 → 1/4; n = 3 → 1/8; n = 4 → 1/16.]\nNguồn tham khảo: Tia Sáng: “Việt Nam có thể cung cấp giống lúa thích ứng với biến đổi khí hậu” https://tiasang.com.vn/viet-nam-co-the-cung-cap-giong-lua-thich-ung-voi-bien-doi-khi- hau-4971724.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,13"
+    },
+    {
+     "label": "B",
+     "text": "0,22"
+    },
+    {
+     "label": "C",
+     "text": "0,40"
+    },
+    {
+     "label": "D",
+     "text": "0,17"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de42khoahoc",
+  "short_code": "DRIVE50DE42KHOAHOC",
+  "title": "Drive TSA Đề 42 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "75%",
+     "50%",
+     "1080 W"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "bóc tách các lớp carbon từ graphite",
+     "lắng đọng methane trên bề mặt kim loại"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": [
+     "2n mol",
+     "2n mol"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "130,86 g",
+     "0,5234 g/L",
+     "1,50 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "tầng sâu",
+     "bị ăn",
+     "tầng mặt"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Chip quang tử sử dụng các phần tử giao thoa để phân tích và xử lý những đặc tính của trường ánh sáng mà camera thông thường không ghi nhận trực tiếp.\nHai chùm sáng có cùng công suất chưa chắc có tính kết hợp hoàn toàn. Độ tương phản còn phụ thuộc vào hệ số kết hợp và tương quan công suất giữa hai chùm sáng. Chọn B.",
+  "2": "18−2 VA = =0,80=80% 18+2 Không được sử dụng riêng công suất cực đại hoặc cực tiểu làm mẫu số khi tính độ tương phản. Chọn D.",
+  "3": "Pmax =P1 +P2 +2γ√P1 P2\nPmin =P1 +P2 −2γ√P1 P2 Lấy hiệu hai phương trình, thu được:\nPmax −Pmin γ= 4√P1 P2 20−10 5 γB = = ≈0,417 4√3⋅12 12 Giá trị 0,333 là độ tương phản giao thoa của phép đo B, không phải hệ số kết hợp. Chọn A.",
+  "4": "a) Đúng. Hai chùm sáng trong phép đo A có công suất bằng nhau nên γA = VA =0,8. Tương 12−4 tự, γC = =0,5. 12+4\n5 b) Sai. γB = ≈0,417, nhỏ hơn γC =0,5. 12 9−3 c) Đúng. Sau suy hao, P′max =0,75⋅12=9 μW và P′min =0,75⋅4=3 μW. Do đó, V′C = 9+3 =0,5.\nd) Sai. Nếu công suất của hai chùm cùng tăng theo một hệ số thì công suất cực đại và cực tiểu cũng tăng theo hệ số đó. Tử số và mẫu số của biểu thức độ tương phản cùng tăng nên độ tương phản không đổi.",
+  "5": "Công suất cực đại của tín hiệu tổng hợp là: Pmax =18⋅1+20⋅0,5=28 μW Công suất cực tiểu của tín hiệu tổng hợp là: Pmin =2⋅1+10⋅0,5=7 μW Độ tương phản tổng hợp bằng: 28−7 VAB = =0,60 28+7 Độ tương phản của phép đo C ban đầu là: 12−4 VC = =0,50 12+4 Phần trăm tăng tương đối là: 0,60−0,50 p= ⋅100%=20% 0,50 Giá trị 10% dễ xuất hiện khi nhầm mức tăng tương đối với mức tăng 10 điểm phần trăm. Giá trị 60% là độ tương phản tổng hợp, không phải phần trăm tăng.\nChọn C.",
+  "6": "Mỗi chất có đặc điểm tương tác với ánh sáng riêng, dẫn đến sự thay đổi tín hiệu khác nhau tại các kênh đo. Một tập hợp tín hiệu trên nhiều kênh có thể cung cấp thông tin giúp nhận diện và định lượng các chất. Một kênh đo không nhất thiết đủ thông tin để xác định nhiều nồng độ chưa biết.\nChọn C.",
+  "7": "46−10 A3 =1− 130−10 36 A3 =1− =0,70=70% 120 Giá trị 30% là tỉ phần công suất còn lại sau khi tương tác với mẫu. Giá trị 64,62% xuất hiện khi tính tỉ phần suy giảm mà không loại bỏ điện áp nền. Chọn A.",
+  "8": "70−10 A1 =1− =0,40 110−10 62−10 A2 =1− =0,35 90−10\nTheo mô hình hiệu chuẩn, ta có hệ phương trình: 0,10CX +0,05CY =0,40 { 0,05CX +0,10CY =0,35 Nhân cả hai phương trình với 20, thu được: 2CX +CY =8 { CX +2CY =7 Giải hệ phương trình, thu được: CX =3 mmol/L, CY =2 mmol/L Các cặp nồng độ còn lại không đồng thời thỏa mãn cả hai phương trình. Chọn B.",
+  "9": "a) Đúng. Với CX =3 mmol/L và CY =2 mmol/L, mô hình dự đoán A3 =0,20⋅3+0,05⋅2=0,70, đúng bằng kết quả đo. b) Sai. Hệ số hiệu chuẩn đối với X của kênh 2 là 0,05 L/mmol, nhỏ hơn giá trị 0,20 L/mmol của kênh 3. c) Đúng. Do mô hình tuyến tính thuần nhất, khi cả hai nồng độ cùng giảm còn một nửa thì A′i =ai CX /2+bi CY /2=Ai /2. 70 d) Sai. Khi bỏ qua điện áp nền, A′1 =1− 110 ≈36,36%, nhỏ hơn giá trị đã hiệu chỉnh là 40%.",
+  "10": "Nồng độ ban đầu xác định từ dữ liệu bảng là CX =3 mmol/L và CY =2 mmol/L. Sau xử lý, cả hai nồng độ đều bằng 2 mmol/L. Tỉ phần suy giảm mới của các kênh là: A′1 =0,10⋅2+0,05⋅2=0,30 A′2 =0,05⋅2+0,10⋅2=0,30 A′3 =0,20⋅2+0,05⋅2=0,50 Khi công suất chiếu tới giảm còn một nửa, điện áp có mẫu được xác định bởi: 1 U′i =Ud,i + (U0,i −Ud,i)(1−A′i) 2 100⋅0,70 U′1 =10+ =45 mV 2\n80⋅0,70 U′2 =10+ =38 mV 2 120⋅0,50 U′3 =10+ =40 mV 2 U′tổng =45+38+40=123 mV Theo các phép tính trên, giá trị tổng điện áp chính xác là 123 mV. Các phương án còn lại không phù hợp với kết quả tính toán khi đồng thời xét nồng độ mới, công suất chiếu tới và điện áp nền. Chọn D.",
+  "11": "Theo ngữ liệu, ánh sáng có thể đi vào khí quyển bằng cả đường truyền trực tiếp từ đèn và đường truyền sau khi phản xạ từ mặt đất. Ngay cả khi u=0, biểu thức Φs =uΦ+r(1−u)Φ vẫn cho quang thông hướng lên trời khác không nếu r>0 và đèn đang hoạt động. Chỉ số ô nhiễm ánh sáng còn phụ thuộc vào hệ số trọng số phổ k, hướng chiếu sáng và quang thông phát ra. Vì vậy, các phương án A, B và C đều tuyệt đối hóa vai trò của một yếu tố mà bỏ qua các yếu tố khác. Chọn D.",
+  "12": "Quang thông phát ra từ một đèn C ở công suất định mức là: ΦC =ηC PC =150⋅60=9000 lm Quang thông phát trực tiếp lên trời bằng: Φu,C =0,02⋅9000=180 lm Quang thông chiếu tới mặt đất bằng: Φg,C =(1−0,02)⋅9000=8820 lm Quang thông phản xạ từ mặt đất lên trời bằng: Φr,C =0,20⋅8820=1764 lm Tổng quang thông hướng lên trời là: Φs,C =180+1764=1944 lm Chỉ số ô nhiễm ánh sáng tương ứng bằng: JC =1,50⋅1944=2916 Phương án A chỉ xét thành phần hướng trực tiếp lên trời. Phương án B chỉ xét thành phần phản xạ từ mặt đất. Phương án D không phù hợp với tổng quang thông hướng lên trời theo mô hình. Chọn C.",
+  "13": "Bước 1. Xác định quang thông phát ra từ mỗi đèn khi hoạt động ở công suất định mức. ΦA =100⋅100=10000 lm ΦB =125⋅80=10000 lm ΦC =150⋅60=9000 lm Bước 2. Tính tổng quang thông hướng lên trời của từng loại đèn, bao gồm thành phần trực tiếp và thành phần phản xạ. Φs,A =10000[0,20+0,20(1−0,20)]=3600 lm Φs,B =10000[0,10+0,20(1−0,10)]=2800 lm Φs,C =9000[0,02+0,20(1−0,02)]=1944 lm Chỉ số ô nhiễm ánh sáng định mức của từng đèn là: JA =0,50⋅3600=1800 JB =1,00⋅2800=2800 JC =1,50⋅1944=2916\nBước 3. Xác định công suất điện và chỉ số ô nhiễm ánh sáng của hệ thống trong giai đoạn hoạt động định mức. P1 =8⋅100+6⋅80+4⋅60=1520 W J1 =8⋅1800+6⋅2800+4⋅2916=42864 Bước 4. Xác định công suất điện và chỉ số ô nhiễm ánh sáng của hệ thống trong giai đoạn giảm sáng. P2 =8⋅100⋅0,50+6⋅80⋅0,60+4⋅60⋅0,75 P2 =868 W J2 =8⋅1800⋅0,50+6⋅2800⋅0,60+4⋅2916⋅0,75 J2 =7200+10080+8748=26028 Bước 5. Tính điện năng tiêu thụ trong một đêm của phương án giảm sáng. Thời gian hoạt động của hai giai đoạn lần lượt bằng 4 h và 6 h. 1520⋅4+868⋅6 E= kWh 1000 E=6,080+5,208=11,288 kWh Bước 6. Tính mức ô nhiễm ánh sáng tích lũy của hai phương án. Nếu toàn bộ đèn luôn hoạt động ở công suất định mức, tổng mức ô nhiễm tích lũy là: Q0 =42864(4+6)=428640 Với phương án giảm sáng, tổng mức ô nhiễm tích lũy là: Q1 =42864⋅4+26028⋅6 Q1 =171456+156168=327624 Bước 7. Tính tỉ lệ phần trăm giảm mức ô nhiễm ánh sáng tích lũy trong toàn bộ thời gian hoạt động. Q0 −Q1 p= ⋅100% Q0 428640−327624 p= ⋅100%≈23,57% 428640 Giá trị 39,28% chỉ phản ánh mức giảm chỉ số ô nhiễm tức thời trong giai đoạn thứ hai, không phải mức giảm tích lũy của cả đêm. Giá trị 8,680 kWh xuất hiện khi giả định hệ thống hoạt động ở chế độ giảm sáng trong toàn bộ thời gian. Giá trị 15,200 kWh là điện năng tiêu thụ của phương án không giảm sáng. Chọn A.",
+  "14": "Bước 1. Xác định quang thông định mức chiếu tới mặt đất của từng loại đèn. Theo công thức Φg =(1−u)ηP, ta có: Φg,A =(1−0,20)⋅100⋅100=8000 lm Φg,B =(1−0,10)⋅125⋅80=9000 lm Φg,C =(1−0,02)⋅150⋅60=8820 lm Bước 2. Tính chỉ số ô nhiễm ánh sáng của từng đèn khi hoạt động ở công suất định mức. JA =0,50⋅10000[0,20+0,20(1−0,20)]=1800 JB =1,00⋅10000[0,10+0,20(1−0,10)]=2800 JC =1,50⋅9000[0,02+0,20(1−0,02)]=2916 Bước 3. Biểu diễn tổng quang thông chiếu tới mặt đất của hệ thống sau điều chỉnh. Hệ thống có 8 đèn A, 6 đèn B và 4 đèn C. Vì đèn C giữ nguyên công suất định mức, ta có: Φ′g =8⋅8000x+6⋅9000y+4⋅8820 Φ′g =64000x+54000y+35280\nTheo yêu cầu về quang thông: 64000x+54000y+35280=110280 64000x+54000y=75000 Bước 4. Biểu diễn tổng chỉ số ô nhiễm ánh sáng sau điều chỉnh. J′=8⋅1800x+6⋅2800y+4⋅2916 J′=14400x+16800y+11664 Theo yêu cầu về chỉ số ô nhiễm ánh sáng: 14400x+16800y+11664=30864 14400x+16800y=19200 Bước 5. Giải hệ phương trình xác định hai tỉ phần công suất. 64000x+54000y=75000 { 14400x+16800y=19200 Rút gọn hệ phương trình, thu được: 64x+54y=75 { 6x+7y=8 Từ phương trình thứ hai: 8−7y x= 6 Thay vào phương trình thứ nhất: 8−7y 64⋅ +54y=75 6 512−448y+324y=450 124y=62 y=0,50=50% Suy ra: 8−7⋅0,50 x= =0,75=75% 6 Hai tỉ phần công suất đều nằm trong khoảng từ 0 đến 1, phù hợp với điều kiện vật lý của bài toán. Bước 6. Tính tổng công suất điện của hệ thống sau điều chỉnh. P′=8⋅100⋅0,75+6⋅80⋅0,50+4⋅60 P′=600+240+240=1080 W Kiểm tra lại quang thông và chỉ số ô nhiễm ánh sáng: Φ′g =64000⋅0,75+54000⋅0,50+35280=110280 lm J′=14400⋅0,75+16800⋅0,50+11664=30864 Cả hai giá trị đều khớp chính xác với yêu cầu thiết kế. Giá trị 25% là tỉ lệ công suất đã giảm của đèn A, không phải tỉ phần công suất còn lại. Giá trị 840 W xuất hiện khi chỉ cộng công suất của nhóm đèn A và B mà bỏ qua nhóm đèn C.",
+  "15": "Bước 1. Xác định các đại lượng đặc trưng của từng loại đèn. Quang thông định mức của các đèn A, B và C lần lượt là: ΦA =10000 lm, ΦB =10000 lm, ΦC =9000 lm Quang thông chiếu tới mặt đất của từng đèn bằng: Φg,A =10000(1−0,20)=8000 lm Φg,B =10000(1−0,10)=9000 lm Φg,C =9000(1−0,02)=8820 lm Chỉ số ô nhiễm ánh sáng tương ứng bằng: JA =1800, JB =2800, JC =2916 Bước 2. Thiết lập các điều kiện thiết kế theo số lượng đèn. Gọi a, b, c lần lượt là số đèn loại A, B và C được lắp đặt. Ba đại lượng này là các số nguyên không âm. Điều kiện về tổng số lượng đèn:\na+b+c=6 Điều kiện về quang thông chiếu tới mặt đất: 8000a+9000b+8820c≥51000 Điều kiện về chỉ số ô nhiễm ánh sáng: 1800a+2800b+2916c≤15000 Tổng công suất điện cần được tối thiểu hóa là: P=100a+80b+60c Bước 3. Loại bỏ một ẩn để đưa bài toán về hai biến nguyên. Từ điều kiện số lượng đèn, suy ra: c=6−a−b Thay vào bất đẳng thức về quang thông: 8000a+9000b+8820(6−a−b)≥51000 52920−820a+180b≥51000 820a−180b≤1920 Thay vào bất đẳng thức về chỉ số ô nhiễm ánh sáng: 1800a+2800b+2916(6−a−b)≤15000 17496−1116a−116b≤15000 1116a+116b≥2496 Biểu thức tổng công suất điện trở thành: P=100a+80b+60(6−a−b) P=360+40a+20b Bước 4. Thu hẹp các giá trị nguyên có thể nhận của số đèn loại A. Nếu a=0, số đèn B nhiều nhất bằng 6. Khi đó: 1116a+116b≤116⋅6=696<2496 Vì vậy, không có phương án hợp lệ khi a=0. Nếu a=1, số đèn B nhiều nhất bằng 5. Khi đó: 1116a+116b≤1116+116⋅5=1696<2496 Do đó, a=1 cũng không thể đáp ứng điều kiện về ô nhiễm ánh sáng. Mặt khác, nếu a≥4, do b≤6−a, ta có: 820a−180b≥820a−180(6−a)=1000a−1080 820a−180b≥2920>1920 Như vậy, mọi cấu hình có ít nhất bốn đèn A đều không đáp ứng yêu cầu về quang thông chiếu tới mặt đất. Kết hợp các điều kiện trên, chỉ cần xét hai trường hợp a=2 và a=3. Bước 5. Xác định tất cả các cấu hình hợp lệ. Trường hợp a=2: từ điều kiện chỉ số ô nhiễm ánh sáng, ta có:\n1116⋅2+116b≥2496 116b≥264 66 b≥ 29 Vì b nguyên và b≤4, suy ra b=3 hoặc b=4. Cả hai giá trị đều thỏa mãn bất đẳng thức về quang thông. Với b=3, ta có c=1. Với b=4, ta có c=0. Trường hợp a=3: từ điều kiện về quang thông chiếu tới mặt đất, ta có: 820⋅3−180b≤1920 180b≥540 b≥3 Do tổng số đèn bằng 6, suy ra b≤3. Vì vậy, chỉ có b=3 và c=0. Cấu hình này cũng thỏa mãn điều kiện về chỉ số ô nhiễm ánh sáng. Như vậy, toàn bộ các bộ số lượng đèn hợp lệ là (2;3;1), (2;4;0) và (3;3;0). Bước 6. So sánh tổng công suất điện của các cấu hình hợp lệ. P(2;3;1) =2⋅100+3⋅80+1⋅60=500 W P(2;4;0) =2⋅100+4⋅80=520 W P(3;3;0) =3⋅100+3⋅80=540 W Cấu hình gồm hai đèn A, ba đèn B và một đèn C có tổng công suất điện nhỏ nhất. Bước 7. Kiểm tra trực tiếp cấu hình tối ưu. Tổng quang thông chiếu tới mặt đất bằng: Φg =2⋅8000+3⋅9000+8820=51820 lm Giá trị này lớn hơn mức tối thiểu 51000 lm. Tổng chỉ số ô nhiễm ánh sáng bằng: J=2⋅1800+3⋅2800+2916=14916 Giá trị này nhỏ hơn giới hạn tối đa bằng 15000. Phương án A đáp ứng yêu cầu nhưng có tổng công suất điện lớn hơn phương án tối ưu. Phương án C có chỉ số ô nhiễm ánh sáng bằng 1800+5⋅2800=15800, vượt giới hạn cho phép. Phương án D có tổng công suất điện nhỏ hơn nhưng chỉ số ô nhiễm ánh sáng bằng: JD =2⋅1800+2⋅2800+2⋅2916=15032 Do 15032>15000, phương án D không hợp lệ. Không được làm tròn chỉ số ô nhiễm ánh sáng trước khi kiểm tra điều kiện giới hạn. Chọn B.",
+  "16": "Phương pháp từ trên xuống bóc tách các lớp carbon từ graphite, có khả năng tạo sản lượng lớn nhưng cấu trúc graphene có thể bị hỏng hoặc biến dạng. Phương pháp CVD tạo graphene từ methane trên bề mặt kim loại, cho chất lượng cao nhưng tốc độ sản xuất thấp. Chọn B.",
+  "17": "Lô Q thu được 300 g graphene, trong đó tỉ lệ graphene 2–5 lớp là 92%. m=300×0,92=276 g\nChọn D.",
+  "18": "a) Đúng. Bài báo cho biết có thể thu khoảng 200 g graphene từ 1 kg mỡ động vật tinh chế. b) Đúng. 400×94%=376 g. c) Sai. CVD là phương pháp ngưng tụ hơi hóa học, sử dụng methane và bề mặt kim loại; bóc tách graphite thuộc phương pháp từ trên xuống. d) Đúng. Bài báo nêu mức giá xấp xỉ 0,1 USD/g đối với graphene nanoplatelets.",
+  "19": "Phương pháp từ trên xuống tách các lớp carbon từ graphite. Phương pháp CVD đưa methane đến bề mặt kim loại để carbon lắng đọng và hình thành mạng graphene.",
+  "20": "Khối lượng carbon bị đốt: mC =80×0,85=68 g. 68 Theo phương trình, nCO2 =nC = =5,6667 mol. 12\nmCO2 =5,6667×44≈249,3 g Nếu sử dụng toàn bộ 80 g carbon mà không xét tỉ lệ 85%, kết quả sẽ lớn hơn thực tế theo giả thiết.\nChọn A.",
+  "21": "Bài báo ghi nhận cây lúa mạch tăng trưởng trung bình khoảng 50% trong điều kiện thử nghiệm có kích thích điện. Cơ chế chính xác vẫn chưa được làm rõ và nhóm nghiên cứu cần thử nghiệm trên nhiều loài thực vật khác nhau. Không thể khái quát kết quả của một thí nghiệm thành quy luật cho mọi cây trồng hoặc khẳng định PEDOT thay thế được chất dinh dưỡng. Chọn C.",
+  "22": "50+55+48 x= =51% 3\nGiá trị trung bình của ba mẫu là 51%, không phải 50%. Chọn A.",
+  "23": "a) Đúng. Mẫu P có điện áp 0,4 V và mức tăng trưởng 20%. b) Đúng. Mẫu Q có điện áp 0,5 V và mức tăng trưởng 50%. c) Sai. Trung bình cộng của ba mẫu là 51%, không phải 50%. d) Đúng. Mẫu S tăng 48%, thấp hơn mức 50% của mẫu Q.",
+  "24": "Theo phương trình, cứ n mol EDOT tham gia phản ứng thì tạo ra 2n mol proton. Đồng thời, phản ứng giải phóng 2n mol electron.",
+  "25": "Khối lượng PEDOT cần có: m=2500×0,008=20 g. 20 Số mol mắt xích PEDOT: n= 140 =0,142857 mol. 0,142857 Tính đến hiệu suất 85%, số mol EDOT cần dùng: nEDOT = =0,168067 mol. 0,85\nmEDOT =0,168067×144≈24,20 g Không được bỏ qua hiệu suất trùng hợp hoặc sử dụng trực tiếp khối lượng PEDOT làm khối lượng monomer. Chọn D.",
+  "26": "Phương pháp được giới thiệu dựa trên việc giữ kháng sinh trên bề mặt vật liệu, sau đó thu hồi vật liệu để xử lý tập trung. Bài báo ghi nhận hiệu suất gần 100% trong điều kiện phòng thí nghiệm, nhưng thử nghiệm với nước thải bệnh viện chỉ đạt trên 75%. Vật liệu vẫn duy trì hiệu suất trên 90% sau ba lần tái sử dụng. Chọn B.",
+  "27": "Khối lượng CIP ban đầu: m0 =100×80=8000 mg. Khối lượng CIP được hấp phụ: mhp =8000×0,978=7824 mg. Khối lượng vật liệu: mvl =100×0,40=40 g. 7824 q= =195,6 mg/g 40 Chọn C.",
+  "28": "Khối lượng vật liệu sử dụng: mvl =200×0,60=120 g. Số mol vị trí sulfonate ban đầu: n0 =120×0,75=90 mmol. Số mol vị trí còn hoạt động sau ba lần tái sử dụng: n=90×0,92=82,8 mmol. Theo mô hình 1:1, khối lượng CIP tối đa được hấp phụ: mhp =82,8×331=27406,8 mg. Khối lượng CIP ban đầu: m0 =200×150=30000 mg. Khối lượng CIP còn lại: mdư =30000−27406,8=2593,2 mg. 2593,2 Cdư = =12,966 mg/L≈12,97 mg/L 200 Bẫy của bài toán là không được áp dụng trực tiếp hiệu suất 97,8% của lần hấp phụ đầu tiên sau khi vật liệu đã trải qua ba lần tái sử dụng. Chọn D.",
+  "29": "a) Đúng. m0 =120×100=12000 mg=12 g. b) Sai. Khối lượng vật liệu là mvl =120×0,50=60 g. c) Đúng. Số mol vị trí hoạt động ban đầu là 60×0,65=39 mmol. Sau ba lần tái sử dụng còn 39×0,91=35,49 mmol. Khối lượng CIP tối đa được giữ lại là 35,49×331=11747,19 mg. d) Sai. Khối lượng CIP còn lại là 12000−11747,19=252,81 mg. 252,81 Nồng độ CIP còn lại: C= 120 =2,10675 mg/L, lớn hơn 2,00 mg/L.",
+  "30": "Khối lượng CIP ban đầu: m0 =250×120=30000 mg=30 g. Khối lượng CIP cần loại bỏ: mhp =30×0,95=28,5 g=28500 mg. 28500 Số mol CIP cần hấp phụ: nCIP = =86,102719 mmol. 331\nDo chỉ còn 94% vị trí sulfonate hoạt động, số mol vị trí ban đầu cần có là 86,102719 n0 = =91,598637 mmol. 0,94 91,598637 Khối lượng vật liệu tối thiểu: mvl = =130,855196 g≈130,86 g. 0,70 130,855196 Liều vật liệu tối thiểu: D= 250 =0,5234208 g/L≈0,5234 g/L.\nKhối lượng CIP còn lại: mdư =30−28,5=1,50 g. Liều mô phỏng trong bảng là 0,55 g/L, lớn hơn liều tối thiểu vừa tính. Không được bỏ qua hệ số duy trì 94% khi tính lượng vật liệu cần dùng sau tái sử dụng.",
+  "31": "Ngữ liệu nêu đây là kho sinh khối và đa dạng sinh học quan trọng. Các phương án khác trái với mô tả. Chọn D.",
+  "32": "Ban ngày ở sâu: 1−0,05=0,95; ban đêm ở mặt: 1−0,10=0,90. 0,95×0,90= 0,855. Chọn C.",
+  "33": "{1}: tầng sâu có xác suất bị ăn thấp hơn. {2}: mục đích là giảm bị ăn. {3}: ban đêm lên tầng mặt để kiếm ăn.",
+  "34": "a) Đúng. 0,95×0,90= 0,855. b) Đúng. 0,70×0,90= 0,63. c) Đúng. 0,855^7 ≈0,334. d) Sai. 0,63^7 ≈0,039.",
+  "35": "Sống sót/ngày: di cư 0,95×0,90= 0,855; tầng mặt 0,70×0,90= 0,63. Tỉ số sống sót 7 ngày ≈ 8,5. Lợi khi (1−c)×8,5 > 1 ⇒ c < 1−1/8,5≈0,88= 88%. Chọn A.",
+  "36": "Giống địa phương mang nhiều alen quý (như chịu mặn) mà giống cải tiến có thể không có. Vì vậy chúng là nguồn gene cho chọn giống. Chọn B.",
+  "37": "Ban đầu F1 là 1; sau n thế hệ tự thụ là (1/2)^n. n = 3: 1/8. Chọn D.",
+  "38": "a) Đúng. (1−1/4)/2=3/8. b) Đúng. (1−1/8)/2=7/16. c) Sai. Sau 4 thế hệ dị hợp là 1/16. d) Sai. 1−1/8=7/8.",
+  "39": "ss = (1−1/16)/2= 15/32≈0,469. P(không cây nào ss) = (17/32)^3 ≈0,150. P(ít nhất một) ≈ 0,85. Chọn D.",
+  "40": "Thế hệ 1: SS: Ss: ss = 1/4: 1/2: 1/4 ⇒ bỏ ss: Ss = 2/3. Thế hệ 2: Ss = 1/3 trên tổng 5/6 ⇒ Ss = 0,4; SS = 0,6. Thế hệ 3: Ss = 0,2; SS = 0,7; tổng 0,9 ⇒ Ss = 0,2/0,9= 2/9≈0,22. Chọn B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 42 (ILP) phần Khoa học: Vật lí 15 câu + Hóa học 15 câu + Sinh học 10 câu = 40 câu, đánh số lại 1–40",
+  "khoang_cau_theo_mon": {
+   "vat_li": "Câu 1–15 (nguồn vat-ly Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn hoa-hoc Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn sinh-hoc Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/sinh-hoc/de.pdf"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-42/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_md5": {
+   "vat-ly/de.pdf": "96e6c9e3b9ee89d9c1870f0504b6d487",
+   "vat-ly/loi-giai.pdf": "6317cf6da04a35f00f7a42021b75e149",
+   "hoa-hoc/de.pdf": "d3dd6d12d234b470c11486d5d3fbe063",
+   "hoa-hoc/loi-giai.pdf": "81d3ae124ffebe73fd47e8c12e095dda",
+   "sinh-hoc/de.pdf": "ff2c52ebce5d548dbdbe270d33623cf0",
+   "sinh-hoc/loi-giai.pdf": "e439dba5173cbac51d607ded024fe2b7"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán đáp án với phương án/lời giải và tính lại các câu định lượng; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage ([Bảng ...]); biểu đồ cột Hóa học Hình 1–3 đã render kiểm chứng, số liệu trùng các bảng tương ứng (Hình 1 mỡ động vật 1,0/1,5/2,0/1,2 kg; Hình 2 mức tăng trưởng 20/50/55/48%; Hình 3 thể tích nước thải 100/120/200/250 L).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ loi-giai.pdf của nguồn, đã kiểm nhất quán 40/40, không câu nào phải để null.",
+   "Ngữ liệu cụm lặp nguyên văn vào passage từng câu (Lý: 3 ngữ liệu Q1–5/6–10/11–15; Hóa: 3 ngữ liệu Q16–20/21–25/26–30; Sinh: 2 ngữ liệu Q31–35/36–40).",
+   "CỜ ĐỎ Sinh Câu 40 (nguồn sinh-hoc Câu 10): ngữ liệu mô phỏng ghi giống chịu mặn là ss và F1 là Ss, nhưng câu hỏi ghi \"S: chịu mặn, trội hoàn toàn; ss chết ở vùng nhiễm mặn\" — ký hiệu allele mâu thuẫn với ngữ liệu. Đáp án 0,22 (phương án B) đúng theo giả thiết riêng của câu hỏi (tự thụ rồi loại ss sau mỗi thế hệ: 1 → 2/3 → 0,40 → 2/9 ≈ 0,22); giữ nguyên văn đề và đáp án nguồn.",
+   "Hóa Câu 16 (nguồn hoa-hoc Câu 01): phương án B bổ sung ý \"phương pháp từ trên xuống có sản lượng cao hơn\" không nêu trực tiếp trong ngữ liệu, nhưng là phương án đúng nhất trong bốn phương án và khớp lời giải nguồn; giữ đáp án B.",
+   "Lý Câu 7 (nguồn vat-ly Câu 07): ngữ liệu ghi bản cập nhật đã hiệu chỉnh phương án D của Câu 10 nguồn từ 112 thành 123 mV; đề hiện tại in 123 mV, đáp án D khớp tính toán."
+  ],
+  "trung_lap": [],
+  "dedupe": "Đối chiếu body_ratio ≥ 0,6 với pool Khoa học 1511 câu (section=sci/kh-*) trong assets/data/tsa/ theo logic doi-chieu-trung.py: 0 câu trùng."
+ }
+}

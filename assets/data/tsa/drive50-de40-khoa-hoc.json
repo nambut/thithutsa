@@ -1,0 +1,1370 @@
+{
+ "id": "drive50-de40-khoa-hoc",
+ "examId": "drive50de40khoahoc",
+ "code": "DRIVE50DE40KHOAHOC",
+ "name": "Drive TSA Đề 40 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "tf": 6,
+  "drag": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào phù hợp nhất với nguyên lí hoạt động và đặc điểm của màn hình microLED được trình bày trong ngữ liệu?",
+   "code": "DRIVE50DE40KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 (Vật lí) — MÀN HÌNH MICROLED VÀ BÀI TOÁN CÂN BẰNG ĐỘ PHÂN GIẢI, CÔNG SUẤT\nMicroLED là công nghệ hiển thị sử dụng các diode phát quang bán dẫn có kích thước rất nhỏ để tạo nên những điểm ảnh có khả năng tự phát sáng. Công nghệ này có triển vọng ứng dụng trong các màn hình độ phân giải cao, thiết bị thực tế ảo và thiết bị trình chiếu nhỏ gọn.\nNhóm nghiên cứu tại Viện Công nghệ hóa học đã phát triển linh kiện microLED dựa trên cấu trúc thanh nano bán dẫn. Một trong những hướng tiếp cận của nhóm là sử dụng màng nhôm oxit có các lỗ kích thước nhỏ để hỗ trợ kiểm soát kích thước của cấu trúc nano. Sự đồng đều của các cấu trúc phát quang có ý nghĩa quan trọng đối với chất lượng hiển thị và hiệu suất chuyển đổi năng lượng.\nXét mô hình đơn giản hóa của một màn hình microLED hình chữ nhật có chiều rộng a, chiều cao b và bước điểm ảnh p. Các điểm ảnh được bố trí thành mạng hình vuông, mỗi điểm ảnh được mô hình hóa bằng một phần tử phát quang tương đương. Khi chiều rộng và chiều cao đều chia hết cho bước điểm ảnh, tổng số điểm ảnh được xác định bởi: N = (a/p) × (b/p).\nKhi một phần tử phát quang hoạt động, công suất điện tức thời của nó bằng tích hiệu điện thế U và cường độ dòng điện I. Để điều chỉnh độ sáng, hệ thống có thể sử dụng phương pháp điều chế độ rộng xung. Hệ số làm việc d biểu thị phần thời gian mà phần tử phát quang được cấp điện trong mỗi chu kì điều khiển.\nGọi k là tỉ lệ điểm ảnh được kích hoạt trong hình ảnh đang hiển thị. Bỏ qua công suất tiêu thụ của các mạch điều khiển, công suất điện trung bình của màn hình được tính theo: Pđiện = N·k·d·U·I. Nếu hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng là η, công suất quang trung bình của màn hình bằng: Pquang = η·Pđiện.\n[Bảng 1. Thông số giả định của ba mẫu màn hình microLED — Mẫu A / Mẫu B / Mẫu C: Chiều rộng màn hình a (mm): 12 / 12 / 12; Chiều cao màn hình b (mm): 6 / 6 / 6; Bước điểm ảnh p (μm): 10 / 12 / 15; Hiệu điện thế U (V): 3 / 3 / 2,5; Cường độ dòng điện I khi phát sáng (μA): 4 / 6 / 8; Hiệu suất chuyển đổi η: 20% / 25% / 30%; Hệ số làm việc ban đầu d: 0,50 / 0,40 / 0,60; Tỉ lệ điểm ảnh được kích hoạt k: 50% / 50% / 50%; Thời gian đáp ứng (μs): 5 / 8 / 12; Thời gian đáp ứng tối đa yêu cầu (μs): 10 / 10 / 10; Thời gian vận hành (h): 2 / 2 / 2; Số điểm ảnh tối thiểu yêu cầu: 500000 / 500000 / 500000; Công suất quang mục tiêu (W): 0,45 / 0,45 / 0,45; Hệ số làm việc tối đa cho phép: 0,60 / 0,60 / 0,60.]\nTrong mô hình này, hiệu suất chuyển đổi, hiệu điện thế và dòng điện khi phát sáng được xem là không đổi khi điều chỉnh hệ số làm việc. Việc lựa chọn màn hình cần xét đồng thời số lượng điểm ảnh, khả năng đáp ứng, công suất quang và mức tiêu thụ điện năng.\nNguồn tham khảo: Tia Sáng: “Đèn microLED ứng dụng trong kỹ thuật trình chiếu thông minh” (30/11/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Màn hình có bước điểm ảnh nhỏ hơn luôn tiêu thụ ít điện năng hơn."
+    },
+    {
+     "label": "B",
+     "text": "Mọi điểm ảnh của màn hình microLED phải phát sáng liên tục trong quá trình hiển thị."
+    },
+    {
+     "label": "C",
+     "text": "Các phần tử bán dẫn tự phát sáng cho phép điều khiển hình ảnh và công suất quang thông qua chế độ cấp điện."
+    },
+    {
+     "label": "D",
+     "text": "Hiệu suất chuyển đổi năng lượng của microLED chỉ phụ thuộc vào số lượng điểm ảnh trên màn hình."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Tổng số điểm ảnh của mẫu màn hình B bằng bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 (Vật lí) — MÀN HÌNH MICROLED VÀ BÀI TOÁN CÂN BẰNG ĐỘ PHÂN GIẢI, CÔNG SUẤT\nMicroLED là công nghệ hiển thị sử dụng các diode phát quang bán dẫn có kích thước rất nhỏ để tạo nên những điểm ảnh có khả năng tự phát sáng. Công nghệ này có triển vọng ứng dụng trong các màn hình độ phân giải cao, thiết bị thực tế ảo và thiết bị trình chiếu nhỏ gọn.\nNhóm nghiên cứu tại Viện Công nghệ hóa học đã phát triển linh kiện microLED dựa trên cấu trúc thanh nano bán dẫn. Một trong những hướng tiếp cận của nhóm là sử dụng màng nhôm oxit có các lỗ kích thước nhỏ để hỗ trợ kiểm soát kích thước của cấu trúc nano. Sự đồng đều của các cấu trúc phát quang có ý nghĩa quan trọng đối với chất lượng hiển thị và hiệu suất chuyển đổi năng lượng.\nXét mô hình đơn giản hóa của một màn hình microLED hình chữ nhật có chiều rộng a, chiều cao b và bước điểm ảnh p. Các điểm ảnh được bố trí thành mạng hình vuông, mỗi điểm ảnh được mô hình hóa bằng một phần tử phát quang tương đương. Khi chiều rộng và chiều cao đều chia hết cho bước điểm ảnh, tổng số điểm ảnh được xác định bởi: N = (a/p) × (b/p).\nKhi một phần tử phát quang hoạt động, công suất điện tức thời của nó bằng tích hiệu điện thế U và cường độ dòng điện I. Để điều chỉnh độ sáng, hệ thống có thể sử dụng phương pháp điều chế độ rộng xung. Hệ số làm việc d biểu thị phần thời gian mà phần tử phát quang được cấp điện trong mỗi chu kì điều khiển.\nGọi k là tỉ lệ điểm ảnh được kích hoạt trong hình ảnh đang hiển thị. Bỏ qua công suất tiêu thụ của các mạch điều khiển, công suất điện trung bình của màn hình được tính theo: Pđiện = N·k·d·U·I. Nếu hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng là η, công suất quang trung bình của màn hình bằng: Pquang = η·Pđiện.\n[Bảng 1. Thông số giả định của ba mẫu màn hình microLED — Mẫu A / Mẫu B / Mẫu C: Chiều rộng màn hình a (mm): 12 / 12 / 12; Chiều cao màn hình b (mm): 6 / 6 / 6; Bước điểm ảnh p (μm): 10 / 12 / 15; Hiệu điện thế U (V): 3 / 3 / 2,5; Cường độ dòng điện I khi phát sáng (μA): 4 / 6 / 8; Hiệu suất chuyển đổi η: 20% / 25% / 30%; Hệ số làm việc ban đầu d: 0,50 / 0,40 / 0,60; Tỉ lệ điểm ảnh được kích hoạt k: 50% / 50% / 50%; Thời gian đáp ứng (μs): 5 / 8 / 12; Thời gian đáp ứng tối đa yêu cầu (μs): 10 / 10 / 10; Thời gian vận hành (h): 2 / 2 / 2; Số điểm ảnh tối thiểu yêu cầu: 500000 / 500000 / 500000; Công suất quang mục tiêu (W): 0,45 / 0,45 / 0,45; Hệ số làm việc tối đa cho phép: 0,60 / 0,60 / 0,60.]\nTrong mô hình này, hiệu suất chuyển đổi, hiệu điện thế và dòng điện khi phát sáng được xem là không đổi khi điều chỉnh hệ số làm việc. Việc lựa chọn màn hình cần xét đồng thời số lượng điểm ảnh, khả năng đáp ứng, công suất quang và mức tiêu thụ điện năng.\nNguồn tham khảo: Tia Sáng: “Đèn microLED ứng dụng trong kỹ thuật trình chiếu thông minh” (30/11/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "500000 điểm ảnh."
+    },
+    {
+     "label": "B",
+     "text": "720000 điểm ảnh."
+    },
+    {
+     "label": "C",
+     "text": "320000 điểm ảnh."
+    },
+    {
+     "label": "D",
+     "text": "1000000 điểm ảnh."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai mẫu màn hình A và B hoạt động trong thời gian vận hành quy định ở Bảng 1 với các thông số ban đầu.\nĐiện năng tiêu thụ của mẫu B và phần trăm điện năng tiết kiệm được so với mẫu A lần lượt bằng bao nhiêu? Làm tròn phần trăm đến hàng phần trăm.",
+   "code": "DRIVE50DE40KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 (Vật lí) — MÀN HÌNH MICROLED VÀ BÀI TOÁN CÂN BẰNG ĐỘ PHÂN GIẢI, CÔNG SUẤT\nMicroLED là công nghệ hiển thị sử dụng các diode phát quang bán dẫn có kích thước rất nhỏ để tạo nên những điểm ảnh có khả năng tự phát sáng. Công nghệ này có triển vọng ứng dụng trong các màn hình độ phân giải cao, thiết bị thực tế ảo và thiết bị trình chiếu nhỏ gọn.\nNhóm nghiên cứu tại Viện Công nghệ hóa học đã phát triển linh kiện microLED dựa trên cấu trúc thanh nano bán dẫn. Một trong những hướng tiếp cận của nhóm là sử dụng màng nhôm oxit có các lỗ kích thước nhỏ để hỗ trợ kiểm soát kích thước của cấu trúc nano. Sự đồng đều của các cấu trúc phát quang có ý nghĩa quan trọng đối với chất lượng hiển thị và hiệu suất chuyển đổi năng lượng.\nXét mô hình đơn giản hóa của một màn hình microLED hình chữ nhật có chiều rộng a, chiều cao b và bước điểm ảnh p. Các điểm ảnh được bố trí thành mạng hình vuông, mỗi điểm ảnh được mô hình hóa bằng một phần tử phát quang tương đương. Khi chiều rộng và chiều cao đều chia hết cho bước điểm ảnh, tổng số điểm ảnh được xác định bởi: N = (a/p) × (b/p).\nKhi một phần tử phát quang hoạt động, công suất điện tức thời của nó bằng tích hiệu điện thế U và cường độ dòng điện I. Để điều chỉnh độ sáng, hệ thống có thể sử dụng phương pháp điều chế độ rộng xung. Hệ số làm việc d biểu thị phần thời gian mà phần tử phát quang được cấp điện trong mỗi chu kì điều khiển.\nGọi k là tỉ lệ điểm ảnh được kích hoạt trong hình ảnh đang hiển thị. Bỏ qua công suất tiêu thụ của các mạch điều khiển, công suất điện trung bình của màn hình được tính theo: Pđiện = N·k·d·U·I. Nếu hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng là η, công suất quang trung bình của màn hình bằng: Pquang = η·Pđiện.\n[Bảng 1. Thông số giả định của ba mẫu màn hình microLED — Mẫu A / Mẫu B / Mẫu C: Chiều rộng màn hình a (mm): 12 / 12 / 12; Chiều cao màn hình b (mm): 6 / 6 / 6; Bước điểm ảnh p (μm): 10 / 12 / 15; Hiệu điện thế U (V): 3 / 3 / 2,5; Cường độ dòng điện I khi phát sáng (μA): 4 / 6 / 8; Hiệu suất chuyển đổi η: 20% / 25% / 30%; Hệ số làm việc ban đầu d: 0,50 / 0,40 / 0,60; Tỉ lệ điểm ảnh được kích hoạt k: 50% / 50% / 50%; Thời gian đáp ứng (μs): 5 / 8 / 12; Thời gian đáp ứng tối đa yêu cầu (μs): 10 / 10 / 10; Thời gian vận hành (h): 2 / 2 / 2; Số điểm ảnh tối thiểu yêu cầu: 500000 / 500000 / 500000; Công suất quang mục tiêu (W): 0,45 / 0,45 / 0,45; Hệ số làm việc tối đa cho phép: 0,60 / 0,60 / 0,60.]\nTrong mô hình này, hiệu suất chuyển đổi, hiệu điện thế và dòng điện khi phát sáng được xem là không đổi khi điều chỉnh hệ số làm việc. Việc lựa chọn màn hình cần xét đồng thời số lượng điểm ảnh, khả năng đáp ứng, công suất quang và mức tiêu thụ điện năng.\nNguồn tham khảo: Tia Sáng: “Đèn microLED ứng dụng trong kỹ thuật trình chiếu thông minh” (30/11/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,60 Wh và 20,00%."
+    },
+    {
+     "label": "B",
+     "text": "1,80 Wh và 16,67%."
+    },
+    {
+     "label": "C",
+     "text": "4,32 Wh và 20,00%."
+    },
+    {
+     "label": "D",
+     "text": "3,60 Wh và 16,67%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mô hình hoạt động và các thông số ban đầu trong Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 (Vật lí) — MÀN HÌNH MICROLED VÀ BÀI TOÁN CÂN BẰNG ĐỘ PHÂN GIẢI, CÔNG SUẤT\nMicroLED là công nghệ hiển thị sử dụng các diode phát quang bán dẫn có kích thước rất nhỏ để tạo nên những điểm ảnh có khả năng tự phát sáng. Công nghệ này có triển vọng ứng dụng trong các màn hình độ phân giải cao, thiết bị thực tế ảo và thiết bị trình chiếu nhỏ gọn.\nNhóm nghiên cứu tại Viện Công nghệ hóa học đã phát triển linh kiện microLED dựa trên cấu trúc thanh nano bán dẫn. Một trong những hướng tiếp cận của nhóm là sử dụng màng nhôm oxit có các lỗ kích thước nhỏ để hỗ trợ kiểm soát kích thước của cấu trúc nano. Sự đồng đều của các cấu trúc phát quang có ý nghĩa quan trọng đối với chất lượng hiển thị và hiệu suất chuyển đổi năng lượng.\nXét mô hình đơn giản hóa của một màn hình microLED hình chữ nhật có chiều rộng a, chiều cao b và bước điểm ảnh p. Các điểm ảnh được bố trí thành mạng hình vuông, mỗi điểm ảnh được mô hình hóa bằng một phần tử phát quang tương đương. Khi chiều rộng và chiều cao đều chia hết cho bước điểm ảnh, tổng số điểm ảnh được xác định bởi: N = (a/p) × (b/p).\nKhi một phần tử phát quang hoạt động, công suất điện tức thời của nó bằng tích hiệu điện thế U và cường độ dòng điện I. Để điều chỉnh độ sáng, hệ thống có thể sử dụng phương pháp điều chế độ rộng xung. Hệ số làm việc d biểu thị phần thời gian mà phần tử phát quang được cấp điện trong mỗi chu kì điều khiển.\nGọi k là tỉ lệ điểm ảnh được kích hoạt trong hình ảnh đang hiển thị. Bỏ qua công suất tiêu thụ của các mạch điều khiển, công suất điện trung bình của màn hình được tính theo: Pđiện = N·k·d·U·I. Nếu hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng là η, công suất quang trung bình của màn hình bằng: Pquang = η·Pđiện.\n[Bảng 1. Thông số giả định của ba mẫu màn hình microLED — Mẫu A / Mẫu B / Mẫu C: Chiều rộng màn hình a (mm): 12 / 12 / 12; Chiều cao màn hình b (mm): 6 / 6 / 6; Bước điểm ảnh p (μm): 10 / 12 / 15; Hiệu điện thế U (V): 3 / 3 / 2,5; Cường độ dòng điện I khi phát sáng (μA): 4 / 6 / 8; Hiệu suất chuyển đổi η: 20% / 25% / 30%; Hệ số làm việc ban đầu d: 0,50 / 0,40 / 0,60; Tỉ lệ điểm ảnh được kích hoạt k: 50% / 50% / 50%; Thời gian đáp ứng (μs): 5 / 8 / 12; Thời gian đáp ứng tối đa yêu cầu (μs): 10 / 10 / 10; Thời gian vận hành (h): 2 / 2 / 2; Số điểm ảnh tối thiểu yêu cầu: 500000 / 500000 / 500000; Công suất quang mục tiêu (W): 0,45 / 0,45 / 0,45; Hệ số làm việc tối đa cho phép: 0,60 / 0,60 / 0,60.]\nTrong mô hình này, hiệu suất chuyển đổi, hiệu điện thế và dòng điện khi phát sáng được xem là không đổi khi điều chỉnh hệ số làm việc. Việc lựa chọn màn hình cần xét đồng thời số lượng điểm ảnh, khả năng đáp ứng, công suất quang và mức tiêu thụ điện năng.\nNguồn tham khảo: Tia Sáng: “Đèn microLED ứng dụng trong kỹ thuật trình chiếu thông minh” (30/11/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẫu C có công suất quang trung bình lớn hơn mẫu B.",
+    "Mẫu A có tổng số điểm ảnh lớn gấp 1,44 lần mẫu B.",
+    "Mẫu C đồng thời đáp ứng yêu cầu về số điểm ảnh tối thiểu và thời gian đáp ứng tối đa.",
+    "Nếu giảm hệ số làm việc của mẫu B xuống còn một nửa giá trị ban đầu, hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng cũng giảm một nửa."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Người nghiên cứu cần lựa chọn màn hình đáp ứng yêu cầu về số điểm ảnh tối thiểu và thời gian đáp ứng tối đa trong Bảng 1.\nĐược phép điều chỉnh hệ số làm việc trong giới hạn cho phép để công suất quang trung bình bằng đúng giá trị mục tiêu. Các thông số còn lại giữ nguyên.\nMẫu màn hình nào tiêu thụ ít điện năng nhất? Điện năng của mẫu đó giảm bao nhiêu phần trăm so với mẫu phù hợp còn lại khi cả hai cùng đạt công suất quang mục tiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 (Vật lí) — MÀN HÌNH MICROLED VÀ BÀI TOÁN CÂN BẰNG ĐỘ PHÂN GIẢI, CÔNG SUẤT\nMicroLED là công nghệ hiển thị sử dụng các diode phát quang bán dẫn có kích thước rất nhỏ để tạo nên những điểm ảnh có khả năng tự phát sáng. Công nghệ này có triển vọng ứng dụng trong các màn hình độ phân giải cao, thiết bị thực tế ảo và thiết bị trình chiếu nhỏ gọn.\nNhóm nghiên cứu tại Viện Công nghệ hóa học đã phát triển linh kiện microLED dựa trên cấu trúc thanh nano bán dẫn. Một trong những hướng tiếp cận của nhóm là sử dụng màng nhôm oxit có các lỗ kích thước nhỏ để hỗ trợ kiểm soát kích thước của cấu trúc nano. Sự đồng đều của các cấu trúc phát quang có ý nghĩa quan trọng đối với chất lượng hiển thị và hiệu suất chuyển đổi năng lượng.\nXét mô hình đơn giản hóa của một màn hình microLED hình chữ nhật có chiều rộng a, chiều cao b và bước điểm ảnh p. Các điểm ảnh được bố trí thành mạng hình vuông, mỗi điểm ảnh được mô hình hóa bằng một phần tử phát quang tương đương. Khi chiều rộng và chiều cao đều chia hết cho bước điểm ảnh, tổng số điểm ảnh được xác định bởi: N = (a/p) × (b/p).\nKhi một phần tử phát quang hoạt động, công suất điện tức thời của nó bằng tích hiệu điện thế U và cường độ dòng điện I. Để điều chỉnh độ sáng, hệ thống có thể sử dụng phương pháp điều chế độ rộng xung. Hệ số làm việc d biểu thị phần thời gian mà phần tử phát quang được cấp điện trong mỗi chu kì điều khiển.\nGọi k là tỉ lệ điểm ảnh được kích hoạt trong hình ảnh đang hiển thị. Bỏ qua công suất tiêu thụ của các mạch điều khiển, công suất điện trung bình của màn hình được tính theo: Pđiện = N·k·d·U·I. Nếu hiệu suất chuyển đổi điện năng thành năng lượng ánh sáng là η, công suất quang trung bình của màn hình bằng: Pquang = η·Pđiện.\n[Bảng 1. Thông số giả định của ba mẫu màn hình microLED — Mẫu A / Mẫu B / Mẫu C: Chiều rộng màn hình a (mm): 12 / 12 / 12; Chiều cao màn hình b (mm): 6 / 6 / 6; Bước điểm ảnh p (μm): 10 / 12 / 15; Hiệu điện thế U (V): 3 / 3 / 2,5; Cường độ dòng điện I khi phát sáng (μA): 4 / 6 / 8; Hiệu suất chuyển đổi η: 20% / 25% / 30%; Hệ số làm việc ban đầu d: 0,50 / 0,40 / 0,60; Tỉ lệ điểm ảnh được kích hoạt k: 50% / 50% / 50%; Thời gian đáp ứng (μs): 5 / 8 / 12; Thời gian đáp ứng tối đa yêu cầu (μs): 10 / 10 / 10; Thời gian vận hành (h): 2 / 2 / 2; Số điểm ảnh tối thiểu yêu cầu: 500000 / 500000 / 500000; Công suất quang mục tiêu (W): 0,45 / 0,45 / 0,45; Hệ số làm việc tối đa cho phép: 0,60 / 0,60 / 0,60.]\nTrong mô hình này, hiệu suất chuyển đổi, hiệu điện thế và dòng điện khi phát sáng được xem là không đổi khi điều chỉnh hệ số làm việc. Việc lựa chọn màn hình cần xét đồng thời số lượng điểm ảnh, khả năng đáp ứng, công suất quang và mức tiêu thụ điện năng.\nNguồn tham khảo: Tia Sáng: “Đèn microLED ứng dụng trong kỹ thuật trình chiếu thông minh” (30/11/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A; giảm 20%."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B; giảm 20%."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu C; giảm 33,33%."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu B; giảm 25%."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào giải thích phù hợp nhất khả năng sử dụng chấm lượng tử để tạo ra các màu sắc khác nhau trong thiết bị hiển thị?",
+   "code": "DRIVE50DE40KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 (Vật lí) — CHẤM LƯỢNG TỬ VÀ QUÁ TRÌNH CHUYỂN ĐỔI MÀU SẮC TRONG MÀN HÌNH\nChấm lượng tử là những cấu trúc bán dẫn có kích thước rất nhỏ, trong đó chuyển động của các hạt tải điện bị giới hạn trong không gian. Khi kích thước tinh thể thay đổi, đặc điểm của các mức năng lượng cũng có thể thay đổi. Nhờ vậy, những chấm lượng tử có kích thước khác nhau có khả năng phát ra ánh sáng với các bước sóng đặc trưng khác nhau.\nGiải Nobel Hóa học năm 2023 được trao cho Moungi Bawendi, Louis Brus và Alexei Ekimov vì những đóng góp liên quan đến phát hiện và tổng hợp chấm lượng tử. Khả năng kiểm soát kích thước và đặc tính phát quang của các hạt này mở ra nhiều ứng dụng, trong đó có công nghệ hiển thị màu sắc.\nTrong một hệ thống chuyển đổi màu sử dụng chấm lượng tử, ánh sáng xanh lam được đưa tới những lớp vật liệu có khả năng hấp thụ photon và phát ra ánh sáng ở bước sóng dài hơn. Xét mô hình gồm hai nhánh quang học độc lập, một nhánh tạo ánh sáng xanh lục và một nhánh tạo ánh sáng đỏ.\nNăng lượng của mỗi photon có bước sóng λ được xác định bởi: Eγ = hc/λ.\nGọi P là công suất ánh sáng xanh lam tới một nhánh, a là tỉ lệ photon được hấp thụ, q là hiệu suất lượng tử phát quang và u là tỉ lệ photon phát quang thoát được ra ngoài hệ thống. Giả sử mỗi photon được hấp thụ tạo ra nhiều nhất một photon phát quang.\nCông suất ánh sáng màu hữu ích thoát ra khỏi mỗi nhánh được tính theo: Pm = P·a·q·u·(λb/λm). Trong đó, λb là bước sóng ánh sáng xanh lam và λm là bước sóng ánh sáng màu được tạo thành.\nCác bước sóng, hệ số hấp thụ, hiệu suất lượng tử, hệ số truyền qua và công suất trong bảng do người biên soạn giả định. Mô hình hai nhánh chuyển đổi màu được xây dựng phục vụ kiểm tra tư duy vật lí, không phải thông số của một màn hình thương mại hoặc nghiên cứu gốc.\n[Bảng 2. Thông số giả định của hai nhánh chuyển đổi màu bằng chấm lượng tử — Nhánh G tạo ánh sáng xanh lục / Nhánh R tạo ánh sáng đỏ: Bước sóng ánh sáng kích thích λb (nm): 450 / 450; Bước sóng ánh sáng phát quang λm (nm): 540 / 630; Công suất kích thích ban đầu (W): 1 / 1; Tỉ lệ photon bị hấp thụ a: 75% / 70%; Hiệu suất lượng tử phát quang q: 80% / 90%; Tỉ lệ photon phát quang thoát ra u: 90% / 80%; Độ truyền qua của bộ lọc đối với ánh sáng xanh lam τ: 10% / 20%; Tổng công suất kích thích khi phối hợp hai nhánh (W): 3 / 3; Tỉ lệ công suất màu mục tiêu: 3 / 2 (tức công suất xanh lục : công suất đỏ = 3 : 2).]\nPhần ánh sáng xanh lam không bị hấp thụ có thể đi qua bộ lọc với hệ số truyền qua τ. Công suất ánh sáng xanh lam còn sót lại ở đầu ra của mỗi nhánh bằng: Pb,ra = P(1 − a)τ. Giả sử bộ lọc không làm suy giảm thêm ánh sáng màu hữu ích đã thoát ra. Các hệ số của mỗi nhánh không thay đổi khi điều chỉnh công suất kích thích. Chất lượng chuyển đổi màu được đánh giá bằng công suất quang hữu ích và tỉ lệ ánh sáng kích thích còn sót lại.\nNguồn tham khảo: Tia Sáng: “Những hạt “chấm lượng tử” nhỏ bé thắng giải Nobel Hóa học 2023” (4/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Các chấm lượng tử có kích thước khác nhau luôn hấp thụ toàn bộ ánh sáng tới."
+    },
+    {
+     "label": "B",
+     "text": "Sự thay đổi kích thước chấm lượng tử có thể làm thay đổi đặc điểm mức năng lượng và bước sóng ánh sáng phát ra."
+    },
+    {
+     "label": "C",
+     "text": "Mọi photon kích thích đều được chuyển thành photon phát quang có năng lượng lớn hơn."
+    },
+    {
+     "label": "D",
+     "text": "Màu sắc ánh sáng phát quang chỉ phụ thuộc vào công suất của nguồn kích thích."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi nhánh R hoạt động với công suất kích thích ban đầu, công suất ánh sáng đỏ hữu ích thoát ra khỏi hệ thống bằng bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 (Vật lí) — CHẤM LƯỢNG TỬ VÀ QUÁ TRÌNH CHUYỂN ĐỔI MÀU SẮC TRONG MÀN HÌNH\nChấm lượng tử là những cấu trúc bán dẫn có kích thước rất nhỏ, trong đó chuyển động của các hạt tải điện bị giới hạn trong không gian. Khi kích thước tinh thể thay đổi, đặc điểm của các mức năng lượng cũng có thể thay đổi. Nhờ vậy, những chấm lượng tử có kích thước khác nhau có khả năng phát ra ánh sáng với các bước sóng đặc trưng khác nhau.\nGiải Nobel Hóa học năm 2023 được trao cho Moungi Bawendi, Louis Brus và Alexei Ekimov vì những đóng góp liên quan đến phát hiện và tổng hợp chấm lượng tử. Khả năng kiểm soát kích thước và đặc tính phát quang của các hạt này mở ra nhiều ứng dụng, trong đó có công nghệ hiển thị màu sắc.\nTrong một hệ thống chuyển đổi màu sử dụng chấm lượng tử, ánh sáng xanh lam được đưa tới những lớp vật liệu có khả năng hấp thụ photon và phát ra ánh sáng ở bước sóng dài hơn. Xét mô hình gồm hai nhánh quang học độc lập, một nhánh tạo ánh sáng xanh lục và một nhánh tạo ánh sáng đỏ.\nNăng lượng của mỗi photon có bước sóng λ được xác định bởi: Eγ = hc/λ.\nGọi P là công suất ánh sáng xanh lam tới một nhánh, a là tỉ lệ photon được hấp thụ, q là hiệu suất lượng tử phát quang và u là tỉ lệ photon phát quang thoát được ra ngoài hệ thống. Giả sử mỗi photon được hấp thụ tạo ra nhiều nhất một photon phát quang.\nCông suất ánh sáng màu hữu ích thoát ra khỏi mỗi nhánh được tính theo: Pm = P·a·q·u·(λb/λm). Trong đó, λb là bước sóng ánh sáng xanh lam và λm là bước sóng ánh sáng màu được tạo thành.\nCác bước sóng, hệ số hấp thụ, hiệu suất lượng tử, hệ số truyền qua và công suất trong bảng do người biên soạn giả định. Mô hình hai nhánh chuyển đổi màu được xây dựng phục vụ kiểm tra tư duy vật lí, không phải thông số của một màn hình thương mại hoặc nghiên cứu gốc.\n[Bảng 2. Thông số giả định của hai nhánh chuyển đổi màu bằng chấm lượng tử — Nhánh G tạo ánh sáng xanh lục / Nhánh R tạo ánh sáng đỏ: Bước sóng ánh sáng kích thích λb (nm): 450 / 450; Bước sóng ánh sáng phát quang λm (nm): 540 / 630; Công suất kích thích ban đầu (W): 1 / 1; Tỉ lệ photon bị hấp thụ a: 75% / 70%; Hiệu suất lượng tử phát quang q: 80% / 90%; Tỉ lệ photon phát quang thoát ra u: 90% / 80%; Độ truyền qua của bộ lọc đối với ánh sáng xanh lam τ: 10% / 20%; Tổng công suất kích thích khi phối hợp hai nhánh (W): 3 / 3; Tỉ lệ công suất màu mục tiêu: 3 / 2 (tức công suất xanh lục : công suất đỏ = 3 : 2).]\nPhần ánh sáng xanh lam không bị hấp thụ có thể đi qua bộ lọc với hệ số truyền qua τ. Công suất ánh sáng xanh lam còn sót lại ở đầu ra của mỗi nhánh bằng: Pb,ra = P(1 − a)τ. Giả sử bộ lọc không làm suy giảm thêm ánh sáng màu hữu ích đã thoát ra. Các hệ số của mỗi nhánh không thay đổi khi điều chỉnh công suất kích thích. Chất lượng chuyển đổi màu được đánh giá bằng công suất quang hữu ích và tỉ lệ ánh sáng kích thích còn sót lại.\nNguồn tham khảo: Tia Sáng: “Những hạt “chấm lượng tử” nhỏ bé thắng giải Nobel Hóa học 2023” (4/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,630 W."
+    },
+    {
+     "label": "B",
+     "text": "0,504 W."
+    },
+    {
+     "label": "C",
+     "text": "0,450 W."
+    },
+    {
+     "label": "D",
+     "text": "0,360 W."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai nhánh G và R hoạt động với công suất kích thích ban đầu. Gọi nG và nR lần lượt là số photon ánh sáng xanh lục hữu ích và số photon ánh sáng đỏ hữu ích thoát ra trong cùng một khoảng thời gian.\nTỉ số nG/nR bằng bao nhiêu? Làm tròn đến hàng phần nghìn.",
+   "code": "DRIVE50DE40KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 (Vật lí) — CHẤM LƯỢNG TỬ VÀ QUÁ TRÌNH CHUYỂN ĐỔI MÀU SẮC TRONG MÀN HÌNH\nChấm lượng tử là những cấu trúc bán dẫn có kích thước rất nhỏ, trong đó chuyển động của các hạt tải điện bị giới hạn trong không gian. Khi kích thước tinh thể thay đổi, đặc điểm của các mức năng lượng cũng có thể thay đổi. Nhờ vậy, những chấm lượng tử có kích thước khác nhau có khả năng phát ra ánh sáng với các bước sóng đặc trưng khác nhau.\nGiải Nobel Hóa học năm 2023 được trao cho Moungi Bawendi, Louis Brus và Alexei Ekimov vì những đóng góp liên quan đến phát hiện và tổng hợp chấm lượng tử. Khả năng kiểm soát kích thước và đặc tính phát quang của các hạt này mở ra nhiều ứng dụng, trong đó có công nghệ hiển thị màu sắc.\nTrong một hệ thống chuyển đổi màu sử dụng chấm lượng tử, ánh sáng xanh lam được đưa tới những lớp vật liệu có khả năng hấp thụ photon và phát ra ánh sáng ở bước sóng dài hơn. Xét mô hình gồm hai nhánh quang học độc lập, một nhánh tạo ánh sáng xanh lục và một nhánh tạo ánh sáng đỏ.\nNăng lượng của mỗi photon có bước sóng λ được xác định bởi: Eγ = hc/λ.\nGọi P là công suất ánh sáng xanh lam tới một nhánh, a là tỉ lệ photon được hấp thụ, q là hiệu suất lượng tử phát quang và u là tỉ lệ photon phát quang thoát được ra ngoài hệ thống. Giả sử mỗi photon được hấp thụ tạo ra nhiều nhất một photon phát quang.\nCông suất ánh sáng màu hữu ích thoát ra khỏi mỗi nhánh được tính theo: Pm = P·a·q·u·(λb/λm). Trong đó, λb là bước sóng ánh sáng xanh lam và λm là bước sóng ánh sáng màu được tạo thành.\nCác bước sóng, hệ số hấp thụ, hiệu suất lượng tử, hệ số truyền qua và công suất trong bảng do người biên soạn giả định. Mô hình hai nhánh chuyển đổi màu được xây dựng phục vụ kiểm tra tư duy vật lí, không phải thông số của một màn hình thương mại hoặc nghiên cứu gốc.\n[Bảng 2. Thông số giả định của hai nhánh chuyển đổi màu bằng chấm lượng tử — Nhánh G tạo ánh sáng xanh lục / Nhánh R tạo ánh sáng đỏ: Bước sóng ánh sáng kích thích λb (nm): 450 / 450; Bước sóng ánh sáng phát quang λm (nm): 540 / 630; Công suất kích thích ban đầu (W): 1 / 1; Tỉ lệ photon bị hấp thụ a: 75% / 70%; Hiệu suất lượng tử phát quang q: 80% / 90%; Tỉ lệ photon phát quang thoát ra u: 90% / 80%; Độ truyền qua của bộ lọc đối với ánh sáng xanh lam τ: 10% / 20%; Tổng công suất kích thích khi phối hợp hai nhánh (W): 3 / 3; Tỉ lệ công suất màu mục tiêu: 3 / 2 (tức công suất xanh lục : công suất đỏ = 3 : 2).]\nPhần ánh sáng xanh lam không bị hấp thụ có thể đi qua bộ lọc với hệ số truyền qua τ. Công suất ánh sáng xanh lam còn sót lại ở đầu ra của mỗi nhánh bằng: Pb,ra = P(1 − a)τ. Giả sử bộ lọc không làm suy giảm thêm ánh sáng màu hữu ích đã thoát ra. Các hệ số của mỗi nhánh không thay đổi khi điều chỉnh công suất kích thích. Chất lượng chuyển đổi màu được đánh giá bằng công suất quang hữu ích và tỉ lệ ánh sáng kích thích còn sót lại.\nNguồn tham khảo: Tia Sáng: “Những hạt “chấm lượng tử” nhỏ bé thắng giải Nobel Hóa học 2023” (4/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,071."
+    },
+    {
+     "label": "B",
+     "text": "1,250."
+    },
+    {
+     "label": "C",
+     "text": "0,933."
+    },
+    {
+     "label": "D",
+     "text": "1,458."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả về năng lượng photon trong quá trình chuyển đổi màu.\nSo với năng lượng của một photon ánh sáng xanh lam kích thích, năng lượng của một photon ánh sáng xanh lục phát quang bằng [[1]], còn năng lượng của một photon ánh sáng đỏ phát quang bằng [[2]] lần.",
+   "code": "DRIVE50DE40KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 (Vật lí) — CHẤM LƯỢNG TỬ VÀ QUÁ TRÌNH CHUYỂN ĐỔI MÀU SẮC TRONG MÀN HÌNH\nChấm lượng tử là những cấu trúc bán dẫn có kích thước rất nhỏ, trong đó chuyển động của các hạt tải điện bị giới hạn trong không gian. Khi kích thước tinh thể thay đổi, đặc điểm của các mức năng lượng cũng có thể thay đổi. Nhờ vậy, những chấm lượng tử có kích thước khác nhau có khả năng phát ra ánh sáng với các bước sóng đặc trưng khác nhau.\nGiải Nobel Hóa học năm 2023 được trao cho Moungi Bawendi, Louis Brus và Alexei Ekimov vì những đóng góp liên quan đến phát hiện và tổng hợp chấm lượng tử. Khả năng kiểm soát kích thước và đặc tính phát quang của các hạt này mở ra nhiều ứng dụng, trong đó có công nghệ hiển thị màu sắc.\nTrong một hệ thống chuyển đổi màu sử dụng chấm lượng tử, ánh sáng xanh lam được đưa tới những lớp vật liệu có khả năng hấp thụ photon và phát ra ánh sáng ở bước sóng dài hơn. Xét mô hình gồm hai nhánh quang học độc lập, một nhánh tạo ánh sáng xanh lục và một nhánh tạo ánh sáng đỏ.\nNăng lượng của mỗi photon có bước sóng λ được xác định bởi: Eγ = hc/λ.\nGọi P là công suất ánh sáng xanh lam tới một nhánh, a là tỉ lệ photon được hấp thụ, q là hiệu suất lượng tử phát quang và u là tỉ lệ photon phát quang thoát được ra ngoài hệ thống. Giả sử mỗi photon được hấp thụ tạo ra nhiều nhất một photon phát quang.\nCông suất ánh sáng màu hữu ích thoát ra khỏi mỗi nhánh được tính theo: Pm = P·a·q·u·(λb/λm). Trong đó, λb là bước sóng ánh sáng xanh lam và λm là bước sóng ánh sáng màu được tạo thành.\nCác bước sóng, hệ số hấp thụ, hiệu suất lượng tử, hệ số truyền qua và công suất trong bảng do người biên soạn giả định. Mô hình hai nhánh chuyển đổi màu được xây dựng phục vụ kiểm tra tư duy vật lí, không phải thông số của một màn hình thương mại hoặc nghiên cứu gốc.\n[Bảng 2. Thông số giả định của hai nhánh chuyển đổi màu bằng chấm lượng tử — Nhánh G tạo ánh sáng xanh lục / Nhánh R tạo ánh sáng đỏ: Bước sóng ánh sáng kích thích λb (nm): 450 / 450; Bước sóng ánh sáng phát quang λm (nm): 540 / 630; Công suất kích thích ban đầu (W): 1 / 1; Tỉ lệ photon bị hấp thụ a: 75% / 70%; Hiệu suất lượng tử phát quang q: 80% / 90%; Tỉ lệ photon phát quang thoát ra u: 90% / 80%; Độ truyền qua của bộ lọc đối với ánh sáng xanh lam τ: 10% / 20%; Tổng công suất kích thích khi phối hợp hai nhánh (W): 3 / 3; Tỉ lệ công suất màu mục tiêu: 3 / 2 (tức công suất xanh lục : công suất đỏ = 3 : 2).]\nPhần ánh sáng xanh lam không bị hấp thụ có thể đi qua bộ lọc với hệ số truyền qua τ. Công suất ánh sáng xanh lam còn sót lại ở đầu ra của mỗi nhánh bằng: Pb,ra = P(1 − a)τ. Giả sử bộ lọc không làm suy giảm thêm ánh sáng màu hữu ích đã thoát ra. Các hệ số của mỗi nhánh không thay đổi khi điều chỉnh công suất kích thích. Chất lượng chuyển đổi màu được đánh giá bằng công suất quang hữu ích và tỉ lệ ánh sáng kích thích còn sót lại.\nNguồn tham khảo: Tia Sáng: “Những hạt “chấm lượng tử” nhỏ bé thắng giải Nobel Hóa học 2023” (4/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "5/6",
+    "5/7",
+    "6/5",
+    "7/5"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Người nghiên cứu phân phối tổng công suất kích thích cho hai nhánh G và R theo giá trị trong Bảng 2, sao cho tỉ số công suất ánh sáng xanh lục hữu ích và ánh sáng đỏ hữu ích bằng đúng tỉ lệ màu mục tiêu.\nỞ chế độ này, ánh sáng xanh lam còn sót lại chiếm bao nhiêu phần trăm tổng công suất quang đầu ra của cả hai nhánh, bao gồm ánh sáng xanh lục, ánh sáng đỏ và ánh sáng xanh lam còn sót lại?\nLàm tròn kết quả đến hàng phần trăm.",
+   "code": "DRIVE50DE40KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 (Vật lí) — CHẤM LƯỢNG TỬ VÀ QUÁ TRÌNH CHUYỂN ĐỔI MÀU SẮC TRONG MÀN HÌNH\nChấm lượng tử là những cấu trúc bán dẫn có kích thước rất nhỏ, trong đó chuyển động của các hạt tải điện bị giới hạn trong không gian. Khi kích thước tinh thể thay đổi, đặc điểm của các mức năng lượng cũng có thể thay đổi. Nhờ vậy, những chấm lượng tử có kích thước khác nhau có khả năng phát ra ánh sáng với các bước sóng đặc trưng khác nhau.\nGiải Nobel Hóa học năm 2023 được trao cho Moungi Bawendi, Louis Brus và Alexei Ekimov vì những đóng góp liên quan đến phát hiện và tổng hợp chấm lượng tử. Khả năng kiểm soát kích thước và đặc tính phát quang của các hạt này mở ra nhiều ứng dụng, trong đó có công nghệ hiển thị màu sắc.\nTrong một hệ thống chuyển đổi màu sử dụng chấm lượng tử, ánh sáng xanh lam được đưa tới những lớp vật liệu có khả năng hấp thụ photon và phát ra ánh sáng ở bước sóng dài hơn. Xét mô hình gồm hai nhánh quang học độc lập, một nhánh tạo ánh sáng xanh lục và một nhánh tạo ánh sáng đỏ.\nNăng lượng của mỗi photon có bước sóng λ được xác định bởi: Eγ = hc/λ.\nGọi P là công suất ánh sáng xanh lam tới một nhánh, a là tỉ lệ photon được hấp thụ, q là hiệu suất lượng tử phát quang và u là tỉ lệ photon phát quang thoát được ra ngoài hệ thống. Giả sử mỗi photon được hấp thụ tạo ra nhiều nhất một photon phát quang.\nCông suất ánh sáng màu hữu ích thoát ra khỏi mỗi nhánh được tính theo: Pm = P·a·q·u·(λb/λm). Trong đó, λb là bước sóng ánh sáng xanh lam và λm là bước sóng ánh sáng màu được tạo thành.\nCác bước sóng, hệ số hấp thụ, hiệu suất lượng tử, hệ số truyền qua và công suất trong bảng do người biên soạn giả định. Mô hình hai nhánh chuyển đổi màu được xây dựng phục vụ kiểm tra tư duy vật lí, không phải thông số của một màn hình thương mại hoặc nghiên cứu gốc.\n[Bảng 2. Thông số giả định của hai nhánh chuyển đổi màu bằng chấm lượng tử — Nhánh G tạo ánh sáng xanh lục / Nhánh R tạo ánh sáng đỏ: Bước sóng ánh sáng kích thích λb (nm): 450 / 450; Bước sóng ánh sáng phát quang λm (nm): 540 / 630; Công suất kích thích ban đầu (W): 1 / 1; Tỉ lệ photon bị hấp thụ a: 75% / 70%; Hiệu suất lượng tử phát quang q: 80% / 90%; Tỉ lệ photon phát quang thoát ra u: 90% / 80%; Độ truyền qua của bộ lọc đối với ánh sáng xanh lam τ: 10% / 20%; Tổng công suất kích thích khi phối hợp hai nhánh (W): 3 / 3; Tỉ lệ công suất màu mục tiêu: 3 / 2 (tức công suất xanh lục : công suất đỏ = 3 : 2).]\nPhần ánh sáng xanh lam không bị hấp thụ có thể đi qua bộ lọc với hệ số truyền qua τ. Công suất ánh sáng xanh lam còn sót lại ở đầu ra của mỗi nhánh bằng: Pb,ra = P(1 − a)τ. Giả sử bộ lọc không làm suy giảm thêm ánh sáng màu hữu ích đã thoát ra. Các hệ số của mỗi nhánh không thay đổi khi điều chỉnh công suất kích thích. Chất lượng chuyển đổi màu được đánh giá bằng công suất quang hữu ích và tỉ lệ ánh sáng kích thích còn sót lại.\nNguồn tham khảo: Tia Sáng: “Những hạt “chấm lượng tử” nhỏ bé thắng giải Nobel Hóa học 2023” (4/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10,00%."
+    },
+    {
+     "label": "B",
+     "text": "4,09%."
+    },
+    {
+     "label": "C",
+     "text": "9,09%."
+    },
+    {
+     "label": "D",
+     "text": "6,67%."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào đúng về việc trình chiếu hình ảnh trên màn trong suốt?",
+   "code": "DRIVE50DE40KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 (Vật lí) — TRÌNH CHIẾU HÌNH ẢNH TRÊN MÀN TRONG SUỐT VÀ BÀI TOÁN TỐI ƯU ĐỘ TƯƠNG PHẢN\nCác công nghệ trình chiếu tạo cảm giác hình ảnh xuất hiện giữa không gian đang được ứng dụng trong triển lãm, quảng cáo và biểu diễn nghệ thuật. Công ty Hololab tại Việt Nam đã triển khai một số giải pháp hiển thị sử dụng sự kết hợp giữa ánh sáng, chuyển động và các hệ thống trình chiếu đặc biệt.\nMột phương pháp được giới thiệu là sử dụng màn Gauze, loại màn có cấu trúc lưới mỏng cho phép người xem quan sát một phần không gian phía sau. Đồng thời, màn có khả năng tán xạ một phần ánh sáng từ máy chiếu để hình ảnh xuất hiện trên bề mặt. Phương pháp này có thể tạo hiệu ứng thị giác về chiều sâu, nhưng không đồng nhất với kĩ thuật toàn ảnh ghi và tái tạo mặt sóng bằng giao thoa.\nXét mô hình màn trình chiếu có diện tích S, hệ số tán xạ hiệu dụng về phía người xem là r và hệ số truyền qua đối với ánh sáng từ phía sau là τ. Giả sử màn tán xạ gần đúng theo quy luật Lambert. Để đơn giản hóa tính toán, định nghĩa độ chói quy đổi H = πL, với L là độ chói tính bằng cd/m2 và H được biểu diễn bằng lx.\nNếu máy chiếu phát quang thông Φ và tỉ lệ quang thông tới màn là η, phần độ chói quy đổi do vùng trắng của ảnh chiếu tạo ra bằng: Q = r·η·Φ/S. Nếu sử dụng nhiều máy chiếu giống nhau, chồng khít hình ảnh trên cùng diện tích, các giá trị Q được cộng lại. Gọi Ea là độ rọi môi trường phía trước màn và Hb là độ chói quy đổi của nền phía sau màn. Thành phần độ chói quy đổi không do máy chiếu tạo ra bằng: H0 = r·Ea + τ·Hb.\nGiả sử vùng đen của ảnh chiếu vẫn phát ra một phần ánh sáng bằng tỉ lệ ε so với vùng trắng. Độ tương phản của ảnh được xác định bởi: C = (H0 + Q)/(H0 + εQ).\nCác thông số máy chiếu, diện tích màn, hệ số quang học, độ rọi và tiêu chuẩn thiết kế do người biên soạn giả định. Mô hình độ tương phản được xây dựng để kiểm tra tư duy vật lí, không phải thông số kĩ thuật thực tế của các hệ thống do Hololab triển khai.\n[Bảng 3. Thông số giả định của ba hệ thống trình chiếu trên màn trong suốt — Hệ A / Hệ B / Hệ C: Diện tích màn ban đầu S (m2): 12 / 15 / 20; Quang thông tối đa mỗi máy chiếu (lm): 6000 / 8000 / 10000; Tỉ lệ quang thông tới màn η: 80% / 75% / 90%; Hệ số tán xạ hiệu dụng r: 0,25 / 0,30 / 0,20; Hệ số truyền qua τ: 0,60 / 0,50 / 0,70; Tỉ lệ ánh sáng vùng đen ε: 0,02 / 0,025 / 0,01; Độ rọi môi trường ban đầu Ea (lx): 80 / 80 / 80; Độ chói quy đổi nền phía sau Hb (lx): 40 / 40 / 40; Công suất điện định mức mỗi máy chiếu (W): 300 / 400 / 450; Độ tương phản yêu cầu khi điều chỉnh ánh sáng môi trường: 4 / 4 / 4; Độ tương phản yêu cầu khi thiết kế hệ thống: 5 / 5 / 5; Hệ số truyền qua tối thiểu khi lựa chọn hệ thống: 0,55 / 0,55 / 0,55; Số máy chiếu được cấp khi mở rộng hệ A: 2 / Không xét / Không xét; Tỉ số chiều rộng và chiều cao ảnh khi mở rộng hệ A: 4:3 / Không xét / Không xét; Số điểm ảnh theo chiều ngang khi mở rộng hệ A: 1600 / Không xét / Không xét; Kích thước điểm ảnh ngang tối đa (mm): 2,5 / Không xét / Không xét.]\nTrong mô hình này, ảnh chiếu phủ kín màn và có độ sáng phân bố đều. Khi điều chỉnh quang thông máy chiếu, các hệ số quang học của màn và tỉ lệ ánh sáng vùng đen được xem là không đổi. Việc giảm ánh sáng môi trường có thể cải thiện độ tương phản, nhưng khi lựa chọn hệ thống còn phải bảo đảm khả năng quan sát nền phía sau và độ chi tiết của hình ảnh.\nNguồn tham khảo: Tia Sáng: “Hololab - Mang thế giới số ra thế giới thực” (4/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Màn có hệ số truyền qua càng lớn thì độ tương phản ảnh chiếu luôn càng cao."
+    },
+    {
+     "label": "B",
+     "text": "Mọi hiệu ứng hình ảnh ba chiều trên màn trong suốt đều được tạo ra bằng phương pháp giao thoa toàn ảnh."
+    },
+    {
+     "label": "C",
+     "text": "Ánh sáng môi trường không ảnh hưởng đến chất lượng hiển thị nếu quang thông máy chiếu không đổi."
+    },
+    {
+     "label": "D",
+     "text": "Chất lượng hiển thị phụ thuộc vào sự kết hợp giữa ánh sáng ảnh chiếu, đặc tính quang học của màn và độ sáng nền."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ B sử dụng một máy chiếu hoạt động ở quang thông tối đa, với diện tích màn và điều kiện ánh sáng môi trường ban đầu trong Bảng 3.\nĐộ tương phản của hình ảnh bằng bao nhiêu? Làm tròn đến hàng phần trăm.",
+   "code": "DRIVE50DE40KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 (Vật lí) — TRÌNH CHIẾU HÌNH ẢNH TRÊN MÀN TRONG SUỐT VÀ BÀI TOÁN TỐI ƯU ĐỘ TƯƠNG PHẢN\nCác công nghệ trình chiếu tạo cảm giác hình ảnh xuất hiện giữa không gian đang được ứng dụng trong triển lãm, quảng cáo và biểu diễn nghệ thuật. Công ty Hololab tại Việt Nam đã triển khai một số giải pháp hiển thị sử dụng sự kết hợp giữa ánh sáng, chuyển động và các hệ thống trình chiếu đặc biệt.\nMột phương pháp được giới thiệu là sử dụng màn Gauze, loại màn có cấu trúc lưới mỏng cho phép người xem quan sát một phần không gian phía sau. Đồng thời, màn có khả năng tán xạ một phần ánh sáng từ máy chiếu để hình ảnh xuất hiện trên bề mặt. Phương pháp này có thể tạo hiệu ứng thị giác về chiều sâu, nhưng không đồng nhất với kĩ thuật toàn ảnh ghi và tái tạo mặt sóng bằng giao thoa.\nXét mô hình màn trình chiếu có diện tích S, hệ số tán xạ hiệu dụng về phía người xem là r và hệ số truyền qua đối với ánh sáng từ phía sau là τ. Giả sử màn tán xạ gần đúng theo quy luật Lambert. Để đơn giản hóa tính toán, định nghĩa độ chói quy đổi H = πL, với L là độ chói tính bằng cd/m2 và H được biểu diễn bằng lx.\nNếu máy chiếu phát quang thông Φ và tỉ lệ quang thông tới màn là η, phần độ chói quy đổi do vùng trắng của ảnh chiếu tạo ra bằng: Q = r·η·Φ/S. Nếu sử dụng nhiều máy chiếu giống nhau, chồng khít hình ảnh trên cùng diện tích, các giá trị Q được cộng lại. Gọi Ea là độ rọi môi trường phía trước màn và Hb là độ chói quy đổi của nền phía sau màn. Thành phần độ chói quy đổi không do máy chiếu tạo ra bằng: H0 = r·Ea + τ·Hb.\nGiả sử vùng đen của ảnh chiếu vẫn phát ra một phần ánh sáng bằng tỉ lệ ε so với vùng trắng. Độ tương phản của ảnh được xác định bởi: C = (H0 + Q)/(H0 + εQ).\nCác thông số máy chiếu, diện tích màn, hệ số quang học, độ rọi và tiêu chuẩn thiết kế do người biên soạn giả định. Mô hình độ tương phản được xây dựng để kiểm tra tư duy vật lí, không phải thông số kĩ thuật thực tế của các hệ thống do Hololab triển khai.\n[Bảng 3. Thông số giả định của ba hệ thống trình chiếu trên màn trong suốt — Hệ A / Hệ B / Hệ C: Diện tích màn ban đầu S (m2): 12 / 15 / 20; Quang thông tối đa mỗi máy chiếu (lm): 6000 / 8000 / 10000; Tỉ lệ quang thông tới màn η: 80% / 75% / 90%; Hệ số tán xạ hiệu dụng r: 0,25 / 0,30 / 0,20; Hệ số truyền qua τ: 0,60 / 0,50 / 0,70; Tỉ lệ ánh sáng vùng đen ε: 0,02 / 0,025 / 0,01; Độ rọi môi trường ban đầu Ea (lx): 80 / 80 / 80; Độ chói quy đổi nền phía sau Hb (lx): 40 / 40 / 40; Công suất điện định mức mỗi máy chiếu (W): 300 / 400 / 450; Độ tương phản yêu cầu khi điều chỉnh ánh sáng môi trường: 4 / 4 / 4; Độ tương phản yêu cầu khi thiết kế hệ thống: 5 / 5 / 5; Hệ số truyền qua tối thiểu khi lựa chọn hệ thống: 0,55 / 0,55 / 0,55; Số máy chiếu được cấp khi mở rộng hệ A: 2 / Không xét / Không xét; Tỉ số chiều rộng và chiều cao ảnh khi mở rộng hệ A: 4:3 / Không xét / Không xét; Số điểm ảnh theo chiều ngang khi mở rộng hệ A: 1600 / Không xét / Không xét; Kích thước điểm ảnh ngang tối đa (mm): 2,5 / Không xét / Không xét.]\nTrong mô hình này, ảnh chiếu phủ kín màn và có độ sáng phân bố đều. Khi điều chỉnh quang thông máy chiếu, các hệ số quang học của màn và tỉ lệ ánh sáng vùng đen được xem là không đổi. Việc giảm ánh sáng môi trường có thể cải thiện độ tương phản, nhưng khi lựa chọn hệ thống còn phải bảo đảm khả năng quan sát nền phía sau và độ chi tiết của hình ảnh.\nNguồn tham khảo: Tia Sáng: “Hololab - Mang thế giới số ra thế giới thực” (4/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,73."
+    },
+    {
+     "label": "B",
+     "text": "3,49."
+    },
+    {
+     "label": "C",
+     "text": "4,00."
+    },
+    {
+     "label": "D",
+     "text": "2,73."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phòng triển lãm sử dụng hệ B với một máy chiếu hoạt động ở quang thông tối đa. Người vận hành chỉ được phép giảm độ rọi môi trường phía trước màn, không thay đổi độ sáng của nền phía sau hoặc bất kì thông số nào khác.\nĐể độ tương phản đạt ít nhất giá trị yêu cầu khi điều chỉnh ánh sáng môi trường trong Bảng 3, độ rọi môi trường tối đa cho phép và phần trăm độ rọi phải giảm tối thiểu so với ban đầu lần lượt bằng bao nhiêu?\nLàm tròn cả hai kết quả đến hàng phần trăm.",
+   "code": "DRIVE50DE40KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 (Vật lí) — TRÌNH CHIẾU HÌNH ẢNH TRÊN MÀN TRONG SUỐT VÀ BÀI TOÁN TỐI ƯU ĐỘ TƯƠNG PHẢN\nCác công nghệ trình chiếu tạo cảm giác hình ảnh xuất hiện giữa không gian đang được ứng dụng trong triển lãm, quảng cáo và biểu diễn nghệ thuật. Công ty Hololab tại Việt Nam đã triển khai một số giải pháp hiển thị sử dụng sự kết hợp giữa ánh sáng, chuyển động và các hệ thống trình chiếu đặc biệt.\nMột phương pháp được giới thiệu là sử dụng màn Gauze, loại màn có cấu trúc lưới mỏng cho phép người xem quan sát một phần không gian phía sau. Đồng thời, màn có khả năng tán xạ một phần ánh sáng từ máy chiếu để hình ảnh xuất hiện trên bề mặt. Phương pháp này có thể tạo hiệu ứng thị giác về chiều sâu, nhưng không đồng nhất với kĩ thuật toàn ảnh ghi và tái tạo mặt sóng bằng giao thoa.\nXét mô hình màn trình chiếu có diện tích S, hệ số tán xạ hiệu dụng về phía người xem là r và hệ số truyền qua đối với ánh sáng từ phía sau là τ. Giả sử màn tán xạ gần đúng theo quy luật Lambert. Để đơn giản hóa tính toán, định nghĩa độ chói quy đổi H = πL, với L là độ chói tính bằng cd/m2 và H được biểu diễn bằng lx.\nNếu máy chiếu phát quang thông Φ và tỉ lệ quang thông tới màn là η, phần độ chói quy đổi do vùng trắng của ảnh chiếu tạo ra bằng: Q = r·η·Φ/S. Nếu sử dụng nhiều máy chiếu giống nhau, chồng khít hình ảnh trên cùng diện tích, các giá trị Q được cộng lại. Gọi Ea là độ rọi môi trường phía trước màn và Hb là độ chói quy đổi của nền phía sau màn. Thành phần độ chói quy đổi không do máy chiếu tạo ra bằng: H0 = r·Ea + τ·Hb.\nGiả sử vùng đen của ảnh chiếu vẫn phát ra một phần ánh sáng bằng tỉ lệ ε so với vùng trắng. Độ tương phản của ảnh được xác định bởi: C = (H0 + Q)/(H0 + εQ).\nCác thông số máy chiếu, diện tích màn, hệ số quang học, độ rọi và tiêu chuẩn thiết kế do người biên soạn giả định. Mô hình độ tương phản được xây dựng để kiểm tra tư duy vật lí, không phải thông số kĩ thuật thực tế của các hệ thống do Hololab triển khai.\n[Bảng 3. Thông số giả định của ba hệ thống trình chiếu trên màn trong suốt — Hệ A / Hệ B / Hệ C: Diện tích màn ban đầu S (m2): 12 / 15 / 20; Quang thông tối đa mỗi máy chiếu (lm): 6000 / 8000 / 10000; Tỉ lệ quang thông tới màn η: 80% / 75% / 90%; Hệ số tán xạ hiệu dụng r: 0,25 / 0,30 / 0,20; Hệ số truyền qua τ: 0,60 / 0,50 / 0,70; Tỉ lệ ánh sáng vùng đen ε: 0,02 / 0,025 / 0,01; Độ rọi môi trường ban đầu Ea (lx): 80 / 80 / 80; Độ chói quy đổi nền phía sau Hb (lx): 40 / 40 / 40; Công suất điện định mức mỗi máy chiếu (W): 300 / 400 / 450; Độ tương phản yêu cầu khi điều chỉnh ánh sáng môi trường: 4 / 4 / 4; Độ tương phản yêu cầu khi thiết kế hệ thống: 5 / 5 / 5; Hệ số truyền qua tối thiểu khi lựa chọn hệ thống: 0,55 / 0,55 / 0,55; Số máy chiếu được cấp khi mở rộng hệ A: 2 / Không xét / Không xét; Tỉ số chiều rộng và chiều cao ảnh khi mở rộng hệ A: 4:3 / Không xét / Không xét; Số điểm ảnh theo chiều ngang khi mở rộng hệ A: 1600 / Không xét / Không xét; Kích thước điểm ảnh ngang tối đa (mm): 2,5 / Không xét / Không xét.]\nTrong mô hình này, ảnh chiếu phủ kín màn và có độ sáng phân bố đều. Khi điều chỉnh quang thông máy chiếu, các hệ số quang học của màn và tỉ lệ ánh sáng vùng đen được xem là không đổi. Việc giảm ánh sáng môi trường có thể cải thiện độ tương phản, nhưng khi lựa chọn hệ thống còn phải bảo đảm khả năng quan sát nền phía sau và độ chi tiết của hình ảnh.\nNguồn tham khảo: Tia Sáng: “Hololab - Mang thế giới số ra thế giới thực” (4/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "53,33 lx và 33,33%."
+    },
+    {
+     "label": "B",
+     "text": "66,67 lx và 16,67%."
+    },
+    {
+     "label": "C",
+     "text": "36,00 lx và 55,00%."
+    },
+    {
+     "label": "D",
+     "text": "53,33 lx và 50,00%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một đơn vị tổ chức triển lãm lựa chọn một trong ba hệ thống trình chiếu ở Bảng 3. Diện tích màn, độ rọi môi trường và độ sáng nền phía sau giữ nguyên như các giá trị ban đầu.\nMỗi hệ có thể sử dụng nhiều máy chiếu giống nhau, tất cả hoạt động ở quang thông tối đa và chiếu chồng khít hình ảnh trên cùng diện tích màn.\nHệ được lựa chọn phải đáp ứng đồng thời độ tương phản yêu cầu khi thiết kế và hệ số truyền qua tối thiểu. Mục tiêu là tổng công suất điện định mức của các máy chiếu nhỏ nhất.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết luận.\nPhương án đáp ứng đồng thời các yêu cầu kĩ thuật và có tổng công suất điện định mức nhỏ nhất là [[1]]. Tổng công suất điện định mức tương ứng bằng [[2]].",
+   "code": "DRIVE50DE40KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 (Vật lí) — TRÌNH CHIẾU HÌNH ẢNH TRÊN MÀN TRONG SUỐT VÀ BÀI TOÁN TỐI ƯU ĐỘ TƯƠNG PHẢN\nCác công nghệ trình chiếu tạo cảm giác hình ảnh xuất hiện giữa không gian đang được ứng dụng trong triển lãm, quảng cáo và biểu diễn nghệ thuật. Công ty Hololab tại Việt Nam đã triển khai một số giải pháp hiển thị sử dụng sự kết hợp giữa ánh sáng, chuyển động và các hệ thống trình chiếu đặc biệt.\nMột phương pháp được giới thiệu là sử dụng màn Gauze, loại màn có cấu trúc lưới mỏng cho phép người xem quan sát một phần không gian phía sau. Đồng thời, màn có khả năng tán xạ một phần ánh sáng từ máy chiếu để hình ảnh xuất hiện trên bề mặt. Phương pháp này có thể tạo hiệu ứng thị giác về chiều sâu, nhưng không đồng nhất với kĩ thuật toàn ảnh ghi và tái tạo mặt sóng bằng giao thoa.\nXét mô hình màn trình chiếu có diện tích S, hệ số tán xạ hiệu dụng về phía người xem là r và hệ số truyền qua đối với ánh sáng từ phía sau là τ. Giả sử màn tán xạ gần đúng theo quy luật Lambert. Để đơn giản hóa tính toán, định nghĩa độ chói quy đổi H = πL, với L là độ chói tính bằng cd/m2 và H được biểu diễn bằng lx.\nNếu máy chiếu phát quang thông Φ và tỉ lệ quang thông tới màn là η, phần độ chói quy đổi do vùng trắng của ảnh chiếu tạo ra bằng: Q = r·η·Φ/S. Nếu sử dụng nhiều máy chiếu giống nhau, chồng khít hình ảnh trên cùng diện tích, các giá trị Q được cộng lại. Gọi Ea là độ rọi môi trường phía trước màn và Hb là độ chói quy đổi của nền phía sau màn. Thành phần độ chói quy đổi không do máy chiếu tạo ra bằng: H0 = r·Ea + τ·Hb.\nGiả sử vùng đen của ảnh chiếu vẫn phát ra một phần ánh sáng bằng tỉ lệ ε so với vùng trắng. Độ tương phản của ảnh được xác định bởi: C = (H0 + Q)/(H0 + εQ).\nCác thông số máy chiếu, diện tích màn, hệ số quang học, độ rọi và tiêu chuẩn thiết kế do người biên soạn giả định. Mô hình độ tương phản được xây dựng để kiểm tra tư duy vật lí, không phải thông số kĩ thuật thực tế của các hệ thống do Hololab triển khai.\n[Bảng 3. Thông số giả định của ba hệ thống trình chiếu trên màn trong suốt — Hệ A / Hệ B / Hệ C: Diện tích màn ban đầu S (m2): 12 / 15 / 20; Quang thông tối đa mỗi máy chiếu (lm): 6000 / 8000 / 10000; Tỉ lệ quang thông tới màn η: 80% / 75% / 90%; Hệ số tán xạ hiệu dụng r: 0,25 / 0,30 / 0,20; Hệ số truyền qua τ: 0,60 / 0,50 / 0,70; Tỉ lệ ánh sáng vùng đen ε: 0,02 / 0,025 / 0,01; Độ rọi môi trường ban đầu Ea (lx): 80 / 80 / 80; Độ chói quy đổi nền phía sau Hb (lx): 40 / 40 / 40; Công suất điện định mức mỗi máy chiếu (W): 300 / 400 / 450; Độ tương phản yêu cầu khi điều chỉnh ánh sáng môi trường: 4 / 4 / 4; Độ tương phản yêu cầu khi thiết kế hệ thống: 5 / 5 / 5; Hệ số truyền qua tối thiểu khi lựa chọn hệ thống: 0,55 / 0,55 / 0,55; Số máy chiếu được cấp khi mở rộng hệ A: 2 / Không xét / Không xét; Tỉ số chiều rộng và chiều cao ảnh khi mở rộng hệ A: 4:3 / Không xét / Không xét; Số điểm ảnh theo chiều ngang khi mở rộng hệ A: 1600 / Không xét / Không xét; Kích thước điểm ảnh ngang tối đa (mm): 2,5 / Không xét / Không xét.]\nTrong mô hình này, ảnh chiếu phủ kín màn và có độ sáng phân bố đều. Khi điều chỉnh quang thông máy chiếu, các hệ số quang học của màn và tỉ lệ ánh sáng vùng đen được xem là không đổi. Việc giảm ánh sáng môi trường có thể cải thiện độ tương phản, nhưng khi lựa chọn hệ thống còn phải bảo đảm khả năng quan sát nền phía sau và độ chi tiết của hình ảnh.\nNguồn tham khảo: Tia Sáng: “Hololab - Mang thế giới số ra thế giới thực” (4/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "hệ A với 2 máy chiếu",
+    "hệ B với 2 máy chiếu",
+    "hệ C với 3 máy chiếu",
+    "600 W",
+    "800 W"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Người nghiên cứu thiết kế lại kích thước màn của hệ A bằng cách sử dụng số máy chiếu được cấp khi mở rộng hệ A trong Bảng 3. Các máy chiếu giống nhau, chiếu chồng khít ảnh trên toàn bộ màn và được điều chỉnh để phát quang thông bằng nhau, không vượt quá quang thông tối đa.\nẢnh chiếu có tỉ số chiều rộng và chiều cao, số điểm ảnh theo chiều ngang đúng như thông số mở rộng trong Bảng 3. Kích thước của mỗi điểm ảnh theo chiều ngang được tính bằng chiều rộng ảnh chia cho số điểm ảnh theo chiều ngang.\nCác điều kiện ánh sáng môi trường, đặc tính của màn và nền phía sau giữ nguyên. Hệ thống phải đạt độ tương phản yêu cầu khi thiết kế và không vượt quá kích thước điểm ảnh ngang tối đa.\nDiện tích màn lớn nhất có thể sử dụng và quang thông tối thiểu của mỗi máy chiếu tại diện tích đó lần lượt bằng bao nhiêu?\nLàm tròn diện tích và quang thông đến hàng phần trăm.",
+   "code": "DRIVE50DE40KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 (Vật lí) — TRÌNH CHIẾU HÌNH ẢNH TRÊN MÀN TRONG SUỐT VÀ BÀI TOÁN TỐI ƯU ĐỘ TƯƠNG PHẢN\nCác công nghệ trình chiếu tạo cảm giác hình ảnh xuất hiện giữa không gian đang được ứng dụng trong triển lãm, quảng cáo và biểu diễn nghệ thuật. Công ty Hololab tại Việt Nam đã triển khai một số giải pháp hiển thị sử dụng sự kết hợp giữa ánh sáng, chuyển động và các hệ thống trình chiếu đặc biệt.\nMột phương pháp được giới thiệu là sử dụng màn Gauze, loại màn có cấu trúc lưới mỏng cho phép người xem quan sát một phần không gian phía sau. Đồng thời, màn có khả năng tán xạ một phần ánh sáng từ máy chiếu để hình ảnh xuất hiện trên bề mặt. Phương pháp này có thể tạo hiệu ứng thị giác về chiều sâu, nhưng không đồng nhất với kĩ thuật toàn ảnh ghi và tái tạo mặt sóng bằng giao thoa.\nXét mô hình màn trình chiếu có diện tích S, hệ số tán xạ hiệu dụng về phía người xem là r và hệ số truyền qua đối với ánh sáng từ phía sau là τ. Giả sử màn tán xạ gần đúng theo quy luật Lambert. Để đơn giản hóa tính toán, định nghĩa độ chói quy đổi H = πL, với L là độ chói tính bằng cd/m2 và H được biểu diễn bằng lx.\nNếu máy chiếu phát quang thông Φ và tỉ lệ quang thông tới màn là η, phần độ chói quy đổi do vùng trắng của ảnh chiếu tạo ra bằng: Q = r·η·Φ/S. Nếu sử dụng nhiều máy chiếu giống nhau, chồng khít hình ảnh trên cùng diện tích, các giá trị Q được cộng lại. Gọi Ea là độ rọi môi trường phía trước màn và Hb là độ chói quy đổi của nền phía sau màn. Thành phần độ chói quy đổi không do máy chiếu tạo ra bằng: H0 = r·Ea + τ·Hb.\nGiả sử vùng đen của ảnh chiếu vẫn phát ra một phần ánh sáng bằng tỉ lệ ε so với vùng trắng. Độ tương phản của ảnh được xác định bởi: C = (H0 + Q)/(H0 + εQ).\nCác thông số máy chiếu, diện tích màn, hệ số quang học, độ rọi và tiêu chuẩn thiết kế do người biên soạn giả định. Mô hình độ tương phản được xây dựng để kiểm tra tư duy vật lí, không phải thông số kĩ thuật thực tế của các hệ thống do Hololab triển khai.\n[Bảng 3. Thông số giả định của ba hệ thống trình chiếu trên màn trong suốt — Hệ A / Hệ B / Hệ C: Diện tích màn ban đầu S (m2): 12 / 15 / 20; Quang thông tối đa mỗi máy chiếu (lm): 6000 / 8000 / 10000; Tỉ lệ quang thông tới màn η: 80% / 75% / 90%; Hệ số tán xạ hiệu dụng r: 0,25 / 0,30 / 0,20; Hệ số truyền qua τ: 0,60 / 0,50 / 0,70; Tỉ lệ ánh sáng vùng đen ε: 0,02 / 0,025 / 0,01; Độ rọi môi trường ban đầu Ea (lx): 80 / 80 / 80; Độ chói quy đổi nền phía sau Hb (lx): 40 / 40 / 40; Công suất điện định mức mỗi máy chiếu (W): 300 / 400 / 450; Độ tương phản yêu cầu khi điều chỉnh ánh sáng môi trường: 4 / 4 / 4; Độ tương phản yêu cầu khi thiết kế hệ thống: 5 / 5 / 5; Hệ số truyền qua tối thiểu khi lựa chọn hệ thống: 0,55 / 0,55 / 0,55; Số máy chiếu được cấp khi mở rộng hệ A: 2 / Không xét / Không xét; Tỉ số chiều rộng và chiều cao ảnh khi mở rộng hệ A: 4:3 / Không xét / Không xét; Số điểm ảnh theo chiều ngang khi mở rộng hệ A: 1600 / Không xét / Không xét; Kích thước điểm ảnh ngang tối đa (mm): 2,5 / Không xét / Không xét.]\nTrong mô hình này, ảnh chiếu phủ kín màn và có độ sáng phân bố đều. Khi điều chỉnh quang thông máy chiếu, các hệ số quang học của màn và tỉ lệ ánh sáng vùng đen được xem là không đổi. Việc giảm ánh sáng môi trường có thể cải thiện độ tương phản, nhưng khi lựa chọn hệ thống còn phải bảo đảm khả năng quan sát nền phía sau và độ chi tiết của hình ảnh.\nNguồn tham khảo: Tia Sáng: “Hololab - Mang thế giới số ra thế giới thực” (4/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,27 m2 và 6000,00 lm."
+    },
+    {
+     "label": "B",
+     "text": "16,00 m2 và 7822,22 lm."
+    },
+    {
+     "label": "C",
+     "text": "12,00 m2 và 5866,67 lm."
+    },
+    {
+     "label": "D",
+     "text": "12,00 m2 và 5280,00 lm."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào giải thích đầy đủ nhất vì sao mẻ có hiệu suất kết tinh cao nhất chưa chắc tạo ra khối lượng struvite lớn nhất?",
+   "code": "DRIVE50DE40KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 (Hóa học) — THU HỒI DINH DƯỠNG TỪ NƯỚC THẢI CHĂN NUÔI BẰNG KẾT TINH STRUVITE\nNước thải từ các trang trại chăn nuôi lợn chứa nhiều hợp chất của nitơ và photpho. Sau khi xử lý bằng hầm biogas, một phần đáng kể các chất dinh dưỡng vô cơ vẫn tồn tại trong nước. Nếu được thải trực tiếp vào sông, hồ, chúng có thể gây hiện tượng phú dưỡng. Thay vì chỉ tìm cách loại bỏ các chất này, các nhà khoa học thuộc Viện Tài nguyên và Môi trường, Đại học Quốc gia Hà Nội đã nghiên cứu thu hồi chúng dưới dạng struvite, một loại phân bón khoáng có khả năng giải phóng dinh dưỡng từ từ.\nTrong công nghệ kết tinh tạo hạt tầng sôi, dòng chất lỏng chuyển động qua vùng phản ứng giúp các tinh thể tiếp xúc liên tục với những ion hòa tan. Khi điều kiện kết tinh thích hợp, ion magie, ion amoni và ion photphat kết hợp tạo thành struvite ngậm nước theo phương trình ion rút gọn: Mg2+ + NH4+ + PO4^3− + 6H2O → MgNH4PO4·6H2O↓.\nKhối lượng phân tử của struvite phụ thuộc vào cả phần muối và lượng nước kết tinh. Trong mô hình thí nghiệm dưới đây, sử dụng khối lượng mol M(MgNH4PO4·6H2O) = 245 g/mol và M(N) = 14 g/mol. Giả sử các ion không tham gia phản ứng phụ và nước luôn có dư. Nồng độ các ion trong bảng là nồng độ ban đầu có khả năng tham gia phản ứng theo mô hình đã đơn giản hóa.\nHiệu suất kết tinh được xác định bằng tỉ số giữa số mol struvite thực tế thu được và số mol struvite tối đa theo phương trình phản ứng. Phần ion chưa kết tinh được xem là còn lại trong dung dịch. Vì vậy, hiệu suất kết tinh cao chưa chắc đồng nghĩa với lượng photpho hoặc nitơ được thu hồi lớn nhất. Việc lựa chọn chế độ vận hành cần đồng thời xét thể tích nước thải, thành phần ion, chất giới hạn và hiệu suất phản ứng. Khi bổ sung thêm ion magie, giả sử thể tích dung dịch và hiệu suất kết tinh không đổi.\n[Bảng 1. Thông số mô phỏng quá trình thu hồi struvite. Trong thí nghiệm bổ sung magie, mỗi mẻ được thêm 0,100 mol ion Mg2+. Cột: Mẻ | Thể tích nước thải (L) | C(Mg2+) (mmol/L) | C(NH4+) (mmol/L) | C(PO4^3−) (mmol/L) | Hiệu suất kết tinh (%). P: 100 | 4,0 | 6,0 | 5,0 | 80. Q: 120 | 6,0 | 4,0 | 5,0 | 90. R: 80 | 8,0 | 6,0 | 5,0 | 85. S: 150 | 5,0 | 6,0 | 4,0 | 75.]\n[Hình 1: biểu đồ cột so sánh hiệu suất kết tinh của các mẻ P, Q, R, S — giá trị lần lượt 80%, 90%, 85%, 75%, cùng số liệu Bảng 1.]\nNguồn tham khảo: Tia Sáng: Biến nước thải chăn nuôi thành phân bón nhả chậm (21/7/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khối lượng sản phẩm còn phụ thuộc vào lượng chất giới hạn ban đầu của từng mẻ."
+    },
+    {
+     "label": "B",
+     "text": "Hiệu suất kết tinh chỉ phụ thuộc vào khối lượng nước kết tinh trong struvite."
+    },
+    {
+     "label": "C",
+     "text": "Khi hiệu suất tăng, số mol chất giới hạn ban đầu luôn giảm theo cùng tỉ lệ."
+    },
+    {
+     "label": "D",
+     "text": "Mọi ion photphat trong nước thải đều kết tinh nếu có mặt ion magie."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau quá trình kết tinh của mẻ Q, khối lượng nitơ còn lại dưới dạng ion amoni trong dung dịch là bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 (Hóa học) — THU HỒI DINH DƯỠNG TỪ NƯỚC THẢI CHĂN NUÔI BẰNG KẾT TINH STRUVITE\nNước thải từ các trang trại chăn nuôi lợn chứa nhiều hợp chất của nitơ và photpho. Sau khi xử lý bằng hầm biogas, một phần đáng kể các chất dinh dưỡng vô cơ vẫn tồn tại trong nước. Nếu được thải trực tiếp vào sông, hồ, chúng có thể gây hiện tượng phú dưỡng. Thay vì chỉ tìm cách loại bỏ các chất này, các nhà khoa học thuộc Viện Tài nguyên và Môi trường, Đại học Quốc gia Hà Nội đã nghiên cứu thu hồi chúng dưới dạng struvite, một loại phân bón khoáng có khả năng giải phóng dinh dưỡng từ từ.\nTrong công nghệ kết tinh tạo hạt tầng sôi, dòng chất lỏng chuyển động qua vùng phản ứng giúp các tinh thể tiếp xúc liên tục với những ion hòa tan. Khi điều kiện kết tinh thích hợp, ion magie, ion amoni và ion photphat kết hợp tạo thành struvite ngậm nước theo phương trình ion rút gọn: Mg2+ + NH4+ + PO4^3− + 6H2O → MgNH4PO4·6H2O↓.\nKhối lượng phân tử của struvite phụ thuộc vào cả phần muối và lượng nước kết tinh. Trong mô hình thí nghiệm dưới đây, sử dụng khối lượng mol M(MgNH4PO4·6H2O) = 245 g/mol và M(N) = 14 g/mol. Giả sử các ion không tham gia phản ứng phụ và nước luôn có dư. Nồng độ các ion trong bảng là nồng độ ban đầu có khả năng tham gia phản ứng theo mô hình đã đơn giản hóa.\nHiệu suất kết tinh được xác định bằng tỉ số giữa số mol struvite thực tế thu được và số mol struvite tối đa theo phương trình phản ứng. Phần ion chưa kết tinh được xem là còn lại trong dung dịch. Vì vậy, hiệu suất kết tinh cao chưa chắc đồng nghĩa với lượng photpho hoặc nitơ được thu hồi lớn nhất. Việc lựa chọn chế độ vận hành cần đồng thời xét thể tích nước thải, thành phần ion, chất giới hạn và hiệu suất phản ứng. Khi bổ sung thêm ion magie, giả sử thể tích dung dịch và hiệu suất kết tinh không đổi.\n[Bảng 1. Thông số mô phỏng quá trình thu hồi struvite. Trong thí nghiệm bổ sung magie, mỗi mẻ được thêm 0,100 mol ion Mg2+. Cột: Mẻ | Thể tích nước thải (L) | C(Mg2+) (mmol/L) | C(NH4+) (mmol/L) | C(PO4^3−) (mmol/L) | Hiệu suất kết tinh (%). P: 100 | 4,0 | 6,0 | 5,0 | 80. Q: 120 | 6,0 | 4,0 | 5,0 | 90. R: 80 | 8,0 | 6,0 | 5,0 | 85. S: 150 | 5,0 | 6,0 | 4,0 | 75.]\n[Hình 1: biểu đồ cột so sánh hiệu suất kết tinh của các mẻ P, Q, R, S — giá trị lần lượt 80%, 90%, 85%, 75%, cùng số liệu Bảng 1.]\nNguồn tham khảo: Tia Sáng: Biến nước thải chăn nuôi thành phân bón nhả chậm (21/7/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,480 g"
+    },
+    {
+     "label": "B",
+     "text": "6,048 g"
+    },
+    {
+     "label": "C",
+     "text": "1,344 g"
+    },
+    {
+     "label": "D",
+     "text": "0,672 g"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong mẻ P, ion giới hạn sự tạo thành struvite là [[1]]. Trong mẻ R, ion giới hạn là [[2]]. Khối lượng struvite thực tế thu được từ mẻ P bằng [[3]].",
+   "code": "DRIVE50DE40KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 (Hóa học) — THU HỒI DINH DƯỠNG TỪ NƯỚC THẢI CHĂN NUÔI BẰNG KẾT TINH STRUVITE\nNước thải từ các trang trại chăn nuôi lợn chứa nhiều hợp chất của nitơ và photpho. Sau khi xử lý bằng hầm biogas, một phần đáng kể các chất dinh dưỡng vô cơ vẫn tồn tại trong nước. Nếu được thải trực tiếp vào sông, hồ, chúng có thể gây hiện tượng phú dưỡng. Thay vì chỉ tìm cách loại bỏ các chất này, các nhà khoa học thuộc Viện Tài nguyên và Môi trường, Đại học Quốc gia Hà Nội đã nghiên cứu thu hồi chúng dưới dạng struvite, một loại phân bón khoáng có khả năng giải phóng dinh dưỡng từ từ.\nTrong công nghệ kết tinh tạo hạt tầng sôi, dòng chất lỏng chuyển động qua vùng phản ứng giúp các tinh thể tiếp xúc liên tục với những ion hòa tan. Khi điều kiện kết tinh thích hợp, ion magie, ion amoni và ion photphat kết hợp tạo thành struvite ngậm nước theo phương trình ion rút gọn: Mg2+ + NH4+ + PO4^3− + 6H2O → MgNH4PO4·6H2O↓.\nKhối lượng phân tử của struvite phụ thuộc vào cả phần muối và lượng nước kết tinh. Trong mô hình thí nghiệm dưới đây, sử dụng khối lượng mol M(MgNH4PO4·6H2O) = 245 g/mol và M(N) = 14 g/mol. Giả sử các ion không tham gia phản ứng phụ và nước luôn có dư. Nồng độ các ion trong bảng là nồng độ ban đầu có khả năng tham gia phản ứng theo mô hình đã đơn giản hóa.\nHiệu suất kết tinh được xác định bằng tỉ số giữa số mol struvite thực tế thu được và số mol struvite tối đa theo phương trình phản ứng. Phần ion chưa kết tinh được xem là còn lại trong dung dịch. Vì vậy, hiệu suất kết tinh cao chưa chắc đồng nghĩa với lượng photpho hoặc nitơ được thu hồi lớn nhất. Việc lựa chọn chế độ vận hành cần đồng thời xét thể tích nước thải, thành phần ion, chất giới hạn và hiệu suất phản ứng. Khi bổ sung thêm ion magie, giả sử thể tích dung dịch và hiệu suất kết tinh không đổi.\n[Bảng 1. Thông số mô phỏng quá trình thu hồi struvite. Trong thí nghiệm bổ sung magie, mỗi mẻ được thêm 0,100 mol ion Mg2+. Cột: Mẻ | Thể tích nước thải (L) | C(Mg2+) (mmol/L) | C(NH4+) (mmol/L) | C(PO4^3−) (mmol/L) | Hiệu suất kết tinh (%). P: 100 | 4,0 | 6,0 | 5,0 | 80. Q: 120 | 6,0 | 4,0 | 5,0 | 90. R: 80 | 8,0 | 6,0 | 5,0 | 85. S: 150 | 5,0 | 6,0 | 4,0 | 75.]\n[Hình 1: biểu đồ cột so sánh hiệu suất kết tinh của các mẻ P, Q, R, S — giá trị lần lượt 80%, 90%, 85%, 75%, cùng số liệu Bảng 1.]\nNguồn tham khảo: Tia Sáng: Biến nước thải chăn nuôi thành phân bón nhả chậm (21/7/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Mg2+",
+    "NH4+",
+    "PO4^3−",
+    "78,40 g",
+    "98,00 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét khả năng thu hồi dinh dưỡng của bốn mẻ kết tinh trong Bảng 1. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 (Hóa học) — THU HỒI DINH DƯỠNG TỪ NƯỚC THẢI CHĂN NUÔI BẰNG KẾT TINH STRUVITE\nNước thải từ các trang trại chăn nuôi lợn chứa nhiều hợp chất của nitơ và photpho. Sau khi xử lý bằng hầm biogas, một phần đáng kể các chất dinh dưỡng vô cơ vẫn tồn tại trong nước. Nếu được thải trực tiếp vào sông, hồ, chúng có thể gây hiện tượng phú dưỡng. Thay vì chỉ tìm cách loại bỏ các chất này, các nhà khoa học thuộc Viện Tài nguyên và Môi trường, Đại học Quốc gia Hà Nội đã nghiên cứu thu hồi chúng dưới dạng struvite, một loại phân bón khoáng có khả năng giải phóng dinh dưỡng từ từ.\nTrong công nghệ kết tinh tạo hạt tầng sôi, dòng chất lỏng chuyển động qua vùng phản ứng giúp các tinh thể tiếp xúc liên tục với những ion hòa tan. Khi điều kiện kết tinh thích hợp, ion magie, ion amoni và ion photphat kết hợp tạo thành struvite ngậm nước theo phương trình ion rút gọn: Mg2+ + NH4+ + PO4^3− + 6H2O → MgNH4PO4·6H2O↓.\nKhối lượng phân tử của struvite phụ thuộc vào cả phần muối và lượng nước kết tinh. Trong mô hình thí nghiệm dưới đây, sử dụng khối lượng mol M(MgNH4PO4·6H2O) = 245 g/mol và M(N) = 14 g/mol. Giả sử các ion không tham gia phản ứng phụ và nước luôn có dư. Nồng độ các ion trong bảng là nồng độ ban đầu có khả năng tham gia phản ứng theo mô hình đã đơn giản hóa.\nHiệu suất kết tinh được xác định bằng tỉ số giữa số mol struvite thực tế thu được và số mol struvite tối đa theo phương trình phản ứng. Phần ion chưa kết tinh được xem là còn lại trong dung dịch. Vì vậy, hiệu suất kết tinh cao chưa chắc đồng nghĩa với lượng photpho hoặc nitơ được thu hồi lớn nhất. Việc lựa chọn chế độ vận hành cần đồng thời xét thể tích nước thải, thành phần ion, chất giới hạn và hiệu suất phản ứng. Khi bổ sung thêm ion magie, giả sử thể tích dung dịch và hiệu suất kết tinh không đổi.\n[Bảng 1. Thông số mô phỏng quá trình thu hồi struvite. Trong thí nghiệm bổ sung magie, mỗi mẻ được thêm 0,100 mol ion Mg2+. Cột: Mẻ | Thể tích nước thải (L) | C(Mg2+) (mmol/L) | C(NH4+) (mmol/L) | C(PO4^3−) (mmol/L) | Hiệu suất kết tinh (%). P: 100 | 4,0 | 6,0 | 5,0 | 80. Q: 120 | 6,0 | 4,0 | 5,0 | 90. R: 80 | 8,0 | 6,0 | 5,0 | 85. S: 150 | 5,0 | 6,0 | 4,0 | 75.]\n[Hình 1: biểu đồ cột so sánh hiệu suất kết tinh của các mẻ P, Q, R, S — giá trị lần lượt 80%, 90%, 85%, 75%, cùng số liệu Bảng 1.]\nNguồn tham khảo: Tia Sáng: Biến nước thải chăn nuôi thành phân bón nhả chậm (21/7/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẻ S tạo ra nhiều struvite nhất trong bốn mẻ mặc dù có hiệu suất kết tinh thấp nhất.",
+    "Tỉ lệ photpho ban đầu được thu hồi trong mẻ Q bằng 90%.",
+    "Tính trên mỗi lít nước thải, lượng struvite thu được từ mẻ R lớn hơn mẻ P.",
+    "Mẻ S thu hồi được 60% lượng nitơ ban đầu trong dung dịch."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Thực hiện bốn thí nghiệm độc lập, mỗi mẻ trong Bảng 1 được bổ sung lượng ion magie như ghi ở chú thích bảng. Mẻ nào có mức tăng khối lượng struvite lớn nhất so với khi chưa bổ sung và mức tăng đó bằng bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 (Hóa học) — THU HỒI DINH DƯỠNG TỪ NƯỚC THẢI CHĂN NUÔI BẰNG KẾT TINH STRUVITE\nNước thải từ các trang trại chăn nuôi lợn chứa nhiều hợp chất của nitơ và photpho. Sau khi xử lý bằng hầm biogas, một phần đáng kể các chất dinh dưỡng vô cơ vẫn tồn tại trong nước. Nếu được thải trực tiếp vào sông, hồ, chúng có thể gây hiện tượng phú dưỡng. Thay vì chỉ tìm cách loại bỏ các chất này, các nhà khoa học thuộc Viện Tài nguyên và Môi trường, Đại học Quốc gia Hà Nội đã nghiên cứu thu hồi chúng dưới dạng struvite, một loại phân bón khoáng có khả năng giải phóng dinh dưỡng từ từ.\nTrong công nghệ kết tinh tạo hạt tầng sôi, dòng chất lỏng chuyển động qua vùng phản ứng giúp các tinh thể tiếp xúc liên tục với những ion hòa tan. Khi điều kiện kết tinh thích hợp, ion magie, ion amoni và ion photphat kết hợp tạo thành struvite ngậm nước theo phương trình ion rút gọn: Mg2+ + NH4+ + PO4^3− + 6H2O → MgNH4PO4·6H2O↓.\nKhối lượng phân tử của struvite phụ thuộc vào cả phần muối và lượng nước kết tinh. Trong mô hình thí nghiệm dưới đây, sử dụng khối lượng mol M(MgNH4PO4·6H2O) = 245 g/mol và M(N) = 14 g/mol. Giả sử các ion không tham gia phản ứng phụ và nước luôn có dư. Nồng độ các ion trong bảng là nồng độ ban đầu có khả năng tham gia phản ứng theo mô hình đã đơn giản hóa.\nHiệu suất kết tinh được xác định bằng tỉ số giữa số mol struvite thực tế thu được và số mol struvite tối đa theo phương trình phản ứng. Phần ion chưa kết tinh được xem là còn lại trong dung dịch. Vì vậy, hiệu suất kết tinh cao chưa chắc đồng nghĩa với lượng photpho hoặc nitơ được thu hồi lớn nhất. Việc lựa chọn chế độ vận hành cần đồng thời xét thể tích nước thải, thành phần ion, chất giới hạn và hiệu suất phản ứng. Khi bổ sung thêm ion magie, giả sử thể tích dung dịch và hiệu suất kết tinh không đổi.\n[Bảng 1. Thông số mô phỏng quá trình thu hồi struvite. Trong thí nghiệm bổ sung magie, mỗi mẻ được thêm 0,100 mol ion Mg2+. Cột: Mẻ | Thể tích nước thải (L) | C(Mg2+) (mmol/L) | C(NH4+) (mmol/L) | C(PO4^3−) (mmol/L) | Hiệu suất kết tinh (%). P: 100 | 4,0 | 6,0 | 5,0 | 80. Q: 120 | 6,0 | 4,0 | 5,0 | 90. R: 80 | 8,0 | 6,0 | 5,0 | 85. S: 150 | 5,0 | 6,0 | 4,0 | 75.]\n[Hình 1: biểu đồ cột so sánh hiệu suất kết tinh của các mẻ P, Q, R, S — giá trị lần lượt 80%, 90%, 85%, 75%, cùng số liệu Bảng 1.]\nNguồn tham khảo: Tia Sáng: Biến nước thải chăn nuôi thành phân bón nhả chậm (21/7/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẻ Q, tăng 22,05 g."
+    },
+    {
+     "label": "B",
+     "text": "Mẻ P, tăng 19,60 g."
+    },
+    {
+     "label": "C",
+     "text": "Mẻ R, tăng 20,83 g."
+    },
+    {
+     "label": "D",
+     "text": "Mẻ S, tăng 18,38 g."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ ngữ liệu, nhận định nào phù hợp nhất với nguyên tắc lựa chọn nồng độ chế phẩm nano bạc trong nghiên cứu kiểm soát bệnh bạc lá?",
+   "code": "DRIVE50DE40KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 (Hóa học) — VẬT LIỆU NANO BẠC CHITOSAN TRONG KIỂM SOÁT BỆNH BẠC LÁ LÚA\nBệnh bạc lá do vi khuẩn gây ra có thể làm giảm đáng kể năng suất lúa. Một hướng nghiên cứu được các nhà khoa học tại Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội triển khai là kết hợp bạc kích thước nano với chitosan, một polymer có nguồn gốc từ chitin trong vỏ động vật giáp xác. Chitosan có khả năng hỗ trợ ổn định hệ phân tán, hạn chế sự kết tụ của các hạt bạc. Mục tiêu của nghiên cứu không chỉ là kiểm soát vi khuẩn mà còn phải tìm được nồng độ phù hợp để hạn chế ảnh hưởng bất lợi đối với cây.\nTrong mô hình tổng hợp hóa học giả định, bạc nitrat cung cấp ion bạc, còn axit ascorbic đóng vai trò chất khử. Quá trình tạo bạc kim loại được biểu diễn bằng phương trình: 2Ag+ + C6H8O6 → 2Ag + C6H6O6 + 2H+. Sử dụng các khối lượng mol M(AgNO3) = 170 g/mol, M(C6H8O6) = 176 g/mol và M(Ag) = 108 g/mol. Hiệu suất thu hồi bạc nano là tỉ số giữa khối lượng bạc nano thực tế thu được và khối lượng bạc kim loại tối đa tính theo chất giới hạn.\nSau phản ứng, bạc nano thu được được tách khỏi các chất còn dư rồi phân tán trong dung dịch chứa chitosan để tạo chế phẩm gốc. Nồng độ bạc được tính bằng khối lượng bạc nano thực tế trên một đơn vị thể tích chế phẩm, không phải khối lượng bạc nitrat ban đầu. Khi pha loãng bằng nước, giả sử lượng bạc nano được bảo toàn và thể tích các dung dịch có tính cộng được.\nTrong bài toán mô phỏng, một khoảng nồng độ khảo sát được thiết lập để cân bằng mục tiêu ức chế vi khuẩn và hạn chế tác động đối với cây. Nồng độ thấp hơn giới hạn dưới không đáp ứng mục tiêu ức chế giả định, còn nồng độ cao hơn giới hạn trên không thuộc khoảng khảo sát được lựa chọn. Việc tăng lượng bạc nitrat đầu vào chưa chắc làm tăng tương ứng sản lượng bạc nano nếu lượng chất khử không đủ.\nPhương pháp khử bạc bằng axit ascorbic, toàn bộ số liệu Bảng 2 và khoảng nồng độ khảo sát là mô hình giả định của người biên soạn, không phải quy trình tổng hợp hoặc hướng dẫn sử dụng chế phẩm ngoài đồng ruộng của nhóm nghiên cứu.\n[Bảng 2. Thông số mô phỏng tổng hợp nano bạc. Khoảng nồng độ khảo sát giả định từ 3,0 đến 6,0 mg/L. Các bài toán pha loãng sử dụng nồng độ đích 6,0 mg/L, bình thử nghiệm 1,00 L và nhu cầu chế phẩm pha loãng tối thiểu 200 L. Cột: Mẻ | Khối lượng AgNO3 (g) | Khối lượng axit ascorbic (g) | Hiệu suất thu hồi bạc (%) | Thể tích chế phẩm gốc (L). P: 1,70 | 0,704 | 90 | 2,0. Q: 2,55 | 1,760 | 80 | 3,0. R: 3,40 | 1,320 | 90 | 2,5. S: 4,25 | 2,640 | 80 | 4,0.]\n[Hình 2: biểu đồ cột so sánh hiệu suất thu hồi bạc của các mẻ P, Q, R, S — giá trị lần lượt 90%, 80%, 90%, 80%, cùng số liệu Bảng 2.]\nNguồn tham khảo: Tia Sáng: Nano bạc chitosan ức chế vi khuẩn gây bệnh bạc lá ở lúa (15/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nồng độ chế phẩm phải lớn nhất có thể vì bạc nano chỉ tác động đến vi khuẩn."
+    },
+    {
+     "label": "B",
+     "text": "Khả năng ổn định hệ phân tán của chitosan chứng minh mọi nồng độ bạc đều an toàn đối với cây."
+    },
+    {
+     "label": "C",
+     "text": "Nồng độ cần được lựa chọn bằng cách cân bằng hiệu quả kiểm soát vi khuẩn với ảnh hưởng của chế phẩm đối với cây."
+    },
+    {
+     "label": "D",
+     "text": "Khối lượng bạc nitrat ban đầu có thể dùng trực tiếp để xác định nồng độ bạc nano mà không cần xét phản ứng."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả phân tích hai mẻ P và R.\nChất giới hạn chung của hai mẻ P và R là [[1]]. Khối lượng bạc nano thực tế thu được từ mẻ P bằng [[2]], còn từ mẻ R bằng [[3]].",
+   "code": "DRIVE50DE40KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 (Hóa học) — VẬT LIỆU NANO BẠC CHITOSAN TRONG KIỂM SOÁT BỆNH BẠC LÁ LÚA\nBệnh bạc lá do vi khuẩn gây ra có thể làm giảm đáng kể năng suất lúa. Một hướng nghiên cứu được các nhà khoa học tại Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội triển khai là kết hợp bạc kích thước nano với chitosan, một polymer có nguồn gốc từ chitin trong vỏ động vật giáp xác. Chitosan có khả năng hỗ trợ ổn định hệ phân tán, hạn chế sự kết tụ của các hạt bạc. Mục tiêu của nghiên cứu không chỉ là kiểm soát vi khuẩn mà còn phải tìm được nồng độ phù hợp để hạn chế ảnh hưởng bất lợi đối với cây.\nTrong mô hình tổng hợp hóa học giả định, bạc nitrat cung cấp ion bạc, còn axit ascorbic đóng vai trò chất khử. Quá trình tạo bạc kim loại được biểu diễn bằng phương trình: 2Ag+ + C6H8O6 → 2Ag + C6H6O6 + 2H+. Sử dụng các khối lượng mol M(AgNO3) = 170 g/mol, M(C6H8O6) = 176 g/mol và M(Ag) = 108 g/mol. Hiệu suất thu hồi bạc nano là tỉ số giữa khối lượng bạc nano thực tế thu được và khối lượng bạc kim loại tối đa tính theo chất giới hạn.\nSau phản ứng, bạc nano thu được được tách khỏi các chất còn dư rồi phân tán trong dung dịch chứa chitosan để tạo chế phẩm gốc. Nồng độ bạc được tính bằng khối lượng bạc nano thực tế trên một đơn vị thể tích chế phẩm, không phải khối lượng bạc nitrat ban đầu. Khi pha loãng bằng nước, giả sử lượng bạc nano được bảo toàn và thể tích các dung dịch có tính cộng được.\nTrong bài toán mô phỏng, một khoảng nồng độ khảo sát được thiết lập để cân bằng mục tiêu ức chế vi khuẩn và hạn chế tác động đối với cây. Nồng độ thấp hơn giới hạn dưới không đáp ứng mục tiêu ức chế giả định, còn nồng độ cao hơn giới hạn trên không thuộc khoảng khảo sát được lựa chọn. Việc tăng lượng bạc nitrat đầu vào chưa chắc làm tăng tương ứng sản lượng bạc nano nếu lượng chất khử không đủ.\nPhương pháp khử bạc bằng axit ascorbic, toàn bộ số liệu Bảng 2 và khoảng nồng độ khảo sát là mô hình giả định của người biên soạn, không phải quy trình tổng hợp hoặc hướng dẫn sử dụng chế phẩm ngoài đồng ruộng của nhóm nghiên cứu.\n[Bảng 2. Thông số mô phỏng tổng hợp nano bạc. Khoảng nồng độ khảo sát giả định từ 3,0 đến 6,0 mg/L. Các bài toán pha loãng sử dụng nồng độ đích 6,0 mg/L, bình thử nghiệm 1,00 L và nhu cầu chế phẩm pha loãng tối thiểu 200 L. Cột: Mẻ | Khối lượng AgNO3 (g) | Khối lượng axit ascorbic (g) | Hiệu suất thu hồi bạc (%) | Thể tích chế phẩm gốc (L). P: 1,70 | 0,704 | 90 | 2,0. Q: 2,55 | 1,760 | 80 | 3,0. R: 3,40 | 1,320 | 90 | 2,5. S: 4,25 | 2,640 | 80 | 4,0.]\n[Hình 2: biểu đồ cột so sánh hiệu suất thu hồi bạc của các mẻ P, Q, R, S — giá trị lần lượt 90%, 80%, 90%, 80%, cùng số liệu Bảng 2.]\nNguồn tham khảo: Tia Sáng: Nano bạc chitosan ức chế vi khuẩn gây bệnh bạc lá ở lúa (15/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "axit ascorbic",
+    "bạc nitrat",
+    "0,7776 g",
+    "0,8640 g",
+    "1,4580 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Để pha chế phẩm gốc của mẻ Q thành bình thử nghiệm có thể tích và nồng độ đích như Bảng 2, thể tích chế phẩm gốc cần lấy gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE40KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 (Hóa học) — VẬT LIỆU NANO BẠC CHITOSAN TRONG KIỂM SOÁT BỆNH BẠC LÁ LÚA\nBệnh bạc lá do vi khuẩn gây ra có thể làm giảm đáng kể năng suất lúa. Một hướng nghiên cứu được các nhà khoa học tại Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội triển khai là kết hợp bạc kích thước nano với chitosan, một polymer có nguồn gốc từ chitin trong vỏ động vật giáp xác. Chitosan có khả năng hỗ trợ ổn định hệ phân tán, hạn chế sự kết tụ của các hạt bạc. Mục tiêu của nghiên cứu không chỉ là kiểm soát vi khuẩn mà còn phải tìm được nồng độ phù hợp để hạn chế ảnh hưởng bất lợi đối với cây.\nTrong mô hình tổng hợp hóa học giả định, bạc nitrat cung cấp ion bạc, còn axit ascorbic đóng vai trò chất khử. Quá trình tạo bạc kim loại được biểu diễn bằng phương trình: 2Ag+ + C6H8O6 → 2Ag + C6H6O6 + 2H+. Sử dụng các khối lượng mol M(AgNO3) = 170 g/mol, M(C6H8O6) = 176 g/mol và M(Ag) = 108 g/mol. Hiệu suất thu hồi bạc nano là tỉ số giữa khối lượng bạc nano thực tế thu được và khối lượng bạc kim loại tối đa tính theo chất giới hạn.\nSau phản ứng, bạc nano thu được được tách khỏi các chất còn dư rồi phân tán trong dung dịch chứa chitosan để tạo chế phẩm gốc. Nồng độ bạc được tính bằng khối lượng bạc nano thực tế trên một đơn vị thể tích chế phẩm, không phải khối lượng bạc nitrat ban đầu. Khi pha loãng bằng nước, giả sử lượng bạc nano được bảo toàn và thể tích các dung dịch có tính cộng được.\nTrong bài toán mô phỏng, một khoảng nồng độ khảo sát được thiết lập để cân bằng mục tiêu ức chế vi khuẩn và hạn chế tác động đối với cây. Nồng độ thấp hơn giới hạn dưới không đáp ứng mục tiêu ức chế giả định, còn nồng độ cao hơn giới hạn trên không thuộc khoảng khảo sát được lựa chọn. Việc tăng lượng bạc nitrat đầu vào chưa chắc làm tăng tương ứng sản lượng bạc nano nếu lượng chất khử không đủ.\nPhương pháp khử bạc bằng axit ascorbic, toàn bộ số liệu Bảng 2 và khoảng nồng độ khảo sát là mô hình giả định của người biên soạn, không phải quy trình tổng hợp hoặc hướng dẫn sử dụng chế phẩm ngoài đồng ruộng của nhóm nghiên cứu.\n[Bảng 2. Thông số mô phỏng tổng hợp nano bạc. Khoảng nồng độ khảo sát giả định từ 3,0 đến 6,0 mg/L. Các bài toán pha loãng sử dụng nồng độ đích 6,0 mg/L, bình thử nghiệm 1,00 L và nhu cầu chế phẩm pha loãng tối thiểu 200 L. Cột: Mẻ | Khối lượng AgNO3 (g) | Khối lượng axit ascorbic (g) | Hiệu suất thu hồi bạc (%) | Thể tích chế phẩm gốc (L). P: 1,70 | 0,704 | 90 | 2,0. Q: 2,55 | 1,760 | 80 | 3,0. R: 3,40 | 1,320 | 90 | 2,5. S: 4,25 | 2,640 | 80 | 4,0.]\n[Hình 2: biểu đồ cột so sánh hiệu suất thu hồi bạc của các mẻ P, Q, R, S — giá trị lần lượt 90%, 80%, 90%, 80%, cùng số liệu Bảng 2.]\nNguồn tham khảo: Tia Sáng: Nano bạc chitosan ức chế vi khuẩn gây bệnh bạc lá ở lúa (15/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "13,89 mL"
+    },
+    {
+     "label": "B",
+     "text": "11,11 mL"
+    },
+    {
+     "label": "C",
+     "text": "16,67 mL"
+    },
+    {
+     "label": "D",
+     "text": "18,52 mL"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Phòng thí nghiệm chỉ được lựa chọn một trong bốn mẻ để pha chế phẩm ở nồng độ đích và đáp ứng nhu cầu thể tích tối thiểu quy định trong Bảng 2. Nếu ưu tiên sử dụng ít bạc nitrat ban đầu nhất, nên lựa chọn mẻ nào và có thể pha tối đa bao nhiêu lít chế phẩm?",
+   "code": "DRIVE50DE40KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 (Hóa học) — VẬT LIỆU NANO BẠC CHITOSAN TRONG KIỂM SOÁT BỆNH BẠC LÁ LÚA\nBệnh bạc lá do vi khuẩn gây ra có thể làm giảm đáng kể năng suất lúa. Một hướng nghiên cứu được các nhà khoa học tại Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội triển khai là kết hợp bạc kích thước nano với chitosan, một polymer có nguồn gốc từ chitin trong vỏ động vật giáp xác. Chitosan có khả năng hỗ trợ ổn định hệ phân tán, hạn chế sự kết tụ của các hạt bạc. Mục tiêu của nghiên cứu không chỉ là kiểm soát vi khuẩn mà còn phải tìm được nồng độ phù hợp để hạn chế ảnh hưởng bất lợi đối với cây.\nTrong mô hình tổng hợp hóa học giả định, bạc nitrat cung cấp ion bạc, còn axit ascorbic đóng vai trò chất khử. Quá trình tạo bạc kim loại được biểu diễn bằng phương trình: 2Ag+ + C6H8O6 → 2Ag + C6H6O6 + 2H+. Sử dụng các khối lượng mol M(AgNO3) = 170 g/mol, M(C6H8O6) = 176 g/mol và M(Ag) = 108 g/mol. Hiệu suất thu hồi bạc nano là tỉ số giữa khối lượng bạc nano thực tế thu được và khối lượng bạc kim loại tối đa tính theo chất giới hạn.\nSau phản ứng, bạc nano thu được được tách khỏi các chất còn dư rồi phân tán trong dung dịch chứa chitosan để tạo chế phẩm gốc. Nồng độ bạc được tính bằng khối lượng bạc nano thực tế trên một đơn vị thể tích chế phẩm, không phải khối lượng bạc nitrat ban đầu. Khi pha loãng bằng nước, giả sử lượng bạc nano được bảo toàn và thể tích các dung dịch có tính cộng được.\nTrong bài toán mô phỏng, một khoảng nồng độ khảo sát được thiết lập để cân bằng mục tiêu ức chế vi khuẩn và hạn chế tác động đối với cây. Nồng độ thấp hơn giới hạn dưới không đáp ứng mục tiêu ức chế giả định, còn nồng độ cao hơn giới hạn trên không thuộc khoảng khảo sát được lựa chọn. Việc tăng lượng bạc nitrat đầu vào chưa chắc làm tăng tương ứng sản lượng bạc nano nếu lượng chất khử không đủ.\nPhương pháp khử bạc bằng axit ascorbic, toàn bộ số liệu Bảng 2 và khoảng nồng độ khảo sát là mô hình giả định của người biên soạn, không phải quy trình tổng hợp hoặc hướng dẫn sử dụng chế phẩm ngoài đồng ruộng của nhóm nghiên cứu.\n[Bảng 2. Thông số mô phỏng tổng hợp nano bạc. Khoảng nồng độ khảo sát giả định từ 3,0 đến 6,0 mg/L. Các bài toán pha loãng sử dụng nồng độ đích 6,0 mg/L, bình thử nghiệm 1,00 L và nhu cầu chế phẩm pha loãng tối thiểu 200 L. Cột: Mẻ | Khối lượng AgNO3 (g) | Khối lượng axit ascorbic (g) | Hiệu suất thu hồi bạc (%) | Thể tích chế phẩm gốc (L). P: 1,70 | 0,704 | 90 | 2,0. Q: 2,55 | 1,760 | 80 | 3,0. R: 3,40 | 1,320 | 90 | 2,5. S: 4,25 | 2,640 | 80 | 4,0.]\n[Hình 2: biểu đồ cột so sánh hiệu suất thu hồi bạc của các mẻ P, Q, R, S — giá trị lần lượt 90%, 80%, 90%, 80%, cùng số liệu Bảng 2.]\nNguồn tham khảo: Tia Sáng: Nano bạc chitosan ức chế vi khuẩn gây bệnh bạc lá ở lúa (15/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẻ P, pha được 129,6 L."
+    },
+    {
+     "label": "B",
+     "text": "Mẻ R, pha được 243,0 L."
+    },
+    {
+     "label": "C",
+     "text": "Mẻ S, pha được 360,0 L."
+    },
+    {
+     "label": "D",
+     "text": "Mẻ Q, pha được 216,0 L."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào phương trình tổng hợp và số liệu Bảng 2, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 (Hóa học) — VẬT LIỆU NANO BẠC CHITOSAN TRONG KIỂM SOÁT BỆNH BẠC LÁ LÚA\nBệnh bạc lá do vi khuẩn gây ra có thể làm giảm đáng kể năng suất lúa. Một hướng nghiên cứu được các nhà khoa học tại Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội triển khai là kết hợp bạc kích thước nano với chitosan, một polymer có nguồn gốc từ chitin trong vỏ động vật giáp xác. Chitosan có khả năng hỗ trợ ổn định hệ phân tán, hạn chế sự kết tụ của các hạt bạc. Mục tiêu của nghiên cứu không chỉ là kiểm soát vi khuẩn mà còn phải tìm được nồng độ phù hợp để hạn chế ảnh hưởng bất lợi đối với cây.\nTrong mô hình tổng hợp hóa học giả định, bạc nitrat cung cấp ion bạc, còn axit ascorbic đóng vai trò chất khử. Quá trình tạo bạc kim loại được biểu diễn bằng phương trình: 2Ag+ + C6H8O6 → 2Ag + C6H6O6 + 2H+. Sử dụng các khối lượng mol M(AgNO3) = 170 g/mol, M(C6H8O6) = 176 g/mol và M(Ag) = 108 g/mol. Hiệu suất thu hồi bạc nano là tỉ số giữa khối lượng bạc nano thực tế thu được và khối lượng bạc kim loại tối đa tính theo chất giới hạn.\nSau phản ứng, bạc nano thu được được tách khỏi các chất còn dư rồi phân tán trong dung dịch chứa chitosan để tạo chế phẩm gốc. Nồng độ bạc được tính bằng khối lượng bạc nano thực tế trên một đơn vị thể tích chế phẩm, không phải khối lượng bạc nitrat ban đầu. Khi pha loãng bằng nước, giả sử lượng bạc nano được bảo toàn và thể tích các dung dịch có tính cộng được.\nTrong bài toán mô phỏng, một khoảng nồng độ khảo sát được thiết lập để cân bằng mục tiêu ức chế vi khuẩn và hạn chế tác động đối với cây. Nồng độ thấp hơn giới hạn dưới không đáp ứng mục tiêu ức chế giả định, còn nồng độ cao hơn giới hạn trên không thuộc khoảng khảo sát được lựa chọn. Việc tăng lượng bạc nitrat đầu vào chưa chắc làm tăng tương ứng sản lượng bạc nano nếu lượng chất khử không đủ.\nPhương pháp khử bạc bằng axit ascorbic, toàn bộ số liệu Bảng 2 và khoảng nồng độ khảo sát là mô hình giả định của người biên soạn, không phải quy trình tổng hợp hoặc hướng dẫn sử dụng chế phẩm ngoài đồng ruộng của nhóm nghiên cứu.\n[Bảng 2. Thông số mô phỏng tổng hợp nano bạc. Khoảng nồng độ khảo sát giả định từ 3,0 đến 6,0 mg/L. Các bài toán pha loãng sử dụng nồng độ đích 6,0 mg/L, bình thử nghiệm 1,00 L và nhu cầu chế phẩm pha loãng tối thiểu 200 L. Cột: Mẻ | Khối lượng AgNO3 (g) | Khối lượng axit ascorbic (g) | Hiệu suất thu hồi bạc (%) | Thể tích chế phẩm gốc (L). P: 1,70 | 0,704 | 90 | 2,0. Q: 2,55 | 1,760 | 80 | 3,0. R: 3,40 | 1,320 | 90 | 2,5. S: 4,25 | 2,640 | 80 | 4,0.]\n[Hình 2: biểu đồ cột so sánh hiệu suất thu hồi bạc của các mẻ P, Q, R, S — giá trị lần lượt 90%, 80%, 90%, 80%, cùng số liệu Bảng 2.]\nNguồn tham khảo: Tia Sáng: Nano bạc chitosan ức chế vi khuẩn gây bệnh bạc lá ở lúa (15/10/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Chế phẩm gốc của mẻ R có nồng độ bạc nano cao nhất trong bốn mẻ.",
+    "Mẻ S có khối lượng bạc thu hồi lớn nhất nên cũng có nồng độ chế phẩm gốc lớn nhất.",
+    "Tính trên mỗi gam bạc nitrat ban đầu, mẻ Q thu hồi được nhiều bạc nano hơn mẻ P.",
+    "Nếu pha loãng chế phẩm gốc của mẻ Q đến thể tích lớn gấp 100 lần ban đầu, nồng độ bạc thu được thấp hơn giới hạn dưới của khoảng khảo sát."
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Kết luận nào phản ánh đúng nhất sự khác biệt giữa hiệu quả loại muối và hiệu quả thu giữ đồng của hệ thống được mô tả?",
+   "code": "DRIVE50DE40KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 (Hóa học) — THẨM TÁCH ĐIỆN KẾT HỢP THU GIỮ ION KIM LOẠI TRONG NƯỚC NHIỄM MẶN\nNước biển, nước lợ và nước thải công nghiệp có thể trở thành nguồn nước bổ sung khi nguồn nước ngọt suy giảm. Tuy nhiên, các ion muối và kim loại hòa tan khiến quá trình xử lý trở nên phức tạp. Trong phương pháp thẩm tách điện, điện trường thúc đẩy các ion di chuyển qua màng trao đổi ion sang dòng dung dịch nhận. Một hướng cải tiến là tích hợp các vật liệu hấp phụ có tính chọn lọc vào màng, nhằm đồng thời giảm độ mặn và giữ lại những ion kim loại không mong muốn.\nĐể khảo sát nguyên lí hóa học, xét hệ thống giả định xử lý nước nhiễm natri clorua và ion đồng. Màng chứa các vị trí liên kết carboxylat, kí hiệu là RCOO−. Mỗi ion đồng hóa trị hai cần hai vị trí liên kết để được giữ lại: 2RCOO− + Cu2+ → (RCOO)2Cu.\nToàn bộ ion đồng ban đầu được vận chuyển đến vùng màng. Chỉ một phần số vị trí liên kết danh định có khả năng hoạt động trong điều kiện vận hành. Lượng đồng vượt quá sức chứa hữu dụng của màng đi vào dòng nước muối thải. Thể tích dòng nước sản phẩm được coi bằng thể tích nước đầu vào vì dung dịch nhận muối được cấp riêng. Hiệu suất loại muối được tính theo khối lượng natri clorua tương đương chuyển khỏi dòng nước sản phẩm.\nSau khi xử lý, màng được tái sinh bằng dung dịch axit clohiđric để giải phóng ion đồng theo phản ứng: (RCOO)2Cu + 2H+ → 2RCOOH + Cu2+. Chỉ một phần lượng ion hiđro được cấp có hiệu quả tái sinh màng. Lượng đồng được giải phóng không thể vượt quá lượng đồng đã giữ lại. Phần đồng đi vào nước muối thải có thể được xử lý riêng bằng natri hiđroxit theo phản ứng: Cu2+ + 2OH− → Cu(OH)2↓.\nGiả sử các phản ứng xảy ra theo đúng tỉ lệ phương trình, không có chất cản trở và không tính đến sự tạo phức phụ. Sử dụng M(Cu) = 64 g/mol và M(NaOH) = 40 g/mol. Bài toán tối ưu hệ thống phải cân nhắc độ mặn của nước sản phẩm, khả năng giữ đồng, lượng hóa chất tái sinh và lượng kim loại phát sinh trong dòng thải.\nMô hình liên kết carboxylat, phương trình tái sinh, toàn bộ thông số Bảng 3 và các ngưỡng tối ưu hóa do người biên soạn xây dựng. Các ngưỡng này chỉ phục vụ bài toán, không phải tiêu chuẩn đánh giá nước uống an toàn.\n[Bảng 3. Thông số mô phỏng hệ thống thẩm tách điện thu giữ ion đồng. Dung dịch HCl tái sinh có nồng độ 0,100 mol/L, tỉ lệ ion hiđro hữu dụng là 80%. Hóa chất NaOH thương mại có độ tinh khiết 80%. Khi ghép hai mẻ khác nhau, yêu cầu nồng độ muối của nước sản phẩm sau trộn không vượt quá 0,380 g/L và tổng khối lượng đồng đi vào nước muối thải trước xử lý bổ sung không vượt quá 0,500 g. Cột: Mẻ | Thể tích (L) | Nồng độ muối ban đầu (g/L) | Hiệu suất loại muối (%) | Nồng độ đồng ban đầu (mg/L) | Vị trí liên kết danh định (mmol) | Tỉ lệ vị trí hữu dụng (%) | Thể tích HCl cấp tái sinh (L). P: 100 | 8,0 | 95 | 12,8 | 50 | 80 | 0,60. Q: 120 | 10,0 | 96 | 16,0 | 60 | 75 | 0,50. R: 80 | 12,0 | 97 | 20,0 | 40 | 90 | 0,55. S: 150 | 6,0 | 94 | 9,6 | 60 | 80 | 0,60.]\n[Hình 3: biểu đồ cột so sánh hiệu suất loại muối của các mẻ P, Q, R, S — giá trị lần lượt 95%, 96%, 97%, 94%, cùng số liệu Bảng 3.]\nNguồn tham khảo: Tia Sáng: Công nghệ lọc mới giúp loại bỏ muối và kim loại độc hại khỏi nước (11/6/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẻ loại được tỉ lệ muối lớn hơn chắc chắn giữ được toàn bộ lượng đồng ban đầu."
+    },
+    {
+     "label": "B",
+     "text": "Khi màng đã bão hòa đồng, hiệu suất loại muối bắt buộc giảm về 0%."
+    },
+    {
+     "label": "C",
+     "text": "Hiệu suất loại muối không đủ để kết luận về khả năng thu giữ đồng vì quá trình giữ đồng còn bị giới hạn bởi số vị trí liên kết hữu dụng."
+    },
+    {
+     "label": "D",
+     "text": "Mỗi vị trí liên kết hữu dụng có thể giữ một ion đồng hóa trị hai nên không cần xét tỉ lệ phản ứng."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mẻ Q, khối lượng đồng đi vào dòng nước muối thải trước khi xử lý bổ sung bằng natri hiđroxit là bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 (Hóa học) — THẨM TÁCH ĐIỆN KẾT HỢP THU GIỮ ION KIM LOẠI TRONG NƯỚC NHIỄM MẶN\nNước biển, nước lợ và nước thải công nghiệp có thể trở thành nguồn nước bổ sung khi nguồn nước ngọt suy giảm. Tuy nhiên, các ion muối và kim loại hòa tan khiến quá trình xử lý trở nên phức tạp. Trong phương pháp thẩm tách điện, điện trường thúc đẩy các ion di chuyển qua màng trao đổi ion sang dòng dung dịch nhận. Một hướng cải tiến là tích hợp các vật liệu hấp phụ có tính chọn lọc vào màng, nhằm đồng thời giảm độ mặn và giữ lại những ion kim loại không mong muốn.\nĐể khảo sát nguyên lí hóa học, xét hệ thống giả định xử lý nước nhiễm natri clorua và ion đồng. Màng chứa các vị trí liên kết carboxylat, kí hiệu là RCOO−. Mỗi ion đồng hóa trị hai cần hai vị trí liên kết để được giữ lại: 2RCOO− + Cu2+ → (RCOO)2Cu.\nToàn bộ ion đồng ban đầu được vận chuyển đến vùng màng. Chỉ một phần số vị trí liên kết danh định có khả năng hoạt động trong điều kiện vận hành. Lượng đồng vượt quá sức chứa hữu dụng của màng đi vào dòng nước muối thải. Thể tích dòng nước sản phẩm được coi bằng thể tích nước đầu vào vì dung dịch nhận muối được cấp riêng. Hiệu suất loại muối được tính theo khối lượng natri clorua tương đương chuyển khỏi dòng nước sản phẩm.\nSau khi xử lý, màng được tái sinh bằng dung dịch axit clohiđric để giải phóng ion đồng theo phản ứng: (RCOO)2Cu + 2H+ → 2RCOOH + Cu2+. Chỉ một phần lượng ion hiđro được cấp có hiệu quả tái sinh màng. Lượng đồng được giải phóng không thể vượt quá lượng đồng đã giữ lại. Phần đồng đi vào nước muối thải có thể được xử lý riêng bằng natri hiđroxit theo phản ứng: Cu2+ + 2OH− → Cu(OH)2↓.\nGiả sử các phản ứng xảy ra theo đúng tỉ lệ phương trình, không có chất cản trở và không tính đến sự tạo phức phụ. Sử dụng M(Cu) = 64 g/mol và M(NaOH) = 40 g/mol. Bài toán tối ưu hệ thống phải cân nhắc độ mặn của nước sản phẩm, khả năng giữ đồng, lượng hóa chất tái sinh và lượng kim loại phát sinh trong dòng thải.\nMô hình liên kết carboxylat, phương trình tái sinh, toàn bộ thông số Bảng 3 và các ngưỡng tối ưu hóa do người biên soạn xây dựng. Các ngưỡng này chỉ phục vụ bài toán, không phải tiêu chuẩn đánh giá nước uống an toàn.\n[Bảng 3. Thông số mô phỏng hệ thống thẩm tách điện thu giữ ion đồng. Dung dịch HCl tái sinh có nồng độ 0,100 mol/L, tỉ lệ ion hiđro hữu dụng là 80%. Hóa chất NaOH thương mại có độ tinh khiết 80%. Khi ghép hai mẻ khác nhau, yêu cầu nồng độ muối của nước sản phẩm sau trộn không vượt quá 0,380 g/L và tổng khối lượng đồng đi vào nước muối thải trước xử lý bổ sung không vượt quá 0,500 g. Cột: Mẻ | Thể tích (L) | Nồng độ muối ban đầu (g/L) | Hiệu suất loại muối (%) | Nồng độ đồng ban đầu (mg/L) | Vị trí liên kết danh định (mmol) | Tỉ lệ vị trí hữu dụng (%) | Thể tích HCl cấp tái sinh (L). P: 100 | 8,0 | 95 | 12,8 | 50 | 80 | 0,60. Q: 120 | 10,0 | 96 | 16,0 | 60 | 75 | 0,50. R: 80 | 12,0 | 97 | 20,0 | 40 | 90 | 0,55. S: 150 | 6,0 | 94 | 9,6 | 60 | 80 | 0,60.]\n[Hình 3: biểu đồ cột so sánh hiệu suất loại muối của các mẻ P, Q, R, S — giá trị lần lượt 95%, 96%, 97%, 94%, cùng số liệu Bảng 3.]\nNguồn tham khảo: Tia Sáng: Công nghệ lọc mới giúp loại bỏ muối và kim loại độc hại khỏi nước (11/6/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,960 g"
+    },
+    {
+     "label": "B",
+     "text": "0,480 g"
+    },
+    {
+     "label": "C",
+     "text": "0,720 g"
+    },
+    {
+     "label": "D",
+     "text": "1,440 g"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Gộp toàn bộ hai dòng nước muối thải của mẻ Q và mẻ R để xử lý bằng natri hiđroxit thương mại. Khối lượng hóa chất thương mại tối thiểu cần dùng để kết tủa toàn bộ lượng đồng trong dòng thải hỗn hợp bằng bao nhiêu?",
+   "code": "DRIVE50DE40KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 (Hóa học) — THẨM TÁCH ĐIỆN KẾT HỢP THU GIỮ ION KIM LOẠI TRONG NƯỚC NHIỄM MẶN\nNước biển, nước lợ và nước thải công nghiệp có thể trở thành nguồn nước bổ sung khi nguồn nước ngọt suy giảm. Tuy nhiên, các ion muối và kim loại hòa tan khiến quá trình xử lý trở nên phức tạp. Trong phương pháp thẩm tách điện, điện trường thúc đẩy các ion di chuyển qua màng trao đổi ion sang dòng dung dịch nhận. Một hướng cải tiến là tích hợp các vật liệu hấp phụ có tính chọn lọc vào màng, nhằm đồng thời giảm độ mặn và giữ lại những ion kim loại không mong muốn.\nĐể khảo sát nguyên lí hóa học, xét hệ thống giả định xử lý nước nhiễm natri clorua và ion đồng. Màng chứa các vị trí liên kết carboxylat, kí hiệu là RCOO−. Mỗi ion đồng hóa trị hai cần hai vị trí liên kết để được giữ lại: 2RCOO− + Cu2+ → (RCOO)2Cu.\nToàn bộ ion đồng ban đầu được vận chuyển đến vùng màng. Chỉ một phần số vị trí liên kết danh định có khả năng hoạt động trong điều kiện vận hành. Lượng đồng vượt quá sức chứa hữu dụng của màng đi vào dòng nước muối thải. Thể tích dòng nước sản phẩm được coi bằng thể tích nước đầu vào vì dung dịch nhận muối được cấp riêng. Hiệu suất loại muối được tính theo khối lượng natri clorua tương đương chuyển khỏi dòng nước sản phẩm.\nSau khi xử lý, màng được tái sinh bằng dung dịch axit clohiđric để giải phóng ion đồng theo phản ứng: (RCOO)2Cu + 2H+ → 2RCOOH + Cu2+. Chỉ một phần lượng ion hiđro được cấp có hiệu quả tái sinh màng. Lượng đồng được giải phóng không thể vượt quá lượng đồng đã giữ lại. Phần đồng đi vào nước muối thải có thể được xử lý riêng bằng natri hiđroxit theo phản ứng: Cu2+ + 2OH− → Cu(OH)2↓.\nGiả sử các phản ứng xảy ra theo đúng tỉ lệ phương trình, không có chất cản trở và không tính đến sự tạo phức phụ. Sử dụng M(Cu) = 64 g/mol và M(NaOH) = 40 g/mol. Bài toán tối ưu hệ thống phải cân nhắc độ mặn của nước sản phẩm, khả năng giữ đồng, lượng hóa chất tái sinh và lượng kim loại phát sinh trong dòng thải.\nMô hình liên kết carboxylat, phương trình tái sinh, toàn bộ thông số Bảng 3 và các ngưỡng tối ưu hóa do người biên soạn xây dựng. Các ngưỡng này chỉ phục vụ bài toán, không phải tiêu chuẩn đánh giá nước uống an toàn.\n[Bảng 3. Thông số mô phỏng hệ thống thẩm tách điện thu giữ ion đồng. Dung dịch HCl tái sinh có nồng độ 0,100 mol/L, tỉ lệ ion hiđro hữu dụng là 80%. Hóa chất NaOH thương mại có độ tinh khiết 80%. Khi ghép hai mẻ khác nhau, yêu cầu nồng độ muối của nước sản phẩm sau trộn không vượt quá 0,380 g/L và tổng khối lượng đồng đi vào nước muối thải trước xử lý bổ sung không vượt quá 0,500 g. Cột: Mẻ | Thể tích (L) | Nồng độ muối ban đầu (g/L) | Hiệu suất loại muối (%) | Nồng độ đồng ban đầu (mg/L) | Vị trí liên kết danh định (mmol) | Tỉ lệ vị trí hữu dụng (%) | Thể tích HCl cấp tái sinh (L). P: 100 | 8,0 | 95 | 12,8 | 50 | 80 | 0,60. Q: 120 | 10,0 | 96 | 16,0 | 60 | 75 | 0,50. R: 80 | 12,0 | 97 | 20,0 | 40 | 90 | 0,55. S: 150 | 6,0 | 94 | 9,6 | 60 | 80 | 0,60.]\n[Hình 3: biểu đồ cột so sánh hiệu suất loại muối của các mẻ P, Q, R, S — giá trị lần lượt 95%, 96%, 97%, 94%, cùng số liệu Bảng 3.]\nNguồn tham khảo: Tia Sáng: Công nghệ lọc mới giúp loại bỏ muối và kim loại độc hại khỏi nước (11/6/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,450 g"
+    },
+    {
+     "label": "B",
+     "text": "1,160 g"
+    },
+    {
+     "label": "C",
+     "text": "0,725 g"
+    },
+    {
+     "label": "D",
+     "text": "1,856 g"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Sau khi bốn mẻ hoàn thành quá trình xử lý nước, các màng được tái sinh riêng biệt bằng lượng dung dịch HCl quy định trong Bảng 3. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 (Hóa học) — THẨM TÁCH ĐIỆN KẾT HỢP THU GIỮ ION KIM LOẠI TRONG NƯỚC NHIỄM MẶN\nNước biển, nước lợ và nước thải công nghiệp có thể trở thành nguồn nước bổ sung khi nguồn nước ngọt suy giảm. Tuy nhiên, các ion muối và kim loại hòa tan khiến quá trình xử lý trở nên phức tạp. Trong phương pháp thẩm tách điện, điện trường thúc đẩy các ion di chuyển qua màng trao đổi ion sang dòng dung dịch nhận. Một hướng cải tiến là tích hợp các vật liệu hấp phụ có tính chọn lọc vào màng, nhằm đồng thời giảm độ mặn và giữ lại những ion kim loại không mong muốn.\nĐể khảo sát nguyên lí hóa học, xét hệ thống giả định xử lý nước nhiễm natri clorua và ion đồng. Màng chứa các vị trí liên kết carboxylat, kí hiệu là RCOO−. Mỗi ion đồng hóa trị hai cần hai vị trí liên kết để được giữ lại: 2RCOO− + Cu2+ → (RCOO)2Cu.\nToàn bộ ion đồng ban đầu được vận chuyển đến vùng màng. Chỉ một phần số vị trí liên kết danh định có khả năng hoạt động trong điều kiện vận hành. Lượng đồng vượt quá sức chứa hữu dụng của màng đi vào dòng nước muối thải. Thể tích dòng nước sản phẩm được coi bằng thể tích nước đầu vào vì dung dịch nhận muối được cấp riêng. Hiệu suất loại muối được tính theo khối lượng natri clorua tương đương chuyển khỏi dòng nước sản phẩm.\nSau khi xử lý, màng được tái sinh bằng dung dịch axit clohiđric để giải phóng ion đồng theo phản ứng: (RCOO)2Cu + 2H+ → 2RCOOH + Cu2+. Chỉ một phần lượng ion hiđro được cấp có hiệu quả tái sinh màng. Lượng đồng được giải phóng không thể vượt quá lượng đồng đã giữ lại. Phần đồng đi vào nước muối thải có thể được xử lý riêng bằng natri hiđroxit theo phản ứng: Cu2+ + 2OH− → Cu(OH)2↓.\nGiả sử các phản ứng xảy ra theo đúng tỉ lệ phương trình, không có chất cản trở và không tính đến sự tạo phức phụ. Sử dụng M(Cu) = 64 g/mol và M(NaOH) = 40 g/mol. Bài toán tối ưu hệ thống phải cân nhắc độ mặn của nước sản phẩm, khả năng giữ đồng, lượng hóa chất tái sinh và lượng kim loại phát sinh trong dòng thải.\nMô hình liên kết carboxylat, phương trình tái sinh, toàn bộ thông số Bảng 3 và các ngưỡng tối ưu hóa do người biên soạn xây dựng. Các ngưỡng này chỉ phục vụ bài toán, không phải tiêu chuẩn đánh giá nước uống an toàn.\n[Bảng 3. Thông số mô phỏng hệ thống thẩm tách điện thu giữ ion đồng. Dung dịch HCl tái sinh có nồng độ 0,100 mol/L, tỉ lệ ion hiđro hữu dụng là 80%. Hóa chất NaOH thương mại có độ tinh khiết 80%. Khi ghép hai mẻ khác nhau, yêu cầu nồng độ muối của nước sản phẩm sau trộn không vượt quá 0,380 g/L và tổng khối lượng đồng đi vào nước muối thải trước xử lý bổ sung không vượt quá 0,500 g. Cột: Mẻ | Thể tích (L) | Nồng độ muối ban đầu (g/L) | Hiệu suất loại muối (%) | Nồng độ đồng ban đầu (mg/L) | Vị trí liên kết danh định (mmol) | Tỉ lệ vị trí hữu dụng (%) | Thể tích HCl cấp tái sinh (L). P: 100 | 8,0 | 95 | 12,8 | 50 | 80 | 0,60. Q: 120 | 10,0 | 96 | 16,0 | 60 | 75 | 0,50. R: 80 | 12,0 | 97 | 20,0 | 40 | 90 | 0,55. S: 150 | 6,0 | 94 | 9,6 | 60 | 80 | 0,60.]\n[Hình 3: biểu đồ cột so sánh hiệu suất loại muối của các mẻ P, Q, R, S — giá trị lần lượt 95%, 96%, 97%, 94%, cùng số liệu Bảng 3.]\nNguồn tham khảo: Tia Sáng: Công nghệ lọc mới giúp loại bỏ muối và kim loại độc hại khỏi nước (11/6/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Thể tích dung dịch HCl tối thiểu để giải phóng toàn bộ đồng trên màng Q, khi xét tỉ lệ ion hiđro hữu dụng, là 562,5 mL.",
+    "Sau khi tái sinh bằng lượng HCl được cấp, màng Q còn giữ lại 0,320 g đồng.",
+    "Tổng khối lượng đồng giải phóng từ hai màng P và S sau tái sinh là 2,720 g.",
+    "Xét trên mỗi lít dung dịch HCl được cấp, màng R giải phóng được nhiều đồng hơn màng Q."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhà máy lựa chọn đúng hai mẻ khác nhau trong Bảng 3 để vận hành, sau đó trộn toàn bộ nước sản phẩm của hai mẻ. Phương án được chọn phải đáp ứng đồng thời hai giới hạn ghi tại chú thích bảng và tạo ra tổng thể tích nước sản phẩm lớn nhất. Sau khi xử lý nước, từng màng được tái sinh riêng bằng lượng dung dịch HCl đã quy định.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết luận.\nHai mẻ cần lựa chọn là [[1]]. Tổng khối lượng muối còn lại trong nước sản phẩm sau khi trộn bằng [[2]]. Tổng khối lượng đồng giải phóng từ hai màng trong quá trình tái sinh bằng [[3]].",
+   "code": "DRIVE50DE40KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 (Hóa học) — THẨM TÁCH ĐIỆN KẾT HỢP THU GIỮ ION KIM LOẠI TRONG NƯỚC NHIỄM MẶN\nNước biển, nước lợ và nước thải công nghiệp có thể trở thành nguồn nước bổ sung khi nguồn nước ngọt suy giảm. Tuy nhiên, các ion muối và kim loại hòa tan khiến quá trình xử lý trở nên phức tạp. Trong phương pháp thẩm tách điện, điện trường thúc đẩy các ion di chuyển qua màng trao đổi ion sang dòng dung dịch nhận. Một hướng cải tiến là tích hợp các vật liệu hấp phụ có tính chọn lọc vào màng, nhằm đồng thời giảm độ mặn và giữ lại những ion kim loại không mong muốn.\nĐể khảo sát nguyên lí hóa học, xét hệ thống giả định xử lý nước nhiễm natri clorua và ion đồng. Màng chứa các vị trí liên kết carboxylat, kí hiệu là RCOO−. Mỗi ion đồng hóa trị hai cần hai vị trí liên kết để được giữ lại: 2RCOO− + Cu2+ → (RCOO)2Cu.\nToàn bộ ion đồng ban đầu được vận chuyển đến vùng màng. Chỉ một phần số vị trí liên kết danh định có khả năng hoạt động trong điều kiện vận hành. Lượng đồng vượt quá sức chứa hữu dụng của màng đi vào dòng nước muối thải. Thể tích dòng nước sản phẩm được coi bằng thể tích nước đầu vào vì dung dịch nhận muối được cấp riêng. Hiệu suất loại muối được tính theo khối lượng natri clorua tương đương chuyển khỏi dòng nước sản phẩm.\nSau khi xử lý, màng được tái sinh bằng dung dịch axit clohiđric để giải phóng ion đồng theo phản ứng: (RCOO)2Cu + 2H+ → 2RCOOH + Cu2+. Chỉ một phần lượng ion hiđro được cấp có hiệu quả tái sinh màng. Lượng đồng được giải phóng không thể vượt quá lượng đồng đã giữ lại. Phần đồng đi vào nước muối thải có thể được xử lý riêng bằng natri hiđroxit theo phản ứng: Cu2+ + 2OH− → Cu(OH)2↓.\nGiả sử các phản ứng xảy ra theo đúng tỉ lệ phương trình, không có chất cản trở và không tính đến sự tạo phức phụ. Sử dụng M(Cu) = 64 g/mol và M(NaOH) = 40 g/mol. Bài toán tối ưu hệ thống phải cân nhắc độ mặn của nước sản phẩm, khả năng giữ đồng, lượng hóa chất tái sinh và lượng kim loại phát sinh trong dòng thải.\nMô hình liên kết carboxylat, phương trình tái sinh, toàn bộ thông số Bảng 3 và các ngưỡng tối ưu hóa do người biên soạn xây dựng. Các ngưỡng này chỉ phục vụ bài toán, không phải tiêu chuẩn đánh giá nước uống an toàn.\n[Bảng 3. Thông số mô phỏng hệ thống thẩm tách điện thu giữ ion đồng. Dung dịch HCl tái sinh có nồng độ 0,100 mol/L, tỉ lệ ion hiđro hữu dụng là 80%. Hóa chất NaOH thương mại có độ tinh khiết 80%. Khi ghép hai mẻ khác nhau, yêu cầu nồng độ muối của nước sản phẩm sau trộn không vượt quá 0,380 g/L và tổng khối lượng đồng đi vào nước muối thải trước xử lý bổ sung không vượt quá 0,500 g. Cột: Mẻ | Thể tích (L) | Nồng độ muối ban đầu (g/L) | Hiệu suất loại muối (%) | Nồng độ đồng ban đầu (mg/L) | Vị trí liên kết danh định (mmol) | Tỉ lệ vị trí hữu dụng (%) | Thể tích HCl cấp tái sinh (L). P: 100 | 8,0 | 95 | 12,8 | 50 | 80 | 0,60. Q: 120 | 10,0 | 96 | 16,0 | 60 | 75 | 0,50. R: 80 | 12,0 | 97 | 20,0 | 40 | 90 | 0,55. S: 150 | 6,0 | 94 | 9,6 | 60 | 80 | 0,60.]\n[Hình 3: biểu đồ cột so sánh hiệu suất loại muối của các mẻ P, Q, R, S — giá trị lần lượt 95%, 96%, 97%, 94%, cùng số liệu Bảng 3.]\nNguồn tham khảo: Tia Sáng: Công nghệ lọc mới giúp loại bỏ muối và kim loại độc hại khỏi nước (11/6/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Q và S",
+    "P và S",
+    "R và S",
+    "102,0 g",
+    "2,720 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Chức năng quan trọng nhất của tế bào tua (DC) trong liệu pháp miễn dịch là",
+   "code": "DRIVE50DE40KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 (Sinh học) — TẾ BÀO TUA TRONG LIỆU PHÁP MIỄN DỊCH CHỐNG UNG THƯ\nTế bào tua (DC) có khả năng tóm bắt và trình diện kháng nguyên của vi sinh vật và của tế bào ung thư rất mạnh, mạnh hơn đại thực bào hay tế bào lympho B. DC còn di động nhiều, có thể mang kháng nguyên lên tuyến ức hoặc các cơ quan lympho để huấn luyện một số lượng lớn tế bào T, những tế bào này đi khắp cơ thể nhận diện và tiêu diệt tế bào ung thư. Trong liệu pháp ngoại vi, người ta nuôi cấy DC lấy từ máu bệnh nhân, cho tiếp xúc với kháng nguyên lấy từ khối u của chính bệnh nhân, kích hoạt rồi trả về cơ thể. Để mô phỏng, các thông số ở Bảng 1.\nTế bào tua là tế bào trình diện kháng nguyên chuyên nghiệp. Chúng bắt giữ kháng nguyên, xử lí thành các mảnh nhỏ và trình diện trên bề mặt cho tế bào T nhận diện, nhờ đó khởi động đáp ứng miễn dịch thích nghi. Vì vậy, tế bào tua được gọi là cầu nối giữa miễn dịch bẩm sinh và miễn dịch thích nghi.\nTrong liệu pháp miễn dịch, các nhà khoa học lấy tế bào tua hoặc tiền thân của chúng từ bệnh nhân, cho tiếp xúc với kháng nguyên của khối u trong phòng thí nghiệm rồi truyền lại, hi vọng kích hoạt tế bào T tiêu diệt tế bào ung thư. Hiệu quả của phương pháp được đánh giá qua tỉ lệ bệnh nhân đáp ứng và thời gian sống thêm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng tính xác suất.\nMột khó khăn là tế bào tua trong khối u thường bị ức chế bởi môi trường quanh khối u, nên chưa trình diện kháng nguyên hiệu quả. Vì vậy, nhà khoa học thường kết hợp liệu pháp tế bào tua với thuốc ức chế điểm kiểm soát miễn dịch. Hiệu quả của liệu pháp kết hợp có thể lớn hơn tổng hiệu quả của từng liệu pháp riêng lẻ, nhưng cần thử nghiệm lâm sàng để xác nhận.\nKhi so sánh các nhóm bệnh nhân, cần chọn nhóm đối chứng cùng loại bệnh và giai đoạn bệnh để kết quả công bằng. Số lượng bệnh nhân càng nhiều thì ước lượng tỉ lệ đáp ứng càng chính xác.\nThông số ở Bảng 1 do người biên soạn đặt ra; các DC độc lập với nhau.\n[Bảng 1. Thông số mô phỏng: Số DC nuôi cấy: 2×10^6; Xác suất một DC bắt được kháng nguyên khối u: 0,6; Số tế bào T được huấn luyện bởi mỗi DC mang kháng nguyên: 50.]\nNguồn tham khảo: Tia Sáng: “Tế bào tua - phương pháp trị liệu ung thư mới”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "trực tiếp tiết kháng thể"
+    },
+    {
+     "label": "B",
+     "text": "bắt, xử lí và trình diện kháng nguyên cho tế bào T"
+    },
+    {
+     "label": "C",
+     "text": "quang hợp tạo năng lượng"
+    },
+    {
+     "label": "D",
+     "text": "nhân đôi DNA của tế bào ung thư"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Số DC bắt được kháng nguyên khối u kì vọng là",
+   "code": "DRIVE50DE40KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 (Sinh học) — TẾ BÀO TUA TRONG LIỆU PHÁP MIỄN DỊCH CHỐNG UNG THƯ\nTế bào tua (DC) có khả năng tóm bắt và trình diện kháng nguyên của vi sinh vật và của tế bào ung thư rất mạnh, mạnh hơn đại thực bào hay tế bào lympho B. DC còn di động nhiều, có thể mang kháng nguyên lên tuyến ức hoặc các cơ quan lympho để huấn luyện một số lượng lớn tế bào T, những tế bào này đi khắp cơ thể nhận diện và tiêu diệt tế bào ung thư. Trong liệu pháp ngoại vi, người ta nuôi cấy DC lấy từ máu bệnh nhân, cho tiếp xúc với kháng nguyên lấy từ khối u của chính bệnh nhân, kích hoạt rồi trả về cơ thể. Để mô phỏng, các thông số ở Bảng 1.\nTế bào tua là tế bào trình diện kháng nguyên chuyên nghiệp. Chúng bắt giữ kháng nguyên, xử lí thành các mảnh nhỏ và trình diện trên bề mặt cho tế bào T nhận diện, nhờ đó khởi động đáp ứng miễn dịch thích nghi. Vì vậy, tế bào tua được gọi là cầu nối giữa miễn dịch bẩm sinh và miễn dịch thích nghi.\nTrong liệu pháp miễn dịch, các nhà khoa học lấy tế bào tua hoặc tiền thân của chúng từ bệnh nhân, cho tiếp xúc với kháng nguyên của khối u trong phòng thí nghiệm rồi truyền lại, hi vọng kích hoạt tế bào T tiêu diệt tế bào ung thư. Hiệu quả của phương pháp được đánh giá qua tỉ lệ bệnh nhân đáp ứng và thời gian sống thêm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng tính xác suất.\nMột khó khăn là tế bào tua trong khối u thường bị ức chế bởi môi trường quanh khối u, nên chưa trình diện kháng nguyên hiệu quả. Vì vậy, nhà khoa học thường kết hợp liệu pháp tế bào tua với thuốc ức chế điểm kiểm soát miễn dịch. Hiệu quả của liệu pháp kết hợp có thể lớn hơn tổng hiệu quả của từng liệu pháp riêng lẻ, nhưng cần thử nghiệm lâm sàng để xác nhận.\nKhi so sánh các nhóm bệnh nhân, cần chọn nhóm đối chứng cùng loại bệnh và giai đoạn bệnh để kết quả công bằng. Số lượng bệnh nhân càng nhiều thì ước lượng tỉ lệ đáp ứng càng chính xác.\nThông số ở Bảng 1 do người biên soạn đặt ra; các DC độc lập với nhau.\n[Bảng 1. Thông số mô phỏng: Số DC nuôi cấy: 2×10^6; Xác suất một DC bắt được kháng nguyên khối u: 0,6; Số tế bào T được huấn luyện bởi mỗi DC mang kháng nguyên: 50.]\nNguồn tham khảo: Tia Sáng: “Tế bào tua - phương pháp trị liệu ung thư mới”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2×10^6"
+    },
+    {
+     "label": "B",
+     "text": "1,2×10^6"
+    },
+    {
+     "label": "C",
+     "text": "6×10^6"
+    },
+    {
+     "label": "D",
+     "text": "8×10^5"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nDC là tế bào [[1]] kháng nguyên. DC huấn luyện [[2]] nhận diện kháng nguyên khối u. Các tế bào này đi khắp cơ thể để [[3]] tế bào ung thư.",
+   "code": "DRIVE50DE40KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 (Sinh học) — TẾ BÀO TUA TRONG LIỆU PHÁP MIỄN DỊCH CHỐNG UNG THƯ\nTế bào tua (DC) có khả năng tóm bắt và trình diện kháng nguyên của vi sinh vật và của tế bào ung thư rất mạnh, mạnh hơn đại thực bào hay tế bào lympho B. DC còn di động nhiều, có thể mang kháng nguyên lên tuyến ức hoặc các cơ quan lympho để huấn luyện một số lượng lớn tế bào T, những tế bào này đi khắp cơ thể nhận diện và tiêu diệt tế bào ung thư. Trong liệu pháp ngoại vi, người ta nuôi cấy DC lấy từ máu bệnh nhân, cho tiếp xúc với kháng nguyên lấy từ khối u của chính bệnh nhân, kích hoạt rồi trả về cơ thể. Để mô phỏng, các thông số ở Bảng 1.\nTế bào tua là tế bào trình diện kháng nguyên chuyên nghiệp. Chúng bắt giữ kháng nguyên, xử lí thành các mảnh nhỏ và trình diện trên bề mặt cho tế bào T nhận diện, nhờ đó khởi động đáp ứng miễn dịch thích nghi. Vì vậy, tế bào tua được gọi là cầu nối giữa miễn dịch bẩm sinh và miễn dịch thích nghi.\nTrong liệu pháp miễn dịch, các nhà khoa học lấy tế bào tua hoặc tiền thân của chúng từ bệnh nhân, cho tiếp xúc với kháng nguyên của khối u trong phòng thí nghiệm rồi truyền lại, hi vọng kích hoạt tế bào T tiêu diệt tế bào ung thư. Hiệu quả của phương pháp được đánh giá qua tỉ lệ bệnh nhân đáp ứng và thời gian sống thêm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng tính xác suất.\nMột khó khăn là tế bào tua trong khối u thường bị ức chế bởi môi trường quanh khối u, nên chưa trình diện kháng nguyên hiệu quả. Vì vậy, nhà khoa học thường kết hợp liệu pháp tế bào tua với thuốc ức chế điểm kiểm soát miễn dịch. Hiệu quả của liệu pháp kết hợp có thể lớn hơn tổng hiệu quả của từng liệu pháp riêng lẻ, nhưng cần thử nghiệm lâm sàng để xác nhận.\nKhi so sánh các nhóm bệnh nhân, cần chọn nhóm đối chứng cùng loại bệnh và giai đoạn bệnh để kết quả công bằng. Số lượng bệnh nhân càng nhiều thì ước lượng tỉ lệ đáp ứng càng chính xác.\nThông số ở Bảng 1 do người biên soạn đặt ra; các DC độc lập với nhau.\n[Bảng 1. Thông số mô phỏng: Số DC nuôi cấy: 2×10^6; Xác suất một DC bắt được kháng nguyên khối u: 0,6; Số tế bào T được huấn luyện bởi mỗi DC mang kháng nguyên: 50.]\nNguồn tham khảo: Tia Sáng: “Tế bào tua - phương pháp trị liệu ung thư mới”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "trình diện",
+    "sản xuất",
+    "tế bào T",
+    "hồng cầu",
+    "tiêu diệt",
+    "nuôi dưỡng"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 (Sinh học) — TẾ BÀO TUA TRONG LIỆU PHÁP MIỄN DỊCH CHỐNG UNG THƯ\nTế bào tua (DC) có khả năng tóm bắt và trình diện kháng nguyên của vi sinh vật và của tế bào ung thư rất mạnh, mạnh hơn đại thực bào hay tế bào lympho B. DC còn di động nhiều, có thể mang kháng nguyên lên tuyến ức hoặc các cơ quan lympho để huấn luyện một số lượng lớn tế bào T, những tế bào này đi khắp cơ thể nhận diện và tiêu diệt tế bào ung thư. Trong liệu pháp ngoại vi, người ta nuôi cấy DC lấy từ máu bệnh nhân, cho tiếp xúc với kháng nguyên lấy từ khối u của chính bệnh nhân, kích hoạt rồi trả về cơ thể. Để mô phỏng, các thông số ở Bảng 1.\nTế bào tua là tế bào trình diện kháng nguyên chuyên nghiệp. Chúng bắt giữ kháng nguyên, xử lí thành các mảnh nhỏ và trình diện trên bề mặt cho tế bào T nhận diện, nhờ đó khởi động đáp ứng miễn dịch thích nghi. Vì vậy, tế bào tua được gọi là cầu nối giữa miễn dịch bẩm sinh và miễn dịch thích nghi.\nTrong liệu pháp miễn dịch, các nhà khoa học lấy tế bào tua hoặc tiền thân của chúng từ bệnh nhân, cho tiếp xúc với kháng nguyên của khối u trong phòng thí nghiệm rồi truyền lại, hi vọng kích hoạt tế bào T tiêu diệt tế bào ung thư. Hiệu quả của phương pháp được đánh giá qua tỉ lệ bệnh nhân đáp ứng và thời gian sống thêm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng tính xác suất.\nMột khó khăn là tế bào tua trong khối u thường bị ức chế bởi môi trường quanh khối u, nên chưa trình diện kháng nguyên hiệu quả. Vì vậy, nhà khoa học thường kết hợp liệu pháp tế bào tua với thuốc ức chế điểm kiểm soát miễn dịch. Hiệu quả của liệu pháp kết hợp có thể lớn hơn tổng hiệu quả của từng liệu pháp riêng lẻ, nhưng cần thử nghiệm lâm sàng để xác nhận.\nKhi so sánh các nhóm bệnh nhân, cần chọn nhóm đối chứng cùng loại bệnh và giai đoạn bệnh để kết quả công bằng. Số lượng bệnh nhân càng nhiều thì ước lượng tỉ lệ đáp ứng càng chính xác.\nThông số ở Bảng 1 do người biên soạn đặt ra; các DC độc lập với nhau.\n[Bảng 1. Thông số mô phỏng: Số DC nuôi cấy: 2×10^6; Xác suất một DC bắt được kháng nguyên khối u: 0,6; Số tế bào T được huấn luyện bởi mỗi DC mang kháng nguyên: 50.]\nNguồn tham khảo: Tia Sáng: “Tế bào tua - phương pháp trị liệu ung thư mới”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Số tế bào T được huấn luyện kì vọng là 6×10^7.",
+    "Xác suất một DC không bắt được kháng nguyên là 0,4.",
+    "Chọn 3 DC, xác suất cả 3 đều bắt được kháng nguyên là 0,216.",
+    "Chọn 3 DC, xác suất có ít nhất 1 DC bắt được kháng nguyên là 0,6."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Mỗi tế bào tua (DC) bắt được kháng nguyên khối u với xác suất 0,6 và mỗi DC mang kháng nguyên huấn luyện 50 tế bào T. Để có ít nhất 1×10^8 tế bào T được huấn luyện (tính theo kì vọng), cần nuôi cấy tối thiểu bao nhiêu DC?",
+   "code": "DRIVE50DE40KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 (Sinh học) — TẾ BÀO TUA TRONG LIỆU PHÁP MIỄN DỊCH CHỐNG UNG THƯ\nTế bào tua (DC) có khả năng tóm bắt và trình diện kháng nguyên của vi sinh vật và của tế bào ung thư rất mạnh, mạnh hơn đại thực bào hay tế bào lympho B. DC còn di động nhiều, có thể mang kháng nguyên lên tuyến ức hoặc các cơ quan lympho để huấn luyện một số lượng lớn tế bào T, những tế bào này đi khắp cơ thể nhận diện và tiêu diệt tế bào ung thư. Trong liệu pháp ngoại vi, người ta nuôi cấy DC lấy từ máu bệnh nhân, cho tiếp xúc với kháng nguyên lấy từ khối u của chính bệnh nhân, kích hoạt rồi trả về cơ thể. Để mô phỏng, các thông số ở Bảng 1.\nTế bào tua là tế bào trình diện kháng nguyên chuyên nghiệp. Chúng bắt giữ kháng nguyên, xử lí thành các mảnh nhỏ và trình diện trên bề mặt cho tế bào T nhận diện, nhờ đó khởi động đáp ứng miễn dịch thích nghi. Vì vậy, tế bào tua được gọi là cầu nối giữa miễn dịch bẩm sinh và miễn dịch thích nghi.\nTrong liệu pháp miễn dịch, các nhà khoa học lấy tế bào tua hoặc tiền thân của chúng từ bệnh nhân, cho tiếp xúc với kháng nguyên của khối u trong phòng thí nghiệm rồi truyền lại, hi vọng kích hoạt tế bào T tiêu diệt tế bào ung thư. Hiệu quả của phương pháp được đánh giá qua tỉ lệ bệnh nhân đáp ứng và thời gian sống thêm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng tính xác suất.\nMột khó khăn là tế bào tua trong khối u thường bị ức chế bởi môi trường quanh khối u, nên chưa trình diện kháng nguyên hiệu quả. Vì vậy, nhà khoa học thường kết hợp liệu pháp tế bào tua với thuốc ức chế điểm kiểm soát miễn dịch. Hiệu quả của liệu pháp kết hợp có thể lớn hơn tổng hiệu quả của từng liệu pháp riêng lẻ, nhưng cần thử nghiệm lâm sàng để xác nhận.\nKhi so sánh các nhóm bệnh nhân, cần chọn nhóm đối chứng cùng loại bệnh và giai đoạn bệnh để kết quả công bằng. Số lượng bệnh nhân càng nhiều thì ước lượng tỉ lệ đáp ứng càng chính xác.\nThông số ở Bảng 1 do người biên soạn đặt ra; các DC độc lập với nhau.\n[Bảng 1. Thông số mô phỏng: Số DC nuôi cấy: 2×10^6; Xác suất một DC bắt được kháng nguyên khối u: 0,6; Số tế bào T được huấn luyện bởi mỗi DC mang kháng nguyên: 50.]\nNguồn tham khảo: Tia Sáng: “Tế bào tua - phương pháp trị liệu ung thư mới”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,67×10^6"
+    },
+    {
+     "label": "B",
+     "text": "2,00×10^6"
+    },
+    {
+     "label": "C",
+     "text": "3,33×10^6"
+    },
+    {
+     "label": "D",
+     "text": "5,00×10^6"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình trong ngữ liệu, các loài chim cùng ăn một nguồn cá vẫn đồng tồn tại vì",
+   "code": "DRIVE50DE40KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHIM BIỂN ĐỒNG TỒN TẠI: AI KIẾM ĐƯỢC CÁ?\nCác loài chim biển khác nhau có thể đồng tồn tại ở những đảo nhỏ dù ăn cùng loại cá. Mô hình toán học cho thấy sự đồng tồn tại xuất hiện tự nhiên khi các loài khác nhau về khả năng bắt cá và khả năng bay xa hiệu quả đến nơi bắt cá. Để mô phỏng, hai loài P và Q có đặc điểm ở Bảng 2.\nKhi nhiều loài cùng sử dụng một nguồn thức ăn, chúng có thể đồng tồn tại nhờ phân chia ổ sinh thái: ăn ở độ sâu khác nhau, thời gian khác nhau hoặc con mồi khác nhau. Điều này làm giảm cạnh tranh trực tiếp. Chim biển là ví dụ: có loài lặn sâu bắt cá, có loài chỉ bắt cá ở gần mặt nước.\nMô hình đồng tồn tại cho rằng hai loài cạnh tranh có thể cùng tồn tại nếu cạnh tranh trong loài mạnh hơn cạnh tranh giữa các loài. Khi nguồn cá suy giảm do biến đổi khí hậu hoặc đánh bắt, mức cạnh tranh tăng và một loài có thể bị loại. Các nhà sinh thái học theo dõi hành vi kiếm ăn bằng thiết bị gắn trên chim, rồi so sánh độ sâu và thời gian lặn giữa các loài. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nKhi đo ổ sinh thái, người ta thường dùng độ chồng lấn: tỉ lệ thức ăn hoặc không gian mà hai loài cùng sử dụng. Độ chồng lấn thấp cho thấy sự phân chia mạnh và ít cạnh tranh, còn độ chồng lấn cao cho thấy cạnh tranh gay gắt. Hiểu độ chồng lấn giúp dự đoán loài nào dễ bị ảnh hưởng nhất khi nguồn thức ăn biến động.\nTrong bài này, các số liệu về độ sâu lặn và tỉ lệ bắt được cá của hai loài chim được cho dưới dạng bảng mô phỏng. Từ bảng, ta xác định loài nào có lợi thế khi nguồn cá tập trung ở lớp nước nông hay lớp nước sâu, rồi suy luận về khả năng đồng tồn tại. Cần lưu ý rằng số liệu chỉ phản ánh một tình huống cụ thể, không thể suy rộng cho mọi loài chim biển. Một mô hình đúng cần kiểm chứng trên nhiều năm và nhiều quần thể.\nSố liệu ở Bảng 2 do người biên soạn đặt ra; các lần lặn độc lập. Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3 và luôn có ở vùng ngoài; mỗi chuyến chim lặn 4 lần.\n[Bảng 2. Đặc điểm hai loài chim biển (số liệu mô phỏng) — Loài | Quãng bay tối đa | Xác suất bắt được cá mỗi lần lặn: P | 10 km | 0,5; Q | 40 km | 0,2.]\nNguồn tham khảo: Tia Sáng: “Mô hình mới giúp hiểu sự đồng tồn tại trong tự nhiên”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "chúng ăn thực vật thay cho cá"
+    },
+    {
+     "label": "B",
+     "text": "chúng ăn hoàn toàn cùng nơi và cùng cách"
+    },
+    {
+     "label": "C",
+     "text": "cá không bao giờ bị ăn hết"
+    },
+    {
+     "label": "D",
+     "text": "chúng khác nhau về khả năng bắt cá và khả năng bay đến nơi bắt cá"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Loài P lặn 3 lần liên tiếp. Xác suất bắt được cá ít nhất một lần là",
+   "code": "DRIVE50DE40KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHIM BIỂN ĐỒNG TỒN TẠI: AI KIẾM ĐƯỢC CÁ?\nCác loài chim biển khác nhau có thể đồng tồn tại ở những đảo nhỏ dù ăn cùng loại cá. Mô hình toán học cho thấy sự đồng tồn tại xuất hiện tự nhiên khi các loài khác nhau về khả năng bắt cá và khả năng bay xa hiệu quả đến nơi bắt cá. Để mô phỏng, hai loài P và Q có đặc điểm ở Bảng 2.\nKhi nhiều loài cùng sử dụng một nguồn thức ăn, chúng có thể đồng tồn tại nhờ phân chia ổ sinh thái: ăn ở độ sâu khác nhau, thời gian khác nhau hoặc con mồi khác nhau. Điều này làm giảm cạnh tranh trực tiếp. Chim biển là ví dụ: có loài lặn sâu bắt cá, có loài chỉ bắt cá ở gần mặt nước.\nMô hình đồng tồn tại cho rằng hai loài cạnh tranh có thể cùng tồn tại nếu cạnh tranh trong loài mạnh hơn cạnh tranh giữa các loài. Khi nguồn cá suy giảm do biến đổi khí hậu hoặc đánh bắt, mức cạnh tranh tăng và một loài có thể bị loại. Các nhà sinh thái học theo dõi hành vi kiếm ăn bằng thiết bị gắn trên chim, rồi so sánh độ sâu và thời gian lặn giữa các loài. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nKhi đo ổ sinh thái, người ta thường dùng độ chồng lấn: tỉ lệ thức ăn hoặc không gian mà hai loài cùng sử dụng. Độ chồng lấn thấp cho thấy sự phân chia mạnh và ít cạnh tranh, còn độ chồng lấn cao cho thấy cạnh tranh gay gắt. Hiểu độ chồng lấn giúp dự đoán loài nào dễ bị ảnh hưởng nhất khi nguồn thức ăn biến động.\nTrong bài này, các số liệu về độ sâu lặn và tỉ lệ bắt được cá của hai loài chim được cho dưới dạng bảng mô phỏng. Từ bảng, ta xác định loài nào có lợi thế khi nguồn cá tập trung ở lớp nước nông hay lớp nước sâu, rồi suy luận về khả năng đồng tồn tại. Cần lưu ý rằng số liệu chỉ phản ánh một tình huống cụ thể, không thể suy rộng cho mọi loài chim biển. Một mô hình đúng cần kiểm chứng trên nhiều năm và nhiều quần thể.\nSố liệu ở Bảng 2 do người biên soạn đặt ra; các lần lặn độc lập. Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3 và luôn có ở vùng ngoài; mỗi chuyến chim lặn 4 lần.\n[Bảng 2. Đặc điểm hai loài chim biển (số liệu mô phỏng) — Loài | Quãng bay tối đa | Xác suất bắt được cá mỗi lần lặn: P | 10 km | 0,5; Q | 40 km | 0,2.]\nNguồn tham khảo: Tia Sáng: “Mô hình mới giúp hiểu sự đồng tồn tại trong tự nhiên”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,125"
+    },
+    {
+     "label": "B",
+     "text": "0,875"
+    },
+    {
+     "label": "C",
+     "text": "0,500"
+    },
+    {
+     "label": "D",
+     "text": "0,750"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE40KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHIM BIỂN ĐỒNG TỒN TẠI: AI KIẾM ĐƯỢC CÁ?\nCác loài chim biển khác nhau có thể đồng tồn tại ở những đảo nhỏ dù ăn cùng loại cá. Mô hình toán học cho thấy sự đồng tồn tại xuất hiện tự nhiên khi các loài khác nhau về khả năng bắt cá và khả năng bay xa hiệu quả đến nơi bắt cá. Để mô phỏng, hai loài P và Q có đặc điểm ở Bảng 2.\nKhi nhiều loài cùng sử dụng một nguồn thức ăn, chúng có thể đồng tồn tại nhờ phân chia ổ sinh thái: ăn ở độ sâu khác nhau, thời gian khác nhau hoặc con mồi khác nhau. Điều này làm giảm cạnh tranh trực tiếp. Chim biển là ví dụ: có loài lặn sâu bắt cá, có loài chỉ bắt cá ở gần mặt nước.\nMô hình đồng tồn tại cho rằng hai loài cạnh tranh có thể cùng tồn tại nếu cạnh tranh trong loài mạnh hơn cạnh tranh giữa các loài. Khi nguồn cá suy giảm do biến đổi khí hậu hoặc đánh bắt, mức cạnh tranh tăng và một loài có thể bị loại. Các nhà sinh thái học theo dõi hành vi kiếm ăn bằng thiết bị gắn trên chim, rồi so sánh độ sâu và thời gian lặn giữa các loài. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nKhi đo ổ sinh thái, người ta thường dùng độ chồng lấn: tỉ lệ thức ăn hoặc không gian mà hai loài cùng sử dụng. Độ chồng lấn thấp cho thấy sự phân chia mạnh và ít cạnh tranh, còn độ chồng lấn cao cho thấy cạnh tranh gay gắt. Hiểu độ chồng lấn giúp dự đoán loài nào dễ bị ảnh hưởng nhất khi nguồn thức ăn biến động.\nTrong bài này, các số liệu về độ sâu lặn và tỉ lệ bắt được cá của hai loài chim được cho dưới dạng bảng mô phỏng. Từ bảng, ta xác định loài nào có lợi thế khi nguồn cá tập trung ở lớp nước nông hay lớp nước sâu, rồi suy luận về khả năng đồng tồn tại. Cần lưu ý rằng số liệu chỉ phản ánh một tình huống cụ thể, không thể suy rộng cho mọi loài chim biển. Một mô hình đúng cần kiểm chứng trên nhiều năm và nhiều quần thể.\nSố liệu ở Bảng 2 do người biên soạn đặt ra; các lần lặn độc lập. Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3 và luôn có ở vùng ngoài; mỗi chuyến chim lặn 4 lần.\n[Bảng 2. Đặc điểm hai loài chim biển (số liệu mô phỏng) — Loài | Quãng bay tối đa | Xác suất bắt được cá mỗi lần lặn: P | 10 km | 0,5; Q | 40 km | 0,2.]\nNguồn tham khảo: Tia Sáng: “Mô hình mới giúp hiểu sự đồng tồn tại trong tự nhiên”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Loài P lặn 3 lần, xác suất bắt được ít nhất một cá là 0,875.",
+    "Loài Q lặn 3 lần, xác suất bắt được ít nhất một cá khoảng 0,49.",
+    "Với cùng 3 lần lặn, loài Q có xác suất bắt được ít nhất một cá lớn hơn loài P.",
+    "Loài Q cần ít nhất 4 lần lặn để xác suất bắt được ít nhất một cá vượt 0,5."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Loài P cần lặn tối thiểu bao nhiêu lần để xác suất bắt được ít nhất một cá đạt ít nhất 0,99? (Biết 0,5^6 = 0,0156 và 0,5^7 = 0,0078.)",
+   "code": "DRIVE50DE40KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHIM BIỂN ĐỒNG TỒN TẠI: AI KIẾM ĐƯỢC CÁ?\nCác loài chim biển khác nhau có thể đồng tồn tại ở những đảo nhỏ dù ăn cùng loại cá. Mô hình toán học cho thấy sự đồng tồn tại xuất hiện tự nhiên khi các loài khác nhau về khả năng bắt cá và khả năng bay xa hiệu quả đến nơi bắt cá. Để mô phỏng, hai loài P và Q có đặc điểm ở Bảng 2.\nKhi nhiều loài cùng sử dụng một nguồn thức ăn, chúng có thể đồng tồn tại nhờ phân chia ổ sinh thái: ăn ở độ sâu khác nhau, thời gian khác nhau hoặc con mồi khác nhau. Điều này làm giảm cạnh tranh trực tiếp. Chim biển là ví dụ: có loài lặn sâu bắt cá, có loài chỉ bắt cá ở gần mặt nước.\nMô hình đồng tồn tại cho rằng hai loài cạnh tranh có thể cùng tồn tại nếu cạnh tranh trong loài mạnh hơn cạnh tranh giữa các loài. Khi nguồn cá suy giảm do biến đổi khí hậu hoặc đánh bắt, mức cạnh tranh tăng và một loài có thể bị loại. Các nhà sinh thái học theo dõi hành vi kiếm ăn bằng thiết bị gắn trên chim, rồi so sánh độ sâu và thời gian lặn giữa các loài. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nKhi đo ổ sinh thái, người ta thường dùng độ chồng lấn: tỉ lệ thức ăn hoặc không gian mà hai loài cùng sử dụng. Độ chồng lấn thấp cho thấy sự phân chia mạnh và ít cạnh tranh, còn độ chồng lấn cao cho thấy cạnh tranh gay gắt. Hiểu độ chồng lấn giúp dự đoán loài nào dễ bị ảnh hưởng nhất khi nguồn thức ăn biến động.\nTrong bài này, các số liệu về độ sâu lặn và tỉ lệ bắt được cá của hai loài chim được cho dưới dạng bảng mô phỏng. Từ bảng, ta xác định loài nào có lợi thế khi nguồn cá tập trung ở lớp nước nông hay lớp nước sâu, rồi suy luận về khả năng đồng tồn tại. Cần lưu ý rằng số liệu chỉ phản ánh một tình huống cụ thể, không thể suy rộng cho mọi loài chim biển. Một mô hình đúng cần kiểm chứng trên nhiều năm và nhiều quần thể.\nSố liệu ở Bảng 2 do người biên soạn đặt ra; các lần lặn độc lập. Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3 và luôn có ở vùng ngoài; mỗi chuyến chim lặn 4 lần.\n[Bảng 2. Đặc điểm hai loài chim biển (số liệu mô phỏng) — Loài | Quãng bay tối đa | Xác suất bắt được cá mỗi lần lặn: P | 10 km | 0,5; Q | 40 km | 0,2.]\nNguồn tham khảo: Tia Sáng: “Mô hình mới giúp hiểu sự đồng tồn tại trong tự nhiên”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5 lần"
+    },
+    {
+     "label": "B",
+     "text": "6 lần"
+    },
+    {
+     "label": "C",
+     "text": "8 lần"
+    },
+    {
+     "label": "D",
+     "text": "7 lần"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai loài chim biển cùng ăn cá: loài P bay tối đa 10 km, bắt cá với xác suất 0,5 mỗi lần lặn; loài Q bay tối đa 40 km, bắt cá với xác suất 0,2 mỗi lần lặn. Điều nào giải thích hợp lí nhất việc hai loài cùng tồn tại?",
+   "code": "DRIVE50DE40KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHIM BIỂN ĐỒNG TỒN TẠI: AI KIẾM ĐƯỢC CÁ?\nCác loài chim biển khác nhau có thể đồng tồn tại ở những đảo nhỏ dù ăn cùng loại cá. Mô hình toán học cho thấy sự đồng tồn tại xuất hiện tự nhiên khi các loài khác nhau về khả năng bắt cá và khả năng bay xa hiệu quả đến nơi bắt cá. Để mô phỏng, hai loài P và Q có đặc điểm ở Bảng 2.\nKhi nhiều loài cùng sử dụng một nguồn thức ăn, chúng có thể đồng tồn tại nhờ phân chia ổ sinh thái: ăn ở độ sâu khác nhau, thời gian khác nhau hoặc con mồi khác nhau. Điều này làm giảm cạnh tranh trực tiếp. Chim biển là ví dụ: có loài lặn sâu bắt cá, có loài chỉ bắt cá ở gần mặt nước.\nMô hình đồng tồn tại cho rằng hai loài cạnh tranh có thể cùng tồn tại nếu cạnh tranh trong loài mạnh hơn cạnh tranh giữa các loài. Khi nguồn cá suy giảm do biến đổi khí hậu hoặc đánh bắt, mức cạnh tranh tăng và một loài có thể bị loại. Các nhà sinh thái học theo dõi hành vi kiếm ăn bằng thiết bị gắn trên chim, rồi so sánh độ sâu và thời gian lặn giữa các loài. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nKhi đo ổ sinh thái, người ta thường dùng độ chồng lấn: tỉ lệ thức ăn hoặc không gian mà hai loài cùng sử dụng. Độ chồng lấn thấp cho thấy sự phân chia mạnh và ít cạnh tranh, còn độ chồng lấn cao cho thấy cạnh tranh gay gắt. Hiểu độ chồng lấn giúp dự đoán loài nào dễ bị ảnh hưởng nhất khi nguồn thức ăn biến động.\nTrong bài này, các số liệu về độ sâu lặn và tỉ lệ bắt được cá của hai loài chim được cho dưới dạng bảng mô phỏng. Từ bảng, ta xác định loài nào có lợi thế khi nguồn cá tập trung ở lớp nước nông hay lớp nước sâu, rồi suy luận về khả năng đồng tồn tại. Cần lưu ý rằng số liệu chỉ phản ánh một tình huống cụ thể, không thể suy rộng cho mọi loài chim biển. Một mô hình đúng cần kiểm chứng trên nhiều năm và nhiều quần thể.\nSố liệu ở Bảng 2 do người biên soạn đặt ra; các lần lặn độc lập. Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3 và luôn có ở vùng ngoài; mỗi chuyến chim lặn 4 lần.\n[Bảng 2. Đặc điểm hai loài chim biển (số liệu mô phỏng) — Loài | Quãng bay tối đa | Xác suất bắt được cá mỗi lần lặn: P | 10 km | 0,5; Q | 40 km | 0,2.]\nNguồn tham khảo: Tia Sáng: “Mô hình mới giúp hiểu sự đồng tồn tại trong tự nhiên”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Q luôn thắng P vì bay xa hơn nên P sắp bị loại trừ"
+    },
+    {
+     "label": "B",
+     "text": "P luôn thắng Q vì xác suất bắt cá cao hơn nên Q sắp bị loại trừ"
+    },
+    {
+     "label": "C",
+     "text": "Đánh đổi giữa phạm vi và hiệu quả: P khai thác kĩ vùng gần, Q khai thác vùng xa nên giảm cạnh tranh trực tiếp"
+    },
+    {
+     "label": "D",
+     "text": "Hai loài chắc chắn dùng chung một vùng kiếm ăn"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de40khoahoc",
+  "short_code": "DRIVE50DE40KHOAHOC",
+  "title": "Drive TSA Đề 40 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "5/6",
+     "5/7"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "hệ A với 2 máy chiếu",
+     "600 W"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "drag",
+    "correct": [
+     "Mg2+",
+     "PO4^3−",
+     "78,40 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "drag",
+    "correct": [
+     "axit ascorbic",
+     "0,7776 g",
+     "1,4580 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "Q và S",
+     "102,0 g",
+     "2,720 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "trình diện",
+     "tế bào T",
+     "tiêu diệt"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Phương pháp giải: Xác định đặc điểm tự phát sáng của microLED và các yếu tố ảnh hưởng đến công suất trung\nbình.\nPhân biệt số lượng điểm ảnh với hiệu suất chuyển đổi năng lượng.\nLời giải:\nCác phần tử microLED có khả năng tự phát sáng khi được cấp điện. Hệ thống có thể điều\nchỉnh công suất quang trung bình thông qua tỉ lệ điểm ảnh được kích hoạt và hệ số làm\nviệc.\nBước điểm ảnh nhỏ không bảo đảm công suất điện thấp hơn vì công suất còn phụ thuộc\nhiệu điện thế, dòng điện và chế độ điều khiển.\nCác điểm ảnh không nhất thiết phát sáng liên tục. Hiệu suất chuyển đổi năng lượng cũng\nkhông chỉ phụ thuộc số điểm ảnh.\nChọn C.",
+  "2": "Phương pháp giải: Đổi kích thước màn hình và bước điểm ảnh về cùng đơn vị rồi tính số điểm ảnh theo hai\nchiều.\nLời giải:\nChiều rộng và chiều cao của màn hình B:\n𝑎=12 mm=12000 μm\n𝑏=6 mm=6000 μm\nSố điểm ảnh theo chiều ngang:\n12000\n𝑁𝑥 = =1000\n12\nSố điểm ảnh theo chiều dọc:\n6000\n𝑁𝑦 = =500\n12\nTổng số điểm ảnh:\n𝑁𝐵 =𝑁𝑥 𝑁𝑦 =1000×500=500000\nCác giá trị 720000 và 320000 lần lượt là tổng số điểm ảnh của mẫu A và mẫu C. Giá trị\n1000000 xuất hiện nếu nhầm màn hình có chiều rộng bằng chiều cao.\nChọn A.",
+  "3": "Phương pháp giải: Tính tổng số điểm ảnh và công suất điện trung bình của từng màn hình.\nNhân công suất với thời gian vận hành rồi lấy điện năng của mẫu A làm giá trị gốc để tính\nphần trăm tiết kiệm.\nLời giải:\nTổng số điểm ảnh của mẫu A:\n12000 6000\n𝑁𝐴 = × =720000\n10 10\nTổng số điểm ảnh của mẫu B:\n𝑁𝐵 =500000\nCông suất điện trung bình của mẫu A:\n𝑃𝐴 =720000×0,50×0,50×3×4×10−6\n𝑃𝐴 =2,16 W\nCông suất điện trung bình của mẫu B:\n𝑃𝐵 =500000×0,50×0,40×3×6×10−6\n𝑃𝐵 =1,80 W\nĐiện năng tiêu thụ trong thời gian vận hành:\n𝐸𝐴 =2,16×2=4,32 Wh\n𝐸𝐵 =1,80×2=3,60 Wh\nPhần trăm điện năng tiết kiệm:\n4,32−3,60\n𝑟= ×100%≈16,67%\n4,32\nGiá trị 20,00% xuất hiện khi lấy điện năng của mẫu B làm mẫu số. Giá trị 1,80 là công suất\nđiện trung bình của mẫu B tính bằng watt, không phải điện năng tiêu thụ trong hai giờ.\nChọn D.",
+  "4": "Phương pháp giải: Tính công suất điện, công suất quang và số điểm ảnh của các mẫu cần so sánh.\nKiểm tra các giới hạn kĩ thuật và giả định về hiệu suất khi thay đổi hệ số làm việc.\nLời giải:\na) Đúng. Tổng số điểm ảnh của mẫu C:\n12000 6000\n𝑁𝐶 = × =320000\n15 15\nCông suất điện trung bình của mẫu C:\n𝑃𝐶 =320000×0,50×0,60×2,5×8×10−6 =1,92 W\nCông suất quang của mẫu C:\n𝑃quang,𝐶 =0,30×1,92=0,576 W\nCông suất quang của mẫu B:\n𝑃quang,𝐵 =0,25×1,80=0,450 W\nDo đó, mẫu C có công suất quang lớn hơn mẫu B.\nb) Đúng. Tỉ số tổng số điểm ảnh:\n𝑁𝐴 720000\n= =1,44\n𝑁𝐵 500000\nc) Sai. Mẫu C chỉ có 320000 điểm ảnh và thời gian đáp ứng bằng 12 μs, không đáp ứng cả\nhai giới hạn kĩ thuật đã cho.\nd) Sai. Theo giả định, hiệu suất chuyển đổi năng lượng không đổi khi điều chỉnh hệ số làm\nviệc. Công suất điện và công suất quang cùng giảm một nửa nhưng tỉ số giữa chúng vẫn\nkhông đổi.",
+  "5": "Phương pháp giải: Kiểm tra số điểm ảnh và thời gian đáp ứng để loại bỏ mẫu không đạt yêu cầu.\nTính công suất điện và hệ số làm việc cần thiết để từng mẫu còn lại đạt công suất quang\nmục tiêu.\nSo sánh điện năng tiêu thụ của các mẫu trong cùng thời gian vận hành.\nLời giải:\nMẫu A có 720000 điểm ảnh và thời gian đáp ứng 5 μs.\nMẫu B có 500000 điểm ảnh và thời gian đáp ứng 8 μs.\nCả hai mẫu đều đáp ứng yêu cầu kĩ thuật. Mẫu C không đáp ứng yêu cầu số điểm ảnh và\nthời gian đáp ứng nên bị loại.\nĐể mẫu A đạt công suất quang mục tiêu, công suất điện cần thiết bằng:\n0,45\n𝑃′𝐴 = =2,25 W\n0,20\nHệ số làm việc tương ứng:\n2,25\n𝑑′𝐴 =\n720000×0,50×3×4×10−6\n𝑑′𝐴 =0,520833…<0,60\nĐối với mẫu B:\n0,45\n𝑃′𝐵 = =1,80 W\n0,25\nHệ số làm việc tương ứng:\n1,80\n𝑑′𝐵 = =0,40\n500000×0,50×3×6×10−6\nCả hai hệ số làm việc đều nằm trong giới hạn cho phép.\nĐiện năng tiêu thụ trong cùng thời gian vận hành:\n𝐸′𝐴 =2,25×2=4,50 Wh\n𝐸′𝐵 =1,80×2=3,60 Wh\nPhần trăm điện năng tiết kiệm khi sử dụng mẫu B:\n4,50−3,60\n𝑟= ×100%=20%\n4,50\nMẫu B là lựa chọn tối ưu. Giá trị 25% xuất hiện nếu lấy điện năng của mẫu B làm mẫu số\nthay vì điện năng của mẫu A.\nChọn B.",
+  "6": "Phương pháp giải: Xác định mối liên hệ giữa kích thước chấm lượng tử, mức năng lượng và bước sóng phát\nquang.\nLời giải:\nĐặc điểm của các mức năng lượng trong chấm lượng tử phụ thuộc vào kích thước cấu trúc\nbán dẫn. Vì vậy, việc kiểm soát kích thước có thể giúp điều chỉnh bước sóng phát quang.\nKhông phải toàn bộ photon tới đều được hấp thụ hoặc chuyển thành photon phát quang.\nTrong mô hình đã cho, photon phát quang có bước sóng dài hơn và năng lượng nhỏ hơn\nphoton kích thích. Công suất nguồn kích thích không phải yếu tố duy nhất quyết định màu\nsắc.\nChọn B.",
+  "7": "Phương pháp giải: Tính công suất ánh sáng màu hữu ích bằng cách xét đồng thời tỉ lệ hấp thụ, hiệu suất lượng\ntử, khả năng thoát photon và tỉ số năng lượng photon.\nLời giải:\nTỉ số năng lượng của photon ánh sáng đỏ và photon kích thích:\n𝐸𝑅 𝜆𝑏 450 5\n= = =\n𝐸𝑏 𝜆𝑅 630 7\nCông suất ánh sáng đỏ hữu ích:\n450\n𝑃𝑅 =1×0,70×0,90×0,80×\n630\n𝑃𝑅 =0,360 W\nGiá trị 0,630 W xuất hiện nếu chỉ nhân công suất tới với tỉ lệ hấp thụ và hiệu suất lượng tử.\nGiá trị 0,504 W xuất hiện khi chưa xét sự giảm năng lượng của mỗi photon phát quang.\nGiá trị 0,450 W là công suất ánh sáng đỏ phát quang trước khi xét tỉ lệ photon thoát ra.\nChọn D.",
+  "8": "Phương pháp giải: Tính công suất ánh sáng màu hữu ích của từng nhánh.\nSử dụng công thức năng lượng photon để chuyển tỉ số công suất thành tỉ số số photon phát\nra trong cùng thời gian.\nLời giải:\nCông suất ánh sáng xanh lục hữu ích:\n450\n𝑃𝐺 =1×0,75×0,80×0,90× =0,450 W\n540\nCông suất ánh sáng đỏ hữu ích:\n450\n𝑃𝑅 =1×0,70×0,90×0,80× =0,360 W\n630\nTrong cùng một khoảng thời gian 𝑡, số photon phát ra được xác định bởi:\n𝑃𝑡 𝑃𝑡𝜆\n𝑛= =\n𝐸𝛾 ℎ𝑐\nDo đó:\n𝑛𝐺 𝑃𝐺 𝜆𝐺\n=\n𝑛𝑅 𝑃𝑅 𝜆𝑅\n𝑛𝐺 0,450×540 15\n= =\n𝑛𝑅 0,360×630 14\n𝑛𝐺\n≈1,071\n𝑛𝑅\nGiá trị 1,250 là tỉ số công suất quang, chưa xét sự khác biệt về năng lượng photon.\nGiá trị 0,933 gần bằng nghịch đảo của tỉ số cần tìm. Giá trị 1,458 xuất hiện nếu sử dụng sai\nchiều của tỉ số bước sóng.\nChọn A.",
+  "9": "Phương pháp giải: Áp dụng mối quan hệ tỉ lệ nghịch giữa năng lượng photon và bước sóng ánh sáng.\nLấy bước sóng ánh sáng kích thích chia cho bước sóng của từng loại ánh sáng phát quang.\nLời giải:\nNăng lượng photon được xác định bởi:\nℎ𝑐\n𝐸𝛾 =\n𝜆\nTỉ số năng lượng của photon xanh lục so với photon xanh lam:\n𝐸𝐺 𝜆𝑏 450 5\n= = =\n𝐸𝑏 𝜆𝐺 540 6\nTỉ số năng lượng của photon đỏ so với photon xanh lam:\n𝐸𝑅 𝜆𝑏 450 5\n= = =\n𝐸𝑏 𝜆𝑅 630 7\nHai tỉ số đều nhỏ hơn một vì các photon phát quang có bước sóng dài hơn photon kích thích.\nCác phương án 6/5 và 7/5 xuất hiện khi đảo ngược tỉ số bước sóng.",
+  "10": "Phương pháp giải: Tính hệ số chuyển đổi công suất màu và hệ số rò ánh sáng xanh lam của từng nhánh.\nLập hệ phương trình từ tổng công suất kích thích và tỉ số công suất màu mục tiêu.\nTính công suất ánh sáng xanh lam còn sót lại và chia cho tổng công suất quang đầu ra.\nLời giải:\nGọi 𝑃𝑘,𝐺 và 𝑃𝑘,𝑅 là công suất kích thích của hai nhánh G và R.\nHệ số chuyển đổi công suất ánh sáng xanh lục hữu ích:\n450\n𝛽𝐺 =0,75×0,80×0,90× =0,45\n540\nHệ số chuyển đổi công suất ánh sáng đỏ hữu ích:\n450\n𝛽𝑅 =0,70×0,90×0,80× =0,36\n630\nĐiều kiện về tổng công suất kích thích:\n𝑃𝑘,𝐺 +𝑃𝑘,𝑅 =3 W\nĐiều kiện về tỉ số công suất màu hữu ích:\n0,45𝑃𝑘,𝐺 3\n=\n0,36𝑃𝑘,𝑅 2\nSuy ra:\n𝑃𝑘,𝐺 =1,2𝑃𝑘,𝑅\nGiải hệ phương trình thu được:\n18\n𝑃𝑘,𝐺 = W\n11\n15\n𝑃𝑘,𝑅 = W\n11\nCông suất ánh sáng xanh lục hữu ích:\n18 8,1\n𝑃𝐺 =0,45× = W\n11 11\nCông suất ánh sáng đỏ hữu ích:\n15 5,4\n𝑃𝑅 =0,36× = W\n11 11\nHệ số rò ánh sáng xanh lam của nhánh G:\n𝛾𝐺 =(1−0,75)×0,10=0,025\nHệ số rò ánh sáng xanh lam của nhánh R:\n𝛾𝑅 =(1−0,70)×0,20=0,060\nTổng công suất ánh sáng xanh lam còn sót lại:\n18 15\n𝑃𝑏 =0,025× +0,060×\n11 11\n1,35\n𝑃𝑏 = W\n11\nTổng công suất quang đầu ra:\n8,1+5,4+1,35\n𝑃ra = =1,35 W\n11\nTỉ lệ công suất ánh sáng xanh lam còn sót lại:\n1,35/11 100%\n𝑟= ×100%=\n1,35 11\n𝑟≈9,09%\nGiá trị 10,00% xuất hiện nếu lấy tổng công suất màu hữu ích làm mẫu số mà không cộng\nphần ánh sáng xanh lam còn sót lại.\nGiá trị 4,09% xuất hiện nếu lấy tổng công suất kích thích làm mẫu số.\nChọn C.",
+  "11": "Phương pháp giải: Xác định các thành phần tạo nên độ chói vùng trắng, vùng đen và độ tương phản.\nPhân biệt hiệu ứng trình chiếu trên màn trong suốt với kĩ thuật toàn ảnh dựa trên giao thoa.\nLời giải:\nĐộ tương phản của ảnh phụ thuộc vào phần độ chói do máy chiếu tạo ra và phần độ chói\ncủa môi trường, nền phía sau.\nHệ số truyền qua lớn có thể làm nền phía sau sáng hơn, từ đó làm giảm độ tương phản khi\ncác điều kiện khác không đổi.\nKhông phải mọi hiệu ứng hình ảnh ba chiều đều sử dụng phương pháp ghi và tái tạo mặt\nsóng bằng giao thoa.\nNgay cả khi quang thông máy chiếu không đổi, sự thay đổi ánh sáng môi trường vẫn có thể\nảnh hưởng đến chất lượng hiển thị.\nChọn D.",
+  "12": "Phương pháp giải: Tính phần độ chói quy đổi do máy chiếu tạo ra và phần độ chói quy đổi của môi trường,\nnền phía sau.\nXác định độ chói quy đổi vùng trắng và vùng đen rồi tính tỉ số.\nLời giải:\nPhần độ chói quy đổi do vùng trắng của máy chiếu tạo ra:\n0,30×0,75×8000\n𝑄𝐵 = =120 lx\n15\nPhần độ chói quy đổi do môi trường và nền phía sau:\n𝐻0,𝐵 =0,30×80+0,50×40=44 lx\nĐộ chói quy đổi của vùng trắng:\n𝐻trắng =44+120=164 lx\nĐộ chói quy đổi của vùng đen:\n𝐻đen =44+0,025×120=47 lx\nĐộ tương phản:\n164\n𝐶𝐵 = ≈3,49\n47\nGiá trị 3,73 xuất hiện nếu bỏ qua ánh sáng do máy chiếu tạo ra ở vùng đen. Giá trị 2,73 xuất\nhiện nếu lấy riêng độ chói quy đổi do vùng trắng của máy chiếu chia cho độ chói quy đổi\nnền.\nChọn B.",
+  "13": "Phương pháp giải: Tính phần độ chói quy đổi do máy chiếu tạo ra và phần ánh sáng truyền qua từ nền phía\nsau.\nThiết lập bất phương trình độ tương phản để tìm giới hạn trên của độ chói quy đổi nền.\nSuy ra độ rọi môi trường tối đa rồi xác định phần trăm độ rọi phải giảm.\nLời giải:\nVới máy chiếu hoạt động ở quang thông tối đa, phần độ chói quy đổi của vùng trắng do\nmáy chiếu tạo ra bằng:\n0,30×0,75×8000\n𝑄𝐵 = =120 lx\n15\nPhần độ chói quy đổi của vùng đen do máy chiếu tạo ra:\n𝜀𝐵 𝑄𝐵 =0,025×120=3 lx\nPhần độ chói quy đổi do ánh sáng từ nền phía sau truyền qua màn:\n𝐻sau =0,50×40=20 lx\nGọi 𝐸′𝑎 là độ rọi môi trường phía trước màn sau điều chỉnh.\nKhi đó:\n𝐻′0 =0,30𝐸′𝑎 +20\nĐiều kiện về độ tương phản:\n𝐻′0 +120\n≥4\n𝐻′0 +3\nVì mẫu số dương, nhân hai vế với mẫu số:\n𝐻′0 +120≥4𝐻′0 +12\n3𝐻′0 ≤108\n𝐻′0 ≤36 lx\nThay biểu thức của độ chói quy đổi nền:\n0,30𝐸′𝑎 +20≤36\n16 160\n𝐸′𝑎 ≤ = lx\n0,30 3\nĐộ rọi môi trường tối đa cho phép:\n𝐸′𝑎,max ≈53,33 lx\nPhần trăm độ rọi môi trường phải giảm tối thiểu:\n80−160/3 100%\n𝑟= ×100%=\n80 3\n𝑟≈33,33%\nNếu bỏ qua ánh sáng rò tại vùng đen, giới hạn độ rọi môi trường tính được sẽ là 66,67 lx,\nkhông đáp ứng điều kiện thực tế của mô hình.\nGiá trị 36 lx là giới hạn độ chói quy đổi tổng hợp của nền, không phải độ rọi môi trường\nphía trước màn.\nGiá trị 50,00% xuất hiện khi lấy độ rọi sau điều chỉnh làm mẫu số.\nChọn A.",
+  "14": "Phương pháp giải: Kiểm tra hệ số truyền qua của từng màn để xác định các hệ có thể lựa chọn.\nTính độ chói quy đổi nền và đóng góp của mỗi máy chiếu.\nLập bất phương trình độ tương phản theo số máy chiếu, tìm số nguyên nhỏ nhất thỏa mãn\nrồi so sánh tổng công suất điện.\nLời giải:\nYêu cầu về hệ số truyền qua của màn là:\n𝜏≥0,55\nHệ A có hệ số truyền qua bằng 0,60, hệ C có hệ số truyền qua bằng 0,70. Cả hai hệ đều đáp\nứng yêu cầu.\nHệ B có hệ số truyền qua bằng 0,50 nên bị loại, bất kể số lượng máy chiếu.\nĐối với hệ A, độ chói quy đổi nền:\n𝐻0,𝐴 =0,25×80+0,60×40=44 lx\nĐóng góp độ chói quy đổi vùng trắng của mỗi máy chiếu:\n0,25×0,80×6000\n𝑄𝐴 = =100 lx\n12\nGọi 𝑛𝐴 là số máy chiếu của hệ A. Điều kiện độ tương phản:\n44+100𝑛𝐴\n≥5\n44+0,02×100𝑛𝐴\nBiến đổi bất phương trình:\n44+100𝑛𝐴 ≥220+10𝑛𝐴\n90𝑛𝐴 ≥176\n176\n𝑛𝐴 ≥\n90\nSố máy chiếu nguyên nhỏ nhất:\n𝑛𝐴,min =2\nTổng công suất điện định mức:\n𝑃𝐴 =2×300=600 W\nĐối với hệ C, độ chói quy đổi nền:\n𝐻0,𝐶 =0,20×80+0,70×40=44 lx\nĐóng góp độ chói quy đổi vùng trắng của mỗi máy chiếu:\n0,20×0,90×10000\n𝑄𝐶 = =90 lx\n20\nGọi 𝑛𝐶 là số máy chiếu của hệ C. Điều kiện độ tương phản:\n44+90𝑛𝐶\n≥5\n44+0,01×90𝑛𝐶\n44+90𝑛𝐶 ≥220+4,5𝑛𝐶\n85,5𝑛𝐶 ≥176\n176\n𝑛𝐶 ≥\n85,5\nSố máy chiếu nguyên nhỏ nhất:\n𝑛𝐶,min =3\nTổng công suất điện định mức:\n𝑃𝐶 =3×450=1350 W\nKiểm tra độ tương phản của hệ A với hai máy chiếu:\n44+200 244\n𝐶𝐴 = = >5\n44+4 48\nHệ A đáp ứng các điều kiện và có tổng công suất điện định mức nhỏ hơn hệ C.\nPhương án sử dụng hệ B không đáp ứng yêu cầu về hệ số truyền qua. Phương án sử dụng\nhệ C đáp ứng điều kiện nhưng có công suất điện định mức lớn hơn.",
+  "15": "Phương pháp giải: Từ điều kiện độ tương phản, suy ra độ chói quy đổi tối thiểu mà hai máy chiếu phải cung\ncấp và giới hạn diện tích màn do quang thông tối đa.\nTừ kích thước điểm ảnh, số điểm ảnh và tỉ lệ khung hình, xác định giới hạn diện tích màn\ntheo yêu cầu độ chi tiết.\nKết hợp hai giới hạn để tìm diện tích tối đa, sau đó tính ngược quang thông tối thiểu của\nmỗi máy chiếu.\nLời giải:\nĐộ chói quy đổi nền của hệ A:\n𝐻0,𝐴 =0,25×80+0,60×40=44 lx\nGọi 𝑄 là tổng độ chói quy đổi vùng trắng do hai máy chiếu tạo ra.\nĐiều kiện về độ tương phản:\n44+𝑄\n≥5\n44+0,02𝑄\nNhân hai vế với mẫu số dương:\n44+𝑄≥220+0,10𝑄\n0,90𝑄≥176\nTổng độ chói quy đổi do hai máy chiếu phải cung cấp ít nhất:\n176 1760\n𝑄min = = lx\n0,90 9\nKhi cả hai máy chiếu hoạt động ở quang thông tối đa, tổng độ chói quy đổi vùng trắng bằng:\n2𝑟𝐴 𝜂𝐴 𝛷max\n𝑄max =\n𝑆\n2×0,25×0,80×6000 2400\n𝑄max = =\n𝑆 𝑆\nĐể tồn tại chế độ chiếu đáp ứng yêu cầu độ tương phản, cần có:\n2400 1760\n≥\n𝑆 9\nSuy ra giới hạn diện tích màn theo khả năng cung cấp ánh sáng:\n2400×9 135 2\n𝑆≤ = m\n1760 11\n𝑆≤12,272727… m2\nTiếp theo, xét yêu cầu về kích thước điểm ảnh.\nGọi 𝑎 và 𝑏 lần lượt là chiều rộng và chiều cao của ảnh chiếu.\nKích thước của mỗi điểm ảnh theo chiều ngang:\n𝑎\n𝑝=\n1600\nĐiều kiện kích thước điểm ảnh tối đa:\n𝑎\n≤2,5×10−3 m\n1600\nSuy ra chiều rộng lớn nhất:\n𝑎max =1600×2,5×10−3 =4 m\nDo ảnh có tỉ số chiều rộng và chiều cao bằng 4:3:\n3\n𝑏= 𝑎\n4\nDiện tích lớn nhất theo yêu cầu độ chi tiết:\n3\n𝑆ct,max =𝑎max × 𝑎max\n4\n𝑆ct,max =4×3=12 m2\nKết hợp hai điều kiện về diện tích:\n135\n𝑆≤min ( ;12) m2\n11\nDiện tích màn lớn nhất có thể sử dụng:\n𝑆max =12,00 m2\nTại diện tích này, gọi 𝛷 là quang thông của mỗi máy chiếu. Hai máy chiếu giống nhau và\nphát quang thông bằng nhau nên:\n2×0,25×0,80×𝛷\n𝑄=\n12\nĐể quang thông mỗi máy chiếu nhỏ nhất, độ tương phản phải vừa đạt ngưỡng yêu cầu,\ntương ứng với:\n1760\n𝑄=𝑄min = lx\n9\nDo đó:\n0,40𝛷 1760\n=\n12 9\n1760×12 17600\n𝛷= = lm\n9×0,40 3\n𝛷≈5866,67 lm\nGiá trị này nhỏ hơn quang thông tối đa 6000 lm nên phương án khả thi.\nPhương án diện tích 12,27 m2 chỉ xét điều kiện về độ tương phản mà chưa xét giới hạn kích\nthước điểm ảnh.\nPhương án diện tích 16,00 m2 không bảo đảm tỉ lệ khung hình và yêu cầu kích thước điểm\nảnh, đồng thời cần quang thông vượt khả năng máy chiếu.\nGiá trị 5280,00 lm xuất hiện nếu bỏ qua phần ánh sáng do máy chiếu tạo ra tại vùng đen.\nVậy diện tích tối đa là 12,00 m2 và quang thông tối thiểu của mỗi máy chiếu tại diện tích đó\nlà 5866,67 lm.\nChọn C.",
+  "16": "Phương pháp giải: Phân biệt lượng sản phẩm tối đa theo phản ứng với lượng sản phẩm thực tế sau khi xét hiệu\nsuất.\nLời giải:\nSố mol struvite thực tế bằng số mol chất giới hạn nhân với hiệu suất kết tinh.\nHai mẻ có hiệu suất khác nhau còn có thể khác nhau về thể tích và lượng ion ban đầu.\nDo đó, không thể chỉ dựa vào hiệu suất để xác định mẻ tạo ra nhiều sản phẩm nhất.\nChọn A.",
+  "17": "Phương pháp giải: Tính số mol ban đầu của từng ion, xác định chất giới hạn và lượng amoni đã phản ứng. Quy\nđổi lượng amoni còn lại thành khối lượng nitơ.\nLời giải:\n120×6\n𝑛Mg2+ = =0,720 mol\n1000\n𝑛NH+4 =0,480 mol; 𝑛PO3−\n4\n=0,600 mol\nIon amoni là chất giới hạn.\n𝑛struvite =0,480×0,90=0,432 mol\n𝑚N,còn lại =(0,480−0,432)×14=0,672 g\nGiá trị 6,048 g là khối lượng nitơ đã thu hồi, không phải lượng còn lại.\nChọn D.",
+  "18": "Phương pháp giải: So sánh số mol ba ion theo tỉ lệ phản ứng, sau đó tính khối lượng sản phẩm thực tế của mẻ\nđược yêu cầu.\nLời giải:\nMẻ P có số mol magie, amoni và photphat lần lượt là 0,400; 0,600 và 0,500 mol. Magie là\nchất giới hạn.\nMẻ R có số mol tương ứng là 0,640; 0,480 và 0,400 mol. Photphat là chất giới hạn.\n𝑚P =0,400×0,80×245=78,40 g\nGiá trị 98,00 g là khối lượng lí thuyết khi chưa xét hiệu suất.",
+  "19": "Phương pháp giải: Tính số mol struvite thực tế của từng mẻ. Phân biệt hiệu suất kết tinh, tỉ lệ thu hồi từng\nnguyên tố và lượng sản phẩm trên một đơn vị thể tích.\nLời giải:\na) Đúng. Số mol struvite thực tế của P, Q, R và S lần lượt là 0,320; 0,432; 0,340 và 0,450 mol.\nMẻ S tạo nhiều sản phẩm nhất.\nb) Sai. Mẻ Q có 0,600 mol photphat ban đầu. Tỉ lệ thu hồi photpho là:\n0,432\n×100%=72%\n0,600\nc) Đúng. Lượng struvite trên mỗi lít của R và P lần lượt là 4,25 và 3,20 mmol L−1 .\nd) Sai. Mẻ S chứa 0,900 mol amoni ban đầu. Tỉ lệ nitơ được thu hồi là:\n0,450\n×100%=50%\n0,900",
+  "20": "Phương pháp giải: Xác định lại chất giới hạn sau khi bổ sung magie. Tính chênh lệch sản lượng thực tế giữa\nhai trạng thái của từng mẻ.\nLời giải:\nMẻ P có số mol magie tăng từ 0,400 lên 0,500 mol, bằng số mol photphat ban đầu.\n𝛥𝑛P =(0,500−0,400)×0,80=0,080 mol\n𝛥𝑚P =0,080×245=19,60 g\nMẻ Q bị giới hạn bởi amoni; các mẻ R và S bị giới hạn bởi photphat. Bổ sung magie không\nlàm tăng số mol sản phẩm lí thuyết của ba mẻ này.\nVì vậy, chỉ mẻ P tăng khối lượng sản phẩm.\nChọn B.",
+  "21": "Phương pháp giải: Xác định đồng thời hai mục tiêu của nghiên cứu và phân biệt mục tiêu sử dụng với thông\nsố tổng hợp vật liệu.\nLời giải:\nNgữ liệu đặt ra hai yêu cầu đồng thời: kiểm soát vi khuẩn và hạn chế ảnh hưởng bất lợi đối\nvới cây.\nNồng độ bạc cao không mặc nhiên đồng nghĩa với chế phẩm phù hợp.\nNồng độ bạc nano thực tế phải được xác định từ lượng bạc thu hồi sau phản ứng.\nChọn C.",
+  "22": "Phương pháp giải: Quy đổi khối lượng hai chất phản ứng thành số mol, chú ý một mol axit ascorbic khử được\nhai mol ion bạc.\nLời giải:\nMẻ P:\n𝑛Ag+ =0,010; 𝑛C6H8 O6 =0,004 mol\nAxit ascorbic chỉ khử được 0,008 mol ion bạc nên là chất giới hạn.\n𝑚Ag,P =0,008×108×0,90=0,7776 g\nMẻ R:\n𝑛Ag+ =0,020; 𝑛C6H8O6 =0,0075 mol\nAxit ascorbic cũng là chất giới hạn.\n𝑚Ag,R =2×0,0075×108×0,90=1,4580 g",
+  "23": "Phương pháp giải: Tính lượng bạc nano thực tế của mẻ Q, xác định nồng độ chế phẩm gốc rồi áp dụng bảo\ntoàn khối lượng bạc khi pha loãng.\nLời giải:\n2,55\n𝑛Ag+ = =0,015 mol\n170\n1,760\n𝑛C6H8O6 = =0,010 mol\n176\nAxit ascorbic có khả năng khử 0,020 mol ion bạc nên bạc nitrat là chất giới hạn.\n𝑚Ag =0,015×108×0,80=1,296 g\n1296\n𝐶gốc = =432 mg L−1\n3\n6×1\n𝑉gốc = ×1000≈13,89 mL\n432\nSau khi lấy chế phẩm gốc, thêm nước đến đúng thể tích bình thử nghiệm.\nChọn A.",
+  "24": "Phương pháp giải: Tính lượng bạc thu hồi và thể tích chế phẩm pha loãng tối đa của từng mẻ. Loại những mẻ\nkhông đạt yêu cầu trước khi so sánh lượng nguyên liệu.\nLời giải:\nKhối lượng bạc thực tế của P, Q và R lần lượt là 0,7776; 1,296 và 1,458 g.\nĐối với mẻ S, bạc nitrat là chất giới hạn vì có 0,025 mol ion bạc, trong khi axit ascorbic có\nthể khử 0,030 mol ion bạc.\n𝑚Ag,S =0,025×108×0,80=2,160 g\nThể tích pha loãng tối đa của P, Q, R và S lần lượt là:\n𝑉P =129,6; 𝑉Q =216; 𝑉R =243; 𝑉S =360 L\nMẻ P không đáp ứng yêu cầu tối thiểu.\nTrong ba mẻ còn lại, Q sử dụng ít bạc nitrat nhất, với khối lượng 2,55 g.\nChọn D.",
+  "25": "Phương pháp giải: Tính nồng độ thực tế và lượng bạc thu hồi trên một đơn vị khối lượng nguyên liệu. Kiểm\ntra nồng độ sau pha loãng theo khoảng khảo sát.\nLời giải:\na) Đúng. Nồng độ bạc nano trong chế phẩm gốc của P, Q, R và S lần lượt là 388,8; 432,0;\n583,2 và 540,0 mg L−1. Mẻ R có nồng độ cao nhất.\nb) Sai. Mẻ S thu hồi nhiều bạc nhất nhưng có thể tích chế phẩm gốc lớn hơn mẻ R, do đó\nnồng độ thấp hơn mẻ R.\nc) Đúng. Lượng bạc thu hồi trên mỗi gam bạc nitrat của Q và P lần lượt là:\n1,296 0,7776\n≈0,5082; ≈0,4574 g g−1\n2,55 1,70\nd) Sai. Nồng độ sau pha loãng là:\n432\n𝐶= =4,32 mg L−1\n100\nGiá trị này vẫn nằm trong khoảng khảo sát từ 3,0 đến 6,0 mg L−1 .",
+  "26": "Phương pháp giải: Phân biệt cơ chế vận chuyển muối bằng điện trường với cơ chế liên kết chọn lọc ion đồng\ntrên màng.\nLời giải:\nHiệu suất loại muối phản ánh lượng muối được chuyển khỏi dòng nước sản phẩm.\nKhả năng giữ đồng phụ thuộc vào lượng đồng ban đầu, số vị trí hữu dụng và tỉ lệ hai vị trí\ntrên một ion đồng.\nDo đó, hiệu suất loại muối cao không bảo đảm màng giữ được toàn bộ đồng.\nChọn C.",
+  "27": "Phương pháp giải: Tính lượng đồng ban đầu và sức chứa thực tế của màng theo số vị trí hữu dụng. Lấy hiệu\ngiữa hai đại lượng để xác định phần đồng không được giữ lại.\nLời giải:\n120×16\n𝑚Cu,đầu = =1,920 g\n1000\n1,920\n𝑛Cu,đầu = =0,0300 mol\n64\nSố mol vị trí hữu dụng của màng là:\n60×0,75\n𝑛vị trí = =0,0450 mol\n1000\n0,0450\n𝑛Cu,giữ = =0,0225 mol\n2\n𝑚Cu,thải =(0,0300−0,0225)×64=0,480 g\nChọn B.",
+  "28": "Phương pháp giải: Tính lượng đồng ban đầu và sức chứa thực tế của từng màng, xác định lượng đồng đi vào\ndòng thải, sau đó sử dụng tỉ lệ phản ứng kết tủa và độ tinh khiết của hóa chất.\nLời giải:\nBước 1. Tính số mol đồng ban đầu của hai mẻ:\n120×16\n𝑛Cu,Q = =0,0300 mol\n1000×64\n80×20\n𝑛Cu,R = =0,0250 mol\n1000×64\nBước 2. Tính sức chứa đồng hữu dụng của hai màng:\n60×0,75\n𝑛giữ,Q = =0,0225 mol\n2×1000\n40×0,90\n𝑛giữ,R = =0,0180 mol\n2×1000\nBước 3. Tính tổng số mol đồng đi vào dòng thải:\n𝑛Cu,thải =0,0300−0,0225+0,0250−0,0180=0,0145 mol\nBước 4. Theo phương trình kết tủa, mỗi mol đồng cần hai mol natri hiđroxit:\n𝑛NaOH =2×0,0145=0,0290 mol\nBước 5. Tính khối lượng hóa chất thương mại:\n0,0290×40\n𝑚= =1,450 g\n0,80\nGiá trị 1,160 g là khối lượng natri hiđroxit tinh khiết, chưa xét độ tinh khiết của hóa chất\nthương mại.\nChọn A.",
+  "29": "Phương pháp giải: Tính lượng đồng thực sự được giữ lại trước tái sinh. Xác định lượng ion hiđro hữu dụng,\nso sánh với nhu cầu phản ứng và tính lượng đồng được giải phóng hoặc còn lại.\nLời giải:\nTrước tái sinh, số mol đồng được giữ lại trên các màng P, Q, R và S lần lượt là 0,0200; 0,0225;\n0,0180 và 0,0225 mol.\na) Đúng. Màng Q cần lượng ion hiđro hữu dụng bằng hai lần số mol đồng được giữ lại:\n2×0,0225\n𝑉HCl,min = =0,5625 L=562,5 mL\n0,100×0,80\nb) Sai. Lượng ion hiđro hữu dụng được cấp cho màng Q là:\n𝑛H+ =0,50×0,100×0,80=0,0400 mol\nSố mol đồng được giải phóng là 0,0200 mol.\n𝑚Cu,còn =(0,0225−0,0200)×64=0,160 g\nc) Đúng. Mỗi màng P và S nhận được 0,0480 mol ion hiđro hữu dụng, đủ giải phóng toàn\nbộ lượng đồng đang giữ.\n𝑚Cu,P+S =(0,0200+0,0225)×64=2,720 g\nd) Sai. Màng R nhận được 0,0440 mol ion hiđro hữu dụng, đủ giải phóng toàn bộ 0,0180 mol\nđồng đang giữ.\nLượng đồng giải phóng trên mỗi lít HCl được cấp của R và Q lần lượt là:\n0,0180×64 0,0200×64\n≈2,095; =2,560 g L−1\n0,55 0,50\nNhư vậy, hiệu quả tính trên thể tích HCl được cấp của R thấp hơn Q.",
+  "30": "Phương pháp giải: Tính khối lượng muối còn lại và lượng đồng không được giữ của từng mẻ. Xét tất cả các cặp\nmẻ theo hai ràng buộc, tối ưu tổng thể tích rồi tính lượng đồng giải phóng khi tái sinh hai\nmàng được chọn.\nLời giải:\nBước 1. Tính khối lượng muối còn lại trong dòng nước sản phẩm của từng mẻ:\n𝑚muối,P =100×8×0,05=40,0 g\n𝑚muối,Q =120×10×0,04=48,0 g\n𝑚muối,R =80×12×0,03=28,8 g\n𝑚muối,S =150×6×0,06=54,0 g\nBước 2. Tính số mol đồng ban đầu của P, Q, R và S lần lượt là 0,0200; 0,0300; 0,0250 và\n0,0225 mol.\nSức chứa đồng hữu dụng của bốn màng lần lượt là 0,0200; 0,0225; 0,0180 và 0,0240 mol.\nKhối lượng đồng không được giữ lại của P, Q, R và S tương ứng bằng 0; 0,480; 0,448 và 0 g.\nBước 3. Kiểm tra nồng độ muối sau khi trộn từng cặp:\n88\n𝐶P+Q ==0,400 g L−1\n220\n68,8\n𝐶P+R = ≈0,38222 g L−1\n180\n94\n𝐶P+S = =0,376 g L−1\n250\n76,8\n𝐶Q+R = =0,384 g L−1\n200\n102\n𝐶Q+S = ≈0,37778 g L−1\n270\n82,8\n𝐶R+S = =0,360 g L−1\n230\nCác cặp P và S, Q và S, R và S đáp ứng giới hạn độ mặn. Tổng lượng đồng đi vào dòng thải\ncủa các cặp này lần lượt là 0; 0,480 và 0,448 g, đều không vượt giới hạn cho phép.\nBước 4. So sánh thể tích nước sản phẩm của ba cặp hợp lệ: 250, 270 và 230 L. Cặp Q và S\ntạo ra thể tích lớn nhất.\n𝑚muối,Q+S =48+54=102,0 g\nBước 5. Màng Q giữ 0,0225 mol đồng nhưng lượng axit hữu dụng chỉ đủ giải phóng:\n0,50×0,100×0,80\n𝑛giải phóng,Q = =0,0200 mol\n2\nMàng S giữ 0,0225 mol đồng. Lượng axit hữu dụng có khả năng giải phóng tối đa:\n0,60×0,100×0,80\n=0,0240 mol\n2\nTuy nhiên, màng S chỉ có 0,0225 mol đồng nên lượng đồng thực tế được giải phóng bằng\nlượng này.\nBước 6. Tính tổng khối lượng đồng giải phóng:\n𝑚Cu =(0,0200+0,0225)×64=2,720 g\nKhông được lấy toàn bộ sức chứa danh định của màng hoặc toàn bộ lượng axit đã cấp để\ntính lượng đồng thu hồi mà bỏ qua chất giới hạn.",
+  "31": "Phương pháp giải: Nhớ vai trò tế bào trình diện kháng nguyên.\nLời giải:\nDC trình diện kháng nguyên để huấn luyện tế bào T.\nKháng thể do tương bào (tế bào B) tiết ra.\nChọn B.",
+  "32": "Phương pháp giải: Kì vọng = số DC × xác suất.\nLời giải:\n2×106 ×0,6=1,2×106 .\nChọn B.",
+  "33": "Phương pháp giải: Tóm tắt cơ chế của liệu pháp DC.\nLời giải:\n{1}: DC trình diện kháng nguyên.\n{2}: DC huấn luyện tế bào T.\n{3}: tế bào T tiêu diệt tế bào ung thư.",
+  "34": "Phương pháp giải: Dùng quy tắc nhân và biến cố đối.\nLời giải:\na) Đúng. 1,2×106 ×50=6×107 .\nb) Đúng. 1−0,6=0,4.\nc) Đúng. 0,63 =0,216.\nd) Sai. 1 − 0,43 = 0,936.",
+  "35": "Phương pháp giải: Số T trung bình mỗi DC = 0,6×50; chia 1×108 cho số đó.\nLời giải:\nSố T huấn luyện trung bình mỗi DC nuôi cấy: 0,6×50=30.\nSố DC cần: 108 /30 ≈ 3,33 × 106 .\nChọn C.",
+  "36": "Phương pháp giải: Liên hệ với khái niệm phân hóa ổ sinh thái.\nLời giải:\nMỗi loài có thế mạnh khác nhau nên giảm cạnh tranh trực tiếp.\nĐiều này cho phép các loài cùng tồn tại.\nChọn D.",
+  "37": "Phương pháp giải: P(ít nhất một lần) = 1 − P(không lần nào).\nLời giải:\nP(không lần nào) = 0,53 =0,125.\nP(ít nhất một lần) = 0,875.\nChọn B.",
+  "38": "Phương pháp giải: Với Q, p = 0,2 mỗi lần lặn.\nLời giải:\na) Đúng. 1 − 0,53 = 0,875.\nb) Đúng. 1 − 0,83 = 0,488≈0,49.\nc) Sai. 0,488 < 0,875.\nd) Đúng. 3 lần: 0,488 < 0,5; 4 lần: 1 − 0,84 ≈ 0,59 > 0,5.",
+  "39": "Phương pháp giải: Cần 0,5𝑛 ≤0,01.\nLời giải:\nCần 1−0,5𝑛 ≥0,99, tức 0,5𝑛 ≤0,01.\nn = 6: 0,0156 > 0,01, chưa đủ.\nn = 7: 0,0078 ≤ 0,01, đạt.\nChọn D.",
+  "40": "Phương pháp giải: Xét cách mỗi loài khai thác nguồn sống khác nhau (ổ sinh thái).\nLời giải:\nP: phạm vi nhỏ nhưng hiệu quả cao; Q: phạm vi rộng nhưng hiệu quả thấp.\nChúng chủ yếu dùng khác vùng không gian ⇒ phân hóa ổ sinh thái, giảm cạnh tranh.\nChọn C."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 40 (ILPer TSA) phần Tư duy Khoa học: Vật lí Câu 01–15 + Hóa học Câu 01–15 + Sinh học Câu 01–10 ghép, đánh số lại 1–40 (Câu 1–15 Vật lí, 16–30 Hóa học, 31–40 Sinh học)",
+  "nguon_mon": {
+   "vat_ly": "Câu 1–15 (nguồn 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn 01–10)"
+  },
+  "file_goc": {
+   "vat_ly_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/vat-ly/de.pdf",
+   "vat_ly_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/vat-ly/loi-giai.pdf",
+   "hoa_hoc_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/hoa-hoc/de.pdf",
+   "hoa_hoc_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/hoa-hoc/loi-giai.pdf",
+   "sinh_hoc_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/sinh-hoc/de.pdf",
+   "sinh_hoc_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-40/sinh-hoc/loi-giai.pdf"
+  },
+  "file_goc_md5": {
+   "vat_ly_de": "56ffe9ad4faa255d027235d208bdf45a",
+   "vat_ly_loi_giai": "0a397cebc436dd1e22660d7194140cea",
+   "hoa_hoc_de": "baec09980dd1cfc17f46085e5c6b9eaf",
+   "hoa_hoc_loi_giai": "c97df544c1dfbc77875cfdb2098b9b9a",
+   "sinh_hoc_de": "e4ed98eaa6469c9a2208df3b283e8bc1",
+   "sinh_hoc_loi_giai": "49fc0df6d531c03135aa62b90d7a75bd"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán (đáp án nằm trong phương án/thẻ, kết luận khớp tính toán trong lời giải), chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "dedupe": "Đối chiếu body_ratio >= 0,6 (logic doi-chieu-trung.py: chuẩn hóa bỏ dấu, body gồm đề + phương án/phát biểu/thẻ, bỏ passage) với pool Khoa học live 1376 câu trong assets/data/tsa/ (kh-*, *khoa-hoc*, section=sci): 0 câu trùng; body_ratio cao nhất 0,247 (Câu 28 vs kh-15 Q2).",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); 3 hình cột Hóa học (Hình 1–3) chỉ lặp lại hiệu suất đã có trong bảng tương ứng.",
+   "Câu 9 (Vật lí nguồn 09, kéo thả): thẻ ngân hàng in phân số bị cắt mẫu số trong khung thẻ (chỉ thấy tử 5, 5, 6, 7 khi render trang); khôi phục thẻ 5/6, 5/7, 6/5, 7/5 theo lời giải nguồn (đáp án 5/6 và 5/7; lời giải nêu thẻ nhiễu 6/5 và 7/5).",
+   "Ngữ liệu Sinh học 02 có câu ghi chú “Ở câu 10, đàn cá có ở vùng trong 10 km với xác suất 0,3...” nhưng Câu 40 (Sinh nguồn 10) không dùng dữ kiện này; giữ nguyên ngữ liệu nguồn.",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ đáp án/lời giải nguồn sau khi kiểm nhất quán, không câu nào phải để null."
+  ]
+ }
+}
