@@ -1,0 +1,1358 @@
+{
+ "id": "drive50-de44-khoa-hoc",
+ "examId": "drive50de44khoahoc",
+ "code": "DRIVE50DE44KHOAHOC",
+ "name": "Drive TSA Đề 44 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 25,
+  "drag": 7,
+  "tf": 8
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây mô tả chính xác nguyên lí tạo ảnh của máy chụp cắt lớp vi tính?",
+   "code": "DRIVE50DE44KHOAHOC-Q01",
+   "passage": "CHỤP CẮT LỚP VI TÍNH VÀ SỰ SUY GIẢM CỦA TIA X TRONG VẬT CHẤT Trong chẩn đoán hình ảnh, phương pháp chụp X-quang thông thường ghi nhận hình ảnh tổng hợp của các cấu trúc nằm trên đường truyền của chùm tia. Vì vậy, những mô khác nhau có thể xuất hiện chồng lên nhau, gây khó khăn cho việc xác định vị trí tổn thương. Kỹ thuật chụp cắt lớp vi tính (CT) do Godfrey Hounsfield phát triển đã khắc phục hạn chế này bằng cách thu nhận tín hiệu tia X từ nhiều hướng, sau đó sử dụng thuật toán để tái tạo hình ảnh bên trong cơ thể. Khi truyền qua vật chất, chùm tia X bị suy giảm do các quá trình tương tác với nguyên tử. Mức độ suy giảm phụ thuộc vào năng lượng photon, thành phần vật chất và chiều dày của lớp vật liệu. Với chùm tia X đơn năng trong mô hình đơn giản, người ta định nghĩa chiều dày bán giảm d1/2 là chiều dày vật liệu làm số photon truyền qua giảm còn một nửa so với số photon tới. Nếu chùm tia lần lượt đi qua nhiều lớp vật liệu, số photon truyền qua được xác định bằng biểu thức: x x −( m + x ) N=N0 ×2 dm dx Trong đó, N0 là số photon tới, xm và xx lần lượt là chiều dày mô mềm và xương; dm và dx là chiều dày bán giảm tương ứng. Bỏ qua hiện tượng tán xạ vào đầu dò và giả sử hiệu suất ghi nhận photon truyền qua bằng 100%. Đầu dò còn ghi nhận một số tín hiệu nền không xuất phát từ chùm tia X truyền qua mẫu. Gọi Nb là số đếm nền và Ng là tổng số đếm ghi nhận, khi đó: Ng =N+Nb Một nhóm nghiên cứu sử dụng mô hình cơ thể nhân tạo để khảo sát bốn đường truyền của tia X. Kết quả được trình bày trong bảng dưới đây. Việc hiệu chỉnh tín hiệu nền và chuẩn hóa theo số photon tới là cần thiết trước khi so sánh khả năng truyền tia X qua các mẫu. Ngữ liệu được biên tập từ bài báo; mô hình chùm tia đơn năng, chiều dày bán giảm, số đếm nền và toàn bộ số liệu trong bảng do người biên soạn giả định phục vụ mục đích kiểm tra tư duy khoa học. Bảng 1. Số liệu giả định về sự truyền tia X; dm =4 cm, dx =2 cm và Nb =20 cho mỗi phép đo. Đường truyền xm (cm) xx (cm) N0 Ng P 8 2 6400 820 Q 4 4 9600 1220 R 4 Chưa biết 6400 420 S 8 0 3200 820 Trong thực tế, máy CT cần kết hợp nhiều phép đo để phân biệt các cấu trúc có mức suy giảm tổng cộng giống nhau. Một phép đo riêng lẻ không nhất thiết cung cấp đủ thông tin để xác định thành phần của vật chất trên toàn bộ đường truyền. Nguồn tham khảo: Tia Sáng: “Godfrey Hounsfield: Cha đẻ công nghệ chụp cắt lớp CT” (21/10/2021). https://tiasang.com.vn/godfrey-hounsfield-cha-de-cong-nghe-chup-cat-lop-ct- 5029739.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu giả định về sự truyền tia X; d_m = 4 cm, d_x = 2 cm và N_b = 20 cho mỗi phép đo. Đường truyền | x_m (cm) | x_x (cm) | N_0 | N_g — P | 8 | 2 | 6400 | 820; Q | 4 | 4 | 9600 | 1220; R | 4 | Chưa biết | 6400 | 420; S | 8 | 0 | 3200 | 820.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Máy CT phân biệt các mô chỉ dựa vào số photon tới mà không cần đo photon truyền qua."
+    },
+    {
+     "label": "B",
+     "text": "Hai đường truyền có số đếm ghi nhận bằng nhau chắc chắn đi qua các lớp vật chất giống nhau."
+    },
+    {
+     "label": "C",
+     "text": "Máy CT kết hợp thông tin suy giảm tia X từ nhiều hướng để tái tạo cấu trúc bên trong vật thể."
+    },
+    {
+     "label": "D",
+     "text": "Tia X chỉ bị suy giảm khi truyền qua xương, còn mô mềm không ảnh hưởng đến chùm tia."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi loại bỏ tín hiệu nền, tỉ lệ phần trăm số photon truyền qua đường P so với số photon tới bằng bao nhiêu?",
+   "code": "DRIVE50DE44KHOAHOC-Q02",
+   "passage": "CHỤP CẮT LỚP VI TÍNH VÀ SỰ SUY GIẢM CỦA TIA X TRONG VẬT CHẤT Trong chẩn đoán hình ảnh, phương pháp chụp X-quang thông thường ghi nhận hình ảnh tổng hợp của các cấu trúc nằm trên đường truyền của chùm tia. Vì vậy, những mô khác nhau có thể xuất hiện chồng lên nhau, gây khó khăn cho việc xác định vị trí tổn thương. Kỹ thuật chụp cắt lớp vi tính (CT) do Godfrey Hounsfield phát triển đã khắc phục hạn chế này bằng cách thu nhận tín hiệu tia X từ nhiều hướng, sau đó sử dụng thuật toán để tái tạo hình ảnh bên trong cơ thể. Khi truyền qua vật chất, chùm tia X bị suy giảm do các quá trình tương tác với nguyên tử. Mức độ suy giảm phụ thuộc vào năng lượng photon, thành phần vật chất và chiều dày của lớp vật liệu. Với chùm tia X đơn năng trong mô hình đơn giản, người ta định nghĩa chiều dày bán giảm d1/2 là chiều dày vật liệu làm số photon truyền qua giảm còn một nửa so với số photon tới. Nếu chùm tia lần lượt đi qua nhiều lớp vật liệu, số photon truyền qua được xác định bằng biểu thức: x x −( m + x ) N=N0 ×2 dm dx Trong đó, N0 là số photon tới, xm và xx lần lượt là chiều dày mô mềm và xương; dm và dx là chiều dày bán giảm tương ứng. Bỏ qua hiện tượng tán xạ vào đầu dò và giả sử hiệu suất ghi nhận photon truyền qua bằng 100%. Đầu dò còn ghi nhận một số tín hiệu nền không xuất phát từ chùm tia X truyền qua mẫu. Gọi Nb là số đếm nền và Ng là tổng số đếm ghi nhận, khi đó: Ng =N+Nb Một nhóm nghiên cứu sử dụng mô hình cơ thể nhân tạo để khảo sát bốn đường truyền của tia X. Kết quả được trình bày trong bảng dưới đây. Việc hiệu chỉnh tín hiệu nền và chuẩn hóa theo số photon tới là cần thiết trước khi so sánh khả năng truyền tia X qua các mẫu. Ngữ liệu được biên tập từ bài báo; mô hình chùm tia đơn năng, chiều dày bán giảm, số đếm nền và toàn bộ số liệu trong bảng do người biên soạn giả định phục vụ mục đích kiểm tra tư duy khoa học. Bảng 1. Số liệu giả định về sự truyền tia X; dm =4 cm, dx =2 cm và Nb =20 cho mỗi phép đo. Đường truyền xm (cm) xx (cm) N0 Ng P 8 2 6400 820 Q 4 4 9600 1220 R 4 Chưa biết 6400 420 S 8 0 3200 820 Trong thực tế, máy CT cần kết hợp nhiều phép đo để phân biệt các cấu trúc có mức suy giảm tổng cộng giống nhau. Một phép đo riêng lẻ không nhất thiết cung cấp đủ thông tin để xác định thành phần của vật chất trên toàn bộ đường truyền. Nguồn tham khảo: Tia Sáng: “Godfrey Hounsfield: Cha đẻ công nghệ chụp cắt lớp CT” (21/10/2021). https://tiasang.com.vn/godfrey-hounsfield-cha-de-cong-nghe-chup-cat-lop-ct- 5029739.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu giả định về sự truyền tia X; d_m = 4 cm, d_x = 2 cm và N_b = 20 cho mỗi phép đo. Đường truyền | x_m (cm) | x_x (cm) | N_0 | N_g — P | 8 | 2 | 6400 | 820; Q | 4 | 4 | 9600 | 1220; R | 4 | Chưa biết | 6400 | 420; S | 8 | 0 | 3200 | 820.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,5%"
+    },
+    {
+     "label": "B",
+     "text": "12,8125%"
+    },
+    {
+     "label": "C",
+     "text": "25%"
+    },
+    {
+     "label": "D",
+     "text": "87,5%"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào kết quả ghi nhận tại đường R, chiều dày lớp xương trên đường truyền này bằng bao nhiêu?",
+   "code": "DRIVE50DE44KHOAHOC-Q03",
+   "passage": "CHỤP CẮT LỚP VI TÍNH VÀ SỰ SUY GIẢM CỦA TIA X TRONG VẬT CHẤT Trong chẩn đoán hình ảnh, phương pháp chụp X-quang thông thường ghi nhận hình ảnh tổng hợp của các cấu trúc nằm trên đường truyền của chùm tia. Vì vậy, những mô khác nhau có thể xuất hiện chồng lên nhau, gây khó khăn cho việc xác định vị trí tổn thương. Kỹ thuật chụp cắt lớp vi tính (CT) do Godfrey Hounsfield phát triển đã khắc phục hạn chế này bằng cách thu nhận tín hiệu tia X từ nhiều hướng, sau đó sử dụng thuật toán để tái tạo hình ảnh bên trong cơ thể. Khi truyền qua vật chất, chùm tia X bị suy giảm do các quá trình tương tác với nguyên tử. Mức độ suy giảm phụ thuộc vào năng lượng photon, thành phần vật chất và chiều dày của lớp vật liệu. Với chùm tia X đơn năng trong mô hình đơn giản, người ta định nghĩa chiều dày bán giảm d1/2 là chiều dày vật liệu làm số photon truyền qua giảm còn một nửa so với số photon tới. Nếu chùm tia lần lượt đi qua nhiều lớp vật liệu, số photon truyền qua được xác định bằng biểu thức: x x −( m + x ) N=N0 ×2 dm dx Trong đó, N0 là số photon tới, xm và xx lần lượt là chiều dày mô mềm và xương; dm và dx là chiều dày bán giảm tương ứng. Bỏ qua hiện tượng tán xạ vào đầu dò và giả sử hiệu suất ghi nhận photon truyền qua bằng 100%. Đầu dò còn ghi nhận một số tín hiệu nền không xuất phát từ chùm tia X truyền qua mẫu. Gọi Nb là số đếm nền và Ng là tổng số đếm ghi nhận, khi đó: Ng =N+Nb Một nhóm nghiên cứu sử dụng mô hình cơ thể nhân tạo để khảo sát bốn đường truyền của tia X. Kết quả được trình bày trong bảng dưới đây. Việc hiệu chỉnh tín hiệu nền và chuẩn hóa theo số photon tới là cần thiết trước khi so sánh khả năng truyền tia X qua các mẫu. Ngữ liệu được biên tập từ bài báo; mô hình chùm tia đơn năng, chiều dày bán giảm, số đếm nền và toàn bộ số liệu trong bảng do người biên soạn giả định phục vụ mục đích kiểm tra tư duy khoa học. Bảng 1. Số liệu giả định về sự truyền tia X; dm =4 cm, dx =2 cm và Nb =20 cho mỗi phép đo. Đường truyền xm (cm) xx (cm) N0 Ng P 8 2 6400 820 Q 4 4 9600 1220 R 4 Chưa biết 6400 420 S 8 0 3200 820 Trong thực tế, máy CT cần kết hợp nhiều phép đo để phân biệt các cấu trúc có mức suy giảm tổng cộng giống nhau. Một phép đo riêng lẻ không nhất thiết cung cấp đủ thông tin để xác định thành phần của vật chất trên toàn bộ đường truyền. Nguồn tham khảo: Tia Sáng: “Godfrey Hounsfield: Cha đẻ công nghệ chụp cắt lớp CT” (21/10/2021). https://tiasang.com.vn/godfrey-hounsfield-cha-de-cong-nghe-chup-cat-lop-ct- 5029739.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu giả định về sự truyền tia X; d_m = 4 cm, d_x = 2 cm và N_b = 20 cho mỗi phép đo. Đường truyền | x_m (cm) | x_x (cm) | N_0 | N_g — P | 8 | 2 | 6400 | 820; Q | 4 | 4 | 9600 | 1220; R | 4 | Chưa biết | 6400 | 420; S | 8 | 0 | 3200 | 820.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 cm"
+    },
+    {
+     "label": "B",
+     "text": "4 cm"
+    },
+    {
+     "label": "C",
+     "text": "8 cm"
+    },
+    {
+     "label": "D",
+     "text": "6 cm"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau. Sau khi loại bỏ số đếm nền, số photon truyền qua đường P và đường S [[1]]. Tuy nhiên, tỉ lệ photon truyền qua của đường P so với tỉ lệ photon truyền qua của đường S chỉ [[2]].",
+   "code": "DRIVE50DE44KHOAHOC-Q04",
+   "passage": "CHỤP CẮT LỚP VI TÍNH VÀ SỰ SUY GIẢM CỦA TIA X TRONG VẬT CHẤT Trong chẩn đoán hình ảnh, phương pháp chụp X-quang thông thường ghi nhận hình ảnh tổng hợp của các cấu trúc nằm trên đường truyền của chùm tia. Vì vậy, những mô khác nhau có thể xuất hiện chồng lên nhau, gây khó khăn cho việc xác định vị trí tổn thương. Kỹ thuật chụp cắt lớp vi tính (CT) do Godfrey Hounsfield phát triển đã khắc phục hạn chế này bằng cách thu nhận tín hiệu tia X từ nhiều hướng, sau đó sử dụng thuật toán để tái tạo hình ảnh bên trong cơ thể. Khi truyền qua vật chất, chùm tia X bị suy giảm do các quá trình tương tác với nguyên tử. Mức độ suy giảm phụ thuộc vào năng lượng photon, thành phần vật chất và chiều dày của lớp vật liệu. Với chùm tia X đơn năng trong mô hình đơn giản, người ta định nghĩa chiều dày bán giảm d1/2 là chiều dày vật liệu làm số photon truyền qua giảm còn một nửa so với số photon tới. Nếu chùm tia lần lượt đi qua nhiều lớp vật liệu, số photon truyền qua được xác định bằng biểu thức: x x −( m + x ) N=N0 ×2 dm dx Trong đó, N0 là số photon tới, xm và xx lần lượt là chiều dày mô mềm và xương; dm và dx là chiều dày bán giảm tương ứng. Bỏ qua hiện tượng tán xạ vào đầu dò và giả sử hiệu suất ghi nhận photon truyền qua bằng 100%. Đầu dò còn ghi nhận một số tín hiệu nền không xuất phát từ chùm tia X truyền qua mẫu. Gọi Nb là số đếm nền và Ng là tổng số đếm ghi nhận, khi đó: Ng =N+Nb Một nhóm nghiên cứu sử dụng mô hình cơ thể nhân tạo để khảo sát bốn đường truyền của tia X. Kết quả được trình bày trong bảng dưới đây. Việc hiệu chỉnh tín hiệu nền và chuẩn hóa theo số photon tới là cần thiết trước khi so sánh khả năng truyền tia X qua các mẫu. Ngữ liệu được biên tập từ bài báo; mô hình chùm tia đơn năng, chiều dày bán giảm, số đếm nền và toàn bộ số liệu trong bảng do người biên soạn giả định phục vụ mục đích kiểm tra tư duy khoa học. Bảng 1. Số liệu giả định về sự truyền tia X; dm =4 cm, dx =2 cm và Nb =20 cho mỗi phép đo. Đường truyền xm (cm) xx (cm) N0 Ng P 8 2 6400 820 Q 4 4 9600 1220 R 4 Chưa biết 6400 420 S 8 0 3200 820 Trong thực tế, máy CT cần kết hợp nhiều phép đo để phân biệt các cấu trúc có mức suy giảm tổng cộng giống nhau. Một phép đo riêng lẻ không nhất thiết cung cấp đủ thông tin để xác định thành phần của vật chất trên toàn bộ đường truyền. Nguồn tham khảo: Tia Sáng: “Godfrey Hounsfield: Cha đẻ công nghệ chụp cắt lớp CT” (21/10/2021). https://tiasang.com.vn/godfrey-hounsfield-cha-de-cong-nghe-chup-cat-lop-ct- 5029739.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu giả định về sự truyền tia X; d_m = 4 cm, d_x = 2 cm và N_b = 20 cho mỗi phép đo. Đường truyền | x_m (cm) | x_x (cm) | N_0 | N_g — P | 8 | 2 | 6400 | 820; Q | 4 | 4 | 9600 | 1220; R | 4 | Chưa biết | 6400 | 420; S | 8 | 0 | 3200 | 820.]",
+   "bank": [
+    "bằng nhau",
+    "bằng một nửa",
+    "gấp hai lần",
+    "gấp bốn lần"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm học sinh phân tích kết quả thí nghiệm và đề xuất thay đổi các điều kiện chiếu tia X. Biết rằng số đếm nền không thay đổi trong mỗi phép đo. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q05",
+   "passage": "CHỤP CẮT LỚP VI TÍNH VÀ SỰ SUY GIẢM CỦA TIA X TRONG VẬT CHẤT Trong chẩn đoán hình ảnh, phương pháp chụp X-quang thông thường ghi nhận hình ảnh tổng hợp của các cấu trúc nằm trên đường truyền của chùm tia. Vì vậy, những mô khác nhau có thể xuất hiện chồng lên nhau, gây khó khăn cho việc xác định vị trí tổn thương. Kỹ thuật chụp cắt lớp vi tính (CT) do Godfrey Hounsfield phát triển đã khắc phục hạn chế này bằng cách thu nhận tín hiệu tia X từ nhiều hướng, sau đó sử dụng thuật toán để tái tạo hình ảnh bên trong cơ thể. Khi truyền qua vật chất, chùm tia X bị suy giảm do các quá trình tương tác với nguyên tử. Mức độ suy giảm phụ thuộc vào năng lượng photon, thành phần vật chất và chiều dày của lớp vật liệu. Với chùm tia X đơn năng trong mô hình đơn giản, người ta định nghĩa chiều dày bán giảm d1/2 là chiều dày vật liệu làm số photon truyền qua giảm còn một nửa so với số photon tới. Nếu chùm tia lần lượt đi qua nhiều lớp vật liệu, số photon truyền qua được xác định bằng biểu thức: x x −( m + x ) N=N0 ×2 dm dx Trong đó, N0 là số photon tới, xm và xx lần lượt là chiều dày mô mềm và xương; dm và dx là chiều dày bán giảm tương ứng. Bỏ qua hiện tượng tán xạ vào đầu dò và giả sử hiệu suất ghi nhận photon truyền qua bằng 100%. Đầu dò còn ghi nhận một số tín hiệu nền không xuất phát từ chùm tia X truyền qua mẫu. Gọi Nb là số đếm nền và Ng là tổng số đếm ghi nhận, khi đó: Ng =N+Nb Một nhóm nghiên cứu sử dụng mô hình cơ thể nhân tạo để khảo sát bốn đường truyền của tia X. Kết quả được trình bày trong bảng dưới đây. Việc hiệu chỉnh tín hiệu nền và chuẩn hóa theo số photon tới là cần thiết trước khi so sánh khả năng truyền tia X qua các mẫu. Ngữ liệu được biên tập từ bài báo; mô hình chùm tia đơn năng, chiều dày bán giảm, số đếm nền và toàn bộ số liệu trong bảng do người biên soạn giả định phục vụ mục đích kiểm tra tư duy khoa học. Bảng 1. Số liệu giả định về sự truyền tia X; dm =4 cm, dx =2 cm và Nb =20 cho mỗi phép đo. Đường truyền xm (cm) xx (cm) N0 Ng P 8 2 6400 820 Q 4 4 9600 1220 R 4 Chưa biết 6400 420 S 8 0 3200 820 Trong thực tế, máy CT cần kết hợp nhiều phép đo để phân biệt các cấu trúc có mức suy giảm tổng cộng giống nhau. Một phép đo riêng lẻ không nhất thiết cung cấp đủ thông tin để xác định thành phần của vật chất trên toàn bộ đường truyền. Nguồn tham khảo: Tia Sáng: “Godfrey Hounsfield: Cha đẻ công nghệ chụp cắt lớp CT” (21/10/2021). https://tiasang.com.vn/godfrey-hounsfield-cha-de-cong-nghe-chup-cat-lop-ct- 5029739.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu giả định về sự truyền tia X; d_m = 4 cm, d_x = 2 cm và N_b = 20 cho mỗi phép đo. Đường truyền | x_m (cm) | x_x (cm) | N_0 | N_g — P | 8 | 2 | 6400 | 820; Q | 4 | 4 | 9600 | 1220; R | 4 | Chưa biết | 6400 | 420; S | 8 | 0 | 3200 | 820.]",
+   "statements": [
+    "Sau khi hiệu chỉnh tín hiệu nền, số photon truyền qua đường Q gấp 1,5 lần số photon truyền qua đường P.",
+    "Đường Q có tỉ lệ photon truyền qua lớn hơn đường P vì chiều dày mô mềm của Q nhỏ hơn.",
+    "Nếu tăng số photon tới của đường R lên gấp hai lần và giữ nguyên các lớp vật liệu, tổng số đếm ghi nhận sẽ bằng tổng số đếm ban đầu của đường P.",
+    "Nếu loại bỏ hoàn toàn lớp xương trên đường P và giữ nguyên số photon tới, tổng số đếm ghi nhận sẽ bằng 1640."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây mô tả chính xác cơ chế tự hình thành nút thắt của sợi trong chất lỏng?",
+   "code": "DRIVE50DE44KHOAHOC-Q06",
+   "passage": "SỰ TỰ THẮT NÚT CỦA SỢI MỀM TRONG CHẤT LỎNG NHỚT Nhóm nghiên cứu thuộc Đại học Rice, Đại học Georgetown và Đại học Trento đã khảo sát cơ chế tự hình thành nút thắt của những sợi có khả năng biến dạng khi lắng xuống trong chất lỏng nhớt. Bằng mô phỏng động lực học Brown, các nhà khoa học nhận thấy tương tác giữa sợi và dòng chất lỏng có thể khiến một phần sợi cuộn lại, trong khi phần còn lại bị kéo dài. Những biến dạng này tạo điều kiện cho sợi hình thành nút thắt ngay cả khi không chịu tác động trực tiếp của một vật thể khác. Kết quả nghiên cứu gợi mở những hướng tiếp cận mới trong việc kiểm soát hình dạng polymer và chế tạo vật liệu mềm. Khả năng hình thành nút phụ thuộc vào tác động của trường hấp dẫn, tính linh hoạt của sợi và tương tác thủy động lực học trong chất lỏng. Để khảo sát định lượng, nhóm học sinh xây dựng một mô hình gần đúng. Gọi F là độ lớn hợp lực của trọng lực và lực đẩy Archimedes theo chiều lắng xuống. Lực cản của chất lỏng được giả định tỉ lệ thuận với tốc độ chuyển động v của khối tâm sợi: Fc =γv Trong đó, γ là hệ số cản hiệu dụng. Khi sợi đạt tốc độ lắng giới hạn, hợp lực tác dụng lên khối tâm bằng không: F v= γ Gọi Fb là lực đặc trưng cho khả năng chống biến dạng uốn của sợi. Nhóm học sinh sử dụng chỉ số biến dạng quy ước: F J= Fb Trong mô hình giả định này, giá trị J càng lớn thì điều kiện hình thành biến dạng cuộn càng thuận lợi. Sau khi sợi đạt tốc độ giới hạn, nhóm theo dõi chuyển động của khối tâm trên một đoạn đường thẳng đứng có chiều dài s. Thời gian khảo sát và công của lực phát động hiệu dụng được tính bằng: s t= ; W=Fs v Tên bài, ngày đăng và URL của ngữ liệu thay thế đã được đối chiếu trực tiếp trên Tia Sáng. Mô hình lực cản tuyến tính, chỉ số biến dạng, các tiêu chí sàng lọc và toàn bộ số liệu trong bảng do người biên soạn đặt ra, không phải phương trình dự đoán nút thắt hoặc dữ liệu thực nghiệm của công trình được công bố trên Physical Review Letters. Hai ngữ liệu còn lại được giữ nguyên theo yêu cầu. Bảng 2. Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J≥1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi F (μN) γ (μN⋅s/mm) Fb (μN) s (mm) P 12 3 8 40 Q 18 6 9 60 R 20 4 25 50 S 24 8 12 30 Giả sử các thông số của mỗi mẫu không thay đổi trong đoạn đường khảo sát. Chỉ số biến dạng được sử dụng để sàng lọc mẫu, không phải quy luật phổ quát dự đoán xác suất hình thành nút thắt. Việc đánh giá một mẫu cần phân biệt tốc độ lắng của khối tâm với khả năng biến dạng của sợi. Nguồn tham khảo: Tia Sáng: “Cơ chế vật lý giúp sợi dây tự thắt nút trong chất lỏng” (24/12/2025). https://tiasang.com.vn/co-che-vat-ly-giup-soi-day-tu-that-nut-trong-chat-long- 4999938.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J ≥ 1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi | F (μN) | γ (μN·s/mm) | F_b (μN) | s (mm) — P | 12 | 3 | 8 | 40; Q | 18 | 6 | 9 | 60; R | 20 | 4 | 25 | 50; S | 24 | 8 | 12 | 30.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sợi chỉ có thể hình thành nút thắt nếu va chạm trực tiếp với một vật thể rắn khác trong chất lỏng."
+    },
+    {
+     "label": "B",
+     "text": "Tương tác thủy động lực học giữa sợi đang lắng và chất lỏng có thể tạo điều kiện để sợi tự cuộn lại."
+    },
+    {
+     "label": "C",
+     "text": "Khi khối tâm sợi chuyển động với tốc độ giới hạn, mọi lực tác dụng lên sợi đều biến mất."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu sợi có tốc độ lắng lớn nhất chắc chắn có khả năng hình thành nút thắt cao nhất."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Đối với mẫu sợi P, thời gian cần thiết để khối tâm đi hết đoạn đường khảo sát và công của lực phát động hiệu dụng trên đoạn đường này lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE44KHOAHOC-Q07",
+   "passage": "SỰ TỰ THẮT NÚT CỦA SỢI MỀM TRONG CHẤT LỎNG NHỚT Nhóm nghiên cứu thuộc Đại học Rice, Đại học Georgetown và Đại học Trento đã khảo sát cơ chế tự hình thành nút thắt của những sợi có khả năng biến dạng khi lắng xuống trong chất lỏng nhớt. Bằng mô phỏng động lực học Brown, các nhà khoa học nhận thấy tương tác giữa sợi và dòng chất lỏng có thể khiến một phần sợi cuộn lại, trong khi phần còn lại bị kéo dài. Những biến dạng này tạo điều kiện cho sợi hình thành nút thắt ngay cả khi không chịu tác động trực tiếp của một vật thể khác. Kết quả nghiên cứu gợi mở những hướng tiếp cận mới trong việc kiểm soát hình dạng polymer và chế tạo vật liệu mềm. Khả năng hình thành nút phụ thuộc vào tác động của trường hấp dẫn, tính linh hoạt của sợi và tương tác thủy động lực học trong chất lỏng. Để khảo sát định lượng, nhóm học sinh xây dựng một mô hình gần đúng. Gọi F là độ lớn hợp lực của trọng lực và lực đẩy Archimedes theo chiều lắng xuống. Lực cản của chất lỏng được giả định tỉ lệ thuận với tốc độ chuyển động v của khối tâm sợi: Fc =γv Trong đó, γ là hệ số cản hiệu dụng. Khi sợi đạt tốc độ lắng giới hạn, hợp lực tác dụng lên khối tâm bằng không: F v= γ Gọi Fb là lực đặc trưng cho khả năng chống biến dạng uốn của sợi. Nhóm học sinh sử dụng chỉ số biến dạng quy ước: F J= Fb Trong mô hình giả định này, giá trị J càng lớn thì điều kiện hình thành biến dạng cuộn càng thuận lợi. Sau khi sợi đạt tốc độ giới hạn, nhóm theo dõi chuyển động của khối tâm trên một đoạn đường thẳng đứng có chiều dài s. Thời gian khảo sát và công của lực phát động hiệu dụng được tính bằng: s t= ; W=Fs v Tên bài, ngày đăng và URL của ngữ liệu thay thế đã được đối chiếu trực tiếp trên Tia Sáng. Mô hình lực cản tuyến tính, chỉ số biến dạng, các tiêu chí sàng lọc và toàn bộ số liệu trong bảng do người biên soạn đặt ra, không phải phương trình dự đoán nút thắt hoặc dữ liệu thực nghiệm của công trình được công bố trên Physical Review Letters. Hai ngữ liệu còn lại được giữ nguyên theo yêu cầu. Bảng 2. Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J≥1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi F (μN) γ (μN⋅s/mm) Fb (μN) s (mm) P 12 3 8 40 Q 18 6 9 60 R 20 4 25 50 S 24 8 12 30 Giả sử các thông số của mỗi mẫu không thay đổi trong đoạn đường khảo sát. Chỉ số biến dạng được sử dụng để sàng lọc mẫu, không phải quy luật phổ quát dự đoán xác suất hình thành nút thắt. Việc đánh giá một mẫu cần phân biệt tốc độ lắng của khối tâm với khả năng biến dạng của sợi. Nguồn tham khảo: Tia Sáng: “Cơ chế vật lý giúp sợi dây tự thắt nút trong chất lỏng” (24/12/2025). https://tiasang.com.vn/co-che-vat-ly-giup-soi-day-tu-that-nut-trong-chat-long- 4999938.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J ≥ 1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi | F (μN) | γ (μN·s/mm) | F_b (μN) | s (mm) — P | 12 | 3 | 8 | 40; Q | 18 | 6 | 9 | 60; R | 20 | 4 | 25 | 50; S | 24 | 8 | 12 | 30.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "10 s và 4,8×10−4 J."
+    },
+    {
+     "label": "B",
+     "text": "13,33 s và 4,8×10−7 J."
+    },
+    {
+     "label": "C",
+     "text": "10 s và 4,8×10−7 J."
+    },
+    {
+     "label": "D",
+     "text": "3,33 s và 4,8×10−8 J."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào các thông số của bốn mẫu sợi trong Bảng 2 và mô hình chuyển động đã cho, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q08",
+   "passage": "SỰ TỰ THẮT NÚT CỦA SỢI MỀM TRONG CHẤT LỎNG NHỚT Nhóm nghiên cứu thuộc Đại học Rice, Đại học Georgetown và Đại học Trento đã khảo sát cơ chế tự hình thành nút thắt của những sợi có khả năng biến dạng khi lắng xuống trong chất lỏng nhớt. Bằng mô phỏng động lực học Brown, các nhà khoa học nhận thấy tương tác giữa sợi và dòng chất lỏng có thể khiến một phần sợi cuộn lại, trong khi phần còn lại bị kéo dài. Những biến dạng này tạo điều kiện cho sợi hình thành nút thắt ngay cả khi không chịu tác động trực tiếp của một vật thể khác. Kết quả nghiên cứu gợi mở những hướng tiếp cận mới trong việc kiểm soát hình dạng polymer và chế tạo vật liệu mềm. Khả năng hình thành nút phụ thuộc vào tác động của trường hấp dẫn, tính linh hoạt của sợi và tương tác thủy động lực học trong chất lỏng. Để khảo sát định lượng, nhóm học sinh xây dựng một mô hình gần đúng. Gọi F là độ lớn hợp lực của trọng lực và lực đẩy Archimedes theo chiều lắng xuống. Lực cản của chất lỏng được giả định tỉ lệ thuận với tốc độ chuyển động v của khối tâm sợi: Fc =γv Trong đó, γ là hệ số cản hiệu dụng. Khi sợi đạt tốc độ lắng giới hạn, hợp lực tác dụng lên khối tâm bằng không: F v= γ Gọi Fb là lực đặc trưng cho khả năng chống biến dạng uốn của sợi. Nhóm học sinh sử dụng chỉ số biến dạng quy ước: F J= Fb Trong mô hình giả định này, giá trị J càng lớn thì điều kiện hình thành biến dạng cuộn càng thuận lợi. Sau khi sợi đạt tốc độ giới hạn, nhóm theo dõi chuyển động của khối tâm trên một đoạn đường thẳng đứng có chiều dài s. Thời gian khảo sát và công của lực phát động hiệu dụng được tính bằng: s t= ; W=Fs v Tên bài, ngày đăng và URL của ngữ liệu thay thế đã được đối chiếu trực tiếp trên Tia Sáng. Mô hình lực cản tuyến tính, chỉ số biến dạng, các tiêu chí sàng lọc và toàn bộ số liệu trong bảng do người biên soạn đặt ra, không phải phương trình dự đoán nút thắt hoặc dữ liệu thực nghiệm của công trình được công bố trên Physical Review Letters. Hai ngữ liệu còn lại được giữ nguyên theo yêu cầu. Bảng 2. Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J≥1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi F (μN) γ (μN⋅s/mm) Fb (μN) s (mm) P 12 3 8 40 Q 18 6 9 60 R 20 4 25 50 S 24 8 12 30 Giả sử các thông số của mỗi mẫu không thay đổi trong đoạn đường khảo sát. Chỉ số biến dạng được sử dụng để sàng lọc mẫu, không phải quy luật phổ quát dự đoán xác suất hình thành nút thắt. Việc đánh giá một mẫu cần phân biệt tốc độ lắng của khối tâm với khả năng biến dạng của sợi. Nguồn tham khảo: Tia Sáng: “Cơ chế vật lý giúp sợi dây tự thắt nút trong chất lỏng” (24/12/2025). https://tiasang.com.vn/co-che-vat-ly-giup-soi-day-tu-that-nut-trong-chat-long- 4999938.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J ≥ 1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi | F (μN) | γ (μN·s/mm) | F_b (μN) | s (mm) — P | 12 | 3 | 8 | 40; Q | 18 | 6 | 9 | 60; R | 20 | 4 | 25 | 50; S | 24 | 8 | 12 | 30.]",
+   "statements": [
+    "Mẫu R có tốc độ lắng giới hạn lớn nhất trong bốn mẫu nhưng không đạt tiêu chí sàng lọc về chỉ số biến dạng.",
+    "Mẫu Q và mẫu S có cùng tốc độ lắng giới hạn và cùng chỉ số biến dạng nên công của lực phát động hiệu dụng trên hai đoạn đường khảo sát bằng nhau.",
+    "Nếu giảm hệ số cản của mẫu Q xuống một nửa, giữ nguyên các thông số còn lại, thời gian khảo sát của Q bằng thời gian khảo sát ban đầu của P.",
+    "Nếu chỉ tăng lực phát động của mẫu P lên gấp hai lần thì thời gian khảo sát và chỉ số biến dạng đều tăng gấp hai lần."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Trong một mô phỏng, nhóm nghiên cứu điều chỉnh lực phát động hiệu dụng của mẫu R đến giá trị nhỏ nhất đủ để đạt tiêu chí sàng lọc về chỉ số biến dạng trong Bảng 2. Đồng thời, nhóm muốn thời gian khảo sát của mẫu R sau điều chỉnh bằng thời gian khảo sát ban đầu của mẫu S. Chiều dài đoạn đường khảo sát và lực đặc trưng chống uốn của mẫu R không đổi. Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả tính toán. Lực phát động hiệu dụng nhỏ nhất cần thiết đối với mẫu R bằng [[1]]. Để đồng thời đạt yêu cầu về thời gian khảo sát, hệ số cản hiệu dụng của mẫu R phải được điều chỉnh đến giá trị [[2]].",
+   "code": "DRIVE50DE44KHOAHOC-Q09",
+   "passage": "SỰ TỰ THẮT NÚT CỦA SỢI MỀM TRONG CHẤT LỎNG NHỚT Nhóm nghiên cứu thuộc Đại học Rice, Đại học Georgetown và Đại học Trento đã khảo sát cơ chế tự hình thành nút thắt của những sợi có khả năng biến dạng khi lắng xuống trong chất lỏng nhớt. Bằng mô phỏng động lực học Brown, các nhà khoa học nhận thấy tương tác giữa sợi và dòng chất lỏng có thể khiến một phần sợi cuộn lại, trong khi phần còn lại bị kéo dài. Những biến dạng này tạo điều kiện cho sợi hình thành nút thắt ngay cả khi không chịu tác động trực tiếp của một vật thể khác. Kết quả nghiên cứu gợi mở những hướng tiếp cận mới trong việc kiểm soát hình dạng polymer và chế tạo vật liệu mềm. Khả năng hình thành nút phụ thuộc vào tác động của trường hấp dẫn, tính linh hoạt của sợi và tương tác thủy động lực học trong chất lỏng. Để khảo sát định lượng, nhóm học sinh xây dựng một mô hình gần đúng. Gọi F là độ lớn hợp lực của trọng lực và lực đẩy Archimedes theo chiều lắng xuống. Lực cản của chất lỏng được giả định tỉ lệ thuận với tốc độ chuyển động v của khối tâm sợi: Fc =γv Trong đó, γ là hệ số cản hiệu dụng. Khi sợi đạt tốc độ lắng giới hạn, hợp lực tác dụng lên khối tâm bằng không: F v= γ Gọi Fb là lực đặc trưng cho khả năng chống biến dạng uốn của sợi. Nhóm học sinh sử dụng chỉ số biến dạng quy ước: F J= Fb Trong mô hình giả định này, giá trị J càng lớn thì điều kiện hình thành biến dạng cuộn càng thuận lợi. Sau khi sợi đạt tốc độ giới hạn, nhóm theo dõi chuyển động của khối tâm trên một đoạn đường thẳng đứng có chiều dài s. Thời gian khảo sát và công của lực phát động hiệu dụng được tính bằng: s t= ; W=Fs v Tên bài, ngày đăng và URL của ngữ liệu thay thế đã được đối chiếu trực tiếp trên Tia Sáng. Mô hình lực cản tuyến tính, chỉ số biến dạng, các tiêu chí sàng lọc và toàn bộ số liệu trong bảng do người biên soạn đặt ra, không phải phương trình dự đoán nút thắt hoặc dữ liệu thực nghiệm của công trình được công bố trên Physical Review Letters. Hai ngữ liệu còn lại được giữ nguyên theo yêu cầu. Bảng 2. Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J≥1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi F (μN) γ (μN⋅s/mm) Fb (μN) s (mm) P 12 3 8 40 Q 18 6 9 60 R 20 4 25 50 S 24 8 12 30 Giả sử các thông số của mỗi mẫu không thay đổi trong đoạn đường khảo sát. Chỉ số biến dạng được sử dụng để sàng lọc mẫu, không phải quy luật phổ quát dự đoán xác suất hình thành nút thắt. Việc đánh giá một mẫu cần phân biệt tốc độ lắng của khối tâm với khả năng biến dạng của sợi. Nguồn tham khảo: Tia Sáng: “Cơ chế vật lý giúp sợi dây tự thắt nút trong chất lỏng” (24/12/2025). https://tiasang.com.vn/co-che-vat-ly-giup-soi-day-tu-that-nut-trong-chat-long- 4999938.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J ≥ 1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi | F (μN) | γ (μN·s/mm) | F_b (μN) | s (mm) — P | 12 | 3 | 8 | 40; Q | 18 | 6 | 9 | 60; R | 20 | 4 | 25 | 50; S | 24 | 8 | 12 | 30.]",
+   "bank": [
+    "37,5 μN",
+    "7,5 μN·s/mm",
+    "25 μN",
+    "5 μN·s/mm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu được phép lựa chọn một trong bốn mẫu sợi trong Bảng 2 và điều chỉnh riêng lực phát động hiệu dụng của mẫu đó. Hệ số cản, lực đặc trưng chống uốn và chiều dài đoạn đường khảo sát phải giữ nguyên. Mẫu được lựa chọn phải đồng thời đạt tiêu chí sàng lọc về chỉ số biến dạng và không vượt quá thời gian khảo sát tối đa quy định trong Bảng 2. Trong tất cả các phương án hợp lệ, nhóm ưu tiên phương án có công của lực phát động hiệu dụng trên đoạn đường khảo sát nhỏ nhất. Mẫu sợi tối ưu, lực phát động cần thiết và công tương ứng lần lượt là gì?",
+   "code": "DRIVE50DE44KHOAHOC-Q10",
+   "passage": "SỰ TỰ THẮT NÚT CỦA SỢI MỀM TRONG CHẤT LỎNG NHỚT Nhóm nghiên cứu thuộc Đại học Rice, Đại học Georgetown và Đại học Trento đã khảo sát cơ chế tự hình thành nút thắt của những sợi có khả năng biến dạng khi lắng xuống trong chất lỏng nhớt. Bằng mô phỏng động lực học Brown, các nhà khoa học nhận thấy tương tác giữa sợi và dòng chất lỏng có thể khiến một phần sợi cuộn lại, trong khi phần còn lại bị kéo dài. Những biến dạng này tạo điều kiện cho sợi hình thành nút thắt ngay cả khi không chịu tác động trực tiếp của một vật thể khác. Kết quả nghiên cứu gợi mở những hướng tiếp cận mới trong việc kiểm soát hình dạng polymer và chế tạo vật liệu mềm. Khả năng hình thành nút phụ thuộc vào tác động của trường hấp dẫn, tính linh hoạt của sợi và tương tác thủy động lực học trong chất lỏng. Để khảo sát định lượng, nhóm học sinh xây dựng một mô hình gần đúng. Gọi F là độ lớn hợp lực của trọng lực và lực đẩy Archimedes theo chiều lắng xuống. Lực cản của chất lỏng được giả định tỉ lệ thuận với tốc độ chuyển động v của khối tâm sợi: Fc =γv Trong đó, γ là hệ số cản hiệu dụng. Khi sợi đạt tốc độ lắng giới hạn, hợp lực tác dụng lên khối tâm bằng không: F v= γ Gọi Fb là lực đặc trưng cho khả năng chống biến dạng uốn của sợi. Nhóm học sinh sử dụng chỉ số biến dạng quy ước: F J= Fb Trong mô hình giả định này, giá trị J càng lớn thì điều kiện hình thành biến dạng cuộn càng thuận lợi. Sau khi sợi đạt tốc độ giới hạn, nhóm theo dõi chuyển động của khối tâm trên một đoạn đường thẳng đứng có chiều dài s. Thời gian khảo sát và công của lực phát động hiệu dụng được tính bằng: s t= ; W=Fs v Tên bài, ngày đăng và URL của ngữ liệu thay thế đã được đối chiếu trực tiếp trên Tia Sáng. Mô hình lực cản tuyến tính, chỉ số biến dạng, các tiêu chí sàng lọc và toàn bộ số liệu trong bảng do người biên soạn đặt ra, không phải phương trình dự đoán nút thắt hoặc dữ liệu thực nghiệm của công trình được công bố trên Physical Review Letters. Hai ngữ liệu còn lại được giữ nguyên theo yêu cầu. Bảng 2. Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J≥1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi F (μN) γ (μN⋅s/mm) Fb (μN) s (mm) P 12 3 8 40 Q 18 6 9 60 R 20 4 25 50 S 24 8 12 30 Giả sử các thông số của mỗi mẫu không thay đổi trong đoạn đường khảo sát. Chỉ số biến dạng được sử dụng để sàng lọc mẫu, không phải quy luật phổ quát dự đoán xác suất hình thành nút thắt. Việc đánh giá một mẫu cần phân biệt tốc độ lắng của khối tâm với khả năng biến dạng của sợi. Nguồn tham khảo: Tia Sáng: “Cơ chế vật lý giúp sợi dây tự thắt nút trong chất lỏng” (24/12/2025). https://tiasang.com.vn/co-che-vat-ly-giup-soi-day-tu-that-nut-trong-chat-long- 4999938.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Thông số giả định của bốn mẫu sợi. Tiêu chí sàng lọc mẫu có khả năng tạo biến dạng cuộn thuận lợi là J ≥ 1,5. Thời gian khảo sát tối đa trong bài toán lựa chọn mẫu là 15 s. Mẫu sợi | F (μN) | γ (μN·s/mm) | F_b (μN) | s (mm) — P | 12 | 3 | 8 | 40; Q | 18 | 6 | 9 | 60; R | 20 | 4 | 25 | 50; S | 24 | 8 | 12 | 30.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P; 12 μN và 4,8×10−7 J."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q; 24 μN và 1,44×10−6 J."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu R; 37,5 μN và 1,875×10−6 J."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S; 18 μN và 5,4×10−7 J."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây là chính xác về phương pháp xác định niên đại bằng carbon phóng xạ?",
+   "code": "DRIVE50DE44KHOAHOC-Q11",
+   "passage": "ĐỊNH TUỔI HIỆN VẬT KHẢO CỔ BẰNG CARBON PHÓNG XẠ Phương pháp xác định niên đại bằng carbon phóng xạ do Willard Libby phát triển đã tạo ra bước tiến quan trọng trong nghiên cứu khảo cổ học. Đồng vị carbon-14 được hình thành tự nhiên trong khí quyển thông qua các phản ứng hạt nhân có liên quan đến tia vũ trụ. Carbon đi vào cơ thể sinh vật thông qua quá trình trao đổi vật chất với môi trường. Sau khi sinh vật chết, quá trình bổ sung carbon từ môi trường chấm dứt trong điều kiện lí tưởng. Các hạt nhân carbon-14 tiếp tục phân rã, khiến hoạt độ phóng xạ của mẫu giảm dần. So sánh hoạt độ riêng của mẫu cổ với mẫu chuẩn hiện đại cho phép ước tính khoảng thời gian kể từ khi quá trình trao đổi carbon chấm dứt. Gọi T là chu kì bán rã của carbon-14 và τ là tuổi của mẫu. Nếu mẫu không bị nhiễm carbon từ nguồn bên ngoài, tỉ số giữa hoạt độ riêng hiện tại và hoạt độ riêng ban đầu được xác định bởi: a τ r= =2−T a0 Trong thí nghiệm giả định, đầu dò ghi nhận cả tín hiệu phân rã của carbon-14 và tín hiệu nền. Với G là tổng số đếm, m là khối lượng carbon trong mẫu, t là thời gian đo và b là tốc độ đếm nền không đổi, tốc độ đếm riêng đã hiệu chỉnh được tính bằng: G−bt a= mt Giả sử hiệu suất đầu dò không đổi giữa các phép đo. Do đó, tỉ số tốc độ đếm riêng cũng bằng tỉ số hoạt độ riêng thực tế. Mẫu chuẩn hiện đại được dùng để xác định a0 . Ngữ liệu được biên tập từ bài báo; các mẫu khảo cổ, số đếm, khối lượng carbon, mức độ nhiễm và điều kiện thí nghiệm là giả định. Mô hình bỏ qua biến động carbon trong khí quyển và các hiệu chỉnh lịch niên đại thực tế. Bảng 3. Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T=5730 năm. Tỉ lệ khối lượng Mẫu đo m (g) t (min) G carbon hiện đại lẫn vào Đo nền 0 10 100 Không áp dụng Mẫu chuẩn 4 10 580 0% A 3 20 380 0% B 5 10 400 0% C 4 20 530 25% D 6 15 690 Chưa biết Một khó khăn của phương pháp là hiện tượng nhiễm carbon hiện đại trong quá trình bảo quản hoặc xử lí hiện vật. Nếu phần carbon hiện đại chiếm tỉ lệ khối lượng p, tốc độ đếm riêng của hỗn hợp là: aℎ =(1−p)ac +pa0 Trong đó, ac là tốc độ đếm riêng của thành phần carbon cổ. Giả sử mọi mẫu carbon cổ đều có hoạt độ riêng ban đầu bằng mẫu chuẩn. Riêng thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Khi loại bỏ phần carbon hiện đại, khối lượng carbon cổ được bảo toàn. Việc không hiệu chỉnh tín hiệu nền, khối lượng mẫu hoặc mức độ nhiễm carbon có thể dẫn đến sai lệch đáng kể trong kết quả xác định niên đại. Nguồn tham khảo: Tia Sáng: “Willard Libby - Cha đẻ phương pháp xác định niên đại bằng carbon phóng xạ” (3/6/2024). https://tiasang.com.vn/willard-libby-cha-de-phuong-phap-xac-dinh-nien-dai-bang-carbon- phong-xa-5036376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T = 5730 năm. Mẫu đo | m (g) | t (min) | G | Tỉ lệ khối lượng carbon hiện đại lẫn vào — Đo nền | 0 | 10 | 100 | Không áp dụng; Mẫu chuẩn | 4 | 10 | 580 | 0%; A | 3 | 20 | 380 | 0%; B | 5 | 10 | 400 | 0%; C | 4 | 20 | 530 | 25%; D | 6 | 15 | 690 | Chưa biết.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu có tổng số đếm phóng xạ lớn hơn chắc chắn có niên đại nhỏ hơn, bất kể khối lượng và thời gian đo."
+    },
+    {
+     "label": "B",
+     "text": "Khi sinh vật chết, các hạt nhân carbon-14 trong cơ thể ngừng phân rã."
+    },
+    {
+     "label": "C",
+     "text": "Việc nhiễm carbon hiện đại luôn khiến mẫu có vẻ già hơn tuổi thực khi không hiệu chỉnh."
+    },
+    {
+     "label": "D",
+     "text": "Cần hiệu chỉnh tín hiệu nền và chuẩn hóa theo khối lượng carbon, thời gian đo trước khi so sánh các mẫu."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng kết quả đo nền và mẫu chuẩn trong Bảng 3, xác định niên đại của mẫu A theo mô hình đã cho.",
+   "code": "DRIVE50DE44KHOAHOC-Q12",
+   "passage": "ĐỊNH TUỔI HIỆN VẬT KHẢO CỔ BẰNG CARBON PHÓNG XẠ Phương pháp xác định niên đại bằng carbon phóng xạ do Willard Libby phát triển đã tạo ra bước tiến quan trọng trong nghiên cứu khảo cổ học. Đồng vị carbon-14 được hình thành tự nhiên trong khí quyển thông qua các phản ứng hạt nhân có liên quan đến tia vũ trụ. Carbon đi vào cơ thể sinh vật thông qua quá trình trao đổi vật chất với môi trường. Sau khi sinh vật chết, quá trình bổ sung carbon từ môi trường chấm dứt trong điều kiện lí tưởng. Các hạt nhân carbon-14 tiếp tục phân rã, khiến hoạt độ phóng xạ của mẫu giảm dần. So sánh hoạt độ riêng của mẫu cổ với mẫu chuẩn hiện đại cho phép ước tính khoảng thời gian kể từ khi quá trình trao đổi carbon chấm dứt. Gọi T là chu kì bán rã của carbon-14 và τ là tuổi của mẫu. Nếu mẫu không bị nhiễm carbon từ nguồn bên ngoài, tỉ số giữa hoạt độ riêng hiện tại và hoạt độ riêng ban đầu được xác định bởi: a τ r= =2−T a0 Trong thí nghiệm giả định, đầu dò ghi nhận cả tín hiệu phân rã của carbon-14 và tín hiệu nền. Với G là tổng số đếm, m là khối lượng carbon trong mẫu, t là thời gian đo và b là tốc độ đếm nền không đổi, tốc độ đếm riêng đã hiệu chỉnh được tính bằng: G−bt a= mt Giả sử hiệu suất đầu dò không đổi giữa các phép đo. Do đó, tỉ số tốc độ đếm riêng cũng bằng tỉ số hoạt độ riêng thực tế. Mẫu chuẩn hiện đại được dùng để xác định a0 . Ngữ liệu được biên tập từ bài báo; các mẫu khảo cổ, số đếm, khối lượng carbon, mức độ nhiễm và điều kiện thí nghiệm là giả định. Mô hình bỏ qua biến động carbon trong khí quyển và các hiệu chỉnh lịch niên đại thực tế. Bảng 3. Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T=5730 năm. Tỉ lệ khối lượng Mẫu đo m (g) t (min) G carbon hiện đại lẫn vào Đo nền 0 10 100 Không áp dụng Mẫu chuẩn 4 10 580 0% A 3 20 380 0% B 5 10 400 0% C 4 20 530 25% D 6 15 690 Chưa biết Một khó khăn của phương pháp là hiện tượng nhiễm carbon hiện đại trong quá trình bảo quản hoặc xử lí hiện vật. Nếu phần carbon hiện đại chiếm tỉ lệ khối lượng p, tốc độ đếm riêng của hỗn hợp là: aℎ =(1−p)ac +pa0 Trong đó, ac là tốc độ đếm riêng của thành phần carbon cổ. Giả sử mọi mẫu carbon cổ đều có hoạt độ riêng ban đầu bằng mẫu chuẩn. Riêng thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Khi loại bỏ phần carbon hiện đại, khối lượng carbon cổ được bảo toàn. Việc không hiệu chỉnh tín hiệu nền, khối lượng mẫu hoặc mức độ nhiễm carbon có thể dẫn đến sai lệch đáng kể trong kết quả xác định niên đại. Nguồn tham khảo: Tia Sáng: “Willard Libby - Cha đẻ phương pháp xác định niên đại bằng carbon phóng xạ” (3/6/2024). https://tiasang.com.vn/willard-libby-cha-de-phuong-phap-xac-dinh-nien-dai-bang-carbon- phong-xa-5036376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T = 5730 năm. Mẫu đo | m (g) | t (min) | G | Tỉ lệ khối lượng carbon hiện đại lẫn vào — Đo nền | 0 | 10 | 100 | Không áp dụng; Mẫu chuẩn | 4 | 10 | 580 | 0%; A | 3 | 20 | 380 | 0%; B | 5 | 10 | 400 | 0%; C | 4 | 20 | 530 | 25%; D | 6 | 15 | 690 | Chưa biết.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "5730 năm."
+    },
+    {
+     "label": "B",
+     "text": "11460 năm."
+    },
+    {
+     "label": "C",
+     "text": "17190 năm."
+    },
+    {
+     "label": "D",
+     "text": "22920 năm."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhóm nghiên cứu trộn toàn bộ lượng carbon của hai mẫu A và B thành một mẫu hỗn hợp đồng nhất. Mẫu hỗn hợp không bị nhiễm thêm carbon hiện đại và được đo trong khoảng thời gian bằng thời gian đo ban đầu của mẫu A. Giả sử các hạt nhân trong hai mẫu phân rã độc lập và khối lượng carbon được bảo toàn trong quá trình trộn. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q13",
+   "passage": "ĐỊNH TUỔI HIỆN VẬT KHẢO CỔ BẰNG CARBON PHÓNG XẠ Phương pháp xác định niên đại bằng carbon phóng xạ do Willard Libby phát triển đã tạo ra bước tiến quan trọng trong nghiên cứu khảo cổ học. Đồng vị carbon-14 được hình thành tự nhiên trong khí quyển thông qua các phản ứng hạt nhân có liên quan đến tia vũ trụ. Carbon đi vào cơ thể sinh vật thông qua quá trình trao đổi vật chất với môi trường. Sau khi sinh vật chết, quá trình bổ sung carbon từ môi trường chấm dứt trong điều kiện lí tưởng. Các hạt nhân carbon-14 tiếp tục phân rã, khiến hoạt độ phóng xạ của mẫu giảm dần. So sánh hoạt độ riêng của mẫu cổ với mẫu chuẩn hiện đại cho phép ước tính khoảng thời gian kể từ khi quá trình trao đổi carbon chấm dứt. Gọi T là chu kì bán rã của carbon-14 và τ là tuổi của mẫu. Nếu mẫu không bị nhiễm carbon từ nguồn bên ngoài, tỉ số giữa hoạt độ riêng hiện tại và hoạt độ riêng ban đầu được xác định bởi: a τ r= =2−T a0 Trong thí nghiệm giả định, đầu dò ghi nhận cả tín hiệu phân rã của carbon-14 và tín hiệu nền. Với G là tổng số đếm, m là khối lượng carbon trong mẫu, t là thời gian đo và b là tốc độ đếm nền không đổi, tốc độ đếm riêng đã hiệu chỉnh được tính bằng: G−bt a= mt Giả sử hiệu suất đầu dò không đổi giữa các phép đo. Do đó, tỉ số tốc độ đếm riêng cũng bằng tỉ số hoạt độ riêng thực tế. Mẫu chuẩn hiện đại được dùng để xác định a0 . Ngữ liệu được biên tập từ bài báo; các mẫu khảo cổ, số đếm, khối lượng carbon, mức độ nhiễm và điều kiện thí nghiệm là giả định. Mô hình bỏ qua biến động carbon trong khí quyển và các hiệu chỉnh lịch niên đại thực tế. Bảng 3. Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T=5730 năm. Tỉ lệ khối lượng Mẫu đo m (g) t (min) G carbon hiện đại lẫn vào Đo nền 0 10 100 Không áp dụng Mẫu chuẩn 4 10 580 0% A 3 20 380 0% B 5 10 400 0% C 4 20 530 25% D 6 15 690 Chưa biết Một khó khăn của phương pháp là hiện tượng nhiễm carbon hiện đại trong quá trình bảo quản hoặc xử lí hiện vật. Nếu phần carbon hiện đại chiếm tỉ lệ khối lượng p, tốc độ đếm riêng của hỗn hợp là: aℎ =(1−p)ac +pa0 Trong đó, ac là tốc độ đếm riêng của thành phần carbon cổ. Giả sử mọi mẫu carbon cổ đều có hoạt độ riêng ban đầu bằng mẫu chuẩn. Riêng thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Khi loại bỏ phần carbon hiện đại, khối lượng carbon cổ được bảo toàn. Việc không hiệu chỉnh tín hiệu nền, khối lượng mẫu hoặc mức độ nhiễm carbon có thể dẫn đến sai lệch đáng kể trong kết quả xác định niên đại. Nguồn tham khảo: Tia Sáng: “Willard Libby - Cha đẻ phương pháp xác định niên đại bằng carbon phóng xạ” (3/6/2024). https://tiasang.com.vn/willard-libby-cha-de-phuong-phap-xac-dinh-nien-dai-bang-carbon- phong-xa-5036376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T = 5730 năm. Mẫu đo | m (g) | t (min) | G | Tỉ lệ khối lượng carbon hiện đại lẫn vào — Đo nền | 0 | 10 | 100 | Không áp dụng; Mẫu chuẩn | 4 | 10 | 580 | 0%; A | 3 | 20 | 380 | 0%; B | 5 | 10 | 400 | 0%; C | 4 | 20 | 530 | 25%; D | 6 | 15 | 690 | Chưa biết.]",
+   "statements": [
+    "Sau khi hiệu chỉnh số đếm nền và chuẩn hóa theo khối lượng, tốc độ đếm riêng của mẫu B gấp hai lần mẫu A.",
+    "Niên đại biểu kiến của mẫu hỗn hợp nhỏ hơn niên đại của mẫu B.",
+    "Tổng số đếm dự kiến khi đo mẫu hỗn hợp bằng 980.",
+    "Niên đại biểu kiến của mẫu hỗn hợp bằng trung bình cộng có trọng số theo khối lượng carbon của niên đại hai mẫu A và B."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Mẫu C được phát hiện có lẫn carbon hiện đại với tỉ lệ khối lượng đã cho trong Bảng 3. Nhóm nghiên cứu muốn xác định niên đại thực của thành phần carbon cổ mà không cần tiến hành lại phép đo phóng xạ. Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả phân tích. Sau khi hiệu chỉnh tín hiệu nền, chuẩn hóa theo khối lượng carbon và loại trừ đóng góp của carbon hiện đại, tỉ số giữa hoạt độ riêng của thành phần carbon cổ trong mẫu C với hoạt độ riêng của mẫu chuẩn bằng [[1]]. Niên đại thực của thành phần carbon cổ là [[2]].",
+   "code": "DRIVE50DE44KHOAHOC-Q14",
+   "passage": "ĐỊNH TUỔI HIỆN VẬT KHẢO CỔ BẰNG CARBON PHÓNG XẠ Phương pháp xác định niên đại bằng carbon phóng xạ do Willard Libby phát triển đã tạo ra bước tiến quan trọng trong nghiên cứu khảo cổ học. Đồng vị carbon-14 được hình thành tự nhiên trong khí quyển thông qua các phản ứng hạt nhân có liên quan đến tia vũ trụ. Carbon đi vào cơ thể sinh vật thông qua quá trình trao đổi vật chất với môi trường. Sau khi sinh vật chết, quá trình bổ sung carbon từ môi trường chấm dứt trong điều kiện lí tưởng. Các hạt nhân carbon-14 tiếp tục phân rã, khiến hoạt độ phóng xạ của mẫu giảm dần. So sánh hoạt độ riêng của mẫu cổ với mẫu chuẩn hiện đại cho phép ước tính khoảng thời gian kể từ khi quá trình trao đổi carbon chấm dứt. Gọi T là chu kì bán rã của carbon-14 và τ là tuổi của mẫu. Nếu mẫu không bị nhiễm carbon từ nguồn bên ngoài, tỉ số giữa hoạt độ riêng hiện tại và hoạt độ riêng ban đầu được xác định bởi: a τ r= =2−T a0 Trong thí nghiệm giả định, đầu dò ghi nhận cả tín hiệu phân rã của carbon-14 và tín hiệu nền. Với G là tổng số đếm, m là khối lượng carbon trong mẫu, t là thời gian đo và b là tốc độ đếm nền không đổi, tốc độ đếm riêng đã hiệu chỉnh được tính bằng: G−bt a= mt Giả sử hiệu suất đầu dò không đổi giữa các phép đo. Do đó, tỉ số tốc độ đếm riêng cũng bằng tỉ số hoạt độ riêng thực tế. Mẫu chuẩn hiện đại được dùng để xác định a0 . Ngữ liệu được biên tập từ bài báo; các mẫu khảo cổ, số đếm, khối lượng carbon, mức độ nhiễm và điều kiện thí nghiệm là giả định. Mô hình bỏ qua biến động carbon trong khí quyển và các hiệu chỉnh lịch niên đại thực tế. Bảng 3. Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T=5730 năm. Tỉ lệ khối lượng Mẫu đo m (g) t (min) G carbon hiện đại lẫn vào Đo nền 0 10 100 Không áp dụng Mẫu chuẩn 4 10 580 0% A 3 20 380 0% B 5 10 400 0% C 4 20 530 25% D 6 15 690 Chưa biết Một khó khăn của phương pháp là hiện tượng nhiễm carbon hiện đại trong quá trình bảo quản hoặc xử lí hiện vật. Nếu phần carbon hiện đại chiếm tỉ lệ khối lượng p, tốc độ đếm riêng của hỗn hợp là: aℎ =(1−p)ac +pa0 Trong đó, ac là tốc độ đếm riêng của thành phần carbon cổ. Giả sử mọi mẫu carbon cổ đều có hoạt độ riêng ban đầu bằng mẫu chuẩn. Riêng thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Khi loại bỏ phần carbon hiện đại, khối lượng carbon cổ được bảo toàn. Việc không hiệu chỉnh tín hiệu nền, khối lượng mẫu hoặc mức độ nhiễm carbon có thể dẫn đến sai lệch đáng kể trong kết quả xác định niên đại. Nguồn tham khảo: Tia Sáng: “Willard Libby - Cha đẻ phương pháp xác định niên đại bằng carbon phóng xạ” (3/6/2024). https://tiasang.com.vn/willard-libby-cha-de-phuong-phap-xac-dinh-nien-dai-bang-carbon- phong-xa-5036376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T = 5730 năm. Mẫu đo | m (g) | t (min) | G | Tỉ lệ khối lượng carbon hiện đại lẫn vào — Đo nền | 0 | 10 | 100 | Không áp dụng; Mẫu chuẩn | 4 | 10 | 580 | 0%; A | 3 | 20 | 380 | 0%; B | 5 | 10 | 400 | 0%; C | 4 | 20 | 530 | 25%; D | 6 | 15 | 690 | Chưa biết.]",
+   "bank": [
+    "1/8",
+    "11/32",
+    "17190 năm",
+    "11460 năm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Biết thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Nhóm nghiên cứu sử dụng một quy trình xử lí có khả năng loại bỏ toàn bộ carbon hiện đại khỏi mẫu D mà không làm mất carbon cổ. Sau khi xử lí, mẫu D được đo lại với thời gian đo bằng thời gian ban đầu, tốc độ đếm nền và hiệu suất đầu dò không đổi. Tổng số đếm ghi nhận dự kiến giảm bao nhiêu phần trăm so với tổng số đếm ban đầu của mẫu D? Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE44KHOAHOC-Q15",
+   "passage": "ĐỊNH TUỔI HIỆN VẬT KHẢO CỔ BẰNG CARBON PHÓNG XẠ Phương pháp xác định niên đại bằng carbon phóng xạ do Willard Libby phát triển đã tạo ra bước tiến quan trọng trong nghiên cứu khảo cổ học. Đồng vị carbon-14 được hình thành tự nhiên trong khí quyển thông qua các phản ứng hạt nhân có liên quan đến tia vũ trụ. Carbon đi vào cơ thể sinh vật thông qua quá trình trao đổi vật chất với môi trường. Sau khi sinh vật chết, quá trình bổ sung carbon từ môi trường chấm dứt trong điều kiện lí tưởng. Các hạt nhân carbon-14 tiếp tục phân rã, khiến hoạt độ phóng xạ của mẫu giảm dần. So sánh hoạt độ riêng của mẫu cổ với mẫu chuẩn hiện đại cho phép ước tính khoảng thời gian kể từ khi quá trình trao đổi carbon chấm dứt. Gọi T là chu kì bán rã của carbon-14 và τ là tuổi của mẫu. Nếu mẫu không bị nhiễm carbon từ nguồn bên ngoài, tỉ số giữa hoạt độ riêng hiện tại và hoạt độ riêng ban đầu được xác định bởi: a τ r= =2−T a0 Trong thí nghiệm giả định, đầu dò ghi nhận cả tín hiệu phân rã của carbon-14 và tín hiệu nền. Với G là tổng số đếm, m là khối lượng carbon trong mẫu, t là thời gian đo và b là tốc độ đếm nền không đổi, tốc độ đếm riêng đã hiệu chỉnh được tính bằng: G−bt a= mt Giả sử hiệu suất đầu dò không đổi giữa các phép đo. Do đó, tỉ số tốc độ đếm riêng cũng bằng tỉ số hoạt độ riêng thực tế. Mẫu chuẩn hiện đại được dùng để xác định a0 . Ngữ liệu được biên tập từ bài báo; các mẫu khảo cổ, số đếm, khối lượng carbon, mức độ nhiễm và điều kiện thí nghiệm là giả định. Mô hình bỏ qua biến động carbon trong khí quyển và các hiệu chỉnh lịch niên đại thực tế. Bảng 3. Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T=5730 năm. Tỉ lệ khối lượng Mẫu đo m (g) t (min) G carbon hiện đại lẫn vào Đo nền 0 10 100 Không áp dụng Mẫu chuẩn 4 10 580 0% A 3 20 380 0% B 5 10 400 0% C 4 20 530 25% D 6 15 690 Chưa biết Một khó khăn của phương pháp là hiện tượng nhiễm carbon hiện đại trong quá trình bảo quản hoặc xử lí hiện vật. Nếu phần carbon hiện đại chiếm tỉ lệ khối lượng p, tốc độ đếm riêng của hỗn hợp là: aℎ =(1−p)ac +pa0 Trong đó, ac là tốc độ đếm riêng của thành phần carbon cổ. Giả sử mọi mẫu carbon cổ đều có hoạt độ riêng ban đầu bằng mẫu chuẩn. Riêng thành phần carbon cổ trong mẫu D có cùng niên đại với mẫu A. Khi loại bỏ phần carbon hiện đại, khối lượng carbon cổ được bảo toàn. Việc không hiệu chỉnh tín hiệu nền, khối lượng mẫu hoặc mức độ nhiễm carbon có thể dẫn đến sai lệch đáng kể trong kết quả xác định niên đại. Nguồn tham khảo: Tia Sáng: “Willard Libby - Cha đẻ phương pháp xác định niên đại bằng carbon phóng xạ” (3/6/2024). https://tiasang.com.vn/willard-libby-cha-de-phuong-phap-xac-dinh-nien-dai-bang-carbon- phong-xa-5036376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu đo phóng xạ giả định; chu kì bán rã của carbon-14 sử dụng trong mô hình là T = 5730 năm. Mẫu đo | m (g) | t (min) | G | Tỉ lệ khối lượng carbon hiện đại lẫn vào — Đo nền | 0 | 10 | 100 | Không áp dụng; Mẫu chuẩn | 4 | 10 | 580 | 0%; A | 3 | 20 | 380 | 0%; B | 5 | 10 | 400 | 0%; C | 4 | 20 | 530 | 25%; D | 6 | 15 | 690 | Chưa biết.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "33,33%"
+    },
+    {
+     "label": "B",
+     "text": "66,67%"
+    },
+    {
+     "label": "C",
+     "text": "52,17%"
+    },
+    {
+     "label": "D",
+     "text": "73,91%"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Dữ liệu cho thấy diện tích bề mặt riêng của nền nano gần bằng carbon, nhưng độ bền xúc tác lại tốt hơn. Cách giải thích nào phù hợp nhất mà không gán sai vai trò của vật liệu nền?",
+   "code": "DRIVE50DE44KHOAHOC-Q16",
+   "passage": "VẬT LIỆU NỀN NANO TRONG PIN NHIÊN LIỆU HYDRO Trong pin nhiên liệu hydro, năng lượng hóa học được chuyển trực tiếp thành điện năng nhờ các phản ứng điện hóa ở hai điện cực. Hydro bị oxi hóa tại anode, còn oxygen bị khử tại cathode; nếu màng điện phân chỉ cho proton đi qua, phản ứng tổng quát có thể biểu diễn bằng phương trình: 2H2 +O2 →2H2 O Vì sản phẩm chính là nước, pin nhiên liệu hydro có tiềm năng giảm phát thải tại nơi sử dụng, nhưng hiệu quả vận hành còn phụ thuộc đáng kể vào độ bền của các điện cực và chất xúc tác. Platinum là chất xúc tác có hoạt tính cao, song đắt và có thể kết tụ hoặc bị hòa tan khi pin hoạt động lâu trong môi trường điện hóa. Vì vậy, hạt platinum thường được phân tán trên một vật liệu nền có diện tích bề mặt lớn. Carbon đen từng được sử dụng phổ biến nhờ khả năng dẫn điện và giá thành thấp, nhưng độ bền trong môi trường axit và tương tác với platinum còn hạn chế. Vật liệu nền không thay thế vai trò xúc tác của platinum; nó tạo vị trí neo giữ, tăng mức độ phân tán và có thể hỗ trợ truyền electron giữa nền với hạt kim loại. Một hướng nghiên cứu tại Việt Nam là biến tính oxit titan bằng vonfram để tạo vật liệu nano Ti0,7 W0,3 O2 . Theo bài báo, vật liệu có kích thước hạt xấp xỉ 9 nm, diện tích bề mặt riêng gần 230 m2 /g và được tổng hợp bằng phương pháp thủy nhiệt ở 200 ∘ C. Trong thử nghiệm 2000 vòng quét thế, hoạt tính của Pt/Ti0,7 W0,3 O2 giảm khoảng 19%, trong khi hệ Pt/C giảm khoảng 35%. Nhóm nghiên cứu còn đề xuất cơ chế chuyển electron từ nền nano sang platinum, làm tăng tương tác giữa hai thành phần. Kết quả gợi ý tiềm năng cải thiện độ bền xúc tác, nhưng không có nghĩa mọi thành phần oxit đều tự động cho hiệu quả giống nhau; thành phần, mức nạp platinum và điều kiện vận hành vẫn cần được tối ưu. Để luyện tập định lượng, bảng dưới đây mô phỏng bốn mẫu điện cực. Giả sử thể tích khí được đo ở điều kiện tiêu chuẩn, tải platinum được tính theo phần trăm khối lượng nền và hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. Giả định tải Pt được tính theo khối lượng vật liệu nền; hoạt tính ban đầu của mỗi mẫu bằng 100%; thể tích khí đo ở điều kiện tiêu chuẩn với thể tích mol 22,4 L/mol. Các số liệu nguồn trong phần dẫn được giữ theo bài Tia Sáng. Bảng 1. Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Hoạt Diện Hệ số tính còn Thể tích Khối Tải tích bề giữ hoạt Vật liệu lại sau H2 tiêu Mẫu lượng Pt/m mặt tính so nền 2000 thụ (L, nền (g) nền (%) riêng với A vòng đktc) (m2 /g) (lần) (%) A Pt/C 0,80 20 65 230 1,00 4,48 B Pt/Ti0,7 W0,3 O0,80 2 15 81 225 1,25 5,60 C Pt/Ti0,7 Ir0,3 O20,80 16 78 220 1,20 4,48 Pt/Ti0,7 W0,3 O2 D (mẻ tối 0,80 14 83 228 1,28 6,72 ưu) Hình 1. So sánh hoạt tính còn lại sau 2000 vòng của các mẫu Nguồn tham khảo: Tia Sáng: “Tổng hợp vật liệu nền cấu trúc sợi nano” (15/6/2019). https://tiasang.com.vn/tong-hop-vat-lieu-nen-cau-truc-soi-nano-5022173.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Mẫu | Vật liệu nền | Khối lượng nền (g) | Tải Pt/m nền (%) | Hoạt tính còn lại sau 2000 vòng (%) | Diện tích bề mặt riêng (m²/g) | Hệ số giữ hoạt tính so với A (lần) | Thể tích H₂ tiêu thụ (L, đktc) — A | Pt/C | 0,80 | 20 | 65 | 230 | 1,00 | 4,48; B | Pt/Ti₀,₇W₀,₃O₂ | 0,80 | 15 | 81 | 225 | 1,25 | 5,60; C | Pt/Ti₀,₇Ir₀,₃O₂ | 0,80 | 16 | 78 | 220 | 1,20 | 4,48; D | Pt/Ti₀,₇W₀,₃O₂ (mẻ tối ưu) | 0,80 | 14 | 83 | 228 | 1,28 | 6,72.] [Hình 1: biểu đồ so sánh hoạt tính còn lại sau 2000 vòng của các mẫu A–D, số liệu như Bảng 1.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nền oxit cung cấp hydro cho anode, nhờ đó phản ứng oxi hóa không còn cần chất xúc tác kim loại."
+    },
+    {
+     "label": "B",
+     "text": "Platinum vẫn là pha xúc tác chính; tương tác điện tử mạnh hơn giữa nền nano và Pt có thể hạn chế sự phân tách, kết tụ hạt Pt."
+    },
+    {
+     "label": "C",
+     "text": "Vì diện tích bề mặt của nền nano xấp xỉ carbon nên hoạt tính và độ bền của hai hệ bắt buộc phải bằng nhau."
+    },
+    {
+     "label": "D",
+     "text": "Độ bền tăng chỉ có thể do nền oxit có diện tích bề mặt lớn hơn carbon rất nhiều, không liên quan đến tương tác giữa hai pha."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. So với mẫu A, mẫu B làm giảm tỷ lệ suy giảm hoạt tính sau 2000 vòng quét thế bao nhiêu phần trăm?",
+   "code": "DRIVE50DE44KHOAHOC-Q17",
+   "passage": "VẬT LIỆU NỀN NANO TRONG PIN NHIÊN LIỆU HYDRO Trong pin nhiên liệu hydro, năng lượng hóa học được chuyển trực tiếp thành điện năng nhờ các phản ứng điện hóa ở hai điện cực. Hydro bị oxi hóa tại anode, còn oxygen bị khử tại cathode; nếu màng điện phân chỉ cho proton đi qua, phản ứng tổng quát có thể biểu diễn bằng phương trình: 2H2 +O2 →2H2 O Vì sản phẩm chính là nước, pin nhiên liệu hydro có tiềm năng giảm phát thải tại nơi sử dụng, nhưng hiệu quả vận hành còn phụ thuộc đáng kể vào độ bền của các điện cực và chất xúc tác. Platinum là chất xúc tác có hoạt tính cao, song đắt và có thể kết tụ hoặc bị hòa tan khi pin hoạt động lâu trong môi trường điện hóa. Vì vậy, hạt platinum thường được phân tán trên một vật liệu nền có diện tích bề mặt lớn. Carbon đen từng được sử dụng phổ biến nhờ khả năng dẫn điện và giá thành thấp, nhưng độ bền trong môi trường axit và tương tác với platinum còn hạn chế. Vật liệu nền không thay thế vai trò xúc tác của platinum; nó tạo vị trí neo giữ, tăng mức độ phân tán và có thể hỗ trợ truyền electron giữa nền với hạt kim loại. Một hướng nghiên cứu tại Việt Nam là biến tính oxit titan bằng vonfram để tạo vật liệu nano Ti0,7 W0,3 O2 . Theo bài báo, vật liệu có kích thước hạt xấp xỉ 9 nm, diện tích bề mặt riêng gần 230 m2 /g và được tổng hợp bằng phương pháp thủy nhiệt ở 200 ∘ C. Trong thử nghiệm 2000 vòng quét thế, hoạt tính của Pt/Ti0,7 W0,3 O2 giảm khoảng 19%, trong khi hệ Pt/C giảm khoảng 35%. Nhóm nghiên cứu còn đề xuất cơ chế chuyển electron từ nền nano sang platinum, làm tăng tương tác giữa hai thành phần. Kết quả gợi ý tiềm năng cải thiện độ bền xúc tác, nhưng không có nghĩa mọi thành phần oxit đều tự động cho hiệu quả giống nhau; thành phần, mức nạp platinum và điều kiện vận hành vẫn cần được tối ưu. Để luyện tập định lượng, bảng dưới đây mô phỏng bốn mẫu điện cực. Giả sử thể tích khí được đo ở điều kiện tiêu chuẩn, tải platinum được tính theo phần trăm khối lượng nền và hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. Giả định tải Pt được tính theo khối lượng vật liệu nền; hoạt tính ban đầu của mỗi mẫu bằng 100%; thể tích khí đo ở điều kiện tiêu chuẩn với thể tích mol 22,4 L/mol. Các số liệu nguồn trong phần dẫn được giữ theo bài Tia Sáng. Bảng 1. Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Hoạt Diện Hệ số tính còn Thể tích Khối Tải tích bề giữ hoạt Vật liệu lại sau H2 tiêu Mẫu lượng Pt/m mặt tính so nền 2000 thụ (L, nền (g) nền (%) riêng với A vòng đktc) (m2 /g) (lần) (%) A Pt/C 0,80 20 65 230 1,00 4,48 B Pt/Ti0,7 W0,3 O0,80 2 15 81 225 1,25 5,60 C Pt/Ti0,7 Ir0,3 O20,80 16 78 220 1,20 4,48 Pt/Ti0,7 W0,3 O2 D (mẻ tối 0,80 14 83 228 1,28 6,72 ưu) Hình 1. So sánh hoạt tính còn lại sau 2000 vòng của các mẫu Nguồn tham khảo: Tia Sáng: “Tổng hợp vật liệu nền cấu trúc sợi nano” (15/6/2019). https://tiasang.com.vn/tong-hop-vat-lieu-nen-cau-truc-soi-nano-5022173.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Mẫu | Vật liệu nền | Khối lượng nền (g) | Tải Pt/m nền (%) | Hoạt tính còn lại sau 2000 vòng (%) | Diện tích bề mặt riêng (m²/g) | Hệ số giữ hoạt tính so với A (lần) | Thể tích H₂ tiêu thụ (L, đktc) — A | Pt/C | 0,80 | 20 | 65 | 230 | 1,00 | 4,48; B | Pt/Ti₀,₇W₀,₃O₂ | 0,80 | 15 | 81 | 225 | 1,25 | 5,60; C | Pt/Ti₀,₇Ir₀,₃O₂ | 0,80 | 16 | 78 | 220 | 1,20 | 4,48; D | Pt/Ti₀,₇W₀,₃O₂ (mẻ tối ưu) | 0,80 | 14 | 83 | 228 | 1,28 | 6,72.] [Hình 1: biểu đồ so sánh hoạt tính còn lại sau 2000 vòng của các mẫu A–D, số liệu như Bảng 1.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "45,7%"
+    },
+    {
+     "label": "B",
+     "text": "16,0%"
+    },
+    {
+     "label": "C",
+     "text": "19,0%"
+    },
+    {
+     "label": "D",
+     "text": "24,6%"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẫu B, khối lượng vật liệu nền là 0,80 g và tải Pt bằng 15% khối lượng nền. Phần trăm khối lượng Pt trong toàn bộ composite sau khi nạp Pt gần nhất với giá trị nào?",
+   "code": "DRIVE50DE44KHOAHOC-Q18",
+   "passage": "VẬT LIỆU NỀN NANO TRONG PIN NHIÊN LIỆU HYDRO Trong pin nhiên liệu hydro, năng lượng hóa học được chuyển trực tiếp thành điện năng nhờ các phản ứng điện hóa ở hai điện cực. Hydro bị oxi hóa tại anode, còn oxygen bị khử tại cathode; nếu màng điện phân chỉ cho proton đi qua, phản ứng tổng quát có thể biểu diễn bằng phương trình: 2H2 +O2 →2H2 O Vì sản phẩm chính là nước, pin nhiên liệu hydro có tiềm năng giảm phát thải tại nơi sử dụng, nhưng hiệu quả vận hành còn phụ thuộc đáng kể vào độ bền của các điện cực và chất xúc tác. Platinum là chất xúc tác có hoạt tính cao, song đắt và có thể kết tụ hoặc bị hòa tan khi pin hoạt động lâu trong môi trường điện hóa. Vì vậy, hạt platinum thường được phân tán trên một vật liệu nền có diện tích bề mặt lớn. Carbon đen từng được sử dụng phổ biến nhờ khả năng dẫn điện và giá thành thấp, nhưng độ bền trong môi trường axit và tương tác với platinum còn hạn chế. Vật liệu nền không thay thế vai trò xúc tác của platinum; nó tạo vị trí neo giữ, tăng mức độ phân tán và có thể hỗ trợ truyền electron giữa nền với hạt kim loại. Một hướng nghiên cứu tại Việt Nam là biến tính oxit titan bằng vonfram để tạo vật liệu nano Ti0,7 W0,3 O2 . Theo bài báo, vật liệu có kích thước hạt xấp xỉ 9 nm, diện tích bề mặt riêng gần 230 m2 /g và được tổng hợp bằng phương pháp thủy nhiệt ở 200 ∘ C. Trong thử nghiệm 2000 vòng quét thế, hoạt tính của Pt/Ti0,7 W0,3 O2 giảm khoảng 19%, trong khi hệ Pt/C giảm khoảng 35%. Nhóm nghiên cứu còn đề xuất cơ chế chuyển electron từ nền nano sang platinum, làm tăng tương tác giữa hai thành phần. Kết quả gợi ý tiềm năng cải thiện độ bền xúc tác, nhưng không có nghĩa mọi thành phần oxit đều tự động cho hiệu quả giống nhau; thành phần, mức nạp platinum và điều kiện vận hành vẫn cần được tối ưu. Để luyện tập định lượng, bảng dưới đây mô phỏng bốn mẫu điện cực. Giả sử thể tích khí được đo ở điều kiện tiêu chuẩn, tải platinum được tính theo phần trăm khối lượng nền và hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. Giả định tải Pt được tính theo khối lượng vật liệu nền; hoạt tính ban đầu của mỗi mẫu bằng 100%; thể tích khí đo ở điều kiện tiêu chuẩn với thể tích mol 22,4 L/mol. Các số liệu nguồn trong phần dẫn được giữ theo bài Tia Sáng. Bảng 1. Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Hoạt Diện Hệ số tính còn Thể tích Khối Tải tích bề giữ hoạt Vật liệu lại sau H2 tiêu Mẫu lượng Pt/m mặt tính so nền 2000 thụ (L, nền (g) nền (%) riêng với A vòng đktc) (m2 /g) (lần) (%) A Pt/C 0,80 20 65 230 1,00 4,48 B Pt/Ti0,7 W0,3 O0,80 2 15 81 225 1,25 5,60 C Pt/Ti0,7 Ir0,3 O20,80 16 78 220 1,20 4,48 Pt/Ti0,7 W0,3 O2 D (mẻ tối 0,80 14 83 228 1,28 6,72 ưu) Hình 1. So sánh hoạt tính còn lại sau 2000 vòng của các mẫu Nguồn tham khảo: Tia Sáng: “Tổng hợp vật liệu nền cấu trúc sợi nano” (15/6/2019). https://tiasang.com.vn/tong-hop-vat-lieu-nen-cau-truc-soi-nano-5022173.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Mẫu | Vật liệu nền | Khối lượng nền (g) | Tải Pt/m nền (%) | Hoạt tính còn lại sau 2000 vòng (%) | Diện tích bề mặt riêng (m²/g) | Hệ số giữ hoạt tính so với A (lần) | Thể tích H₂ tiêu thụ (L, đktc) — A | Pt/C | 0,80 | 20 | 65 | 230 | 1,00 | 4,48; B | Pt/Ti₀,₇W₀,₃O₂ | 0,80 | 15 | 81 | 225 | 1,25 | 5,60; C | Pt/Ti₀,₇Ir₀,₃O₂ | 0,80 | 16 | 78 | 220 | 1,20 | 4,48; D | Pt/Ti₀,₇W₀,₃O₂ (mẻ tối ưu) | 0,80 | 14 | 83 | 228 | 1,28 | 6,72.] [Hình 1: biểu đồ so sánh hoạt tính còn lại sau 2000 vòng của các mẫu A–D, số liệu như Bảng 1.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "15,0%"
+    },
+    {
+     "label": "B",
+     "text": "12,0%"
+    },
+    {
+     "label": "C",
+     "text": "85,0%"
+    },
+    {
+     "label": "D",
+     "text": "13,0%"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào thông tin về pin nhiên liệu và bảng số liệu, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q19",
+   "passage": "VẬT LIỆU NỀN NANO TRONG PIN NHIÊN LIỆU HYDRO Trong pin nhiên liệu hydro, năng lượng hóa học được chuyển trực tiếp thành điện năng nhờ các phản ứng điện hóa ở hai điện cực. Hydro bị oxi hóa tại anode, còn oxygen bị khử tại cathode; nếu màng điện phân chỉ cho proton đi qua, phản ứng tổng quát có thể biểu diễn bằng phương trình: 2H2 +O2 →2H2 O Vì sản phẩm chính là nước, pin nhiên liệu hydro có tiềm năng giảm phát thải tại nơi sử dụng, nhưng hiệu quả vận hành còn phụ thuộc đáng kể vào độ bền của các điện cực và chất xúc tác. Platinum là chất xúc tác có hoạt tính cao, song đắt và có thể kết tụ hoặc bị hòa tan khi pin hoạt động lâu trong môi trường điện hóa. Vì vậy, hạt platinum thường được phân tán trên một vật liệu nền có diện tích bề mặt lớn. Carbon đen từng được sử dụng phổ biến nhờ khả năng dẫn điện và giá thành thấp, nhưng độ bền trong môi trường axit và tương tác với platinum còn hạn chế. Vật liệu nền không thay thế vai trò xúc tác của platinum; nó tạo vị trí neo giữ, tăng mức độ phân tán và có thể hỗ trợ truyền electron giữa nền với hạt kim loại. Một hướng nghiên cứu tại Việt Nam là biến tính oxit titan bằng vonfram để tạo vật liệu nano Ti0,7 W0,3 O2 . Theo bài báo, vật liệu có kích thước hạt xấp xỉ 9 nm, diện tích bề mặt riêng gần 230 m2 /g và được tổng hợp bằng phương pháp thủy nhiệt ở 200 ∘ C. Trong thử nghiệm 2000 vòng quét thế, hoạt tính của Pt/Ti0,7 W0,3 O2 giảm khoảng 19%, trong khi hệ Pt/C giảm khoảng 35%. Nhóm nghiên cứu còn đề xuất cơ chế chuyển electron từ nền nano sang platinum, làm tăng tương tác giữa hai thành phần. Kết quả gợi ý tiềm năng cải thiện độ bền xúc tác, nhưng không có nghĩa mọi thành phần oxit đều tự động cho hiệu quả giống nhau; thành phần, mức nạp platinum và điều kiện vận hành vẫn cần được tối ưu. Để luyện tập định lượng, bảng dưới đây mô phỏng bốn mẫu điện cực. Giả sử thể tích khí được đo ở điều kiện tiêu chuẩn, tải platinum được tính theo phần trăm khối lượng nền và hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. Giả định tải Pt được tính theo khối lượng vật liệu nền; hoạt tính ban đầu của mỗi mẫu bằng 100%; thể tích khí đo ở điều kiện tiêu chuẩn với thể tích mol 22,4 L/mol. Các số liệu nguồn trong phần dẫn được giữ theo bài Tia Sáng. Bảng 1. Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Hoạt Diện Hệ số tính còn Thể tích Khối Tải tích bề giữ hoạt Vật liệu lại sau H2 tiêu Mẫu lượng Pt/m mặt tính so nền 2000 thụ (L, nền (g) nền (%) riêng với A vòng đktc) (m2 /g) (lần) (%) A Pt/C 0,80 20 65 230 1,00 4,48 B Pt/Ti0,7 W0,3 O0,80 2 15 81 225 1,25 5,60 C Pt/Ti0,7 Ir0,3 O20,80 16 78 220 1,20 4,48 Pt/Ti0,7 W0,3 O2 D (mẻ tối 0,80 14 83 228 1,28 6,72 ưu) Hình 1. So sánh hoạt tính còn lại sau 2000 vòng của các mẫu Nguồn tham khảo: Tia Sáng: “Tổng hợp vật liệu nền cấu trúc sợi nano” (15/6/2019). https://tiasang.com.vn/tong-hop-vat-lieu-nen-cau-truc-soi-nano-5022173.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Mẫu | Vật liệu nền | Khối lượng nền (g) | Tải Pt/m nền (%) | Hoạt tính còn lại sau 2000 vòng (%) | Diện tích bề mặt riêng (m²/g) | Hệ số giữ hoạt tính so với A (lần) | Thể tích H₂ tiêu thụ (L, đktc) — A | Pt/C | 0,80 | 20 | 65 | 230 | 1,00 | 4,48; B | Pt/Ti₀,₇W₀,₃O₂ | 0,80 | 15 | 81 | 225 | 1,25 | 5,60; C | Pt/Ti₀,₇Ir₀,₃O₂ | 0,80 | 16 | 78 | 220 | 1,20 | 4,48; D | Pt/Ti₀,₇W₀,₃O₂ (mẻ tối ưu) | 0,80 | 14 | 83 | 228 | 1,28 | 6,72.] [Hình 1: biểu đồ so sánh hoạt tính còn lại sau 2000 vòng của các mẫu A–D, số liệu như Bảng 1.]",
+   "statements": [
+    "Platinum là pha xúc tác chính, còn vật liệu nền có vai trò hỗ trợ phân tán và neo giữ các hạt platinum.",
+    "Mẫu B còn 81% hoạt tính sau 2000 vòng quét thế, do đó mức suy giảm hoạt tính là 19%.",
+    "Diện tích bề mặt riêng của mẫu B thấp hơn mẫu A nhưng độ giữ hoạt tính cao hơn; vì vậy chỉ riêng diện tích bề mặt chưa đủ giải thích toàn bộ khác biệt về độ bền.",
+    "Phản ứng tổng quát của pin nhiên liệu hydro có sản phẩm chính là khí carbon dioxide."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "drag",
+   "text": "Hoàn thành các giá trị theo phương trình phản ứng của pin nhiên liệu. Mẫu B tiêu thụ 5,60 L khí hydro ở điều kiện tiêu chuẩn. n(H₂) = [[1]]; n(O₂) = [[2]]; n(H₂O) = [[3]].",
+   "code": "DRIVE50DE44KHOAHOC-Q20",
+   "passage": "VẬT LIỆU NỀN NANO TRONG PIN NHIÊN LIỆU HYDRO Trong pin nhiên liệu hydro, năng lượng hóa học được chuyển trực tiếp thành điện năng nhờ các phản ứng điện hóa ở hai điện cực. Hydro bị oxi hóa tại anode, còn oxygen bị khử tại cathode; nếu màng điện phân chỉ cho proton đi qua, phản ứng tổng quát có thể biểu diễn bằng phương trình: 2H2 +O2 →2H2 O Vì sản phẩm chính là nước, pin nhiên liệu hydro có tiềm năng giảm phát thải tại nơi sử dụng, nhưng hiệu quả vận hành còn phụ thuộc đáng kể vào độ bền của các điện cực và chất xúc tác. Platinum là chất xúc tác có hoạt tính cao, song đắt và có thể kết tụ hoặc bị hòa tan khi pin hoạt động lâu trong môi trường điện hóa. Vì vậy, hạt platinum thường được phân tán trên một vật liệu nền có diện tích bề mặt lớn. Carbon đen từng được sử dụng phổ biến nhờ khả năng dẫn điện và giá thành thấp, nhưng độ bền trong môi trường axit và tương tác với platinum còn hạn chế. Vật liệu nền không thay thế vai trò xúc tác của platinum; nó tạo vị trí neo giữ, tăng mức độ phân tán và có thể hỗ trợ truyền electron giữa nền với hạt kim loại. Một hướng nghiên cứu tại Việt Nam là biến tính oxit titan bằng vonfram để tạo vật liệu nano Ti0,7 W0,3 O2 . Theo bài báo, vật liệu có kích thước hạt xấp xỉ 9 nm, diện tích bề mặt riêng gần 230 m2 /g và được tổng hợp bằng phương pháp thủy nhiệt ở 200 ∘ C. Trong thử nghiệm 2000 vòng quét thế, hoạt tính của Pt/Ti0,7 W0,3 O2 giảm khoảng 19%, trong khi hệ Pt/C giảm khoảng 35%. Nhóm nghiên cứu còn đề xuất cơ chế chuyển electron từ nền nano sang platinum, làm tăng tương tác giữa hai thành phần. Kết quả gợi ý tiềm năng cải thiện độ bền xúc tác, nhưng không có nghĩa mọi thành phần oxit đều tự động cho hiệu quả giống nhau; thành phần, mức nạp platinum và điều kiện vận hành vẫn cần được tối ưu. Để luyện tập định lượng, bảng dưới đây mô phỏng bốn mẫu điện cực. Giả sử thể tích khí được đo ở điều kiện tiêu chuẩn, tải platinum được tính theo phần trăm khối lượng nền và hoạt tính ban đầu của mỗi mẫu được quy ước bằng 100%. Giả định tải Pt được tính theo khối lượng vật liệu nền; hoạt tính ban đầu của mỗi mẫu bằng 100%; thể tích khí đo ở điều kiện tiêu chuẩn với thể tích mol 22,4 L/mol. Các số liệu nguồn trong phần dẫn được giữ theo bài Tia Sáng. Bảng 1. Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Hoạt Diện Hệ số tính còn Thể tích Khối Tải tích bề giữ hoạt Vật liệu lại sau H2 tiêu Mẫu lượng Pt/m mặt tính so nền 2000 thụ (L, nền (g) nền (%) riêng với A vòng đktc) (m2 /g) (lần) (%) A Pt/C 0,80 20 65 230 1,00 4,48 B Pt/Ti0,7 W0,3 O0,80 2 15 81 225 1,25 5,60 C Pt/Ti0,7 Ir0,3 O20,80 16 78 220 1,20 4,48 Pt/Ti0,7 W0,3 O2 D (mẻ tối 0,80 14 83 228 1,28 6,72 ưu) Hình 1. So sánh hoạt tính còn lại sau 2000 vòng của các mẫu Nguồn tham khảo: Tia Sáng: “Tổng hợp vật liệu nền cấu trúc sợi nano” (15/6/2019). https://tiasang.com.vn/tong-hop-vat-lieu-nen-cau-truc-soi-nano-5022173.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Số liệu mô phỏng các mẫu điện cực và phép thử pin nhiên liệu. Mẫu | Vật liệu nền | Khối lượng nền (g) | Tải Pt/m nền (%) | Hoạt tính còn lại sau 2000 vòng (%) | Diện tích bề mặt riêng (m²/g) | Hệ số giữ hoạt tính so với A (lần) | Thể tích H₂ tiêu thụ (L, đktc) — A | Pt/C | 0,80 | 20 | 65 | 230 | 1,00 | 4,48; B | Pt/Ti₀,₇W₀,₃O₂ | 0,80 | 15 | 81 | 225 | 1,25 | 5,60; C | Pt/Ti₀,₇Ir₀,₃O₂ | 0,80 | 16 | 78 | 220 | 1,20 | 4,48; D | Pt/Ti₀,₇W₀,₃O₂ (mẻ tối ưu) | 0,80 | 14 | 83 | 228 | 1,28 | 6,72.] [Hình 1: biểu đồ so sánh hoạt tính còn lại sau 2000 vòng của các mẫu A–D, số liệu như Bảng 1.]",
+   "bank": [
+    "0,250 mol",
+    "0,125 mol",
+    "0,500 mol",
+    "0,050 mol",
+    "0,750 mol"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai dung dịch chứa cùng loại sắc tố anthocyanin nhưng có pH khác nhau. Cách giải thích nào phù hợp nhất với cơ chế được mô tả trong ngữ liệu?",
+   "code": "DRIVE50DE44KHOAHOC-Q21",
+   "passage": "ANTHOCYANIN TỪ PHẾ PHẨM NÔNG SẢN TRONG SẢN XUẤT MỰC VẼ Anthocyanin là nhóm sắc tố hữu cơ có trong nhiều loại rau, củ, quả và tạo nên các màu đỏ, tím, xanh hoặc gần như đen. Các phân tử này hấp thụ một phần ánh sáng nhìn thấy; những bước sóng không bị hấp thụ được phản xạ hoặc truyền qua, góp phần tạo nên màu mà mắt quan sát được. Ngoài vai trò sinh học ở thực vật, anthocyanin còn có thể được khai thác làm màu vẽ, mực in và thuốc nhuộm có nguồn gốc tự nhiên. Một đặc điểm quan trọng của anthocyanin là màu sắc phụ thuộc môi trường acid–base. Có thể mô tả giản lược sự cân bằng giữa hai dạng proton hóa và khử proton bằng phương trình: HIn⇌H + +In− Khi nồng độ ion H+ thay đổi, cấu trúc electron của sắc tố thay đổi theo, làm thay đổi bước sóng hấp thụ và màu quan sát được. Dung dịch thường thiên đỏ trong môi trường acid và thiên xanh lam trong môi trường kiềm, nhưng màu trung gian còn phụ thuộc loại anthocyanin và nền dung dịch; vì vậy không thể xem một giá trị pH là quy tắc màu tuyệt đối cho mọi nguyên liệu. Dự án BINKS tại Đà Nẵng khai thác anthocyanin từ phế phẩm nông sản để tạo mực viết và màu vẽ. Quy trình được mô tả gồm thu gom, sơ chế, nghiền, phân loại, chiết bằng dung môi thích hợp như ethanol hoặc methanol, cô đặc, làm khô, kiểm định rồi phối trộn với chất kết dính. Nhóm nghiên cứu phải tối ưu nhiệt độ và pH vì anthocyanin dễ suy giảm hoặc phai màu khi bảo quản. Những hướng ổn định có thể xem xét gồm bao bọc, đồng sắc tố hoặc bổ sung ion kim loại phù hợp; tuy nhiên, công thức cụ thể của BINKS không được công bố. Bài báo cho biết sản phẩm màu vẽ khô nhanh và có mức phai màu thấp trong thử nghiệm của nhóm. Bảng dưới đây là bộ dữ liệu mô phỏng cho bốn nguồn nguyên liệu, nhằm so sánh lượng sắc tố còn lại sau ba tháng. Hiệu suất chiết được tính trên khối lượng chất khô, còn tỷ lệ anthocyanin là phần trăm khối lượng trong chất chiết khô. Giả định hiệu suất chiết tính trên khối lượng chất khô; phần trăm anthocyanin tính trên chất chiết khô; tỷ lệ còn lại sau ba tháng được áp dụng cho khối lượng anthocyanin ban đầu. Bảng 2. Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Anthocya Khối nin còn Hiệu suất Anthocya Anthocya lượng lại trên 1 Chất khô chiết khô nin trong nin còn Mẫu nguyên liệu nguyên kg (%) trên chất chất chiết lại sau 3 liệu ướt nguyên khô (%) (%) tháng (%) (kg) liệu ướt (g/kg) P 2,00 20 1,2 35 90 0,756 Q 2,50 12 1,5 40 85 0,612 R 1,80 25 1,0 50 80 1,000 S 1,20 18 2,0 30 95 1,026 Hình 2. So sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu Nguồn tham khảo: Tia Sáng: “BINKS - Tạo mực vẽ từ rau củ quả dư thừa” (19/9/2024). https://tiasang.com.vn/binks-tao-muc-ve-tu-rau-cu-qua-du-thua-5037093.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Mẫu nguyên liệu | Khối lượng nguyên liệu ướt (kg) | Chất khô (%) | Hiệu suất chiết khô trên chất khô (%) | Anthocyanin trong chất chiết (%) | Anthocyanin còn lại sau 3 tháng (%) | Anthocyanin còn lại trên 1 kg nguyên liệu ướt (g/kg) — P | 2,00 | 20 | 1,2 | 35 | 90 | 0,756; Q | 2,50 | 12 | 1,5 | 40 | 85 | 0,612; R | 1,80 | 25 | 1,0 | 50 | 80 | 1,000; S | 1,20 | 18 | 2,0 | 30 | 95 | 1,026.] [Hình 2: biểu đồ so sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu, số liệu như Bảng 2.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "pH chỉ làm thay đổi lượng dung môi bay hơi, còn trạng thái electron của sắc tố không đổi."
+    },
+    {
+     "label": "B",
+     "text": "Trao đổi proton làm thay đổi cấu trúc electron của anthocyanin, từ đó làm dịch chuyển bước sóng hấp thụ và màu quan sát được."
+    },
+    {
+     "label": "C",
+     "text": "Ở pH lớn hơn 7, mọi anthocyanin đều chuyển thành cùng một hợp chất xanh lam có cấu trúc không phụ thuộc nguyên liệu."
+    },
+    {
+     "label": "D",
+     "text": "Thay đổi pH chứng minh phân tử anthocyanin bị phân hủy hoàn toàn và không thể trở lại trạng thái ban đầu."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Với mẫu Q, khối lượng nguyên liệu ướt là 2,50 kg. Tính khối lượng anthocyanin còn lại sau ba tháng.",
+   "code": "DRIVE50DE44KHOAHOC-Q22",
+   "passage": "ANTHOCYANIN TỪ PHẾ PHẨM NÔNG SẢN TRONG SẢN XUẤT MỰC VẼ Anthocyanin là nhóm sắc tố hữu cơ có trong nhiều loại rau, củ, quả và tạo nên các màu đỏ, tím, xanh hoặc gần như đen. Các phân tử này hấp thụ một phần ánh sáng nhìn thấy; những bước sóng không bị hấp thụ được phản xạ hoặc truyền qua, góp phần tạo nên màu mà mắt quan sát được. Ngoài vai trò sinh học ở thực vật, anthocyanin còn có thể được khai thác làm màu vẽ, mực in và thuốc nhuộm có nguồn gốc tự nhiên. Một đặc điểm quan trọng của anthocyanin là màu sắc phụ thuộc môi trường acid–base. Có thể mô tả giản lược sự cân bằng giữa hai dạng proton hóa và khử proton bằng phương trình: HIn⇌H + +In− Khi nồng độ ion H+ thay đổi, cấu trúc electron của sắc tố thay đổi theo, làm thay đổi bước sóng hấp thụ và màu quan sát được. Dung dịch thường thiên đỏ trong môi trường acid và thiên xanh lam trong môi trường kiềm, nhưng màu trung gian còn phụ thuộc loại anthocyanin và nền dung dịch; vì vậy không thể xem một giá trị pH là quy tắc màu tuyệt đối cho mọi nguyên liệu. Dự án BINKS tại Đà Nẵng khai thác anthocyanin từ phế phẩm nông sản để tạo mực viết và màu vẽ. Quy trình được mô tả gồm thu gom, sơ chế, nghiền, phân loại, chiết bằng dung môi thích hợp như ethanol hoặc methanol, cô đặc, làm khô, kiểm định rồi phối trộn với chất kết dính. Nhóm nghiên cứu phải tối ưu nhiệt độ và pH vì anthocyanin dễ suy giảm hoặc phai màu khi bảo quản. Những hướng ổn định có thể xem xét gồm bao bọc, đồng sắc tố hoặc bổ sung ion kim loại phù hợp; tuy nhiên, công thức cụ thể của BINKS không được công bố. Bài báo cho biết sản phẩm màu vẽ khô nhanh và có mức phai màu thấp trong thử nghiệm của nhóm. Bảng dưới đây là bộ dữ liệu mô phỏng cho bốn nguồn nguyên liệu, nhằm so sánh lượng sắc tố còn lại sau ba tháng. Hiệu suất chiết được tính trên khối lượng chất khô, còn tỷ lệ anthocyanin là phần trăm khối lượng trong chất chiết khô. Giả định hiệu suất chiết tính trên khối lượng chất khô; phần trăm anthocyanin tính trên chất chiết khô; tỷ lệ còn lại sau ba tháng được áp dụng cho khối lượng anthocyanin ban đầu. Bảng 2. Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Anthocya Khối nin còn Hiệu suất Anthocya Anthocya lượng lại trên 1 Chất khô chiết khô nin trong nin còn Mẫu nguyên liệu nguyên kg (%) trên chất chất chiết lại sau 3 liệu ướt nguyên khô (%) (%) tháng (%) (kg) liệu ướt (g/kg) P 2,00 20 1,2 35 90 0,756 Q 2,50 12 1,5 40 85 0,612 R 1,80 25 1,0 50 80 1,000 S 1,20 18 2,0 30 95 1,026 Hình 2. So sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu Nguồn tham khảo: Tia Sáng: “BINKS - Tạo mực vẽ từ rau củ quả dư thừa” (19/9/2024). https://tiasang.com.vn/binks-tao-muc-ve-tu-rau-cu-qua-du-thua-5037093.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Mẫu nguyên liệu | Khối lượng nguyên liệu ướt (kg) | Chất khô (%) | Hiệu suất chiết khô trên chất khô (%) | Anthocyanin trong chất chiết (%) | Anthocyanin còn lại sau 3 tháng (%) | Anthocyanin còn lại trên 1 kg nguyên liệu ướt (g/kg) — P | 2,00 | 20 | 1,2 | 35 | 90 | 0,756; Q | 2,50 | 12 | 1,5 | 40 | 85 | 0,612; R | 1,80 | 25 | 1,0 | 50 | 80 | 1,000; S | 1,20 | 18 | 2,0 | 30 | 95 | 1,026.] [Hình 2: biểu đồ so sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu, số liệu như Bảng 2.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,80 g"
+    },
+    {
+     "label": "B",
+     "text": "4,50 g"
+    },
+    {
+     "label": "C",
+     "text": "1,53 g"
+    },
+    {
+     "label": "D",
+     "text": "2,25 g"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét lượng anthocyanin còn lại sau ba tháng trên mỗi kilogram nguyên liệu ướt, nguồn nguyên liệu nào cho giá trị cao nhất?",
+   "code": "DRIVE50DE44KHOAHOC-Q23",
+   "passage": "ANTHOCYANIN TỪ PHẾ PHẨM NÔNG SẢN TRONG SẢN XUẤT MỰC VẼ Anthocyanin là nhóm sắc tố hữu cơ có trong nhiều loại rau, củ, quả và tạo nên các màu đỏ, tím, xanh hoặc gần như đen. Các phân tử này hấp thụ một phần ánh sáng nhìn thấy; những bước sóng không bị hấp thụ được phản xạ hoặc truyền qua, góp phần tạo nên màu mà mắt quan sát được. Ngoài vai trò sinh học ở thực vật, anthocyanin còn có thể được khai thác làm màu vẽ, mực in và thuốc nhuộm có nguồn gốc tự nhiên. Một đặc điểm quan trọng của anthocyanin là màu sắc phụ thuộc môi trường acid–base. Có thể mô tả giản lược sự cân bằng giữa hai dạng proton hóa và khử proton bằng phương trình: HIn⇌H + +In− Khi nồng độ ion H+ thay đổi, cấu trúc electron của sắc tố thay đổi theo, làm thay đổi bước sóng hấp thụ và màu quan sát được. Dung dịch thường thiên đỏ trong môi trường acid và thiên xanh lam trong môi trường kiềm, nhưng màu trung gian còn phụ thuộc loại anthocyanin và nền dung dịch; vì vậy không thể xem một giá trị pH là quy tắc màu tuyệt đối cho mọi nguyên liệu. Dự án BINKS tại Đà Nẵng khai thác anthocyanin từ phế phẩm nông sản để tạo mực viết và màu vẽ. Quy trình được mô tả gồm thu gom, sơ chế, nghiền, phân loại, chiết bằng dung môi thích hợp như ethanol hoặc methanol, cô đặc, làm khô, kiểm định rồi phối trộn với chất kết dính. Nhóm nghiên cứu phải tối ưu nhiệt độ và pH vì anthocyanin dễ suy giảm hoặc phai màu khi bảo quản. Những hướng ổn định có thể xem xét gồm bao bọc, đồng sắc tố hoặc bổ sung ion kim loại phù hợp; tuy nhiên, công thức cụ thể của BINKS không được công bố. Bài báo cho biết sản phẩm màu vẽ khô nhanh và có mức phai màu thấp trong thử nghiệm của nhóm. Bảng dưới đây là bộ dữ liệu mô phỏng cho bốn nguồn nguyên liệu, nhằm so sánh lượng sắc tố còn lại sau ba tháng. Hiệu suất chiết được tính trên khối lượng chất khô, còn tỷ lệ anthocyanin là phần trăm khối lượng trong chất chiết khô. Giả định hiệu suất chiết tính trên khối lượng chất khô; phần trăm anthocyanin tính trên chất chiết khô; tỷ lệ còn lại sau ba tháng được áp dụng cho khối lượng anthocyanin ban đầu. Bảng 2. Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Anthocya Khối nin còn Hiệu suất Anthocya Anthocya lượng lại trên 1 Chất khô chiết khô nin trong nin còn Mẫu nguyên liệu nguyên kg (%) trên chất chất chiết lại sau 3 liệu ướt nguyên khô (%) (%) tháng (%) (kg) liệu ướt (g/kg) P 2,00 20 1,2 35 90 0,756 Q 2,50 12 1,5 40 85 0,612 R 1,80 25 1,0 50 80 1,000 S 1,20 18 2,0 30 95 1,026 Hình 2. So sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu Nguồn tham khảo: Tia Sáng: “BINKS - Tạo mực vẽ từ rau củ quả dư thừa” (19/9/2024). https://tiasang.com.vn/binks-tao-muc-ve-tu-rau-cu-qua-du-thua-5037093.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Mẫu nguyên liệu | Khối lượng nguyên liệu ướt (kg) | Chất khô (%) | Hiệu suất chiết khô trên chất khô (%) | Anthocyanin trong chất chiết (%) | Anthocyanin còn lại sau 3 tháng (%) | Anthocyanin còn lại trên 1 kg nguyên liệu ướt (g/kg) — P | 2,00 | 20 | 1,2 | 35 | 90 | 0,756; Q | 2,50 | 12 | 1,5 | 40 | 85 | 0,612; R | 1,80 | 25 | 1,0 | 50 | 80 | 1,000; S | 1,20 | 18 | 2,0 | 30 | 95 | 1,026.] [Hình 2: biểu đồ so sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu, số liệu như Bảng 2.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu S."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu R."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu P."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu Q."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào cơ chế anthocyanin và các số liệu trong bảng, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q24",
+   "passage": "ANTHOCYANIN TỪ PHẾ PHẨM NÔNG SẢN TRONG SẢN XUẤT MỰC VẼ Anthocyanin là nhóm sắc tố hữu cơ có trong nhiều loại rau, củ, quả và tạo nên các màu đỏ, tím, xanh hoặc gần như đen. Các phân tử này hấp thụ một phần ánh sáng nhìn thấy; những bước sóng không bị hấp thụ được phản xạ hoặc truyền qua, góp phần tạo nên màu mà mắt quan sát được. Ngoài vai trò sinh học ở thực vật, anthocyanin còn có thể được khai thác làm màu vẽ, mực in và thuốc nhuộm có nguồn gốc tự nhiên. Một đặc điểm quan trọng của anthocyanin là màu sắc phụ thuộc môi trường acid–base. Có thể mô tả giản lược sự cân bằng giữa hai dạng proton hóa và khử proton bằng phương trình: HIn⇌H + +In− Khi nồng độ ion H+ thay đổi, cấu trúc electron của sắc tố thay đổi theo, làm thay đổi bước sóng hấp thụ và màu quan sát được. Dung dịch thường thiên đỏ trong môi trường acid và thiên xanh lam trong môi trường kiềm, nhưng màu trung gian còn phụ thuộc loại anthocyanin và nền dung dịch; vì vậy không thể xem một giá trị pH là quy tắc màu tuyệt đối cho mọi nguyên liệu. Dự án BINKS tại Đà Nẵng khai thác anthocyanin từ phế phẩm nông sản để tạo mực viết và màu vẽ. Quy trình được mô tả gồm thu gom, sơ chế, nghiền, phân loại, chiết bằng dung môi thích hợp như ethanol hoặc methanol, cô đặc, làm khô, kiểm định rồi phối trộn với chất kết dính. Nhóm nghiên cứu phải tối ưu nhiệt độ và pH vì anthocyanin dễ suy giảm hoặc phai màu khi bảo quản. Những hướng ổn định có thể xem xét gồm bao bọc, đồng sắc tố hoặc bổ sung ion kim loại phù hợp; tuy nhiên, công thức cụ thể của BINKS không được công bố. Bài báo cho biết sản phẩm màu vẽ khô nhanh và có mức phai màu thấp trong thử nghiệm của nhóm. Bảng dưới đây là bộ dữ liệu mô phỏng cho bốn nguồn nguyên liệu, nhằm so sánh lượng sắc tố còn lại sau ba tháng. Hiệu suất chiết được tính trên khối lượng chất khô, còn tỷ lệ anthocyanin là phần trăm khối lượng trong chất chiết khô. Giả định hiệu suất chiết tính trên khối lượng chất khô; phần trăm anthocyanin tính trên chất chiết khô; tỷ lệ còn lại sau ba tháng được áp dụng cho khối lượng anthocyanin ban đầu. Bảng 2. Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Anthocya Khối nin còn Hiệu suất Anthocya Anthocya lượng lại trên 1 Chất khô chiết khô nin trong nin còn Mẫu nguyên liệu nguyên kg (%) trên chất chất chiết lại sau 3 liệu ướt nguyên khô (%) (%) tháng (%) (kg) liệu ướt (g/kg) P 2,00 20 1,2 35 90 0,756 Q 2,50 12 1,5 40 85 0,612 R 1,80 25 1,0 50 80 1,000 S 1,20 18 2,0 30 95 1,026 Hình 2. So sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu Nguồn tham khảo: Tia Sáng: “BINKS - Tạo mực vẽ từ rau củ quả dư thừa” (19/9/2024). https://tiasang.com.vn/binks-tao-muc-ve-tu-rau-cu-qua-du-thua-5037093.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Mẫu nguyên liệu | Khối lượng nguyên liệu ướt (kg) | Chất khô (%) | Hiệu suất chiết khô trên chất khô (%) | Anthocyanin trong chất chiết (%) | Anthocyanin còn lại sau 3 tháng (%) | Anthocyanin còn lại trên 1 kg nguyên liệu ướt (g/kg) — P | 2,00 | 20 | 1,2 | 35 | 90 | 0,756; Q | 2,50 | 12 | 1,5 | 40 | 85 | 0,612; R | 1,80 | 25 | 1,0 | 50 | 80 | 1,000; S | 1,20 | 18 | 2,0 | 30 | 95 | 1,026.] [Hình 2: biểu đồ so sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu, số liệu như Bảng 2.]",
+   "statements": [
+    "Ở mẫu Q, khối lượng chất khô thu được từ nguyên liệu ban đầu là 300 g và khối lượng chất chiết khô là 4,50 g.",
+    "Chỉ cần pH lớn hơn 7 thì mọi loại anthocyanin trong mọi nền dung dịch đều bắt buộc có màu xanh lam thuần khiết.",
+    "Thêm giấm làm môi trường acid hơn, tăng nồng độ ion hydrogen và thường làm dung dịch anthocyanin chuyển về sắc đỏ hoặc hồng.",
+    "Ở mẫu S, con số 95% biểu thị tỷ lệ anthocyanin còn lại sau ba tháng, không phải tỷ lệ khối lượng anthocyanin so với nguyên liệu ướt ban đầu."
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Với mẫu R, hoàn thành chuỗi tính toán từ nguyên liệu ướt đến lượng anthocyanin còn lại sau ba tháng. m(chất khô) = [[1]]; m(chất chiết) = [[2]]; m(anthocyanin còn lại) = [[3]].",
+   "code": "DRIVE50DE44KHOAHOC-Q25",
+   "passage": "ANTHOCYANIN TỪ PHẾ PHẨM NÔNG SẢN TRONG SẢN XUẤT MỰC VẼ Anthocyanin là nhóm sắc tố hữu cơ có trong nhiều loại rau, củ, quả và tạo nên các màu đỏ, tím, xanh hoặc gần như đen. Các phân tử này hấp thụ một phần ánh sáng nhìn thấy; những bước sóng không bị hấp thụ được phản xạ hoặc truyền qua, góp phần tạo nên màu mà mắt quan sát được. Ngoài vai trò sinh học ở thực vật, anthocyanin còn có thể được khai thác làm màu vẽ, mực in và thuốc nhuộm có nguồn gốc tự nhiên. Một đặc điểm quan trọng của anthocyanin là màu sắc phụ thuộc môi trường acid–base. Có thể mô tả giản lược sự cân bằng giữa hai dạng proton hóa và khử proton bằng phương trình: HIn⇌H + +In− Khi nồng độ ion H+ thay đổi, cấu trúc electron của sắc tố thay đổi theo, làm thay đổi bước sóng hấp thụ và màu quan sát được. Dung dịch thường thiên đỏ trong môi trường acid và thiên xanh lam trong môi trường kiềm, nhưng màu trung gian còn phụ thuộc loại anthocyanin và nền dung dịch; vì vậy không thể xem một giá trị pH là quy tắc màu tuyệt đối cho mọi nguyên liệu. Dự án BINKS tại Đà Nẵng khai thác anthocyanin từ phế phẩm nông sản để tạo mực viết và màu vẽ. Quy trình được mô tả gồm thu gom, sơ chế, nghiền, phân loại, chiết bằng dung môi thích hợp như ethanol hoặc methanol, cô đặc, làm khô, kiểm định rồi phối trộn với chất kết dính. Nhóm nghiên cứu phải tối ưu nhiệt độ và pH vì anthocyanin dễ suy giảm hoặc phai màu khi bảo quản. Những hướng ổn định có thể xem xét gồm bao bọc, đồng sắc tố hoặc bổ sung ion kim loại phù hợp; tuy nhiên, công thức cụ thể của BINKS không được công bố. Bài báo cho biết sản phẩm màu vẽ khô nhanh và có mức phai màu thấp trong thử nghiệm của nhóm. Bảng dưới đây là bộ dữ liệu mô phỏng cho bốn nguồn nguyên liệu, nhằm so sánh lượng sắc tố còn lại sau ba tháng. Hiệu suất chiết được tính trên khối lượng chất khô, còn tỷ lệ anthocyanin là phần trăm khối lượng trong chất chiết khô. Giả định hiệu suất chiết tính trên khối lượng chất khô; phần trăm anthocyanin tính trên chất chiết khô; tỷ lệ còn lại sau ba tháng được áp dụng cho khối lượng anthocyanin ban đầu. Bảng 2. Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Anthocya Khối nin còn Hiệu suất Anthocya Anthocya lượng lại trên 1 Chất khô chiết khô nin trong nin còn Mẫu nguyên liệu nguyên kg (%) trên chất chất chiết lại sau 3 liệu ướt nguyên khô (%) (%) tháng (%) (kg) liệu ướt (g/kg) P 2,00 20 1,2 35 90 0,756 Q 2,50 12 1,5 40 85 0,612 R 1,80 25 1,0 50 80 1,000 S 1,20 18 2,0 30 95 1,026 Hình 2. So sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu Nguồn tham khảo: Tia Sáng: “BINKS - Tạo mực vẽ từ rau củ quả dư thừa” (19/9/2024). https://tiasang.com.vn/binks-tao-muc-ve-tu-rau-cu-qua-du-thua-5037093.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: Số liệu mô phỏng hiệu suất thu hồi và độ bền anthocyanin của bốn nguồn phế phẩm. Mẫu nguyên liệu | Khối lượng nguyên liệu ướt (kg) | Chất khô (%) | Hiệu suất chiết khô trên chất khô (%) | Anthocyanin trong chất chiết (%) | Anthocyanin còn lại sau 3 tháng (%) | Anthocyanin còn lại trên 1 kg nguyên liệu ướt (g/kg) — P | 2,00 | 20 | 1,2 | 35 | 90 | 0,756; Q | 2,50 | 12 | 1,5 | 40 | 85 | 0,612; R | 1,80 | 25 | 1,0 | 50 | 80 | 1,000; S | 1,20 | 18 | 2,0 | 30 | 95 | 1,026.] [Hình 2: biểu đồ so sánh anthocyanin còn lại sau 3 tháng của các mẫu nguyên liệu, số liệu như Bảng 2.]",
+   "bank": [
+    "450 g",
+    "4,50 g",
+    "1,80 g",
+    "2,25 g",
+    "80%",
+    "50%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ thông tin về quá trình xử lý vụn tổ yến, nhận định nào giải thích đúng nhất sự gia tăng hàm lượng amino acid sau khi sử dụng enzyme protease?",
+   "code": "DRIVE50DE44KHOAHOC-Q26",
+   "passage": "ỨNG DỤNG ENZYME TẠO NGUYÊN LIỆU MỸ PHẨM TỪ PHỤ PHẨM NÔNG NGHIỆP Ngành công nghiệp mỹ phẩm sử dụng nhiều nguyên liệu có nguồn gốc từ protein, amino acid và các hợp chất có hoạt tính sinh học. Trong khi đó, Việt Nam có nguồn phụ phẩm nông nghiệp, chăn nuôi và thủy sản khá lớn, bao gồm vụn tổ yến, da cá, da ếch và mật rỉ đường. Thay vì thải bỏ, các phụ phẩm này có thể trở thành nguồn nguyên liệu đầu vào cho những quy trình sản xuất hóa học và sinh học có giá trị gia tăng. Theo một nghiên cứu được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Công ty TNHH Bio Nông Lâm đã ứng dụng công nghệ enzyme để khai thác các thành phần có ích từ những nguồn phụ phẩm trên. Cụ thể, enzyme protease được sử dụng để thủy phân protein trong vụn tổ yến, thu dịch chứa amino acid. Về bản chất, protease xúc tác quá trình phân cắt liên kết peptide trong phân tử protein, tạo ra các peptide ngắn hơn và amino acid tự do. Có thể mô tả giản lược quá trình này bằng phương trình: protease R1 CO−NH−R2 +H2 O → R1 COOH+H2 N−R2 Trong thí nghiệm được công bố, nhóm nghiên cứu khảo sát quá trình thủy phân ở nhiệt độ 50−60 ∘ C, thời gian 60−90 phút, pH 6−7 và tốc độ khuấy 1200−1800 vòng/phút. Kết quả phân tích cho thấy hàm lượng amino acid tổng tăng từ 54 μg/mL trước thủy phân lên 82 μg/mL sau thủy phân. Dịch thu được đáp ứng giới hạn vi khuẩn và nấm mốc theo quy định của Bộ Y tế. Khi thử nghiệm bổ sung vào kem dưỡng da, dịch amino acid từ vụn tổ yến cho thấy khả năng ứng dụng làm nguyên liệu mỹ phẩm. Các amino acid có thể góp phần duy trì độ ẩm, hỗ trợ hoạt động của những chất cấp ẩm khác và bảo vệ da trước một số tác nhân môi trường. Ngoài nguồn amino acid từ tổ yến, nhóm nghiên cứu còn phát triển quy trình tách chiết collagen từ da ếch hoặc da cá và sản xuất chất hoạt động bề mặt Sophorolipids từ mật rỉ đường thông qua quá trình lên men với nấm men Candida bombicola. Sophorolipids có khả năng tham gia vào các hệ nhũ hóa, trong khi collagen và amino acid có thể được sử dụng làm thành phần chức năng trong các sản phẩm chăm sóc da. Như vậy, cùng một nguồn phụ phẩm có thể được chuyển hóa thành nhiều loại nguyên liệu có giá trị, tùy thuộc vào thành phần hóa học và công nghệ xử lý thích hợp. Để nghiên cứu sâu hơn quá trình thu hồi amino acid, bảng dưới đây mô phỏng bốn mẻ thủy phân. Các mẫu dịch sau thủy phân được pha loãng trước khi phân tích. Khi tính khối lượng amino acid trong toàn bộ dịch, cần hiệu chỉnh hệ số pha loãng và đổi đúng đơn vị thể tích, khối lượng. Trong mô hình định lượng tiếp theo, hỗn hợp amino acid được quy đổi thành một chất đại diện có khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl có khả năng phản ứng với sodium hydroxide theo tỉ lệ mol 1:1. H2 N−R−COOH+NaOH→H2 N−R−COONa+H2 O Dữ liệu 54 và 82 µg/mL trong phần dẫn được lấy theo kết quả được bài báo công bố. Khi tính toán, giả sử nồng độ đo được là nồng độ của mẫu đã pha loãng; khối lượng amino acid trong toàn bộ dịch bằng nồng độ đo nhân hệ số pha loãng và thể tích dịch. Hỗn hợp amino acid được quy đổi theo khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl phản ứng với NaOH theo tỉ lệ mol 1:1. NaOH kỹ thuật ở câu 13 có độ tinh khiết 90%. Bảng 3. Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Nồng độ Nồng độ Khối lượng Thể tích amino acid amino acid Tỷ lệ tăng Mẻ vụn tổ yến dịch thủy trước thủy sau thủy nồng độ (%) (g) phân (mL) phân phân (µg/mL) (µg/mL) P 100 500 50 70 40,0 Q 120 600 54 82 51,9 R 150 750 52 78 50,0 S 180 900 60 80 33,3 Hình 3. So sánh nồng độ amino acid sau thủy phân của các mẻ Nguồn tham khảo: Tia Sáng: “Sản xuất nguyên liệu mỹ phẩm từ phế thải nông nghiệp” (26/11/2021). https://tiasang.com.vn/san-xuat-nguyen-lieu-my-pham-tu-phe-thai-nong-nghiep- 5030094.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Mẻ | Khối lượng vụn tổ yến (g) | Thể tích dịch thủy phân (mL) | Nồng độ amino acid trước thủy phân (µg/mL) | Nồng độ amino acid sau thủy phân (µg/mL) | Tỷ lệ tăng nồng độ (%) — P | 100 | 500 | 50 | 70 | 40,0; Q | 120 | 600 | 54 | 82 | 51,9; R | 150 | 750 | 52 | 78 | 50,0; S | 180 | 900 | 60 | 80 | 33,3.] [Hình 3: biểu đồ so sánh nồng độ amino acid sau thủy phân của các mẻ, số liệu như Bảng 3.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Protease xúc tác thủy phân liên kết peptide, làm tăng lượng peptide ngắn và amino acid tự do trong dịch."
+    },
+    {
+     "label": "B",
+     "text": "Protease xúc tác phản ứng oxi hóa protein, chuyển toàn bộ nguyên tử carbon thành carbon dioxide và giải phóng amino acid."
+    },
+    {
+     "label": "C",
+     "text": "Protease xúc tác phản ứng trùng hợp amino acid thành protein mới có khả năng tan hoàn toàn trong nước."
+    },
+    {
+     "label": "D",
+     "text": "Protease chỉ làm thay đổi pH dung dịch, không tham gia vào quá trình biến đổi liên kết hóa học trong protein."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo kết quả được nêu trong bài báo, nồng độ amino acid tổng tăng từ 54 μg/mL lên 82 μg/mL. Tỷ lệ tăng tương đối của nồng độ amino acid sau thủy phân so với trước thủy phân gần nhất với giá trị nào?",
+   "code": "DRIVE50DE44KHOAHOC-Q27",
+   "passage": "ỨNG DỤNG ENZYME TẠO NGUYÊN LIỆU MỸ PHẨM TỪ PHỤ PHẨM NÔNG NGHIỆP Ngành công nghiệp mỹ phẩm sử dụng nhiều nguyên liệu có nguồn gốc từ protein, amino acid và các hợp chất có hoạt tính sinh học. Trong khi đó, Việt Nam có nguồn phụ phẩm nông nghiệp, chăn nuôi và thủy sản khá lớn, bao gồm vụn tổ yến, da cá, da ếch và mật rỉ đường. Thay vì thải bỏ, các phụ phẩm này có thể trở thành nguồn nguyên liệu đầu vào cho những quy trình sản xuất hóa học và sinh học có giá trị gia tăng. Theo một nghiên cứu được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Công ty TNHH Bio Nông Lâm đã ứng dụng công nghệ enzyme để khai thác các thành phần có ích từ những nguồn phụ phẩm trên. Cụ thể, enzyme protease được sử dụng để thủy phân protein trong vụn tổ yến, thu dịch chứa amino acid. Về bản chất, protease xúc tác quá trình phân cắt liên kết peptide trong phân tử protein, tạo ra các peptide ngắn hơn và amino acid tự do. Có thể mô tả giản lược quá trình này bằng phương trình: protease R1 CO−NH−R2 +H2 O → R1 COOH+H2 N−R2 Trong thí nghiệm được công bố, nhóm nghiên cứu khảo sát quá trình thủy phân ở nhiệt độ 50−60 ∘ C, thời gian 60−90 phút, pH 6−7 và tốc độ khuấy 1200−1800 vòng/phút. Kết quả phân tích cho thấy hàm lượng amino acid tổng tăng từ 54 μg/mL trước thủy phân lên 82 μg/mL sau thủy phân. Dịch thu được đáp ứng giới hạn vi khuẩn và nấm mốc theo quy định của Bộ Y tế. Khi thử nghiệm bổ sung vào kem dưỡng da, dịch amino acid từ vụn tổ yến cho thấy khả năng ứng dụng làm nguyên liệu mỹ phẩm. Các amino acid có thể góp phần duy trì độ ẩm, hỗ trợ hoạt động của những chất cấp ẩm khác và bảo vệ da trước một số tác nhân môi trường. Ngoài nguồn amino acid từ tổ yến, nhóm nghiên cứu còn phát triển quy trình tách chiết collagen từ da ếch hoặc da cá và sản xuất chất hoạt động bề mặt Sophorolipids từ mật rỉ đường thông qua quá trình lên men với nấm men Candida bombicola. Sophorolipids có khả năng tham gia vào các hệ nhũ hóa, trong khi collagen và amino acid có thể được sử dụng làm thành phần chức năng trong các sản phẩm chăm sóc da. Như vậy, cùng một nguồn phụ phẩm có thể được chuyển hóa thành nhiều loại nguyên liệu có giá trị, tùy thuộc vào thành phần hóa học và công nghệ xử lý thích hợp. Để nghiên cứu sâu hơn quá trình thu hồi amino acid, bảng dưới đây mô phỏng bốn mẻ thủy phân. Các mẫu dịch sau thủy phân được pha loãng trước khi phân tích. Khi tính khối lượng amino acid trong toàn bộ dịch, cần hiệu chỉnh hệ số pha loãng và đổi đúng đơn vị thể tích, khối lượng. Trong mô hình định lượng tiếp theo, hỗn hợp amino acid được quy đổi thành một chất đại diện có khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl có khả năng phản ứng với sodium hydroxide theo tỉ lệ mol 1:1. H2 N−R−COOH+NaOH→H2 N−R−COONa+H2 O Dữ liệu 54 và 82 µg/mL trong phần dẫn được lấy theo kết quả được bài báo công bố. Khi tính toán, giả sử nồng độ đo được là nồng độ của mẫu đã pha loãng; khối lượng amino acid trong toàn bộ dịch bằng nồng độ đo nhân hệ số pha loãng và thể tích dịch. Hỗn hợp amino acid được quy đổi theo khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl phản ứng với NaOH theo tỉ lệ mol 1:1. NaOH kỹ thuật ở câu 13 có độ tinh khiết 90%. Bảng 3. Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Nồng độ Nồng độ Khối lượng Thể tích amino acid amino acid Tỷ lệ tăng Mẻ vụn tổ yến dịch thủy trước thủy sau thủy nồng độ (%) (g) phân (mL) phân phân (µg/mL) (µg/mL) P 100 500 50 70 40,0 Q 120 600 54 82 51,9 R 150 750 52 78 50,0 S 180 900 60 80 33,3 Hình 3. So sánh nồng độ amino acid sau thủy phân của các mẻ Nguồn tham khảo: Tia Sáng: “Sản xuất nguyên liệu mỹ phẩm từ phế thải nông nghiệp” (26/11/2021). https://tiasang.com.vn/san-xuat-nguyen-lieu-my-pham-tu-phe-thai-nong-nghiep- 5030094.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Mẻ | Khối lượng vụn tổ yến (g) | Thể tích dịch thủy phân (mL) | Nồng độ amino acid trước thủy phân (µg/mL) | Nồng độ amino acid sau thủy phân (µg/mL) | Tỷ lệ tăng nồng độ (%) — P | 100 | 500 | 50 | 70 | 40,0; Q | 120 | 600 | 54 | 82 | 51,9; R | 150 | 750 | 52 | 78 | 50,0; S | 180 | 900 | 60 | 80 | 33,3.] [Hình 3: biểu đồ so sánh nồng độ amino acid sau thủy phân của các mẻ, số liệu như Bảng 3.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "28,0%"
+    },
+    {
+     "label": "B",
+     "text": "34,1%"
+    },
+    {
+     "label": "C",
+     "text": "64,0%"
+    },
+    {
+     "label": "D",
+     "text": "51,9%"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẻ Q trong bảng. Toàn bộ dịch thủy phân được sử dụng để trung hòa amino acid bằng NaOH kỹ thuật có độ tinh khiết 90%. Mẫu phân tích đã được pha loãng 500 lần. Biết khối lượng mol trung bình của amino acid là 110 g/mol và mỗi phân tử amino acid phản ứng với một phân tử NaOH. Khối lượng NaOH kỹ thuật tối thiểu cần dùng để trung hòa toàn bộ amino acid trong mẻ Q gần nhất với giá trị nào?",
+   "code": "DRIVE50DE44KHOAHOC-Q28",
+   "passage": "ỨNG DỤNG ENZYME TẠO NGUYÊN LIỆU MỸ PHẨM TỪ PHỤ PHẨM NÔNG NGHIỆP Ngành công nghiệp mỹ phẩm sử dụng nhiều nguyên liệu có nguồn gốc từ protein, amino acid và các hợp chất có hoạt tính sinh học. Trong khi đó, Việt Nam có nguồn phụ phẩm nông nghiệp, chăn nuôi và thủy sản khá lớn, bao gồm vụn tổ yến, da cá, da ếch và mật rỉ đường. Thay vì thải bỏ, các phụ phẩm này có thể trở thành nguồn nguyên liệu đầu vào cho những quy trình sản xuất hóa học và sinh học có giá trị gia tăng. Theo một nghiên cứu được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Công ty TNHH Bio Nông Lâm đã ứng dụng công nghệ enzyme để khai thác các thành phần có ích từ những nguồn phụ phẩm trên. Cụ thể, enzyme protease được sử dụng để thủy phân protein trong vụn tổ yến, thu dịch chứa amino acid. Về bản chất, protease xúc tác quá trình phân cắt liên kết peptide trong phân tử protein, tạo ra các peptide ngắn hơn và amino acid tự do. Có thể mô tả giản lược quá trình này bằng phương trình: protease R1 CO−NH−R2 +H2 O → R1 COOH+H2 N−R2 Trong thí nghiệm được công bố, nhóm nghiên cứu khảo sát quá trình thủy phân ở nhiệt độ 50−60 ∘ C, thời gian 60−90 phút, pH 6−7 và tốc độ khuấy 1200−1800 vòng/phút. Kết quả phân tích cho thấy hàm lượng amino acid tổng tăng từ 54 μg/mL trước thủy phân lên 82 μg/mL sau thủy phân. Dịch thu được đáp ứng giới hạn vi khuẩn và nấm mốc theo quy định của Bộ Y tế. Khi thử nghiệm bổ sung vào kem dưỡng da, dịch amino acid từ vụn tổ yến cho thấy khả năng ứng dụng làm nguyên liệu mỹ phẩm. Các amino acid có thể góp phần duy trì độ ẩm, hỗ trợ hoạt động của những chất cấp ẩm khác và bảo vệ da trước một số tác nhân môi trường. Ngoài nguồn amino acid từ tổ yến, nhóm nghiên cứu còn phát triển quy trình tách chiết collagen từ da ếch hoặc da cá và sản xuất chất hoạt động bề mặt Sophorolipids từ mật rỉ đường thông qua quá trình lên men với nấm men Candida bombicola. Sophorolipids có khả năng tham gia vào các hệ nhũ hóa, trong khi collagen và amino acid có thể được sử dụng làm thành phần chức năng trong các sản phẩm chăm sóc da. Như vậy, cùng một nguồn phụ phẩm có thể được chuyển hóa thành nhiều loại nguyên liệu có giá trị, tùy thuộc vào thành phần hóa học và công nghệ xử lý thích hợp. Để nghiên cứu sâu hơn quá trình thu hồi amino acid, bảng dưới đây mô phỏng bốn mẻ thủy phân. Các mẫu dịch sau thủy phân được pha loãng trước khi phân tích. Khi tính khối lượng amino acid trong toàn bộ dịch, cần hiệu chỉnh hệ số pha loãng và đổi đúng đơn vị thể tích, khối lượng. Trong mô hình định lượng tiếp theo, hỗn hợp amino acid được quy đổi thành một chất đại diện có khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl có khả năng phản ứng với sodium hydroxide theo tỉ lệ mol 1:1. H2 N−R−COOH+NaOH→H2 N−R−COONa+H2 O Dữ liệu 54 và 82 µg/mL trong phần dẫn được lấy theo kết quả được bài báo công bố. Khi tính toán, giả sử nồng độ đo được là nồng độ của mẫu đã pha loãng; khối lượng amino acid trong toàn bộ dịch bằng nồng độ đo nhân hệ số pha loãng và thể tích dịch. Hỗn hợp amino acid được quy đổi theo khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl phản ứng với NaOH theo tỉ lệ mol 1:1. NaOH kỹ thuật ở câu 13 có độ tinh khiết 90%. Bảng 3. Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Nồng độ Nồng độ Khối lượng Thể tích amino acid amino acid Tỷ lệ tăng Mẻ vụn tổ yến dịch thủy trước thủy sau thủy nồng độ (%) (g) phân (mL) phân phân (µg/mL) (µg/mL) P 100 500 50 70 40,0 Q 120 600 54 82 51,9 R 150 750 52 78 50,0 S 180 900 60 80 33,3 Hình 3. So sánh nồng độ amino acid sau thủy phân của các mẻ Nguồn tham khảo: Tia Sáng: “Sản xuất nguyên liệu mỹ phẩm từ phế thải nông nghiệp” (26/11/2021). https://tiasang.com.vn/san-xuat-nguyen-lieu-my-pham-tu-phe-thai-nong-nghiep- 5030094.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Mẻ | Khối lượng vụn tổ yến (g) | Thể tích dịch thủy phân (mL) | Nồng độ amino acid trước thủy phân (µg/mL) | Nồng độ amino acid sau thủy phân (µg/mL) | Tỷ lệ tăng nồng độ (%) — P | 100 | 500 | 50 | 70 | 40,0; Q | 120 | 600 | 54 | 82 | 51,9; R | 150 | 750 | 52 | 78 | 50,0; S | 180 | 900 | 60 | 80 | 33,3.] [Hình 3: biểu đồ so sánh nồng độ amino acid sau thủy phân của các mẻ, số liệu như Bảng 3.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "8,95 g"
+    },
+    {
+     "label": "B",
+     "text": "11,04 g"
+    },
+    {
+     "label": "C",
+     "text": "9,94 g"
+    },
+    {
+     "label": "D",
+     "text": "0,224 g"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Mẻ S có thể tích dịch thủy phân 900 mL và nồng độ amino acid sau thủy phân đo được là 80 μg/mL trên mẫu đã pha loãng 500 lần. Người ta lấy toàn bộ dịch này phản ứng với 1,00 L dung dịch NaOH 0,300 mol/L. Giả sử phản ứng trung hòa xảy ra hoàn toàn theo tỉ lệ mol 1:1. Hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q29",
+   "passage": "ỨNG DỤNG ENZYME TẠO NGUYÊN LIỆU MỸ PHẨM TỪ PHỤ PHẨM NÔNG NGHIỆP Ngành công nghiệp mỹ phẩm sử dụng nhiều nguyên liệu có nguồn gốc từ protein, amino acid và các hợp chất có hoạt tính sinh học. Trong khi đó, Việt Nam có nguồn phụ phẩm nông nghiệp, chăn nuôi và thủy sản khá lớn, bao gồm vụn tổ yến, da cá, da ếch và mật rỉ đường. Thay vì thải bỏ, các phụ phẩm này có thể trở thành nguồn nguyên liệu đầu vào cho những quy trình sản xuất hóa học và sinh học có giá trị gia tăng. Theo một nghiên cứu được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Công ty TNHH Bio Nông Lâm đã ứng dụng công nghệ enzyme để khai thác các thành phần có ích từ những nguồn phụ phẩm trên. Cụ thể, enzyme protease được sử dụng để thủy phân protein trong vụn tổ yến, thu dịch chứa amino acid. Về bản chất, protease xúc tác quá trình phân cắt liên kết peptide trong phân tử protein, tạo ra các peptide ngắn hơn và amino acid tự do. Có thể mô tả giản lược quá trình này bằng phương trình: protease R1 CO−NH−R2 +H2 O → R1 COOH+H2 N−R2 Trong thí nghiệm được công bố, nhóm nghiên cứu khảo sát quá trình thủy phân ở nhiệt độ 50−60 ∘ C, thời gian 60−90 phút, pH 6−7 và tốc độ khuấy 1200−1800 vòng/phút. Kết quả phân tích cho thấy hàm lượng amino acid tổng tăng từ 54 μg/mL trước thủy phân lên 82 μg/mL sau thủy phân. Dịch thu được đáp ứng giới hạn vi khuẩn và nấm mốc theo quy định của Bộ Y tế. Khi thử nghiệm bổ sung vào kem dưỡng da, dịch amino acid từ vụn tổ yến cho thấy khả năng ứng dụng làm nguyên liệu mỹ phẩm. Các amino acid có thể góp phần duy trì độ ẩm, hỗ trợ hoạt động của những chất cấp ẩm khác và bảo vệ da trước một số tác nhân môi trường. Ngoài nguồn amino acid từ tổ yến, nhóm nghiên cứu còn phát triển quy trình tách chiết collagen từ da ếch hoặc da cá và sản xuất chất hoạt động bề mặt Sophorolipids từ mật rỉ đường thông qua quá trình lên men với nấm men Candida bombicola. Sophorolipids có khả năng tham gia vào các hệ nhũ hóa, trong khi collagen và amino acid có thể được sử dụng làm thành phần chức năng trong các sản phẩm chăm sóc da. Như vậy, cùng một nguồn phụ phẩm có thể được chuyển hóa thành nhiều loại nguyên liệu có giá trị, tùy thuộc vào thành phần hóa học và công nghệ xử lý thích hợp. Để nghiên cứu sâu hơn quá trình thu hồi amino acid, bảng dưới đây mô phỏng bốn mẻ thủy phân. Các mẫu dịch sau thủy phân được pha loãng trước khi phân tích. Khi tính khối lượng amino acid trong toàn bộ dịch, cần hiệu chỉnh hệ số pha loãng và đổi đúng đơn vị thể tích, khối lượng. Trong mô hình định lượng tiếp theo, hỗn hợp amino acid được quy đổi thành một chất đại diện có khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl có khả năng phản ứng với sodium hydroxide theo tỉ lệ mol 1:1. H2 N−R−COOH+NaOH→H2 N−R−COONa+H2 O Dữ liệu 54 và 82 µg/mL trong phần dẫn được lấy theo kết quả được bài báo công bố. Khi tính toán, giả sử nồng độ đo được là nồng độ của mẫu đã pha loãng; khối lượng amino acid trong toàn bộ dịch bằng nồng độ đo nhân hệ số pha loãng và thể tích dịch. Hỗn hợp amino acid được quy đổi theo khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl phản ứng với NaOH theo tỉ lệ mol 1:1. NaOH kỹ thuật ở câu 13 có độ tinh khiết 90%. Bảng 3. Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Nồng độ Nồng độ Khối lượng Thể tích amino acid amino acid Tỷ lệ tăng Mẻ vụn tổ yến dịch thủy trước thủy sau thủy nồng độ (%) (g) phân (mL) phân phân (µg/mL) (µg/mL) P 100 500 50 70 40,0 Q 120 600 54 82 51,9 R 150 750 52 78 50,0 S 180 900 60 80 33,3 Hình 3. So sánh nồng độ amino acid sau thủy phân của các mẻ Nguồn tham khảo: Tia Sáng: “Sản xuất nguyên liệu mỹ phẩm từ phế thải nông nghiệp” (26/11/2021). https://tiasang.com.vn/san-xuat-nguyen-lieu-my-pham-tu-phe-thai-nong-nghiep- 5030094.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Mẻ | Khối lượng vụn tổ yến (g) | Thể tích dịch thủy phân (mL) | Nồng độ amino acid trước thủy phân (µg/mL) | Nồng độ amino acid sau thủy phân (µg/mL) | Tỷ lệ tăng nồng độ (%) — P | 100 | 500 | 50 | 70 | 40,0; Q | 120 | 600 | 54 | 82 | 51,9; R | 150 | 750 | 52 | 78 | 50,0; S | 180 | 900 | 60 | 80 | 33,3.] [Hình 3: biểu đồ so sánh nồng độ amino acid sau thủy phân của các mẻ, số liệu như Bảng 3.]",
+   "statements": [
+    "Khối lượng amino acid có trong toàn bộ dịch thủy phân mẻ S là 36,0 g.",
+    "Tổng số mol amino acid trong mẻ S xấp xỉ 0,3273 mol.",
+    "NaOH là chất giới hạn và sau phản ứng còn khoảng 3,00 g amino acid chưa được trung hòa.",
+    "Nếu sử dụng dung dịch NaOH 0,300 mol/L thì chỉ cần 0,900 L dung dịch để trung hòa hoàn toàn amino acid trong mẻ S."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét mẻ P trong bảng. Toàn bộ dịch thủy phân được đem phản ứng với 500 mL dung dịch NaOH 0,250 mol/L. Mẫu phân tích đã được pha loãng 500 lần. Giả sử mỗi mol amino acid phản ứng với một mol NaOH, khối lượng mol trung bình của amino acid là 110 g/mol và phản ứng xảy ra hoàn toàn. Hoàn thành chuỗi tính toán để xác định lượng amino acid còn lại sau phản ứng. Khối lượng amino acid ban đầu trong mẻ P là [[1]]; số mol amino acid ban đầu là [[2]]. Số mol NaOH cung cấp là [[3]]. Chất giới hạn trong phản ứng là [[4]]; khối lượng amino acid còn lại sau phản ứng là [[5]].",
+   "code": "DRIVE50DE44KHOAHOC-Q30",
+   "passage": "ỨNG DỤNG ENZYME TẠO NGUYÊN LIỆU MỸ PHẨM TỪ PHỤ PHẨM NÔNG NGHIỆP Ngành công nghiệp mỹ phẩm sử dụng nhiều nguyên liệu có nguồn gốc từ protein, amino acid và các hợp chất có hoạt tính sinh học. Trong khi đó, Việt Nam có nguồn phụ phẩm nông nghiệp, chăn nuôi và thủy sản khá lớn, bao gồm vụn tổ yến, da cá, da ếch và mật rỉ đường. Thay vì thải bỏ, các phụ phẩm này có thể trở thành nguồn nguyên liệu đầu vào cho những quy trình sản xuất hóa học và sinh học có giá trị gia tăng. Theo một nghiên cứu được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Công ty TNHH Bio Nông Lâm đã ứng dụng công nghệ enzyme để khai thác các thành phần có ích từ những nguồn phụ phẩm trên. Cụ thể, enzyme protease được sử dụng để thủy phân protein trong vụn tổ yến, thu dịch chứa amino acid. Về bản chất, protease xúc tác quá trình phân cắt liên kết peptide trong phân tử protein, tạo ra các peptide ngắn hơn và amino acid tự do. Có thể mô tả giản lược quá trình này bằng phương trình: protease R1 CO−NH−R2 +H2 O → R1 COOH+H2 N−R2 Trong thí nghiệm được công bố, nhóm nghiên cứu khảo sát quá trình thủy phân ở nhiệt độ 50−60 ∘ C, thời gian 60−90 phút, pH 6−7 và tốc độ khuấy 1200−1800 vòng/phút. Kết quả phân tích cho thấy hàm lượng amino acid tổng tăng từ 54 μg/mL trước thủy phân lên 82 μg/mL sau thủy phân. Dịch thu được đáp ứng giới hạn vi khuẩn và nấm mốc theo quy định của Bộ Y tế. Khi thử nghiệm bổ sung vào kem dưỡng da, dịch amino acid từ vụn tổ yến cho thấy khả năng ứng dụng làm nguyên liệu mỹ phẩm. Các amino acid có thể góp phần duy trì độ ẩm, hỗ trợ hoạt động của những chất cấp ẩm khác và bảo vệ da trước một số tác nhân môi trường. Ngoài nguồn amino acid từ tổ yến, nhóm nghiên cứu còn phát triển quy trình tách chiết collagen từ da ếch hoặc da cá và sản xuất chất hoạt động bề mặt Sophorolipids từ mật rỉ đường thông qua quá trình lên men với nấm men Candida bombicola. Sophorolipids có khả năng tham gia vào các hệ nhũ hóa, trong khi collagen và amino acid có thể được sử dụng làm thành phần chức năng trong các sản phẩm chăm sóc da. Như vậy, cùng một nguồn phụ phẩm có thể được chuyển hóa thành nhiều loại nguyên liệu có giá trị, tùy thuộc vào thành phần hóa học và công nghệ xử lý thích hợp. Để nghiên cứu sâu hơn quá trình thu hồi amino acid, bảng dưới đây mô phỏng bốn mẻ thủy phân. Các mẫu dịch sau thủy phân được pha loãng trước khi phân tích. Khi tính khối lượng amino acid trong toàn bộ dịch, cần hiệu chỉnh hệ số pha loãng và đổi đúng đơn vị thể tích, khối lượng. Trong mô hình định lượng tiếp theo, hỗn hợp amino acid được quy đổi thành một chất đại diện có khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl có khả năng phản ứng với sodium hydroxide theo tỉ lệ mol 1:1. H2 N−R−COOH+NaOH→H2 N−R−COONa+H2 O Dữ liệu 54 và 82 µg/mL trong phần dẫn được lấy theo kết quả được bài báo công bố. Khi tính toán, giả sử nồng độ đo được là nồng độ của mẫu đã pha loãng; khối lượng amino acid trong toàn bộ dịch bằng nồng độ đo nhân hệ số pha loãng và thể tích dịch. Hỗn hợp amino acid được quy đổi theo khối lượng mol trung bình 110 g/mol, mỗi phân tử có một nhóm carboxyl phản ứng với NaOH theo tỉ lệ mol 1:1. NaOH kỹ thuật ở câu 13 có độ tinh khiết 90%. Bảng 3. Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Nồng độ Nồng độ Khối lượng Thể tích amino acid amino acid Tỷ lệ tăng Mẻ vụn tổ yến dịch thủy trước thủy sau thủy nồng độ (%) (g) phân (mL) phân phân (µg/mL) (µg/mL) P 100 500 50 70 40,0 Q 120 600 54 82 51,9 R 150 750 52 78 50,0 S 180 900 60 80 33,3 Hình 3. So sánh nồng độ amino acid sau thủy phân của các mẻ Nguồn tham khảo: Tia Sáng: “Sản xuất nguyên liệu mỹ phẩm từ phế thải nông nghiệp” (26/11/2021). https://tiasang.com.vn/san-xuat-nguyen-lieu-my-pham-tu-phe-thai-nong-nghiep- 5030094.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 3: Số liệu mô phỏng quá trình thủy phân protein trong bốn mẻ xử lý vụn tổ yến. Mẫu phân tích của cả bốn mẻ được pha loãng 500 lần. Mẻ | Khối lượng vụn tổ yến (g) | Thể tích dịch thủy phân (mL) | Nồng độ amino acid trước thủy phân (µg/mL) | Nồng độ amino acid sau thủy phân (µg/mL) | Tỷ lệ tăng nồng độ (%) — P | 100 | 500 | 50 | 70 | 40,0; Q | 120 | 600 | 54 | 82 | 51,9; R | 150 | 750 | 52 | 78 | 50,0; S | 180 | 900 | 60 | 80 | 33,3.] [Hình 3: biểu đồ so sánh nồng độ amino acid sau thủy phân của các mẻ, số liệu như Bảng 3.]",
+   "bank": [
+    "17,5 g",
+    "0,1591 mol",
+    "0,1250 mol",
+    "3,75 g",
+    "0,0341 mol",
+    "0,1250 g",
+    "Amino acid",
+    "NaOH"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    },
+    {
+     "id": "b5",
+     "label": "(5)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Vì sao khuyến cáo đeo găng tay khi dọn bãi biển?",
+   "code": "DRIVE50DE44KHOAHOC-Q31",
+   "passage": "VI NHỰA: NƠI TRÚ NGỤ CỦA VI KHUẨN KHÁNG KHÁNG SINH Một nghiên cứu công bố trên tạp chí Environment International cho thấy vi nhựa trong môi trường tự nhiên là nơi trú ngụ của vi khuẩn gây bệnh và kháng kháng sinh. Nhóm nghiên cứu kêu gọi quản lí chất thải khẩn cấp và khuyến cáo người dân đeo găng tay khi dọn bãi biển. Để mô phỏng, hai bãi biển được lấy mẫu vi nhựa ở Bảng 1. Vi nhựa là các hạt nhựa kích thước nhỏ hơn 5 milimet, có mặt trong nước, đất và không khí. Bề mặt vi nhựa gồ ghề, thuận lợi cho vi khuẩn bám dính và tạo màng sinh học. Trong màng sinh học, vi khuẩn sống dày đặc, được bảo vệ khỏi kháng sinh và dễ trao đổi gene, kể cả gene kháng thuốc. Vì vậy, vi nhựa có thể trở thành vật mang vi khuẩn kháng kháng sinh đi xa theo dòng nước. Để kiểm tra, các nhà khoa học so sánh số lượng vi khuẩn kháng thuốc bám trên vi nhựa và trong nước xung quanh. Việc lấy mẫu cần lặp lại nhiều lần để kết quả đáng tin cậy. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng và tính xác suất. Vi nhựa có thể còn hấp phụ các chất ô nhiễm khác, như kim loại nặng và hóa chất hữu cơ, vốn cũng có thể chọn lọc vi khuẩn kháng thuốc nếu cơ chế kháng chung. Khi vi nhựa bị sinh vật ăn vào, vi khuẩn bám trên đó có thể xâm nhập vào chuỗi thức ăn. Vì thế, kiểm soát rác thải nhựa không chỉ là vấn đề môi trường mà còn liên quan đến sức khỏe cộng đồng. Để so sánh mức độ kháng thuốc, các nhà nghiên cứu nuôi cấy mẫu từ vi nhựa và mẫu nước trên môi trường có kháng sinh, rồi đếm số khuẩn lạc phát triển. Số khuẩn lạc mọc trên môi trường có kháng sinh phản ánh số tế bào kháng. Tỉ lệ khuẩn lạc kháng trên tổng số khuẩn lạc là chỉ số dùng để so sánh hai loại mẫu. Việc nghiên cứu vi nhựa còn gặp khó khăn do nhiều loại nhựa khác nhau có hình dạng và bề mặt khác nhau, ảnh hưởng đến khả năng bám của vi khuẩn. Vì vậy, kết luận cần dựa trên nhiều mẫu lấy ở nhiều địa điểm thay vì chỉ một vài mẫu riêng lẻ. Số liệu ở Bảng 1 do người biên soạn đặt ra; khi chọn ngẫu nhiên, mỗi mẫu có cùng khả năng được chọn. Bảng 1. Kết quả lấy mẫu (số liệu mô phỏng). Số mẫu có vi khuẩn kháng kháng Bãi Số mẫu vi nhựa sinh A 80 52 B 120 42 Nguồn tham khảo: Tia Sáng: “Vi nhựa lan truyền vi khuẩn kháng kháng sinh” https://tiasang.com.vn/khoa-hoc-cong-nghe/vi-nhua-lan-truyen-vi-khuan-khang-khang- sinh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Kết quả lấy mẫu (số liệu mô phỏng). Bãi | Số mẫu vi nhựa | Số mẫu có vi khuẩn kháng kháng sinh — A | 80 | 52; B | 120 | 42.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vi khuẩn kháng thuốc chỉ sống trong nước ngọt"
+    },
+    {
+     "label": "B",
+     "text": "Vi nhựa làm bàn tay phát sáng"
+    },
+    {
+     "label": "C",
+     "text": "Găng tay làm giảm lượng rác ở biển"
+    },
+    {
+     "label": "D",
+     "text": "Vi nhựa có thể mang vi khuẩn gây bệnh và kháng thuốc"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, tỉ lệ mẫu có vi khuẩn kháng trên tổng số mẫu là",
+   "code": "DRIVE50DE44KHOAHOC-Q32",
+   "passage": "VI NHỰA: NƠI TRÚ NGỤ CỦA VI KHUẨN KHÁNG KHÁNG SINH Một nghiên cứu công bố trên tạp chí Environment International cho thấy vi nhựa trong môi trường tự nhiên là nơi trú ngụ của vi khuẩn gây bệnh và kháng kháng sinh. Nhóm nghiên cứu kêu gọi quản lí chất thải khẩn cấp và khuyến cáo người dân đeo găng tay khi dọn bãi biển. Để mô phỏng, hai bãi biển được lấy mẫu vi nhựa ở Bảng 1. Vi nhựa là các hạt nhựa kích thước nhỏ hơn 5 milimet, có mặt trong nước, đất và không khí. Bề mặt vi nhựa gồ ghề, thuận lợi cho vi khuẩn bám dính và tạo màng sinh học. Trong màng sinh học, vi khuẩn sống dày đặc, được bảo vệ khỏi kháng sinh và dễ trao đổi gene, kể cả gene kháng thuốc. Vì vậy, vi nhựa có thể trở thành vật mang vi khuẩn kháng kháng sinh đi xa theo dòng nước. Để kiểm tra, các nhà khoa học so sánh số lượng vi khuẩn kháng thuốc bám trên vi nhựa và trong nước xung quanh. Việc lấy mẫu cần lặp lại nhiều lần để kết quả đáng tin cậy. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng và tính xác suất. Vi nhựa có thể còn hấp phụ các chất ô nhiễm khác, như kim loại nặng và hóa chất hữu cơ, vốn cũng có thể chọn lọc vi khuẩn kháng thuốc nếu cơ chế kháng chung. Khi vi nhựa bị sinh vật ăn vào, vi khuẩn bám trên đó có thể xâm nhập vào chuỗi thức ăn. Vì thế, kiểm soát rác thải nhựa không chỉ là vấn đề môi trường mà còn liên quan đến sức khỏe cộng đồng. Để so sánh mức độ kháng thuốc, các nhà nghiên cứu nuôi cấy mẫu từ vi nhựa và mẫu nước trên môi trường có kháng sinh, rồi đếm số khuẩn lạc phát triển. Số khuẩn lạc mọc trên môi trường có kháng sinh phản ánh số tế bào kháng. Tỉ lệ khuẩn lạc kháng trên tổng số khuẩn lạc là chỉ số dùng để so sánh hai loại mẫu. Việc nghiên cứu vi nhựa còn gặp khó khăn do nhiều loại nhựa khác nhau có hình dạng và bề mặt khác nhau, ảnh hưởng đến khả năng bám của vi khuẩn. Vì vậy, kết luận cần dựa trên nhiều mẫu lấy ở nhiều địa điểm thay vì chỉ một vài mẫu riêng lẻ. Số liệu ở Bảng 1 do người biên soạn đặt ra; khi chọn ngẫu nhiên, mỗi mẫu có cùng khả năng được chọn. Bảng 1. Kết quả lấy mẫu (số liệu mô phỏng). Số mẫu có vi khuẩn kháng kháng Bãi Số mẫu vi nhựa sinh A 80 52 B 120 42 Nguồn tham khảo: Tia Sáng: “Vi nhựa lan truyền vi khuẩn kháng kháng sinh” https://tiasang.com.vn/khoa-hoc-cong-nghe/vi-nhua-lan-truyen-vi-khuan-khang-khang- sinh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Kết quả lấy mẫu (số liệu mô phỏng). Bãi | Số mẫu vi nhựa | Số mẫu có vi khuẩn kháng kháng sinh — A | 80 | 52; B | 120 | 42.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "47%"
+    },
+    {
+     "label": "B",
+     "text": "65%"
+    },
+    {
+     "label": "C",
+     "text": "35%"
+    },
+    {
+     "label": "D",
+     "text": "52%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau. Vi khuẩn có thể bám trên [[1]]. Chúng kháng được [[2]] nhờ mang [[3]], và gene này có thể lan sang vi khuẩn khác.",
+   "code": "DRIVE50DE44KHOAHOC-Q33",
+   "passage": "VI NHỰA: NƠI TRÚ NGỤ CỦA VI KHUẨN KHÁNG KHÁNG SINH Một nghiên cứu công bố trên tạp chí Environment International cho thấy vi nhựa trong môi trường tự nhiên là nơi trú ngụ của vi khuẩn gây bệnh và kháng kháng sinh. Nhóm nghiên cứu kêu gọi quản lí chất thải khẩn cấp và khuyến cáo người dân đeo găng tay khi dọn bãi biển. Để mô phỏng, hai bãi biển được lấy mẫu vi nhựa ở Bảng 1. Vi nhựa là các hạt nhựa kích thước nhỏ hơn 5 milimet, có mặt trong nước, đất và không khí. Bề mặt vi nhựa gồ ghề, thuận lợi cho vi khuẩn bám dính và tạo màng sinh học. Trong màng sinh học, vi khuẩn sống dày đặc, được bảo vệ khỏi kháng sinh và dễ trao đổi gene, kể cả gene kháng thuốc. Vì vậy, vi nhựa có thể trở thành vật mang vi khuẩn kháng kháng sinh đi xa theo dòng nước. Để kiểm tra, các nhà khoa học so sánh số lượng vi khuẩn kháng thuốc bám trên vi nhựa và trong nước xung quanh. Việc lấy mẫu cần lặp lại nhiều lần để kết quả đáng tin cậy. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng và tính xác suất. Vi nhựa có thể còn hấp phụ các chất ô nhiễm khác, như kim loại nặng và hóa chất hữu cơ, vốn cũng có thể chọn lọc vi khuẩn kháng thuốc nếu cơ chế kháng chung. Khi vi nhựa bị sinh vật ăn vào, vi khuẩn bám trên đó có thể xâm nhập vào chuỗi thức ăn. Vì thế, kiểm soát rác thải nhựa không chỉ là vấn đề môi trường mà còn liên quan đến sức khỏe cộng đồng. Để so sánh mức độ kháng thuốc, các nhà nghiên cứu nuôi cấy mẫu từ vi nhựa và mẫu nước trên môi trường có kháng sinh, rồi đếm số khuẩn lạc phát triển. Số khuẩn lạc mọc trên môi trường có kháng sinh phản ánh số tế bào kháng. Tỉ lệ khuẩn lạc kháng trên tổng số khuẩn lạc là chỉ số dùng để so sánh hai loại mẫu. Việc nghiên cứu vi nhựa còn gặp khó khăn do nhiều loại nhựa khác nhau có hình dạng và bề mặt khác nhau, ảnh hưởng đến khả năng bám của vi khuẩn. Vì vậy, kết luận cần dựa trên nhiều mẫu lấy ở nhiều địa điểm thay vì chỉ một vài mẫu riêng lẻ. Số liệu ở Bảng 1 do người biên soạn đặt ra; khi chọn ngẫu nhiên, mỗi mẫu có cùng khả năng được chọn. Bảng 1. Kết quả lấy mẫu (số liệu mô phỏng). Số mẫu có vi khuẩn kháng kháng Bãi Số mẫu vi nhựa sinh A 80 52 B 120 42 Nguồn tham khảo: Tia Sáng: “Vi nhựa lan truyền vi khuẩn kháng kháng sinh” https://tiasang.com.vn/khoa-hoc-cong-nghe/vi-nhua-lan-truyen-vi-khuan-khang-khang- sinh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Kết quả lấy mẫu (số liệu mô phỏng). Bãi | Số mẫu vi nhựa | Số mẫu có vi khuẩn kháng kháng sinh — A | 80 | 52; B | 120 | 42.]",
+   "bank": [
+    "vi nhựa",
+    "kháng sinh",
+    "gene kháng",
+    "găng tay",
+    "enzyme"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q34",
+   "passage": "VI NHỰA: NƠI TRÚ NGỤ CỦA VI KHUẨN KHÁNG KHÁNG SINH Một nghiên cứu công bố trên tạp chí Environment International cho thấy vi nhựa trong môi trường tự nhiên là nơi trú ngụ của vi khuẩn gây bệnh và kháng kháng sinh. Nhóm nghiên cứu kêu gọi quản lí chất thải khẩn cấp và khuyến cáo người dân đeo găng tay khi dọn bãi biển. Để mô phỏng, hai bãi biển được lấy mẫu vi nhựa ở Bảng 1. Vi nhựa là các hạt nhựa kích thước nhỏ hơn 5 milimet, có mặt trong nước, đất và không khí. Bề mặt vi nhựa gồ ghề, thuận lợi cho vi khuẩn bám dính và tạo màng sinh học. Trong màng sinh học, vi khuẩn sống dày đặc, được bảo vệ khỏi kháng sinh và dễ trao đổi gene, kể cả gene kháng thuốc. Vì vậy, vi nhựa có thể trở thành vật mang vi khuẩn kháng kháng sinh đi xa theo dòng nước. Để kiểm tra, các nhà khoa học so sánh số lượng vi khuẩn kháng thuốc bám trên vi nhựa và trong nước xung quanh. Việc lấy mẫu cần lặp lại nhiều lần để kết quả đáng tin cậy. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng và tính xác suất. Vi nhựa có thể còn hấp phụ các chất ô nhiễm khác, như kim loại nặng và hóa chất hữu cơ, vốn cũng có thể chọn lọc vi khuẩn kháng thuốc nếu cơ chế kháng chung. Khi vi nhựa bị sinh vật ăn vào, vi khuẩn bám trên đó có thể xâm nhập vào chuỗi thức ăn. Vì thế, kiểm soát rác thải nhựa không chỉ là vấn đề môi trường mà còn liên quan đến sức khỏe cộng đồng. Để so sánh mức độ kháng thuốc, các nhà nghiên cứu nuôi cấy mẫu từ vi nhựa và mẫu nước trên môi trường có kháng sinh, rồi đếm số khuẩn lạc phát triển. Số khuẩn lạc mọc trên môi trường có kháng sinh phản ánh số tế bào kháng. Tỉ lệ khuẩn lạc kháng trên tổng số khuẩn lạc là chỉ số dùng để so sánh hai loại mẫu. Việc nghiên cứu vi nhựa còn gặp khó khăn do nhiều loại nhựa khác nhau có hình dạng và bề mặt khác nhau, ảnh hưởng đến khả năng bám của vi khuẩn. Vì vậy, kết luận cần dựa trên nhiều mẫu lấy ở nhiều địa điểm thay vì chỉ một vài mẫu riêng lẻ. Số liệu ở Bảng 1 do người biên soạn đặt ra; khi chọn ngẫu nhiên, mỗi mẫu có cùng khả năng được chọn. Bảng 1. Kết quả lấy mẫu (số liệu mô phỏng). Số mẫu có vi khuẩn kháng kháng Bãi Số mẫu vi nhựa sinh A 80 52 B 120 42 Nguồn tham khảo: Tia Sáng: “Vi nhựa lan truyền vi khuẩn kháng kháng sinh” https://tiasang.com.vn/khoa-hoc-cong-nghe/vi-nhua-lan-truyen-vi-khuan-khang-khang- sinh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Kết quả lấy mẫu (số liệu mô phỏng). Bãi | Số mẫu vi nhựa | Số mẫu có vi khuẩn kháng kháng sinh — A | 80 | 52; B | 120 | 42.]",
+   "statements": [
+    "Ở bãi A, 65% mẫu có vi khuẩn kháng.",
+    "Ở bãi B, 35% mẫu có vi khuẩn kháng.",
+    "Chọn ngẫu nhiên một mẫu có vi khuẩn kháng, xác suất mẫu đó thuộc bãi A xấp xỉ 0,55.",
+    "Chọn ngẫu nhiên 2 mẫu độc lập trong tổng số mẫu, xác suất cả hai đều có vi khuẩn kháng là 0,47."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Bãi A có 80 mẫu vi nhựa, 52 mẫu có vi khuẩn kháng; bãi B có 120 mẫu, 42 mẫu có vi khuẩn kháng. Phát biểu nào đúng?",
+   "code": "DRIVE50DE44KHOAHOC-Q35",
+   "passage": "VI NHỰA: NƠI TRÚ NGỤ CỦA VI KHUẨN KHÁNG KHÁNG SINH Một nghiên cứu công bố trên tạp chí Environment International cho thấy vi nhựa trong môi trường tự nhiên là nơi trú ngụ của vi khuẩn gây bệnh và kháng kháng sinh. Nhóm nghiên cứu kêu gọi quản lí chất thải khẩn cấp và khuyến cáo người dân đeo găng tay khi dọn bãi biển. Để mô phỏng, hai bãi biển được lấy mẫu vi nhựa ở Bảng 1. Vi nhựa là các hạt nhựa kích thước nhỏ hơn 5 milimet, có mặt trong nước, đất và không khí. Bề mặt vi nhựa gồ ghề, thuận lợi cho vi khuẩn bám dính và tạo màng sinh học. Trong màng sinh học, vi khuẩn sống dày đặc, được bảo vệ khỏi kháng sinh và dễ trao đổi gene, kể cả gene kháng thuốc. Vì vậy, vi nhựa có thể trở thành vật mang vi khuẩn kháng kháng sinh đi xa theo dòng nước. Để kiểm tra, các nhà khoa học so sánh số lượng vi khuẩn kháng thuốc bám trên vi nhựa và trong nước xung quanh. Việc lấy mẫu cần lặp lại nhiều lần để kết quả đáng tin cậy. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng đọc bảng và tính xác suất. Vi nhựa có thể còn hấp phụ các chất ô nhiễm khác, như kim loại nặng và hóa chất hữu cơ, vốn cũng có thể chọn lọc vi khuẩn kháng thuốc nếu cơ chế kháng chung. Khi vi nhựa bị sinh vật ăn vào, vi khuẩn bám trên đó có thể xâm nhập vào chuỗi thức ăn. Vì thế, kiểm soát rác thải nhựa không chỉ là vấn đề môi trường mà còn liên quan đến sức khỏe cộng đồng. Để so sánh mức độ kháng thuốc, các nhà nghiên cứu nuôi cấy mẫu từ vi nhựa và mẫu nước trên môi trường có kháng sinh, rồi đếm số khuẩn lạc phát triển. Số khuẩn lạc mọc trên môi trường có kháng sinh phản ánh số tế bào kháng. Tỉ lệ khuẩn lạc kháng trên tổng số khuẩn lạc là chỉ số dùng để so sánh hai loại mẫu. Việc nghiên cứu vi nhựa còn gặp khó khăn do nhiều loại nhựa khác nhau có hình dạng và bề mặt khác nhau, ảnh hưởng đến khả năng bám của vi khuẩn. Vì vậy, kết luận cần dựa trên nhiều mẫu lấy ở nhiều địa điểm thay vì chỉ một vài mẫu riêng lẻ. Số liệu ở Bảng 1 do người biên soạn đặt ra; khi chọn ngẫu nhiên, mỗi mẫu có cùng khả năng được chọn. Bảng 1. Kết quả lấy mẫu (số liệu mô phỏng). Số mẫu có vi khuẩn kháng kháng Bãi Số mẫu vi nhựa sinh A 80 52 B 120 42 Nguồn tham khảo: Tia Sáng: “Vi nhựa lan truyền vi khuẩn kháng kháng sinh” https://tiasang.com.vn/khoa-hoc-cong-nghe/vi-nhua-lan-truyen-vi-khuan-khang-khang- sinh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 1: Kết quả lấy mẫu (số liệu mô phỏng). Bãi | Số mẫu vi nhựa | Số mẫu có vi khuẩn kháng kháng sinh — A | 80 | 52; B | 120 | 42.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bãi A chiếm khoảng 45% số mẫu kháng vì có tỉ lệ kháng cao hơn"
+    },
+    {
+     "label": "B",
+     "text": "Tỉ lệ mẫu kháng ở A (65%) cao gấp khoảng 1,9 lần B (35%), nhưng trong số mẫu kháng, B vẫn chiếm khoảng 45% vì B có nhiều mẫu hơn"
+    },
+    {
+     "label": "C",
+     "text": "Bãi B có nhiều mẫu kháng hơn nên tỉ lệ kháng ở B cao hơn A"
+    },
+    {
+     "label": "D",
+     "text": "Tỉ lệ kháng ở hai bãi bằng nhau vì tổng số mẫu kháng là 94"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Mê-tan ở ruộng lúa chủ yếu sinh ra từ",
+   "code": "DRIVE50DE44KHOAHOC-Q36",
+   "passage": "CHỈNH SỬA GENE LÚA ĐỂ GIẢM PHÁT THẢI MÊ-TAN Mê-tan là khí nhà kính mạnh sinh ra từ hoạt động của vi khuẩn trong điều kiện kị khí ở ruộng lúa. Một nhóm nghiên cứu dùng công nghệ chỉnh sửa gene chính xác (prime editing) để cải tiến cây lúa nhằm giảm phát thải mà không ảnh hưởng năng suất. Để mô phỏng, hiệu quả hai giống ở Bảng 2. Lúa lưỡng bội nên mỗi gene có 2 alen; prime editing chỉnh sửa thành công mỗi alen với xác suất 0,3, độc lập. Alen đã chỉnh sửa kí hiệu b, chưa chỉnh sửa là B; chỉ cây bb mới giảm phát thải. Ruộng lúa ngập nước tạo điều kiện kị khí cho vi sinh vật sinh mê-tan sinh sống. Mê-tan là khí nhà kính mạnh hơn CO2 trên mỗi phân tử. Một phần lớn khí này đi qua mô thông khí của cây lúa để thoát ra khí quyển. Lượng carbon mà rễ lúa tiết vào đất là nguồn thức ăn cho các vi sinh vật này. Chỉnh sửa gene giúp thay đổi sự phân bổ chất hữu cơ trong cây theo hướng giảm lượng carbon thải qua rễ hoặc tăng dự trữ ở hạt. Nghiên cứu như vậy cần đo lượng mê-tan phát thải của cây chỉnh sửa gene và cây đối chứng cùng điều kiện, đồng thời theo dõi năng suất để chắc chắn không bị giảm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích. Prime editing là kĩ thuật chỉnh sửa gene thế hệ mới, cho phép thay đổi chính xác từng base mà không cần cắt đứt cả hai mạch DNA, nên hạn chế được sai sót ngoài ý muốn. Ứng dụng kĩ thuật này trên lúa mở ra khả năng tạo giống có đặc tính mong muốn mà không đưa gene ngoại lai vào, và có thể nhanh hơn lai tạo truyền thống. Vấn đề cần cân nhắc là sự đánh đổi: nếu cây giảm lượng carbon thải ở rễ nhưng đồng thời giảm sinh trưởng thì mục tiêu không đạt. Vì vậy, thí nghiệm đánh giá cả hai chỉ tiêu là phát thải và năng suất. Dữ liệu mô phỏng ở đây chỉ nhằm luyện tập tính toán. Số liệu và xác suất do người biên soạn đặt ra; cây T0 tự thụ phấn theo quy luật Menđen. Bảng 2. So sánh hai giống (số liệu mô phỏng). Giống Phát thải mê-tan (g/m2 /vụ) Năng suất (tấn/ha) Đối chứng 30 6,0 Cây bb đã chỉnh 18 6,0 sửa Nguồn tham khảo: Tia Sáng: “Học bổng L’Oréal – UNESCO 2025: Hướng đến giải quyết các bài toán cấp bách” https://tiasang.com.vn/hoc-bong-l-oreal-unesco-2025-huong-den-giai-quyet-cac-bai-toan- cap-bach-5039249.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: So sánh hai giống (số liệu mô phỏng). Giống | Phát thải mê-tan (g/m²/vụ) | Năng suất (tấn/ha) — Đối chứng | 30 | 6,0; Cây bb đã chỉnh sửa | 18 | 6,0.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "hoạt động của vi khuẩn trong điều kiện kị khí"
+    },
+    {
+     "label": "B",
+     "text": "quá trình quang hợp của lúa"
+    },
+    {
+     "label": "C",
+     "text": "hô hấp hiếu khí của rễ lúa"
+    },
+    {
+     "label": "D",
+     "text": "sự bay hơi nước từ lá"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, mức giảm phát thải mê-tan của cây bb so với đối chứng là",
+   "code": "DRIVE50DE44KHOAHOC-Q37",
+   "passage": "CHỈNH SỬA GENE LÚA ĐỂ GIẢM PHÁT THẢI MÊ-TAN Mê-tan là khí nhà kính mạnh sinh ra từ hoạt động của vi khuẩn trong điều kiện kị khí ở ruộng lúa. Một nhóm nghiên cứu dùng công nghệ chỉnh sửa gene chính xác (prime editing) để cải tiến cây lúa nhằm giảm phát thải mà không ảnh hưởng năng suất. Để mô phỏng, hiệu quả hai giống ở Bảng 2. Lúa lưỡng bội nên mỗi gene có 2 alen; prime editing chỉnh sửa thành công mỗi alen với xác suất 0,3, độc lập. Alen đã chỉnh sửa kí hiệu b, chưa chỉnh sửa là B; chỉ cây bb mới giảm phát thải. Ruộng lúa ngập nước tạo điều kiện kị khí cho vi sinh vật sinh mê-tan sinh sống. Mê-tan là khí nhà kính mạnh hơn CO2 trên mỗi phân tử. Một phần lớn khí này đi qua mô thông khí của cây lúa để thoát ra khí quyển. Lượng carbon mà rễ lúa tiết vào đất là nguồn thức ăn cho các vi sinh vật này. Chỉnh sửa gene giúp thay đổi sự phân bổ chất hữu cơ trong cây theo hướng giảm lượng carbon thải qua rễ hoặc tăng dự trữ ở hạt. Nghiên cứu như vậy cần đo lượng mê-tan phát thải của cây chỉnh sửa gene và cây đối chứng cùng điều kiện, đồng thời theo dõi năng suất để chắc chắn không bị giảm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích. Prime editing là kĩ thuật chỉnh sửa gene thế hệ mới, cho phép thay đổi chính xác từng base mà không cần cắt đứt cả hai mạch DNA, nên hạn chế được sai sót ngoài ý muốn. Ứng dụng kĩ thuật này trên lúa mở ra khả năng tạo giống có đặc tính mong muốn mà không đưa gene ngoại lai vào, và có thể nhanh hơn lai tạo truyền thống. Vấn đề cần cân nhắc là sự đánh đổi: nếu cây giảm lượng carbon thải ở rễ nhưng đồng thời giảm sinh trưởng thì mục tiêu không đạt. Vì vậy, thí nghiệm đánh giá cả hai chỉ tiêu là phát thải và năng suất. Dữ liệu mô phỏng ở đây chỉ nhằm luyện tập tính toán. Số liệu và xác suất do người biên soạn đặt ra; cây T0 tự thụ phấn theo quy luật Menđen. Bảng 2. So sánh hai giống (số liệu mô phỏng). Giống Phát thải mê-tan (g/m2 /vụ) Năng suất (tấn/ha) Đối chứng 30 6,0 Cây bb đã chỉnh 18 6,0 sửa Nguồn tham khảo: Tia Sáng: “Học bổng L’Oréal – UNESCO 2025: Hướng đến giải quyết các bài toán cấp bách” https://tiasang.com.vn/hoc-bong-l-oreal-unesco-2025-huong-den-giai-quyet-cac-bai-toan- cap-bach-5039249.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: So sánh hai giống (số liệu mô phỏng). Giống | Phát thải mê-tan (g/m²/vụ) | Năng suất (tấn/ha) — Đối chứng | 30 | 6,0; Cây bb đã chỉnh sửa | 18 | 6,0.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "12%"
+    },
+    {
+     "label": "B",
+     "text": "60%"
+    },
+    {
+     "label": "C",
+     "text": "40%"
+    },
+    {
+     "label": "D",
+     "text": "18%"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Ở một cây T0, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE44KHOAHOC-Q38",
+   "passage": "CHỈNH SỬA GENE LÚA ĐỂ GIẢM PHÁT THẢI MÊ-TAN Mê-tan là khí nhà kính mạnh sinh ra từ hoạt động của vi khuẩn trong điều kiện kị khí ở ruộng lúa. Một nhóm nghiên cứu dùng công nghệ chỉnh sửa gene chính xác (prime editing) để cải tiến cây lúa nhằm giảm phát thải mà không ảnh hưởng năng suất. Để mô phỏng, hiệu quả hai giống ở Bảng 2. Lúa lưỡng bội nên mỗi gene có 2 alen; prime editing chỉnh sửa thành công mỗi alen với xác suất 0,3, độc lập. Alen đã chỉnh sửa kí hiệu b, chưa chỉnh sửa là B; chỉ cây bb mới giảm phát thải. Ruộng lúa ngập nước tạo điều kiện kị khí cho vi sinh vật sinh mê-tan sinh sống. Mê-tan là khí nhà kính mạnh hơn CO2 trên mỗi phân tử. Một phần lớn khí này đi qua mô thông khí của cây lúa để thoát ra khí quyển. Lượng carbon mà rễ lúa tiết vào đất là nguồn thức ăn cho các vi sinh vật này. Chỉnh sửa gene giúp thay đổi sự phân bổ chất hữu cơ trong cây theo hướng giảm lượng carbon thải qua rễ hoặc tăng dự trữ ở hạt. Nghiên cứu như vậy cần đo lượng mê-tan phát thải của cây chỉnh sửa gene và cây đối chứng cùng điều kiện, đồng thời theo dõi năng suất để chắc chắn không bị giảm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích. Prime editing là kĩ thuật chỉnh sửa gene thế hệ mới, cho phép thay đổi chính xác từng base mà không cần cắt đứt cả hai mạch DNA, nên hạn chế được sai sót ngoài ý muốn. Ứng dụng kĩ thuật này trên lúa mở ra khả năng tạo giống có đặc tính mong muốn mà không đưa gene ngoại lai vào, và có thể nhanh hơn lai tạo truyền thống. Vấn đề cần cân nhắc là sự đánh đổi: nếu cây giảm lượng carbon thải ở rễ nhưng đồng thời giảm sinh trưởng thì mục tiêu không đạt. Vì vậy, thí nghiệm đánh giá cả hai chỉ tiêu là phát thải và năng suất. Dữ liệu mô phỏng ở đây chỉ nhằm luyện tập tính toán. Số liệu và xác suất do người biên soạn đặt ra; cây T0 tự thụ phấn theo quy luật Menđen. Bảng 2. So sánh hai giống (số liệu mô phỏng). Giống Phát thải mê-tan (g/m2 /vụ) Năng suất (tấn/ha) Đối chứng 30 6,0 Cây bb đã chỉnh 18 6,0 sửa Nguồn tham khảo: Tia Sáng: “Học bổng L’Oréal – UNESCO 2025: Hướng đến giải quyết các bài toán cấp bách” https://tiasang.com.vn/hoc-bong-l-oreal-unesco-2025-huong-den-giai-quyet-cac-bai-toan- cap-bach-5039249.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: So sánh hai giống (số liệu mô phỏng). Giống | Phát thải mê-tan (g/m²/vụ) | Năng suất (tấn/ha) — Đối chứng | 30 | 6,0; Cây bb đã chỉnh sửa | 18 | 6,0.]",
+   "statements": [
+    "Xác suất cả hai alen được chỉnh sửa (bb) là 0,09.",
+    "Xác suất đúng một alen được chỉnh sửa (Bb) là 0,42.",
+    "Xác suất ít nhất một alen được chỉnh sửa là 0,60.",
+    "Xác suất không alen nào được chỉnh sửa (BB) là 0,49."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Chọn ngẫu nhiên một cây T0 rồi cho tự thụ phấn, lấy một cây con T1. Xác suất cây T1 có kiểu gene bb là",
+   "code": "DRIVE50DE44KHOAHOC-Q39",
+   "passage": "CHỈNH SỬA GENE LÚA ĐỂ GIẢM PHÁT THẢI MÊ-TAN Mê-tan là khí nhà kính mạnh sinh ra từ hoạt động của vi khuẩn trong điều kiện kị khí ở ruộng lúa. Một nhóm nghiên cứu dùng công nghệ chỉnh sửa gene chính xác (prime editing) để cải tiến cây lúa nhằm giảm phát thải mà không ảnh hưởng năng suất. Để mô phỏng, hiệu quả hai giống ở Bảng 2. Lúa lưỡng bội nên mỗi gene có 2 alen; prime editing chỉnh sửa thành công mỗi alen với xác suất 0,3, độc lập. Alen đã chỉnh sửa kí hiệu b, chưa chỉnh sửa là B; chỉ cây bb mới giảm phát thải. Ruộng lúa ngập nước tạo điều kiện kị khí cho vi sinh vật sinh mê-tan sinh sống. Mê-tan là khí nhà kính mạnh hơn CO2 trên mỗi phân tử. Một phần lớn khí này đi qua mô thông khí của cây lúa để thoát ra khí quyển. Lượng carbon mà rễ lúa tiết vào đất là nguồn thức ăn cho các vi sinh vật này. Chỉnh sửa gene giúp thay đổi sự phân bổ chất hữu cơ trong cây theo hướng giảm lượng carbon thải qua rễ hoặc tăng dự trữ ở hạt. Nghiên cứu như vậy cần đo lượng mê-tan phát thải của cây chỉnh sửa gene và cây đối chứng cùng điều kiện, đồng thời theo dõi năng suất để chắc chắn không bị giảm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích. Prime editing là kĩ thuật chỉnh sửa gene thế hệ mới, cho phép thay đổi chính xác từng base mà không cần cắt đứt cả hai mạch DNA, nên hạn chế được sai sót ngoài ý muốn. Ứng dụng kĩ thuật này trên lúa mở ra khả năng tạo giống có đặc tính mong muốn mà không đưa gene ngoại lai vào, và có thể nhanh hơn lai tạo truyền thống. Vấn đề cần cân nhắc là sự đánh đổi: nếu cây giảm lượng carbon thải ở rễ nhưng đồng thời giảm sinh trưởng thì mục tiêu không đạt. Vì vậy, thí nghiệm đánh giá cả hai chỉ tiêu là phát thải và năng suất. Dữ liệu mô phỏng ở đây chỉ nhằm luyện tập tính toán. Số liệu và xác suất do người biên soạn đặt ra; cây T0 tự thụ phấn theo quy luật Menđen. Bảng 2. So sánh hai giống (số liệu mô phỏng). Giống Phát thải mê-tan (g/m2 /vụ) Năng suất (tấn/ha) Đối chứng 30 6,0 Cây bb đã chỉnh 18 6,0 sửa Nguồn tham khảo: Tia Sáng: “Học bổng L’Oréal – UNESCO 2025: Hướng đến giải quyết các bài toán cấp bách” https://tiasang.com.vn/hoc-bong-l-oreal-unesco-2025-huong-den-giai-quyet-cac-bai-toan- cap-bach-5039249.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: So sánh hai giống (số liệu mô phỏng). Giống | Phát thải mê-tan (g/m²/vụ) | Năng suất (tấn/ha) — Đối chứng | 30 | 6,0; Cây bb đã chỉnh sửa | 18 | 6,0.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,25"
+    },
+    {
+     "label": "B",
+     "text": "0,09"
+    },
+    {
+     "label": "C",
+     "text": "0,195"
+    },
+    {
+     "label": "D",
+     "text": "0,30"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Cây lúa BB phát thải mê-tan 30; Bb phát thải 24; bb phát thải 18 (g/m2 /vụ). Cây T0 Bb tự thụ cho hạt T1. Chọn ngẫu nhiên và độc lập 2 cây T1. Xác suất trung bình phát thải của hai cây đúng bằng 24 là",
+   "code": "DRIVE50DE44KHOAHOC-Q40",
+   "passage": "CHỈNH SỬA GENE LÚA ĐỂ GIẢM PHÁT THẢI MÊ-TAN Mê-tan là khí nhà kính mạnh sinh ra từ hoạt động của vi khuẩn trong điều kiện kị khí ở ruộng lúa. Một nhóm nghiên cứu dùng công nghệ chỉnh sửa gene chính xác (prime editing) để cải tiến cây lúa nhằm giảm phát thải mà không ảnh hưởng năng suất. Để mô phỏng, hiệu quả hai giống ở Bảng 2. Lúa lưỡng bội nên mỗi gene có 2 alen; prime editing chỉnh sửa thành công mỗi alen với xác suất 0,3, độc lập. Alen đã chỉnh sửa kí hiệu b, chưa chỉnh sửa là B; chỉ cây bb mới giảm phát thải. Ruộng lúa ngập nước tạo điều kiện kị khí cho vi sinh vật sinh mê-tan sinh sống. Mê-tan là khí nhà kính mạnh hơn CO2 trên mỗi phân tử. Một phần lớn khí này đi qua mô thông khí của cây lúa để thoát ra khí quyển. Lượng carbon mà rễ lúa tiết vào đất là nguồn thức ăn cho các vi sinh vật này. Chỉnh sửa gene giúp thay đổi sự phân bổ chất hữu cơ trong cây theo hướng giảm lượng carbon thải qua rễ hoặc tăng dự trữ ở hạt. Nghiên cứu như vậy cần đo lượng mê-tan phát thải của cây chỉnh sửa gene và cây đối chứng cùng điều kiện, đồng thời theo dõi năng suất để chắc chắn không bị giảm. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích. Prime editing là kĩ thuật chỉnh sửa gene thế hệ mới, cho phép thay đổi chính xác từng base mà không cần cắt đứt cả hai mạch DNA, nên hạn chế được sai sót ngoài ý muốn. Ứng dụng kĩ thuật này trên lúa mở ra khả năng tạo giống có đặc tính mong muốn mà không đưa gene ngoại lai vào, và có thể nhanh hơn lai tạo truyền thống. Vấn đề cần cân nhắc là sự đánh đổi: nếu cây giảm lượng carbon thải ở rễ nhưng đồng thời giảm sinh trưởng thì mục tiêu không đạt. Vì vậy, thí nghiệm đánh giá cả hai chỉ tiêu là phát thải và năng suất. Dữ liệu mô phỏng ở đây chỉ nhằm luyện tập tính toán. Số liệu và xác suất do người biên soạn đặt ra; cây T0 tự thụ phấn theo quy luật Menđen. Bảng 2. So sánh hai giống (số liệu mô phỏng). Giống Phát thải mê-tan (g/m2 /vụ) Năng suất (tấn/ha) Đối chứng 30 6,0 Cây bb đã chỉnh 18 6,0 sửa Nguồn tham khảo: Tia Sáng: “Học bổng L’Oréal – UNESCO 2025: Hướng đến giải quyết các bài toán cấp bách” https://tiasang.com.vn/hoc-bong-l-oreal-unesco-2025-huong-den-giai-quyet-cac-bai-toan- cap-bach-5039249.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo. [Bảng 2: So sánh hai giống (số liệu mô phỏng). Giống | Phát thải mê-tan (g/m²/vụ) | Năng suất (tấn/ha) — Đối chứng | 30 | 6,0; Cây bb đã chỉnh sửa | 18 | 6,0.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,250"
+    },
+    {
+     "label": "B",
+     "text": "0,375"
+    },
+    {
+     "label": "C",
+     "text": "0,500"
+    },
+    {
+     "label": "D",
+     "text": "0,125"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de44khoahoc",
+  "short_code": "DRIVE50DE44KHOAHOC",
+  "title": "Drive TSA Đề 44 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "bằng nhau",
+     "bằng một nửa"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "37,5 μN",
+     "7,5 μN·s/mm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "1/8",
+     "17190 năm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "0,250 mol",
+     "0,125 mol",
+     "0,250 mol"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "450 g",
+     "4,50 g",
+     "1,80 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "17,5 g",
+     "0,1591 mol",
+     "0,1250 mol",
+     "NaOH",
+     "3,75 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "vi nhựa",
+     "kháng sinh",
+     "gene kháng"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: C.\nMáy CT sử dụng các phép đo tia X truyền qua vật thể theo nhiều hướng, sau đó xử lí dữ liệu để tái tạo hình ảnh. Số đếm ghi nhận còn phụ thuộc vào số photon tới và số đếm nền nên hai đường truyền có số đếm bằng nhau chưa chắc có cấu trúc giống nhau. Cả mô mềm và xương đều có khả năng làm suy giảm tia X. Do đó, chỉ nhận định về việc kết hợp thông tin suy giảm từ nhiều hướng là chính xác. Chọn C.",
+  "2": "Đáp án: A.\nSố photon thực sự truyền qua đường P là: NP =820−20=800 Tỉ lệ photon truyền qua: 800 ηP = ×100%=12,5% 6400 Giá trị 12,8125% xuất hiện khi chưa loại bỏ tín hiệu nền; 87,5% là tỉ lệ photon bị suy giảm. Chọn A.",
+  "3": "Đáp án: D.\nSố photon truyền qua đường R: NR =420−20=400 Tỉ lệ truyền qua: NR 400 1 = = =2−4 N0R 6400 16 Tổng số lần bán giảm tương đương của hai lớp vật liệu là: 4 xx + =4 4 2 Suy ra: xx =(4−1)×2=6 cm Kết quả 8 cm là do quy toàn bộ sự suy giảm cho xương mà bỏ qua ảnh hưởng của mô mềm. Chọn D.",
+  "4": "Đáp án: (1) bằng nhau; (2) bằng một nửa.\nSố photon truyền qua hai đường: NP =NS =820−20=800 Tỉ lệ truyền qua đường P: 800 ηP = =0,125 6400 Tỉ lệ truyền qua đường S: 800 ηS = =0,25 3200 So sánh: ηP 0,125 1 = = ηS 0,25 2 Hai số đếm đã hiệu chỉnh bằng nhau nhưng tỉ lệ truyền qua của P chỉ bằng một nửa của S.",
+  "5": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Số photon truyền qua P và Q lần lượt là 800 và 1200. NQ 1200 = =1,5 NP 800 b) Sai. Tổng số lần bán giảm tương đương của P và Q lần lượt là: 8 2 kP = + =3 4 2 4 4 kQ = + =3 4 2 Hai đường có cùng tỉ lệ truyền qua bằng 2−3 =12,5%. c) Đúng. Khi số photon tới tăng gấp hai, số photon truyền qua R cũng tăng gấp hai. NgR ′=2×400+20=820 Kết quả bằng tổng số đếm ban đầu của P. d) Sai. Khi bỏ lớp xương, chùm tia chỉ đi qua mô mềm dày 8 cm. 8 − NgP ′=6400×2 4 +20=1620 Số đếm nền chỉ được cộng một lần, không tăng theo số photon truyền qua.",
+  "6": "Đáp án: B.\nChuyển động của sợi trong chất lỏng có thể tạo ra những tương tác thủy động lực học làm các phần của sợi biến dạng khác nhau. Những tương tác này có thể tạo điều kiện cho sợi tự cuộn lại mà không cần va chạm với vật thể rắn khác. Khi đạt tốc độ giới hạn, hợp lực tác dụng lên khối tâm bằng không nhưng các lực thành phần vẫn tồn tại. Trong mô hình khảo sát, tốc độ lắng phụ thuộc vào lực phát động và hệ số cản, còn chỉ số biến dạng phụ thuộc vào lực phát động và lực đặc trưng chống uốn. Vì vậy, không thể sử dụng riêng tốc độ lắng để kết luận về khả năng hình thành nút thắt. Chọn B.",
+  "7": "Đáp án: C.\nTốc độ lắng giới hạn của mẫu P: FP 12 vP = = =4 mm/s γP 3 Thời gian đi hết đoạn đường khảo sát: sP 40 tP = = =10 s vP 4 Đổi đơn vị lực phát động và quãng đường: FP =12×10−6 N sP =40×10−3 m Công của lực phát động hiệu dụng: WP =FP sP =12×10−6 ×40×10−3 WP =4,8×10−7 J Giá trị 4,8×10−4 J xuất hiện nếu không đổi quãng đường từ milimét sang mét. Giá trị 13,33 s xuất hiện khi sử dụng nhầm hệ số cản làm tốc độ chuyển động. Chọn C.",
+  "8": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Tốc độ lắng giới hạn của bốn mẫu lần lượt là: 12 vP = =4 mm/s 3 18 vQ = =3 mm/s 6 20 vR = =5 mm/s 4 24 vS = =3 mm/s 8 Mẫu R có tốc độ lắng giới hạn lớn nhất. Tuy nhiên, chỉ số biến dạng của R là: 20 JR ==0,8<1,5 25 Mẫu R không đạt tiêu chí sàng lọc về chỉ số biến dạng. b) Sai. Hai mẫu Q và S có cùng tốc độ lắng bằng 3 mm/s. Chỉ số biến dạng của hai mẫu: 18 24 JQ = =2; JS = =2 9 12 Công của lực phát động đối với mẫu Q: WQ =18×10−6 ×60×10−3 =1,08×10−6 J Công của lực phát động đối với mẫu S: WS =24×10−6 ×30×10−3 =7,2×10−7 J Tỉ số giữa hai giá trị công: WQ 1,08×10−6 = =1,5 WS 7,2×10−7 Hai giá trị công không bằng nhau. c) Đúng. Hệ số cản mới của Q: 6 γQ ′= =3 μN⋅s/mm 2 Tốc độ lắng giới hạn mới: 18 vQ ′= =6 mm/s 3 Thời gian khảo sát mới của Q: 60 tQ ′= =10 s 6 Thời gian khảo sát ban đầu của P: 40 tP = =10 s 12/3 Hai thời gian bằng nhau. d) Sai. Khi lực phát động tăng gấp hai lần và các thông số khác không đổi, tốc độ lắng và chỉ số biến dạng đều tăng gấp hai lần. vP ′=2vP ; JP ′=2JP Tuy nhiên, thời gian đi hết cùng một quãng đường giảm còn một nửa: sP tP tP ′= = 2vP 2",
+  "9": "Đáp án: (1) 37,5 μN; (2) 7,5 μN·s/mm.\nBước 1: Xác định lực phát động nhỏ nhất để R đạt tiêu chí sàng lọc. FR ′ JR ′= ≥1,5 FbR Với FbR =25 μN, ta có: FR ′≥1,5×25=37,5 μN Lực phát động nhỏ nhất: FR,min ′=37,5 μN Bước 2: Tính tốc độ lắng giới hạn ban đầu của S. 24 vS = =3 mm/s 8 Bước 3: Xác định thời gian khảo sát ban đầu của S. 30 tS = =10 s 3 Bước 4: Tính tốc độ lắng cần thiết của R sau điều chỉnh. sR 50 vR ′= = =5 mm/s tS 10 Bước 5: Xác định hệ số cản hiệu dụng mới của R. FR ′ 37,5 γR ′= = =7,5 μN⋅s/mm vR ′ 5 Kiểm tra lại: 37,5 JR ′= =1,5 25 50 tR ′= =10 s 37,5/7,5 Cả hai điều kiện đều được thỏa mãn. Giá trị lực 25 μN chỉ cho chỉ số biến dạng bằng một, chưa đạt tiêu chí sàng lọc.",
+  "10": "Đáp án: A.\nBước 1: Thiết lập điều kiện về chỉ số biến dạng. F J= ≥1,5 Fb Suy ra: F≥1,5Fb Bước 2: Thiết lập điều kiện về thời gian khảo sát. s sγ t= = ≤15 s v F Khi sử dụng các đơn vị như trong bảng, điều kiện này tương đương: sγ F≥ 15 Do công của lực phát động bằng W=Fs và quãng đường của từng mẫu không đổi, công nhỏ nhất đạt được khi lực phát động nhận giá trị nhỏ nhất thỏa mãn đồng thời hai điều kiện. sγ Fmin =max (1,5Fb ; ) 15 Bước 3: Xét mẫu P. Giới hạn lực theo điều kiện biến dạng: F*bP =1,5×8=12 μN Giới hạn lực theo điều kiện thời gian: 40×3 F*tP = =8 μN 15 Lực phát động nhỏ nhất: FP,min =max(12;8)=12 μN Công nhỏ nhất tương ứng: WP,min =12×40×10−9 =4,8×10−7 J Bước 4: Xét mẫu Q. F*bQ =1,5×9=13,5 μN 60×6 F*tQ = =24 μN 15 FQ,min =max(13,5;24)=24 μN WQ,min =24×60×10−9 =1,44×10−6 J Bước 5: Xét mẫu R. F*bR =1,5×25=37,5 μN 50×4 40 F*tR = = μN 15 3 FR,min =37,5 μN WR,min =37,5×50×10−9 =1,875×10−6 J Bước 6: Xét mẫu S. F*bS =1,5×12=18 μN 30×8 F*tS = =16 μN 15 FS,min =max(18;16)=18 μN WS,min =18×30×10−9 =5,4×10−7 J Bước 7: So sánh công nhỏ nhất của bốn phương án. 4,8×10−7 <5,4×10−7 <1,44×10−6 <1,875×10−6 Mẫu P cho công nhỏ nhất. Kiểm tra hai điều kiện đối với mẫu P: 12 JP = =1,5 8 40×3 tP = =10 s≤15 s 12 Vậy phương án tối ưu sử dụng mẫu P với lực phát động 12 μN và công tương ứng 4,8×10−7 J. Ba phương án còn lại đều có thể đáp ứng hai điều kiện nhưng công của lực phát động lớn hơn. Không thể lựa chọn chỉ dựa vào lực phát động hoặc tốc độ lắng mà bỏ qua chiều dài đoạn đường khảo sát. Chọn A.",
+  "11": "Đáp án: D.\nTổng số đếm phụ thuộc vào tín hiệu nền, khối lượng carbon và thời gian đo nên không thể trực tiếp dùng để so sánh niên đại. Carbon-14 tiếp tục phân rã sau khi sinh vật chết. Carbon hiện đại làm tăng hoạt độ riêng của mẫu hỗn hợp, khiến tuổi tính được nhỏ hơn tuổi thực của thành phần cổ nếu không hiệu chỉnh. Vì vậy, cần loại bỏ số đếm nền và chuẩn hóa theo khối lượng carbon, thời gian đo. Chọn D.",
+  "12": "Đáp án: B.\nTốc độ đếm nền: 100 b= =10 min−1 10 Tốc độ đếm riêng của mẫu chuẩn: 580−10×10 a0 = =12 min−1 g−1 4×10 Tốc độ đếm riêng của mẫu A: 380−10×20 aA = =3 min−1 g−1 3×20 Tỉ số hoạt độ riêng: 3 1 rA = = =2−2 12 4 Niên đại của mẫu A: τA =2T=2×5730=11460 năm Mẫu A đã trải qua hai chu kì bán rã, không phải một, ba hoặc bốn chu kì bán rã. Chọn B.",
+  "13": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Tốc độ đếm nền: 100 b= =10 min−1 10 Tốc độ đếm riêng của từng mẫu: 380−10×20 aA = =3 min−1 g−1 3×20 400−10×10 aB = =6 min−1 g−1 5×10 Do đó: aB =2 aA b) Sai. Khối lượng carbon của hỗn hợp: mℎ =3+5=8 g Tốc độ đếm riêng của hỗn hợp: 3×3+5×6 aℎ = =4,875 min−1 g−1 8 Tỉ số hoạt độ riêng của hỗn hợp so với mẫu chuẩn: 4,875 rℎ = =0,40625 12 Trong khi đó: rA =0,25; rB =0,5 Vì rA <rℎ <rB và hoạt độ riêng giảm theo tuổi nên niên đại biểu kiến của hỗn hợp lớn hơn tuổi của B nhưng nhỏ hơn tuổi của A. c) Đúng. Tốc độ đếm do carbon-14 của toàn bộ hỗn hợp: Rℎ =mℎ aℎ =8×4,875=39 min−1 Thời gian đo bằng thời gian đo mẫu A, tức 20 min. Tổng số đếm dự kiến: Gℎ =(Rℎ +b)t=(39+10)×20=980 d) Sai. Niên đại của hai mẫu: τA =11460 năm; τB =5730 năm Trung bình niên đại theo khối lượng: 3×11460+5×5730 τ= =7878,75 năm 8 Trong khi đó, niên đại biểu kiến được xác định từ hoạt độ riêng của hỗn hợp: 1 τℎ =5730log2 ( ) ≈7446,48 năm 0,40625 Hoạt độ riêng phụ thuộc theo hàm mũ vào niên đại nên không thể lấy trung bình tuyến tính các niên đại để tính tuổi biểu kiến của hỗn hợp.",
+  "14": "Đáp án: (1) 1/8; (2) 17190 năm.\nBước 1: Xác định tốc độ đếm nền. 100 =10 min−1 b= 10 Bước 2: Xác định tốc độ đếm riêng của mẫu chuẩn. 580−10×10 a0 = =12 min−1 g−1 4×10 Bước 3: Xác định tốc độ đếm riêng của mẫu C trước khi loại bỏ carbon hiện đại. 530−10×20 aC = =4,125 min−1 g−1 4×20 Bước 4: Tách đóng góp của carbon hiện đại. Tỉ lệ khối lượng carbon hiện đại là p=0,25. 4,125=0,75ac +0,25×12 Suy ra: 4,125−3 ac = =1,5 min−1 g−1 0,75 Bước 5: Tính tỉ số hoạt độ riêng của thành phần cổ. 1,51 rc = = =2−3 12 8 Bước 6: Xác định niên đại thực. τc =3T=3×5730=17190 năm 11 Phương án là tỉ số hoạt độ riêng của toàn bộ mẫu C trước khi hiệu chỉnh sự nhiễm carbon 32 hiện đại.",
+  "15": "Đáp án: C.\nBước 1: Xác định tốc độ đếm nền và tốc độ đếm riêng của mẫu chuẩn. 100 b==10 min−1 10 580−10×10 a0 = =12 min−1 g−1 4×10 Bước 2: Xác định tốc độ đếm riêng của thành phần carbon cổ trong mẫu D. Vì thành phần này có cùng niên đại với mẫu A nên: 380−10×20 ac =aA = =3 min−1 g−1 3×20 Bước 3: Tính tốc độ đếm riêng của mẫu D trước khi xử lí. 690−10×15 aD = =6 min−1 g−1 6×15 Bước 4: Gọi p là tỉ lệ khối lượng carbon hiện đại trong mẫu D. 6=(1−p)×3+p×12 6=3+9p 1 p= 3 Bước 5: Xác định khối lượng carbon cổ còn lại sau khi loại bỏ toàn bộ carbon hiện đại. 1 mc =6 (1− ) =4 g 3 Bước 6: Tính số đếm do phân rã carbon-14 của mẫu sau xử lí. Nc =ac mc t=3×4×15=180 Số đếm nền trong khoảng thời gian đo: Nb =bt=10×15=150 Tổng số đếm sau xử lí: GD ′=180+150=330 Bước 7: Tính phần trăm suy giảm tổng số đếm. GD −GD ′ H= ×100% GD 690−330 H= ×100% 690 H=52,173913…%≈52,17% Phương án 33,33% là tỉ lệ khối lượng carbon hiện đại bị loại bỏ. Phương án 66,67% là phần trăm suy giảm số đếm sau khi đã loại bỏ tín hiệu nền, không phải phần trăm suy giảm tổng số đếm ghi nhận. Không được bỏ qua số đếm nền khi tính tổng số đếm sau xử lí. Chọn C.",
+  "16": "Đáp án: B.\nPt vẫn là chất xúc tác chính; nền nano hỗ trợ phân tán và neo giữ Pt, đồng thời tương tác điện tử mạnh hơn có thể hạn chế sự phân tách và kết tụ hạt. Chọn B.",
+  "17": "Đáp án: A.\nMẫu A mất 100−65=35% hoạt tính; mẫu B mất 100−81=19%. Mức giảm tương đối của tổn 35−19 thất là ×100=45,7%. 35 Chọn A.",
+  "18": "Đáp án: D.\nmPt =0,80×0,15=0,12 g. Tổng khối lượng composite là 0,92 g nên wPt =0,12/0,92×100=13,04%, xấp xỉ 13,0%. Chọn D.",
+  "19": "Đáp án: Đúng | Đúng | Đúng | Sai.\na) Đúng. Pt xúc tác phản ứng điện cực, còn nền giúp phân tán và ổn định các hạt Pt. b) Đúng. Hoạt tính còn 81% nên đã giảm 100−81=19%. c) Đúng. Mẫu B có diện tích 225 m2 /g nhỏ hơn 230 m2 /g của A nhưng giữ hoạt tính tốt hơn; không thể quy toàn bộ khác biệt cho diện tích bề mặt. d) Sai. Phương trình tổng quát cho thấy sản phẩm là nước, không phải carbon dioxide.",
+  "20": "Đáp án: (1) 0,250 mol; (2) 0,125 mol; (3) 0,250 mol.\nTheo quy ước Vm =22,4 L/mol, n(H2 )=5,60/22,4=0,250 mol. Từ tỉ lệ 2:1:2, suy ra n(O2 )=0,125 mol và n(H2 O)=0,250 mol.",
+  "21": "Đáp án: B.\nSự nhận hoặc nhường proton làm thay đổi cấu trúc electron, từ đó làm đổi bước sóng hấp thụ và màu quan sát được. Chọn B.",
+  "22": "Đáp án: C.\nChất khô: 2500×0,12=300 g. Chất chiết: 300×0,015=4,50 g. Anthocyanin ban đầu: 4,50×0,40=1,80 g. Sau ba tháng: 1,80×0,85=1,53 g. Chọn C.",
+  "23": "Đáp án: A.\nCác giá trị lần lượt là P: 0,756; Q: 0,612; R: 1,000; S: 1,026 g/kg. Giá trị lớn nhất thuộc mẫu S. Chọn A.",
+  "24": "Đáp án: Đúng | Sai | Đúng | Đúng.\na) Đúng. 2500×12%=300 g chất khô; 300×1,5%=4,50 g chất chiết. b) Sai. Bài báo nêu màu còn phụ thuộc loại anthocyanin và nền dung dịch; không thể khẳng định một màu thuần khiết cho mọi trường hợp. c) Đúng. Giấm làm tăng tính acid, tăng nồng độ H+ và thường đẩy cân bằng về dạng có sắc đỏ/hồng. d) Đúng. 95% là tỷ lệ anthocyanin còn lại sau ba tháng theo giả định của bảng.",
+  "25": "Đáp án: (1) 450 g; (2) 4,50 g; (3) 1,80 g.\nMẫu R có 1800×25%=450 g chất khô. Khối lượng chất chiết là 450×1%=4,50 g. Anthocyanin ban đầu là 4,50×50%=2,25 g; còn lại sau ba tháng là 2,25×80%=1,80 g.",
+  "26": "Đáp án: A.\nProtease xúc tác phản ứng thủy phân liên kết peptide, sử dụng nước để phân cắt mạch protein thành các peptide ngắn hơn và amino acid tự do. Vì vậy, hàm lượng amino acid có thể tăng sau xử lý. Chọn A.",
+  "27": "Đáp án: D.\n28 Mức tăng tuyệt đối là 82−54=28 μg/mL. Tỷ lệ tăng tương đối bằng ×100=51,85185…%. 54 Làm tròn đến một chữ số thập phân được 51,9%. Chọn D.",
+  "28": "Đáp án: C.\nNồng độ amino acid thực tế trong dịch là 82×500=41000 μg/mL=0,041 g/mL. Khối lượng amino acid trong 600 mL dịch là m=0,041×600=24,6 g. 24,6 Số mol amino acid: n= 110 =0,22363636 mol. Theo phương trình, n(NaOH)=0,22363636 mol. Khối lượng NaOH nguyên chất là m=0,22363636×40=8,94545 g. Do NaOH kỹ thuật chỉ tinh 8,94545 khiết 90%, khối lượng cần cân là mkt = =9,93939 g≈9,94 g. 0,90 Chọn C.",
+  "29": "Đáp án: Đúng | Đúng | Đúng | Sai.\na) Đúng. Nồng độ thực tế là 80×500=40000 μg/mL=0,040 g/mL. Khối lượng amino acid là 0,040×900=36,0 g. b) Đúng. n(amino acid)=36/110=0,3272727 mol≈0,3273 mol. c) Đúng. n(NaOH)=0,300×1,00=0,300 mol. Vì 0,300<0,3272727, NaOH là chất giới hạn. Số mol amino acid còn lại là 0,3272727−0,300=0,0272727 mol, tương ứng khối lượng 0,0272727×110=3,00 g. 0,3272727 d) Sai. Thể tích NaOH cần thiết là V= =1,09091 L, xấp xỉ 1,09 L, không phải 0,900 L. 0,300",
+  "30": "Đáp án: (1) 17,5 g; (2) 0,1591 mol; (3) 0,1250 mol; (4) NaOH; (5) 3,75 g.\nNồng độ amino acid thực tế trong mẻ P là 70×500=35000 μg/mL=0,035 g/mL. Khối lượng amino acid ban đầu: m=0,035×500=17,5 g. Số mol amino acid: n=17,5/110=0,1590909 mol. Số mol NaOH: n=0,250×0,500=0,1250 mol. Do phản ứng theo tỉ lệ 1:1 và 0,1250<0,1590909, NaOH là chất giới hạn. Số mol amino acid còn lại là 0,1590909−0,1250=0,0340909 mol. Khối lượng amino acid còn lại là 0,0340909×110=3,75 g.",
+  "31": "Đáp án: D.\nVi nhựa là nơi trú ngụ của vi khuẩn gây bệnh và kháng thuốc. Đeo găng giúp giảm nguy cơ tiếp xúc. Chọn D.",
+  "32": "Đáp án: A.\n(52+42)/(80+120)= 94/200= 0,47= 47%. Chọn A.",
+  "33": "Đáp án: (1) vi nhựa; (2) kháng sinh; (3) gene kháng.\n{1}: vi nhựa là nơi trú ngụ. {2}: vi khuẩn kháng kháng sinh. {3}: do mang gene kháng.",
+  "34": "Đáp án: Đúng | Đúng | Đúng | Sai.\na) Đúng. 52/80=0,65. b) Đúng. 42/120=0,35. c) Đúng. 52/94≈0,553. d) Sai. 0,472 ≈0,22.",
+  "35": "Đáp án: B.\nTỉ lệ kháng: A=52/80=65%; B=42/120=35%; 65/35≈1,9. Trong 94 mẫu kháng: B= 42/94≈45%; A ≈ 55%. Chọn B.",
+  "36": "Đáp án: A.\nNgữ liệu nêu mê-tan sinh ra từ hoạt động vi khuẩn kị khí ở ruộng lúa. Chọn A.",
+  "37": "Đáp án: C.\n12/30=0,4=40%. Chọn C.",
+  "38": "Đáp án: Đúng | Đúng | Sai | Đúng.\na) Đúng. 0,32 =0,09. b) Đúng. 2×0,3×0,7= 0,42. c) Sai. 1−0,49=0,51. d) Đúng. 0,72 =0,49.",
+  "39": "Đáp án: C.\nT0 bb (0,09) cho 100% con bb; T0 Bb (0,42) cho 1/4 con bb; T0 BB cho 0. P= 0,09×1+0,42×1/4= 0,195. Chọn C.",
+  "40": "Đáp án: B.\nT1: BB 1/4; Bb 1/2; bb 1/4. Tổng = 48: (30+18) hoặc (24+24). P= 2×1/4×1/4+1/2×1/2= 1/8+1/4= 0,375. Chọn B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 44 (ILPer TSA)",
+  "so_cau": 40,
+  "phan": "Tư duy Khoa học ghép: Vật lí Câu 1–15 (nguồn Lý Câu 1–15), Hóa học Câu 16–30 (nguồn Hóa Câu 1–15), Sinh học Câu 31–40 (nguồn Sinh Câu 1–10)",
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, chưa phản biện độc lập; đã kiểm nhất quán đáp án–phương án/bank–kết luận lời giải",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Ngữ liệu chung lặp vào passage từng câu; bảng số liệu ghi mô tả chữ [Bảng: ...] đầy đủ số liệu, hình biểu đồ ghi [Hình: ...] kèm số liệu bảng tương ứng.",
+   "Chưa phản biện độc lập; đáp án/lời giải theo nguồn, đã kiểm nhất quán."
+  ],
+  "file_de_vat-ly": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/vat-ly/de.pdf",
+  "file_de_vat-ly_md5": "5708cadca713ea6f7cc2f00e2d0ac937",
+  "file_loi_giai_vat-ly": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/vat-ly/loi-giai.pdf",
+  "file_loi_giai_vat-ly_md5": "39b0f050d30b8e67e283b5513c591155",
+  "file_de_hoa-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/hoa-hoc/de.pdf",
+  "file_de_hoa-hoc_md5": "e36a3f518061b476f60505b701c92b76",
+  "file_loi_giai_hoa-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/hoa-hoc/loi-giai.pdf",
+  "file_loi_giai_hoa-hoc_md5": "69593eddf25ad45f90ef32a96ddeee91",
+  "file_de_sinh-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/sinh-hoc/de.pdf",
+  "file_de_sinh-hoc_md5": "9c7df7ca4c0cbc6cf5ea382771323302",
+  "file_loi_giai_sinh-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-44/sinh-hoc/loi-giai.pdf",
+  "file_loi_giai_sinh-hoc_md5": "c706e53c2f9dcde56328f970ccc0878d",
+  "dedupe": "Đối chiếu vs pool live ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ bằng doi-chieu-trung.py (body_ratio>=0,6): trùng 0/40 câu."
+ }
+}

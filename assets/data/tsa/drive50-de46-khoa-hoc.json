@@ -1,0 +1,1342 @@
+{
+ "id": "drive50-de46-khoa-hoc",
+ "examId": "drive50de46khoahoc",
+ "code": "DRIVE50DE46KHOAHOC",
+ "name": "Drive TSA Đề 46 — Tư duy Khoa học (Lý + Hóa + Sinh)",
+ "durationMinutes": 60,
+ "combo_ngau_nhien": false,
+ "typeCounts": {
+  "single": 25,
+  "drag": 7,
+  "tf": 8
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây mô tả chính xác vai trò của hệ thống chọn lọc sự kiện trong thí nghiệm va chạm hạt?",
+   "code": "DRIVE50DE46KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — MÁY GIA TỐC HẠT LỚN VÀ BÀI TOÁN LỰA CHỌN SỰ KIỆN VA CHẠM\nMáy gia tốc hạt lớn LHC tại CERN được xây dựng nhằm nghiên cứu cấu trúc vật chất và các tương tác cơ bản trong tự nhiên. Bên trong máy gia tốc, những chùm proton được tăng tốc đến năng lượng rất cao rồi cho chuyển động ngược chiều nhau. Tại các vị trí đặt máy dò, proton thuộc hai chùm có thể va chạm, tạo ra những hạt mới. Việc phân tích sản phẩm của các va chạm giúp kiểm nghiệm những dự đoán của Mô hình Chuẩn trong vật lí hạt.\nMột khó khăn của các thí nghiệm tại LHC là số lượng sự kiện va chạm rất lớn, trong khi chỉ một phần nhỏ chứa những quá trình vật lí mà nhóm nghiên cứu quan tâm. Hệ thống chọn lọc sự kiện phải phân biệt tín hiệu cần nghiên cứu với các sự kiện nền có đặc điểm tương tự. Nếu tiêu chuẩn chọn lọc quá nghiêm ngặt, một phần tín hiệu có ích cũng có thể bị loại bỏ.\nXét một thí nghiệm giả định tìm kiếm một quá trình hiếm. Gọi R là tốc độ xảy ra va chạm, tính theo triệu sự kiện mỗi giây; p là số sự kiện tín hiệu trung bình được tạo ra trên mỗi triệu va chạm; η là hiệu suất ghi nhận tín hiệu; b là số sự kiện nền còn lại sau chọn lọc trên mỗi triệu va chạm.\nTrong thời gian vận hành t, số sự kiện tín hiệu thực sự được tạo ra, số tín hiệu được ghi nhận và số sự kiện nền được lưu trữ lần lượt là: N0 = Rpt; S = Rptη; B = Rbt. Tổng số sự kiện cần lưu trữ là N = S + B. Để so sánh khả năng nhận diện tín hiệu giữa các cấu hình, nhóm nghiên cứu sử dụng chỉ số thống kê gần đúng Z = S/√(S+B). Giá trị Z càng lớn thì khả năng phân biệt tín hiệu với dao động thống kê của dữ liệu càng tốt theo tiêu chí đang xét.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Các cấu hình vận hành, thông số chọn lọc, số liệu trong bảng và tiêu chí thống kê được xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải dữ liệu vận hành thực tế của LHC.\n[Bảng 1. Thông số giả định của bốn cấu hình vận hành và chọn lọc sự kiện va chạm: Cấu hình | R (triệu va chạm/s) | t (s) | p | η (%) | b — P | 2,0 | 100 | 20 | 60 | 30; Q | 3,0 | 80 | 25 | 50 | 20; R | 4,0 | 60 | 20 | 75 | 40; S | 2,5 | 120 | 30 | 40 | 10.]\nGiả sử các thông số của mỗi cấu hình không thay đổi trong thời gian vận hành. Khi tăng thời gian thu nhận dữ liệu, cả số tín hiệu và số sự kiện nền đều tăng. Vì vậy, tăng thời gian đo không làm chỉ số thống kê tăng theo cùng tỉ lệ với số sự kiện tín hiệu. Việc lựa chọn cấu hình cần cân đối giữa lượng tín hiệu hữu ích, chất lượng dữ liệu và giới hạn lưu trữ.\nNguồn tham khảo: Tia Sáng: “Cỗ máy tạo ra sự va chạm giữa các hạt năng lượng cao” (6/6/2022). https://tiasang.com.vn/co-may-tao-ra-su-va-cham-giua-cac-hat-nang-luong-cao-4970255.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ thống chọn lọc làm tăng trực tiếp xác suất xảy ra quá trình vật lí hiếm trong mỗi va chạm."
+    },
+    {
+     "label": "B",
+     "text": "Mọi sự kiện bị hệ thống chọn lọc loại bỏ đều chắc chắn là sự kiện nền."
+    },
+    {
+     "label": "C",
+     "text": "Hệ thống chọn lọc giúp giảm lượng dữ liệu không cần thiết nhưng cũng có thể loại bỏ một phần tín hiệu hữu ích."
+    },
+    {
+     "label": "D",
+     "text": "Cấu hình ghi nhận nhiều tín hiệu nhất chắc chắn có chỉ số thống kê lớn nhất."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thời gian vận hành ban đầu của cấu hình P, số sự kiện tín hiệu được ghi nhận và tổng số sự kiện cần lưu trữ lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE46KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — MÁY GIA TỐC HẠT LỚN VÀ BÀI TOÁN LỰA CHỌN SỰ KIỆN VA CHẠM\nMáy gia tốc hạt lớn LHC tại CERN được xây dựng nhằm nghiên cứu cấu trúc vật chất và các tương tác cơ bản trong tự nhiên. Bên trong máy gia tốc, những chùm proton được tăng tốc đến năng lượng rất cao rồi cho chuyển động ngược chiều nhau. Tại các vị trí đặt máy dò, proton thuộc hai chùm có thể va chạm, tạo ra những hạt mới. Việc phân tích sản phẩm của các va chạm giúp kiểm nghiệm những dự đoán của Mô hình Chuẩn trong vật lí hạt.\nMột khó khăn của các thí nghiệm tại LHC là số lượng sự kiện va chạm rất lớn, trong khi chỉ một phần nhỏ chứa những quá trình vật lí mà nhóm nghiên cứu quan tâm. Hệ thống chọn lọc sự kiện phải phân biệt tín hiệu cần nghiên cứu với các sự kiện nền có đặc điểm tương tự. Nếu tiêu chuẩn chọn lọc quá nghiêm ngặt, một phần tín hiệu có ích cũng có thể bị loại bỏ.\nXét một thí nghiệm giả định tìm kiếm một quá trình hiếm. Gọi R là tốc độ xảy ra va chạm, tính theo triệu sự kiện mỗi giây; p là số sự kiện tín hiệu trung bình được tạo ra trên mỗi triệu va chạm; η là hiệu suất ghi nhận tín hiệu; b là số sự kiện nền còn lại sau chọn lọc trên mỗi triệu va chạm.\nTrong thời gian vận hành t, số sự kiện tín hiệu thực sự được tạo ra, số tín hiệu được ghi nhận và số sự kiện nền được lưu trữ lần lượt là: N0 = Rpt; S = Rptη; B = Rbt. Tổng số sự kiện cần lưu trữ là N = S + B. Để so sánh khả năng nhận diện tín hiệu giữa các cấu hình, nhóm nghiên cứu sử dụng chỉ số thống kê gần đúng Z = S/√(S+B). Giá trị Z càng lớn thì khả năng phân biệt tín hiệu với dao động thống kê của dữ liệu càng tốt theo tiêu chí đang xét.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Các cấu hình vận hành, thông số chọn lọc, số liệu trong bảng và tiêu chí thống kê được xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải dữ liệu vận hành thực tế của LHC.\n[Bảng 1. Thông số giả định của bốn cấu hình vận hành và chọn lọc sự kiện va chạm: Cấu hình | R (triệu va chạm/s) | t (s) | p | η (%) | b — P | 2,0 | 100 | 20 | 60 | 30; Q | 3,0 | 80 | 25 | 50 | 20; R | 4,0 | 60 | 20 | 75 | 40; S | 2,5 | 120 | 30 | 40 | 10.]\nGiả sử các thông số của mỗi cấu hình không thay đổi trong thời gian vận hành. Khi tăng thời gian thu nhận dữ liệu, cả số tín hiệu và số sự kiện nền đều tăng. Vì vậy, tăng thời gian đo không làm chỉ số thống kê tăng theo cùng tỉ lệ với số sự kiện tín hiệu. Việc lựa chọn cấu hình cần cân đối giữa lượng tín hiệu hữu ích, chất lượng dữ liệu và giới hạn lưu trữ.\nNguồn tham khảo: Tia Sáng: “Cỗ máy tạo ra sự va chạm giữa các hạt năng lượng cao” (6/6/2022). https://tiasang.com.vn/co-may-tao-ra-su-va-cham-giua-cac-hat-nang-luong-cao-4970255.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2400 và 8400."
+    },
+    {
+     "label": "B",
+     "text": "4000 và 10000."
+    },
+    {
+     "label": "C",
+     "text": "2400 và 6000."
+    },
+    {
+     "label": "D",
+     "text": "1600 và 7600."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả so sánh cấu hình Q với cấu hình P.\nTrong thời gian vận hành ban đầu, cấu hình Q ghi nhận số sự kiện tín hiệu nhiều hơn cấu hình P một lượng bằng [[1]] số tín hiệu ghi nhận của P. Tuy nhiên, số sự kiện nền của Q lại ít hơn số sự kiện nền của P một lượng bằng [[2]] số sự kiện nền của P.",
+   "code": "DRIVE50DE46KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — MÁY GIA TỐC HẠT LỚN VÀ BÀI TOÁN LỰA CHỌN SỰ KIỆN VA CHẠM\nMáy gia tốc hạt lớn LHC tại CERN được xây dựng nhằm nghiên cứu cấu trúc vật chất và các tương tác cơ bản trong tự nhiên. Bên trong máy gia tốc, những chùm proton được tăng tốc đến năng lượng rất cao rồi cho chuyển động ngược chiều nhau. Tại các vị trí đặt máy dò, proton thuộc hai chùm có thể va chạm, tạo ra những hạt mới. Việc phân tích sản phẩm của các va chạm giúp kiểm nghiệm những dự đoán của Mô hình Chuẩn trong vật lí hạt.\nMột khó khăn của các thí nghiệm tại LHC là số lượng sự kiện va chạm rất lớn, trong khi chỉ một phần nhỏ chứa những quá trình vật lí mà nhóm nghiên cứu quan tâm. Hệ thống chọn lọc sự kiện phải phân biệt tín hiệu cần nghiên cứu với các sự kiện nền có đặc điểm tương tự. Nếu tiêu chuẩn chọn lọc quá nghiêm ngặt, một phần tín hiệu có ích cũng có thể bị loại bỏ.\nXét một thí nghiệm giả định tìm kiếm một quá trình hiếm. Gọi R là tốc độ xảy ra va chạm, tính theo triệu sự kiện mỗi giây; p là số sự kiện tín hiệu trung bình được tạo ra trên mỗi triệu va chạm; η là hiệu suất ghi nhận tín hiệu; b là số sự kiện nền còn lại sau chọn lọc trên mỗi triệu va chạm.\nTrong thời gian vận hành t, số sự kiện tín hiệu thực sự được tạo ra, số tín hiệu được ghi nhận và số sự kiện nền được lưu trữ lần lượt là: N0 = Rpt; S = Rptη; B = Rbt. Tổng số sự kiện cần lưu trữ là N = S + B. Để so sánh khả năng nhận diện tín hiệu giữa các cấu hình, nhóm nghiên cứu sử dụng chỉ số thống kê gần đúng Z = S/√(S+B). Giá trị Z càng lớn thì khả năng phân biệt tín hiệu với dao động thống kê của dữ liệu càng tốt theo tiêu chí đang xét.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Các cấu hình vận hành, thông số chọn lọc, số liệu trong bảng và tiêu chí thống kê được xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải dữ liệu vận hành thực tế của LHC.\n[Bảng 1. Thông số giả định của bốn cấu hình vận hành và chọn lọc sự kiện va chạm: Cấu hình | R (triệu va chạm/s) | t (s) | p | η (%) | b — P | 2,0 | 100 | 20 | 60 | 30; Q | 3,0 | 80 | 25 | 50 | 20; R | 4,0 | 60 | 20 | 75 | 40; S | 2,5 | 120 | 30 | 40 | 10.]\nGiả sử các thông số của mỗi cấu hình không thay đổi trong thời gian vận hành. Khi tăng thời gian thu nhận dữ liệu, cả số tín hiệu và số sự kiện nền đều tăng. Vì vậy, tăng thời gian đo không làm chỉ số thống kê tăng theo cùng tỉ lệ với số sự kiện tín hiệu. Việc lựa chọn cấu hình cần cân đối giữa lượng tín hiệu hữu ích, chất lượng dữ liệu và giới hạn lưu trữ.\nNguồn tham khảo: Tia Sáng: “Cỗ máy tạo ra sự va chạm giữa các hạt năng lượng cao” (6/6/2022). https://tiasang.com.vn/co-may-tao-ra-su-va-cham-giua-cac-hat-nang-luong-cao-4970255.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "25%",
+    "20%",
+    "12,5%",
+    "50%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm học sinh phân tích khả năng thu nhận tín hiệu của cấu hình R và cấu hình S. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — MÁY GIA TỐC HẠT LỚN VÀ BÀI TOÁN LỰA CHỌN SỰ KIỆN VA CHẠM\nMáy gia tốc hạt lớn LHC tại CERN được xây dựng nhằm nghiên cứu cấu trúc vật chất và các tương tác cơ bản trong tự nhiên. Bên trong máy gia tốc, những chùm proton được tăng tốc đến năng lượng rất cao rồi cho chuyển động ngược chiều nhau. Tại các vị trí đặt máy dò, proton thuộc hai chùm có thể va chạm, tạo ra những hạt mới. Việc phân tích sản phẩm của các va chạm giúp kiểm nghiệm những dự đoán của Mô hình Chuẩn trong vật lí hạt.\nMột khó khăn của các thí nghiệm tại LHC là số lượng sự kiện va chạm rất lớn, trong khi chỉ một phần nhỏ chứa những quá trình vật lí mà nhóm nghiên cứu quan tâm. Hệ thống chọn lọc sự kiện phải phân biệt tín hiệu cần nghiên cứu với các sự kiện nền có đặc điểm tương tự. Nếu tiêu chuẩn chọn lọc quá nghiêm ngặt, một phần tín hiệu có ích cũng có thể bị loại bỏ.\nXét một thí nghiệm giả định tìm kiếm một quá trình hiếm. Gọi R là tốc độ xảy ra va chạm, tính theo triệu sự kiện mỗi giây; p là số sự kiện tín hiệu trung bình được tạo ra trên mỗi triệu va chạm; η là hiệu suất ghi nhận tín hiệu; b là số sự kiện nền còn lại sau chọn lọc trên mỗi triệu va chạm.\nTrong thời gian vận hành t, số sự kiện tín hiệu thực sự được tạo ra, số tín hiệu được ghi nhận và số sự kiện nền được lưu trữ lần lượt là: N0 = Rpt; S = Rptη; B = Rbt. Tổng số sự kiện cần lưu trữ là N = S + B. Để so sánh khả năng nhận diện tín hiệu giữa các cấu hình, nhóm nghiên cứu sử dụng chỉ số thống kê gần đúng Z = S/√(S+B). Giá trị Z càng lớn thì khả năng phân biệt tín hiệu với dao động thống kê của dữ liệu càng tốt theo tiêu chí đang xét.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Các cấu hình vận hành, thông số chọn lọc, số liệu trong bảng và tiêu chí thống kê được xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải dữ liệu vận hành thực tế của LHC.\n[Bảng 1. Thông số giả định của bốn cấu hình vận hành và chọn lọc sự kiện va chạm: Cấu hình | R (triệu va chạm/s) | t (s) | p | η (%) | b — P | 2,0 | 100 | 20 | 60 | 30; Q | 3,0 | 80 | 25 | 50 | 20; R | 4,0 | 60 | 20 | 75 | 40; S | 2,5 | 120 | 30 | 40 | 10.]\nGiả sử các thông số của mỗi cấu hình không thay đổi trong thời gian vận hành. Khi tăng thời gian thu nhận dữ liệu, cả số tín hiệu và số sự kiện nền đều tăng. Vì vậy, tăng thời gian đo không làm chỉ số thống kê tăng theo cùng tỉ lệ với số sự kiện tín hiệu. Việc lựa chọn cấu hình cần cân đối giữa lượng tín hiệu hữu ích, chất lượng dữ liệu và giới hạn lưu trữ.\nNguồn tham khảo: Tia Sáng: “Cỗ máy tạo ra sự va chạm giữa các hạt năng lượng cao” (6/6/2022). https://tiasang.com.vn/co-may-tao-ra-su-va-cham-giua-cac-hat-nang-luong-cao-4970255.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong thời gian vận hành ban đầu, cấu hình R và cấu hình S ghi nhận cùng số sự kiện tín hiệu.",
+    "Cấu hình R có hiệu suất ghi nhận tín hiệu cao hơn nên chỉ số thống kê của R chắc chắn lớn hơn của S.",
+    "Nếu tăng thời gian vận hành của cấu hình R lên gấp hai lần, chỉ số thống kê của cấu hình R tăng gấp √2 lần.",
+    "Nếu chỉ giảm thời gian vận hành của cấu hình S xuống bằng thời gian vận hành ban đầu của cấu hình R thì tổng số sự kiện cần lưu trữ của S bằng 3600."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Do một yêu cầu kĩ thuật, nhóm nghiên cứu không được sử dụng cấu hình S mà phải lựa chọn một trong ba cấu hình P, Q hoặc R.\nNhóm được phép thay đổi thời gian vận hành nhưng phải giữ nguyên các thông số còn lại. Mục tiêu là ghi nhận số tín hiệu bằng số tín hiệu của cấu hình S trong thời gian vận hành ban đầu, đồng thời lưu trữ ít sự kiện nhất.\nPhương án vận hành tối ưu là phương án nào?",
+   "code": "DRIVE50DE46KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — MÁY GIA TỐC HẠT LỚN VÀ BÀI TOÁN LỰA CHỌN SỰ KIỆN VA CHẠM\nMáy gia tốc hạt lớn LHC tại CERN được xây dựng nhằm nghiên cứu cấu trúc vật chất và các tương tác cơ bản trong tự nhiên. Bên trong máy gia tốc, những chùm proton được tăng tốc đến năng lượng rất cao rồi cho chuyển động ngược chiều nhau. Tại các vị trí đặt máy dò, proton thuộc hai chùm có thể va chạm, tạo ra những hạt mới. Việc phân tích sản phẩm của các va chạm giúp kiểm nghiệm những dự đoán của Mô hình Chuẩn trong vật lí hạt.\nMột khó khăn của các thí nghiệm tại LHC là số lượng sự kiện va chạm rất lớn, trong khi chỉ một phần nhỏ chứa những quá trình vật lí mà nhóm nghiên cứu quan tâm. Hệ thống chọn lọc sự kiện phải phân biệt tín hiệu cần nghiên cứu với các sự kiện nền có đặc điểm tương tự. Nếu tiêu chuẩn chọn lọc quá nghiêm ngặt, một phần tín hiệu có ích cũng có thể bị loại bỏ.\nXét một thí nghiệm giả định tìm kiếm một quá trình hiếm. Gọi R là tốc độ xảy ra va chạm, tính theo triệu sự kiện mỗi giây; p là số sự kiện tín hiệu trung bình được tạo ra trên mỗi triệu va chạm; η là hiệu suất ghi nhận tín hiệu; b là số sự kiện nền còn lại sau chọn lọc trên mỗi triệu va chạm.\nTrong thời gian vận hành t, số sự kiện tín hiệu thực sự được tạo ra, số tín hiệu được ghi nhận và số sự kiện nền được lưu trữ lần lượt là: N0 = Rpt; S = Rptη; B = Rbt. Tổng số sự kiện cần lưu trữ là N = S + B. Để so sánh khả năng nhận diện tín hiệu giữa các cấu hình, nhóm nghiên cứu sử dụng chỉ số thống kê gần đúng Z = S/√(S+B). Giá trị Z càng lớn thì khả năng phân biệt tín hiệu với dao động thống kê của dữ liệu càng tốt theo tiêu chí đang xét.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Các cấu hình vận hành, thông số chọn lọc, số liệu trong bảng và tiêu chí thống kê được xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải dữ liệu vận hành thực tế của LHC.\n[Bảng 1. Thông số giả định của bốn cấu hình vận hành và chọn lọc sự kiện va chạm: Cấu hình | R (triệu va chạm/s) | t (s) | p | η (%) | b — P | 2,0 | 100 | 20 | 60 | 30; Q | 3,0 | 80 | 25 | 50 | 20; R | 4,0 | 60 | 20 | 75 | 40; S | 2,5 | 120 | 30 | 40 | 10.]\nGiả sử các thông số của mỗi cấu hình không thay đổi trong thời gian vận hành. Khi tăng thời gian thu nhận dữ liệu, cả số tín hiệu và số sự kiện nền đều tăng. Vì vậy, tăng thời gian đo không làm chỉ số thống kê tăng theo cùng tỉ lệ với số sự kiện tín hiệu. Việc lựa chọn cấu hình cần cân đối giữa lượng tín hiệu hữu ích, chất lượng dữ liệu và giới hạn lưu trữ.\nNguồn tham khảo: Tia Sáng: “Cỗ máy tạo ra sự va chạm giữa các hạt năng lượng cao” (6/6/2022). https://tiasang.com.vn/co-may-tao-ra-su-va-cham-giua-cac-hat-nang-luong-cao-4970255.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cấu hình P, vận hành 150 s, lưu trữ 12600 sự kiện."
+    },
+    {
+     "label": "B",
+     "text": "Cấu hình R, vận hành 60 s, lưu trữ 13200 sự kiện."
+    },
+    {
+     "label": "C",
+     "text": "Cấu hình Q, vận hành 80 s, lưu trữ 7800 sự kiện."
+    },
+    {
+     "label": "D",
+     "text": "Cấu hình Q, vận hành 96 s, lưu trữ 9360 sự kiện."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo nội dung ngữ liệu, nhận định nào sau đây về hiện tượng dao động neutrino là chính xác?",
+   "code": "DRIVE50DE46KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — DAO ĐỘNG NEUTRINO VÀ SỰ BIẾN ĐỔI XÁC SUẤT PHÁT HIỆN HẠT\nNeutrino là những hạt cơ bản không mang điện tích, có khối lượng rất nhỏ và tương tác yếu với vật chất. Chúng được tạo ra trong nhiều quá trình tự nhiên, chẳng hạn các phản ứng hạt nhân bên trong Mặt trời, cũng như trong những thiết bị do con người xây dựng. Do khả năng tương tác thấp, việc phát hiện neutrino đòi hỏi những hệ thống máy dò có kích thước lớn và khả năng phân biệt tín hiệu với nhiễu nền.\nCác nghiên cứu được trao giải Nobel Vật lí năm 2015 đã cung cấp bằng chứng về hiện tượng dao động neutrino. Trong quá trình truyền đi, một neutrino được tạo ra với một hương vị nhất định có thể được phát hiện dưới hương vị khác. Sự biến đổi này không đồng nghĩa với việc hạt biến mất hoàn toàn. Hiện tượng dao động cũng cho thấy các trạng thái khối lượng của neutrino không thể đồng thời có cùng giá trị khối lượng.\nĐể đơn giản hóa việc khảo sát, nhóm nghiên cứu sử dụng mô hình dao động giữa hai hương vị. Gọi L là quãng đường truyền, E là năng lượng neutrino và Pc là xác suất neutrino chuyển sang hương vị khác. Trong mô hình này: Pc = A·sin²(πL/(2kE)). Trong đó, A là biên độ dao động chưa biết, có giá trị từ không đến một; k là hằng số đặc trưng của mô hình. Xác suất neutrino giữ nguyên hương vị ban đầu bằng Ps = 1 − Pc. Máy dò đang xét chỉ ghi nhận các tương tác của neutrino thuộc hương vị ban đầu. Gọi N0 là số tương tác dự kiến nếu không xảy ra dao động, trước khi xét hiệu suất máy dò; η là hiệu suất ghi nhận; G là tổng số sự kiện ghi nhận, bao gồm tín hiệu nền B0. Khi đó: G = η·N0·Ps + B0.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình hai hương vị, hằng số đặc trưng, hiệu suất máy dò và toàn bộ số liệu trong bảng là giả định phục vụ kiểm tra tư duy khoa học. Các thí nghiệm neutrino thực tế cần sử dụng mô hình và phương pháp phân tích phức tạp hơn.\n[Bảng 2. Kết quả ghi nhận giả định; sử dụng k = 300 km/GeV và B0 = 20 sự kiện nền cho mỗi phép đo: Phép đo | L (km) | E (GeV) | N0 | η (%) | G — P | 300 | 2 | 1000 | 50 | 320; Q | 600 | 2 | 800 | 75 | 140; R | 600 | 1 | 600 | 80 | 500; S | 900 | 2 | 1200 | 50 | 380.]\nGiả sử năng lượng neutrino trong mỗi phép đo được xác định chính xác và ảnh hưởng của môi trường truyền không đáng kể. Khi thay đổi năng lượng trong một phép đo, các thông số khác được giữ nguyên nếu không có chỉ dẫn khác. Do xác suất chuyển hương vị phụ thuộc vào hàm lượng giác, neutrino truyền đi xa hơn không nhất thiết có xác suất chuyển hương vị lớn hơn.\nNguồn tham khảo: Tia Sáng: “Dao động Neutrino và trang vật lý mới” (8/10/2015). https://tiasang.com.vn/dao-dong-neutrino-va-trang-vat-ly-moi-4976757.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Neutrino không được phát hiện dưới hương vị ban đầu thì chắc chắn đã bị tiêu hủy."
+    },
+    {
+     "label": "B",
+     "text": "Neutrino có thể chuyển sang hương vị khác trong quá trình truyền đi mà không nhất thiết bị tiêu hủy."
+    },
+    {
+     "label": "C",
+     "text": "Xác suất chuyển hương vị luôn tăng khi quãng đường truyền tăng, bất kể năng lượng của neutrino."
+    },
+    {
+     "label": "D",
+     "text": "Số sự kiện neutrino ghi nhận được chỉ phụ thuộc vào số neutrino ban đầu, không phụ thuộc vào hiệu suất máy dò."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng dữ liệu của phép đo Q, xác định biên độ dao động A trong mô hình đã cho.",
+   "code": "DRIVE50DE46KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — DAO ĐỘNG NEUTRINO VÀ SỰ BIẾN ĐỔI XÁC SUẤT PHÁT HIỆN HẠT\nNeutrino là những hạt cơ bản không mang điện tích, có khối lượng rất nhỏ và tương tác yếu với vật chất. Chúng được tạo ra trong nhiều quá trình tự nhiên, chẳng hạn các phản ứng hạt nhân bên trong Mặt trời, cũng như trong những thiết bị do con người xây dựng. Do khả năng tương tác thấp, việc phát hiện neutrino đòi hỏi những hệ thống máy dò có kích thước lớn và khả năng phân biệt tín hiệu với nhiễu nền.\nCác nghiên cứu được trao giải Nobel Vật lí năm 2015 đã cung cấp bằng chứng về hiện tượng dao động neutrino. Trong quá trình truyền đi, một neutrino được tạo ra với một hương vị nhất định có thể được phát hiện dưới hương vị khác. Sự biến đổi này không đồng nghĩa với việc hạt biến mất hoàn toàn. Hiện tượng dao động cũng cho thấy các trạng thái khối lượng của neutrino không thể đồng thời có cùng giá trị khối lượng.\nĐể đơn giản hóa việc khảo sát, nhóm nghiên cứu sử dụng mô hình dao động giữa hai hương vị. Gọi L là quãng đường truyền, E là năng lượng neutrino và Pc là xác suất neutrino chuyển sang hương vị khác. Trong mô hình này: Pc = A·sin²(πL/(2kE)). Trong đó, A là biên độ dao động chưa biết, có giá trị từ không đến một; k là hằng số đặc trưng của mô hình. Xác suất neutrino giữ nguyên hương vị ban đầu bằng Ps = 1 − Pc. Máy dò đang xét chỉ ghi nhận các tương tác của neutrino thuộc hương vị ban đầu. Gọi N0 là số tương tác dự kiến nếu không xảy ra dao động, trước khi xét hiệu suất máy dò; η là hiệu suất ghi nhận; G là tổng số sự kiện ghi nhận, bao gồm tín hiệu nền B0. Khi đó: G = η·N0·Ps + B0.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình hai hương vị, hằng số đặc trưng, hiệu suất máy dò và toàn bộ số liệu trong bảng là giả định phục vụ kiểm tra tư duy khoa học. Các thí nghiệm neutrino thực tế cần sử dụng mô hình và phương pháp phân tích phức tạp hơn.\n[Bảng 2. Kết quả ghi nhận giả định; sử dụng k = 300 km/GeV và B0 = 20 sự kiện nền cho mỗi phép đo: Phép đo | L (km) | E (GeV) | N0 | η (%) | G — P | 300 | 2 | 1000 | 50 | 320; Q | 600 | 2 | 800 | 75 | 140; R | 600 | 1 | 600 | 80 | 500; S | 900 | 2 | 1200 | 50 | 380.]\nGiả sử năng lượng neutrino trong mỗi phép đo được xác định chính xác và ảnh hưởng của môi trường truyền không đáng kể. Khi thay đổi năng lượng trong một phép đo, các thông số khác được giữ nguyên nếu không có chỉ dẫn khác. Do xác suất chuyển hương vị phụ thuộc vào hàm lượng giác, neutrino truyền đi xa hơn không nhất thiết có xác suất chuyển hương vị lớn hơn.\nNguồn tham khảo: Tia Sáng: “Dao động Neutrino và trang vật lý mới” (8/10/2015). https://tiasang.com.vn/dao-dong-neutrino-va-trang-vat-ly-moi-4976757.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,20."
+    },
+    {
+     "label": "B",
+     "text": "0,60."
+    },
+    {
+     "label": "C",
+     "text": "0,75."
+    },
+    {
+     "label": "D",
+     "text": "0,80."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "tf",
+   "text": "Biết biên độ dao động được xác định từ phép đo Q là A = 0,80. Dựa vào các kết quả thực nghiệm giả định, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — DAO ĐỘNG NEUTRINO VÀ SỰ BIẾN ĐỔI XÁC SUẤT PHÁT HIỆN HẠT\nNeutrino là những hạt cơ bản không mang điện tích, có khối lượng rất nhỏ và tương tác yếu với vật chất. Chúng được tạo ra trong nhiều quá trình tự nhiên, chẳng hạn các phản ứng hạt nhân bên trong Mặt trời, cũng như trong những thiết bị do con người xây dựng. Do khả năng tương tác thấp, việc phát hiện neutrino đòi hỏi những hệ thống máy dò có kích thước lớn và khả năng phân biệt tín hiệu với nhiễu nền.\nCác nghiên cứu được trao giải Nobel Vật lí năm 2015 đã cung cấp bằng chứng về hiện tượng dao động neutrino. Trong quá trình truyền đi, một neutrino được tạo ra với một hương vị nhất định có thể được phát hiện dưới hương vị khác. Sự biến đổi này không đồng nghĩa với việc hạt biến mất hoàn toàn. Hiện tượng dao động cũng cho thấy các trạng thái khối lượng của neutrino không thể đồng thời có cùng giá trị khối lượng.\nĐể đơn giản hóa việc khảo sát, nhóm nghiên cứu sử dụng mô hình dao động giữa hai hương vị. Gọi L là quãng đường truyền, E là năng lượng neutrino và Pc là xác suất neutrino chuyển sang hương vị khác. Trong mô hình này: Pc = A·sin²(πL/(2kE)). Trong đó, A là biên độ dao động chưa biết, có giá trị từ không đến một; k là hằng số đặc trưng của mô hình. Xác suất neutrino giữ nguyên hương vị ban đầu bằng Ps = 1 − Pc. Máy dò đang xét chỉ ghi nhận các tương tác của neutrino thuộc hương vị ban đầu. Gọi N0 là số tương tác dự kiến nếu không xảy ra dao động, trước khi xét hiệu suất máy dò; η là hiệu suất ghi nhận; G là tổng số sự kiện ghi nhận, bao gồm tín hiệu nền B0. Khi đó: G = η·N0·Ps + B0.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình hai hương vị, hằng số đặc trưng, hiệu suất máy dò và toàn bộ số liệu trong bảng là giả định phục vụ kiểm tra tư duy khoa học. Các thí nghiệm neutrino thực tế cần sử dụng mô hình và phương pháp phân tích phức tạp hơn.\n[Bảng 2. Kết quả ghi nhận giả định; sử dụng k = 300 km/GeV và B0 = 20 sự kiện nền cho mỗi phép đo: Phép đo | L (km) | E (GeV) | N0 | η (%) | G — P | 300 | 2 | 1000 | 50 | 320; Q | 600 | 2 | 800 | 75 | 140; R | 600 | 1 | 600 | 80 | 500; S | 900 | 2 | 1200 | 50 | 380.]\nGiả sử năng lượng neutrino trong mỗi phép đo được xác định chính xác và ảnh hưởng của môi trường truyền không đáng kể. Khi thay đổi năng lượng trong một phép đo, các thông số khác được giữ nguyên nếu không có chỉ dẫn khác. Do xác suất chuyển hương vị phụ thuộc vào hàm lượng giác, neutrino truyền đi xa hơn không nhất thiết có xác suất chuyển hương vị lớn hơn.\nNguồn tham khảo: Tia Sáng: “Dao động Neutrino và trang vật lý mới” (8/10/2015). https://tiasang.com.vn/dao-dong-neutrino-va-trang-vat-ly-moi-4976757.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong phép đo P, xác suất neutrino chuyển sang hương vị khác bằng 40%.",
+    "Do phép đo R có quãng đường truyền lớn hơn phép đo P nên xác suất chuyển hương vị của R lớn hơn của P.",
+    "Trong hai phép đo P và S, xác suất giữ nguyên hương vị bằng nhau mặc dù số sự kiện ghi nhận khác nhau.",
+    "Nếu không xảy ra dao động neutrino trong phép đo S, tổng số sự kiện ghi nhận dự kiến bằng 600."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhóm nghiên cứu điều chỉnh năng lượng neutrino trong phép đo Q lên một giá trị lớn hơn năng lượng ban đầu, sao cho xác suất chuyển hương vị bằng xác suất chuyển hương vị của phép đo P.\nGiữ nguyên quãng đường truyền, hiệu suất máy dò, số tương tác dự kiến khi không có dao động và số sự kiện nền của phép đo Q.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả.\nNăng lượng neutrino cần sử dụng trong phép đo Q sau điều chỉnh bằng [[1]]. Khi đó, tổng số sự kiện mà máy dò dự kiến ghi nhận bằng [[2]].",
+   "code": "DRIVE50DE46KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — DAO ĐỘNG NEUTRINO VÀ SỰ BIẾN ĐỔI XÁC SUẤT PHÁT HIỆN HẠT\nNeutrino là những hạt cơ bản không mang điện tích, có khối lượng rất nhỏ và tương tác yếu với vật chất. Chúng được tạo ra trong nhiều quá trình tự nhiên, chẳng hạn các phản ứng hạt nhân bên trong Mặt trời, cũng như trong những thiết bị do con người xây dựng. Do khả năng tương tác thấp, việc phát hiện neutrino đòi hỏi những hệ thống máy dò có kích thước lớn và khả năng phân biệt tín hiệu với nhiễu nền.\nCác nghiên cứu được trao giải Nobel Vật lí năm 2015 đã cung cấp bằng chứng về hiện tượng dao động neutrino. Trong quá trình truyền đi, một neutrino được tạo ra với một hương vị nhất định có thể được phát hiện dưới hương vị khác. Sự biến đổi này không đồng nghĩa với việc hạt biến mất hoàn toàn. Hiện tượng dao động cũng cho thấy các trạng thái khối lượng của neutrino không thể đồng thời có cùng giá trị khối lượng.\nĐể đơn giản hóa việc khảo sát, nhóm nghiên cứu sử dụng mô hình dao động giữa hai hương vị. Gọi L là quãng đường truyền, E là năng lượng neutrino và Pc là xác suất neutrino chuyển sang hương vị khác. Trong mô hình này: Pc = A·sin²(πL/(2kE)). Trong đó, A là biên độ dao động chưa biết, có giá trị từ không đến một; k là hằng số đặc trưng của mô hình. Xác suất neutrino giữ nguyên hương vị ban đầu bằng Ps = 1 − Pc. Máy dò đang xét chỉ ghi nhận các tương tác của neutrino thuộc hương vị ban đầu. Gọi N0 là số tương tác dự kiến nếu không xảy ra dao động, trước khi xét hiệu suất máy dò; η là hiệu suất ghi nhận; G là tổng số sự kiện ghi nhận, bao gồm tín hiệu nền B0. Khi đó: G = η·N0·Ps + B0.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình hai hương vị, hằng số đặc trưng, hiệu suất máy dò và toàn bộ số liệu trong bảng là giả định phục vụ kiểm tra tư duy khoa học. Các thí nghiệm neutrino thực tế cần sử dụng mô hình và phương pháp phân tích phức tạp hơn.\n[Bảng 2. Kết quả ghi nhận giả định; sử dụng k = 300 km/GeV và B0 = 20 sự kiện nền cho mỗi phép đo: Phép đo | L (km) | E (GeV) | N0 | η (%) | G — P | 300 | 2 | 1000 | 50 | 320; Q | 600 | 2 | 800 | 75 | 140; R | 600 | 1 | 600 | 80 | 500; S | 900 | 2 | 1200 | 50 | 380.]\nGiả sử năng lượng neutrino trong mỗi phép đo được xác định chính xác và ảnh hưởng của môi trường truyền không đáng kể. Khi thay đổi năng lượng trong một phép đo, các thông số khác được giữ nguyên nếu không có chỉ dẫn khác. Do xác suất chuyển hương vị phụ thuộc vào hàm lượng giác, neutrino truyền đi xa hơn không nhất thiết có xác suất chuyển hương vị lớn hơn.\nNguồn tham khảo: Tia Sáng: “Dao động Neutrino và trang vật lý mới” (8/10/2015). https://tiasang.com.vn/dao-dong-neutrino-va-trang-vat-ly-moi-4976757.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "4 GeV",
+    "380 sự kiện",
+    "2 GeV",
+    "360 sự kiện"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu gộp kết quả của hai phép đo P và Q để ước tính tỉ lệ chuyển hương vị trung bình, lấy số tương tác dự kiến khi không có dao động của từng phép đo làm trọng số.\nMột học sinh lại gộp số tín hiệu đã ghi nhận sau khi trừ nền, rồi chia cho tổng số tín hiệu dự kiến được ghi nhận nếu không có dao động. Học sinh lấy một trừ kết quả này để ước tính tỉ lệ chuyển hương vị trung bình.\nTỉ lệ chuyển hương vị trung bình đúng và mức sai lệch của kết quả do học sinh tính được lần lượt bằng bao nhiêu? Làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE46KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — DAO ĐỘNG NEUTRINO VÀ SỰ BIẾN ĐỔI XÁC SUẤT PHÁT HIỆN HẠT\nNeutrino là những hạt cơ bản không mang điện tích, có khối lượng rất nhỏ và tương tác yếu với vật chất. Chúng được tạo ra trong nhiều quá trình tự nhiên, chẳng hạn các phản ứng hạt nhân bên trong Mặt trời, cũng như trong những thiết bị do con người xây dựng. Do khả năng tương tác thấp, việc phát hiện neutrino đòi hỏi những hệ thống máy dò có kích thước lớn và khả năng phân biệt tín hiệu với nhiễu nền.\nCác nghiên cứu được trao giải Nobel Vật lí năm 2015 đã cung cấp bằng chứng về hiện tượng dao động neutrino. Trong quá trình truyền đi, một neutrino được tạo ra với một hương vị nhất định có thể được phát hiện dưới hương vị khác. Sự biến đổi này không đồng nghĩa với việc hạt biến mất hoàn toàn. Hiện tượng dao động cũng cho thấy các trạng thái khối lượng của neutrino không thể đồng thời có cùng giá trị khối lượng.\nĐể đơn giản hóa việc khảo sát, nhóm nghiên cứu sử dụng mô hình dao động giữa hai hương vị. Gọi L là quãng đường truyền, E là năng lượng neutrino và Pc là xác suất neutrino chuyển sang hương vị khác. Trong mô hình này: Pc = A·sin²(πL/(2kE)). Trong đó, A là biên độ dao động chưa biết, có giá trị từ không đến một; k là hằng số đặc trưng của mô hình. Xác suất neutrino giữ nguyên hương vị ban đầu bằng Ps = 1 − Pc. Máy dò đang xét chỉ ghi nhận các tương tác của neutrino thuộc hương vị ban đầu. Gọi N0 là số tương tác dự kiến nếu không xảy ra dao động, trước khi xét hiệu suất máy dò; η là hiệu suất ghi nhận; G là tổng số sự kiện ghi nhận, bao gồm tín hiệu nền B0. Khi đó: G = η·N0·Ps + B0.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình hai hương vị, hằng số đặc trưng, hiệu suất máy dò và toàn bộ số liệu trong bảng là giả định phục vụ kiểm tra tư duy khoa học. Các thí nghiệm neutrino thực tế cần sử dụng mô hình và phương pháp phân tích phức tạp hơn.\n[Bảng 2. Kết quả ghi nhận giả định; sử dụng k = 300 km/GeV và B0 = 20 sự kiện nền cho mỗi phép đo: Phép đo | L (km) | E (GeV) | N0 | η (%) | G — P | 300 | 2 | 1000 | 50 | 320; Q | 600 | 2 | 800 | 75 | 140; R | 600 | 1 | 600 | 80 | 500; S | 900 | 2 | 1200 | 50 | 380.]\nGiả sử năng lượng neutrino trong mỗi phép đo được xác định chính xác và ảnh hưởng của môi trường truyền không đáng kể. Khi thay đổi năng lượng trong một phép đo, các thông số khác được giữ nguyên nếu không có chỉ dẫn khác. Do xác suất chuyển hương vị phụ thuộc vào hàm lượng giác, neutrino truyền đi xa hơn không nhất thiết có xác suất chuyển hương vị lớn hơn.\nNguồn tham khảo: Tia Sáng: “Dao động Neutrino và trang vật lý mới” (8/10/2015). https://tiasang.com.vn/dao-dong-neutrino-va-trang-vat-ly-moi-4976757.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "57,78%; kết quả của học sinh cao hơn 4,04 điểm phần trăm."
+    },
+    {
+     "label": "B",
+     "text": "61,82%; kết quả của học sinh thấp hơn 4,04 điểm phần trăm."
+    },
+    {
+     "label": "C",
+     "text": "60,00%; kết quả của học sinh cao hơn 1,82 điểm phần trăm."
+    },
+    {
+     "label": "D",
+     "text": "57,78%; kết quả của học sinh thấp hơn 4,04 điểm phần trăm."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu về tính chất sóng của electron?",
+   "code": "DRIVE50DE46KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — LƯỠNG TÍNH SÓNG - HẠT CỦA ELECTRON VÀ HIỆU CHỈNH PHÉP ĐO GIAO THOA LƯỢNG TỬ\nSự ra đời của cơ học lượng tử đã thay đổi cách các nhà vật lí mô tả vật chất ở cấp độ vi mô. Louis de Broglie đề xuất rằng không chỉ ánh sáng mà cả những hạt vật chất như electron cũng có tính chất sóng. Giả thuyết này được củng cố bởi các thí nghiệm nhiễu xạ và giao thoa electron. Trong các thí nghiệm giao thoa, từng electron có thể tạo ra một điểm ghi nhận riêng biệt trên màn dò, nhưng sự tích lũy nhiều điểm ghi nhận lại hình thành phân bố đặc trưng của hiện tượng giao thoa.\nTheo hệ thức de Broglie, một electron có động lượng p tương ứng với bước sóng λ = h/p, trong đó h là hằng số Planck. Xét electron ban đầu có động năng không đáng kể, được tăng tốc qua hiệu điện thế U. Trong giới hạn phi tương đối tính, động năng của electron bằng eU, với e là độ lớn điện tích electron. Khi đó λ = h/√(2me·eU). Nhóm nghiên cứu sử dụng công thức số gần đúng sau, trong đó λ tính bằng nanômét và U tính bằng vôn: λ = 1,2/√U.\nChùm electron đi qua hai khe hẹp cách nhau một khoảng a, sau đó đến màn dò cách mặt phẳng hai khe một khoảng D. Trong gần đúng góc nhỏ, khoảng vân giao thoa bằng i = λD/a. Nếu λ và a đều tính bằng nanômét, còn D tính bằng mét, thì giá trị khoảng vân tính bằng milimét là i = 1000·λD/a.\nThiết bị đo khoảng cách trên màn dò có sai số hệ thống. Gọi m là số khoảng vân liên tiếp được đo và y là chiều dài do thiết bị hiển thị. Quan hệ hiệu chỉnh được mô tả bởi y = k·m·i + b, trong đó k > 0 là hệ số tỉ lệ không thứ nguyên và b là độ lệch cộng cố định, tính bằng milimét. Hai thông số này chưa biết nhưng giống nhau trong mọi phép đo.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình giao thoa hai khe, công thức số gần đúng, sai số hệ thống của thiết bị và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Bỏ qua sai số ngẫu nhiên, hiệu ứng tương đối tính và các ảnh hưởng khác ngoài mô hình đã nêu.\n[Bảng 3. Các thông số thí nghiệm giao thoa electron giả định: Phép đo | U (V) | a (nm) | D (m) | m | y (mm) — P | 100 | 300 | 0,50 | 4 | 0,920; Q | 100 | 300 | 0,50 | 8 | 1,800; R | Chưa biết | 400 | 0,60 | 5 | 0,700; S | 400 | Chưa biết | 0,80 | 6 | 1,096; T | 100 | 200 | 0,40 | 5 | 1,360.]\nCác vân sáng được hiểu là những vị trí có xác suất ghi nhận electron cực đại. Khi thực hiện hai lần chiếu với hai năng lượng khác nhau nhưng giữ nguyên hình học thí nghiệm, vị trí các cực đại của hai hệ vân có thể trùng nhau. Lấy vân trung tâm làm gốc tọa độ, các cực đại nằm tại x = n·i, trong đó n là số nguyên.\nNguồn tham khảo: Tia Sáng: “Cơ học Lượng tử: Thời điểm Eureka (kỳ 1)” (29/3/2025). https://tiasang.com.vn/co-hoc-luong-tu-thoi-diem-eureka-ky-1-5038107.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Electron chỉ biểu hiện tính chất sóng khi nhiều electron va chạm trực tiếp với nhau."
+    },
+    {
+     "label": "B",
+     "text": "Khi động năng của electron tăng, bước sóng de Broglie của electron cũng tăng."
+    },
+    {
+     "label": "C",
+     "text": "Các điểm ghi nhận electron riêng lẻ có thể tích lũy thành phân bố giao thoa đặc trưng cho tính chất sóng."
+    },
+    {
+     "label": "D",
+     "text": "Hai chùm electron có bước sóng khác nhau không thể tạo ra bất kì cực đại giao thoa nào trùng vị trí."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng các thông số vật lí của phép đo P trong Bảng 3, không sử dụng số chỉ của thiết bị đo chiều dài, xác định bước sóng de Broglie và khoảng vân thực tế.",
+   "code": "DRIVE50DE46KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — LƯỠNG TÍNH SÓNG - HẠT CỦA ELECTRON VÀ HIỆU CHỈNH PHÉP ĐO GIAO THOA LƯỢNG TỬ\nSự ra đời của cơ học lượng tử đã thay đổi cách các nhà vật lí mô tả vật chất ở cấp độ vi mô. Louis de Broglie đề xuất rằng không chỉ ánh sáng mà cả những hạt vật chất như electron cũng có tính chất sóng. Giả thuyết này được củng cố bởi các thí nghiệm nhiễu xạ và giao thoa electron. Trong các thí nghiệm giao thoa, từng electron có thể tạo ra một điểm ghi nhận riêng biệt trên màn dò, nhưng sự tích lũy nhiều điểm ghi nhận lại hình thành phân bố đặc trưng của hiện tượng giao thoa.\nTheo hệ thức de Broglie, một electron có động lượng p tương ứng với bước sóng λ = h/p, trong đó h là hằng số Planck. Xét electron ban đầu có động năng không đáng kể, được tăng tốc qua hiệu điện thế U. Trong giới hạn phi tương đối tính, động năng của electron bằng eU, với e là độ lớn điện tích electron. Khi đó λ = h/√(2me·eU). Nhóm nghiên cứu sử dụng công thức số gần đúng sau, trong đó λ tính bằng nanômét và U tính bằng vôn: λ = 1,2/√U.\nChùm electron đi qua hai khe hẹp cách nhau một khoảng a, sau đó đến màn dò cách mặt phẳng hai khe một khoảng D. Trong gần đúng góc nhỏ, khoảng vân giao thoa bằng i = λD/a. Nếu λ và a đều tính bằng nanômét, còn D tính bằng mét, thì giá trị khoảng vân tính bằng milimét là i = 1000·λD/a.\nThiết bị đo khoảng cách trên màn dò có sai số hệ thống. Gọi m là số khoảng vân liên tiếp được đo và y là chiều dài do thiết bị hiển thị. Quan hệ hiệu chỉnh được mô tả bởi y = k·m·i + b, trong đó k > 0 là hệ số tỉ lệ không thứ nguyên và b là độ lệch cộng cố định, tính bằng milimét. Hai thông số này chưa biết nhưng giống nhau trong mọi phép đo.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình giao thoa hai khe, công thức số gần đúng, sai số hệ thống của thiết bị và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Bỏ qua sai số ngẫu nhiên, hiệu ứng tương đối tính và các ảnh hưởng khác ngoài mô hình đã nêu.\n[Bảng 3. Các thông số thí nghiệm giao thoa electron giả định: Phép đo | U (V) | a (nm) | D (m) | m | y (mm) — P | 100 | 300 | 0,50 | 4 | 0,920; Q | 100 | 300 | 0,50 | 8 | 1,800; R | Chưa biết | 400 | 0,60 | 5 | 0,700; S | 400 | Chưa biết | 0,80 | 6 | 1,096; T | 100 | 200 | 0,40 | 5 | 1,360.]\nCác vân sáng được hiểu là những vị trí có xác suất ghi nhận electron cực đại. Khi thực hiện hai lần chiếu với hai năng lượng khác nhau nhưng giữ nguyên hình học thí nghiệm, vị trí các cực đại của hai hệ vân có thể trùng nhau. Lấy vân trung tâm làm gốc tọa độ, các cực đại nằm tại x = n·i, trong đó n là số nguyên.\nNguồn tham khảo: Tia Sáng: “Cơ học Lượng tử: Thời điểm Eureka (kỳ 1)” (29/3/2025). https://tiasang.com.vn/co-hoc-luong-tu-thoi-diem-eureka-ky-1-5038107.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,12 nm và 0,23 mm."
+    },
+    {
+     "label": "B",
+     "text": "0,12 nm và 0,20 mm."
+    },
+    {
+     "label": "C",
+     "text": "0,012 nm và 0,020 mm."
+    },
+    {
+     "label": "D",
+     "text": "0,12 nm và 0,80 mm."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhóm nghiên cứu sử dụng hai phép đo P và Q để xác định đồng thời hệ số tỉ lệ k và độ lệch cộng b của thiết bị đo. Sau khi hiệu chuẩn, nhóm sử dụng dữ liệu của phép đo R để suy ra hiệu điện thế tăng tốc chưa biết.\nMột học sinh khác cho rằng thiết bị không có sai số hệ thống và lấy trực tiếp số chỉ của thiết bị chia cho số khoảng vân để xác định khoảng vân thực tế.\nXác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — LƯỠNG TÍNH SÓNG - HẠT CỦA ELECTRON VÀ HIỆU CHỈNH PHÉP ĐO GIAO THOA LƯỢNG TỬ\nSự ra đời của cơ học lượng tử đã thay đổi cách các nhà vật lí mô tả vật chất ở cấp độ vi mô. Louis de Broglie đề xuất rằng không chỉ ánh sáng mà cả những hạt vật chất như electron cũng có tính chất sóng. Giả thuyết này được củng cố bởi các thí nghiệm nhiễu xạ và giao thoa electron. Trong các thí nghiệm giao thoa, từng electron có thể tạo ra một điểm ghi nhận riêng biệt trên màn dò, nhưng sự tích lũy nhiều điểm ghi nhận lại hình thành phân bố đặc trưng của hiện tượng giao thoa.\nTheo hệ thức de Broglie, một electron có động lượng p tương ứng với bước sóng λ = h/p, trong đó h là hằng số Planck. Xét electron ban đầu có động năng không đáng kể, được tăng tốc qua hiệu điện thế U. Trong giới hạn phi tương đối tính, động năng của electron bằng eU, với e là độ lớn điện tích electron. Khi đó λ = h/√(2me·eU). Nhóm nghiên cứu sử dụng công thức số gần đúng sau, trong đó λ tính bằng nanômét và U tính bằng vôn: λ = 1,2/√U.\nChùm electron đi qua hai khe hẹp cách nhau một khoảng a, sau đó đến màn dò cách mặt phẳng hai khe một khoảng D. Trong gần đúng góc nhỏ, khoảng vân giao thoa bằng i = λD/a. Nếu λ và a đều tính bằng nanômét, còn D tính bằng mét, thì giá trị khoảng vân tính bằng milimét là i = 1000·λD/a.\nThiết bị đo khoảng cách trên màn dò có sai số hệ thống. Gọi m là số khoảng vân liên tiếp được đo và y là chiều dài do thiết bị hiển thị. Quan hệ hiệu chỉnh được mô tả bởi y = k·m·i + b, trong đó k > 0 là hệ số tỉ lệ không thứ nguyên và b là độ lệch cộng cố định, tính bằng milimét. Hai thông số này chưa biết nhưng giống nhau trong mọi phép đo.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình giao thoa hai khe, công thức số gần đúng, sai số hệ thống của thiết bị và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Bỏ qua sai số ngẫu nhiên, hiệu ứng tương đối tính và các ảnh hưởng khác ngoài mô hình đã nêu.\n[Bảng 3. Các thông số thí nghiệm giao thoa electron giả định: Phép đo | U (V) | a (nm) | D (m) | m | y (mm) — P | 100 | 300 | 0,50 | 4 | 0,920; Q | 100 | 300 | 0,50 | 8 | 1,800; R | Chưa biết | 400 | 0,60 | 5 | 0,700; S | 400 | Chưa biết | 0,80 | 6 | 1,096; T | 100 | 200 | 0,40 | 5 | 1,360.]\nCác vân sáng được hiểu là những vị trí có xác suất ghi nhận electron cực đại. Khi thực hiện hai lần chiếu với hai năng lượng khác nhau nhưng giữ nguyên hình học thí nghiệm, vị trí các cực đại của hai hệ vân có thể trùng nhau. Lấy vân trung tâm làm gốc tọa độ, các cực đại nằm tại x = n·i, trong đó n là số nguyên.\nNguồn tham khảo: Tia Sáng: “Cơ học Lượng tử: Thời điểm Eureka (kỳ 1)” (29/3/2025). https://tiasang.com.vn/co-hoc-luong-tu-thoi-diem-eureka-ky-1-5038107.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Kết hợp dữ liệu của hai phép đo P và Q, xác định được hệ số tỉ lệ k = 1,10 và độ lệch cộng b = 0,040 mm.",
+    "Sau khi hiệu chỉnh sai số hệ thống, khoảng vân thực tế và hiệu điện thế tăng tốc của phép đo R lần lượt bằng 0,12 mm và 400 V.",
+    "Nếu bỏ qua cả hai sai số hệ thống khi phân tích phép đo R, hiệu điện thế tăng tốc suy ra sẽ thấp hơn hiệu điện thế tăng tốc thực tế khoảng 26,53%.",
+    "Nếu tăng số khoảng vân đo trong phép đo P lên bằng số khoảng vân của phép đo Q thì sai số tương đối của khoảng vân tính bằng phương pháp của học sinh giảm về 0%."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhóm nghiên cứu sử dụng phép đo S để xác định khoảng cách giữa hai khe chưa biết. Việc hiệu chuẩn thiết bị phải được thực hiện bằng dữ liệu của hai phép đo P và Q.\nSau đó, nhóm giữ nguyên hiệu điện thế tăng tốc và khoảng cách giữa hai khe của phép đo S, nhưng giảm khoảng cách từ mặt phẳng hai khe đến màn dò xuống bằng khoảng cách tương ứng của phép đo T. Số khoảng vân được đo bằng số khoảng vân của phép đo R.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả phân tích.\nKhoảng cách giữa hai khe trong phép đo S bằng [[1]]. Sau khi thay đổi vị trí màn dò và số khoảng vân cần đo theo yêu cầu, chiều dài mà thiết bị dự kiến hiển thị bằng [[2]].",
+   "code": "DRIVE50DE46KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — LƯỠNG TÍNH SÓNG - HẠT CỦA ELECTRON VÀ HIỆU CHỈNH PHÉP ĐO GIAO THOA LƯỢNG TỬ\nSự ra đời của cơ học lượng tử đã thay đổi cách các nhà vật lí mô tả vật chất ở cấp độ vi mô. Louis de Broglie đề xuất rằng không chỉ ánh sáng mà cả những hạt vật chất như electron cũng có tính chất sóng. Giả thuyết này được củng cố bởi các thí nghiệm nhiễu xạ và giao thoa electron. Trong các thí nghiệm giao thoa, từng electron có thể tạo ra một điểm ghi nhận riêng biệt trên màn dò, nhưng sự tích lũy nhiều điểm ghi nhận lại hình thành phân bố đặc trưng của hiện tượng giao thoa.\nTheo hệ thức de Broglie, một electron có động lượng p tương ứng với bước sóng λ = h/p, trong đó h là hằng số Planck. Xét electron ban đầu có động năng không đáng kể, được tăng tốc qua hiệu điện thế U. Trong giới hạn phi tương đối tính, động năng của electron bằng eU, với e là độ lớn điện tích electron. Khi đó λ = h/√(2me·eU). Nhóm nghiên cứu sử dụng công thức số gần đúng sau, trong đó λ tính bằng nanômét và U tính bằng vôn: λ = 1,2/√U.\nChùm electron đi qua hai khe hẹp cách nhau một khoảng a, sau đó đến màn dò cách mặt phẳng hai khe một khoảng D. Trong gần đúng góc nhỏ, khoảng vân giao thoa bằng i = λD/a. Nếu λ và a đều tính bằng nanômét, còn D tính bằng mét, thì giá trị khoảng vân tính bằng milimét là i = 1000·λD/a.\nThiết bị đo khoảng cách trên màn dò có sai số hệ thống. Gọi m là số khoảng vân liên tiếp được đo và y là chiều dài do thiết bị hiển thị. Quan hệ hiệu chỉnh được mô tả bởi y = k·m·i + b, trong đó k > 0 là hệ số tỉ lệ không thứ nguyên và b là độ lệch cộng cố định, tính bằng milimét. Hai thông số này chưa biết nhưng giống nhau trong mọi phép đo.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình giao thoa hai khe, công thức số gần đúng, sai số hệ thống của thiết bị và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Bỏ qua sai số ngẫu nhiên, hiệu ứng tương đối tính và các ảnh hưởng khác ngoài mô hình đã nêu.\n[Bảng 3. Các thông số thí nghiệm giao thoa electron giả định: Phép đo | U (V) | a (nm) | D (m) | m | y (mm) — P | 100 | 300 | 0,50 | 4 | 0,920; Q | 100 | 300 | 0,50 | 8 | 1,800; R | Chưa biết | 400 | 0,60 | 5 | 0,700; S | 400 | Chưa biết | 0,80 | 6 | 1,096; T | 100 | 200 | 0,40 | 5 | 1,360.]\nCác vân sáng được hiểu là những vị trí có xác suất ghi nhận electron cực đại. Khi thực hiện hai lần chiếu với hai năng lượng khác nhau nhưng giữ nguyên hình học thí nghiệm, vị trí các cực đại của hai hệ vân có thể trùng nhau. Lấy vân trung tâm làm gốc tọa độ, các cực đại nằm tại x = n·i, trong đó n là số nguyên.\nNguồn tham khảo: Tia Sáng: “Cơ học Lượng tử: Thời điểm Eureka (kỳ 1)” (29/3/2025). https://tiasang.com.vn/co-hoc-luong-tu-thoi-diem-eureka-ky-1-5038107.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "300 nm",
+    "0,480 mm",
+    "200 nm",
+    "0,400 mm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu tiến hành hai lần chiếu electron liên tiếp trên cùng một hệ hai khe và màn dò có thông số hình học giống phép đo T. Hai lần chiếu lần lượt sử dụng hiệu điện thế tăng tốc của phép đo R và phép đo S. Cả hai hệ vân có cùng vị trí vân trung tâm.\nNhóm chỉ khảo sát những vị trí có khoảng cách đến vân trung tâm lớn hơn chiều dài thực tế đo được trong phép đo R, nhưng không lớn hơn chiều dài thực tế đo được trong phép đo Q.\nTrong vùng khảo sát ở cả hai phía của vân trung tâm, có bao nhiêu vị trí cực đại chung của hai hệ vân? Khi sử dụng thiết bị đo chiều dài đang xét để đo khoảng cách giữa hai vị trí cực đại chung xa nhau nhất trong vùng này, thiết bị hiển thị giá trị bằng bao nhiêu?",
+   "code": "DRIVE50DE46KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — LƯỠNG TÍNH SÓNG - HẠT CỦA ELECTRON VÀ HIỆU CHỈNH PHÉP ĐO GIAO THOA LƯỢNG TỬ\nSự ra đời của cơ học lượng tử đã thay đổi cách các nhà vật lí mô tả vật chất ở cấp độ vi mô. Louis de Broglie đề xuất rằng không chỉ ánh sáng mà cả những hạt vật chất như electron cũng có tính chất sóng. Giả thuyết này được củng cố bởi các thí nghiệm nhiễu xạ và giao thoa electron. Trong các thí nghiệm giao thoa, từng electron có thể tạo ra một điểm ghi nhận riêng biệt trên màn dò, nhưng sự tích lũy nhiều điểm ghi nhận lại hình thành phân bố đặc trưng của hiện tượng giao thoa.\nTheo hệ thức de Broglie, một electron có động lượng p tương ứng với bước sóng λ = h/p, trong đó h là hằng số Planck. Xét electron ban đầu có động năng không đáng kể, được tăng tốc qua hiệu điện thế U. Trong giới hạn phi tương đối tính, động năng của electron bằng eU, với e là độ lớn điện tích electron. Khi đó λ = h/√(2me·eU). Nhóm nghiên cứu sử dụng công thức số gần đúng sau, trong đó λ tính bằng nanômét và U tính bằng vôn: λ = 1,2/√U.\nChùm electron đi qua hai khe hẹp cách nhau một khoảng a, sau đó đến màn dò cách mặt phẳng hai khe một khoảng D. Trong gần đúng góc nhỏ, khoảng vân giao thoa bằng i = λD/a. Nếu λ và a đều tính bằng nanômét, còn D tính bằng mét, thì giá trị khoảng vân tính bằng milimét là i = 1000·λD/a.\nThiết bị đo khoảng cách trên màn dò có sai số hệ thống. Gọi m là số khoảng vân liên tiếp được đo và y là chiều dài do thiết bị hiển thị. Quan hệ hiệu chỉnh được mô tả bởi y = k·m·i + b, trong đó k > 0 là hệ số tỉ lệ không thứ nguyên và b là độ lệch cộng cố định, tính bằng milimét. Hai thông số này chưa biết nhưng giống nhau trong mọi phép đo.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình giao thoa hai khe, công thức số gần đúng, sai số hệ thống của thiết bị và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Bỏ qua sai số ngẫu nhiên, hiệu ứng tương đối tính và các ảnh hưởng khác ngoài mô hình đã nêu.\n[Bảng 3. Các thông số thí nghiệm giao thoa electron giả định: Phép đo | U (V) | a (nm) | D (m) | m | y (mm) — P | 100 | 300 | 0,50 | 4 | 0,920; Q | 100 | 300 | 0,50 | 8 | 1,800; R | Chưa biết | 400 | 0,60 | 5 | 0,700; S | 400 | Chưa biết | 0,80 | 6 | 1,096; T | 100 | 200 | 0,40 | 5 | 1,360.]\nCác vân sáng được hiểu là những vị trí có xác suất ghi nhận electron cực đại. Khi thực hiện hai lần chiếu với hai năng lượng khác nhau nhưng giữ nguyên hình học thí nghiệm, vị trí các cực đại của hai hệ vân có thể trùng nhau. Lấy vân trung tâm làm gốc tọa độ, các cực đại nằm tại x = n·i, trong đó n là số nguyên.\nNguồn tham khảo: Tia Sáng: “Cơ học Lượng tử: Thời điểm Eureka (kỳ 1)” (29/3/2025). https://tiasang.com.vn/co-hoc-luong-tu-thoi-diem-eureka-ky-1-5038107.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4 vị trí và 3,208 mm."
+    },
+    {
+     "label": "B",
+     "text": "2 vị trí và 1,624 mm."
+    },
+    {
+     "label": "C",
+     "text": "6 vị trí và 3,208 mm."
+    },
+    {
+     "label": "D",
+     "text": "4 vị trí và 2,880 mm."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Kết luận nào sau đây được dữ kiện trong bài hỗ trợ tốt nhất mà không suy rộng quá mức về khả năng của vật liệu điện tử hữu cơ?",
+   "code": "DRIVE50DE46KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — VẬT LIỆU POLYMER BÁN DẪN TRONG THIẾT BỊ ĐIỆN TỬ HỮU CƠ\nCác thiết bị điện tử hữu cơ sử dụng những phân tử hữu cơ kích thước nhỏ hoặc polymer làm vật liệu hoạt động. So với nhiều vật liệu dẫn điện và bán dẫn vô cơ, nhóm vật liệu này có lợi thế về độ linh hoạt, khả năng tạo màng mỏng và tiềm năng chế tạo các thiết bị có thể uốn cong, cuộn lại hoặc tích hợp trên bề mặt mềm. Những hướng ứng dụng được đề cập gồm pin mặt trời hữu cơ, transistor hiệu ứng trường, cảm biến quang điện và đèn LED. Một nhánh nghiên cứu đáng chú ý là polymer liên hợp có chứa ion, có thể góp phần phát triển thiết bị điện tử sinh học phục vụ năng lượng, môi trường và y học. Tuy vậy, vật liệu hữu cơ vẫn đối mặt với các hạn chế về hiệu suất điện năng và độ bền; vì thế, việc lựa chọn cấu trúc phân tử và phương pháp xử lí có vai trò quyết định.\nBài viết giới thiệu nghiên cứu của giáo sư Nguyễn Thục Quyên và cộng sự về phương pháp pha tạp điện từ dung dịch ở độ sâu giới hạn trong màng polymer bán dẫn. Công trình công bố năm 2016 hướng tới pin mặt trời polymer hữu cơ đơn lớp, có thể giảm sự phụ thuộc vào quy trình xử lí chân không phức tạp. Khi được hòa tan trong dung môi thích hợp, vật liệu hữu cơ có thể tạo dung dịch giống mực in, mở ra khả năng chế tạo thiết bị điện tử hữu cơ theo quy trình in liên tục. Trong mô hình đơn giản, sự oxi hóa mạch polymer có thể biểu diễn bằng bán phản ứng nhường electron dưới đây; electron được chất nhận electron trong hệ tiếp nhận. Đây là mô hình khái quát để mô tả sự thay đổi trạng thái điện tử, không phải công thức cấu tạo của một polymer cụ thể. Để so sánh các màng, giả sử đo điện trở trên cùng hình học với chiều dài L = 2,00 cm và chiều rộng w = 1,00 cm. Độ dẫn điện được tính theo σ = L/(R·w·d), trong đó d là chiều dày màng.\nP → P•+ + e−\nPhương trình trong ngữ liệu là bán phản ứng oxi hóa khái quát, không phải công thức của polymer cụ thể trong bài báo.\n[Bảng 1. Số liệu mô phỏng về tính chất điện của bốn màng polymer bán dẫn: Mẫu | Chiều dày d (μm) | Điện trở R (Ω) | Độ dẫn còn lại sau 500 lần uốn (%) — P | 10,0 | 80,0 | 92; Q | 8,0 | 50,0 | 88; R | 12,0 | 60,0 | 95; S | 8,0 | 40,0 | 80.]\n[Hình 1. Biểu đồ cột so sánh độ dẫn còn lại sau 500 lần uốn của các mẫu, trục tung 0–100%: P = 92%, Q = 88%, R = 95%, S = 80% (trùng số liệu Bảng 1).]\nNguồn tham khảo: Tia Sáng: “Giáo sư Nguyễn Thục Quyên: Tiên phong nghiên cứu pin mặt trời hữu cơ” (26/12/2017). https://tiasang.com.vn/giao-su-nguyen-thuc-quyen-tien-phong-nghien-cuu-pin-mat-troi-huu-co-4974935.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vật liệu hữu cơ hiện đã thay thế hoàn toàn vật liệu vô cơ trong mọi thiết bị điện tử."
+    },
+    {
+     "label": "B",
+     "text": "Vật liệu hữu cơ có tiềm năng tạo thiết bị linh hoạt và có thể in, nhưng hiệu suất và độ bền vẫn là những vấn đề cần cải thiện."
+    },
+    {
+     "label": "C",
+     "text": "Mọi polymer bán dẫn đều tan trong mọi dung môi và có cùng tính chất điện tử."
+    },
+    {
+     "label": "D",
+     "text": "Phương pháp pha tạp từ dung dịch chứng minh pin mặt trời hữu cơ đơn lớp đã có hiệu suất cao hơn mọi pin đa lớp."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Với mẫu Q, chiều dày màng là 8,0 μm và điện trở là 50,0 Ω. Độ dẫn điện của màng bằng bao nhiêu? Biết 1 μm = 10−4 cm.",
+   "code": "DRIVE50DE46KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — VẬT LIỆU POLYMER BÁN DẪN TRONG THIẾT BỊ ĐIỆN TỬ HỮU CƠ\nCác thiết bị điện tử hữu cơ sử dụng những phân tử hữu cơ kích thước nhỏ hoặc polymer làm vật liệu hoạt động. So với nhiều vật liệu dẫn điện và bán dẫn vô cơ, nhóm vật liệu này có lợi thế về độ linh hoạt, khả năng tạo màng mỏng và tiềm năng chế tạo các thiết bị có thể uốn cong, cuộn lại hoặc tích hợp trên bề mặt mềm. Những hướng ứng dụng được đề cập gồm pin mặt trời hữu cơ, transistor hiệu ứng trường, cảm biến quang điện và đèn LED. Một nhánh nghiên cứu đáng chú ý là polymer liên hợp có chứa ion, có thể góp phần phát triển thiết bị điện tử sinh học phục vụ năng lượng, môi trường và y học. Tuy vậy, vật liệu hữu cơ vẫn đối mặt với các hạn chế về hiệu suất điện năng và độ bền; vì thế, việc lựa chọn cấu trúc phân tử và phương pháp xử lí có vai trò quyết định.\nBài viết giới thiệu nghiên cứu của giáo sư Nguyễn Thục Quyên và cộng sự về phương pháp pha tạp điện từ dung dịch ở độ sâu giới hạn trong màng polymer bán dẫn. Công trình công bố năm 2016 hướng tới pin mặt trời polymer hữu cơ đơn lớp, có thể giảm sự phụ thuộc vào quy trình xử lí chân không phức tạp. Khi được hòa tan trong dung môi thích hợp, vật liệu hữu cơ có thể tạo dung dịch giống mực in, mở ra khả năng chế tạo thiết bị điện tử hữu cơ theo quy trình in liên tục. Trong mô hình đơn giản, sự oxi hóa mạch polymer có thể biểu diễn bằng bán phản ứng nhường electron dưới đây; electron được chất nhận electron trong hệ tiếp nhận. Đây là mô hình khái quát để mô tả sự thay đổi trạng thái điện tử, không phải công thức cấu tạo của một polymer cụ thể. Để so sánh các màng, giả sử đo điện trở trên cùng hình học với chiều dài L = 2,00 cm và chiều rộng w = 1,00 cm. Độ dẫn điện được tính theo σ = L/(R·w·d), trong đó d là chiều dày màng.\nP → P•+ + e−\nPhương trình trong ngữ liệu là bán phản ứng oxi hóa khái quát, không phải công thức của polymer cụ thể trong bài báo.\n[Bảng 1. Số liệu mô phỏng về tính chất điện của bốn màng polymer bán dẫn: Mẫu | Chiều dày d (μm) | Điện trở R (Ω) | Độ dẫn còn lại sau 500 lần uốn (%) — P | 10,0 | 80,0 | 92; Q | 8,0 | 50,0 | 88; R | 12,0 | 60,0 | 95; S | 8,0 | 40,0 | 80.]\n[Hình 1. Biểu đồ cột so sánh độ dẫn còn lại sau 500 lần uốn của các mẫu, trục tung 0–100%: P = 92%, Q = 88%, R = 95%, S = 80% (trùng số liệu Bảng 1).]\nNguồn tham khảo: Tia Sáng: “Giáo sư Nguyễn Thục Quyên: Tiên phong nghiên cứu pin mặt trời hữu cơ” (26/12/2017). https://tiasang.com.vn/giao-su-nguyen-thuc-quyen-tien-phong-nghien-cuu-pin-mat-troi-huu-co-4974935.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5,0 S cm−1"
+    },
+    {
+     "label": "B",
+     "text": "25,0 S cm−1"
+    },
+    {
+     "label": "C",
+     "text": "50,0 S cm−1"
+    },
+    {
+     "label": "D",
+     "text": "500 S cm−1"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào bài viết và mô hình bán phản ứng trong ngữ liệu, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — VẬT LIỆU POLYMER BÁN DẪN TRONG THIẾT BỊ ĐIỆN TỬ HỮU CƠ\nCác thiết bị điện tử hữu cơ sử dụng những phân tử hữu cơ kích thước nhỏ hoặc polymer làm vật liệu hoạt động. So với nhiều vật liệu dẫn điện và bán dẫn vô cơ, nhóm vật liệu này có lợi thế về độ linh hoạt, khả năng tạo màng mỏng và tiềm năng chế tạo các thiết bị có thể uốn cong, cuộn lại hoặc tích hợp trên bề mặt mềm. Những hướng ứng dụng được đề cập gồm pin mặt trời hữu cơ, transistor hiệu ứng trường, cảm biến quang điện và đèn LED. Một nhánh nghiên cứu đáng chú ý là polymer liên hợp có chứa ion, có thể góp phần phát triển thiết bị điện tử sinh học phục vụ năng lượng, môi trường và y học. Tuy vậy, vật liệu hữu cơ vẫn đối mặt với các hạn chế về hiệu suất điện năng và độ bền; vì thế, việc lựa chọn cấu trúc phân tử và phương pháp xử lí có vai trò quyết định.\nBài viết giới thiệu nghiên cứu của giáo sư Nguyễn Thục Quyên và cộng sự về phương pháp pha tạp điện từ dung dịch ở độ sâu giới hạn trong màng polymer bán dẫn. Công trình công bố năm 2016 hướng tới pin mặt trời polymer hữu cơ đơn lớp, có thể giảm sự phụ thuộc vào quy trình xử lí chân không phức tạp. Khi được hòa tan trong dung môi thích hợp, vật liệu hữu cơ có thể tạo dung dịch giống mực in, mở ra khả năng chế tạo thiết bị điện tử hữu cơ theo quy trình in liên tục. Trong mô hình đơn giản, sự oxi hóa mạch polymer có thể biểu diễn bằng bán phản ứng nhường electron dưới đây; electron được chất nhận electron trong hệ tiếp nhận. Đây là mô hình khái quát để mô tả sự thay đổi trạng thái điện tử, không phải công thức cấu tạo của một polymer cụ thể. Để so sánh các màng, giả sử đo điện trở trên cùng hình học với chiều dài L = 2,00 cm và chiều rộng w = 1,00 cm. Độ dẫn điện được tính theo σ = L/(R·w·d), trong đó d là chiều dày màng.\nP → P•+ + e−\nPhương trình trong ngữ liệu là bán phản ứng oxi hóa khái quát, không phải công thức của polymer cụ thể trong bài báo.\n[Bảng 1. Số liệu mô phỏng về tính chất điện của bốn màng polymer bán dẫn: Mẫu | Chiều dày d (μm) | Điện trở R (Ω) | Độ dẫn còn lại sau 500 lần uốn (%) — P | 10,0 | 80,0 | 92; Q | 8,0 | 50,0 | 88; R | 12,0 | 60,0 | 95; S | 8,0 | 40,0 | 80.]\n[Hình 1. Biểu đồ cột so sánh độ dẫn còn lại sau 500 lần uốn của các mẫu, trục tung 0–100%: P = 92%, Q = 88%, R = 95%, S = 80% (trùng số liệu Bảng 1).]\nNguồn tham khảo: Tia Sáng: “Giáo sư Nguyễn Thục Quyên: Tiên phong nghiên cứu pin mặt trời hữu cơ” (26/12/2017). https://tiasang.com.vn/giao-su-nguyen-thuc-quyen-tien-phong-nghien-cuu-pin-mat-troi-huu-co-4974935.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Bài viết khẳng định thiết bị điện tử hữu cơ hiện có hiệu suất điện năng cao hơn thiết bị vô cơ trong mọi ứng dụng.",
+    "Vật liệu hữu cơ có thể tạo ra các thiết bị linh hoạt, chẳng hạn màn hình có thể cuộn hoặc thiết bị đeo.",
+    "Phương pháp pha tạp từ dung dịch được giới thiệu có tiềm năng ứng dụng trong thiết bị điện tử hữu cơ in được và cảm biến.",
+    "Trong bán phản ứng đã cho, polymer nhường một electron và chuyển thành dạng mang điện tích dương."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành nhận xét về độ dẫn điện.\nKhi hình học màng không đổi, nếu điện trở giảm từ 80,0 Ω xuống 40,0 Ω thì độ dẫn điện tăng [[1]] lần. Để ước tính độ dẫn sau khi uốn, lấy độ dẫn ban đầu nhân với [[2]].",
+   "code": "DRIVE50DE46KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — VẬT LIỆU POLYMER BÁN DẪN TRONG THIẾT BỊ ĐIỆN TỬ HỮU CƠ\nCác thiết bị điện tử hữu cơ sử dụng những phân tử hữu cơ kích thước nhỏ hoặc polymer làm vật liệu hoạt động. So với nhiều vật liệu dẫn điện và bán dẫn vô cơ, nhóm vật liệu này có lợi thế về độ linh hoạt, khả năng tạo màng mỏng và tiềm năng chế tạo các thiết bị có thể uốn cong, cuộn lại hoặc tích hợp trên bề mặt mềm. Những hướng ứng dụng được đề cập gồm pin mặt trời hữu cơ, transistor hiệu ứng trường, cảm biến quang điện và đèn LED. Một nhánh nghiên cứu đáng chú ý là polymer liên hợp có chứa ion, có thể góp phần phát triển thiết bị điện tử sinh học phục vụ năng lượng, môi trường và y học. Tuy vậy, vật liệu hữu cơ vẫn đối mặt với các hạn chế về hiệu suất điện năng và độ bền; vì thế, việc lựa chọn cấu trúc phân tử và phương pháp xử lí có vai trò quyết định.\nBài viết giới thiệu nghiên cứu của giáo sư Nguyễn Thục Quyên và cộng sự về phương pháp pha tạp điện từ dung dịch ở độ sâu giới hạn trong màng polymer bán dẫn. Công trình công bố năm 2016 hướng tới pin mặt trời polymer hữu cơ đơn lớp, có thể giảm sự phụ thuộc vào quy trình xử lí chân không phức tạp. Khi được hòa tan trong dung môi thích hợp, vật liệu hữu cơ có thể tạo dung dịch giống mực in, mở ra khả năng chế tạo thiết bị điện tử hữu cơ theo quy trình in liên tục. Trong mô hình đơn giản, sự oxi hóa mạch polymer có thể biểu diễn bằng bán phản ứng nhường electron dưới đây; electron được chất nhận electron trong hệ tiếp nhận. Đây là mô hình khái quát để mô tả sự thay đổi trạng thái điện tử, không phải công thức cấu tạo của một polymer cụ thể. Để so sánh các màng, giả sử đo điện trở trên cùng hình học với chiều dài L = 2,00 cm và chiều rộng w = 1,00 cm. Độ dẫn điện được tính theo σ = L/(R·w·d), trong đó d là chiều dày màng.\nP → P•+ + e−\nPhương trình trong ngữ liệu là bán phản ứng oxi hóa khái quát, không phải công thức của polymer cụ thể trong bài báo.\n[Bảng 1. Số liệu mô phỏng về tính chất điện của bốn màng polymer bán dẫn: Mẫu | Chiều dày d (μm) | Điện trở R (Ω) | Độ dẫn còn lại sau 500 lần uốn (%) — P | 10,0 | 80,0 | 92; Q | 8,0 | 50,0 | 88; R | 12,0 | 60,0 | 95; S | 8,0 | 40,0 | 80.]\n[Hình 1. Biểu đồ cột so sánh độ dẫn còn lại sau 500 lần uốn của các mẫu, trục tung 0–100%: P = 92%, Q = 88%, R = 95%, S = 80% (trùng số liệu Bảng 1).]\nNguồn tham khảo: Tia Sáng: “Giáo sư Nguyễn Thục Quyên: Tiên phong nghiên cứu pin mặt trời hữu cơ” (26/12/2017). https://tiasang.com.vn/giao-su-nguyen-thuc-quyen-tien-phong-nghien-cuu-pin-mat-troi-huu-co-4974935.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "2",
+    "0,5",
+    "tỉ lệ duy trì dạng thập phân",
+    "phần trăm độ phai màu"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 500 lần uốn, có thể ước tính độ dẫn còn lại bằng độ dẫn ban đầu nhân với phần trăm duy trì ở Bảng 1. Mẫu nào có độ dẫn điện còn lại lớn nhất? Khi tính, phải đổi chiều dày sang cm.",
+   "code": "DRIVE50DE46KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — VẬT LIỆU POLYMER BÁN DẪN TRONG THIẾT BỊ ĐIỆN TỬ HỮU CƠ\nCác thiết bị điện tử hữu cơ sử dụng những phân tử hữu cơ kích thước nhỏ hoặc polymer làm vật liệu hoạt động. So với nhiều vật liệu dẫn điện và bán dẫn vô cơ, nhóm vật liệu này có lợi thế về độ linh hoạt, khả năng tạo màng mỏng và tiềm năng chế tạo các thiết bị có thể uốn cong, cuộn lại hoặc tích hợp trên bề mặt mềm. Những hướng ứng dụng được đề cập gồm pin mặt trời hữu cơ, transistor hiệu ứng trường, cảm biến quang điện và đèn LED. Một nhánh nghiên cứu đáng chú ý là polymer liên hợp có chứa ion, có thể góp phần phát triển thiết bị điện tử sinh học phục vụ năng lượng, môi trường và y học. Tuy vậy, vật liệu hữu cơ vẫn đối mặt với các hạn chế về hiệu suất điện năng và độ bền; vì thế, việc lựa chọn cấu trúc phân tử và phương pháp xử lí có vai trò quyết định.\nBài viết giới thiệu nghiên cứu của giáo sư Nguyễn Thục Quyên và cộng sự về phương pháp pha tạp điện từ dung dịch ở độ sâu giới hạn trong màng polymer bán dẫn. Công trình công bố năm 2016 hướng tới pin mặt trời polymer hữu cơ đơn lớp, có thể giảm sự phụ thuộc vào quy trình xử lí chân không phức tạp. Khi được hòa tan trong dung môi thích hợp, vật liệu hữu cơ có thể tạo dung dịch giống mực in, mở ra khả năng chế tạo thiết bị điện tử hữu cơ theo quy trình in liên tục. Trong mô hình đơn giản, sự oxi hóa mạch polymer có thể biểu diễn bằng bán phản ứng nhường electron dưới đây; electron được chất nhận electron trong hệ tiếp nhận. Đây là mô hình khái quát để mô tả sự thay đổi trạng thái điện tử, không phải công thức cấu tạo của một polymer cụ thể. Để so sánh các màng, giả sử đo điện trở trên cùng hình học với chiều dài L = 2,00 cm và chiều rộng w = 1,00 cm. Độ dẫn điện được tính theo σ = L/(R·w·d), trong đó d là chiều dày màng.\nP → P•+ + e−\nPhương trình trong ngữ liệu là bán phản ứng oxi hóa khái quát, không phải công thức của polymer cụ thể trong bài báo.\n[Bảng 1. Số liệu mô phỏng về tính chất điện của bốn màng polymer bán dẫn: Mẫu | Chiều dày d (μm) | Điện trở R (Ω) | Độ dẫn còn lại sau 500 lần uốn (%) — P | 10,0 | 80,0 | 92; Q | 8,0 | 50,0 | 88; R | 12,0 | 60,0 | 95; S | 8,0 | 40,0 | 80.]\n[Hình 1. Biểu đồ cột so sánh độ dẫn còn lại sau 500 lần uốn của các mẫu, trục tung 0–100%: P = 92%, Q = 88%, R = 95%, S = 80% (trùng số liệu Bảng 1).]\nNguồn tham khảo: Tia Sáng: “Giáo sư Nguyễn Thục Quyên: Tiên phong nghiên cứu pin mặt trời hữu cơ” (26/12/2017). https://tiasang.com.vn/giao-su-nguyen-thuc-quyen-tien-phong-nghien-cuu-pin-mat-troi-huu-co-4974935.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P, khoảng 23,0 S cm−1."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q, khoảng 44,0 S cm−1."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu R, khoảng 26,4 S cm−1."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S, khoảng 50,0 S cm−1."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phòng kiểm nghiệm nhận được mẫu mỹ phẩm có hàm lượng triclosan lớn hơn giới hạn phát hiện của phương pháp HPLC-UV nhưng chưa biết sản phẩm có vượt giới hạn cho phép hay không. Nhận định nào giải thích chính xác nhất tình huống này?",
+   "code": "DRIVE50DE46KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — KIỂM NGHIỆM CHẤT BẢO QUẢN TRICLOCARBAN VÀ TRICLOSAN TRONG MỸ PHẨM\nTriclocarban và triclosan là hai hợp chất được sử dụng làm chất bảo quản trong mỹ phẩm và các sản phẩm chăm sóc cá nhân. Mặc dù được phép sử dụng trong một số loại sản phẩm, việc kiểm soát hàm lượng của chúng có ý nghĩa quan trọng đối với sức khỏe người tiêu dùng. Theo Quy định Mỹ phẩm EU số 1223/2009 được bài viết đề cập, triclocarban có tên hóa học là 1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea, được phép sử dụng làm chất bảo quản với nồng độ tối đa 0,2%; đối với một số sản phẩm tẩy rửa, giới hạn được quy định là 1,5%. Triclosan, có tên hóa học là 5-chloro-2-(2,4-dichlorophenoxy)phenol, được phép sử dụng trong kem đánh răng, xà phòng rửa tay, sữa tắm, chất khử mùi không xịt, phấn phủ, kem che khuyết điểm và sản phẩm làm móng với nồng độ tối đa 0,3%. Riêng nước súc miệng có giới hạn tối đa 0,2%.\nCác nghiên cứu được bài viết dẫn đề cập đến những quan ngại về khả năng gây rối loạn nội tiết và ảnh hưởng của việc tiếp xúc lâu dài với các hợp chất này. Vì vậy, việc xác định chính xác hàm lượng triclocarban và triclosan trong mỹ phẩm là cần thiết. Phòng Thử nghiệm Hóa của QUATEST 3 đã nghiên cứu, tối ưu hóa quy trình phân tích đồng thời hai chất bằng phương pháp sắc ký lỏng hiệu năng cao kết hợp đầu dò tử ngoại (HPLC-UV). Phương pháp có giới hạn phát hiện đối với triclocarban là 2,5 mg/kg và triclosan là 12,5 mg/kg. Cần phân biệt giới hạn phát hiện của phương pháp phân tích với giới hạn nồng độ tối đa được phép sử dụng: một mẫu có hàm lượng vượt giới hạn phát hiện chưa đồng nghĩa với việc mẫu đó vi phạm quy định.\nXét về cấu tạo hóa học, triclosan chứa nhóm chức phenol. Có thể biểu diễn giản lược sự phân li axit-bazơ của nhóm này bằng phương trình: ArOH ⇌ ArO− + H+. Trong đó, ArOH đại diện cho phân tử có nhóm hydroxyl phenol. Để chuyển đổi nồng độ khối lượng sang phần trăm khối lượng, sử dụng hệ thức w(%) = C(mg/kg)/10 000. Bảng dưới đây mô phỏng kết quả phân tích bốn mẫu mỹ phẩm, đồng thời đối chiếu với giới hạn phát hiện và giới hạn nồng độ tối đa tương ứng được bài viết đề cập.\nCác giới hạn tối đa và giới hạn phát hiện được lấy theo thông tin trong bài báo Tia Sáng. Phương trình phân li là mô hình giản lược của nhóm chức phenol, không phải phản ứng phân tích HPLC-UV.\n[Bảng 2. Kết quả phân tích giả định và giới hạn kiểm soát đối với bốn mẫu sản phẩm: Mẫu | Chất phân tích | Loại sản phẩm/mục đích | Nồng độ đo (mg/kg) | Giới hạn tối đa (%) | Giới hạn phát hiện (mg/kg) — P | Triclocarban | Chất bảo quản | 1500 | 0,20 | 2,5; Q | Triclosan | Kem đánh răng | 2800 | 0,30 | 12,5; R | Triclosan | Nước súc miệng | 2100 | 0,20 | 12,5; S | Triclocarban | Sản phẩm tẩy rửa | 14000 | 1,50 | 2,5.]\n[Hình 2. Biểu đồ cột so sánh nồng độ đo của các mẫu, trục tung 0–16000 mg/kg: P = 1500 mg/kg, Q = 2800 mg/kg, R = 2100 mg/kg, S = 14000 mg/kg (trùng số liệu Bảng 2).]\nNguồn tham khảo: Tia Sáng: “Thử nghiệm triclocarban và triclosan trong mỹ phẩm” (7/9/2023). https://tiasang.com.vn/thu-nghiem-triclocarban-va-triclosan-trong-my-pham-5034703.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giới hạn phát hiện phản ánh khả năng nhận biết của phương pháp phân tích, còn giới hạn tối đa là ngưỡng nồng độ áp dụng cho từng loại sản phẩm."
+    },
+    {
+     "label": "B",
+     "text": "Mọi mẫu có nồng độ lớn hơn giới hạn phát hiện đều mặc nhiên vi phạm quy định về mỹ phẩm."
+    },
+    {
+     "label": "C",
+     "text": "Nếu kết quả nhỏ hơn giới hạn phát hiện thì hàm lượng chất phân tích chắc chắn bằng không."
+    },
+    {
+     "label": "D",
+     "text": "Giới hạn phát hiện và giới hạn tối đa là hai đại lượng giống nhau, chỉ khác cách biểu diễn đơn vị."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào Bảng 2, mẫu nào có nồng độ chất phân tích vượt giới hạn tối đa tương ứng? Biết 1% = 10 000 mg/kg.",
+   "code": "DRIVE50DE46KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — KIỂM NGHIỆM CHẤT BẢO QUẢN TRICLOCARBAN VÀ TRICLOSAN TRONG MỸ PHẨM\nTriclocarban và triclosan là hai hợp chất được sử dụng làm chất bảo quản trong mỹ phẩm và các sản phẩm chăm sóc cá nhân. Mặc dù được phép sử dụng trong một số loại sản phẩm, việc kiểm soát hàm lượng của chúng có ý nghĩa quan trọng đối với sức khỏe người tiêu dùng. Theo Quy định Mỹ phẩm EU số 1223/2009 được bài viết đề cập, triclocarban có tên hóa học là 1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea, được phép sử dụng làm chất bảo quản với nồng độ tối đa 0,2%; đối với một số sản phẩm tẩy rửa, giới hạn được quy định là 1,5%. Triclosan, có tên hóa học là 5-chloro-2-(2,4-dichlorophenoxy)phenol, được phép sử dụng trong kem đánh răng, xà phòng rửa tay, sữa tắm, chất khử mùi không xịt, phấn phủ, kem che khuyết điểm và sản phẩm làm móng với nồng độ tối đa 0,3%. Riêng nước súc miệng có giới hạn tối đa 0,2%.\nCác nghiên cứu được bài viết dẫn đề cập đến những quan ngại về khả năng gây rối loạn nội tiết và ảnh hưởng của việc tiếp xúc lâu dài với các hợp chất này. Vì vậy, việc xác định chính xác hàm lượng triclocarban và triclosan trong mỹ phẩm là cần thiết. Phòng Thử nghiệm Hóa của QUATEST 3 đã nghiên cứu, tối ưu hóa quy trình phân tích đồng thời hai chất bằng phương pháp sắc ký lỏng hiệu năng cao kết hợp đầu dò tử ngoại (HPLC-UV). Phương pháp có giới hạn phát hiện đối với triclocarban là 2,5 mg/kg và triclosan là 12,5 mg/kg. Cần phân biệt giới hạn phát hiện của phương pháp phân tích với giới hạn nồng độ tối đa được phép sử dụng: một mẫu có hàm lượng vượt giới hạn phát hiện chưa đồng nghĩa với việc mẫu đó vi phạm quy định.\nXét về cấu tạo hóa học, triclosan chứa nhóm chức phenol. Có thể biểu diễn giản lược sự phân li axit-bazơ của nhóm này bằng phương trình: ArOH ⇌ ArO− + H+. Trong đó, ArOH đại diện cho phân tử có nhóm hydroxyl phenol. Để chuyển đổi nồng độ khối lượng sang phần trăm khối lượng, sử dụng hệ thức w(%) = C(mg/kg)/10 000. Bảng dưới đây mô phỏng kết quả phân tích bốn mẫu mỹ phẩm, đồng thời đối chiếu với giới hạn phát hiện và giới hạn nồng độ tối đa tương ứng được bài viết đề cập.\nCác giới hạn tối đa và giới hạn phát hiện được lấy theo thông tin trong bài báo Tia Sáng. Phương trình phân li là mô hình giản lược của nhóm chức phenol, không phải phản ứng phân tích HPLC-UV.\n[Bảng 2. Kết quả phân tích giả định và giới hạn kiểm soát đối với bốn mẫu sản phẩm: Mẫu | Chất phân tích | Loại sản phẩm/mục đích | Nồng độ đo (mg/kg) | Giới hạn tối đa (%) | Giới hạn phát hiện (mg/kg) — P | Triclocarban | Chất bảo quản | 1500 | 0,20 | 2,5; Q | Triclosan | Kem đánh răng | 2800 | 0,30 | 12,5; R | Triclosan | Nước súc miệng | 2100 | 0,20 | 12,5; S | Triclocarban | Sản phẩm tẩy rửa | 14000 | 1,50 | 2,5.]\n[Hình 2. Biểu đồ cột so sánh nồng độ đo của các mẫu, trục tung 0–16000 mg/kg: P = 1500 mg/kg, Q = 2800 mg/kg, R = 2100 mg/kg, S = 14000 mg/kg (trùng số liệu Bảng 2).]\nNguồn tham khảo: Tia Sáng: “Thử nghiệm triclocarban và triclosan trong mỹ phẩm” (7/9/2023). https://tiasang.com.vn/thu-nghiem-triclocarban-va-triclosan-trong-my-pham-5034703.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu R."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu Q."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Lấy 20,0 g mẫu R để phân tích. Hàm lượng triclosan trong mẫu là 2100 mg/kg. Quá trình chiết thu hồi được 80% lượng triclosan có trong mẫu. Toàn bộ chất thu hồi được hòa tan thành 100 mL dung dịch. Nồng độ triclosan trong dung dịch cuối cùng là bao nhiêu?",
+   "code": "DRIVE50DE46KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — KIỂM NGHIỆM CHẤT BẢO QUẢN TRICLOCARBAN VÀ TRICLOSAN TRONG MỸ PHẨM\nTriclocarban và triclosan là hai hợp chất được sử dụng làm chất bảo quản trong mỹ phẩm và các sản phẩm chăm sóc cá nhân. Mặc dù được phép sử dụng trong một số loại sản phẩm, việc kiểm soát hàm lượng của chúng có ý nghĩa quan trọng đối với sức khỏe người tiêu dùng. Theo Quy định Mỹ phẩm EU số 1223/2009 được bài viết đề cập, triclocarban có tên hóa học là 1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea, được phép sử dụng làm chất bảo quản với nồng độ tối đa 0,2%; đối với một số sản phẩm tẩy rửa, giới hạn được quy định là 1,5%. Triclosan, có tên hóa học là 5-chloro-2-(2,4-dichlorophenoxy)phenol, được phép sử dụng trong kem đánh răng, xà phòng rửa tay, sữa tắm, chất khử mùi không xịt, phấn phủ, kem che khuyết điểm và sản phẩm làm móng với nồng độ tối đa 0,3%. Riêng nước súc miệng có giới hạn tối đa 0,2%.\nCác nghiên cứu được bài viết dẫn đề cập đến những quan ngại về khả năng gây rối loạn nội tiết và ảnh hưởng của việc tiếp xúc lâu dài với các hợp chất này. Vì vậy, việc xác định chính xác hàm lượng triclocarban và triclosan trong mỹ phẩm là cần thiết. Phòng Thử nghiệm Hóa của QUATEST 3 đã nghiên cứu, tối ưu hóa quy trình phân tích đồng thời hai chất bằng phương pháp sắc ký lỏng hiệu năng cao kết hợp đầu dò tử ngoại (HPLC-UV). Phương pháp có giới hạn phát hiện đối với triclocarban là 2,5 mg/kg và triclosan là 12,5 mg/kg. Cần phân biệt giới hạn phát hiện của phương pháp phân tích với giới hạn nồng độ tối đa được phép sử dụng: một mẫu có hàm lượng vượt giới hạn phát hiện chưa đồng nghĩa với việc mẫu đó vi phạm quy định.\nXét về cấu tạo hóa học, triclosan chứa nhóm chức phenol. Có thể biểu diễn giản lược sự phân li axit-bazơ của nhóm này bằng phương trình: ArOH ⇌ ArO− + H+. Trong đó, ArOH đại diện cho phân tử có nhóm hydroxyl phenol. Để chuyển đổi nồng độ khối lượng sang phần trăm khối lượng, sử dụng hệ thức w(%) = C(mg/kg)/10 000. Bảng dưới đây mô phỏng kết quả phân tích bốn mẫu mỹ phẩm, đồng thời đối chiếu với giới hạn phát hiện và giới hạn nồng độ tối đa tương ứng được bài viết đề cập.\nCác giới hạn tối đa và giới hạn phát hiện được lấy theo thông tin trong bài báo Tia Sáng. Phương trình phân li là mô hình giản lược của nhóm chức phenol, không phải phản ứng phân tích HPLC-UV.\n[Bảng 2. Kết quả phân tích giả định và giới hạn kiểm soát đối với bốn mẫu sản phẩm: Mẫu | Chất phân tích | Loại sản phẩm/mục đích | Nồng độ đo (mg/kg) | Giới hạn tối đa (%) | Giới hạn phát hiện (mg/kg) — P | Triclocarban | Chất bảo quản | 1500 | 0,20 | 2,5; Q | Triclosan | Kem đánh răng | 2800 | 0,30 | 12,5; R | Triclosan | Nước súc miệng | 2100 | 0,20 | 12,5; S | Triclocarban | Sản phẩm tẩy rửa | 14000 | 1,50 | 2,5.]\n[Hình 2. Biểu đồ cột so sánh nồng độ đo của các mẫu, trục tung 0–16000 mg/kg: P = 1500 mg/kg, Q = 2800 mg/kg, R = 2100 mg/kg, S = 14000 mg/kg (trùng số liệu Bảng 2).]\nNguồn tham khảo: Tia Sáng: “Thử nghiệm triclocarban và triclosan trong mỹ phẩm” (7/9/2023). https://tiasang.com.vn/thu-nghiem-triclocarban-va-triclosan-trong-my-pham-5034703.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "420 mg/L"
+    },
+    {
+     "label": "B",
+     "text": "168 mg/L"
+    },
+    {
+     "label": "C",
+     "text": "336 mg/L"
+    },
+    {
+     "label": "D",
+     "text": "33,6 mg/L"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào bài viết và số liệu mô phỏng trong Bảng 2, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — KIỂM NGHIỆM CHẤT BẢO QUẢN TRICLOCARBAN VÀ TRICLOSAN TRONG MỸ PHẨM\nTriclocarban và triclosan là hai hợp chất được sử dụng làm chất bảo quản trong mỹ phẩm và các sản phẩm chăm sóc cá nhân. Mặc dù được phép sử dụng trong một số loại sản phẩm, việc kiểm soát hàm lượng của chúng có ý nghĩa quan trọng đối với sức khỏe người tiêu dùng. Theo Quy định Mỹ phẩm EU số 1223/2009 được bài viết đề cập, triclocarban có tên hóa học là 1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea, được phép sử dụng làm chất bảo quản với nồng độ tối đa 0,2%; đối với một số sản phẩm tẩy rửa, giới hạn được quy định là 1,5%. Triclosan, có tên hóa học là 5-chloro-2-(2,4-dichlorophenoxy)phenol, được phép sử dụng trong kem đánh răng, xà phòng rửa tay, sữa tắm, chất khử mùi không xịt, phấn phủ, kem che khuyết điểm và sản phẩm làm móng với nồng độ tối đa 0,3%. Riêng nước súc miệng có giới hạn tối đa 0,2%.\nCác nghiên cứu được bài viết dẫn đề cập đến những quan ngại về khả năng gây rối loạn nội tiết và ảnh hưởng của việc tiếp xúc lâu dài với các hợp chất này. Vì vậy, việc xác định chính xác hàm lượng triclocarban và triclosan trong mỹ phẩm là cần thiết. Phòng Thử nghiệm Hóa của QUATEST 3 đã nghiên cứu, tối ưu hóa quy trình phân tích đồng thời hai chất bằng phương pháp sắc ký lỏng hiệu năng cao kết hợp đầu dò tử ngoại (HPLC-UV). Phương pháp có giới hạn phát hiện đối với triclocarban là 2,5 mg/kg và triclosan là 12,5 mg/kg. Cần phân biệt giới hạn phát hiện của phương pháp phân tích với giới hạn nồng độ tối đa được phép sử dụng: một mẫu có hàm lượng vượt giới hạn phát hiện chưa đồng nghĩa với việc mẫu đó vi phạm quy định.\nXét về cấu tạo hóa học, triclosan chứa nhóm chức phenol. Có thể biểu diễn giản lược sự phân li axit-bazơ của nhóm này bằng phương trình: ArOH ⇌ ArO− + H+. Trong đó, ArOH đại diện cho phân tử có nhóm hydroxyl phenol. Để chuyển đổi nồng độ khối lượng sang phần trăm khối lượng, sử dụng hệ thức w(%) = C(mg/kg)/10 000. Bảng dưới đây mô phỏng kết quả phân tích bốn mẫu mỹ phẩm, đồng thời đối chiếu với giới hạn phát hiện và giới hạn nồng độ tối đa tương ứng được bài viết đề cập.\nCác giới hạn tối đa và giới hạn phát hiện được lấy theo thông tin trong bài báo Tia Sáng. Phương trình phân li là mô hình giản lược của nhóm chức phenol, không phải phản ứng phân tích HPLC-UV.\n[Bảng 2. Kết quả phân tích giả định và giới hạn kiểm soát đối với bốn mẫu sản phẩm: Mẫu | Chất phân tích | Loại sản phẩm/mục đích | Nồng độ đo (mg/kg) | Giới hạn tối đa (%) | Giới hạn phát hiện (mg/kg) — P | Triclocarban | Chất bảo quản | 1500 | 0,20 | 2,5; Q | Triclosan | Kem đánh răng | 2800 | 0,30 | 12,5; R | Triclosan | Nước súc miệng | 2100 | 0,20 | 12,5; S | Triclocarban | Sản phẩm tẩy rửa | 14000 | 1,50 | 2,5.]\n[Hình 2. Biểu đồ cột so sánh nồng độ đo của các mẫu, trục tung 0–16000 mg/kg: P = 1500 mg/kg, Q = 2800 mg/kg, R = 2100 mg/kg, S = 14000 mg/kg (trùng số liệu Bảng 2).]\nNguồn tham khảo: Tia Sáng: “Thử nghiệm triclocarban và triclosan trong mỹ phẩm” (7/9/2023). https://tiasang.com.vn/thu-nghiem-triclocarban-va-triclosan-trong-my-pham-5034703.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Theo quy định được bài viết dẫn, triclocarban sử dụng làm chất bảo quản trong mỹ phẩm có giới hạn nồng độ tối đa là 0,2%.",
+    "Giới hạn phát hiện của phương pháp HPLC-UV đối với triclosan là 2,5 mg/kg, còn đối với triclocarban là 12,5 mg/kg.",
+    "Theo thông tin trong bài viết, nồng độ triclosan tối đa trong nước súc miệng là 0,2%.",
+    "Vì cả bốn mẫu đều có nồng độ lớn hơn giới hạn phát hiện nên cả bốn mẫu đều vượt giới hạn nồng độ tối đa cho phép."
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa vào Bảng 2, tính số lần nồng độ chất phân tích trong mỗi mẫu lớn hơn giới hạn phát hiện tương ứng. Kéo thả kết quả thích hợp vào các chỗ trống.\nNồng độ triclocarban trong mẫu P lớn gấp [[1]] lần giới hạn phát hiện. Nồng độ triclosan trong mẫu Q lớn gấp [[2]] lần giới hạn phát hiện.",
+   "code": "DRIVE50DE46KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — KIỂM NGHIỆM CHẤT BẢO QUẢN TRICLOCARBAN VÀ TRICLOSAN TRONG MỸ PHẨM\nTriclocarban và triclosan là hai hợp chất được sử dụng làm chất bảo quản trong mỹ phẩm và các sản phẩm chăm sóc cá nhân. Mặc dù được phép sử dụng trong một số loại sản phẩm, việc kiểm soát hàm lượng của chúng có ý nghĩa quan trọng đối với sức khỏe người tiêu dùng. Theo Quy định Mỹ phẩm EU số 1223/2009 được bài viết đề cập, triclocarban có tên hóa học là 1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea, được phép sử dụng làm chất bảo quản với nồng độ tối đa 0,2%; đối với một số sản phẩm tẩy rửa, giới hạn được quy định là 1,5%. Triclosan, có tên hóa học là 5-chloro-2-(2,4-dichlorophenoxy)phenol, được phép sử dụng trong kem đánh răng, xà phòng rửa tay, sữa tắm, chất khử mùi không xịt, phấn phủ, kem che khuyết điểm và sản phẩm làm móng với nồng độ tối đa 0,3%. Riêng nước súc miệng có giới hạn tối đa 0,2%.\nCác nghiên cứu được bài viết dẫn đề cập đến những quan ngại về khả năng gây rối loạn nội tiết và ảnh hưởng của việc tiếp xúc lâu dài với các hợp chất này. Vì vậy, việc xác định chính xác hàm lượng triclocarban và triclosan trong mỹ phẩm là cần thiết. Phòng Thử nghiệm Hóa của QUATEST 3 đã nghiên cứu, tối ưu hóa quy trình phân tích đồng thời hai chất bằng phương pháp sắc ký lỏng hiệu năng cao kết hợp đầu dò tử ngoại (HPLC-UV). Phương pháp có giới hạn phát hiện đối với triclocarban là 2,5 mg/kg và triclosan là 12,5 mg/kg. Cần phân biệt giới hạn phát hiện của phương pháp phân tích với giới hạn nồng độ tối đa được phép sử dụng: một mẫu có hàm lượng vượt giới hạn phát hiện chưa đồng nghĩa với việc mẫu đó vi phạm quy định.\nXét về cấu tạo hóa học, triclosan chứa nhóm chức phenol. Có thể biểu diễn giản lược sự phân li axit-bazơ của nhóm này bằng phương trình: ArOH ⇌ ArO− + H+. Trong đó, ArOH đại diện cho phân tử có nhóm hydroxyl phenol. Để chuyển đổi nồng độ khối lượng sang phần trăm khối lượng, sử dụng hệ thức w(%) = C(mg/kg)/10 000. Bảng dưới đây mô phỏng kết quả phân tích bốn mẫu mỹ phẩm, đồng thời đối chiếu với giới hạn phát hiện và giới hạn nồng độ tối đa tương ứng được bài viết đề cập.\nCác giới hạn tối đa và giới hạn phát hiện được lấy theo thông tin trong bài báo Tia Sáng. Phương trình phân li là mô hình giản lược của nhóm chức phenol, không phải phản ứng phân tích HPLC-UV.\n[Bảng 2. Kết quả phân tích giả định và giới hạn kiểm soát đối với bốn mẫu sản phẩm: Mẫu | Chất phân tích | Loại sản phẩm/mục đích | Nồng độ đo (mg/kg) | Giới hạn tối đa (%) | Giới hạn phát hiện (mg/kg) — P | Triclocarban | Chất bảo quản | 1500 | 0,20 | 2,5; Q | Triclosan | Kem đánh răng | 2800 | 0,30 | 12,5; R | Triclosan | Nước súc miệng | 2100 | 0,20 | 12,5; S | Triclocarban | Sản phẩm tẩy rửa | 14000 | 1,50 | 2,5.]\n[Hình 2. Biểu đồ cột so sánh nồng độ đo của các mẫu, trục tung 0–16000 mg/kg: P = 1500 mg/kg, Q = 2800 mg/kg, R = 2100 mg/kg, S = 14000 mg/kg (trùng số liệu Bảng 2).]\nNguồn tham khảo: Tia Sáng: “Thử nghiệm triclocarban và triclosan trong mỹ phẩm” (7/9/2023). https://tiasang.com.vn/thu-nghiem-triclocarban-va-triclosan-trong-my-pham-5034703.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "600",
+    "224",
+    "120",
+    "22,4",
+    "6"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách diễn giải nào mô tả đúng nhất cơ sở hóa sinh của chế phẩm tẩy rửa được trình bày trong bài viết?",
+   "code": "DRIVE50DE46KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — ENZYME TỪ PHẾ PHẨM NÔNG SẢN TRONG CHẾ PHẨM TẨY RỬA\nCác nhà máy chế biến dứa và rau củ tạo ra lượng phụ phẩm hữu cơ đáng kể. Nếu không được thu gom, xử lí phù hợp, phần phụ phẩm này có thể gây ô nhiễm; trong khi đó, quá trình ủ lên men chất thải hữu cơ được xem là một hướng giảm lượng chất thải phải thải bỏ. Bài viết về FUWA3E mô tả cách tận dụng vỏ dứa cùng phụ phẩm rau quả để tạo dung dịch tẩy rửa sinh học. Với sự hỗ trợ chuyên môn về công nghệ sinh học công nghiệp, nhóm phát triển nhận diện vai trò của nhiều enzyme tự nhiên: protease hỗ trợ phân giải protein, amylase tác động lên tinh bột và lipase xúc tác thủy phân chất béo. Vì vậy, thành phần enzyme có liên quan trực tiếp đến loại vết bẩn mà chế phẩm có thể xử lí. Với chất béo dạng triglyceride, phản ứng thủy phân tổng quát do lipase xúc tác được mô tả như sau:\nC3H5(OOCR)3 + 3H2O →(lipase) C3H5(OH)3 + 3RCOOH\nQuy trình của FUWA3E gồm sàng lọc vỏ quả, trộn với đường vàng và nước sạch, sau đó ngâm ủ trong bồn khoảng ba tháng; hỗn hợp được khuấy và kiểm tra hằng ngày, có thể bổ sung bồ hòn, cam hoặc bưởi để tăng mùi thơm và khả năng tẩy rửa. Sau khi lọc dung dịch, phần bã được sấy khô để bổ sung dinh dưỡng cho cây trồng, qua đó hạn chế phát sinh rác thải thứ cấp. Bài viết cho biết doanh nghiệp từng xử lí trung bình khoảng 4,5–5 tấn phụ phẩm mỗi tháng và phát triển nhiều dòng sản phẩm như nước rửa chén, nước lau sàn, nước rửa tay. Để phân tích tác động của hoạt tính enzyme, giả sử bốn mẻ thử được đánh giá trong cùng điều kiện và phần trăm triglyceride bị thủy phân được xác định bằng phép phân tích độc lập.\nPhương trình thủy phân trong ngữ liệu là mô hình tổng quát cho tác dụng của lipase; các phụ phẩm lên men không được giả định là triglyceride tinh khiết.\n[Bảng 3. Số liệu mô phỏng về bốn mẻ chế phẩm enzyme từ phụ phẩm nông sản: Mẻ | Phụ phẩm vỏ quả đầu vào (kg) | Hoạt tính lipase (U/mL) | Tỉ lệ triglyceride bị thủy phân (%) | Dung dịch sau lọc (L) — P | 100 | 6,0 | 72 | 280; Q | 120 | 7,5 | 80 | 330; R | 150 | 8,0 | 84 | 400; S | 180 | 7,0 | 77 | 470.]\n[Hình 3. Biểu đồ cột so sánh tỉ lệ triglyceride bị thủy phân của các mẻ, trục tung 0–80% trở lên: P = 72%, Q = 80%, R = 84%, S = 77% (trùng số liệu Bảng 3).]\nNguồn tham khảo: Tia Sáng: “FUWA3E: Chế biến phế phẩm nông sản thành chất tẩy rửa” (28/10/2021). https://tiasang.com.vn/fuwa3e-che-bien-phe-pham-nong-san-thanh-chat-tay-rua-5029793.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ protease có tác dụng với mọi loại vết bẩn nên các enzyme khác không cần thiết."
+    },
+    {
+     "label": "B",
+     "text": "Quá trình ủ biến toàn bộ vỏ dứa thành một chất hoạt động bề mặt tinh khiết duy nhất."
+    },
+    {
+     "label": "C",
+     "text": "Enzyme chỉ tạo mùi thơm; khả năng làm sạch hoàn toàn không liên quan đến cơ chất."
+    },
+    {
+     "label": "D",
+     "text": "Các enzyme khác nhau xúc tác phân giải những nhóm chất khác nhau, nhờ đó hỗ trợ xử lí nhiều loại vết bẩn."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phép thử dùng 0,010 mol triglyceride với chế phẩm từ mẻ Q. Nếu tỉ lệ thủy phân đạt 80%, số mol axit béo RCOOH tạo thành là bao nhiêu? Giả sử mỗi mol triglyceride phản ứng hoàn toàn tạo 3 mol axit béo theo phương trình trong ngữ liệu.",
+   "code": "DRIVE50DE46KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — ENZYME TỪ PHẾ PHẨM NÔNG SẢN TRONG CHẾ PHẨM TẨY RỬA\nCác nhà máy chế biến dứa và rau củ tạo ra lượng phụ phẩm hữu cơ đáng kể. Nếu không được thu gom, xử lí phù hợp, phần phụ phẩm này có thể gây ô nhiễm; trong khi đó, quá trình ủ lên men chất thải hữu cơ được xem là một hướng giảm lượng chất thải phải thải bỏ. Bài viết về FUWA3E mô tả cách tận dụng vỏ dứa cùng phụ phẩm rau quả để tạo dung dịch tẩy rửa sinh học. Với sự hỗ trợ chuyên môn về công nghệ sinh học công nghiệp, nhóm phát triển nhận diện vai trò của nhiều enzyme tự nhiên: protease hỗ trợ phân giải protein, amylase tác động lên tinh bột và lipase xúc tác thủy phân chất béo. Vì vậy, thành phần enzyme có liên quan trực tiếp đến loại vết bẩn mà chế phẩm có thể xử lí. Với chất béo dạng triglyceride, phản ứng thủy phân tổng quát do lipase xúc tác được mô tả như sau:\nC3H5(OOCR)3 + 3H2O →(lipase) C3H5(OH)3 + 3RCOOH\nQuy trình của FUWA3E gồm sàng lọc vỏ quả, trộn với đường vàng và nước sạch, sau đó ngâm ủ trong bồn khoảng ba tháng; hỗn hợp được khuấy và kiểm tra hằng ngày, có thể bổ sung bồ hòn, cam hoặc bưởi để tăng mùi thơm và khả năng tẩy rửa. Sau khi lọc dung dịch, phần bã được sấy khô để bổ sung dinh dưỡng cho cây trồng, qua đó hạn chế phát sinh rác thải thứ cấp. Bài viết cho biết doanh nghiệp từng xử lí trung bình khoảng 4,5–5 tấn phụ phẩm mỗi tháng và phát triển nhiều dòng sản phẩm như nước rửa chén, nước lau sàn, nước rửa tay. Để phân tích tác động của hoạt tính enzyme, giả sử bốn mẻ thử được đánh giá trong cùng điều kiện và phần trăm triglyceride bị thủy phân được xác định bằng phép phân tích độc lập.\nPhương trình thủy phân trong ngữ liệu là mô hình tổng quát cho tác dụng của lipase; các phụ phẩm lên men không được giả định là triglyceride tinh khiết.\n[Bảng 3. Số liệu mô phỏng về bốn mẻ chế phẩm enzyme từ phụ phẩm nông sản: Mẻ | Phụ phẩm vỏ quả đầu vào (kg) | Hoạt tính lipase (U/mL) | Tỉ lệ triglyceride bị thủy phân (%) | Dung dịch sau lọc (L) — P | 100 | 6,0 | 72 | 280; Q | 120 | 7,5 | 80 | 330; R | 150 | 8,0 | 84 | 400; S | 180 | 7,0 | 77 | 470.]\n[Hình 3. Biểu đồ cột so sánh tỉ lệ triglyceride bị thủy phân của các mẻ, trục tung 0–80% trở lên: P = 72%, Q = 80%, R = 84%, S = 77% (trùng số liệu Bảng 3).]\nNguồn tham khảo: Tia Sáng: “FUWA3E: Chế biến phế phẩm nông sản thành chất tẩy rửa” (28/10/2021). https://tiasang.com.vn/fuwa3e-che-bien-phe-pham-nong-san-thanh-chat-tay-rua-5029793.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,024 mol"
+    },
+    {
+     "label": "B",
+     "text": "0,008 mol"
+    },
+    {
+     "label": "C",
+     "text": "0,030 mol"
+    },
+    {
+     "label": "D",
+     "text": "0,010 mol"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Một mẫu dầu thô khối lượng 1,50 kg chứa 92% triglyceride theo khối lượng. Chế phẩm mẻ R có khả năng thủy phân 84% lượng triglyceride nếu nước đủ. Trong phép thử chỉ có 3,60 mol nước. Sau phản ứng, thu hồi được 90% lượng glycerol đã tạo thành. Biết MTG = 890 g mol−1 và Mglycerol = 92 g mol−1. Khối lượng glycerol thực thu gần nhất là bao nhiêu?",
+   "code": "DRIVE50DE46KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — ENZYME TỪ PHẾ PHẨM NÔNG SẢN TRONG CHẾ PHẨM TẨY RỬA\nCác nhà máy chế biến dứa và rau củ tạo ra lượng phụ phẩm hữu cơ đáng kể. Nếu không được thu gom, xử lí phù hợp, phần phụ phẩm này có thể gây ô nhiễm; trong khi đó, quá trình ủ lên men chất thải hữu cơ được xem là một hướng giảm lượng chất thải phải thải bỏ. Bài viết về FUWA3E mô tả cách tận dụng vỏ dứa cùng phụ phẩm rau quả để tạo dung dịch tẩy rửa sinh học. Với sự hỗ trợ chuyên môn về công nghệ sinh học công nghiệp, nhóm phát triển nhận diện vai trò của nhiều enzyme tự nhiên: protease hỗ trợ phân giải protein, amylase tác động lên tinh bột và lipase xúc tác thủy phân chất béo. Vì vậy, thành phần enzyme có liên quan trực tiếp đến loại vết bẩn mà chế phẩm có thể xử lí. Với chất béo dạng triglyceride, phản ứng thủy phân tổng quát do lipase xúc tác được mô tả như sau:\nC3H5(OOCR)3 + 3H2O →(lipase) C3H5(OH)3 + 3RCOOH\nQuy trình của FUWA3E gồm sàng lọc vỏ quả, trộn với đường vàng và nước sạch, sau đó ngâm ủ trong bồn khoảng ba tháng; hỗn hợp được khuấy và kiểm tra hằng ngày, có thể bổ sung bồ hòn, cam hoặc bưởi để tăng mùi thơm và khả năng tẩy rửa. Sau khi lọc dung dịch, phần bã được sấy khô để bổ sung dinh dưỡng cho cây trồng, qua đó hạn chế phát sinh rác thải thứ cấp. Bài viết cho biết doanh nghiệp từng xử lí trung bình khoảng 4,5–5 tấn phụ phẩm mỗi tháng và phát triển nhiều dòng sản phẩm như nước rửa chén, nước lau sàn, nước rửa tay. Để phân tích tác động của hoạt tính enzyme, giả sử bốn mẻ thử được đánh giá trong cùng điều kiện và phần trăm triglyceride bị thủy phân được xác định bằng phép phân tích độc lập.\nPhương trình thủy phân trong ngữ liệu là mô hình tổng quát cho tác dụng của lipase; các phụ phẩm lên men không được giả định là triglyceride tinh khiết.\n[Bảng 3. Số liệu mô phỏng về bốn mẻ chế phẩm enzyme từ phụ phẩm nông sản: Mẻ | Phụ phẩm vỏ quả đầu vào (kg) | Hoạt tính lipase (U/mL) | Tỉ lệ triglyceride bị thủy phân (%) | Dung dịch sau lọc (L) — P | 100 | 6,0 | 72 | 280; Q | 120 | 7,5 | 80 | 330; R | 150 | 8,0 | 84 | 400; S | 180 | 7,0 | 77 | 470.]\n[Hình 3. Biểu đồ cột so sánh tỉ lệ triglyceride bị thủy phân của các mẻ, trục tung 0–80% trở lên: P = 72%, Q = 80%, R = 84%, S = 77% (trùng số liệu Bảng 3).]\nNguồn tham khảo: Tia Sáng: “FUWA3E: Chế biến phế phẩm nông sản thành chất tẩy rửa” (28/10/2021). https://tiasang.com.vn/fuwa3e-che-bien-phe-pham-nong-san-thanh-chat-tay-rua-5029793.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "107,8 g"
+    },
+    {
+     "label": "B",
+     "text": "99,4 g"
+    },
+    {
+     "label": "C",
+     "text": "110,4 g"
+    },
+    {
+     "label": "D",
+     "text": "10,8 g"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dùng 1,00 kg dầu thô chứa 90% triglyceride với chế phẩm mẻ Q (tỉ lệ thủy phân tối đa 80% nếu đủ nước). Phép thử chỉ có 2,00 mol nước. Biết MTG = 890 g mol−1; mỗi mol triglyceride phản ứng tạo 1 mol glycerol và 3 mol axit béo. Công đoạn tách glycerol thu hồi được 90% lượng glycerol đã tạo thành. Hãy xác định đúng/sai cho các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — ENZYME TỪ PHẾ PHẨM NÔNG SẢN TRONG CHẾ PHẨM TẨY RỬA\nCác nhà máy chế biến dứa và rau củ tạo ra lượng phụ phẩm hữu cơ đáng kể. Nếu không được thu gom, xử lí phù hợp, phần phụ phẩm này có thể gây ô nhiễm; trong khi đó, quá trình ủ lên men chất thải hữu cơ được xem là một hướng giảm lượng chất thải phải thải bỏ. Bài viết về FUWA3E mô tả cách tận dụng vỏ dứa cùng phụ phẩm rau quả để tạo dung dịch tẩy rửa sinh học. Với sự hỗ trợ chuyên môn về công nghệ sinh học công nghiệp, nhóm phát triển nhận diện vai trò của nhiều enzyme tự nhiên: protease hỗ trợ phân giải protein, amylase tác động lên tinh bột và lipase xúc tác thủy phân chất béo. Vì vậy, thành phần enzyme có liên quan trực tiếp đến loại vết bẩn mà chế phẩm có thể xử lí. Với chất béo dạng triglyceride, phản ứng thủy phân tổng quát do lipase xúc tác được mô tả như sau:\nC3H5(OOCR)3 + 3H2O →(lipase) C3H5(OH)3 + 3RCOOH\nQuy trình của FUWA3E gồm sàng lọc vỏ quả, trộn với đường vàng và nước sạch, sau đó ngâm ủ trong bồn khoảng ba tháng; hỗn hợp được khuấy và kiểm tra hằng ngày, có thể bổ sung bồ hòn, cam hoặc bưởi để tăng mùi thơm và khả năng tẩy rửa. Sau khi lọc dung dịch, phần bã được sấy khô để bổ sung dinh dưỡng cho cây trồng, qua đó hạn chế phát sinh rác thải thứ cấp. Bài viết cho biết doanh nghiệp từng xử lí trung bình khoảng 4,5–5 tấn phụ phẩm mỗi tháng và phát triển nhiều dòng sản phẩm như nước rửa chén, nước lau sàn, nước rửa tay. Để phân tích tác động của hoạt tính enzyme, giả sử bốn mẻ thử được đánh giá trong cùng điều kiện và phần trăm triglyceride bị thủy phân được xác định bằng phép phân tích độc lập.\nPhương trình thủy phân trong ngữ liệu là mô hình tổng quát cho tác dụng của lipase; các phụ phẩm lên men không được giả định là triglyceride tinh khiết.\n[Bảng 3. Số liệu mô phỏng về bốn mẻ chế phẩm enzyme từ phụ phẩm nông sản: Mẻ | Phụ phẩm vỏ quả đầu vào (kg) | Hoạt tính lipase (U/mL) | Tỉ lệ triglyceride bị thủy phân (%) | Dung dịch sau lọc (L) — P | 100 | 6,0 | 72 | 280; Q | 120 | 7,5 | 80 | 330; R | 150 | 8,0 | 84 | 400; S | 180 | 7,0 | 77 | 470.]\n[Hình 3. Biểu đồ cột so sánh tỉ lệ triglyceride bị thủy phân của các mẻ, trục tung 0–80% trở lên: P = 72%, Q = 80%, R = 84%, S = 77% (trùng số liệu Bảng 3).]\nNguồn tham khảo: Tia Sáng: “FUWA3E: Chế biến phế phẩm nông sản thành chất tẩy rửa” (28/10/2021). https://tiasang.com.vn/fuwa3e-che-bien-phe-pham-nong-san-thanh-chat-tay-rua-5029793.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Số mol triglyceride ban đầu xấp xỉ 1,011 mol.",
+    "Lượng nước 2,00 mol đủ để đạt mức thủy phân 80% theo dữ liệu mẻ Q.",
+    "Số mol axit béo tạo thành xấp xỉ 2,000 mol.",
+    "Số mol glycerol thu được sau tách xấp xỉ 0,667 mol."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Cần thu được 0,900 mol glycerol thành phẩm. Dùng chế phẩm mẻ R có tỉ lệ thủy phân triglyceride 84%; công đoạn tách thu hồi 90% glycerol tạo thành. Dầu thô chứa 92% triglyceride theo khối lượng và có sẵn 3,60 mol nước. Biết 1 mol triglyceride tạo 1 mol glycerol, MTG = 890 g mol−1. Kéo thả kết quả thích hợp vào các chỗ trống; làm tròn đến 3 chữ số thập phân.\nSố mol triglyceride ban đầu cần dùng là [[1]] mol; khối lượng triglyceride tinh khiết tương ứng là [[2]] kg; khối lượng dầu thô cần cân là [[3]] kg.",
+   "code": "DRIVE50DE46KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — ENZYME TỪ PHẾ PHẨM NÔNG SẢN TRONG CHẾ PHẨM TẨY RỬA\nCác nhà máy chế biến dứa và rau củ tạo ra lượng phụ phẩm hữu cơ đáng kể. Nếu không được thu gom, xử lí phù hợp, phần phụ phẩm này có thể gây ô nhiễm; trong khi đó, quá trình ủ lên men chất thải hữu cơ được xem là một hướng giảm lượng chất thải phải thải bỏ. Bài viết về FUWA3E mô tả cách tận dụng vỏ dứa cùng phụ phẩm rau quả để tạo dung dịch tẩy rửa sinh học. Với sự hỗ trợ chuyên môn về công nghệ sinh học công nghiệp, nhóm phát triển nhận diện vai trò của nhiều enzyme tự nhiên: protease hỗ trợ phân giải protein, amylase tác động lên tinh bột và lipase xúc tác thủy phân chất béo. Vì vậy, thành phần enzyme có liên quan trực tiếp đến loại vết bẩn mà chế phẩm có thể xử lí. Với chất béo dạng triglyceride, phản ứng thủy phân tổng quát do lipase xúc tác được mô tả như sau:\nC3H5(OOCR)3 + 3H2O →(lipase) C3H5(OH)3 + 3RCOOH\nQuy trình của FUWA3E gồm sàng lọc vỏ quả, trộn với đường vàng và nước sạch, sau đó ngâm ủ trong bồn khoảng ba tháng; hỗn hợp được khuấy và kiểm tra hằng ngày, có thể bổ sung bồ hòn, cam hoặc bưởi để tăng mùi thơm và khả năng tẩy rửa. Sau khi lọc dung dịch, phần bã được sấy khô để bổ sung dinh dưỡng cho cây trồng, qua đó hạn chế phát sinh rác thải thứ cấp. Bài viết cho biết doanh nghiệp từng xử lí trung bình khoảng 4,5–5 tấn phụ phẩm mỗi tháng và phát triển nhiều dòng sản phẩm như nước rửa chén, nước lau sàn, nước rửa tay. Để phân tích tác động của hoạt tính enzyme, giả sử bốn mẻ thử được đánh giá trong cùng điều kiện và phần trăm triglyceride bị thủy phân được xác định bằng phép phân tích độc lập.\nPhương trình thủy phân trong ngữ liệu là mô hình tổng quát cho tác dụng của lipase; các phụ phẩm lên men không được giả định là triglyceride tinh khiết.\n[Bảng 3. Số liệu mô phỏng về bốn mẻ chế phẩm enzyme từ phụ phẩm nông sản: Mẻ | Phụ phẩm vỏ quả đầu vào (kg) | Hoạt tính lipase (U/mL) | Tỉ lệ triglyceride bị thủy phân (%) | Dung dịch sau lọc (L) — P | 100 | 6,0 | 72 | 280; Q | 120 | 7,5 | 80 | 330; R | 150 | 8,0 | 84 | 400; S | 180 | 7,0 | 77 | 470.]\n[Hình 3. Biểu đồ cột so sánh tỉ lệ triglyceride bị thủy phân của các mẻ, trục tung 0–80% trở lên: P = 72%, Q = 80%, R = 84%, S = 77% (trùng số liệu Bảng 3).]\nNguồn tham khảo: Tia Sáng: “FUWA3E: Chế biến phế phẩm nông sản thành chất tẩy rửa” (28/10/2021). https://tiasang.com.vn/fuwa3e-che-bien-phe-pham-nong-san-thanh-chat-tay-rua-5029793.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,190",
+    "1,060",
+    "1,152",
+    "0,900",
+    "0,967",
+    "1,254"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Kết luận nào phù hợp với ngữ liệu?",
+   "code": "DRIVE50DE46KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — CHỦNG TỘC VÀ SỰ THÍCH NGHI DI TRUYỀN: CHUYỆN CỦA GENE EDAR\nCác nghiên cứu hiện đại cho thấy khái niệm “chủng tộc” không có cơ sở di truyền: DNA của hai người bất kì giống nhau trên 99%. Những khác biệt nhỏ trong DNA, như màu da, hình thành dưới áp lực chọn lọc tự nhiên. Ví dụ, người Inuit mang đột biến giúp thích nghi với chế độ ăn giàu axit béo, liên quan biến thể của gene EDAR, vốn rất hiếm ở người gốc Phi và châu Âu. Để mô phỏng, tần số alen biến thể V của gene EDAR ở ba quần thể được cho ở Bảng 1; các quần thể cân bằng di truyền.\nGene EDAR mã hóa một thụ thể tham gia hình thành các cấu trúc bì như tuyến mồ hôi, nang tóc và răng. Một biến thể của gene này rất phổ biến ở người Đông Á nhưng hiếm ở người châu Âu và châu Phi. Biến thể có liên quan đến tóc dày, răng hình xẻng và số tuyến mồ hôi nhiều hơn.\nTần số allele khác nhau giữa các nhóm dân cư có thể do chọn lọc tự nhiên, phiêu bạt di truyền hoặc cả hai. Để phân tích, các nhà khoa học xét các vùng DNA xung quanh gene: nếu một allele tăng nhanh do chọn lọc thì vùng DNA liền kề cũng bị kéo theo và ít đa dạng hơn. Cần lưu ý rằng chủng tộc là khái niệm xã hội, còn khác biệt di truyền giữa các nhóm người nhỏ hơn rất nhiều so với khác biệt giữa các cá thể trong cùng nhóm. Số liệu dưới đây là mô phỏng.\nNhiều gene khác cũng cho thấy dấu hiệu chọn lọc ở các vùng địa lí, như gene liên quan đến khả năng tiêu hóa đường sữa ở người trưởng thành, màu da và khả năng chịu độ cao. Mỗi trường hợp phản ánh sự thích nghi với môi trường cụ thể. Tuy nhiên, một allele có lợi ở môi trường này không nhất thiết có lợi ở môi trường khác.\nTrong bài này, các số liệu tần số allele và xác suất kiểu gene được cho dưới dạng mô phỏng. Ta áp dụng định luật Hardy – Weinberg khi quần thể ngẫu phối và không chịu tác động của các nhân tố tiến hóa, để tính tần số kiểu gene từ tần số allele.\nTần số alen ở Bảng 1 do người biên soạn đặt ra; kiểu gene là VV, Vv, vv.\n[Bảng 1. Tần số alen V (số liệu mô phỏng): Quần thể | Tần số alen V — Đông Á | 0,9; Châu Âu | 0,05; Châu Phi | 0,02.]\nNguồn tham khảo: Tia Sáng: “Chủng tộc: Một khái niệm không có cơ sở khoa học” https://tiasang.com.vn/khoa-hoc-cong-nghe/chung-toc-mot-khai-niem-khong-co-co-so-khoa-hoc-18530/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chọn lọc tự nhiên không tác động lên người"
+    },
+    {
+     "label": "B",
+     "text": "Các nhóm người có DNA khác nhau trên 50%"
+    },
+    {
+     "label": "C",
+     "text": "Màu da không liên quan đến DNA"
+    },
+    {
+     "label": "D",
+     "text": "Khác biệt giữa người với người là rất nhỏ ở mức DNA và không tạo nên “chủng tộc” có cơ sở di truyền"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở quần thể Đông Á, tần số kiểu gene dị hợp Vv là",
+   "code": "DRIVE50DE46KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — CHỦNG TỘC VÀ SỰ THÍCH NGHI DI TRUYỀN: CHUYỆN CỦA GENE EDAR\nCác nghiên cứu hiện đại cho thấy khái niệm “chủng tộc” không có cơ sở di truyền: DNA của hai người bất kì giống nhau trên 99%. Những khác biệt nhỏ trong DNA, như màu da, hình thành dưới áp lực chọn lọc tự nhiên. Ví dụ, người Inuit mang đột biến giúp thích nghi với chế độ ăn giàu axit béo, liên quan biến thể của gene EDAR, vốn rất hiếm ở người gốc Phi và châu Âu. Để mô phỏng, tần số alen biến thể V của gene EDAR ở ba quần thể được cho ở Bảng 1; các quần thể cân bằng di truyền.\nGene EDAR mã hóa một thụ thể tham gia hình thành các cấu trúc bì như tuyến mồ hôi, nang tóc và răng. Một biến thể của gene này rất phổ biến ở người Đông Á nhưng hiếm ở người châu Âu và châu Phi. Biến thể có liên quan đến tóc dày, răng hình xẻng và số tuyến mồ hôi nhiều hơn.\nTần số allele khác nhau giữa các nhóm dân cư có thể do chọn lọc tự nhiên, phiêu bạt di truyền hoặc cả hai. Để phân tích, các nhà khoa học xét các vùng DNA xung quanh gene: nếu một allele tăng nhanh do chọn lọc thì vùng DNA liền kề cũng bị kéo theo và ít đa dạng hơn. Cần lưu ý rằng chủng tộc là khái niệm xã hội, còn khác biệt di truyền giữa các nhóm người nhỏ hơn rất nhiều so với khác biệt giữa các cá thể trong cùng nhóm. Số liệu dưới đây là mô phỏng.\nNhiều gene khác cũng cho thấy dấu hiệu chọn lọc ở các vùng địa lí, như gene liên quan đến khả năng tiêu hóa đường sữa ở người trưởng thành, màu da và khả năng chịu độ cao. Mỗi trường hợp phản ánh sự thích nghi với môi trường cụ thể. Tuy nhiên, một allele có lợi ở môi trường này không nhất thiết có lợi ở môi trường khác.\nTrong bài này, các số liệu tần số allele và xác suất kiểu gene được cho dưới dạng mô phỏng. Ta áp dụng định luật Hardy – Weinberg khi quần thể ngẫu phối và không chịu tác động của các nhân tố tiến hóa, để tính tần số kiểu gene từ tần số allele.\nTần số alen ở Bảng 1 do người biên soạn đặt ra; kiểu gene là VV, Vv, vv.\n[Bảng 1. Tần số alen V (số liệu mô phỏng): Quần thể | Tần số alen V — Đông Á | 0,9; Châu Âu | 0,05; Châu Phi | 0,02.]\nNguồn tham khảo: Tia Sáng: “Chủng tộc: Một khái niệm không có cơ sở khoa học” https://tiasang.com.vn/khoa-hoc-cong-nghe/chung-toc-mot-khai-niem-khong-co-co-so-khoa-hoc-18530/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,81"
+    },
+    {
+     "label": "B",
+     "text": "0,18"
+    },
+    {
+     "label": "C",
+     "text": "0,09"
+    },
+    {
+     "label": "D",
+     "text": "0,01"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nMàu da và khả năng thích nghi với chế độ ăn hình thành dưới áp lực [[1]]. Alen có lợi sẽ có [[2]] tăng dần trong [[3]].",
+   "code": "DRIVE50DE46KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — CHỦNG TỘC VÀ SỰ THÍCH NGHI DI TRUYỀN: CHUYỆN CỦA GENE EDAR\nCác nghiên cứu hiện đại cho thấy khái niệm “chủng tộc” không có cơ sở di truyền: DNA của hai người bất kì giống nhau trên 99%. Những khác biệt nhỏ trong DNA, như màu da, hình thành dưới áp lực chọn lọc tự nhiên. Ví dụ, người Inuit mang đột biến giúp thích nghi với chế độ ăn giàu axit béo, liên quan biến thể của gene EDAR, vốn rất hiếm ở người gốc Phi và châu Âu. Để mô phỏng, tần số alen biến thể V của gene EDAR ở ba quần thể được cho ở Bảng 1; các quần thể cân bằng di truyền.\nGene EDAR mã hóa một thụ thể tham gia hình thành các cấu trúc bì như tuyến mồ hôi, nang tóc và răng. Một biến thể của gene này rất phổ biến ở người Đông Á nhưng hiếm ở người châu Âu và châu Phi. Biến thể có liên quan đến tóc dày, răng hình xẻng và số tuyến mồ hôi nhiều hơn.\nTần số allele khác nhau giữa các nhóm dân cư có thể do chọn lọc tự nhiên, phiêu bạt di truyền hoặc cả hai. Để phân tích, các nhà khoa học xét các vùng DNA xung quanh gene: nếu một allele tăng nhanh do chọn lọc thì vùng DNA liền kề cũng bị kéo theo và ít đa dạng hơn. Cần lưu ý rằng chủng tộc là khái niệm xã hội, còn khác biệt di truyền giữa các nhóm người nhỏ hơn rất nhiều so với khác biệt giữa các cá thể trong cùng nhóm. Số liệu dưới đây là mô phỏng.\nNhiều gene khác cũng cho thấy dấu hiệu chọn lọc ở các vùng địa lí, như gene liên quan đến khả năng tiêu hóa đường sữa ở người trưởng thành, màu da và khả năng chịu độ cao. Mỗi trường hợp phản ánh sự thích nghi với môi trường cụ thể. Tuy nhiên, một allele có lợi ở môi trường này không nhất thiết có lợi ở môi trường khác.\nTrong bài này, các số liệu tần số allele và xác suất kiểu gene được cho dưới dạng mô phỏng. Ta áp dụng định luật Hardy – Weinberg khi quần thể ngẫu phối và không chịu tác động của các nhân tố tiến hóa, để tính tần số kiểu gene từ tần số allele.\nTần số alen ở Bảng 1 do người biên soạn đặt ra; kiểu gene là VV, Vv, vv.\n[Bảng 1. Tần số alen V (số liệu mô phỏng): Quần thể | Tần số alen V — Đông Á | 0,9; Châu Âu | 0,05; Châu Phi | 0,02.]\nNguồn tham khảo: Tia Sáng: “Chủng tộc: Một khái niệm không có cơ sở khoa học” https://tiasang.com.vn/khoa-hoc-cong-nghe/chung-toc-mot-khai-niem-khong-co-co-so-khoa-hoc-18530/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "chọn lọc tự nhiên",
+    "đột biến",
+    "tần số alen",
+    "quần thể",
+    "giảm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — CHỦNG TỘC VÀ SỰ THÍCH NGHI DI TRUYỀN: CHUYỆN CỦA GENE EDAR\nCác nghiên cứu hiện đại cho thấy khái niệm “chủng tộc” không có cơ sở di truyền: DNA của hai người bất kì giống nhau trên 99%. Những khác biệt nhỏ trong DNA, như màu da, hình thành dưới áp lực chọn lọc tự nhiên. Ví dụ, người Inuit mang đột biến giúp thích nghi với chế độ ăn giàu axit béo, liên quan biến thể của gene EDAR, vốn rất hiếm ở người gốc Phi và châu Âu. Để mô phỏng, tần số alen biến thể V của gene EDAR ở ba quần thể được cho ở Bảng 1; các quần thể cân bằng di truyền.\nGene EDAR mã hóa một thụ thể tham gia hình thành các cấu trúc bì như tuyến mồ hôi, nang tóc và răng. Một biến thể của gene này rất phổ biến ở người Đông Á nhưng hiếm ở người châu Âu và châu Phi. Biến thể có liên quan đến tóc dày, răng hình xẻng và số tuyến mồ hôi nhiều hơn.\nTần số allele khác nhau giữa các nhóm dân cư có thể do chọn lọc tự nhiên, phiêu bạt di truyền hoặc cả hai. Để phân tích, các nhà khoa học xét các vùng DNA xung quanh gene: nếu một allele tăng nhanh do chọn lọc thì vùng DNA liền kề cũng bị kéo theo và ít đa dạng hơn. Cần lưu ý rằng chủng tộc là khái niệm xã hội, còn khác biệt di truyền giữa các nhóm người nhỏ hơn rất nhiều so với khác biệt giữa các cá thể trong cùng nhóm. Số liệu dưới đây là mô phỏng.\nNhiều gene khác cũng cho thấy dấu hiệu chọn lọc ở các vùng địa lí, như gene liên quan đến khả năng tiêu hóa đường sữa ở người trưởng thành, màu da và khả năng chịu độ cao. Mỗi trường hợp phản ánh sự thích nghi với môi trường cụ thể. Tuy nhiên, một allele có lợi ở môi trường này không nhất thiết có lợi ở môi trường khác.\nTrong bài này, các số liệu tần số allele và xác suất kiểu gene được cho dưới dạng mô phỏng. Ta áp dụng định luật Hardy – Weinberg khi quần thể ngẫu phối và không chịu tác động của các nhân tố tiến hóa, để tính tần số kiểu gene từ tần số allele.\nTần số alen ở Bảng 1 do người biên soạn đặt ra; kiểu gene là VV, Vv, vv.\n[Bảng 1. Tần số alen V (số liệu mô phỏng): Quần thể | Tần số alen V — Đông Á | 0,9; Châu Âu | 0,05; Châu Phi | 0,02.]\nNguồn tham khảo: Tia Sáng: “Chủng tộc: Một khái niệm không có cơ sở khoa học” https://tiasang.com.vn/khoa-hoc-cong-nghe/chung-toc-mot-khai-niem-khong-co-co-so-khoa-hoc-18530/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Ở Đông Á, tần số kiểu gene VV là 0,81.",
+    "Ở châu Âu, tần số kiểu gene vv là 0,9025.",
+    "Ở châu Âu, xác suất một người có ít nhất một alen V là 0,05.",
+    "Ở Đông Á, chọn ngẫu nhiên 2 người độc lập, xác suất cả hai đều vv là 0,0001."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Alen V (gene EDAR) có tần số 0,9 ở Đông Á, 0,05 ở Châu Âu, 0,02 ở Châu Phi. Quan sát nào ủng hộ mạnh nhất giả thuyết alen V được chọn lọc dương tính ở Đông Á (chứ không phải do trôi dạt di truyền)?",
+   "code": "DRIVE50DE46KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — CHỦNG TỘC VÀ SỰ THÍCH NGHI DI TRUYỀN: CHUYỆN CỦA GENE EDAR\nCác nghiên cứu hiện đại cho thấy khái niệm “chủng tộc” không có cơ sở di truyền: DNA của hai người bất kì giống nhau trên 99%. Những khác biệt nhỏ trong DNA, như màu da, hình thành dưới áp lực chọn lọc tự nhiên. Ví dụ, người Inuit mang đột biến giúp thích nghi với chế độ ăn giàu axit béo, liên quan biến thể của gene EDAR, vốn rất hiếm ở người gốc Phi và châu Âu. Để mô phỏng, tần số alen biến thể V của gene EDAR ở ba quần thể được cho ở Bảng 1; các quần thể cân bằng di truyền.\nGene EDAR mã hóa một thụ thể tham gia hình thành các cấu trúc bì như tuyến mồ hôi, nang tóc và răng. Một biến thể của gene này rất phổ biến ở người Đông Á nhưng hiếm ở người châu Âu và châu Phi. Biến thể có liên quan đến tóc dày, răng hình xẻng và số tuyến mồ hôi nhiều hơn.\nTần số allele khác nhau giữa các nhóm dân cư có thể do chọn lọc tự nhiên, phiêu bạt di truyền hoặc cả hai. Để phân tích, các nhà khoa học xét các vùng DNA xung quanh gene: nếu một allele tăng nhanh do chọn lọc thì vùng DNA liền kề cũng bị kéo theo và ít đa dạng hơn. Cần lưu ý rằng chủng tộc là khái niệm xã hội, còn khác biệt di truyền giữa các nhóm người nhỏ hơn rất nhiều so với khác biệt giữa các cá thể trong cùng nhóm. Số liệu dưới đây là mô phỏng.\nNhiều gene khác cũng cho thấy dấu hiệu chọn lọc ở các vùng địa lí, như gene liên quan đến khả năng tiêu hóa đường sữa ở người trưởng thành, màu da và khả năng chịu độ cao. Mỗi trường hợp phản ánh sự thích nghi với môi trường cụ thể. Tuy nhiên, một allele có lợi ở môi trường này không nhất thiết có lợi ở môi trường khác.\nTrong bài này, các số liệu tần số allele và xác suất kiểu gene được cho dưới dạng mô phỏng. Ta áp dụng định luật Hardy – Weinberg khi quần thể ngẫu phối và không chịu tác động của các nhân tố tiến hóa, để tính tần số kiểu gene từ tần số allele.\nTần số alen ở Bảng 1 do người biên soạn đặt ra; kiểu gene là VV, Vv, vv.\n[Bảng 1. Tần số alen V (số liệu mô phỏng): Quần thể | Tần số alen V — Đông Á | 0,9; Châu Âu | 0,05; Châu Phi | 0,02.]\nNguồn tham khảo: Tia Sáng: “Chủng tộc: Một khái niệm không có cơ sở khoa học” https://tiasang.com.vn/khoa-hoc-cong-nghe/chung-toc-mot-khai-niem-khong-co-co-so-khoa-hoc-18530/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vùng quanh alen V ở Đông Á có đa dạng thấp bất thường và haplotype dài so với phần còn lại của bộ gene"
+    },
+    {
+     "label": "B",
+     "text": "Alen V có tần số cao ở Đông Á và thấp ở Châu Phi"
+    },
+    {
+     "label": "C",
+     "text": "Người Đông Á có nhiều alen V hơn người Châu Âu"
+    },
+    {
+     "label": "D",
+     "text": "Alen V có mặt ở cả ba quần thể"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ chế của RNAi làm tuyến trùng suy yếu là",
+   "code": "DRIVE50DE46KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — RNA NHÂN TẠO ĐỂ TẠO CÂY KHÁNG TUYẾN TRÙNG\nCác nhà khoa học dùng kĩ thuật RNA interference (RNAi): thiết kế các miRNA nhân tạo có trình tự bổ sung với mRNA của gene quan trọng trong sự phát triển và sinh tồn của tuyến trùng, rồi chuyển gene mã hóa miRNA vào cây đậu nành, cây lúa. Khi tuyến trùng xâm nhập, miRNA biểu hiện trong cây can thiệp vào gene của tuyến trùng làm chúng suy yếu hoặc chết. Để mô phỏng, xác suất chuyển gene thành công vào một cây là 0,2, độc lập giữa các cây.\nTuyến trùng kí sinh là nhóm giun tròn nhỏ gây hại rễ nhiều loại cây trồng, làm giảm năng suất. Việc dùng thuốc hóa học tốn kém và có thể gây ô nhiễm. Một hướng mới là dùng RNA can thiệp: cây được chỉnh sửa để tạo ra phân tử RNA ngắn bổ sung với mRNA của một gene thiết yếu ở tuyến trùng, khi tuyến trùng ăn rễ cây thì RNA này vào cơ thể chúng và làm gene bị ức chế.\nPhương pháp này có tính đặc hiệu cao nếu chọn đoạn trình tự riêng của tuyến trùng. Kết quả được đánh giá bằng số tuyến trùng bám trên rễ của cây chuyển gene so với cây đối chứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích và tính xác suất.\nCần đảm bảo RNA nhắm vào gene của tuyến trùng không trùng với gene của sinh vật có ích hoặc gene của người. Việc kiểm tra bằng so sánh trình tự trên cơ sở dữ liệu giúp giảm nguy cơ tác động ngoài ý muốn. Sau đó, cây cần được thử nghiệm trong nhà lưới rồi ngoài đồng, đo mật độ tuyến trùng và năng suất hạt.\nHiệu quả của phương pháp được thể hiện qua số trứng tuyến trùng trên mỗi gam rễ ở cây chuyển gene và cây đối chứng. Cần lặp lại thí nghiệm nhiều lần vì số liệu sinh học luôn dao động. Phần lớn các nghiên cứu báo cáo giá trị trung bình cùng độ lệch chuẩn.\nMột ưu điểm là cây không cần mang gene độc hại cho tuyến trùng, chỉ tạo RNA ngắn không mã hóa protein. Tuy nhiên, hiệu quả còn phụ thuộc vào việc tuyến trùng có hấp thụ đủ RNA khi ăn rễ hay không, nên cần đo cả lượng RNA trong rễ và số tuyến trùng.\nCác giả thiết ở Bảng 2 do người biên soạn đặt ra.\n[Bảng 2. Giả thiết mô phỏng: Thông số | Giá trị — Xác suất chuyển gene thành công mỗi cây | 0,2; Đoạn mRNA gene đích của tuyến trùng | 5'-AUGGCA-3'.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sinh học phục vụ công tạo giống cây lương thực” https://tiasang.com.vn/doi-moi-sang-tao/cong-nghe-sinh-hoc-phuc-vu-cong-tao-giong-cay-luong-thuc/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "miRNA bắt cặp bổ sung với mRNA đích nên mRNA bị ngăn dịch mã hoặc bị phân hủy"
+    },
+    {
+     "label": "B",
+     "text": "miRNA nhân đôi DNA của tuyến trùng"
+    },
+    {
+     "label": "C",
+     "text": "miRNA tạo ra enzyme quang hợp cho tuyến trùng"
+    },
+    {
+     "label": "D",
+     "text": "miRNA thay đổi trình tự gene của cây lúa"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo nguyên tắc bổ sung, đoạn miRNA nhân tạo bắt cặp với đoạn mRNA 5'-AUGGCA-3' ở Bảng 2 là",
+   "code": "DRIVE50DE46KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — RNA NHÂN TẠO ĐỂ TẠO CÂY KHÁNG TUYẾN TRÙNG\nCác nhà khoa học dùng kĩ thuật RNA interference (RNAi): thiết kế các miRNA nhân tạo có trình tự bổ sung với mRNA của gene quan trọng trong sự phát triển và sinh tồn của tuyến trùng, rồi chuyển gene mã hóa miRNA vào cây đậu nành, cây lúa. Khi tuyến trùng xâm nhập, miRNA biểu hiện trong cây can thiệp vào gene của tuyến trùng làm chúng suy yếu hoặc chết. Để mô phỏng, xác suất chuyển gene thành công vào một cây là 0,2, độc lập giữa các cây.\nTuyến trùng kí sinh là nhóm giun tròn nhỏ gây hại rễ nhiều loại cây trồng, làm giảm năng suất. Việc dùng thuốc hóa học tốn kém và có thể gây ô nhiễm. Một hướng mới là dùng RNA can thiệp: cây được chỉnh sửa để tạo ra phân tử RNA ngắn bổ sung với mRNA của một gene thiết yếu ở tuyến trùng, khi tuyến trùng ăn rễ cây thì RNA này vào cơ thể chúng và làm gene bị ức chế.\nPhương pháp này có tính đặc hiệu cao nếu chọn đoạn trình tự riêng của tuyến trùng. Kết quả được đánh giá bằng số tuyến trùng bám trên rễ của cây chuyển gene so với cây đối chứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích và tính xác suất.\nCần đảm bảo RNA nhắm vào gene của tuyến trùng không trùng với gene của sinh vật có ích hoặc gene của người. Việc kiểm tra bằng so sánh trình tự trên cơ sở dữ liệu giúp giảm nguy cơ tác động ngoài ý muốn. Sau đó, cây cần được thử nghiệm trong nhà lưới rồi ngoài đồng, đo mật độ tuyến trùng và năng suất hạt.\nHiệu quả của phương pháp được thể hiện qua số trứng tuyến trùng trên mỗi gam rễ ở cây chuyển gene và cây đối chứng. Cần lặp lại thí nghiệm nhiều lần vì số liệu sinh học luôn dao động. Phần lớn các nghiên cứu báo cáo giá trị trung bình cùng độ lệch chuẩn.\nMột ưu điểm là cây không cần mang gene độc hại cho tuyến trùng, chỉ tạo RNA ngắn không mã hóa protein. Tuy nhiên, hiệu quả còn phụ thuộc vào việc tuyến trùng có hấp thụ đủ RNA khi ăn rễ hay không, nên cần đo cả lượng RNA trong rễ và số tuyến trùng.\nCác giả thiết ở Bảng 2 do người biên soạn đặt ra.\n[Bảng 2. Giả thiết mô phỏng: Thông số | Giá trị — Xác suất chuyển gene thành công mỗi cây | 0,2; Đoạn mRNA gene đích của tuyến trùng | 5'-AUGGCA-3'.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sinh học phục vụ công tạo giống cây lương thực” https://tiasang.com.vn/doi-moi-sang-tao/cong-nghe-sinh-hoc-phuc-vu-cong-tao-giong-cay-luong-thuc/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5'-UACCGU-3'"
+    },
+    {
+     "label": "B",
+     "text": "3'-TACCGT-5'"
+    },
+    {
+     "label": "C",
+     "text": "3'-UACCGU-5'"
+    },
+    {
+     "label": "D",
+     "text": "3'-AUGGCA-5'"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "single",
+   "text": "Xác suất không cây nào chuyển gene thành công trong 10 cây độc lập xấp xỉ",
+   "code": "DRIVE50DE46KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — RNA NHÂN TẠO ĐỂ TẠO CÂY KHÁNG TUYẾN TRÙNG\nCác nhà khoa học dùng kĩ thuật RNA interference (RNAi): thiết kế các miRNA nhân tạo có trình tự bổ sung với mRNA của gene quan trọng trong sự phát triển và sinh tồn của tuyến trùng, rồi chuyển gene mã hóa miRNA vào cây đậu nành, cây lúa. Khi tuyến trùng xâm nhập, miRNA biểu hiện trong cây can thiệp vào gene của tuyến trùng làm chúng suy yếu hoặc chết. Để mô phỏng, xác suất chuyển gene thành công vào một cây là 0,2, độc lập giữa các cây.\nTuyến trùng kí sinh là nhóm giun tròn nhỏ gây hại rễ nhiều loại cây trồng, làm giảm năng suất. Việc dùng thuốc hóa học tốn kém và có thể gây ô nhiễm. Một hướng mới là dùng RNA can thiệp: cây được chỉnh sửa để tạo ra phân tử RNA ngắn bổ sung với mRNA của một gene thiết yếu ở tuyến trùng, khi tuyến trùng ăn rễ cây thì RNA này vào cơ thể chúng và làm gene bị ức chế.\nPhương pháp này có tính đặc hiệu cao nếu chọn đoạn trình tự riêng của tuyến trùng. Kết quả được đánh giá bằng số tuyến trùng bám trên rễ của cây chuyển gene so với cây đối chứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích và tính xác suất.\nCần đảm bảo RNA nhắm vào gene của tuyến trùng không trùng với gene của sinh vật có ích hoặc gene của người. Việc kiểm tra bằng so sánh trình tự trên cơ sở dữ liệu giúp giảm nguy cơ tác động ngoài ý muốn. Sau đó, cây cần được thử nghiệm trong nhà lưới rồi ngoài đồng, đo mật độ tuyến trùng và năng suất hạt.\nHiệu quả của phương pháp được thể hiện qua số trứng tuyến trùng trên mỗi gam rễ ở cây chuyển gene và cây đối chứng. Cần lặp lại thí nghiệm nhiều lần vì số liệu sinh học luôn dao động. Phần lớn các nghiên cứu báo cáo giá trị trung bình cùng độ lệch chuẩn.\nMột ưu điểm là cây không cần mang gene độc hại cho tuyến trùng, chỉ tạo RNA ngắn không mã hóa protein. Tuy nhiên, hiệu quả còn phụ thuộc vào việc tuyến trùng có hấp thụ đủ RNA khi ăn rễ hay không, nên cần đo cả lượng RNA trong rễ và số tuyến trùng.\nCác giả thiết ở Bảng 2 do người biên soạn đặt ra.\n[Bảng 2. Giả thiết mô phỏng: Thông số | Giá trị — Xác suất chuyển gene thành công mỗi cây | 0,2; Đoạn mRNA gene đích của tuyến trùng | 5'-AUGGCA-3'.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sinh học phục vụ công tạo giống cây lương thực” https://tiasang.com.vn/doi-moi-sang-tao/cong-nghe-sinh-hoc-phuc-vu-cong-tao-giong-cay-luong-thuc/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,893"
+    },
+    {
+     "label": "B",
+     "text": "0,200"
+    },
+    {
+     "label": "C",
+     "text": "0,107"
+    },
+    {
+     "label": "D",
+     "text": "0,500"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xử lí 10 cây độc lập. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE46KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — RNA NHÂN TẠO ĐỂ TẠO CÂY KHÁNG TUYẾN TRÙNG\nCác nhà khoa học dùng kĩ thuật RNA interference (RNAi): thiết kế các miRNA nhân tạo có trình tự bổ sung với mRNA của gene quan trọng trong sự phát triển và sinh tồn của tuyến trùng, rồi chuyển gene mã hóa miRNA vào cây đậu nành, cây lúa. Khi tuyến trùng xâm nhập, miRNA biểu hiện trong cây can thiệp vào gene của tuyến trùng làm chúng suy yếu hoặc chết. Để mô phỏng, xác suất chuyển gene thành công vào một cây là 0,2, độc lập giữa các cây.\nTuyến trùng kí sinh là nhóm giun tròn nhỏ gây hại rễ nhiều loại cây trồng, làm giảm năng suất. Việc dùng thuốc hóa học tốn kém và có thể gây ô nhiễm. Một hướng mới là dùng RNA can thiệp: cây được chỉnh sửa để tạo ra phân tử RNA ngắn bổ sung với mRNA của một gene thiết yếu ở tuyến trùng, khi tuyến trùng ăn rễ cây thì RNA này vào cơ thể chúng và làm gene bị ức chế.\nPhương pháp này có tính đặc hiệu cao nếu chọn đoạn trình tự riêng của tuyến trùng. Kết quả được đánh giá bằng số tuyến trùng bám trên rễ của cây chuyển gene so với cây đối chứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích và tính xác suất.\nCần đảm bảo RNA nhắm vào gene của tuyến trùng không trùng với gene của sinh vật có ích hoặc gene của người. Việc kiểm tra bằng so sánh trình tự trên cơ sở dữ liệu giúp giảm nguy cơ tác động ngoài ý muốn. Sau đó, cây cần được thử nghiệm trong nhà lưới rồi ngoài đồng, đo mật độ tuyến trùng và năng suất hạt.\nHiệu quả của phương pháp được thể hiện qua số trứng tuyến trùng trên mỗi gam rễ ở cây chuyển gene và cây đối chứng. Cần lặp lại thí nghiệm nhiều lần vì số liệu sinh học luôn dao động. Phần lớn các nghiên cứu báo cáo giá trị trung bình cùng độ lệch chuẩn.\nMột ưu điểm là cây không cần mang gene độc hại cho tuyến trùng, chỉ tạo RNA ngắn không mã hóa protein. Tuy nhiên, hiệu quả còn phụ thuộc vào việc tuyến trùng có hấp thụ đủ RNA khi ăn rễ hay không, nên cần đo cả lượng RNA trong rễ và số tuyến trùng.\nCác giả thiết ở Bảng 2 do người biên soạn đặt ra.\n[Bảng 2. Giả thiết mô phỏng: Thông số | Giá trị — Xác suất chuyển gene thành công mỗi cây | 0,2; Đoạn mRNA gene đích của tuyến trùng | 5'-AUGGCA-3'.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sinh học phục vụ công tạo giống cây lương thực” https://tiasang.com.vn/doi-moi-sang-tao/cong-nghe-sinh-hoc-phuc-vu-cong-tao-giong-cay-luong-thuc/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất một cây chuyển gene thành công là 0,2.",
+    "Xác suất không cây nào thành công xấp xỉ 0,107.",
+    "Xác suất có ít nhất một cây thành công xấp xỉ 0,89.",
+    "Số cây thành công kì vọng là 5."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Đoạn mRNA gene đích của tuyến trùng là 5'-AUGGCA-3'. RNA can thiệp (mạch dẫn) bắt cặp bổ sung với đoạn này có trình tự",
+   "code": "DRIVE50DE46KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — RNA NHÂN TẠO ĐỂ TẠO CÂY KHÁNG TUYẾN TRÙNG\nCác nhà khoa học dùng kĩ thuật RNA interference (RNAi): thiết kế các miRNA nhân tạo có trình tự bổ sung với mRNA của gene quan trọng trong sự phát triển và sinh tồn của tuyến trùng, rồi chuyển gene mã hóa miRNA vào cây đậu nành, cây lúa. Khi tuyến trùng xâm nhập, miRNA biểu hiện trong cây can thiệp vào gene của tuyến trùng làm chúng suy yếu hoặc chết. Để mô phỏng, xác suất chuyển gene thành công vào một cây là 0,2, độc lập giữa các cây.\nTuyến trùng kí sinh là nhóm giun tròn nhỏ gây hại rễ nhiều loại cây trồng, làm giảm năng suất. Việc dùng thuốc hóa học tốn kém và có thể gây ô nhiễm. Một hướng mới là dùng RNA can thiệp: cây được chỉnh sửa để tạo ra phân tử RNA ngắn bổ sung với mRNA của một gene thiết yếu ở tuyến trùng, khi tuyến trùng ăn rễ cây thì RNA này vào cơ thể chúng và làm gene bị ức chế.\nPhương pháp này có tính đặc hiệu cao nếu chọn đoạn trình tự riêng của tuyến trùng. Kết quả được đánh giá bằng số tuyến trùng bám trên rễ của cây chuyển gene so với cây đối chứng. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích và tính xác suất.\nCần đảm bảo RNA nhắm vào gene của tuyến trùng không trùng với gene của sinh vật có ích hoặc gene của người. Việc kiểm tra bằng so sánh trình tự trên cơ sở dữ liệu giúp giảm nguy cơ tác động ngoài ý muốn. Sau đó, cây cần được thử nghiệm trong nhà lưới rồi ngoài đồng, đo mật độ tuyến trùng và năng suất hạt.\nHiệu quả của phương pháp được thể hiện qua số trứng tuyến trùng trên mỗi gam rễ ở cây chuyển gene và cây đối chứng. Cần lặp lại thí nghiệm nhiều lần vì số liệu sinh học luôn dao động. Phần lớn các nghiên cứu báo cáo giá trị trung bình cùng độ lệch chuẩn.\nMột ưu điểm là cây không cần mang gene độc hại cho tuyến trùng, chỉ tạo RNA ngắn không mã hóa protein. Tuy nhiên, hiệu quả còn phụ thuộc vào việc tuyến trùng có hấp thụ đủ RNA khi ăn rễ hay không, nên cần đo cả lượng RNA trong rễ và số tuyến trùng.\nCác giả thiết ở Bảng 2 do người biên soạn đặt ra.\n[Bảng 2. Giả thiết mô phỏng: Thông số | Giá trị — Xác suất chuyển gene thành công mỗi cây | 0,2; Đoạn mRNA gene đích của tuyến trùng | 5'-AUGGCA-3'.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sinh học phục vụ công tạo giống cây lương thực” https://tiasang.com.vn/doi-moi-sang-tao/cong-nghe-sinh-hoc-phuc-vu-cong-tao-giong-cay-luong-thuc/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5'-AUGGCA-3'"
+    },
+    {
+     "label": "B",
+     "text": "5'-UACCGU-3'"
+    },
+    {
+     "label": "C",
+     "text": "5'-TGCCAT-3'"
+    },
+    {
+     "label": "D",
+     "text": "5'-UGCCAU-3'"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de46khoahoc",
+  "short_code": "DRIVE50DE46KHOAHOC",
+  "title": "Drive TSA Đề 46 — Tư duy Khoa học (Lý + Hóa + Sinh)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "drag",
+    "correct": [
+     "25%",
+     "20%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "4 GeV",
+     "380 sự kiện"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "300 nm",
+     "0,480 mm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "2",
+     "tỉ lệ duy trì dạng thập phân"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "600",
+     "224"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "1,190",
+     "1,060",
+     "1,152"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "chọn lọc tự nhiên",
+     "tần số alen",
+     "quần thể"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Chọn lọc tác động lên dữ liệu do va chạm tạo ra, không đổi xác suất của quá trình hiếm; η < 100% nên một phần tín hiệu hữu ích bị loại, còn Z phụ thuộc cả S và B. Chọn C, khớp đáp án nguồn.",
+  "2": "S = 2×100×20×0,60 = 2400; B = 2×100×30 = 6000; N = 8400. Chọn A, khớp đáp án nguồn.",
+  "3": "P: S=2400, B=6000. Q: S=3×80×25×0,50=3000 (tăng 600/2400=25%), B=3×80×20=4800 (giảm 1200/6000=20%). Đáp án: 25%; 20%, khớp nguồn.",
+  "4": "a) Đúng: SR=4×60×20×0,75=3600=SS=2,5×120×30×0,40. b) Sai: BR=9600, BS=3000 nên ZR≈31,33 < ZS≈44,31. c) Đúng: S,B cùng gấp đôi nên Z gấp √2. d) Sai: t giảm nửa nên N=(3600+3000)/2=3300. Đáp án Đ|S|Đ|S, khớp nguồn.",
+  "5": "Mục tiêu S=3600 (của S). P cần 150 s, N=12600; R 60 s, N=13200; Q tốc độ tín hiệu 37,5/s cần 96 s, N=(37,5+60)×96=9360, ít nhất (80 s chỉ cho 3000 tín hiệu). Chọn D, khớp đáp án nguồn.",
+  "6": "Ngữ liệu: neutrino có thể được phát hiện dưới hương vị khác, không đồng nghĩa biến mất; Pc phụ thuộc hàm sin² nên không đơn điệu theo L; G phụ thuộc η. Chọn B, khớp đáp án nguồn.",
+  "7": "Q: Ps=(140−20)/(0,75×800)=0,20 nên Pc=0,80; sin²(π×600/(2×300×2))=sin²(π/2)=1 nên A=0,80. Chọn D, khớp đáp án nguồn.",
+  "8": "a) Đúng: Pc(P)=0,80·sin²(π/4)=0,40. b) Sai: Pc(R)=0,80·sin²(π)=0 < 0,40. c) Đúng: sin²(3π/4)=sin²(π/4) nên Ps bằng nhau. d) Sai: G=0,50×1200+20=620. Đáp án Đ|S|Đ|S, khớp nguồn.",
+  "9": "Pc(P)=0,40; cần 0,80·sin²(π/E)=0,40 với E>2 → sin²(π/E)=0,5 → E=4 GeV. Ps=0,60, G=0,75×800×0,60+20=380 sự kiện. Đáp án: 4 GeV; 380 sự kiện, khớp nguồn.",
+  "10": "Pc(P)=40%, Pc(Q)=80%; trung bình trọng số N0: (1000×0,4+800×0,8)/1800=57,78%. Học sinh: tín hiệu trừ nền 300+120=420; dự kiến không dao động 500+600=1100; 1−420/1100=61,82%, cao hơn 4,04 điểm %. Chọn A, khớp đáp án nguồn.",
+  "11": "Ngữ liệu nêu từng electron tạo một điểm ghi nhận, tích lũy nhiều điểm thành phân bố giao thoa; λ=1,2/√U giảm khi U (động năng) tăng; cực đại hai hệ vân có thể trùng. Chọn C, khớp đáp án nguồn.",
+  "12": "λ=1,2/√100=0,12 nm; i=1000×0,12×0,50/300=0,20 mm. Chọn B, khớp đáp án nguồn.",
+  "13": "iP=iQ=0,20 mm. a) Đúng: k=(1,800−0,920)/(4×0,20)=1,10; b=0,920−1,10×4×0,20=0,040 mm. b) Sai: R: l=(0,700−0,040)/1,10=0,60 mm, i=0,12 mm, λ=0,12×400/(1000×0,60)=0,08 nm, U=(1,2/0,08)²=225 V ≠ 400 V. c) Đúng: bỏ qua sai số i=0,140 mm, λ≈0,0933 nm, U≈165,3 V, thấp hơn 225 V khoảng 26,53%. d) Sai: m=8 cho i=1,800/8=0,225 mm, sai số 12,5%. Đáp án Đ|S|Đ|S, khớp nguồn.",
+  "14": "Hiệu chuẩn k=1,10, b=0,040 mm. S: l=(1,096−0,040)/1,10=0,96 mm, i=0,16 mm, λ=1,2/√400=0,06 nm, a=1000×0,06×0,80/0,16=300 nm. D'=0,40 m → i'=0,08 mm; m'=5 → l'=0,400 mm; y'=1,10×0,400+0,040=0,480 mm. Đáp án: 300 nm; 0,480 mm, khớp nguồn.",
+  "15": "U(R)=225 V → λ=0,08 nm, i=1000×0,08×0,40/200=0,16 mm; U(S)=400 V → λ=0,06 nm, i=0,12 mm. Cực đại chung tại bội của 0,48 mm. Vùng 0,60 < |x| ≤ 1,60 mm (chiều dài thực tế R=0,60, Q=1,60) có ±0,96, ±1,44: 4 vị trí. Khoảng cách xa nhất 2,88 mm, thiết bị hiển thị 1,10×2,88+0,040=3,208 mm. Chọn A, khớp đáp án nguồn.",
+  "16": "Bài nêu ưu thế linh hoạt/in được đồng thời hạn chế hiệu suất, độ bền; A, C, D khẳng định tuyệt đối/vượt dữ kiện. Chọn B, khớp đáp án nguồn.",
+  "17": "d=8,0×10−4 cm; σ=2,00/(50,0×1,00×8,0×10−4)=50,0 S cm−1. Chọn C, khớp đáp án nguồn.",
+  "18": "a) Sai: bài nêu hạn chế hiệu suất/độ bền. b) Đúng: thiết bị uốn cong, cuộn lại, tích hợp trên bề mặt mềm. c) Đúng: dung dịch giống mực in, ứng dụng cảm biến quang điện được đề cập. d) Đúng: P → P•+ + e−. Đáp án S|Đ|Đ|Đ, khớp nguồn.",
+  "19": "σ tỉ lệ nghịch với R nên R giảm nửa thì σ tăng 2 lần; độ dẫn sau uốn = độ dẫn ban đầu × tỉ lệ duy trì dạng thập phân. Đáp án: 2; tỉ lệ duy trì dạng thập phân, khớp nguồn.",
+  "20": "σ ban đầu: P=25,0; Q=50,0; R≈27,8; S=62,5 S cm−1. Sau uốn: P=23,0; Q=44,0; R≈26,4; S=50,0 S cm−1, lớn nhất là S. Chọn D, khớp đáp án nguồn.",
+  "21": "Ngữ liệu phân biệt rõ hai giới hạn: vượt giới hạn phát hiện chưa đồng nghĩa vi phạm. Chọn A, khớp đáp án nguồn.",
+  "22": "Đổi sang %: P=0,15% < 0,20%; Q=0,28% < 0,30%; R=0,21% > 0,20%; S=1,40% < 1,50%. Chỉ R vượt. Chọn B, khớp đáp án nguồn.",
+  "23": "Lượng trong mẫu: 0,020 kg×2100 mg/kg=42 mg; thu hồi 80% = 33,6 mg trong 0,100 L → 336 mg/L. Chọn C, khớp đáp án nguồn.",
+  "24": "a) Đúng. b) Sai: triclocarban 2,5 mg/kg, triclosan 12,5 mg/kg (phát biểu đảo ngược). c) Đúng. d) Sai: chỉ mẫu R vượt giới hạn tối đa. Đáp án Đ|S|Đ|S, khớp nguồn.",
+  "25": "P: 1500/2,5=600 lần. Q: 2800/12,5=224 lần. Đáp án: 600; 224, khớp nguồn.",
+  "26": "Protease–protein, amylase–tinh bột, lipase–chất béo: mỗi enzyme tác động cơ chất riêng. Chọn D, khớp đáp án nguồn.",
+  "27": "Triglyceride phản ứng: 0,010×0,80=0,008 mol; axit béo: 0,008×3=0,024 mol. Chọn A, khớp đáp án nguồn.",
+  "28": "Triglyceride: 1500×0,92/890≈1,551 mol; 84% là ≈1,303 mol cần 3,91 mol nước > 3,60 nên nước giới hạn: glycerol tạo thành 3,60/3=1,20 mol; thu hồi 90%: 1,20×0,90×92=99,36≈99,4 g. Chọn B, khớp đáp án nguồn.",
+  "29": "a) Đúng: 900/890≈1,011 mol. b) Sai: 80% là ≈0,809 mol triglyceride, cần ≈2,43 mol nước > 2,00. c) Đúng: nước giới hạn, axit béo = số mol nước đã phản ứng = 2,000 mol. d) Sai: glycerol tạo thành 2/3≈0,667 mol, sau thu hồi 90% còn ≈0,600 mol. Đáp án Đ|S|Đ|S, khớp nguồn.",
+  "30": "Glycerol cần tạo thành: 0,900/0,90=1,000 mol (nước cần 3,00 mol ≤ 3,60, đủ). Triglyceride ban đầu: 1,000/0,84≈1,190 mol; khối lượng ≈1,190×890≈1059,5 g≈1,060 kg; dầu thô ≈1,060/0,92≈1,152 kg. Đáp án: 1,190; 1,060; 1,152, khớp nguồn.",
+  "31": "DNA hai người bất kì giống nhau trên 99%, chủng tộc không có cơ sở di truyền. Chọn D, khớp đáp án nguồn.",
+  "32": "p=0,9, q=0,1; Vv=2pq=2×0,9×0,1=0,18. Chọn B, khớp đáp án nguồn.",
+  "33": "Áp lực chọn lọc tự nhiên; alen có lợi có tần số alen tăng dần trong quần thể. Đáp án: chọn lọc tự nhiên; tần số alen; quần thể, khớp nguồn.",
+  "34": "a) Đúng: 0,9²=0,81. b) Đúng: q=0,95, q²=0,9025. c) Sai: 1−0,9025=0,0975. d) Đúng: vv=0,1²=0,01, cả hai: 0,01²=0,0001. Đáp án Đ|Đ|S|Đ, khớp nguồn.",
+  "35": "Ngữ liệu: allele tăng nhanh do chọn lọc kéo theo vùng DNA liền kề ít đa dạng hơn — dấu hiệu phân biệt với phiêu bạt; chênh lệch tần số đơn thuần chưa đủ. Chọn A, khớp đáp án nguồn.",
+  "36": "miRNA bổ sung với mRNA gene thiết yếu của tuyến trùng làm gene bị ức chế. Chọn A, khớp đáp án nguồn.",
+  "37": "Bổ sung đối song song A–U, U–A, G–C, G–C, C–G, A–U: 3'-UACCGU-5' (RNA không có T). Chọn C, khớp đáp án nguồn.",
+  "38": "(1−0,2)^10=0,8^10≈0,107. Chọn C, khớp đáp án nguồn.",
+  "39": "a) Đúng theo Bảng 2. b) Đúng: 0,8^10≈0,107. c) Đúng: 1−0,107≈0,893≈0,89. d) Sai: kì vọng 10×0,2=2. Đáp án Đ|Đ|Đ|S, khớp nguồn.",
+  "40": "Bổ sung đối song song: 3'-UACCGU-5', viết theo chiều 5'→3' là 5'-UGCCAU-3'. Chọn D, khớp đáp án nguồn."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 46 (ILP) — phần Khoa học ghép Vật lí + Hóa học + Sinh học, đánh số lại 1–40",
+  "mon": {
+   "vat_ly": "Câu 1–15 (nguồn vat-ly Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn hoa-hoc Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn sinh-hoc Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/vat-ly/de.pdf (12 trang, md5 496232f4770c2dad81a0a15be42841d8)",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/hoa-hoc/de.pdf (12 trang, md5 6971aa0bf6f9e4e399b03bfdfb578292)",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/sinh-hoc/de.pdf (6 trang, md5 82b4c64f426abf535326119d6730bd43)"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/vat-ly/loi-giai.pdf (24 trang, md5 f583e0ddc8e4f12d80e64bbfa191828d)",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/hoa-hoc/loi-giai.pdf (16 trang, md5 c36830e7121d30d189a7b149428b6f46)",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-46/sinh-hoc/loi-giai.pdf (9 trang, md5 c2065aa6c9eb6e1f9b9e9a210a82c4b7)"
+  ],
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "chua_phan_bien_doc_lap": true,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, chưa phản biện độc lập; đã kiểm nhất quán nội bộ khi tách (đáp án nằm trong phương án/thẻ, tính lại các câu số khớp kết luận nguồn), 0 câu null.",
+  "dedupe": "Đối chiếu pool live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (kh-*, 840 câu sci) bằng logic doi-chieu-trung.py, body_ratio>=0,6: 0/40 câu trùng.",
+  "trung_lap": [],
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Ghép Lý (15) → Hóa (15) → Sinh (10), đánh số lại 1–40; ngữ liệu lặp vào passage từng câu (8 ngữ liệu).",
+   "Bảng/Hình mô tả chữ đầy đủ số liệu [Bảng: ...]/[Hình: ...]; Hình 1–3 Hóa là biểu đồ cột trùng số liệu bảng tương ứng, đã render kiểm (pdftoppm trang 2/6/10).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions theo đáp án/lời giải nguồn, đã kiểm nhất quán khi tách, không câu nào phải để null.",
+   "Câu 13 (Lý 13) mệnh đề b sai vì U(R)=225 V (không phải 400 V) — khớp đáp án nguồn Đ|S|Đ|S.",
+   "Câu 28–30 (Hóa 13–15): chú ý chất giới hạn nước và thu hồi 90% — đã tính lại khớp nguồn."
+  ]
+ }
+}

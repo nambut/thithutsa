@@ -1,0 +1,1225 @@
+{
+ "id": "drive50-de45-toan",
+ "examId": "drive50de45toan",
+ "code": "DRIVE50DE45TOAN",
+ "name": "Drive TSA Đề 45 (ILP) — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "tf": 7,
+  "multi": 4,
+  "single": 19,
+  "input": 7,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho tứ diện ABCD có các cạnh AD = BC = 3; AC = BD = 4; AB = CD = 2√3. Từ tứ diện ABCD ta vẽ tứ diện AEFG sao cho B, C, D lần lượt là trung điểm của FE, EG, GF.",
+   "code": "DRIVE50DE45TOAN-Q01",
+   "statements": [
+    "V_ABCD = (2/5)V_AEFG",
+    "AF = √26",
+    "V_ABCD = √2470/12"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho hàm số y = f(x) xác định trên ℝ và có bảng biến thiên như hình vẽ, chọn những khẳng định đúng dưới đây:\n[Bảng biến thiên: x chạy từ −∞ đến −1, y′ mang dấu − (y′ không xác định tại x = −1), y giảm từ +∞ xuống 0; từ −1 đến 1, y′ mang dấu + và y′ = 0 tại x = 1, y tăng từ 0 lên 2; từ 1 đến 3, y′ mang dấu − (y′ không xác định tại x = 3), y giảm từ 2 xuống 0; từ 3 đến +∞, y′ mang dấu +, y tăng từ 0 lên +∞.]",
+   "code": "DRIVE50DE45TOAN-Q02",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hàm số có 2 điểm cực đại."
+    },
+    {
+     "label": "B",
+     "text": "Hàm số có 1 điểm cực trị."
+    },
+    {
+     "label": "C",
+     "text": "Hàm số có 3 điểm cực trị."
+    },
+    {
+     "label": "D",
+     "text": "Hàm số có 2 giá trị cực trị."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "single",
+   "text": "Một khối cầu ngoại tiếp khối lập phương. Tỉ số thể tích giữa khối cầu và khối lập phương là:",
+   "code": "DRIVE50DE45TOAN-Q03",
+   "options": [
+    {
+     "label": "A",
+     "text": "√3/2"
+    },
+    {
+     "label": "B",
+     "text": "3√3/8"
+    },
+    {
+     "label": "C",
+     "text": "π√3/2"
+    },
+    {
+     "label": "D",
+     "text": "3π√3/8"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "input",
+   "text": "Phương trình 2^(x²+6x+3) − 2·2^(x²+5x) − 2^(x+3) + 2 = 0 có tổng các nghiệm bằng [[input:ans1]].",
+   "code": "DRIVE50DE45TOAN-Q04",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu cách phân công 4 thầy giáo dạy toán vào dạy 12 lớp 12, mỗi thầy dạy đúng 3 lớp?",
+   "code": "DRIVE50DE45TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "369600"
+    },
+    {
+     "label": "B",
+     "text": "396900"
+    },
+    {
+     "label": "C",
+     "text": "220"
+    },
+    {
+     "label": "D",
+     "text": "369000"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "drag",
+   "text": "Túi A chứa 4 quả bóng được đánh số 2, 4, 5, 8. Túi B chứa 5 quả bóng được đánh số 1, 3, 6, 8, 8. Túi C chứa 7 quả bóng được đánh số 2, 7, 8, 8, 8, 8, 9. Một quả bóng được chọn ngẫu nhiên từ mỗi túi. Xét biến cố X là biến cố chính xác hai trong số các quả bóng được chọn có cùng số, biến cố Y là quả bóng được chọn từ túi A có số 4.\nP(X) = [[1]].\nP(Y) = [[2]].\nP(X ∪ Y) = [[3]].",
+   "code": "DRIVE50DE45TOAN-Q06",
+   "bank": [
+    "2/35",
+    "37/70",
+    "1/4",
+    "47/140",
+    "5/33"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các khẳng định sau khẳng định nào sai?",
+   "code": "DRIVE50DE45TOAN-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "∫0dx = C (C là hằng số)"
+    },
+    {
+     "label": "B",
+     "text": "∫x^α dx = (1/(α+1))x^(α+1) + C (C là hằng số)"
+    },
+    {
+     "label": "C",
+     "text": "∫(1/x)dx = ln|x| + C (C là hằng số)"
+    },
+    {
+     "label": "D",
+     "text": "∫dx = x + C (C là hằng số)"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Cho các số thực dương a, b, c (với a, c khác 1) thỏa mãn log_(a²)(bc)² = log_a(c/b) = 2. Tính giá trị của biểu thức P = log_a(bc/a) − log_c(a³).",
+   "code": "DRIVE50DE45TOAN-Q08",
+   "options": [
+    {
+     "label": "A",
+     "text": "P = −1/2"
+    },
+    {
+     "label": "B",
+     "text": "P = 4"
+    },
+    {
+     "label": "C",
+     "text": "P = −2"
+    },
+    {
+     "label": "D",
+     "text": "P = 3"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "tf",
+   "text": "Gọi M, N lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số y = |x| + cos2x trên [−π/4; π/4].",
+   "code": "DRIVE50DE45TOAN-Q09",
+   "statements": [
+    "M = π/12 + √3/2",
+    "N = π/4",
+    "M + N = √3/2 − π/6"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Cho số thực a và hàm số f(x) = {2x khi x ≤ 0; a(x − x²) khi x > 0}. Tính ∫_(−1)^1 f(x)dx.",
+   "code": "DRIVE50DE45TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "a/6 − 1"
+    },
+    {
+     "label": "B",
+     "text": "2a/3 + 1"
+    },
+    {
+     "label": "C",
+     "text": "a/6 + 1"
+    },
+    {
+     "label": "D",
+     "text": "2a/3 − 1"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "input",
+   "text": "Cho một bảng ô vuông 3 × 3. [Hình: bảng gồm 9 ô vuông xếp thành 3 hàng và 3 cột.]\nĐiền ngẫu nhiên các số 1, 2, 3, 4, 5, 6, 7, 8, 9 vào bảng trên (mỗi ô chỉ điền một số). Gọi A là biến cố \"mỗi hàng, mỗi cột bất kì đều có ít nhất một số lẻ\". Xác suất của biến cố A là [[input:ans1]] (làm tròn đến hàng phần nghìn).",
+   "code": "DRIVE50DE45TOAN-Q11",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "single",
+   "text": "Cho khối chóp tứ giác đều S.ABCD có thể tích V. Nếu tăng độ dài cạnh đáy lên ba lần và giảm độ dài đường cao xuống hai lần thì ta được khối chóp mới có thể tích là:",
+   "code": "DRIVE50DE45TOAN-Q12",
+   "options": [
+    {
+     "label": "A",
+     "text": "(9/2)V"
+    },
+    {
+     "label": "B",
+     "text": "3V"
+    },
+    {
+     "label": "C",
+     "text": "(3/2)V"
+    },
+    {
+     "label": "D",
+     "text": "9V"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "drag",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho các điểm A(4; 1; 5), B(3; 0; 1), C(−1; 2; 0) và điểm M(a; b; c) thỏa mãn MA⃗·MB⃗ + 2MB⃗·MC⃗ − 5MC⃗·MA⃗ lớn nhất.\na = [[1]], b = [[2]], c = [[3]].",
+   "code": "DRIVE50DE45TOAN-Q13",
+   "bank": [
+    "5/2",
+    "0",
+    "1",
+    "17/4",
+    "14/3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Giả sử ∫_1^2 dx/(x+3) = ln(a/b) với a, b là các số tự nhiên có ước chung lớn nhất bằng 1. Khẳng định nào sau đây đúng?",
+   "code": "DRIVE50DE45TOAN-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "a − b > 2"
+    },
+    {
+     "label": "B",
+     "text": "a² − b² = 41"
+    },
+    {
+     "label": "C",
+     "text": "a + 2b = 14"
+    },
+    {
+     "label": "D",
+     "text": "3a − b < 12"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "multi",
+   "text": "Trong các hàm số dưới đây, những hàm số nào là hàm số chẵn?",
+   "code": "DRIVE50DE45TOAN-Q15",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = cos3x"
+    },
+    {
+     "label": "B",
+     "text": "y = sin(x² + 1)"
+    },
+    {
+     "label": "C",
+     "text": "y = tan²x"
+    },
+    {
+     "label": "D",
+     "text": "y = cotx"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho điểm M(a; b; c) thuộc mặt phẳng (P): 2x − 2y + z + 3 = 0 thỏa mãn AM = 4 với điểm A(1; −2; 3). Tính a + b + c.",
+   "code": "DRIVE50DE45TOAN-Q16",
+   "options": [
+    {
+     "label": "A",
+     "text": "8/3"
+    },
+    {
+     "label": "B",
+     "text": "2/3"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "12"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "single",
+   "text": "Cho đồ thị hàm số y = f(x) như hình dưới đây. [Hình: đồ thị y = f(x) đi từ −∞ lên, cắt trục hoành, đạt cực đại tại điểm (0; 2), đi xuống cắt trục hoành, đạt cực tiểu khoảng −2 rồi đi lên cắt trục hoành và tiến tới +∞.]\nĐồ thị nào là đồ thị của hàm số y = |f(x)|?",
+   "code": "DRIVE50DE45TOAN-Q17",
+   "options": [
+    {
+     "label": "A",
+     "text": "[Hình A: đồ thị đi từ +∞ xuống cực tiểu −2 tại x = 0, lên cực đại 2 rồi xuống −∞.]"
+    },
+    {
+     "label": "B",
+     "text": "[Hình B: đồ thị dạng chữ W đối xứng, cực đại 2 tại x = 0, hai cực tiểu khoảng −2, hai đầu tiến tới +∞.]"
+    },
+    {
+     "label": "C",
+     "text": "[Hình C: đồ thị nằm hoàn toàn phía trên trục Ox, gồm cực đại 2 tại x = 0 và một gò cực đại 2 nữa, chạm trục Ox tại các nghiệm của f(x) = 0, hai đầu tiến tới +∞.]"
+    },
+    {
+     "label": "D",
+     "text": "[Hình D: đồ thị giống hệt đồ thị y = f(x) ban đầu, cực đại (0; 2), cực tiểu khoảng −2.]"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Bất phương trình 2log₃(4x − 3) + log_(1/3)(2x + 3) ≤ 2 có tập nghiệm là:",
+   "code": "DRIVE50DE45TOAN-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "−3/4 ≤ x ≤ 3"
+    },
+    {
+     "label": "B",
+     "text": "−3/8 ≤ x ≤ 3"
+    },
+    {
+     "label": "C",
+     "text": "3/4 < x ≤ 3"
+    },
+    {
+     "label": "D",
+     "text": "S = ∅"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho các điểm A(1; 0; 0), B(0; 2; 0), C(0; 0; −2). Biết rằng có ba điểm phân biệt D, E, F sao cho mỗi điểm đó tạo với A, B, C thành hình bình hành.",
+   "code": "DRIVE50DE45TOAN-Q19",
+   "statements": [
+    "S_DEF = 4S_ABC",
+    "[AB⃗, AC⃗] = (−4; 2; −2)",
+    "S_DEF = 8√6"
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = (x² − 2x + 3)/(x + 1).\nĐường tiệm cận xiên của đồ thị hàm số là [[1]].\nĐường tiệm cận đứng của đồ thị hàm số là [[2]].",
+   "code": "DRIVE50DE45TOAN-Q20",
+   "bank": [
+    "y = −1",
+    "x = −1",
+    "x = 3",
+    "y = x − 1",
+    "y = x − 3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "input",
+   "text": "Một học sinh ngồi làm bài tập về nhà. Khi học sinh đó làm xong bài thì thấy vừa lúc hai kim đồng hồ đã đổi chỗ cho nhau. Biết rằng thời gian làm bài không quá một giờ đồng hồ, học sinh đó đã hoàn thành bài tập trong thời gian [[input:ans1]] phút (làm tròn kết quả đến hàng phần mười).",
+   "code": "DRIVE50DE45TOAN-Q21",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Có ba đống sỏi có số lượng tương ứng là 2024, 2029, 2145 viên sỏi. Ta được phép chọn hai đống sỏi và chuyển một viên sỏi của mỗi đống sỏi đã chọn sang đống thứ ba.",
+   "code": "DRIVE50DE45TOAN-Q22",
+   "statements": [
+    "Sau một số lần làm như vậy thì có khả năng tạo ra ba đống sỏi đều có 2066 viên sỏi.",
+    "Sau một số lần làm như vậy thì có khả năng tạo ra ba đống sỏi có số lượng (không kể thứ tự) là 1975, 2025, 2198 viên sỏi.",
+    "Sau một số lần làm như vậy thì có khả năng tạo ra ba đống sỏi có số lượng (không kể thứ tự) là 1948, 2057, 2193 viên sỏi."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Một cái mũ bằng vải của nhà ảo thuật với các kích thước như hình vẽ. Hãy tính tổng diện tích vải cần có để làm nên cái mũ đó (không kể viền, mép, phần thừa). [Hình: mũ gồm phần thân hình trụ cao 30cm; vành mũ là hình vành khăn có đường kính ngoài 35cm, bề rộng vành 10cm (nên đường kính trong, cũng là đường kính thân trụ, bằng 15cm).]",
+   "code": "DRIVE50DE45TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "700π(cm²)"
+    },
+    {
+     "label": "B",
+     "text": "754,25π(cm²)"
+    },
+    {
+     "label": "C",
+     "text": "750,25π(cm²)"
+    },
+    {
+     "label": "D",
+     "text": "756,25π(cm²)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Đạo hàm của hàm số y = √((2x−1)/(x+2)) là:",
+   "code": "DRIVE50DE45TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "y′ = (5/(2x−1)²)·√((x+2)/(2x−1))"
+    },
+    {
+     "label": "B",
+     "text": "y′ = (1/2)·(5/(2x−1)²)·√((x+2)/(2x−1))"
+    },
+    {
+     "label": "C",
+     "text": "y′ = (1/2)·√((x+2)/(2x−1))"
+    },
+    {
+     "label": "D",
+     "text": "(1/2)·(5/(x+2)²)·√((x+2)/(2x−1))"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "input",
+   "text": "Tích tất cả giá trị của a để góc tạo bởi đường thẳng {x = 4 + at; y = 7 − 2t} (t ∈ ℝ) và đường thẳng 3x + 4y − 2 = 0 bằng 45° là [[input:ans1]].",
+   "code": "DRIVE50DE45TOAN-Q25",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Khoảng cách giữa hai điểm cực trị của đồ thị hàm số y = (x − 2)²(x + 1) là:",
+   "code": "DRIVE50DE45TOAN-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "2√5"
+    },
+    {
+     "label": "B",
+     "text": "5√2"
+    },
+    {
+     "label": "C",
+     "text": "4"
+    },
+    {
+     "label": "D",
+     "text": "2"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "input",
+   "text": "Một giải bóng đấu loại trực tiếp, mỗi đội sẽ bị loại ngay sau một trận thua (không có trường hợp hòa). Giải bóng có 21 đội tham gia. Số trận đấu cần có để tìm ra đội vô địch là [[input:ans1]].",
+   "code": "DRIVE50DE45TOAN-Q27",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Trong nông nghiệp bèo hoa dâu được dùng làm phân bón, nó rất tốt cho cây trồng. Mới đây một nhóm các nhà khoa học Việt Nam đã phát hiện ra bèo hoa dâu có thể được dùng để chiết xuất ra chất có tác dụng kích thích hệ miễn dịch và hỗ trợ điều trị bệnh ung thư. Bèo hoa dâu được thả nuôi trên mặt nước. Một người đã thả một lượng bèo hoa dâu chiếm 4% diện tích mặt hồ. Biết rằng cứ sau đúng một tuần bèo phát triển thành 3 lần lượng đã có và tốc độ phát triển của bèo ở mọi thời điểm như nhau. Sau bao nhiêu ngày bèo sẽ vừa phủ kín mặt hồ?",
+   "code": "DRIVE50DE45TOAN-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "7.log₃25"
+    },
+    {
+     "label": "B",
+     "text": "3^(25/7)"
+    },
+    {
+     "label": "C",
+     "text": "7.(24/3)"
+    },
+    {
+     "label": "D",
+     "text": "7.log₃24"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho dãy số (u_n) xác định bởi u₁ = 1, u_(n+1) = (√(1+u_n²) − 1)/u_n, ∀n ≥ 1.",
+   "code": "DRIVE50DE45TOAN-Q29",
+   "statements": [
+    "Dãy số (u_n) là dãy giảm",
+    "Dãy số (u_n) bị chặn"
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Với mỗi hình đa diện H. Hỏi khẳng định nào sau đây là đúng?",
+   "code": "DRIVE50DE45TOAN-Q30",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai đỉnh bất kỳ của H đều chung nhau một cạnh."
+    },
+    {
+     "label": "B",
+     "text": "Hai mặt bất kỳ của H đều chung nhau một cạnh."
+    },
+    {
+     "label": "C",
+     "text": "Hai cạnh bất kỳ của H đều chung nhau một đỉnh."
+    },
+    {
+     "label": "D",
+     "text": "Mỗi cạnh của H là cạnh chung của đúng hai mặt."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "multi",
+   "text": "Chọn các mệnh đề đúng.",
+   "code": "DRIVE50DE45TOAN-Q31",
+   "options": [
+    {
+     "label": "A",
+     "text": "log₂(x−1)² + 2log₂(x+1) = 6 ⇔ 2log₂(x−1) + 2log₂(x+1) = 6"
+    },
+    {
+     "label": "B",
+     "text": "log₂(x²+1) ≥ 1 + log₂|x|; ∀x ∈ ℝ"
+    },
+    {
+     "label": "C",
+     "text": "x^(ln y) = y^(ln x); ∀x > y > 2"
+    },
+    {
+     "label": "D",
+     "text": "log₂²(2x) − 4log₂x − 4 = 0 ⇔ log₂²x − 4log₂x − 3 = 0"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Trong mặt phẳng Oxy, điểm M nằm trên đường tròn (x + 3)² + (y − 4)² = 4 sao cho độ dài đoạn thẳng OM là ngắn nhất. Hoành độ điểm M là:",
+   "code": "DRIVE50DE45TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "−9/5"
+    },
+    {
+     "label": "B",
+     "text": "12/5"
+    },
+    {
+     "label": "C",
+     "text": "−21/5"
+    },
+    {
+     "label": "D",
+     "text": "9/5"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian cho hình vuông (H). Hình (H) có [[input:ans1]] trục đối xứng.",
+   "code": "DRIVE50DE45TOAN-Q33",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "multi",
+   "text": "Đồ thị hàm số nào có đường tiệm cận đứng?",
+   "code": "DRIVE50DE45TOAN-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = 2x/√(x²−1)"
+    },
+    {
+     "label": "B",
+     "text": "y = 1/(x−2)"
+    },
+    {
+     "label": "C",
+     "text": "y = √(x²−4)/x"
+    },
+    {
+     "label": "D",
+     "text": "y = (x²−2x+2)/(x−1)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị nguyên m nhỏ hơn 2025 để hàm số y = (mx+4)/(x+m) đồng biến trên khoảng (1; +∞).",
+   "code": "DRIVE50DE45TOAN-Q35",
+   "options": [
+    {
+     "label": "A",
+     "text": "2022"
+    },
+    {
+     "label": "B",
+     "text": "2023"
+    },
+    {
+     "label": "C",
+     "text": "2024"
+    },
+    {
+     "label": "D",
+     "text": "2025"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "input",
+   "text": "Phương trình 2^((5x−3)/x)·5^x = 2000 có một nghiệm được viết dưới dạng x = −log_a b với a, b là hai số nguyên dương có ước chung lớn nhất bằng 1 và nhỏ hơn 10. Khi đó a + b có giá trị là [[input:ans1]].",
+   "code": "DRIVE50DE45TOAN-Q36",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "tf",
+   "text": "Một bể chứa ban đầu có 12 lít nước. Mỗi ngày, người ta rút đi một nửa lượng nước hiện có rồi đổ thêm 30 lít nước vào bể. Gọi u_n là lượng nước trong bể ngay sau khi hoàn thành thao tác ngày thứ n, với u₀ = 12. Giả sử bể có dung tích đủ lớn. Mỗi phát biểu sau đúng hay sai?",
+   "code": "DRIVE50DE45TOAN-Q37",
+   "statements": [
+    "Dãy số (60 − u_n) là một cấp số nhân có công bội 1/2.",
+    "Lượng nước tăng thêm trong ngày thứ n + 1 bằng một nửa lượng nước tăng thêm trong ngày thứ n với mọi n ≥ 1.",
+    "Sau một số hữu hạn ngày, lượng nước trong bể sẽ vượt quá 60 lít."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "single",
+   "text": "Một trường THPT có 18 học sinh đạt giải học sinh giỏi cấp tỉnh, trong đó có 11 học sinh nam và 7 học sinh nữ. Chọn ngẫu nhiên 6 học sinh trong số các học sinh trên đi tham quan học tập tại Hà Nội. Tính xác suất để có ít nhất một học sinh nam và một học sinh nữ được chọn.",
+   "code": "DRIVE50DE45TOAN-Q38",
+   "options": [
+    {
+     "label": "A",
+     "text": "2559/2652"
+    },
+    {
+     "label": "B",
+     "text": "2855/2652"
+    },
+    {
+     "label": "C",
+     "text": "2538/2652"
+    },
+    {
+     "label": "D",
+     "text": "2585/2652"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho tam giác ABC biết các tọa độ sau: A(1; 2; −1), B(2; 1; 1), C(0; 1; 2).",
+   "code": "DRIVE50DE45TOAN-Q39",
+   "statements": [
+    "Phương trình mặt phẳng (ABC) là x + 5y + 2z − 9 = 0",
+    "Đường tròn ngoại tiếp tam giác ABC có tâm I(1/2; 3/2; −1/2)"
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Một quả bóng bầu dục có dạng khối elip tròn xoay, có khoảng cách giữa 2 điểm xa nhất bằng 10 cm và cắt quả bóng bằng mặt phẳng trung trực của đoạn thẳng đó thì được đường tròn có diện tích bằng 16π(cm²). Thể tích của quả bóng bằng? (Tính gần đúng đến hai chữ số thập phân, đơn vị lít).",
+   "code": "DRIVE50DE45TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,15"
+    },
+    {
+     "label": "B",
+     "text": "0,46"
+    },
+    {
+     "label": "C",
+     "text": "0,34"
+    },
+    {
+     "label": "D",
+     "text": "1"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de45toan",
+  "short_code": "DRIVE50DE45TOAN",
+  "title": "Drive TSA Đề 45 (ILP) — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "multi",
+    "correct": [
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "fill",
+    "correct": {
+     "ans1": "-7"
+    },
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "drag",
+    "correct": [
+     "47/140",
+     "1/4",
+     "37/70"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "fill",
+    "correct": {
+     "ans1": "0,714"
+    },
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "drag",
+    "correct": [
+     "1",
+     "5/2",
+     "17/4"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "y = x − 3",
+     "x = −1"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "fill",
+    "correct": {
+     "ans1": "55,4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "fill",
+    "correct": {
+     "ans1": "-4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "fill",
+    "correct": {
+     "ans1": "20"
+    },
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "multi",
+    "correct": [
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "fill",
+    "correct": {
+     "ans1": "5"
+    },
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "fill",
+    "correct": {
+     "ans1": "7"
+    },
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Vì B, C, D là trung điểm của FE, EG, GF nên EF = 2AB = 2CD, EG = 2AC = 2BD, GF = 2AD = 2BC. Từ các cặp cạnh đối bằng nhau của ABCD suy ra AE, AF, AG đôi một vuông góc và V_ABCD = (1/4)V_AEFG, nên phát biểu 1 sai. Ta có AE² + AF² = 4CD² = 48, AE² + AG² = 4BD² = 64, AG² + AF² = 4BC² = 36, giải được AF = √10, AE = √38, AG = √26; vậy AF = √26 là sai. V_AEFG = (1/6)·AE·AF·AG nên V_ABCD = (1/4)·(1/6)√(38·10·26) = √2470/12, phát biểu 3 đúng. Đáp án: Sai | Sai | Đúng.",
+  "2": "Đạo hàm đổi dấu qua x = −1, x = 1 và x = 3 nên hàm số có 3 điểm cực trị: cực tiểu tại x = −1 và x = 3, cực đại tại x = 1. Các giá trị cực trị là y_CĐ = 2 và y_CT = 0, tức có 2 giá trị cực trị. Đáp án: C, D.",
+  "3": "Lấy khối lập phương cạnh 1; đường kính khối cầu ngoại tiếp bằng đường chéo khối lập phương √3, bán kính √3/2. Thể tích khối cầu là (4/3)π(√3/2)³ = π√3/2, thể tích khối lập phương là 1, tỉ số bằng π√3/2. Đáp án: C.",
+  "4": "Phương trình tương đương (2^(x²+5x) − 1)(2^(x+3) − 2) = 0, tức x² + 5x = 0 hoặc x + 3 = 1. Các nghiệm là x = 0, x = −5, x = −2, tổng bằng −7. Đáp án: -7.",
+  "5": "Chọn lần lượt 3 lớp cho từng thầy: C(12,3)·C(9,3)·C(6,3)·C(3,3) = 369600 cách. Đáp án: A.",
+  "6": "Cộng xác suất các trường hợp đúng hai quả cùng số (cặp 2–2, 8–8 theo từng cặp túi) được P(X) = 47/140. P(Y) = 1/4. P(X ∩ Y) = (1/4)(2/5)(4/7) = 2/35, nên P(X ∪ Y) = 47/140 + 1/4 − 2/35 = 37/70. Đáp án: 47/140; 1/4; 37/70.",
+  "7": "Công thức ∫x^α dx = x^(α+1)/(α+1) + C chỉ đúng khi α ≠ −1, điều kiện này không được nêu nên khẳng định B sai. Đáp án: B.",
+  "8": "Từ giả thiết: log_a(bc) = 2 và log_a(c/b) = 2, cộng/trừ hai đẳng thức được log_a c = 2, log_a b = 0, tức c = a², b = 1. Khi đó P = log_a(bc) − 1 − log_(a²)(a³) = 2 − 1 − 3/2 = −1/2. Đáp án: A.",
+  "9": "y′ = x/|x| − 2sin2x với x ≠ 0; y′ = 0 tại x = π/12 (x > 0) và x = −π/12 (x < 0). So sánh y(0) = 1, y(±π/12) = π/12 + √3/2, y(±π/4) = π/4 được M = π/12 + √3/2 và N = π/4. Do đó M + N = √3/2 + π/3 ≠ √3/2 − π/6. Đáp án: Đúng | Đúng | Sai.",
+  "10": "∫_(−1)^1 f(x)dx = ∫_(−1)^0 2x dx + ∫_0^1 a(x − x²)dx = −1 + a(1/2 − 1/3) = a/6 − 1. Đáp án: A.",
+  "11": "Không gian mẫu có 9! phần tử. Biến cố đối là tồn tại một hàng hoặc một cột toàn số chẵn: chọn 1 trong 6 hàng/cột, xếp 3 trong 4 số chẵn vào đó (A(4,3) cách), xếp 6 số còn lại tùy ý (6! cách), được 6·A(4,3)·6! = 103680 cách, xác suất 103680/9! = 2/7. Vậy P(A) = 1 − 2/7 = 5/7 ≈ 0,714. Đáp án: 0,714.",
+  "12": "V = (1/3)a²h với a là cạnh đáy, h là đường cao. Khối mới có thể tích (1/3)(3a)²(h/2) = (9/2)·(1/3)a²h = (9/2)V. Đáp án: A.",
+  "13": "Khai triển biểu thức theo a, b, c được −2a² − 2b² − 2c² + 4a + 10b + 17c + 21 = −2(a−1)² − 2(b−5/2)² − 2(c−17/4)² + 573/8 ≤ 573/8. Dấu bằng khi a = 1, b = 5/2, c = 17/4. Đáp án: a = 1, b = 5/2, c = 17/4.",
+  "14": "∫_1^2 dx/(x+3) = ln|x+3| từ 1 đến 2 = ln5 − ln4 = ln(5/4), nên a = 5, b = 4 và 3a − b = 11 < 12. Đáp án: D.",
+  "15": "cos3x, sin(x²+1) và tan²x đều thỏa f(−x) = f(x) trên tập xác định của chúng nên là hàm chẵn; cotx thỏa cot(−x) = −cotx nên là hàm lẻ. Đáp án: A, B, C.",
+  "16": "d(A, (P)) = |2+4+3+3|/3 = 4 = AM nên M là hình chiếu vuông góc của A trên (P). Đường thẳng AM qua A với vectơ chỉ phương (2; −2; 1): M(1+2t; −2−2t; 3+t); thay vào (P) được t = −4/3, M(−5/3; 2/3; 5/3). Vậy a + b + c = 2/3. Đáp án: B.",
+  "17": "Đồ thị y = |f(x)| thu được bằng cách lấy đối xứng phần đồ thị y = f(x) nằm dưới trục Ox lên phía trên, phần còn lại giữ nguyên; đó là đồ thị ở phương án C. Đáp án: C.",
+  "18": "Điều kiện x > 3/4. Bất phương trình tương đương log₃((4x−3)²/(2x+3)) ≤ log₃9, tức (16x² − 42x − 18)/(2x+3) ≤ 0, cho x < −3/2 hoặc −3/8 ≤ x ≤ 3. Kết hợp điều kiện được 3/4 < x ≤ 3. Đáp án: C.",
+  "19": "A, B, C là trung điểm các cạnh của tam giác DEF nên S_DEF = 4S_ABC, phát biểu 1 đúng. AB⃗ = (−1; 2; 0), AC⃗ = (−1; 0; −2) nên [AB⃗, AC⃗] = (−4; −2; 2) ≠ (−4; 2; −2), phát biểu 2 sai. S_ABC = (1/2)|[AB⃗, AC⃗]| = √6 nên S_DEF = 4√6 ≠ 8√6, phát biểu 3 sai. Đáp án: Đúng | Sai | Sai.",
+  "20": "Tập xác định ℝ\\{−1} nên tiệm cận đứng là x = −1. lim f(x)/x = 1 và lim (f(x) − x) = −3 khi x → ±∞ nên tiệm cận xiên là y = x − 3. Đáp án: y = x − 3; x = −1.",
+  "21": "Tổng quãng đường hai kim đi được bằng một vòng đồng hồ. Mỗi giờ kim phút đi 1 vòng, kim giờ đi 1/12 vòng, tổng vận tốc 13/12 vòng/giờ. Thời gian làm bài là 12/13 giờ ≈ 55,4 phút. Đáp án: 55,4.",
+  "22": "Xét số dư khi chia cho 3: ban đầu ba đống có số dư 2, 1, 0; sau mỗi lần thực hiện, bộ số dư vẫn là {0, 1, 2} theo một thứ tự nào đó. Ba đống đều 2066 viên có số dư 2, 2, 2 nên không thể, phát biểu 1 sai. Bộ 1975, 2025, 2198 có số dư 1, 0, 2 và bộ 1948, 2057, 2193 có số dư 1, 2, 0, đều thỏa điều kiện số dư nên có khả năng tạo ra. Đáp án: Sai | Đúng | Đúng.",
+  "23": "Bán kính thân trụ là 7,5cm, bán kính ngoài vành là 17,5cm. Diện tích vải = diện tích xung quanh hình trụ + diện tích đáy trên + diện tích vành khăn = 2π·7,5·30 + π·7,5² + π(17,5² − 7,5²) = 756,25π (cm²). Đáp án: D.",
+  "24": "y′ = 1/(2√((2x−1)/(x+2))) · ((2x−1)/(x+2))′ = (1/2)·(5/(x+2)²)·√((x+2)/(2x−1)). Đáp án: D.",
+  "25": "Đường thẳng thứ nhất có vectơ chỉ phương u⃗ = (a; −2), đường thẳng thứ hai có vectơ chỉ phương v⃗ = (4; −3). cos45° = |4a+6|/(5√(a²+4)) cho 25a² + 100 = 32a² + 96a + 72, tức 7a² + 96a − 28 = 0, nghiệm a = 2/7 và a = −14. Tích hai giá trị bằng −4. Đáp án: -4.",
+  "26": "f′(x) = 3x² − 6x = 0 khi x = 0 (y = 4) hoặc x = 2 (y = 0). Khoảng cách hai điểm cực trị (0; 4) và (2; 0) bằng √(4+16) = 2√5. Đáp án: A.",
+  "27": "Mỗi trận loại đúng một đội; cần loại 20 đội để còn lại đội vô địch nên cần 20 trận đấu. Đáp án: 20.",
+  "28": "Gọi A là lượng bèo ban đầu; phủ kín mặt hồ cần 25A. Sau n tuần lượng bèo là 3^n·A; 3^n = 25 cho n = log₃25 tuần, tức 7·log₃25 ngày. Đáp án: A.",
+  "29": "Viết lại u_(n+1) = u_n/(√(1+u_n²)+1) > 0 và u_(n+1) − u_n < 0 với mọi n nên dãy giảm. Do đó 0 < u_n ≤ u₁ = 1, dãy bị chặn. Đáp án: Đúng | Đúng.",
+  "30": "Theo khái niệm hình đa diện, mỗi cạnh của H là cạnh chung của đúng hai mặt. Đáp án: D.",
+  "31": "Mệnh đề 1 sai vì log₂(x−1)² = 2log₂|x−1|. Mệnh đề 2 sai tại x = 0 (vế phải không xác định). Mệnh đề 3 đúng vì x^(ln y) = y^(ln x) tương đương ln y·ln x = ln x·ln y. Mệnh đề 4 sai vì log₂²(2x) − 4log₂x − 4 = (log₂x+1)² − 4log₂x − 4 = log₂²x − 2log₂x − 3. Đáp án: C.",
+  "32": "Đường tròn tâm I(−3; 4), bán kính R = 2, OI = 5. OM ngắn nhất bằng OI − R = 3 khi M nằm trên đoạn OI với OM⃗ = (3/5)OI⃗, tức M(−9/5; 12/5). Hoành độ là −9/5. Đáp án: A.",
+  "33": "Trong mặt phẳng hình vuông có 4 trục đối xứng; trong không gian có thêm trục là đường thẳng qua tâm và vuông góc với mặt phẳng chứa hình vuông, tổng cộng 5 trục. Đáp án: 5.",
+  "34": "y = 2x/√(x²−1) có tiệm cận đứng x = −1, x = 1; y = 1/(x−2) có tiệm cận đứng x = 2; y = (x²−2x+2)/(x−1) có tiệm cận đứng x = 1. Hàm y = √(x²−4)/x có tập xác định (−∞; −2] ∪ [2; +∞) và không có giới hạn vô cực tại điểm nào nên không có tiệm cận đứng. Đáp án: A, B, D.",
+  "35": "y′ = (m²−4)/(x+m)². Hàm đồng biến trên (1; +∞) khi m² − 4 > 0 và −m ∉ (1; +∞), tức m > 2. Với m nguyên nhỏ hơn 2025: m ∈ {3, …, 2024}, có 2022 giá trị. Đáp án: A.",
+  "36": "Điều kiện x ≠ 0. Lấy log₅ hai vế: ((5x−3)/x)log₅2 + x = 3 + 4log₅2, rút gọn thành x² + (log₅2 − 3)x − 3log₅2 = 0, nghiệm x = 3 hoặc x = −log₅2. Vậy a = 5, b = 2, a + b = 7. Đáp án: 7.",
+  "37": "u_(n+1) = u_n/2 + 30 nên 60 − u_(n+1) = (1/2)(60 − u_n): dãy (60 − u_n) là cấp số nhân công bội 1/2, phát biểu 1 đúng. u_n = 60 − 48/2^n nên lượng nước tăng thêm mỗi ngày giảm một nửa, phát biểu 2 đúng, và u_n < 60 với mọi n hữu hạn, phát biểu 3 sai. Đáp án: Đúng | Đúng | Sai.",
+  "38": "Số cách chọn 6 học sinh có cả nam và nữ là C(18,6) − C(11,6) − C(7,6) = 18095. Xác suất bằng 18095/C(18,6) = 2585/2652. Đáp án: D.",
+  "39": "[AC⃗, AB⃗] = (1; 5; 2) nên mặt phẳng (ABC) có phương trình (x−1) + 5(y−2) + 2(z+1) = 0, tức x + 5y + 2z − 9 = 0, phát biểu 1 đúng. Tâm I(a; b; c) của đường tròn ngoại tiếp thỏa IA = IB, IB = IC và I thuộc (ABC), giải hệ được I(1/2; 3/2; 1/2), khác điểm trong phát biểu 2 (tọa độ z là −1/2) nên phát biểu 2 sai. Đáp án: Đúng | Sai.",
+  "40": "Bán trục lớn a = 5cm; diện tích thiết diện πb² = 16π cho b = 4cm. Thể tích khối elip tròn xoay V = (4/3)πab² = (4/3)π·5·16 ≈ 335,1cm³ ≈ 0,34 lít. Đáp án: C."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 45 (ILP, Mã dự thi ILPer TSA) — phần Tư duy Toán học",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-45/toan/de.pdf",
+  "file_goc_md5": "d77629d4460e785461c8adc82f0a3954",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-45/toan/loi-giai.pdf",
+  "file_dap_an_md5": "8ab76bb89904454af33fe32b04b7e852",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "chua_phan_bien_doc_lap": true,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán với phương án/kết luận lời giải, chưa phản biện độc lập",
+  "dedupe": "Đối chiếu 40 câu vs pool live assets/data/tsa/ (phần math, 1448 câu) bằng helpers doi-chieu-trung.py, ngưỡng body_ratio>=0,6: 1 hit câu lẻ (Q34), không trùng bộ (>=80%).",
+  "trung_lap": [
+   {
+    "cau": 34,
+    "trung_voi": "tsa-toan-minh-hoa-so2 Q1",
+    "body_ratio": 0.679,
+    "ghi_chu": "Chỉ giống câu dẫn 'Đồ thị hàm số nào có đường tiệm cận...' (đứng vs ngang), 4 hàm số khác hẳn."
+   }
+  ],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm số liệu đọc từ ảnh trang gốc: bảng biến thiên Câu 2, bảng 3×3 Câu 11, đồ thị Câu 17 (kèm mô tả 4 phương án hình), kích thước mũ Câu 23.",
+   "Câu 24: phương án D trong đề in thiếu 'y′ =' ở đầu, giữ nguyên như in.",
+   "Câu 15: lời giải nguồn ghi tập xác định của tan²x là ℝ\\{π/2 + k2π} (thiếu kπ), kết luận hàm chẵn vẫn đúng; _solutions ghi gọn không lặp lỗi này.",
+   "Câu 40: lời giải nguồn viết tích phân với mẫu 100 (đúng phải 25) nhưng kết quả 335,1cm³ = 0,34 lít đúng; _solutions dùng công thức (4/3)πab².",
+   "Câu 22: lời giải nguồn chỉ xét điều kiện cần theo số dư mod 3 cho hai phát biểu Đúng; giữ đáp án nguồn, chưa phản biện độc lập tính đủ."
+  ]
+ }
+}
