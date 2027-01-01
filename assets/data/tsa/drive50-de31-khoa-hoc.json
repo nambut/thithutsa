@@ -1,0 +1,1363 @@
+{
+ "id": "drive50-de31-khoa-hoc",
+ "examId": "drive50de31khoahoc",
+ "code": "DRIVE50DE31KHOAHOC",
+ "name": "Drive TSA Đề 31 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 26,
+  "drag": 7,
+  "tf": 7,
+  "input": 0,
+  "multi": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE31KHOAHOC-Q01",
+   "passage": "SILICON LƯỢNG TỬ VÀ NGUYÊN LÍ ĐỌC DỮ LIỆU CỦA BỘ NHỚ TỪ Silicon là vật liệu nền tảng của ngành công nghiệp bán dẫn hiện đại. Tuy nhiên, việc tiếp tục nâng cao mật độ lưu trữ và giảm năng lượng tiêu thụ của các thiết bị điện tử đòi hỏi những vật liệu có đặc tính mới. Các nhà nghiên cứu tại Đại học North Carolina State đã công bố kết quả nghiên cứu về silicon lượng tử, một dạng vật liệu được tạo ra thông qua quá trình xử lí silicon vô định hình bằng xung laser ngắn.\nMột đặc tính đáng chú ý được nhóm nghiên cứu báo cáo là tính sắt từ ở nhiệt độ phòng. Đặc tính này mở ra triển vọng ứng dụng trong lĩnh vực điện tử học spin, nơi thông tin có thể được biểu diễn thông qua trạng thái từ liên quan đến spin của electron. Tuy nhiên, việc phát hiện đặc tính vật liệu mới không đồng nghĩa với việc đã chế tạo thành công bộ nhớ thương mại.\nĐể khảo sát nguyên lí đọc dữ liệu của bộ nhớ từ, xét mô hình giả định trong đó mỗi ô nhớ có hai trạng thái điện trở ổn định, tương ứng với dữ liệu logic 0 và 1. Điện trở của trạng thái 0 là R0, điện trở của trạng thái 1 là R1, với R1 >R0.\nKhi đọc dữ liệu, mạch điện đặt một hiệu điện thế không đổi U vào ô nhớ trong khoảng thời gian t. Cường độ dòng điện tương ứng với hai trạng thái và độ chênh lệch dòng điện đọc được xác định theo: I0 = U/R0; I1 = U/R1; ΔI = I0 − I1 Năng lượng tiêu thụ tại ô nhớ trong mỗi lần đọc được tính bằng:\nE0 = U²t/R0; E1 = U²t/R1\nGiả sử hai trạng thái xuất hiện với xác suất bằng nhau, năng lượng đọc trung bình bằng trung bình cộng của E0 và E1. Mạch đọc chỉ phân biệt đáng tin cậy hai trạng thái khi độ chênh lệch dòng điện không nhỏ hơn ngưỡng phát hiện. Hiệu điện thế đọc có thể điều chỉnh trong giới hạn cho phép mà không làm thay đổi trạng thái hoặc điện trở của ô nhớ.\nBài báo cung cấp bối cảnh nghiên cứu silicon lượng tử.\n[Bảng 1. Thông số giả định của ba mẫu ô nhớ từ: Mẫu A: R0 = 2 kΩ, R1 = 3 kΩ, U ban đầu = 0,2 V, t = 10 ns, ngưỡng phát hiện 30 μA, hiệu điện thế đọc tối đa 0,4 V. Mẫu B: R0 = 1 kΩ, R1 = 2 kΩ, U ban đầu = 0,1 V, t = 20 ns, ngưỡng 30 μA, U tối đa 0,3 V. Mẫu C: R0 = 4 kΩ, R1 = 6 kΩ, U ban đầu = 0,3 V, t = 5 ns, ngưỡng 30 μA, U tối đa 0,5 V.]\nNguồn tham khảo: Tia Sáng: “Silicon lượng tử: vật liệu của tương lai” (5/7/2023). https://tiasang.com.vn/silicon-luong-tu-vat-lieu-cua-tuong-lai-5034214.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Việc phát hiện tính sắt từ của silicon lượng tử chứng minh bộ nhớ thương mại sử dụng vật liệu này đã được chế tạo thành công."
+    },
+    {
+     "label": "B",
+     "text": "Đặc tính từ của vật liệu mở ra triển vọng lưu trữ thông tin, nhưng khả năng đọc dữ liệu của ô nhớ còn phụ thuộc vào đặc tính điện và mạch đọc."
+    },
+    {
+     "label": "C",
+     "text": "Trong mô hình, trạng thái có điện trở lớn hơn luôn tạo ra dòng điện đọc lớn hơn."
+    },
+    {
+     "label": "D",
+     "text": "Mọi ô nhớ có hai điện trở khác nhau đều được mạch đọc phân biệt đáng tin cậy, bất kể độ chênh lệch dòng điện."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở điều kiện đọc ban đầu trong Bảng 1, nếu hai trạng thái của mẫu B xuất hiện với xác suất bằng nhau thì năng lượng trung bình tiêu thụ tại một ô nhớ trong mỗi lần đọc là bao nhiêu?",
+   "code": "DRIVE50DE31KHOAHOC-Q02",
+   "passage": "SILICON LƯỢNG TỬ VÀ NGUYÊN LÍ ĐỌC DỮ LIỆU CỦA BỘ NHỚ TỪ Silicon là vật liệu nền tảng của ngành công nghiệp bán dẫn hiện đại. Tuy nhiên, việc tiếp tục nâng cao mật độ lưu trữ và giảm năng lượng tiêu thụ của các thiết bị điện tử đòi hỏi những vật liệu có đặc tính mới. Các nhà nghiên cứu tại Đại học North Carolina State đã công bố kết quả nghiên cứu về silicon lượng tử, một dạng vật liệu được tạo ra thông qua quá trình xử lí silicon vô định hình bằng xung laser ngắn.\nMột đặc tính đáng chú ý được nhóm nghiên cứu báo cáo là tính sắt từ ở nhiệt độ phòng. Đặc tính này mở ra triển vọng ứng dụng trong lĩnh vực điện tử học spin, nơi thông tin có thể được biểu diễn thông qua trạng thái từ liên quan đến spin của electron. Tuy nhiên, việc phát hiện đặc tính vật liệu mới không đồng nghĩa với việc đã chế tạo thành công bộ nhớ thương mại.\nĐể khảo sát nguyên lí đọc dữ liệu của bộ nhớ từ, xét mô hình giả định trong đó mỗi ô nhớ có hai trạng thái điện trở ổn định, tương ứng với dữ liệu logic 0 và 1. Điện trở của trạng thái 0 là R0, điện trở của trạng thái 1 là R1, với R1 >R0.\nKhi đọc dữ liệu, mạch điện đặt một hiệu điện thế không đổi U vào ô nhớ trong khoảng thời gian t. Cường độ dòng điện tương ứng với hai trạng thái và độ chênh lệch dòng điện đọc được xác định theo: I0 = U/R0; I1 = U/R1; ΔI = I0 − I1 Năng lượng tiêu thụ tại ô nhớ trong mỗi lần đọc được tính bằng:\nE0 = U²t/R0; E1 = U²t/R1\nGiả sử hai trạng thái xuất hiện với xác suất bằng nhau, năng lượng đọc trung bình bằng trung bình cộng của E0 và E1. Mạch đọc chỉ phân biệt đáng tin cậy hai trạng thái khi độ chênh lệch dòng điện không nhỏ hơn ngưỡng phát hiện. Hiệu điện thế đọc có thể điều chỉnh trong giới hạn cho phép mà không làm thay đổi trạng thái hoặc điện trở của ô nhớ.\nBài báo cung cấp bối cảnh nghiên cứu silicon lượng tử.\n[Bảng 1. Thông số giả định của ba mẫu ô nhớ từ: Mẫu A: R0 = 2 kΩ, R1 = 3 kΩ, U ban đầu = 0,2 V, t = 10 ns, ngưỡng phát hiện 30 μA, hiệu điện thế đọc tối đa 0,4 V. Mẫu B: R0 = 1 kΩ, R1 = 2 kΩ, U ban đầu = 0,1 V, t = 20 ns, ngưỡng 30 μA, U tối đa 0,3 V. Mẫu C: R0 = 4 kΩ, R1 = 6 kΩ, U ban đầu = 0,3 V, t = 5 ns, ngưỡng 30 μA, U tối đa 0,5 V.]\nNguồn tham khảo: Tia Sáng: “Silicon lượng tử: vật liệu của tương lai” (5/7/2023). https://tiasang.com.vn/silicon-luong-tu-vat-lieu-cua-tuong-lai-5034214.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,20 pJ."
+    },
+    {
+     "label": "B",
+     "text": "0,10 pJ."
+    },
+    {
+     "label": "C",
+     "text": "0,30 pJ."
+    },
+    {
+     "label": "D",
+     "text": "0,15 pJ."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Mẫu C chưa đạt điều kiện phân biệt đáng tin cậy hai trạng thái tại hiệu điện thế đọc ban đầu. Kĩ sư tăng hiệu điện thế đọc đến giá trị nhỏ nhất vừa đủ đạt ngưỡng phát hiện, đồng thời giữ nguyên thời gian đọc và các điện trở.\nKhi đó, năng lượng tiêu thụ để đọc trạng thái 0 của mẫu C tăng bao nhiêu phần trăm so với ban đầu?",
+   "code": "DRIVE50DE31KHOAHOC-Q03",
+   "passage": "SILICON LƯỢNG TỬ VÀ NGUYÊN LÍ ĐỌC DỮ LIỆU CỦA BỘ NHỚ TỪ Silicon là vật liệu nền tảng của ngành công nghiệp bán dẫn hiện đại. Tuy nhiên, việc tiếp tục nâng cao mật độ lưu trữ và giảm năng lượng tiêu thụ của các thiết bị điện tử đòi hỏi những vật liệu có đặc tính mới. Các nhà nghiên cứu tại Đại học North Carolina State đã công bố kết quả nghiên cứu về silicon lượng tử, một dạng vật liệu được tạo ra thông qua quá trình xử lí silicon vô định hình bằng xung laser ngắn.\nMột đặc tính đáng chú ý được nhóm nghiên cứu báo cáo là tính sắt từ ở nhiệt độ phòng. Đặc tính này mở ra triển vọng ứng dụng trong lĩnh vực điện tử học spin, nơi thông tin có thể được biểu diễn thông qua trạng thái từ liên quan đến spin của electron. Tuy nhiên, việc phát hiện đặc tính vật liệu mới không đồng nghĩa với việc đã chế tạo thành công bộ nhớ thương mại.\nĐể khảo sát nguyên lí đọc dữ liệu của bộ nhớ từ, xét mô hình giả định trong đó mỗi ô nhớ có hai trạng thái điện trở ổn định, tương ứng với dữ liệu logic 0 và 1. Điện trở của trạng thái 0 là R0, điện trở của trạng thái 1 là R1, với R1 >R0.\nKhi đọc dữ liệu, mạch điện đặt một hiệu điện thế không đổi U vào ô nhớ trong khoảng thời gian t. Cường độ dòng điện tương ứng với hai trạng thái và độ chênh lệch dòng điện đọc được xác định theo: I0 = U/R0; I1 = U/R1; ΔI = I0 − I1 Năng lượng tiêu thụ tại ô nhớ trong mỗi lần đọc được tính bằng:\nE0 = U²t/R0; E1 = U²t/R1\nGiả sử hai trạng thái xuất hiện với xác suất bằng nhau, năng lượng đọc trung bình bằng trung bình cộng của E0 và E1. Mạch đọc chỉ phân biệt đáng tin cậy hai trạng thái khi độ chênh lệch dòng điện không nhỏ hơn ngưỡng phát hiện. Hiệu điện thế đọc có thể điều chỉnh trong giới hạn cho phép mà không làm thay đổi trạng thái hoặc điện trở của ô nhớ.\nBài báo cung cấp bối cảnh nghiên cứu silicon lượng tử.\n[Bảng 1. Thông số giả định của ba mẫu ô nhớ từ: Mẫu A: R0 = 2 kΩ, R1 = 3 kΩ, U ban đầu = 0,2 V, t = 10 ns, ngưỡng phát hiện 30 μA, hiệu điện thế đọc tối đa 0,4 V. Mẫu B: R0 = 1 kΩ, R1 = 2 kΩ, U ban đầu = 0,1 V, t = 20 ns, ngưỡng 30 μA, U tối đa 0,3 V. Mẫu C: R0 = 4 kΩ, R1 = 6 kΩ, U ban đầu = 0,3 V, t = 5 ns, ngưỡng 30 μA, U tối đa 0,5 V.]\nNguồn tham khảo: Tia Sáng: “Silicon lượng tử: vật liệu của tương lai” (5/7/2023). https://tiasang.com.vn/silicon-luong-tu-vat-lieu-cua-tuong-lai-5034214.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "44%."
+    },
+    {
+     "label": "B",
+     "text": "20%."
+    },
+    {
+     "label": "C",
+     "text": "40%."
+    },
+    {
+     "label": "D",
+     "text": "144%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nXét điều kiện đọc ban đầu của ba mẫu ô nhớ và giả sử hai trạng thái xuất hiện với xác suất bằng nhau.\nTrong ba mẫu ô nhớ, [[1]] có độ chênh lệch dòng điện đọc giữa hai trạng thái lớn nhất. Nếu chưa xét điều kiện ngưỡng phát hiện của mạch đọc, [[2]] có năng lượng tiêu thụ trung bình trong mỗi lần đọc nhỏ nhất.",
+   "code": "DRIVE50DE31KHOAHOC-Q04",
+   "passage": "SILICON LƯỢNG TỬ VÀ NGUYÊN LÍ ĐỌC DỮ LIỆU CỦA BỘ NHỚ TỪ Silicon là vật liệu nền tảng của ngành công nghiệp bán dẫn hiện đại. Tuy nhiên, việc tiếp tục nâng cao mật độ lưu trữ và giảm năng lượng tiêu thụ của các thiết bị điện tử đòi hỏi những vật liệu có đặc tính mới. Các nhà nghiên cứu tại Đại học North Carolina State đã công bố kết quả nghiên cứu về silicon lượng tử, một dạng vật liệu được tạo ra thông qua quá trình xử lí silicon vô định hình bằng xung laser ngắn.\nMột đặc tính đáng chú ý được nhóm nghiên cứu báo cáo là tính sắt từ ở nhiệt độ phòng. Đặc tính này mở ra triển vọng ứng dụng trong lĩnh vực điện tử học spin, nơi thông tin có thể được biểu diễn thông qua trạng thái từ liên quan đến spin của electron. Tuy nhiên, việc phát hiện đặc tính vật liệu mới không đồng nghĩa với việc đã chế tạo thành công bộ nhớ thương mại.\nĐể khảo sát nguyên lí đọc dữ liệu của bộ nhớ từ, xét mô hình giả định trong đó mỗi ô nhớ có hai trạng thái điện trở ổn định, tương ứng với dữ liệu logic 0 và 1. Điện trở của trạng thái 0 là R0, điện trở của trạng thái 1 là R1, với R1 >R0.\nKhi đọc dữ liệu, mạch điện đặt một hiệu điện thế không đổi U vào ô nhớ trong khoảng thời gian t. Cường độ dòng điện tương ứng với hai trạng thái và độ chênh lệch dòng điện đọc được xác định theo: I0 = U/R0; I1 = U/R1; ΔI = I0 − I1 Năng lượng tiêu thụ tại ô nhớ trong mỗi lần đọc được tính bằng:\nE0 = U²t/R0; E1 = U²t/R1\nGiả sử hai trạng thái xuất hiện với xác suất bằng nhau, năng lượng đọc trung bình bằng trung bình cộng của E0 và E1. Mạch đọc chỉ phân biệt đáng tin cậy hai trạng thái khi độ chênh lệch dòng điện không nhỏ hơn ngưỡng phát hiện. Hiệu điện thế đọc có thể điều chỉnh trong giới hạn cho phép mà không làm thay đổi trạng thái hoặc điện trở của ô nhớ.\nBài báo cung cấp bối cảnh nghiên cứu silicon lượng tử.\n[Bảng 1. Thông số giả định của ba mẫu ô nhớ từ: Mẫu A: R0 = 2 kΩ, R1 = 3 kΩ, U ban đầu = 0,2 V, t = 10 ns, ngưỡng phát hiện 30 μA, hiệu điện thế đọc tối đa 0,4 V. Mẫu B: R0 = 1 kΩ, R1 = 2 kΩ, U ban đầu = 0,1 V, t = 20 ns, ngưỡng 30 μA, U tối đa 0,3 V. Mẫu C: R0 = 4 kΩ, R1 = 6 kΩ, U ban đầu = 0,3 V, t = 5 ns, ngưỡng 30 μA, U tối đa 0,5 V.]\nNguồn tham khảo: Tia Sáng: “Silicon lượng tử: vật liệu của tương lai” (5/7/2023). https://tiasang.com.vn/silicon-luong-tu-vat-lieu-cua-tuong-lai-5034214.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Mẫu A",
+    "Mẫu B",
+    "Mẫu C",
+    "Cả ba mẫu"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mô hình ô nhớ từ và các thông số trong Bảng 1, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q05",
+   "passage": "SILICON LƯỢNG TỬ VÀ NGUYÊN LÍ ĐỌC DỮ LIỆU CỦA BỘ NHỚ TỪ Silicon là vật liệu nền tảng của ngành công nghiệp bán dẫn hiện đại. Tuy nhiên, việc tiếp tục nâng cao mật độ lưu trữ và giảm năng lượng tiêu thụ của các thiết bị điện tử đòi hỏi những vật liệu có đặc tính mới. Các nhà nghiên cứu tại Đại học North Carolina State đã công bố kết quả nghiên cứu về silicon lượng tử, một dạng vật liệu được tạo ra thông qua quá trình xử lí silicon vô định hình bằng xung laser ngắn.\nMột đặc tính đáng chú ý được nhóm nghiên cứu báo cáo là tính sắt từ ở nhiệt độ phòng. Đặc tính này mở ra triển vọng ứng dụng trong lĩnh vực điện tử học spin, nơi thông tin có thể được biểu diễn thông qua trạng thái từ liên quan đến spin của electron. Tuy nhiên, việc phát hiện đặc tính vật liệu mới không đồng nghĩa với việc đã chế tạo thành công bộ nhớ thương mại.\nĐể khảo sát nguyên lí đọc dữ liệu của bộ nhớ từ, xét mô hình giả định trong đó mỗi ô nhớ có hai trạng thái điện trở ổn định, tương ứng với dữ liệu logic 0 và 1. Điện trở của trạng thái 0 là R0, điện trở của trạng thái 1 là R1, với R1 >R0.\nKhi đọc dữ liệu, mạch điện đặt một hiệu điện thế không đổi U vào ô nhớ trong khoảng thời gian t. Cường độ dòng điện tương ứng với hai trạng thái và độ chênh lệch dòng điện đọc được xác định theo: I0 = U/R0; I1 = U/R1; ΔI = I0 − I1 Năng lượng tiêu thụ tại ô nhớ trong mỗi lần đọc được tính bằng:\nE0 = U²t/R0; E1 = U²t/R1\nGiả sử hai trạng thái xuất hiện với xác suất bằng nhau, năng lượng đọc trung bình bằng trung bình cộng của E0 và E1. Mạch đọc chỉ phân biệt đáng tin cậy hai trạng thái khi độ chênh lệch dòng điện không nhỏ hơn ngưỡng phát hiện. Hiệu điện thế đọc có thể điều chỉnh trong giới hạn cho phép mà không làm thay đổi trạng thái hoặc điện trở của ô nhớ.\nBài báo cung cấp bối cảnh nghiên cứu silicon lượng tử.\n[Bảng 1. Thông số giả định của ba mẫu ô nhớ từ: Mẫu A: R0 = 2 kΩ, R1 = 3 kΩ, U ban đầu = 0,2 V, t = 10 ns, ngưỡng phát hiện 30 μA, hiệu điện thế đọc tối đa 0,4 V. Mẫu B: R0 = 1 kΩ, R1 = 2 kΩ, U ban đầu = 0,1 V, t = 20 ns, ngưỡng 30 μA, U tối đa 0,3 V. Mẫu C: R0 = 4 kΩ, R1 = 6 kΩ, U ban đầu = 0,3 V, t = 5 ns, ngưỡng 30 μA, U tối đa 0,5 V.]\nNguồn tham khảo: Tia Sáng: “Silicon lượng tử: vật liệu của tương lai” (5/7/2023). https://tiasang.com.vn/silicon-luong-tu-vat-lieu-cua-tuong-lai-5034214.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Ở điều kiện đọc ban đầu, mẫu A và mẫu B đều đáp ứng ngưỡng phát hiện của mạch đọc.",
+    "Nếu tăng gấp đôi thời gian đọc của mẫu C nhưng giữ nguyên hiệu điện thế và điện trở thì độ chênh lệch dòng điện cũng tăng gấp đôi.",
+    "Khi cả ba mẫu đều hoạt động tại hiệu điện thế nhỏ nhất vừa đủ đạt ngưỡng phát hiện và giữ nguyên thời gian đọc, mẫu B có năng lượng đọc trung bình nhỏ nhất nếu hai trạng thái xuất hiện với xác suất bằng nhau.",
+    "Khi mẫu C hoạt động tại hiệu điện thế đọc tối đa, độ chênh lệch dòng điện đọc giữa hai trạng thái bằng 50 μA."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây đúng về việc lựa chọn công nghệ quang khắc?",
+   "code": "DRIVE50DE31KHOAHOC-Q06",
+   "passage": "QUANG KHẮC SIÊU CỰC TÍM VÀ GIỚI HẠN ĐỘ PHÂN GIẢI KHI CHẾ TẠO CHIP Trong quá trình chế tạo vi mạch, quang khắc được sử dụng để chuyển những mẫu hình cực nhỏ lên bề mặt vật liệu bán dẫn. Ánh sáng đi qua hoặc phản xạ từ hệ thống mặt nạ và được hệ quang học điều khiển để tạo hình trên lớp chất cản quang. Khả năng tạo ra những cấu trúc có kích thước nhỏ và chính xác là một yếu tố quan trọng đối với việc nâng cao mật độ linh kiện trên chip.\nCông nghệ quang khắc tử ngoại sâu DUV và quang khắc siêu cực tím EUV sử dụng các bước sóng khác nhau. Bước sóng ngắn tạo thuận lợi cho việc cải thiện độ phân giải. Tuy nhiên, kích thước nhỏ nhất có thể tạo ra không chỉ phụ thuộc vào bước sóng mà còn chịu ảnh hưởng của khẩu độ số và điều kiện công nghệ.\nTrong mô hình gần đúng, kích thước chi tiết nhỏ nhất có thể tạo ra trong một lần quang khắc, kí hiệu là d, được xác định theo công thức Rayleigh: d = kλ/NA Trong đó, λ là bước sóng ánh sáng, NA là khẩu độ số của hệ quang học và k là hệ số công nghệ không có đơn vị.\nNgoài độ phân giải, hiệu quả sản xuất còn phụ thuộc vào thời gian xử lí và tỉ lệ sản phẩm đạt yêu cầu. Một quy trình chế tạo có thể đòi hỏi nhiều lượt quang khắc nối tiếp để hình thành và hoàn thiện các lớp cấu trúc khác nhau.\nXét ba dây chuyền giả định. Mỗi dây chuyền xử lí lần lượt từng tấm bán dẫn, gọi là wafer. Để hoàn thành một wafer, dây chuyền phải thực hiện đủ m lượt quang khắc, mỗi lượt kéo dài thời gian t. Xác suất một wafer đạt yêu cầu trong mỗi lượt là p. Giả sử các lượt độc lập về chất lượng và mọi wafer đều được xử lí đủ số lượt, kể cả khi đã xuất hiện lỗi.\nT=mt; Y = p^m Trong đó, T là tổng thời gian xử lí một wafer và Y là xác suất wafer đạt yêu cầu sau toàn bộ quy trình. Năng suất kì vọng của dây chuyền bằng số wafer hoàn thành trong một giờ nhân với xác suất đạt yêu cầu. Bỏ qua thời gian vận chuyển, thay đổi mặt nạ và bảo trì thiết bị.\nKích thước chi tiết tính theo mô hình Rayleigh không được đồng nhất với tên gọi thương mại của tiến trình sản xuất chip.\n[Bảng 2. Thông số vận hành giả định của ba dây chuyền quang khắc: Dây chuyền A: DUV, λ = 193 nm, NA = 1,35, k = 0,28, m = 4 lượt, t = 12 s, p = 98%, kích thước chi tiết tối đa theo yêu cầu 20 nm, tỉ lệ wafer đạt yêu cầu tối thiểu 90%. Dây chuyền B: EUV, λ = 13,5 nm, NA = 0,33, k = 0,40, m = 2 lượt, t = 20 s, p = 95%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%. Dây chuyền C: EUV, λ = 13,5 nm, NA = 0,55, k = 0,40, m = 1 lượt, t = 30 s, p = 90%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%.]\nNguồn tham khảo: Tia Sáng: “Vì sao sản xuất chip tiên tiến vẫn không thể thiếu máy quang khắc EUV” (7/10/2026). https://tiasang.com.vn/vi-sao-san-xuat-chip-tien-tien-van-khong-the-thieu-may-quang- khac-euv-5128741.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Công nghệ sử dụng bước sóng ngắn nhất luôn có năng suất sản xuất cao nhất."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ cần tăng số lượt quang khắc thì kích thước chi tiết nhỏ nhất trong một lượt sẽ giảm theo đúng số lượt thực hiện."
+    },
+    {
+     "label": "C",
+     "text": "Khả năng tạo chi tiết nhỏ phụ thuộc vào bước sóng, khẩu độ số và hệ số công nghệ; còn năng suất sản xuất phụ thuộc thêm vào thời gian xử lí và tỉ lệ đạt yêu cầu."
+    },
+    {
+     "label": "D",
+     "text": "Nếu hai dây chuyền sử dụng cùng bước sóng ánh sáng thì chúng luôn có cùng độ phân giải."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo công thức Rayleigh và các thông số trong Bảng 2, kích thước chi tiết nhỏ nhất của dây chuyền A gấp bao nhiêu lần kích thước chi tiết nhỏ nhất của dây chuyền B?\nLàm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE31KHOAHOC-Q07",
+   "passage": "QUANG KHẮC SIÊU CỰC TÍM VÀ GIỚI HẠN ĐỘ PHÂN GIẢI KHI CHẾ TẠO CHIP Trong quá trình chế tạo vi mạch, quang khắc được sử dụng để chuyển những mẫu hình cực nhỏ lên bề mặt vật liệu bán dẫn. Ánh sáng đi qua hoặc phản xạ từ hệ thống mặt nạ và được hệ quang học điều khiển để tạo hình trên lớp chất cản quang. Khả năng tạo ra những cấu trúc có kích thước nhỏ và chính xác là một yếu tố quan trọng đối với việc nâng cao mật độ linh kiện trên chip.\nCông nghệ quang khắc tử ngoại sâu DUV và quang khắc siêu cực tím EUV sử dụng các bước sóng khác nhau. Bước sóng ngắn tạo thuận lợi cho việc cải thiện độ phân giải. Tuy nhiên, kích thước nhỏ nhất có thể tạo ra không chỉ phụ thuộc vào bước sóng mà còn chịu ảnh hưởng của khẩu độ số và điều kiện công nghệ.\nTrong mô hình gần đúng, kích thước chi tiết nhỏ nhất có thể tạo ra trong một lần quang khắc, kí hiệu là d, được xác định theo công thức Rayleigh: d = kλ/NA Trong đó, λ là bước sóng ánh sáng, NA là khẩu độ số của hệ quang học và k là hệ số công nghệ không có đơn vị.\nNgoài độ phân giải, hiệu quả sản xuất còn phụ thuộc vào thời gian xử lí và tỉ lệ sản phẩm đạt yêu cầu. Một quy trình chế tạo có thể đòi hỏi nhiều lượt quang khắc nối tiếp để hình thành và hoàn thiện các lớp cấu trúc khác nhau.\nXét ba dây chuyền giả định. Mỗi dây chuyền xử lí lần lượt từng tấm bán dẫn, gọi là wafer. Để hoàn thành một wafer, dây chuyền phải thực hiện đủ m lượt quang khắc, mỗi lượt kéo dài thời gian t. Xác suất một wafer đạt yêu cầu trong mỗi lượt là p. Giả sử các lượt độc lập về chất lượng và mọi wafer đều được xử lí đủ số lượt, kể cả khi đã xuất hiện lỗi.\nT=mt; Y = p^m Trong đó, T là tổng thời gian xử lí một wafer và Y là xác suất wafer đạt yêu cầu sau toàn bộ quy trình. Năng suất kì vọng của dây chuyền bằng số wafer hoàn thành trong một giờ nhân với xác suất đạt yêu cầu. Bỏ qua thời gian vận chuyển, thay đổi mặt nạ và bảo trì thiết bị.\nKích thước chi tiết tính theo mô hình Rayleigh không được đồng nhất với tên gọi thương mại của tiến trình sản xuất chip.\n[Bảng 2. Thông số vận hành giả định của ba dây chuyền quang khắc: Dây chuyền A: DUV, λ = 193 nm, NA = 1,35, k = 0,28, m = 4 lượt, t = 12 s, p = 98%, kích thước chi tiết tối đa theo yêu cầu 20 nm, tỉ lệ wafer đạt yêu cầu tối thiểu 90%. Dây chuyền B: EUV, λ = 13,5 nm, NA = 0,33, k = 0,40, m = 2 lượt, t = 20 s, p = 95%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%. Dây chuyền C: EUV, λ = 13,5 nm, NA = 0,55, k = 0,40, m = 1 lượt, t = 30 s, p = 90%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%.]\nNguồn tham khảo: Tia Sáng: “Vì sao sản xuất chip tiên tiến vẫn không thể thiếu máy quang khắc EUV” (7/10/2026). https://tiasang.com.vn/vi-sao-san-xuat-chip-tien-tien-van-khong-the-thieu-may-quang- khac-euv-5128741.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "14,30 lần."
+    },
+    {
+     "label": "B",
+     "text": "2,45 lần."
+    },
+    {
+     "label": "C",
+     "text": "4,09 lần."
+    },
+    {
+     "label": "D",
+     "text": "3,49 lần."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy chỉ chấp nhận các dây chuyền đồng thời thỏa mãn yêu cầu về kích thước chi tiết và tỉ lệ wafer đạt yêu cầu ghi trong Bảng 2.\nTrong số những dây chuyền đáp ứng cả hai điều kiện, dây chuyền nào có năng suất wafer đạt yêu cầu kì vọng lớn nhất trong một giờ vận hành liên tục?",
+   "code": "DRIVE50DE31KHOAHOC-Q08",
+   "passage": "QUANG KHẮC SIÊU CỰC TÍM VÀ GIỚI HẠN ĐỘ PHÂN GIẢI KHI CHẾ TẠO CHIP Trong quá trình chế tạo vi mạch, quang khắc được sử dụng để chuyển những mẫu hình cực nhỏ lên bề mặt vật liệu bán dẫn. Ánh sáng đi qua hoặc phản xạ từ hệ thống mặt nạ và được hệ quang học điều khiển để tạo hình trên lớp chất cản quang. Khả năng tạo ra những cấu trúc có kích thước nhỏ và chính xác là một yếu tố quan trọng đối với việc nâng cao mật độ linh kiện trên chip.\nCông nghệ quang khắc tử ngoại sâu DUV và quang khắc siêu cực tím EUV sử dụng các bước sóng khác nhau. Bước sóng ngắn tạo thuận lợi cho việc cải thiện độ phân giải. Tuy nhiên, kích thước nhỏ nhất có thể tạo ra không chỉ phụ thuộc vào bước sóng mà còn chịu ảnh hưởng của khẩu độ số và điều kiện công nghệ.\nTrong mô hình gần đúng, kích thước chi tiết nhỏ nhất có thể tạo ra trong một lần quang khắc, kí hiệu là d, được xác định theo công thức Rayleigh: d = kλ/NA Trong đó, λ là bước sóng ánh sáng, NA là khẩu độ số của hệ quang học và k là hệ số công nghệ không có đơn vị.\nNgoài độ phân giải, hiệu quả sản xuất còn phụ thuộc vào thời gian xử lí và tỉ lệ sản phẩm đạt yêu cầu. Một quy trình chế tạo có thể đòi hỏi nhiều lượt quang khắc nối tiếp để hình thành và hoàn thiện các lớp cấu trúc khác nhau.\nXét ba dây chuyền giả định. Mỗi dây chuyền xử lí lần lượt từng tấm bán dẫn, gọi là wafer. Để hoàn thành một wafer, dây chuyền phải thực hiện đủ m lượt quang khắc, mỗi lượt kéo dài thời gian t. Xác suất một wafer đạt yêu cầu trong mỗi lượt là p. Giả sử các lượt độc lập về chất lượng và mọi wafer đều được xử lí đủ số lượt, kể cả khi đã xuất hiện lỗi.\nT=mt; Y = p^m Trong đó, T là tổng thời gian xử lí một wafer và Y là xác suất wafer đạt yêu cầu sau toàn bộ quy trình. Năng suất kì vọng của dây chuyền bằng số wafer hoàn thành trong một giờ nhân với xác suất đạt yêu cầu. Bỏ qua thời gian vận chuyển, thay đổi mặt nạ và bảo trì thiết bị.\nKích thước chi tiết tính theo mô hình Rayleigh không được đồng nhất với tên gọi thương mại của tiến trình sản xuất chip.\n[Bảng 2. Thông số vận hành giả định của ba dây chuyền quang khắc: Dây chuyền A: DUV, λ = 193 nm, NA = 1,35, k = 0,28, m = 4 lượt, t = 12 s, p = 98%, kích thước chi tiết tối đa theo yêu cầu 20 nm, tỉ lệ wafer đạt yêu cầu tối thiểu 90%. Dây chuyền B: EUV, λ = 13,5 nm, NA = 0,33, k = 0,40, m = 2 lượt, t = 20 s, p = 95%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%. Dây chuyền C: EUV, λ = 13,5 nm, NA = 0,55, k = 0,40, m = 1 lượt, t = 30 s, p = 90%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%.]\nNguồn tham khảo: Tia Sáng: “Vì sao sản xuất chip tiên tiến vẫn không thể thiếu máy quang khắc EUV” (7/10/2026). https://tiasang.com.vn/vi-sao-san-xuat-chip-tien-tien-van-khong-the-thieu-may-quang- khac-euv-5128741.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Dây chuyền A, khoảng 69,18 wafer mỗi giờ."
+    },
+    {
+     "label": "B",
+     "text": "Dây chuyền B, khoảng 81,23 wafer mỗi giờ."
+    },
+    {
+     "label": "C",
+     "text": "Dây chuyền C, đúng 120 wafer mỗi giờ."
+    },
+    {
+     "label": "D",
+     "text": "Dây chuyền C, đúng 108 wafer mỗi giờ."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong câu này chỉ so sánh tỉ lệ wafer đạt yêu cầu sau toàn bộ quy trình và thời gian xử lí, chưa xét tiêu chí kích thước chi tiết.\nXét toàn bộ các lượt quang khắc, [[1]] có xác suất một wafer đạt yêu cầu lớn nhất. Tuy nhiên, [[2]] có thời gian xử lí một wafer ngắn nhất.",
+   "code": "DRIVE50DE31KHOAHOC-Q09",
+   "passage": "QUANG KHẮC SIÊU CỰC TÍM VÀ GIỚI HẠN ĐỘ PHÂN GIẢI KHI CHẾ TẠO CHIP Trong quá trình chế tạo vi mạch, quang khắc được sử dụng để chuyển những mẫu hình cực nhỏ lên bề mặt vật liệu bán dẫn. Ánh sáng đi qua hoặc phản xạ từ hệ thống mặt nạ và được hệ quang học điều khiển để tạo hình trên lớp chất cản quang. Khả năng tạo ra những cấu trúc có kích thước nhỏ và chính xác là một yếu tố quan trọng đối với việc nâng cao mật độ linh kiện trên chip.\nCông nghệ quang khắc tử ngoại sâu DUV và quang khắc siêu cực tím EUV sử dụng các bước sóng khác nhau. Bước sóng ngắn tạo thuận lợi cho việc cải thiện độ phân giải. Tuy nhiên, kích thước nhỏ nhất có thể tạo ra không chỉ phụ thuộc vào bước sóng mà còn chịu ảnh hưởng của khẩu độ số và điều kiện công nghệ.\nTrong mô hình gần đúng, kích thước chi tiết nhỏ nhất có thể tạo ra trong một lần quang khắc, kí hiệu là d, được xác định theo công thức Rayleigh: d = kλ/NA Trong đó, λ là bước sóng ánh sáng, NA là khẩu độ số của hệ quang học và k là hệ số công nghệ không có đơn vị.\nNgoài độ phân giải, hiệu quả sản xuất còn phụ thuộc vào thời gian xử lí và tỉ lệ sản phẩm đạt yêu cầu. Một quy trình chế tạo có thể đòi hỏi nhiều lượt quang khắc nối tiếp để hình thành và hoàn thiện các lớp cấu trúc khác nhau.\nXét ba dây chuyền giả định. Mỗi dây chuyền xử lí lần lượt từng tấm bán dẫn, gọi là wafer. Để hoàn thành một wafer, dây chuyền phải thực hiện đủ m lượt quang khắc, mỗi lượt kéo dài thời gian t. Xác suất một wafer đạt yêu cầu trong mỗi lượt là p. Giả sử các lượt độc lập về chất lượng và mọi wafer đều được xử lí đủ số lượt, kể cả khi đã xuất hiện lỗi.\nT=mt; Y = p^m Trong đó, T là tổng thời gian xử lí một wafer và Y là xác suất wafer đạt yêu cầu sau toàn bộ quy trình. Năng suất kì vọng của dây chuyền bằng số wafer hoàn thành trong một giờ nhân với xác suất đạt yêu cầu. Bỏ qua thời gian vận chuyển, thay đổi mặt nạ và bảo trì thiết bị.\nKích thước chi tiết tính theo mô hình Rayleigh không được đồng nhất với tên gọi thương mại của tiến trình sản xuất chip.\n[Bảng 2. Thông số vận hành giả định của ba dây chuyền quang khắc: Dây chuyền A: DUV, λ = 193 nm, NA = 1,35, k = 0,28, m = 4 lượt, t = 12 s, p = 98%, kích thước chi tiết tối đa theo yêu cầu 20 nm, tỉ lệ wafer đạt yêu cầu tối thiểu 90%. Dây chuyền B: EUV, λ = 13,5 nm, NA = 0,33, k = 0,40, m = 2 lượt, t = 20 s, p = 95%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%. Dây chuyền C: EUV, λ = 13,5 nm, NA = 0,55, k = 0,40, m = 1 lượt, t = 30 s, p = 90%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%.]\nNguồn tham khảo: Tia Sáng: “Vì sao sản xuất chip tiên tiến vẫn không thể thiếu máy quang khắc EUV” (7/10/2026). https://tiasang.com.vn/vi-sao-san-xuat-chip-tien-tien-van-khong-the-thieu-may-quang- khac-euv-5128741.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Dây chuyền A",
+    "Dây chuyền B",
+    "Dây chuyền C",
+    "Cả ba dây chuyền"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào công thức Rayleigh, mô hình xác suất và các thông số trong Bảng 2, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q10",
+   "passage": "QUANG KHẮC SIÊU CỰC TÍM VÀ GIỚI HẠN ĐỘ PHÂN GIẢI KHI CHẾ TẠO CHIP Trong quá trình chế tạo vi mạch, quang khắc được sử dụng để chuyển những mẫu hình cực nhỏ lên bề mặt vật liệu bán dẫn. Ánh sáng đi qua hoặc phản xạ từ hệ thống mặt nạ và được hệ quang học điều khiển để tạo hình trên lớp chất cản quang. Khả năng tạo ra những cấu trúc có kích thước nhỏ và chính xác là một yếu tố quan trọng đối với việc nâng cao mật độ linh kiện trên chip.\nCông nghệ quang khắc tử ngoại sâu DUV và quang khắc siêu cực tím EUV sử dụng các bước sóng khác nhau. Bước sóng ngắn tạo thuận lợi cho việc cải thiện độ phân giải. Tuy nhiên, kích thước nhỏ nhất có thể tạo ra không chỉ phụ thuộc vào bước sóng mà còn chịu ảnh hưởng của khẩu độ số và điều kiện công nghệ.\nTrong mô hình gần đúng, kích thước chi tiết nhỏ nhất có thể tạo ra trong một lần quang khắc, kí hiệu là d, được xác định theo công thức Rayleigh: d = kλ/NA Trong đó, λ là bước sóng ánh sáng, NA là khẩu độ số của hệ quang học và k là hệ số công nghệ không có đơn vị.\nNgoài độ phân giải, hiệu quả sản xuất còn phụ thuộc vào thời gian xử lí và tỉ lệ sản phẩm đạt yêu cầu. Một quy trình chế tạo có thể đòi hỏi nhiều lượt quang khắc nối tiếp để hình thành và hoàn thiện các lớp cấu trúc khác nhau.\nXét ba dây chuyền giả định. Mỗi dây chuyền xử lí lần lượt từng tấm bán dẫn, gọi là wafer. Để hoàn thành một wafer, dây chuyền phải thực hiện đủ m lượt quang khắc, mỗi lượt kéo dài thời gian t. Xác suất một wafer đạt yêu cầu trong mỗi lượt là p. Giả sử các lượt độc lập về chất lượng và mọi wafer đều được xử lí đủ số lượt, kể cả khi đã xuất hiện lỗi.\nT=mt; Y = p^m Trong đó, T là tổng thời gian xử lí một wafer và Y là xác suất wafer đạt yêu cầu sau toàn bộ quy trình. Năng suất kì vọng của dây chuyền bằng số wafer hoàn thành trong một giờ nhân với xác suất đạt yêu cầu. Bỏ qua thời gian vận chuyển, thay đổi mặt nạ và bảo trì thiết bị.\nKích thước chi tiết tính theo mô hình Rayleigh không được đồng nhất với tên gọi thương mại của tiến trình sản xuất chip.\n[Bảng 2. Thông số vận hành giả định của ba dây chuyền quang khắc: Dây chuyền A: DUV, λ = 193 nm, NA = 1,35, k = 0,28, m = 4 lượt, t = 12 s, p = 98%, kích thước chi tiết tối đa theo yêu cầu 20 nm, tỉ lệ wafer đạt yêu cầu tối thiểu 90%. Dây chuyền B: EUV, λ = 13,5 nm, NA = 0,33, k = 0,40, m = 2 lượt, t = 20 s, p = 95%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%. Dây chuyền C: EUV, λ = 13,5 nm, NA = 0,55, k = 0,40, m = 1 lượt, t = 30 s, p = 90%, yêu cầu kích thước tối đa 20 nm, tỉ lệ đạt tối thiểu 90%.]\nNguồn tham khảo: Tia Sáng: “Vì sao sản xuất chip tiên tiến vẫn không thể thiếu máy quang khắc EUV” (7/10/2026). https://tiasang.com.vn/vi-sao-san-xuat-chip-tien-tien-van-khong-the-thieu-may-quang- khac-euv-5128741.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khi giữ nguyên bước sóng và hệ số công nghệ của dây chuyền B nhưng tăng khẩu độ số đến bằng khẩu độ số của dây chuyền C, kích thước chi tiết nhỏ nhất giảm đúng 40%.",
+    "Nếu tăng số lượt quang khắc của dây chuyền B từ số lượt ban đầu lên bằng số lượt của dây chuyền A, đồng thời giữ nguyên xác suất đạt yêu cầu mỗi lượt, xác suất wafer đạt yêu cầu sau toàn bộ quy trình vẫn là 90,25%.",
+    "Để dây chuyền A vừa đạt yêu cầu kích thước chi tiết trong Bảng 2 mà không thay đổi bước sóng và khẩu độ số, hệ số công nghệ phải không lớn hơn khoảng 0,1399.",
+    "Ở điều kiện ban đầu, nếu chưa xét yêu cầu kích thước chi tiết thì năng suất wafer đạt yêu cầu kì vọng của dây chuyền B thấp hơn dây chuyền A."
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây giải thích chính xác vì sao không thể chỉ tăng số đường truyền song song để bảo đảm hiệu quả hoạt động của bộ nhớ HBM?",
+   "code": "DRIVE50DE31KHOAHOC-Q11",
+   "passage": "BỘ NHỚ BĂNG THÔNG CAO HBM VÀ BÀI TOÁN CÂN BẰNG TỐC ĐỘ, ĐIỆN NĂNG, TẢN NHIỆT Trong các hệ thống xử lí dữ liệu hiệu năng cao, tốc độ tính toán không chỉ phụ thuộc vào số lượng linh kiện xử lí mà còn bị giới hạn bởi khả năng trao đổi thông tin với bộ nhớ. Công nghệ đóng gói bán dẫn tiên tiến cho phép bố trí nhiều khối vi mạch gần nhau, trong đó có các chồng chip nhớ băng thông cao HBM.\nBằng cách sử dụng nhiều đường truyền hoạt động song song, bộ nhớ HBM có thể trao đổi một lượng lớn dữ liệu trong cùng khoảng thời gian. Tuy nhiên, quá trình truyền dữ liệu tiêu thụ điện năng và làm phát sinh nhiệt. Nhiệt độ quá cao có thể buộc hệ thống giảm tốc độ hoạt động để bảo vệ linh kiện.\nXét ba thiết kế liên kết bộ nhớ giả định. Gọi n là số đường truyền song song, b là tốc độ truyền tối đa của mỗi đường và Bmax là băng thông thô tối đa. Do một phần dữ liệu truyền đi dành cho thông tin điều khiển và kiểm tra, chỉ có tỉ lệ η của băng thông thô được sử dụng để truyền dữ liệu hữu ích.\nBmax = nb; Bh = ηB Trong đó, B là băng thông thô thực tế, có thể điều chỉnh từ không đến Bmax, còn Bh là băng thông hữu ích tương ứng.\nGọi e là năng lượng tiêu thụ cho mỗi bit dữ liệu thô được truyền và P0 là công suất nền của hệ thống. Khi hoạt động liên tục, công suất tiêu thụ tổng cộng là:\nP = P0 + eB Trong biểu thức trên, cần đổi e sang đơn vị jun trên bit và B sang đơn vị bit trên giây trước khi tính công suất theo oát.\nỞ trạng thái cân bằng nhiệt, nhiệt độ của hệ thống được mô tả gần đúng theo biểu thức:\nT = Ta + RθP Trong đó, Ta là nhiệt độ môi trường và Rθ là nhiệt trở của hệ thống. Khi xét chế độ truyền dữ liệu gián đoạn lặp lại với chu kì đủ ngắn so với thời gian đáp ứng nhiệt, mô hình sử dụng công suất trung bình của cả chu kì để xác định nhiệt độ. Trong thời gian nghỉ, băng thông bằng không nhưng hệ thống vẫn tiêu thụ công suất nền. Giả sử công suất nền, nhiệt trở và năng lượng truyền mỗi bit không thay đổi trong phạm vi khảo sát.\nMô hình nhiệt trung bình là mô hình đơn giản hóa, không dùng để thay thế quy trình kiểm định nhiệt của vi mạch thực tế.\n[Bảng 3. Thông số giả định của ba thiết kế liên kết bộ nhớ HBM: Thiết kế A: n = 256 đường truyền, b = 4 Gbit/s, η = 80%, e = 4 pJ/bit, P0 = 8 W, Rθ = 2 K/W. Thiết kế B: n = 512, b = 3 Gbit/s, η = 90%, e = 3 pJ/bit, P0 = 10 W, Rθ = 1,5 K/W. Thiết kế C: n = 1024, b = 2 Gbit/s, η = 75%, e = 2 pJ/bit, P0 = 12 W, Rθ = 1,2 K/W. Chung cho cả ba: nhiệt độ môi trường thông thường 40°C, nhiệt độ môi trường tăng cao 46°C, nhiệt độ hệ thống tối đa 65°C, băng thông hữu ích mục tiêu 768 Gbit/s, dữ liệu hữu ích mỗi chu kì tác vụ 1382,4 Gbit, thời gian mỗi chu kì tác vụ 1,2 s.]\nNguồn tham khảo: Tia Sáng: “Đóng gói: Chiến trường mới của ngành bán dẫn” (11/11/2026). https://tiasang.com.vn/dong-goi-chien-truong-moi-cua-nganh-ban-dan-5143143.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Băng thông hữu ích còn phụ thuộc vào tốc độ mỗi đường truyền và tỉ lệ dữ liệu hữu ích; khả năng duy trì tốc độ cũng chịu giới hạn bởi điện năng và nhiệt độ."
+    },
+    {
+     "label": "B",
+     "text": "Tăng số đường truyền luôn làm giảm băng thông thô của hệ thống."
+    },
+    {
+     "label": "C",
+     "text": "Nhiệt độ của hệ thống chỉ phụ thuộc vào nhiệt độ môi trường, không phụ thuộc vào công suất tiêu thụ."
+    },
+    {
+     "label": "D",
+     "text": "Băng thông hữu ích luôn bằng băng thông thô vì toàn bộ bit truyền đi đều chứa dữ liệu hữu ích."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại nhiệt độ môi trường thông thường, cả ba thiết kế hoạt động liên tục ở băng thông thô tối đa.\nHiệu quả truyền dữ liệu được xác định bằng thương số giữa băng thông hữu ích và công suất tiêu thụ tổng cộng. Thiết kế nào có hiệu quả truyền dữ liệu lớn nhất?",
+   "code": "DRIVE50DE31KHOAHOC-Q12",
+   "passage": "BỘ NHỚ BĂNG THÔNG CAO HBM VÀ BÀI TOÁN CÂN BẰNG TỐC ĐỘ, ĐIỆN NĂNG, TẢN NHIỆT Trong các hệ thống xử lí dữ liệu hiệu năng cao, tốc độ tính toán không chỉ phụ thuộc vào số lượng linh kiện xử lí mà còn bị giới hạn bởi khả năng trao đổi thông tin với bộ nhớ. Công nghệ đóng gói bán dẫn tiên tiến cho phép bố trí nhiều khối vi mạch gần nhau, trong đó có các chồng chip nhớ băng thông cao HBM.\nBằng cách sử dụng nhiều đường truyền hoạt động song song, bộ nhớ HBM có thể trao đổi một lượng lớn dữ liệu trong cùng khoảng thời gian. Tuy nhiên, quá trình truyền dữ liệu tiêu thụ điện năng và làm phát sinh nhiệt. Nhiệt độ quá cao có thể buộc hệ thống giảm tốc độ hoạt động để bảo vệ linh kiện.\nXét ba thiết kế liên kết bộ nhớ giả định. Gọi n là số đường truyền song song, b là tốc độ truyền tối đa của mỗi đường và Bmax là băng thông thô tối đa. Do một phần dữ liệu truyền đi dành cho thông tin điều khiển và kiểm tra, chỉ có tỉ lệ η của băng thông thô được sử dụng để truyền dữ liệu hữu ích.\nBmax = nb; Bh = ηB Trong đó, B là băng thông thô thực tế, có thể điều chỉnh từ không đến Bmax, còn Bh là băng thông hữu ích tương ứng.\nGọi e là năng lượng tiêu thụ cho mỗi bit dữ liệu thô được truyền và P0 là công suất nền của hệ thống. Khi hoạt động liên tục, công suất tiêu thụ tổng cộng là:\nP = P0 + eB Trong biểu thức trên, cần đổi e sang đơn vị jun trên bit và B sang đơn vị bit trên giây trước khi tính công suất theo oát.\nỞ trạng thái cân bằng nhiệt, nhiệt độ của hệ thống được mô tả gần đúng theo biểu thức:\nT = Ta + RθP Trong đó, Ta là nhiệt độ môi trường và Rθ là nhiệt trở của hệ thống. Khi xét chế độ truyền dữ liệu gián đoạn lặp lại với chu kì đủ ngắn so với thời gian đáp ứng nhiệt, mô hình sử dụng công suất trung bình của cả chu kì để xác định nhiệt độ. Trong thời gian nghỉ, băng thông bằng không nhưng hệ thống vẫn tiêu thụ công suất nền. Giả sử công suất nền, nhiệt trở và năng lượng truyền mỗi bit không thay đổi trong phạm vi khảo sát.\nMô hình nhiệt trung bình là mô hình đơn giản hóa, không dùng để thay thế quy trình kiểm định nhiệt của vi mạch thực tế.\n[Bảng 3. Thông số giả định của ba thiết kế liên kết bộ nhớ HBM: Thiết kế A: n = 256 đường truyền, b = 4 Gbit/s, η = 80%, e = 4 pJ/bit, P0 = 8 W, Rθ = 2 K/W. Thiết kế B: n = 512, b = 3 Gbit/s, η = 90%, e = 3 pJ/bit, P0 = 10 W, Rθ = 1,5 K/W. Thiết kế C: n = 1024, b = 2 Gbit/s, η = 75%, e = 2 pJ/bit, P0 = 12 W, Rθ = 1,2 K/W. Chung cho cả ba: nhiệt độ môi trường thông thường 40°C, nhiệt độ môi trường tăng cao 46°C, nhiệt độ hệ thống tối đa 65°C, băng thông hữu ích mục tiêu 768 Gbit/s, dữ liệu hữu ích mỗi chu kì tác vụ 1382,4 Gbit, thời gian mỗi chu kì tác vụ 1,2 s.]\nNguồn tham khảo: Tia Sáng: “Đóng gói: Chiến trường mới của ngành bán dẫn” (11/11/2026). https://tiasang.com.vn/dong-goi-chien-truong-moi-cua-nganh-ban-dan-5143143.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thiết kế A, khoảng 67,72 Gbit/J."
+    },
+    {
+     "label": "B",
+     "text": "Thiết kế B, khoảng 94,63 Gbit/J."
+    },
+    {
+     "label": "C",
+     "text": "Thiết kế C, khoảng 95,43 Gbit/J."
+    },
+    {
+     "label": "D",
+     "text": "Thiết kế C, khoảng 127,24 Gbit/J."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi nhiệt độ môi trường tăng từ mức thông thường lên mức tăng cao trong Bảng 3, thiết kế B phải giảm băng thông thô để có thể hoạt động liên tục mà không vượt quá nhiệt độ hệ thống tối đa.\nSo với băng thông hữu ích tối đa mà thiết kế B đạt được tại nhiệt độ môi trường thông thường, băng thông hữu ích tối đa tại nhiệt độ môi trường tăng cao giảm bao nhiêu phần trăm? Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE31KHOAHOC-Q13",
+   "passage": "BỘ NHỚ BĂNG THÔNG CAO HBM VÀ BÀI TOÁN CÂN BẰNG TỐC ĐỘ, ĐIỆN NĂNG, TẢN NHIỆT Trong các hệ thống xử lí dữ liệu hiệu năng cao, tốc độ tính toán không chỉ phụ thuộc vào số lượng linh kiện xử lí mà còn bị giới hạn bởi khả năng trao đổi thông tin với bộ nhớ. Công nghệ đóng gói bán dẫn tiên tiến cho phép bố trí nhiều khối vi mạch gần nhau, trong đó có các chồng chip nhớ băng thông cao HBM.\nBằng cách sử dụng nhiều đường truyền hoạt động song song, bộ nhớ HBM có thể trao đổi một lượng lớn dữ liệu trong cùng khoảng thời gian. Tuy nhiên, quá trình truyền dữ liệu tiêu thụ điện năng và làm phát sinh nhiệt. Nhiệt độ quá cao có thể buộc hệ thống giảm tốc độ hoạt động để bảo vệ linh kiện.\nXét ba thiết kế liên kết bộ nhớ giả định. Gọi n là số đường truyền song song, b là tốc độ truyền tối đa của mỗi đường và Bmax là băng thông thô tối đa. Do một phần dữ liệu truyền đi dành cho thông tin điều khiển và kiểm tra, chỉ có tỉ lệ η của băng thông thô được sử dụng để truyền dữ liệu hữu ích.\nBmax = nb; Bh = ηB Trong đó, B là băng thông thô thực tế, có thể điều chỉnh từ không đến Bmax, còn Bh là băng thông hữu ích tương ứng.\nGọi e là năng lượng tiêu thụ cho mỗi bit dữ liệu thô được truyền và P0 là công suất nền của hệ thống. Khi hoạt động liên tục, công suất tiêu thụ tổng cộng là:\nP = P0 + eB Trong biểu thức trên, cần đổi e sang đơn vị jun trên bit và B sang đơn vị bit trên giây trước khi tính công suất theo oát.\nỞ trạng thái cân bằng nhiệt, nhiệt độ của hệ thống được mô tả gần đúng theo biểu thức:\nT = Ta + RθP Trong đó, Ta là nhiệt độ môi trường và Rθ là nhiệt trở của hệ thống. Khi xét chế độ truyền dữ liệu gián đoạn lặp lại với chu kì đủ ngắn so với thời gian đáp ứng nhiệt, mô hình sử dụng công suất trung bình của cả chu kì để xác định nhiệt độ. Trong thời gian nghỉ, băng thông bằng không nhưng hệ thống vẫn tiêu thụ công suất nền. Giả sử công suất nền, nhiệt trở và năng lượng truyền mỗi bit không thay đổi trong phạm vi khảo sát.\nMô hình nhiệt trung bình là mô hình đơn giản hóa, không dùng để thay thế quy trình kiểm định nhiệt của vi mạch thực tế.\n[Bảng 3. Thông số giả định của ba thiết kế liên kết bộ nhớ HBM: Thiết kế A: n = 256 đường truyền, b = 4 Gbit/s, η = 80%, e = 4 pJ/bit, P0 = 8 W, Rθ = 2 K/W. Thiết kế B: n = 512, b = 3 Gbit/s, η = 90%, e = 3 pJ/bit, P0 = 10 W, Rθ = 1,5 K/W. Thiết kế C: n = 1024, b = 2 Gbit/s, η = 75%, e = 2 pJ/bit, P0 = 12 W, Rθ = 1,2 K/W. Chung cho cả ba: nhiệt độ môi trường thông thường 40°C, nhiệt độ môi trường tăng cao 46°C, nhiệt độ hệ thống tối đa 65°C, băng thông hữu ích mục tiêu 768 Gbit/s, dữ liệu hữu ích mỗi chu kì tác vụ 1382,4 Gbit, thời gian mỗi chu kì tác vụ 1,2 s.]\nNguồn tham khảo: Tia Sáng: “Đóng gói: Chiến trường mới của ngành bán dẫn” (11/11/2026). https://tiasang.com.vn/dong-goi-chien-truong-moi-cua-nganh-ban-dan-5143143.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "57,87%."
+    },
+    {
+     "label": "B",
+     "text": "42,13%."
+    },
+    {
+     "label": "C",
+     "text": "27,27%."
+    },
+    {
+     "label": "D",
+     "text": "35,70%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Tại nhiệt độ môi trường thông thường, kĩ sư điều chỉnh riêng băng thông thô của thiết kế B và thiết kế C để cả hai cung cấp đúng băng thông hữu ích mục tiêu trong Bảng 3.\nHai thiết kế hoạt động liên tục cho đến khi đạt cân bằng nhiệt. Sau đó, xét năng lượng tiêu thụ của mỗi thiết kế trong khoảng thời gian một giây ở chế độ này. Kéo thả các phương án thích hợp vào chỗ trống. Làm tròn các kết quả đến hai chữ số thập phân.\nKhi cung cấp cùng băng thông hữu ích mục tiêu, nhiệt độ cân bằng của thiết kế C thấp hơn nhiệt độ cân bằng của thiết kế B một lượng bằng [[1]]. Tuy nhiên, trong một giây hoạt động, thiết kế C lại tiêu thụ nhiều năng lượng hơn thiết kế B một lượng bằng [[2]].",
+   "code": "DRIVE50DE31KHOAHOC-Q14",
+   "passage": "BỘ NHỚ BĂNG THÔNG CAO HBM VÀ BÀI TOÁN CÂN BẰNG TỐC ĐỘ, ĐIỆN NĂNG, TẢN NHIỆT Trong các hệ thống xử lí dữ liệu hiệu năng cao, tốc độ tính toán không chỉ phụ thuộc vào số lượng linh kiện xử lí mà còn bị giới hạn bởi khả năng trao đổi thông tin với bộ nhớ. Công nghệ đóng gói bán dẫn tiên tiến cho phép bố trí nhiều khối vi mạch gần nhau, trong đó có các chồng chip nhớ băng thông cao HBM.\nBằng cách sử dụng nhiều đường truyền hoạt động song song, bộ nhớ HBM có thể trao đổi một lượng lớn dữ liệu trong cùng khoảng thời gian. Tuy nhiên, quá trình truyền dữ liệu tiêu thụ điện năng và làm phát sinh nhiệt. Nhiệt độ quá cao có thể buộc hệ thống giảm tốc độ hoạt động để bảo vệ linh kiện.\nXét ba thiết kế liên kết bộ nhớ giả định. Gọi n là số đường truyền song song, b là tốc độ truyền tối đa của mỗi đường và Bmax là băng thông thô tối đa. Do một phần dữ liệu truyền đi dành cho thông tin điều khiển và kiểm tra, chỉ có tỉ lệ η của băng thông thô được sử dụng để truyền dữ liệu hữu ích.\nBmax = nb; Bh = ηB Trong đó, B là băng thông thô thực tế, có thể điều chỉnh từ không đến Bmax, còn Bh là băng thông hữu ích tương ứng.\nGọi e là năng lượng tiêu thụ cho mỗi bit dữ liệu thô được truyền và P0 là công suất nền của hệ thống. Khi hoạt động liên tục, công suất tiêu thụ tổng cộng là:\nP = P0 + eB Trong biểu thức trên, cần đổi e sang đơn vị jun trên bit và B sang đơn vị bit trên giây trước khi tính công suất theo oát.\nỞ trạng thái cân bằng nhiệt, nhiệt độ của hệ thống được mô tả gần đúng theo biểu thức:\nT = Ta + RθP Trong đó, Ta là nhiệt độ môi trường và Rθ là nhiệt trở của hệ thống. Khi xét chế độ truyền dữ liệu gián đoạn lặp lại với chu kì đủ ngắn so với thời gian đáp ứng nhiệt, mô hình sử dụng công suất trung bình của cả chu kì để xác định nhiệt độ. Trong thời gian nghỉ, băng thông bằng không nhưng hệ thống vẫn tiêu thụ công suất nền. Giả sử công suất nền, nhiệt trở và năng lượng truyền mỗi bit không thay đổi trong phạm vi khảo sát.\nMô hình nhiệt trung bình là mô hình đơn giản hóa, không dùng để thay thế quy trình kiểm định nhiệt của vi mạch thực tế.\n[Bảng 3. Thông số giả định của ba thiết kế liên kết bộ nhớ HBM: Thiết kế A: n = 256 đường truyền, b = 4 Gbit/s, η = 80%, e = 4 pJ/bit, P0 = 8 W, Rθ = 2 K/W. Thiết kế B: n = 512, b = 3 Gbit/s, η = 90%, e = 3 pJ/bit, P0 = 10 W, Rθ = 1,5 K/W. Thiết kế C: n = 1024, b = 2 Gbit/s, η = 75%, e = 2 pJ/bit, P0 = 12 W, Rθ = 1,2 K/W. Chung cho cả ba: nhiệt độ môi trường thông thường 40°C, nhiệt độ môi trường tăng cao 46°C, nhiệt độ hệ thống tối đa 65°C, băng thông hữu ích mục tiêu 768 Gbit/s, dữ liệu hữu ích mỗi chu kì tác vụ 1382,4 Gbit, thời gian mỗi chu kì tác vụ 1,2 s.]\nNguồn tham khảo: Tia Sáng: “Đóng gói: Chiến trường mới của ngành bán dẫn” (11/11/2026). https://tiasang.com.vn/dong-goi-chien-truong-moi-cua-nganh-ban-dan-5143143.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,98 K",
+    "1,49 J",
+    "1,20 K",
+    "0,51 J"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống xử lí dữ liệu hoạt động trong môi trường có nhiệt độ tăng cao theo Bảng 3. Hệ thống thực hiện các chu kì tác vụ giống nhau và lặp lại liên tục.\nTrong mỗi chu kì tác vụ, thiết kế bộ nhớ được chọn phải truyền đủ lượng dữ liệu hữu ích quy định trong bảng. Thiết kế truyền dữ liệu ở băng thông thô tối đa cho đến khi hoàn thành, sau đó chuyển sang trạng thái nghỉ trong thời gian còn lại của chu kì. Giả sử chu kì tác vụ đủ ngắn so với thời gian đáp ứng nhiệt, nên nhiệt độ hệ thống được xác định theo công suất tiêu thụ trung bình của cả chu kì. Bỏ qua năng lượng và thời gian chuyển đổi giữa trạng thái truyền và trạng thái nghỉ. Thiết kế nào đồng thời hoàn thành tác vụ đúng thời hạn và không vượt quá nhiệt độ tối đa cho phép? Năng lượng tiêu thụ của thiết kế đó trong một chu kì tác vụ gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE31KHOAHOC-Q15",
+   "passage": "BỘ NHỚ BĂNG THÔNG CAO HBM VÀ BÀI TOÁN CÂN BẰNG TỐC ĐỘ, ĐIỆN NĂNG, TẢN NHIỆT Trong các hệ thống xử lí dữ liệu hiệu năng cao, tốc độ tính toán không chỉ phụ thuộc vào số lượng linh kiện xử lí mà còn bị giới hạn bởi khả năng trao đổi thông tin với bộ nhớ. Công nghệ đóng gói bán dẫn tiên tiến cho phép bố trí nhiều khối vi mạch gần nhau, trong đó có các chồng chip nhớ băng thông cao HBM.\nBằng cách sử dụng nhiều đường truyền hoạt động song song, bộ nhớ HBM có thể trao đổi một lượng lớn dữ liệu trong cùng khoảng thời gian. Tuy nhiên, quá trình truyền dữ liệu tiêu thụ điện năng và làm phát sinh nhiệt. Nhiệt độ quá cao có thể buộc hệ thống giảm tốc độ hoạt động để bảo vệ linh kiện.\nXét ba thiết kế liên kết bộ nhớ giả định. Gọi n là số đường truyền song song, b là tốc độ truyền tối đa của mỗi đường và Bmax là băng thông thô tối đa. Do một phần dữ liệu truyền đi dành cho thông tin điều khiển và kiểm tra, chỉ có tỉ lệ η của băng thông thô được sử dụng để truyền dữ liệu hữu ích.\nBmax = nb; Bh = ηB Trong đó, B là băng thông thô thực tế, có thể điều chỉnh từ không đến Bmax, còn Bh là băng thông hữu ích tương ứng.\nGọi e là năng lượng tiêu thụ cho mỗi bit dữ liệu thô được truyền và P0 là công suất nền của hệ thống. Khi hoạt động liên tục, công suất tiêu thụ tổng cộng là:\nP = P0 + eB Trong biểu thức trên, cần đổi e sang đơn vị jun trên bit và B sang đơn vị bit trên giây trước khi tính công suất theo oát.\nỞ trạng thái cân bằng nhiệt, nhiệt độ của hệ thống được mô tả gần đúng theo biểu thức:\nT = Ta + RθP Trong đó, Ta là nhiệt độ môi trường và Rθ là nhiệt trở của hệ thống. Khi xét chế độ truyền dữ liệu gián đoạn lặp lại với chu kì đủ ngắn so với thời gian đáp ứng nhiệt, mô hình sử dụng công suất trung bình của cả chu kì để xác định nhiệt độ. Trong thời gian nghỉ, băng thông bằng không nhưng hệ thống vẫn tiêu thụ công suất nền. Giả sử công suất nền, nhiệt trở và năng lượng truyền mỗi bit không thay đổi trong phạm vi khảo sát.\nMô hình nhiệt trung bình là mô hình đơn giản hóa, không dùng để thay thế quy trình kiểm định nhiệt của vi mạch thực tế.\n[Bảng 3. Thông số giả định của ba thiết kế liên kết bộ nhớ HBM: Thiết kế A: n = 256 đường truyền, b = 4 Gbit/s, η = 80%, e = 4 pJ/bit, P0 = 8 W, Rθ = 2 K/W. Thiết kế B: n = 512, b = 3 Gbit/s, η = 90%, e = 3 pJ/bit, P0 = 10 W, Rθ = 1,5 K/W. Thiết kế C: n = 1024, b = 2 Gbit/s, η = 75%, e = 2 pJ/bit, P0 = 12 W, Rθ = 1,2 K/W. Chung cho cả ba: nhiệt độ môi trường thông thường 40°C, nhiệt độ môi trường tăng cao 46°C, nhiệt độ hệ thống tối đa 65°C, băng thông hữu ích mục tiêu 768 Gbit/s, dữ liệu hữu ích mỗi chu kì tác vụ 1382,4 Gbit, thời gian mỗi chu kì tác vụ 1,2 s.]\nNguồn tham khảo: Tia Sáng: “Đóng gói: Chiến trường mới của ngành bán dẫn” (11/11/2026). https://tiasang.com.vn/dong-goi-chien-truong-moi-cua-nganh-ban-dan-5143143.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thiết kế B; 16,61 J."
+    },
+    {
+     "label": "B",
+     "text": "Thiết kế A; 16,51 J."
+    },
+    {
+     "label": "C",
+     "text": "Thiết kế C; 14,49 J."
+    },
+    {
+     "label": "D",
+     "text": "Thiết kế C; 18,09 J."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách diễn giải nào đúng nhất về kết quả “CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần”?",
+   "code": "DRIVE50DE31KHOAHOC-Q16",
+   "passage": "CELLULOSE DIACETATE DẠNG XỐP VÀ KHẢ NĂNG PHÂN HỦY TRONG BIỂN Cellulose diacetate (CDA) là một loại nhựa sinh học có nguồn gốc từ cellulose, polymer tự nhiên có nhiều trong thành tế bào thực vật, bông và bột gỗ. Cellulose được biến đổi hóa học để đưa các nhóm acetate vào mạch polymer, nhờ đó vật liệu có thể được gia công thành nhiều dạng sản phẩm. Tuy có nguồn gốc sinh học, CDA dạng đặc vẫn có thể tồn tại khá lâu trong môi trường nếu cấu trúc khó tiếp xúc với nước và vi sinh vật. Vì vậy, thay đổi hình thái vật liệu có thể quan trọng không kém việc thay đổi thành phần hóa học.\nNghiên cứu được Tia Sáng giới thiệu đã tạo CDA dạng bọt xốp. Quá trình tạo bọt làm xuất hiện nhiều lỗ rỗng và tăng diện tích bề mặt tiếp xúc, giúp nước biển thâm nhập sâu hơn vào vật liệu. Theo kết quả được bài viết dẫn lại, CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần. Trong thử nghiệm có dòng nước biển chảy liên tục kéo dài 36 tuần, các mẫu bọt CDA mất khoảng 65–70% khối lượng ban đầu. Điều đó không đồng nghĩa vật liệu đã biến mất hoàn toàn sau 36 tuần; phần khối lượng còn lại vẫn cần tiếp tục được theo dõi. Nhóm nghiên cứu kỳ vọng vật liệu này có thể thay thế một số loại nhựa truyền thống, và đã hợp tác phát triển khay CDA có khả năng phân hủy sinh học, ủ thành phân hữu cơ để thay thế khay xốp đóng gói thịt.\nVề hóa học, CDA chứa các nhóm ester acetate có thể bị thủy phân trong môi trường nước. Phương trình dưới đây biểu diễn sự thủy phân một nhóm acetate gắn với mạch polymer, không phải toàn bộ cơ chế phân hủy sinh học trong biển. Tốc độ phân hủy thực tế còn phụ thuộc độ xốp, nhiệt độ, dòng chảy, vi sinh vật và điều kiện môi trường. Bảng số liệu là mô phỏng cho các mẫu thử sau 36 tuần; các tỉ lệ khối lượng giảm được đặt trong khoảng phù hợp với kết quả 65–70% mà bài viết nêu.\nR−OCOCH3 + H2O → R−OH + CH3COOH\n[Bảng 1. Khối lượng các mẫu mô phỏng sau thử nghiệm 36 tuần: A – bọt CDA: ban đầu 100 g, còn lại 32 g, giảm 68%. B – bọt CDA: 150 g, còn lại 45 g, giảm 70%. C – CDA dạng đặc: 100 g, còn lại 90 g, giảm 10%. D – giấy đối chứng: 100 g, còn lại 40 g, giảm 60%.] [Hình 1. Biểu đồ cột so sánh khối lượng giảm (%): A – bọt CDA 68%, B – bọt CDA 70%, C – CDA dạng đặc 10%, D – giấy đối chứng 60%.]\nNguồn tham khảo: Tia Sáng: “Loại nhựa mới phân hủy sinh học trong đại dương nhanh hơn giấy” (26/10/2024). https://tiasang.com.vn/loai-nhua-moi-phan-huy-sinh-hoc-trong-dai-duong-nhanh-hon- giay-5037329.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sau 36 tuần, khối lượng CDA dạng xốp còn lại luôn bằng đúng 1/15 khối lượng CDA dạng rắn."
+    },
+    {
+     "label": "B",
+     "text": "Tỉ lệ 15 lần mô tả tốc độ phân hủy tương đối trong nghiên cứu, không có nghĩa mẫu xốp mất toàn bộ khối lượng sau 36 tuần."
+    },
+    {
+     "label": "C",
+     "text": "CDA dạng xốp có khối lượng ban đầu lớn hơn CDA dạng rắn đúng 15 lần."
+    },
+    {
+     "label": "D",
+     "text": "Sau 36 tuần, CDA dạng xốp đã phân hủy hoàn toàn và không còn phần dư."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, mẫu B đã mất bao nhiêu gam khối lượng sau 36 tuần?",
+   "code": "DRIVE50DE31KHOAHOC-Q17",
+   "passage": "CELLULOSE DIACETATE DẠNG XỐP VÀ KHẢ NĂNG PHÂN HỦY TRONG BIỂN Cellulose diacetate (CDA) là một loại nhựa sinh học có nguồn gốc từ cellulose, polymer tự nhiên có nhiều trong thành tế bào thực vật, bông và bột gỗ. Cellulose được biến đổi hóa học để đưa các nhóm acetate vào mạch polymer, nhờ đó vật liệu có thể được gia công thành nhiều dạng sản phẩm. Tuy có nguồn gốc sinh học, CDA dạng đặc vẫn có thể tồn tại khá lâu trong môi trường nếu cấu trúc khó tiếp xúc với nước và vi sinh vật. Vì vậy, thay đổi hình thái vật liệu có thể quan trọng không kém việc thay đổi thành phần hóa học.\nNghiên cứu được Tia Sáng giới thiệu đã tạo CDA dạng bọt xốp. Quá trình tạo bọt làm xuất hiện nhiều lỗ rỗng và tăng diện tích bề mặt tiếp xúc, giúp nước biển thâm nhập sâu hơn vào vật liệu. Theo kết quả được bài viết dẫn lại, CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần. Trong thử nghiệm có dòng nước biển chảy liên tục kéo dài 36 tuần, các mẫu bọt CDA mất khoảng 65–70% khối lượng ban đầu. Điều đó không đồng nghĩa vật liệu đã biến mất hoàn toàn sau 36 tuần; phần khối lượng còn lại vẫn cần tiếp tục được theo dõi. Nhóm nghiên cứu kỳ vọng vật liệu này có thể thay thế một số loại nhựa truyền thống, và đã hợp tác phát triển khay CDA có khả năng phân hủy sinh học, ủ thành phân hữu cơ để thay thế khay xốp đóng gói thịt.\nVề hóa học, CDA chứa các nhóm ester acetate có thể bị thủy phân trong môi trường nước. Phương trình dưới đây biểu diễn sự thủy phân một nhóm acetate gắn với mạch polymer, không phải toàn bộ cơ chế phân hủy sinh học trong biển. Tốc độ phân hủy thực tế còn phụ thuộc độ xốp, nhiệt độ, dòng chảy, vi sinh vật và điều kiện môi trường. Bảng số liệu là mô phỏng cho các mẫu thử sau 36 tuần; các tỉ lệ khối lượng giảm được đặt trong khoảng phù hợp với kết quả 65–70% mà bài viết nêu.\nR−OCOCH3 + H2O → R−OH + CH3COOH\n[Bảng 1. Khối lượng các mẫu mô phỏng sau thử nghiệm 36 tuần: A – bọt CDA: ban đầu 100 g, còn lại 32 g, giảm 68%. B – bọt CDA: 150 g, còn lại 45 g, giảm 70%. C – CDA dạng đặc: 100 g, còn lại 90 g, giảm 10%. D – giấy đối chứng: 100 g, còn lại 40 g, giảm 60%.] [Hình 1. Biểu đồ cột so sánh khối lượng giảm (%): A – bọt CDA 68%, B – bọt CDA 70%, C – CDA dạng đặc 10%, D – giấy đối chứng 60%.]\nNguồn tham khảo: Tia Sáng: “Loại nhựa mới phân hủy sinh học trong đại dương nhanh hơn giấy” (26/10/2024). https://tiasang.com.vn/loai-nhua-moi-phan-huy-sinh-hoc-trong-dai-duong-nhanh-hon- giay-5037329.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "105 g"
+    },
+    {
+     "label": "B",
+     "text": "95 g"
+    },
+    {
+     "label": "C",
+     "text": "70 g"
+    },
+    {
+     "label": "D",
+     "text": "45 g"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào ngữ liệu và Bảng 1, đánh giá các phát biểu sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q18",
+   "passage": "CELLULOSE DIACETATE DẠNG XỐP VÀ KHẢ NĂNG PHÂN HỦY TRONG BIỂN Cellulose diacetate (CDA) là một loại nhựa sinh học có nguồn gốc từ cellulose, polymer tự nhiên có nhiều trong thành tế bào thực vật, bông và bột gỗ. Cellulose được biến đổi hóa học để đưa các nhóm acetate vào mạch polymer, nhờ đó vật liệu có thể được gia công thành nhiều dạng sản phẩm. Tuy có nguồn gốc sinh học, CDA dạng đặc vẫn có thể tồn tại khá lâu trong môi trường nếu cấu trúc khó tiếp xúc với nước và vi sinh vật. Vì vậy, thay đổi hình thái vật liệu có thể quan trọng không kém việc thay đổi thành phần hóa học.\nNghiên cứu được Tia Sáng giới thiệu đã tạo CDA dạng bọt xốp. Quá trình tạo bọt làm xuất hiện nhiều lỗ rỗng và tăng diện tích bề mặt tiếp xúc, giúp nước biển thâm nhập sâu hơn vào vật liệu. Theo kết quả được bài viết dẫn lại, CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần. Trong thử nghiệm có dòng nước biển chảy liên tục kéo dài 36 tuần, các mẫu bọt CDA mất khoảng 65–70% khối lượng ban đầu. Điều đó không đồng nghĩa vật liệu đã biến mất hoàn toàn sau 36 tuần; phần khối lượng còn lại vẫn cần tiếp tục được theo dõi. Nhóm nghiên cứu kỳ vọng vật liệu này có thể thay thế một số loại nhựa truyền thống, và đã hợp tác phát triển khay CDA có khả năng phân hủy sinh học, ủ thành phân hữu cơ để thay thế khay xốp đóng gói thịt.\nVề hóa học, CDA chứa các nhóm ester acetate có thể bị thủy phân trong môi trường nước. Phương trình dưới đây biểu diễn sự thủy phân một nhóm acetate gắn với mạch polymer, không phải toàn bộ cơ chế phân hủy sinh học trong biển. Tốc độ phân hủy thực tế còn phụ thuộc độ xốp, nhiệt độ, dòng chảy, vi sinh vật và điều kiện môi trường. Bảng số liệu là mô phỏng cho các mẫu thử sau 36 tuần; các tỉ lệ khối lượng giảm được đặt trong khoảng phù hợp với kết quả 65–70% mà bài viết nêu.\nR−OCOCH3 + H2O → R−OH + CH3COOH\n[Bảng 1. Khối lượng các mẫu mô phỏng sau thử nghiệm 36 tuần: A – bọt CDA: ban đầu 100 g, còn lại 32 g, giảm 68%. B – bọt CDA: 150 g, còn lại 45 g, giảm 70%. C – CDA dạng đặc: 100 g, còn lại 90 g, giảm 10%. D – giấy đối chứng: 100 g, còn lại 40 g, giảm 60%.] [Hình 1. Biểu đồ cột so sánh khối lượng giảm (%): A – bọt CDA 68%, B – bọt CDA 70%, C – CDA dạng đặc 10%, D – giấy đối chứng 60%.]\nNguồn tham khảo: Tia Sáng: “Loại nhựa mới phân hủy sinh học trong đại dương nhanh hơn giấy” (26/10/2024). https://tiasang.com.vn/loai-nhua-moi-phan-huy-sinh-hoc-trong-dai-duong-nhanh-hon- giay-5037329.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "CDA có nguồn gốc từ cellulose, một polymer tự nhiên có trong thành tế bào thực vật.",
+    "CDA dạng xốp được báo cáo phân hủy nhanh hơn CDA dạng đặc khoảng 15 lần.",
+    "Mẫu bọt CDA mất 65–70% khối lượng sau 36 tuần đồng nghĩa toàn bộ vật liệu đã biến mất.",
+    "Bài viết khẳng định khay CDA đã thay thế toàn bộ bao bì xốp đóng gói thịt trên thị trường ở quy mô công nghiệp."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nCDA là nhựa sinh học có nguồn gốc từ [[1]]. Việc tạo cấu trúc [[2]] làm tăng bề mặt tiếp xúc với nước biển; theo bài viết, dạng vật liệu này phân hủy nhanh hơn CDA dạng đặc khoảng [[3]].",
+   "code": "DRIVE50DE31KHOAHOC-Q19",
+   "passage": "CELLULOSE DIACETATE DẠNG XỐP VÀ KHẢ NĂNG PHÂN HỦY TRONG BIỂN Cellulose diacetate (CDA) là một loại nhựa sinh học có nguồn gốc từ cellulose, polymer tự nhiên có nhiều trong thành tế bào thực vật, bông và bột gỗ. Cellulose được biến đổi hóa học để đưa các nhóm acetate vào mạch polymer, nhờ đó vật liệu có thể được gia công thành nhiều dạng sản phẩm. Tuy có nguồn gốc sinh học, CDA dạng đặc vẫn có thể tồn tại khá lâu trong môi trường nếu cấu trúc khó tiếp xúc với nước và vi sinh vật. Vì vậy, thay đổi hình thái vật liệu có thể quan trọng không kém việc thay đổi thành phần hóa học.\nNghiên cứu được Tia Sáng giới thiệu đã tạo CDA dạng bọt xốp. Quá trình tạo bọt làm xuất hiện nhiều lỗ rỗng và tăng diện tích bề mặt tiếp xúc, giúp nước biển thâm nhập sâu hơn vào vật liệu. Theo kết quả được bài viết dẫn lại, CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần. Trong thử nghiệm có dòng nước biển chảy liên tục kéo dài 36 tuần, các mẫu bọt CDA mất khoảng 65–70% khối lượng ban đầu. Điều đó không đồng nghĩa vật liệu đã biến mất hoàn toàn sau 36 tuần; phần khối lượng còn lại vẫn cần tiếp tục được theo dõi. Nhóm nghiên cứu kỳ vọng vật liệu này có thể thay thế một số loại nhựa truyền thống, và đã hợp tác phát triển khay CDA có khả năng phân hủy sinh học, ủ thành phân hữu cơ để thay thế khay xốp đóng gói thịt.\nVề hóa học, CDA chứa các nhóm ester acetate có thể bị thủy phân trong môi trường nước. Phương trình dưới đây biểu diễn sự thủy phân một nhóm acetate gắn với mạch polymer, không phải toàn bộ cơ chế phân hủy sinh học trong biển. Tốc độ phân hủy thực tế còn phụ thuộc độ xốp, nhiệt độ, dòng chảy, vi sinh vật và điều kiện môi trường. Bảng số liệu là mô phỏng cho các mẫu thử sau 36 tuần; các tỉ lệ khối lượng giảm được đặt trong khoảng phù hợp với kết quả 65–70% mà bài viết nêu.\nR−OCOCH3 + H2O → R−OH + CH3COOH\n[Bảng 1. Khối lượng các mẫu mô phỏng sau thử nghiệm 36 tuần: A – bọt CDA: ban đầu 100 g, còn lại 32 g, giảm 68%. B – bọt CDA: 150 g, còn lại 45 g, giảm 70%. C – CDA dạng đặc: 100 g, còn lại 90 g, giảm 10%. D – giấy đối chứng: 100 g, còn lại 40 g, giảm 60%.] [Hình 1. Biểu đồ cột so sánh khối lượng giảm (%): A – bọt CDA 68%, B – bọt CDA 70%, C – CDA dạng đặc 10%, D – giấy đối chứng 60%.]\nNguồn tham khảo: Tia Sáng: “Loại nhựa mới phân hủy sinh học trong đại dương nhanh hơn giấy” (26/10/2024). https://tiasang.com.vn/loai-nhua-moi-phan-huy-sinh-hoc-trong-dai-duong-nhanh-hon- giay-5037329.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "cellulose",
+    "xốp",
+    "15 lần",
+    "polyethylene",
+    "15%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu một lô bọt CDA có khối lượng ban đầu 250 g và giảm khối lượng theo tỉ lệ của mẫu A, khối lượng còn lại sau 36 tuần là bao nhiêu?",
+   "code": "DRIVE50DE31KHOAHOC-Q20",
+   "passage": "CELLULOSE DIACETATE DẠNG XỐP VÀ KHẢ NĂNG PHÂN HỦY TRONG BIỂN Cellulose diacetate (CDA) là một loại nhựa sinh học có nguồn gốc từ cellulose, polymer tự nhiên có nhiều trong thành tế bào thực vật, bông và bột gỗ. Cellulose được biến đổi hóa học để đưa các nhóm acetate vào mạch polymer, nhờ đó vật liệu có thể được gia công thành nhiều dạng sản phẩm. Tuy có nguồn gốc sinh học, CDA dạng đặc vẫn có thể tồn tại khá lâu trong môi trường nếu cấu trúc khó tiếp xúc với nước và vi sinh vật. Vì vậy, thay đổi hình thái vật liệu có thể quan trọng không kém việc thay đổi thành phần hóa học.\nNghiên cứu được Tia Sáng giới thiệu đã tạo CDA dạng bọt xốp. Quá trình tạo bọt làm xuất hiện nhiều lỗ rỗng và tăng diện tích bề mặt tiếp xúc, giúp nước biển thâm nhập sâu hơn vào vật liệu. Theo kết quả được bài viết dẫn lại, CDA dạng xốp phân hủy nhanh hơn CDA dạng rắn khoảng 15 lần. Trong thử nghiệm có dòng nước biển chảy liên tục kéo dài 36 tuần, các mẫu bọt CDA mất khoảng 65–70% khối lượng ban đầu. Điều đó không đồng nghĩa vật liệu đã biến mất hoàn toàn sau 36 tuần; phần khối lượng còn lại vẫn cần tiếp tục được theo dõi. Nhóm nghiên cứu kỳ vọng vật liệu này có thể thay thế một số loại nhựa truyền thống, và đã hợp tác phát triển khay CDA có khả năng phân hủy sinh học, ủ thành phân hữu cơ để thay thế khay xốp đóng gói thịt.\nVề hóa học, CDA chứa các nhóm ester acetate có thể bị thủy phân trong môi trường nước. Phương trình dưới đây biểu diễn sự thủy phân một nhóm acetate gắn với mạch polymer, không phải toàn bộ cơ chế phân hủy sinh học trong biển. Tốc độ phân hủy thực tế còn phụ thuộc độ xốp, nhiệt độ, dòng chảy, vi sinh vật và điều kiện môi trường. Bảng số liệu là mô phỏng cho các mẫu thử sau 36 tuần; các tỉ lệ khối lượng giảm được đặt trong khoảng phù hợp với kết quả 65–70% mà bài viết nêu.\nR−OCOCH3 + H2O → R−OH + CH3COOH\n[Bảng 1. Khối lượng các mẫu mô phỏng sau thử nghiệm 36 tuần: A – bọt CDA: ban đầu 100 g, còn lại 32 g, giảm 68%. B – bọt CDA: 150 g, còn lại 45 g, giảm 70%. C – CDA dạng đặc: 100 g, còn lại 90 g, giảm 10%. D – giấy đối chứng: 100 g, còn lại 40 g, giảm 60%.] [Hình 1. Biểu đồ cột so sánh khối lượng giảm (%): A – bọt CDA 68%, B – bọt CDA 70%, C – CDA dạng đặc 10%, D – giấy đối chứng 60%.]\nNguồn tham khảo: Tia Sáng: “Loại nhựa mới phân hủy sinh học trong đại dương nhanh hơn giấy” (26/10/2024). https://tiasang.com.vn/loai-nhua-moi-phan-huy-sinh-hoc-trong-dai-duong-nhanh-hon- giay-5037329.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "170 g"
+    },
+    {
+     "label": "B",
+     "text": "125 g"
+    },
+    {
+     "label": "C",
+     "text": "80 g"
+    },
+    {
+     "label": "D",
+     "text": "32 g"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ nội dung bài viết, vì sao việc bổ sung monomer chứa nhóm silyl ether được xem là một cách tiếp cận hữu ích đối với nhựa nhiệt rắn?",
+   "code": "DRIVE50DE31KHOAHOC-Q21",
+   "passage": "NHỰA NHIỆT RẮN PDCPD CÓ THỂ PHÂN HỦY VÀ TÁI CHẾ Nhựa nhiệt dẻo và nhựa nhiệt rắn có cách ứng xử khác nhau khi gia nhiệt. Nhựa nhiệt dẻo như polyethylene hoặc polypropylene có thể mềm ra, nóng chảy rồi được tạo hình lại. Ngược lại, nhựa nhiệt rắn hình thành mạng liên kết cộng hóa trị liên kết chéo giữa các mạch polymer; khi đã đóng rắn, vật liệu thường không nóng chảy trở lại mà có thể phân hủy hoặc cháy nếu gia nhiệt quá mạnh. Đặc tính này hữu ích với các chi tiết cần độ bền cơ học và chịu nhiệt, nhưng gây khó khăn khi tái chế sau khi hết vòng đời sử dụng.\nBài viết của Tia Sáng giới thiệu một phương pháp chế tạo polydicyclopentadiene (pDCPD) nhiệt rắn có thể phân hủy có kiểm soát. Nhóm nghiên cứu bổ sung các monomer chứa nhóm silyl ether vào hỗn hợp tiền chất trước khi đóng khuôn. Khi hàm lượng monomer này nằm trong khoảng 7,5–10% nguyên liệu tổng thể, vật liệu sau khi đóng rắn vẫn giữ được độ bền cơ học hữu ích. Khi tiếp xúc với ion fluoride, các liên kết silyl ether bị cắt, khiến mạng polymer mất tính toàn vẹn và chuyển thành dạng bột có thể hòa tan. Bột thu được sau đó được hòa tan trong dung dịch tiền chất để tạo ra pDCPD mới; theo bài viết, vật liệu tái tạo có tính chất gần giống vật liệu ban đầu.\nPhản ứng minh họa dưới đây mô tả giản lược sự cắt liên kết silyl ether bởi fluoride; nó không mô tả toàn bộ mạng polymer hay mọi bước của quá trình tái chế. Tỉ lệ monomer cần được tối ưu: quá ít có thể không tạo đủ vị trí phân cắt, còn quá nhiều có thể ảnh hưởng đến độ bền cơ học. Bảng số liệu là dữ liệu mô phỏng để so sánh bốn công thức; hiệu suất chuyển thành bột và độ bền được giả định nhằm xây dựng bài toán, không phải kết quả định lượng của bài báo.\nR−O−SiR3 + F− → R−O− + R3SiF\n[Bảng 2. Các công thức pDCPD mô phỏng theo hàm lượng monomer silyl ether: Mẫu A: tỉ lệ monomer 6%, độ bền cơ học còn lại 100%, tỉ lệ chuyển thành bột 35%. Mẫu B: 7,5%, 99%, 92%. Mẫu C: 10%, 98%, 95%. Mẫu D: 12%, 88%, 98%.] [Hình 2. Biểu đồ cột so sánh tỉ lệ chuyển thành bột (%): A 35%, B 92%, C 95%, D 98%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp hóa học mới để sản xuất nhựa cứng có khả năng phân hủy và tái chế” (4/8/2020). https://tiasang.com.vn/phuong-phap-hoa-hoc-moi-de-san-xuat-nhua-cung-co-kha-nang- phan-huy-va-tai-che-5025928.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nó tạo các vị trí liên kết có thể bị cắt khi tiếp xúc fluoride, giúp phân hủy vật liệu sau sử dụng mà vẫn giữ độ bền trong khoảng thành phần thích hợp."
+    },
+    {
+     "label": "B",
+     "text": "Nó biến pDCPD thành nhựa nhiệt dẻo có thể nóng chảy lại mà không cần phản ứng hóa học."
+    },
+    {
+     "label": "C",
+     "text": "Nó làm cho mọi liên kết cộng hóa trị trong polymer tự đứt ngay ở nhiệt độ phòng."
+    },
+    {
+     "label": "D",
+     "text": "Nó loại bỏ hoàn toàn nhu cầu thu hồi và xử lý vật liệu sau khi sử dụng."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, nếu xử lý 2,4 kg mẫu C và tỉ lệ chuyển thành bột đạt như bảng, khối lượng bột thu được là bao nhiêu?",
+   "code": "DRIVE50DE31KHOAHOC-Q22",
+   "passage": "NHỰA NHIỆT RẮN PDCPD CÓ THỂ PHÂN HỦY VÀ TÁI CHẾ Nhựa nhiệt dẻo và nhựa nhiệt rắn có cách ứng xử khác nhau khi gia nhiệt. Nhựa nhiệt dẻo như polyethylene hoặc polypropylene có thể mềm ra, nóng chảy rồi được tạo hình lại. Ngược lại, nhựa nhiệt rắn hình thành mạng liên kết cộng hóa trị liên kết chéo giữa các mạch polymer; khi đã đóng rắn, vật liệu thường không nóng chảy trở lại mà có thể phân hủy hoặc cháy nếu gia nhiệt quá mạnh. Đặc tính này hữu ích với các chi tiết cần độ bền cơ học và chịu nhiệt, nhưng gây khó khăn khi tái chế sau khi hết vòng đời sử dụng.\nBài viết của Tia Sáng giới thiệu một phương pháp chế tạo polydicyclopentadiene (pDCPD) nhiệt rắn có thể phân hủy có kiểm soát. Nhóm nghiên cứu bổ sung các monomer chứa nhóm silyl ether vào hỗn hợp tiền chất trước khi đóng khuôn. Khi hàm lượng monomer này nằm trong khoảng 7,5–10% nguyên liệu tổng thể, vật liệu sau khi đóng rắn vẫn giữ được độ bền cơ học hữu ích. Khi tiếp xúc với ion fluoride, các liên kết silyl ether bị cắt, khiến mạng polymer mất tính toàn vẹn và chuyển thành dạng bột có thể hòa tan. Bột thu được sau đó được hòa tan trong dung dịch tiền chất để tạo ra pDCPD mới; theo bài viết, vật liệu tái tạo có tính chất gần giống vật liệu ban đầu.\nPhản ứng minh họa dưới đây mô tả giản lược sự cắt liên kết silyl ether bởi fluoride; nó không mô tả toàn bộ mạng polymer hay mọi bước của quá trình tái chế. Tỉ lệ monomer cần được tối ưu: quá ít có thể không tạo đủ vị trí phân cắt, còn quá nhiều có thể ảnh hưởng đến độ bền cơ học. Bảng số liệu là dữ liệu mô phỏng để so sánh bốn công thức; hiệu suất chuyển thành bột và độ bền được giả định nhằm xây dựng bài toán, không phải kết quả định lượng của bài báo.\nR−O−SiR3 + F− → R−O− + R3SiF\n[Bảng 2. Các công thức pDCPD mô phỏng theo hàm lượng monomer silyl ether: Mẫu A: tỉ lệ monomer 6%, độ bền cơ học còn lại 100%, tỉ lệ chuyển thành bột 35%. Mẫu B: 7,5%, 99%, 92%. Mẫu C: 10%, 98%, 95%. Mẫu D: 12%, 88%, 98%.] [Hình 2. Biểu đồ cột so sánh tỉ lệ chuyển thành bột (%): A 35%, B 92%, C 95%, D 98%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp hóa học mới để sản xuất nhựa cứng có khả năng phân hủy và tái chế” (4/8/2020). https://tiasang.com.vn/phuong-phap-hoa-hoc-moi-de-san-xuat-nhua-cung-co-kha-nang- phan-huy-va-tai-che-5025928.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,40 kg"
+    },
+    {
+     "label": "B",
+     "text": "2,16 kg"
+    },
+    {
+     "label": "C",
+     "text": "1,92 kg"
+    },
+    {
+     "label": "D",
+     "text": "2,28 kg"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "tf",
+   "text": "Đánh giá các phát biểu sau về nhựa nhiệt rắn pDCPD.",
+   "code": "DRIVE50DE31KHOAHOC-Q23",
+   "passage": "NHỰA NHIỆT RẮN PDCPD CÓ THỂ PHÂN HỦY VÀ TÁI CHẾ Nhựa nhiệt dẻo và nhựa nhiệt rắn có cách ứng xử khác nhau khi gia nhiệt. Nhựa nhiệt dẻo như polyethylene hoặc polypropylene có thể mềm ra, nóng chảy rồi được tạo hình lại. Ngược lại, nhựa nhiệt rắn hình thành mạng liên kết cộng hóa trị liên kết chéo giữa các mạch polymer; khi đã đóng rắn, vật liệu thường không nóng chảy trở lại mà có thể phân hủy hoặc cháy nếu gia nhiệt quá mạnh. Đặc tính này hữu ích với các chi tiết cần độ bền cơ học và chịu nhiệt, nhưng gây khó khăn khi tái chế sau khi hết vòng đời sử dụng.\nBài viết của Tia Sáng giới thiệu một phương pháp chế tạo polydicyclopentadiene (pDCPD) nhiệt rắn có thể phân hủy có kiểm soát. Nhóm nghiên cứu bổ sung các monomer chứa nhóm silyl ether vào hỗn hợp tiền chất trước khi đóng khuôn. Khi hàm lượng monomer này nằm trong khoảng 7,5–10% nguyên liệu tổng thể, vật liệu sau khi đóng rắn vẫn giữ được độ bền cơ học hữu ích. Khi tiếp xúc với ion fluoride, các liên kết silyl ether bị cắt, khiến mạng polymer mất tính toàn vẹn và chuyển thành dạng bột có thể hòa tan. Bột thu được sau đó được hòa tan trong dung dịch tiền chất để tạo ra pDCPD mới; theo bài viết, vật liệu tái tạo có tính chất gần giống vật liệu ban đầu.\nPhản ứng minh họa dưới đây mô tả giản lược sự cắt liên kết silyl ether bởi fluoride; nó không mô tả toàn bộ mạng polymer hay mọi bước của quá trình tái chế. Tỉ lệ monomer cần được tối ưu: quá ít có thể không tạo đủ vị trí phân cắt, còn quá nhiều có thể ảnh hưởng đến độ bền cơ học. Bảng số liệu là dữ liệu mô phỏng để so sánh bốn công thức; hiệu suất chuyển thành bột và độ bền được giả định nhằm xây dựng bài toán, không phải kết quả định lượng của bài báo.\nR−O−SiR3 + F− → R−O− + R3SiF\n[Bảng 2. Các công thức pDCPD mô phỏng theo hàm lượng monomer silyl ether: Mẫu A: tỉ lệ monomer 6%, độ bền cơ học còn lại 100%, tỉ lệ chuyển thành bột 35%. Mẫu B: 7,5%, 99%, 92%. Mẫu C: 10%, 98%, 95%. Mẫu D: 12%, 88%, 98%.] [Hình 2. Biểu đồ cột so sánh tỉ lệ chuyển thành bột (%): A 35%, B 92%, C 95%, D 98%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp hóa học mới để sản xuất nhựa cứng có khả năng phân hủy và tái chế” (4/8/2020). https://tiasang.com.vn/phuong-phap-hoa-hoc-moi-de-san-xuat-nhua-cung-co-kha-nang- phan-huy-va-tai-che-5025928.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nhựa nhiệt rắn thường khó nóng chảy trở lại vì các mạch polymer liên kết chéo bằng liên kết cộng hóa trị.",
+    "pDCPD được mô tả trong bài là một loại nhựa nhiệt rắn.",
+    "Nhóm nghiên cứu cho biết chỉ có ion fluoride mới có thể phá vỡ liên kết silyl ether.",
+    "Tăng hàm lượng monomer silyl ether luôn làm độ bền cơ học tăng lên."
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần xử lý lô 3,0 kg pDCPD và yêu cầu độ bền cơ học còn lại ít nhất 95%. Theo Bảng 2, công thức nào cho khối lượng bột thu hồi lớn nhất trong các công thức đáp ứng yêu cầu?",
+   "code": "DRIVE50DE31KHOAHOC-Q24",
+   "passage": "NHỰA NHIỆT RẮN PDCPD CÓ THỂ PHÂN HỦY VÀ TÁI CHẾ Nhựa nhiệt dẻo và nhựa nhiệt rắn có cách ứng xử khác nhau khi gia nhiệt. Nhựa nhiệt dẻo như polyethylene hoặc polypropylene có thể mềm ra, nóng chảy rồi được tạo hình lại. Ngược lại, nhựa nhiệt rắn hình thành mạng liên kết cộng hóa trị liên kết chéo giữa các mạch polymer; khi đã đóng rắn, vật liệu thường không nóng chảy trở lại mà có thể phân hủy hoặc cháy nếu gia nhiệt quá mạnh. Đặc tính này hữu ích với các chi tiết cần độ bền cơ học và chịu nhiệt, nhưng gây khó khăn khi tái chế sau khi hết vòng đời sử dụng.\nBài viết của Tia Sáng giới thiệu một phương pháp chế tạo polydicyclopentadiene (pDCPD) nhiệt rắn có thể phân hủy có kiểm soát. Nhóm nghiên cứu bổ sung các monomer chứa nhóm silyl ether vào hỗn hợp tiền chất trước khi đóng khuôn. Khi hàm lượng monomer này nằm trong khoảng 7,5–10% nguyên liệu tổng thể, vật liệu sau khi đóng rắn vẫn giữ được độ bền cơ học hữu ích. Khi tiếp xúc với ion fluoride, các liên kết silyl ether bị cắt, khiến mạng polymer mất tính toàn vẹn và chuyển thành dạng bột có thể hòa tan. Bột thu được sau đó được hòa tan trong dung dịch tiền chất để tạo ra pDCPD mới; theo bài viết, vật liệu tái tạo có tính chất gần giống vật liệu ban đầu.\nPhản ứng minh họa dưới đây mô tả giản lược sự cắt liên kết silyl ether bởi fluoride; nó không mô tả toàn bộ mạng polymer hay mọi bước của quá trình tái chế. Tỉ lệ monomer cần được tối ưu: quá ít có thể không tạo đủ vị trí phân cắt, còn quá nhiều có thể ảnh hưởng đến độ bền cơ học. Bảng số liệu là dữ liệu mô phỏng để so sánh bốn công thức; hiệu suất chuyển thành bột và độ bền được giả định nhằm xây dựng bài toán, không phải kết quả định lượng của bài báo.\nR−O−SiR3 + F− → R−O− + R3SiF\n[Bảng 2. Các công thức pDCPD mô phỏng theo hàm lượng monomer silyl ether: Mẫu A: tỉ lệ monomer 6%, độ bền cơ học còn lại 100%, tỉ lệ chuyển thành bột 35%. Mẫu B: 7,5%, 99%, 92%. Mẫu C: 10%, 98%, 95%. Mẫu D: 12%, 88%, 98%.] [Hình 2. Biểu đồ cột so sánh tỉ lệ chuyển thành bột (%): A 35%, B 92%, C 95%, D 98%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp hóa học mới để sản xuất nhựa cứng có khả năng phân hủy và tái chế” (4/8/2020). https://tiasang.com.vn/phuong-phap-hoa-hoc-moi-de-san-xuat-nhua-cung-co-kha-nang- phan-huy-va-tai-che-5025928.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A, thu 1,05 kg"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B, thu 2,76 kg"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu D, thu 2,94 kg"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu C, thu 2,85 kg"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong phương pháp được giới thiệu, hàm lượng monomer silyl ether thích hợp nằm trong khoảng [[1]]. Khi tiếp xúc với [[2]], liên kết silyl ether bị cắt khiến pDCPD chuyển thành [[3]], sau đó có thể hòa tan trong dung dịch tiền chất để tạo vật liệu mới.",
+   "code": "DRIVE50DE31KHOAHOC-Q25",
+   "passage": "NHỰA NHIỆT RẮN PDCPD CÓ THỂ PHÂN HỦY VÀ TÁI CHẾ Nhựa nhiệt dẻo và nhựa nhiệt rắn có cách ứng xử khác nhau khi gia nhiệt. Nhựa nhiệt dẻo như polyethylene hoặc polypropylene có thể mềm ra, nóng chảy rồi được tạo hình lại. Ngược lại, nhựa nhiệt rắn hình thành mạng liên kết cộng hóa trị liên kết chéo giữa các mạch polymer; khi đã đóng rắn, vật liệu thường không nóng chảy trở lại mà có thể phân hủy hoặc cháy nếu gia nhiệt quá mạnh. Đặc tính này hữu ích với các chi tiết cần độ bền cơ học và chịu nhiệt, nhưng gây khó khăn khi tái chế sau khi hết vòng đời sử dụng.\nBài viết của Tia Sáng giới thiệu một phương pháp chế tạo polydicyclopentadiene (pDCPD) nhiệt rắn có thể phân hủy có kiểm soát. Nhóm nghiên cứu bổ sung các monomer chứa nhóm silyl ether vào hỗn hợp tiền chất trước khi đóng khuôn. Khi hàm lượng monomer này nằm trong khoảng 7,5–10% nguyên liệu tổng thể, vật liệu sau khi đóng rắn vẫn giữ được độ bền cơ học hữu ích. Khi tiếp xúc với ion fluoride, các liên kết silyl ether bị cắt, khiến mạng polymer mất tính toàn vẹn và chuyển thành dạng bột có thể hòa tan. Bột thu được sau đó được hòa tan trong dung dịch tiền chất để tạo ra pDCPD mới; theo bài viết, vật liệu tái tạo có tính chất gần giống vật liệu ban đầu.\nPhản ứng minh họa dưới đây mô tả giản lược sự cắt liên kết silyl ether bởi fluoride; nó không mô tả toàn bộ mạng polymer hay mọi bước của quá trình tái chế. Tỉ lệ monomer cần được tối ưu: quá ít có thể không tạo đủ vị trí phân cắt, còn quá nhiều có thể ảnh hưởng đến độ bền cơ học. Bảng số liệu là dữ liệu mô phỏng để so sánh bốn công thức; hiệu suất chuyển thành bột và độ bền được giả định nhằm xây dựng bài toán, không phải kết quả định lượng của bài báo.\nR−O−SiR3 + F− → R−O− + R3SiF\n[Bảng 2. Các công thức pDCPD mô phỏng theo hàm lượng monomer silyl ether: Mẫu A: tỉ lệ monomer 6%, độ bền cơ học còn lại 100%, tỉ lệ chuyển thành bột 35%. Mẫu B: 7,5%, 99%, 92%. Mẫu C: 10%, 98%, 95%. Mẫu D: 12%, 88%, 98%.] [Hình 2. Biểu đồ cột so sánh tỉ lệ chuyển thành bột (%): A 35%, B 92%, C 95%, D 98%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp hóa học mới để sản xuất nhựa cứng có khả năng phân hủy và tái chế” (4/8/2020). https://tiasang.com.vn/phuong-phap-hoa-hoc-moi-de-san-xuat-nhua-cung-co-kha-nang- phan-huy-va-tai-che-5025928.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "7,5–10%",
+    "ion fluoride",
+    "dạng bột",
+    "nóng chảy thuận nghịch",
+    "polyethylene"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào mô tả chính xác nhất giới hạn của phương pháp tái chế PET được giới thiệu trong bài viết?",
+   "code": "DRIVE50DE31KHOAHOC-Q26",
+   "passage": "TÁI CHẾ PET BẰNG ĐIỆN VÀ THU HỒI CÁC ĐƠN VỊ CẤU TẠO Polyethylene terephthalate (PET) là polymer polyester được sử dụng phổ biến trong chai nước giải khát, bao bì, vỉ thuốc và một số loại sợi dệt. Mỗi mắt xích lặp lại của PET chứa liên kết ester, nhưng việc thu hồi nguyên liệu ban đầu từ polymer không đơn giản. Tái chế cơ học thường nghiền, nung chảy và tạo hình lại nhựa; cách này hữu ích nhưng có thể làm thay đổi tính chất vật liệu và không nhất thiết thu được các monomer đủ tinh khiết để sản xuất PET mới. Bài viết của Tia Sáng giới thiệu một hướng tiếp cận khác: dùng điện và xúc tác hữu cơ điện hóa để thúc đẩy quá trình cắt mạch PET.\nTrong nghiên cứu được mô tả, nhựa PET được nghiền nhỏ rồi trộn với dung dịch có chứa một chất trung gian dạng muối [N-DMBI]+. Khi đặt điện áp, chất trung gian nhận electron và có thể chuyển electron cho PET, tạo trạng thái trung gian hoạt hóa khiến các hạt polymer bị tách thành những khối cấu trúc cơ bản. Nhóm nghiên cứu đã phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm, quan sát dung dịch đổi màu trong quá trình phản ứng và thu hồi được các đơn vị phân tử để sử dụng lại. Tuy vậy, bài viết nhấn mạnh rằng cần tiếp tục tối ưu hóa và mở rộng quy mô trước khi phương pháp có thể xử lý lượng rác thải công nghiệp lớn.\nĐể xây dựng bài toán cân bằng vật chất, phần câu hỏi sử dụng một mô hình thủy phân lý tưởng hóa liên kết ester của PET: một mắt xích có công thức C10H8O4 phản ứng với hai phân tử nước tạo terephthalic acid (C8H6O4, TPA) và ethylene glycol (C2H6O2, EG). Đây là mô hình quy đổi lượng monomer và nước, không khẳng định nghiên cứu điện hóa trong bài báo diễn ra theo cơ chế thủy phân thông thường. Lấy khối lượng mol mắt xích C10H8O4 là 192 g/mol, TPA là 166 g/mol, nước là 18 g/mol và EG là 62 g/mol. Bảng số liệu mô phỏng nêu khối lượng PET, nước cấp, mức chuyển hóa mục tiêu, hiệu suất thu hồi sản phẩm thô và độ tinh khiết TPA; khi nước không đủ, lượng PET thực sự chuyển hóa còn bị giới hạn bởi tỉ lệ phản ứng.\nC10H8O4 + 2H2O → C8H6O4 + C2H6O2 Phương trình thủy phân chỉ là mô hình cân bằng vật chất lý tưởng để quy đổi mắt xích PET thành TPA và EG, không mô tả đầy đủ cơ chế điện hóa một electron của nghiên cứu được bài Tia Sáng giới thiệu.\n[Bảng 3. Các mẻ PET và thông số mô phỏng của quy trình thu hồi TPA: Mẻ P: m(PET) cấp 40 mg, m(H2O) cấp 9 mg, chuyển hóa mục tiêu 80%, hiệu suất thu hồi sản phẩm thô 75%, độ tinh khiết TPA 96%, thời gian 3 h. Mẻ Q: 50 mg, 8 mg, 90%, 80%, 95%, 4 h. Mẻ R: 60 mg, 12 mg, 90%, 85%, 96%, 5 h. Mẻ S: 40 mg, 7 mg, 75%, 70%, 98%, 2 h.] [Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi sản phẩm thô (%): P 75%, Q 80%, R 85%, S 70%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp mới để tái chế một số loại nhựa phổ biến” (21/9/2023). https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien- 4967954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nghiên cứu đã chứng minh có thể xử lý hàng tấn PET mỗi ngày trong nhà máy thương mại."
+    },
+    {
+     "label": "B",
+     "text": "Phương pháp chỉ dùng nhiệt để nấu chảy PET rồi ép thành chai mới."
+    },
+    {
+     "label": "C",
+     "text": "Nghiên cứu ở quy mô phòng thí nghiệm cho thấy điện và chất trung gian có thể hỗ trợ phân cắt PET; khả năng mở rộng công nghiệp vẫn cần được nghiên cứu thêm."
+    },
+    {
+     "label": "D",
+     "text": "PET không chứa liên kết ester nên không thể phân cắt thành các đơn vị phân tử."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mẻ P, khối lượng TPA tinh khiết thu được là bao nhiêu?",
+   "code": "DRIVE50DE31KHOAHOC-Q27",
+   "passage": "TÁI CHẾ PET BẰNG ĐIỆN VÀ THU HỒI CÁC ĐƠN VỊ CẤU TẠO Polyethylene terephthalate (PET) là polymer polyester được sử dụng phổ biến trong chai nước giải khát, bao bì, vỉ thuốc và một số loại sợi dệt. Mỗi mắt xích lặp lại của PET chứa liên kết ester, nhưng việc thu hồi nguyên liệu ban đầu từ polymer không đơn giản. Tái chế cơ học thường nghiền, nung chảy và tạo hình lại nhựa; cách này hữu ích nhưng có thể làm thay đổi tính chất vật liệu và không nhất thiết thu được các monomer đủ tinh khiết để sản xuất PET mới. Bài viết của Tia Sáng giới thiệu một hướng tiếp cận khác: dùng điện và xúc tác hữu cơ điện hóa để thúc đẩy quá trình cắt mạch PET.\nTrong nghiên cứu được mô tả, nhựa PET được nghiền nhỏ rồi trộn với dung dịch có chứa một chất trung gian dạng muối [N-DMBI]+. Khi đặt điện áp, chất trung gian nhận electron và có thể chuyển electron cho PET, tạo trạng thái trung gian hoạt hóa khiến các hạt polymer bị tách thành những khối cấu trúc cơ bản. Nhóm nghiên cứu đã phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm, quan sát dung dịch đổi màu trong quá trình phản ứng và thu hồi được các đơn vị phân tử để sử dụng lại. Tuy vậy, bài viết nhấn mạnh rằng cần tiếp tục tối ưu hóa và mở rộng quy mô trước khi phương pháp có thể xử lý lượng rác thải công nghiệp lớn.\nĐể xây dựng bài toán cân bằng vật chất, phần câu hỏi sử dụng một mô hình thủy phân lý tưởng hóa liên kết ester của PET: một mắt xích có công thức C10H8O4 phản ứng với hai phân tử nước tạo terephthalic acid (C8H6O4, TPA) và ethylene glycol (C2H6O2, EG). Đây là mô hình quy đổi lượng monomer và nước, không khẳng định nghiên cứu điện hóa trong bài báo diễn ra theo cơ chế thủy phân thông thường. Lấy khối lượng mol mắt xích C10H8O4 là 192 g/mol, TPA là 166 g/mol, nước là 18 g/mol và EG là 62 g/mol. Bảng số liệu mô phỏng nêu khối lượng PET, nước cấp, mức chuyển hóa mục tiêu, hiệu suất thu hồi sản phẩm thô và độ tinh khiết TPA; khi nước không đủ, lượng PET thực sự chuyển hóa còn bị giới hạn bởi tỉ lệ phản ứng.\nC10H8O4 + 2H2O → C8H6O4 + C2H6O2 Phương trình thủy phân chỉ là mô hình cân bằng vật chất lý tưởng để quy đổi mắt xích PET thành TPA và EG, không mô tả đầy đủ cơ chế điện hóa một electron của nghiên cứu được bài Tia Sáng giới thiệu.\n[Bảng 3. Các mẻ PET và thông số mô phỏng của quy trình thu hồi TPA: Mẻ P: m(PET) cấp 40 mg, m(H2O) cấp 9 mg, chuyển hóa mục tiêu 80%, hiệu suất thu hồi sản phẩm thô 75%, độ tinh khiết TPA 96%, thời gian 3 h. Mẻ Q: 50 mg, 8 mg, 90%, 80%, 95%, 4 h. Mẻ R: 60 mg, 12 mg, 90%, 85%, 96%, 5 h. Mẻ S: 40 mg, 7 mg, 75%, 70%, 98%, 2 h.] [Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi sản phẩm thô (%): P 75%, Q 80%, R 85%, S 70%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp mới để tái chế một số loại nhựa phổ biến” (21/9/2023). https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien- 4967954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "19,92 mg"
+    },
+    {
+     "label": "B",
+     "text": "20,75 mg"
+    },
+    {
+     "label": "C",
+     "text": "27,67 mg"
+    },
+    {
+     "label": "D",
+     "text": "32,00 mg"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẻ R. Giả sử mức chuyển hóa mục tiêu đạt được nếu nước không giới hạn. Khối lượng TPA tinh khiết thu được sau khi xét đồng thời lượng nước cấp, hiệu suất thu hồi và độ tinh khiết là bao nhiêu?",
+   "code": "DRIVE50DE31KHOAHOC-Q28",
+   "passage": "TÁI CHẾ PET BẰNG ĐIỆN VÀ THU HỒI CÁC ĐƠN VỊ CẤU TẠO Polyethylene terephthalate (PET) là polymer polyester được sử dụng phổ biến trong chai nước giải khát, bao bì, vỉ thuốc và một số loại sợi dệt. Mỗi mắt xích lặp lại của PET chứa liên kết ester, nhưng việc thu hồi nguyên liệu ban đầu từ polymer không đơn giản. Tái chế cơ học thường nghiền, nung chảy và tạo hình lại nhựa; cách này hữu ích nhưng có thể làm thay đổi tính chất vật liệu và không nhất thiết thu được các monomer đủ tinh khiết để sản xuất PET mới. Bài viết của Tia Sáng giới thiệu một hướng tiếp cận khác: dùng điện và xúc tác hữu cơ điện hóa để thúc đẩy quá trình cắt mạch PET.\nTrong nghiên cứu được mô tả, nhựa PET được nghiền nhỏ rồi trộn với dung dịch có chứa một chất trung gian dạng muối [N-DMBI]+. Khi đặt điện áp, chất trung gian nhận electron và có thể chuyển electron cho PET, tạo trạng thái trung gian hoạt hóa khiến các hạt polymer bị tách thành những khối cấu trúc cơ bản. Nhóm nghiên cứu đã phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm, quan sát dung dịch đổi màu trong quá trình phản ứng và thu hồi được các đơn vị phân tử để sử dụng lại. Tuy vậy, bài viết nhấn mạnh rằng cần tiếp tục tối ưu hóa và mở rộng quy mô trước khi phương pháp có thể xử lý lượng rác thải công nghiệp lớn.\nĐể xây dựng bài toán cân bằng vật chất, phần câu hỏi sử dụng một mô hình thủy phân lý tưởng hóa liên kết ester của PET: một mắt xích có công thức C10H8O4 phản ứng với hai phân tử nước tạo terephthalic acid (C8H6O4, TPA) và ethylene glycol (C2H6O2, EG). Đây là mô hình quy đổi lượng monomer và nước, không khẳng định nghiên cứu điện hóa trong bài báo diễn ra theo cơ chế thủy phân thông thường. Lấy khối lượng mol mắt xích C10H8O4 là 192 g/mol, TPA là 166 g/mol, nước là 18 g/mol và EG là 62 g/mol. Bảng số liệu mô phỏng nêu khối lượng PET, nước cấp, mức chuyển hóa mục tiêu, hiệu suất thu hồi sản phẩm thô và độ tinh khiết TPA; khi nước không đủ, lượng PET thực sự chuyển hóa còn bị giới hạn bởi tỉ lệ phản ứng.\nC10H8O4 + 2H2O → C8H6O4 + C2H6O2 Phương trình thủy phân chỉ là mô hình cân bằng vật chất lý tưởng để quy đổi mắt xích PET thành TPA và EG, không mô tả đầy đủ cơ chế điện hóa một electron của nghiên cứu được bài Tia Sáng giới thiệu.\n[Bảng 3. Các mẻ PET và thông số mô phỏng của quy trình thu hồi TPA: Mẻ P: m(PET) cấp 40 mg, m(H2O) cấp 9 mg, chuyển hóa mục tiêu 80%, hiệu suất thu hồi sản phẩm thô 75%, độ tinh khiết TPA 96%, thời gian 3 h. Mẻ Q: 50 mg, 8 mg, 90%, 80%, 95%, 4 h. Mẻ R: 60 mg, 12 mg, 90%, 85%, 96%, 5 h. Mẻ S: 40 mg, 7 mg, 75%, 70%, 98%, 2 h.] [Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi sản phẩm thô (%): P 75%, Q 80%, R 85%, S 70%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp mới để tái chế một số loại nhựa phổ biến” (21/9/2023). https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien- 4967954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "39,7 mg"
+    },
+    {
+     "label": "B",
+     "text": "38,1 mg"
+    },
+    {
+     "label": "C",
+     "text": "46,7 mg"
+    },
+    {
+     "label": "D",
+     "text": "36,9 mg"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mẻ R và phương trình mô hình, đánh giá các phát biểu sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q29",
+   "passage": "TÁI CHẾ PET BẰNG ĐIỆN VÀ THU HỒI CÁC ĐƠN VỊ CẤU TẠO Polyethylene terephthalate (PET) là polymer polyester được sử dụng phổ biến trong chai nước giải khát, bao bì, vỉ thuốc và một số loại sợi dệt. Mỗi mắt xích lặp lại của PET chứa liên kết ester, nhưng việc thu hồi nguyên liệu ban đầu từ polymer không đơn giản. Tái chế cơ học thường nghiền, nung chảy và tạo hình lại nhựa; cách này hữu ích nhưng có thể làm thay đổi tính chất vật liệu và không nhất thiết thu được các monomer đủ tinh khiết để sản xuất PET mới. Bài viết của Tia Sáng giới thiệu một hướng tiếp cận khác: dùng điện và xúc tác hữu cơ điện hóa để thúc đẩy quá trình cắt mạch PET.\nTrong nghiên cứu được mô tả, nhựa PET được nghiền nhỏ rồi trộn với dung dịch có chứa một chất trung gian dạng muối [N-DMBI]+. Khi đặt điện áp, chất trung gian nhận electron và có thể chuyển electron cho PET, tạo trạng thái trung gian hoạt hóa khiến các hạt polymer bị tách thành những khối cấu trúc cơ bản. Nhóm nghiên cứu đã phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm, quan sát dung dịch đổi màu trong quá trình phản ứng và thu hồi được các đơn vị phân tử để sử dụng lại. Tuy vậy, bài viết nhấn mạnh rằng cần tiếp tục tối ưu hóa và mở rộng quy mô trước khi phương pháp có thể xử lý lượng rác thải công nghiệp lớn.\nĐể xây dựng bài toán cân bằng vật chất, phần câu hỏi sử dụng một mô hình thủy phân lý tưởng hóa liên kết ester của PET: một mắt xích có công thức C10H8O4 phản ứng với hai phân tử nước tạo terephthalic acid (C8H6O4, TPA) và ethylene glycol (C2H6O2, EG). Đây là mô hình quy đổi lượng monomer và nước, không khẳng định nghiên cứu điện hóa trong bài báo diễn ra theo cơ chế thủy phân thông thường. Lấy khối lượng mol mắt xích C10H8O4 là 192 g/mol, TPA là 166 g/mol, nước là 18 g/mol và EG là 62 g/mol. Bảng số liệu mô phỏng nêu khối lượng PET, nước cấp, mức chuyển hóa mục tiêu, hiệu suất thu hồi sản phẩm thô và độ tinh khiết TPA; khi nước không đủ, lượng PET thực sự chuyển hóa còn bị giới hạn bởi tỉ lệ phản ứng.\nC10H8O4 + 2H2O → C8H6O4 + C2H6O2 Phương trình thủy phân chỉ là mô hình cân bằng vật chất lý tưởng để quy đổi mắt xích PET thành TPA và EG, không mô tả đầy đủ cơ chế điện hóa một electron của nghiên cứu được bài Tia Sáng giới thiệu.\n[Bảng 3. Các mẻ PET và thông số mô phỏng của quy trình thu hồi TPA: Mẻ P: m(PET) cấp 40 mg, m(H2O) cấp 9 mg, chuyển hóa mục tiêu 80%, hiệu suất thu hồi sản phẩm thô 75%, độ tinh khiết TPA 96%, thời gian 3 h. Mẻ Q: 50 mg, 8 mg, 90%, 80%, 95%, 4 h. Mẻ R: 60 mg, 12 mg, 90%, 85%, 96%, 5 h. Mẻ S: 40 mg, 7 mg, 75%, 70%, 98%, 2 h.] [Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi sản phẩm thô (%): P 75%, Q 80%, R 85%, S 70%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp mới để tái chế một số loại nhựa phổ biến” (21/9/2023). https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien- 4967954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng PET thực sự chuyển hóa theo mức mục tiêu là 54 mg.",
+    "Lượng nước cần cho 54 mg PET là 10,125 mg, nhỏ hơn lượng nước cấp nên nước không phải chất giới hạn.",
+    "Khối lượng TPA tinh khiết bằng khối lượng sản phẩm thô chia cho 0,96.",
+    "Khối lượng 46,6875 mg là lượng TPA tinh khiết cuối cùng sau khi đã tính cả hiệu suất thu hồi và độ tinh khiết."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nXét mẻ Q. Lượng PET chuyển hóa theo mục tiêu là 45,0 mg, nhưng nước là chất giới hạn và chỉ cho phép chuyển hóa tối đa [[1]] PET. Sau khi áp dụng hiệu suất thu hồi và độ tinh khiết trong bảng, khối lượng TPA tinh khiết thu được xấp xỉ [[2]].",
+   "code": "DRIVE50DE31KHOAHOC-Q30",
+   "passage": "TÁI CHẾ PET BẰNG ĐIỆN VÀ THU HỒI CÁC ĐƠN VỊ CẤU TẠO Polyethylene terephthalate (PET) là polymer polyester được sử dụng phổ biến trong chai nước giải khát, bao bì, vỉ thuốc và một số loại sợi dệt. Mỗi mắt xích lặp lại của PET chứa liên kết ester, nhưng việc thu hồi nguyên liệu ban đầu từ polymer không đơn giản. Tái chế cơ học thường nghiền, nung chảy và tạo hình lại nhựa; cách này hữu ích nhưng có thể làm thay đổi tính chất vật liệu và không nhất thiết thu được các monomer đủ tinh khiết để sản xuất PET mới. Bài viết của Tia Sáng giới thiệu một hướng tiếp cận khác: dùng điện và xúc tác hữu cơ điện hóa để thúc đẩy quá trình cắt mạch PET.\nTrong nghiên cứu được mô tả, nhựa PET được nghiền nhỏ rồi trộn với dung dịch có chứa một chất trung gian dạng muối [N-DMBI]+. Khi đặt điện áp, chất trung gian nhận electron và có thể chuyển electron cho PET, tạo trạng thái trung gian hoạt hóa khiến các hạt polymer bị tách thành những khối cấu trúc cơ bản. Nhóm nghiên cứu đã phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm, quan sát dung dịch đổi màu trong quá trình phản ứng và thu hồi được các đơn vị phân tử để sử dụng lại. Tuy vậy, bài viết nhấn mạnh rằng cần tiếp tục tối ưu hóa và mở rộng quy mô trước khi phương pháp có thể xử lý lượng rác thải công nghiệp lớn.\nĐể xây dựng bài toán cân bằng vật chất, phần câu hỏi sử dụng một mô hình thủy phân lý tưởng hóa liên kết ester của PET: một mắt xích có công thức C10H8O4 phản ứng với hai phân tử nước tạo terephthalic acid (C8H6O4, TPA) và ethylene glycol (C2H6O2, EG). Đây là mô hình quy đổi lượng monomer và nước, không khẳng định nghiên cứu điện hóa trong bài báo diễn ra theo cơ chế thủy phân thông thường. Lấy khối lượng mol mắt xích C10H8O4 là 192 g/mol, TPA là 166 g/mol, nước là 18 g/mol và EG là 62 g/mol. Bảng số liệu mô phỏng nêu khối lượng PET, nước cấp, mức chuyển hóa mục tiêu, hiệu suất thu hồi sản phẩm thô và độ tinh khiết TPA; khi nước không đủ, lượng PET thực sự chuyển hóa còn bị giới hạn bởi tỉ lệ phản ứng.\nC10H8O4 + 2H2O → C8H6O4 + C2H6O2 Phương trình thủy phân chỉ là mô hình cân bằng vật chất lý tưởng để quy đổi mắt xích PET thành TPA và EG, không mô tả đầy đủ cơ chế điện hóa một electron của nghiên cứu được bài Tia Sáng giới thiệu.\n[Bảng 3. Các mẻ PET và thông số mô phỏng của quy trình thu hồi TPA: Mẻ P: m(PET) cấp 40 mg, m(H2O) cấp 9 mg, chuyển hóa mục tiêu 80%, hiệu suất thu hồi sản phẩm thô 75%, độ tinh khiết TPA 96%, thời gian 3 h. Mẻ Q: 50 mg, 8 mg, 90%, 80%, 95%, 4 h. Mẻ R: 60 mg, 12 mg, 90%, 85%, 96%, 5 h. Mẻ S: 40 mg, 7 mg, 75%, 70%, 98%, 2 h.] [Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi sản phẩm thô (%): P 75%, Q 80%, R 85%, S 70%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp mới để tái chế một số loại nhựa phổ biến” (21/9/2023). https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien- 4967954.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "42,7 mg",
+    "45,0 mg",
+    "28,0 mg",
+    "31,0 mg",
+    "nước",
+    "PET"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Điểm khác biệt quan trọng giữa đột biến mới ở tế bào mầm và đột biến ở tế bào sinh dưỡng là",
+   "code": "DRIVE50DE31KHOAHOC-Q31",
+   "passage": "ĐỘT BIẾN MỚI Ở TẾ BÀO MẦM: DẤU VẾT CỦA DIOXIN TRONG HỆ GENE Đột biến mới dòng tế bào mầm (de novo germline mutation) xảy ra trong quá trình phân bào ở tế bào sinh dục của bố mẹ, khác với đột biến tế bào sinh dưỡng (soma) xảy ra trong quá trình phát triển phôi. Giải trình tự hệ gene các gia đình nạn nhân dioxin, các nhà nghiên cứu Việt Nam phát hiện những đột biến mới ở tế bào mầm của người bố bị phơi nhiễm, và các đột biến này đã di truyền sang con. Tổng hợp từ 9 gia đình, nghiên cứu ghi nhận các loại đột biến ở Bảng 1.\nDioxin là nhóm chất độc bền vững trong môi trường, tích lũy trong mô mỡ của sinh vật và đi theo chuỗi thức ăn. Chất này có thể ảnh hưởng đến cơ thể qua nhiều con đường, trong đó có nguy cơ làm tăng sai hỏng DNA. Đột biến de novo là đột biến mới xuất hiện ở tế bào mầm (tinh trùng hoặc trứng) của bố mẹ, nên có ở con mà không có ở cả bố lẫn mẹ. Loại đột biến này thường được phát hiện bằng cách giải trình tự hệ gene của cả gia đình rồi so sánh bộ gene của con với bố mẹ.\nSố đột biến de novo ở mỗi người thường rất nhỏ so với kích thước bộ gene, vì phần lớn sai hỏng DNA được các cơ chế sửa chữa khắc phục. Vì vậy, muốn xác định tác nhân môi trường có làm tăng số đột biến hay không, các nhà nghiên cứu phải so sánh nhiều gia đình ở nhóm phơi nhiễm và nhóm đối chứng, đồng thời kiểm soát các yếu tố gây nhiễu như tuổi của người bố, vì tuổi cha càng cao thì số đột biến ở tinh trùng càng nhiều. Mô phỏng dưới đây chỉ nhằm luyện kĩ năng đọc số liệu, không phải kết quả nghiên cứu thật.\nPhân tích thống kê thường dựa trên số đột biến trung bình của mỗi nhóm cùng độ lệch giữa các gia đình. Nếu độ lệch lớn thì cần nhiều gia đình hơn mới kết luận được. Ngoài ra, cần phân biệt đột biến de novo với đột biến soma xuất hiện sau khi phôi hình thành, vì loại\nsau chỉ có ở một phần cơ thể và không được truyền cho thế hệ kế tiếp. Đột biến ở tế bào mầm mới có thể di truyền, nên có ý nghĩa tiến hóa lâu dài hơn nhiều.\nSố lượng đột biến theo bài báo; các giả thiết ở câu 4 (xác suất tinh trùng mang đột biến) do người biên soạn đặt ra.\n[Bảng 1. Các đột biến mới ghi nhận trong nghiên cứu (9 gia đình): Đột biến điểm 846; Chèn hoặc mất đoạn nhỏ 25; Thay đổi cấu trúc 4; Mất đoạn lớn 1.]\nNguồn tham khảo: Tia Sáng: “Dioxin ảnh hưởng lên toàn bộ hệ gene người” https://tiasang.com.vn/dioxin-anh-huong-len-toan-bo-he-gene-nguoi-5023734.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "đột biến ở tế bào sinh dưỡng luôn di truyền qua sinh sản hữu tính"
+    },
+    {
+     "label": "B",
+     "text": "đột biến ở tế bào mầm luôn gây chết ngay"
+    },
+    {
+     "label": "C",
+     "text": "đột biến ở tế bào mầm có thể truyền cho thế hệ con"
+    },
+    {
+     "label": "D",
+     "text": "đột biến ở tế bào mầm chỉ xảy ra ở thực vật"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, đột biến điểm chiếm tỉ lệ xấp xỉ bao nhiêu trong tổng số đột biến mới được ghi nhận?",
+   "code": "DRIVE50DE31KHOAHOC-Q32",
+   "passage": "ĐỘT BIẾN MỚI Ở TẾ BÀO MẦM: DẤU VẾT CỦA DIOXIN TRONG HỆ GENE Đột biến mới dòng tế bào mầm (de novo germline mutation) xảy ra trong quá trình phân bào ở tế bào sinh dục của bố mẹ, khác với đột biến tế bào sinh dưỡng (soma) xảy ra trong quá trình phát triển phôi. Giải trình tự hệ gene các gia đình nạn nhân dioxin, các nhà nghiên cứu Việt Nam phát hiện những đột biến mới ở tế bào mầm của người bố bị phơi nhiễm, và các đột biến này đã di truyền sang con. Tổng hợp từ 9 gia đình, nghiên cứu ghi nhận các loại đột biến ở Bảng 1.\nDioxin là nhóm chất độc bền vững trong môi trường, tích lũy trong mô mỡ của sinh vật và đi theo chuỗi thức ăn. Chất này có thể ảnh hưởng đến cơ thể qua nhiều con đường, trong đó có nguy cơ làm tăng sai hỏng DNA. Đột biến de novo là đột biến mới xuất hiện ở tế bào mầm (tinh trùng hoặc trứng) của bố mẹ, nên có ở con mà không có ở cả bố lẫn mẹ. Loại đột biến này thường được phát hiện bằng cách giải trình tự hệ gene của cả gia đình rồi so sánh bộ gene của con với bố mẹ.\nSố đột biến de novo ở mỗi người thường rất nhỏ so với kích thước bộ gene, vì phần lớn sai hỏng DNA được các cơ chế sửa chữa khắc phục. Vì vậy, muốn xác định tác nhân môi trường có làm tăng số đột biến hay không, các nhà nghiên cứu phải so sánh nhiều gia đình ở nhóm phơi nhiễm và nhóm đối chứng, đồng thời kiểm soát các yếu tố gây nhiễu như tuổi của người bố, vì tuổi cha càng cao thì số đột biến ở tinh trùng càng nhiều. Mô phỏng dưới đây chỉ nhằm luyện kĩ năng đọc số liệu, không phải kết quả nghiên cứu thật.\nPhân tích thống kê thường dựa trên số đột biến trung bình của mỗi nhóm cùng độ lệch giữa các gia đình. Nếu độ lệch lớn thì cần nhiều gia đình hơn mới kết luận được. Ngoài ra, cần phân biệt đột biến de novo với đột biến soma xuất hiện sau khi phôi hình thành, vì loại\nsau chỉ có ở một phần cơ thể và không được truyền cho thế hệ kế tiếp. Đột biến ở tế bào mầm mới có thể di truyền, nên có ý nghĩa tiến hóa lâu dài hơn nhiều.\nSố lượng đột biến theo bài báo; các giả thiết ở câu 4 (xác suất tinh trùng mang đột biến) do người biên soạn đặt ra.\n[Bảng 1. Các đột biến mới ghi nhận trong nghiên cứu (9 gia đình): Đột biến điểm 846; Chèn hoặc mất đoạn nhỏ 25; Thay đổi cấu trúc 4; Mất đoạn lớn 1.]\nNguồn tham khảo: Tia Sáng: “Dioxin ảnh hưởng lên toàn bộ hệ gene người” https://tiasang.com.vn/dioxin-anh-huong-len-toan-bo-he-gene-nguoi-5023734.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "94,0%"
+    },
+    {
+     "label": "B",
+     "text": "96,6%"
+    },
+    {
+     "label": "C",
+     "text": "99,9%"
+    },
+    {
+     "label": "D",
+     "text": "3,4%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nĐột biến điểm là biến đổi liên quan đến [[1]] cặp nucleotide. Mất đoạn lớn thuộc loại đột biến [[2]]. Đột biến di truyền được cho con khi xảy ra ở tế bào [[3]].",
+   "code": "DRIVE50DE31KHOAHOC-Q33",
+   "passage": "ĐỘT BIẾN MỚI Ở TẾ BÀO MẦM: DẤU VẾT CỦA DIOXIN TRONG HỆ GENE Đột biến mới dòng tế bào mầm (de novo germline mutation) xảy ra trong quá trình phân bào ở tế bào sinh dục của bố mẹ, khác với đột biến tế bào sinh dưỡng (soma) xảy ra trong quá trình phát triển phôi. Giải trình tự hệ gene các gia đình nạn nhân dioxin, các nhà nghiên cứu Việt Nam phát hiện những đột biến mới ở tế bào mầm của người bố bị phơi nhiễm, và các đột biến này đã di truyền sang con. Tổng hợp từ 9 gia đình, nghiên cứu ghi nhận các loại đột biến ở Bảng 1.\nDioxin là nhóm chất độc bền vững trong môi trường, tích lũy trong mô mỡ của sinh vật và đi theo chuỗi thức ăn. Chất này có thể ảnh hưởng đến cơ thể qua nhiều con đường, trong đó có nguy cơ làm tăng sai hỏng DNA. Đột biến de novo là đột biến mới xuất hiện ở tế bào mầm (tinh trùng hoặc trứng) của bố mẹ, nên có ở con mà không có ở cả bố lẫn mẹ. Loại đột biến này thường được phát hiện bằng cách giải trình tự hệ gene của cả gia đình rồi so sánh bộ gene của con với bố mẹ.\nSố đột biến de novo ở mỗi người thường rất nhỏ so với kích thước bộ gene, vì phần lớn sai hỏng DNA được các cơ chế sửa chữa khắc phục. Vì vậy, muốn xác định tác nhân môi trường có làm tăng số đột biến hay không, các nhà nghiên cứu phải so sánh nhiều gia đình ở nhóm phơi nhiễm và nhóm đối chứng, đồng thời kiểm soát các yếu tố gây nhiễu như tuổi của người bố, vì tuổi cha càng cao thì số đột biến ở tinh trùng càng nhiều. Mô phỏng dưới đây chỉ nhằm luyện kĩ năng đọc số liệu, không phải kết quả nghiên cứu thật.\nPhân tích thống kê thường dựa trên số đột biến trung bình của mỗi nhóm cùng độ lệch giữa các gia đình. Nếu độ lệch lớn thì cần nhiều gia đình hơn mới kết luận được. Ngoài ra, cần phân biệt đột biến de novo với đột biến soma xuất hiện sau khi phôi hình thành, vì loại\nsau chỉ có ở một phần cơ thể và không được truyền cho thế hệ kế tiếp. Đột biến ở tế bào mầm mới có thể di truyền, nên có ý nghĩa tiến hóa lâu dài hơn nhiều.\nSố lượng đột biến theo bài báo; các giả thiết ở câu 4 (xác suất tinh trùng mang đột biến) do người biên soạn đặt ra.\n[Bảng 1. Các đột biến mới ghi nhận trong nghiên cứu (9 gia đình): Đột biến điểm 846; Chèn hoặc mất đoạn nhỏ 25; Thay đổi cấu trúc 4; Mất đoạn lớn 1.]\nNguồn tham khảo: Tia Sáng: “Dioxin ảnh hưởng lên toàn bộ hệ gene người” https://tiasang.com.vn/dioxin-anh-huong-len-toan-bo-he-gene-nguoi-5023734.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "một",
+    "hàng triệu",
+    "cấu trúc",
+    "số lượng",
+    "sinh dục",
+    "sinh dưỡng"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Giả sử một người bố có tế bào mầm khảm: mỗi tinh trùng mang một đột biến mới nào đó với xác suất 0,2, độc lập với nhau. Người bố có hai con (thụ tinh độc lập). Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q34",
+   "passage": "ĐỘT BIẾN MỚI Ở TẾ BÀO MẦM: DẤU VẾT CỦA DIOXIN TRONG HỆ GENE Đột biến mới dòng tế bào mầm (de novo germline mutation) xảy ra trong quá trình phân bào ở tế bào sinh dục của bố mẹ, khác với đột biến tế bào sinh dưỡng (soma) xảy ra trong quá trình phát triển phôi. Giải trình tự hệ gene các gia đình nạn nhân dioxin, các nhà nghiên cứu Việt Nam phát hiện những đột biến mới ở tế bào mầm của người bố bị phơi nhiễm, và các đột biến này đã di truyền sang con. Tổng hợp từ 9 gia đình, nghiên cứu ghi nhận các loại đột biến ở Bảng 1.\nDioxin là nhóm chất độc bền vững trong môi trường, tích lũy trong mô mỡ của sinh vật và đi theo chuỗi thức ăn. Chất này có thể ảnh hưởng đến cơ thể qua nhiều con đường, trong đó có nguy cơ làm tăng sai hỏng DNA. Đột biến de novo là đột biến mới xuất hiện ở tế bào mầm (tinh trùng hoặc trứng) của bố mẹ, nên có ở con mà không có ở cả bố lẫn mẹ. Loại đột biến này thường được phát hiện bằng cách giải trình tự hệ gene của cả gia đình rồi so sánh bộ gene của con với bố mẹ.\nSố đột biến de novo ở mỗi người thường rất nhỏ so với kích thước bộ gene, vì phần lớn sai hỏng DNA được các cơ chế sửa chữa khắc phục. Vì vậy, muốn xác định tác nhân môi trường có làm tăng số đột biến hay không, các nhà nghiên cứu phải so sánh nhiều gia đình ở nhóm phơi nhiễm và nhóm đối chứng, đồng thời kiểm soát các yếu tố gây nhiễu như tuổi của người bố, vì tuổi cha càng cao thì số đột biến ở tinh trùng càng nhiều. Mô phỏng dưới đây chỉ nhằm luyện kĩ năng đọc số liệu, không phải kết quả nghiên cứu thật.\nPhân tích thống kê thường dựa trên số đột biến trung bình của mỗi nhóm cùng độ lệch giữa các gia đình. Nếu độ lệch lớn thì cần nhiều gia đình hơn mới kết luận được. Ngoài ra, cần phân biệt đột biến de novo với đột biến soma xuất hiện sau khi phôi hình thành, vì loại\nsau chỉ có ở một phần cơ thể và không được truyền cho thế hệ kế tiếp. Đột biến ở tế bào mầm mới có thể di truyền, nên có ý nghĩa tiến hóa lâu dài hơn nhiều.\nSố lượng đột biến theo bài báo; các giả thiết ở câu 4 (xác suất tinh trùng mang đột biến) do người biên soạn đặt ra.\n[Bảng 1. Các đột biến mới ghi nhận trong nghiên cứu (9 gia đình): Đột biến điểm 846; Chèn hoặc mất đoạn nhỏ 25; Thay đổi cấu trúc 4; Mất đoạn lớn 1.]\nNguồn tham khảo: Tia Sáng: “Dioxin ảnh hưởng lên toàn bộ hệ gene người” https://tiasang.com.vn/dioxin-anh-huong-len-toan-bo-he-gene-nguoi-5023734.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất một người con mang đột biến đó là 0,2.",
+    "Xác suất cả hai con đều mang đột biến là 0,04.",
+    "Xác suất có ít nhất một con mang đột biến là 0,4.",
+    "Xác suất đúng một trong hai con mang đột biến là 0,32."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Nghiên cứu 9 gia đình có bố phơi nhiễm dioxin ghi nhận trung bình 97 đột biến mới mỗi người con (876 đột biến trên 9 gia đình). Có thể rút ra điều gì hợp lí nhất?",
+   "code": "DRIVE50DE31KHOAHOC-Q35",
+   "passage": "ĐỘT BIẾN MỚI Ở TẾ BÀO MẦM: DẤU VẾT CỦA DIOXIN TRONG HỆ GENE Đột biến mới dòng tế bào mầm (de novo germline mutation) xảy ra trong quá trình phân bào ở tế bào sinh dục của bố mẹ, khác với đột biến tế bào sinh dưỡng (soma) xảy ra trong quá trình phát triển phôi. Giải trình tự hệ gene các gia đình nạn nhân dioxin, các nhà nghiên cứu Việt Nam phát hiện những đột biến mới ở tế bào mầm của người bố bị phơi nhiễm, và các đột biến này đã di truyền sang con. Tổng hợp từ 9 gia đình, nghiên cứu ghi nhận các loại đột biến ở Bảng 1.\nDioxin là nhóm chất độc bền vững trong môi trường, tích lũy trong mô mỡ của sinh vật và đi theo chuỗi thức ăn. Chất này có thể ảnh hưởng đến cơ thể qua nhiều con đường, trong đó có nguy cơ làm tăng sai hỏng DNA. Đột biến de novo là đột biến mới xuất hiện ở tế bào mầm (tinh trùng hoặc trứng) của bố mẹ, nên có ở con mà không có ở cả bố lẫn mẹ. Loại đột biến này thường được phát hiện bằng cách giải trình tự hệ gene của cả gia đình rồi so sánh bộ gene của con với bố mẹ.\nSố đột biến de novo ở mỗi người thường rất nhỏ so với kích thước bộ gene, vì phần lớn sai hỏng DNA được các cơ chế sửa chữa khắc phục. Vì vậy, muốn xác định tác nhân môi trường có làm tăng số đột biến hay không, các nhà nghiên cứu phải so sánh nhiều gia đình ở nhóm phơi nhiễm và nhóm đối chứng, đồng thời kiểm soát các yếu tố gây nhiễu như tuổi của người bố, vì tuổi cha càng cao thì số đột biến ở tinh trùng càng nhiều. Mô phỏng dưới đây chỉ nhằm luyện kĩ năng đọc số liệu, không phải kết quả nghiên cứu thật.\nPhân tích thống kê thường dựa trên số đột biến trung bình của mỗi nhóm cùng độ lệch giữa các gia đình. Nếu độ lệch lớn thì cần nhiều gia đình hơn mới kết luận được. Ngoài ra, cần phân biệt đột biến de novo với đột biến soma xuất hiện sau khi phôi hình thành, vì loại\nsau chỉ có ở một phần cơ thể và không được truyền cho thế hệ kế tiếp. Đột biến ở tế bào mầm mới có thể di truyền, nên có ý nghĩa tiến hóa lâu dài hơn nhiều.\nSố lượng đột biến theo bài báo; các giả thiết ở câu 4 (xác suất tinh trùng mang đột biến) do người biên soạn đặt ra.\n[Bảng 1. Các đột biến mới ghi nhận trong nghiên cứu (9 gia đình): Đột biến điểm 846; Chèn hoặc mất đoạn nhỏ 25; Thay đổi cấu trúc 4; Mất đoạn lớn 1.]\nNguồn tham khảo: Tia Sáng: “Dioxin ảnh hưởng lên toàn bộ hệ gene người” https://tiasang.com.vn/dioxin-anh-huong-len-toan-bo-he-gene-nguoi-5023734.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chưa đủ để kết luận dioxin gây đột biến, vì thiếu nhóm đối chứng không phơi nhiễm và tuổi bố cũng làm tăng đột biến mới"
+    },
+    {
+     "label": "B",
+     "text": "Dioxin chắc chắn làm tăng đột biến mới vì số đột biến của mỗi gia đình đều trên 90"
+    },
+    {
+     "label": "C",
+     "text": "Dioxin không gây đột biến vì đột biến điểm chiếm tỉ lệ lớn nhất trong các loại"
+    },
+    {
+     "label": "D",
+     "text": "Số liệu đủ để kết luận vì 876 đột biến là một mẫu rất lớn"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo bài viết, chỉ đếm số loài trong khu bảo tồn sẽ bỏ sót yếu tố nào?",
+   "code": "DRIVE50DE31KHOAHOC-Q36",
+   "passage": "LƯỚI THỨC ĂN TRONG KHU BẢO TỒN: ĐẾM LOÀI CHƯA ĐỦ Nhiều nghiên cứu đo hiệu quả bảo tồn bằng cách đếm số loài hoặc theo dõi xu hướng quần thể, nhưng bỏ sót mạng lưới tương tác giữa các loài như quan hệ ăn – bị ăn. Khu bảo tồn có thể giúp khôi phục đầy đủ các bậc dinh dưỡng của lưới thức ăn, nhưng không phải lúc nào cũng vậy. Để minh họa, hai khu có cùng sinh vật sản xuất tiềm năng được so sánh ở Bảng 2: khu A còn đủ các bậc, khu B mất thú ăn thịt đầu bảng.\nKhu bảo tồn thường được đánh giá qua số loài và số cá thể mỗi loài. Tuy nhiên, chỉ đếm loài chưa đủ để hiểu hệ sinh thái, vì các loài liên hệ với nhau qua quan hệ dinh dưỡng và sinh thái. Lưới thức ăn mô tả các mối quan hệ này: sinh vật sản xuất cố định năng lượng ánh sáng, sinh vật tiêu thụ các bậc sử dụng chất hữu cơ, còn sinh vật phân giải trả vật chất về môi trường. Khi một loài biến mất, các loài còn lại có thể bị ảnh hưởng gián tiếp, chẳng hạn loài săn mồi mất con mồi hoặc loài con mồi tăng số lượng quá mức.\nNhững loài có nhiều mối liên hệ với các loài khác được gọi là loài then chốt, vì sự thay đổi của chúng làm thay đổi cấu trúc cả quần xã. Để đánh giá khu bảo tồn, người ta xem xét không chỉ số loài mà còn độ phức tạp của lưới thức ăn, sự có mặt của các bậc dinh dưỡng và mức độ dư thừa chức năng giữa các loài. Một lưới thức ăn có nhiều đường chuyển hóa thay thế sẽ bền vững hơn trước biến động. Dữ liệu dưới đây là mô phỏng một lưới thức ăn nhỏ để luyện kĩ năng suy luận.\nViệc đánh giá thường kết hợp điều tra thực địa với mô hình hóa. Các nhà sinh thái học lập bảng ghi ai ăn ai, tính số mắt xích trung bình trên mỗi loài và dùng nó để dự đoán loài nào dễ bị ảnh hưởng nhất khi một loài biến mất. Cách làm này giúp khu bảo tồn xác định ưu tiên: bảo vệ trước các loài có vai trò then chốt hơn là chỉ bảo vệ loài có số lượng ít nhất.\nKhi đọc sơ đồ, cần phân biệt mũi tên chỉ hướng năng lượng với quan hệ ăn.\nSố liệu ở Bảng 2 và các xác suất sống sót do người biên soạn đặt ra.\n[Bảng 2. Sinh khối theo bậc dinh dưỡng (số liệu mô phỏng, tấn/ha): Sinh vật sản xuất: khu A 100, khu B 70. Động vật ăn thực vật: A 20, B 35. Động vật ăn thịt bậc 1: A 4, B 2,5. Động vật ăn thịt đầu bảng: A 0,8, B 0.]\nNguồn tham khảo: Tia Sáng: “Nửa còn thiếu của nhiều khu bảo tồn thiên nhiên” https://tiasang.com.vn/nua-con-thieu-cua-nhieu-khu-bao-ton-thien-nhien-5012616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mạng lưới tương tác giữa các loài, như quan hệ ăn – bị ăn"
+    },
+    {
+     "label": "B",
+     "text": "Diện tích của khu bảo tồn"
+    },
+    {
+     "label": "C",
+     "text": "Số lượng cá thể của từng loài"
+    },
+    {
+     "label": "D",
+     "text": "Thời gian thành lập khu bảo tồn"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Giả sử hiệu suất sinh thái giữa hai bậc dinh dưỡng liên tiếp đều là 10%. Sinh vật sản xuất có 20 000 kJ thì năng lượng ở bậc dinh dưỡng thứ ba là",
+   "code": "DRIVE50DE31KHOAHOC-Q37",
+   "passage": "LƯỚI THỨC ĂN TRONG KHU BẢO TỒN: ĐẾM LOÀI CHƯA ĐỦ Nhiều nghiên cứu đo hiệu quả bảo tồn bằng cách đếm số loài hoặc theo dõi xu hướng quần thể, nhưng bỏ sót mạng lưới tương tác giữa các loài như quan hệ ăn – bị ăn. Khu bảo tồn có thể giúp khôi phục đầy đủ các bậc dinh dưỡng của lưới thức ăn, nhưng không phải lúc nào cũng vậy. Để minh họa, hai khu có cùng sinh vật sản xuất tiềm năng được so sánh ở Bảng 2: khu A còn đủ các bậc, khu B mất thú ăn thịt đầu bảng.\nKhu bảo tồn thường được đánh giá qua số loài và số cá thể mỗi loài. Tuy nhiên, chỉ đếm loài chưa đủ để hiểu hệ sinh thái, vì các loài liên hệ với nhau qua quan hệ dinh dưỡng và sinh thái. Lưới thức ăn mô tả các mối quan hệ này: sinh vật sản xuất cố định năng lượng ánh sáng, sinh vật tiêu thụ các bậc sử dụng chất hữu cơ, còn sinh vật phân giải trả vật chất về môi trường. Khi một loài biến mất, các loài còn lại có thể bị ảnh hưởng gián tiếp, chẳng hạn loài săn mồi mất con mồi hoặc loài con mồi tăng số lượng quá mức.\nNhững loài có nhiều mối liên hệ với các loài khác được gọi là loài then chốt, vì sự thay đổi của chúng làm thay đổi cấu trúc cả quần xã. Để đánh giá khu bảo tồn, người ta xem xét không chỉ số loài mà còn độ phức tạp của lưới thức ăn, sự có mặt của các bậc dinh dưỡng và mức độ dư thừa chức năng giữa các loài. Một lưới thức ăn có nhiều đường chuyển hóa thay thế sẽ bền vững hơn trước biến động. Dữ liệu dưới đây là mô phỏng một lưới thức ăn nhỏ để luyện kĩ năng suy luận.\nViệc đánh giá thường kết hợp điều tra thực địa với mô hình hóa. Các nhà sinh thái học lập bảng ghi ai ăn ai, tính số mắt xích trung bình trên mỗi loài và dùng nó để dự đoán loài nào dễ bị ảnh hưởng nhất khi một loài biến mất. Cách làm này giúp khu bảo tồn xác định ưu tiên: bảo vệ trước các loài có vai trò then chốt hơn là chỉ bảo vệ loài có số lượng ít nhất.\nKhi đọc sơ đồ, cần phân biệt mũi tên chỉ hướng năng lượng với quan hệ ăn.\nSố liệu ở Bảng 2 và các xác suất sống sót do người biên soạn đặt ra.\n[Bảng 2. Sinh khối theo bậc dinh dưỡng (số liệu mô phỏng, tấn/ha): Sinh vật sản xuất: khu A 100, khu B 70. Động vật ăn thực vật: A 20, B 35. Động vật ăn thịt bậc 1: A 4, B 2,5. Động vật ăn thịt đầu bảng: A 0,8, B 0.]\nNguồn tham khảo: Tia Sáng: “Nửa còn thiếu của nhiều khu bảo tồn thiên nhiên” https://tiasang.com.vn/nua-con-thieu-cua-nhieu-khu-bao-ton-thien-nhien-5012616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2000 kJ"
+    },
+    {
+     "label": "B",
+     "text": "20 kJ"
+    },
+    {
+     "label": "C",
+     "text": "200 kJ"
+    },
+    {
+     "label": "D",
+     "text": "20 000 kJ"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE31KHOAHOC-Q38",
+   "passage": "LƯỚI THỨC ĂN TRONG KHU BẢO TỒN: ĐẾM LOÀI CHƯA ĐỦ Nhiều nghiên cứu đo hiệu quả bảo tồn bằng cách đếm số loài hoặc theo dõi xu hướng quần thể, nhưng bỏ sót mạng lưới tương tác giữa các loài như quan hệ ăn – bị ăn. Khu bảo tồn có thể giúp khôi phục đầy đủ các bậc dinh dưỡng của lưới thức ăn, nhưng không phải lúc nào cũng vậy. Để minh họa, hai khu có cùng sinh vật sản xuất tiềm năng được so sánh ở Bảng 2: khu A còn đủ các bậc, khu B mất thú ăn thịt đầu bảng.\nKhu bảo tồn thường được đánh giá qua số loài và số cá thể mỗi loài. Tuy nhiên, chỉ đếm loài chưa đủ để hiểu hệ sinh thái, vì các loài liên hệ với nhau qua quan hệ dinh dưỡng và sinh thái. Lưới thức ăn mô tả các mối quan hệ này: sinh vật sản xuất cố định năng lượng ánh sáng, sinh vật tiêu thụ các bậc sử dụng chất hữu cơ, còn sinh vật phân giải trả vật chất về môi trường. Khi một loài biến mất, các loài còn lại có thể bị ảnh hưởng gián tiếp, chẳng hạn loài săn mồi mất con mồi hoặc loài con mồi tăng số lượng quá mức.\nNhững loài có nhiều mối liên hệ với các loài khác được gọi là loài then chốt, vì sự thay đổi của chúng làm thay đổi cấu trúc cả quần xã. Để đánh giá khu bảo tồn, người ta xem xét không chỉ số loài mà còn độ phức tạp của lưới thức ăn, sự có mặt của các bậc dinh dưỡng và mức độ dư thừa chức năng giữa các loài. Một lưới thức ăn có nhiều đường chuyển hóa thay thế sẽ bền vững hơn trước biến động. Dữ liệu dưới đây là mô phỏng một lưới thức ăn nhỏ để luyện kĩ năng suy luận.\nViệc đánh giá thường kết hợp điều tra thực địa với mô hình hóa. Các nhà sinh thái học lập bảng ghi ai ăn ai, tính số mắt xích trung bình trên mỗi loài và dùng nó để dự đoán loài nào dễ bị ảnh hưởng nhất khi một loài biến mất. Cách làm này giúp khu bảo tồn xác định ưu tiên: bảo vệ trước các loài có vai trò then chốt hơn là chỉ bảo vệ loài có số lượng ít nhất.\nKhi đọc sơ đồ, cần phân biệt mũi tên chỉ hướng năng lượng với quan hệ ăn.\nSố liệu ở Bảng 2 và các xác suất sống sót do người biên soạn đặt ra.\n[Bảng 2. Sinh khối theo bậc dinh dưỡng (số liệu mô phỏng, tấn/ha): Sinh vật sản xuất: khu A 100, khu B 70. Động vật ăn thực vật: A 20, B 35. Động vật ăn thịt bậc 1: A 4, B 2,5. Động vật ăn thịt đầu bảng: A 0,8, B 0.]\nNguồn tham khảo: Tia Sáng: “Nửa còn thiếu của nhiều khu bảo tồn thiên nhiên” https://tiasang.com.vn/nua-con-thieu-cua-nhieu-khu-bao-ton-thien-nhien-5012616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Tỉ lệ sinh khối động vật ăn thực vật so với sinh vật sản xuất là 0,2 ở khu A và 0,5 ở khu B.",
+    "Sinh khối động vật ăn thịt bậc 1 ở khu B thấp hơn khu A 37,5%.",
+    "Ở khu A, tỉ lệ sinh khối từ động vật ăn thịt bậc 1 lên đầu bảng là 10%.",
+    "Số liệu phù hợp với dự đoán: mất thú ăn thịt đầu bảng làm tăng sinh khối động vật ăn thực vật và giảm sinh vật sản xuất."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cặp động vật ăn thực vật sinh 4 con mỗi lứa. Mỗi con sống đến tuổi trưởng thành với xác suất 0,25 khi còn thú ăn thịt đầu bảng (khu A) và 0,40 khi mất thú ăn thịt đó (khu B), độc lập với nhau. Chênh lệch xác suất lứa đó có ít nhất 1 con trưởng thành giữa khu B và khu A xấp xỉ",
+   "code": "DRIVE50DE31KHOAHOC-Q39",
+   "passage": "LƯỚI THỨC ĂN TRONG KHU BẢO TỒN: ĐẾM LOÀI CHƯA ĐỦ Nhiều nghiên cứu đo hiệu quả bảo tồn bằng cách đếm số loài hoặc theo dõi xu hướng quần thể, nhưng bỏ sót mạng lưới tương tác giữa các loài như quan hệ ăn – bị ăn. Khu bảo tồn có thể giúp khôi phục đầy đủ các bậc dinh dưỡng của lưới thức ăn, nhưng không phải lúc nào cũng vậy. Để minh họa, hai khu có cùng sinh vật sản xuất tiềm năng được so sánh ở Bảng 2: khu A còn đủ các bậc, khu B mất thú ăn thịt đầu bảng.\nKhu bảo tồn thường được đánh giá qua số loài và số cá thể mỗi loài. Tuy nhiên, chỉ đếm loài chưa đủ để hiểu hệ sinh thái, vì các loài liên hệ với nhau qua quan hệ dinh dưỡng và sinh thái. Lưới thức ăn mô tả các mối quan hệ này: sinh vật sản xuất cố định năng lượng ánh sáng, sinh vật tiêu thụ các bậc sử dụng chất hữu cơ, còn sinh vật phân giải trả vật chất về môi trường. Khi một loài biến mất, các loài còn lại có thể bị ảnh hưởng gián tiếp, chẳng hạn loài săn mồi mất con mồi hoặc loài con mồi tăng số lượng quá mức.\nNhững loài có nhiều mối liên hệ với các loài khác được gọi là loài then chốt, vì sự thay đổi của chúng làm thay đổi cấu trúc cả quần xã. Để đánh giá khu bảo tồn, người ta xem xét không chỉ số loài mà còn độ phức tạp của lưới thức ăn, sự có mặt của các bậc dinh dưỡng và mức độ dư thừa chức năng giữa các loài. Một lưới thức ăn có nhiều đường chuyển hóa thay thế sẽ bền vững hơn trước biến động. Dữ liệu dưới đây là mô phỏng một lưới thức ăn nhỏ để luyện kĩ năng suy luận.\nViệc đánh giá thường kết hợp điều tra thực địa với mô hình hóa. Các nhà sinh thái học lập bảng ghi ai ăn ai, tính số mắt xích trung bình trên mỗi loài và dùng nó để dự đoán loài nào dễ bị ảnh hưởng nhất khi một loài biến mất. Cách làm này giúp khu bảo tồn xác định ưu tiên: bảo vệ trước các loài có vai trò then chốt hơn là chỉ bảo vệ loài có số lượng ít nhất.\nKhi đọc sơ đồ, cần phân biệt mũi tên chỉ hướng năng lượng với quan hệ ăn.\nSố liệu ở Bảng 2 và các xác suất sống sót do người biên soạn đặt ra.\n[Bảng 2. Sinh khối theo bậc dinh dưỡng (số liệu mô phỏng, tấn/ha): Sinh vật sản xuất: khu A 100, khu B 70. Động vật ăn thực vật: A 20, B 35. Động vật ăn thịt bậc 1: A 4, B 2,5. Động vật ăn thịt đầu bảng: A 0,8, B 0.]\nNguồn tham khảo: Tia Sáng: “Nửa còn thiếu của nhiều khu bảo tồn thiên nhiên” https://tiasang.com.vn/nua-con-thieu-cua-nhieu-khu-bao-ton-thien-nhien-5012616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,15"
+    },
+    {
+     "label": "B",
+     "text": "0,19"
+    },
+    {
+     "label": "C",
+     "text": "0,24"
+    },
+    {
+     "label": "D",
+     "text": "0,37"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Sinh khối (tấn/ha): khu A có sinh vật sản xuất 100, động vật ăn thực vật 20, ăn thịt bậc 1 là 4, ăn thịt đầu bảng 0,8; khu B lần lượt 70; 35; 2,5; 0. Phát biểu nào giải thích hợp lí nhất việc khu B mất loài ăn thịt đầu bảng?",
+   "code": "DRIVE50DE31KHOAHOC-Q40",
+   "passage": "LƯỚI THỨC ĂN TRONG KHU BẢO TỒN: ĐẾM LOÀI CHƯA ĐỦ Nhiều nghiên cứu đo hiệu quả bảo tồn bằng cách đếm số loài hoặc theo dõi xu hướng quần thể, nhưng bỏ sót mạng lưới tương tác giữa các loài như quan hệ ăn – bị ăn. Khu bảo tồn có thể giúp khôi phục đầy đủ các bậc dinh dưỡng của lưới thức ăn, nhưng không phải lúc nào cũng vậy. Để minh họa, hai khu có cùng sinh vật sản xuất tiềm năng được so sánh ở Bảng 2: khu A còn đủ các bậc, khu B mất thú ăn thịt đầu bảng.\nKhu bảo tồn thường được đánh giá qua số loài và số cá thể mỗi loài. Tuy nhiên, chỉ đếm loài chưa đủ để hiểu hệ sinh thái, vì các loài liên hệ với nhau qua quan hệ dinh dưỡng và sinh thái. Lưới thức ăn mô tả các mối quan hệ này: sinh vật sản xuất cố định năng lượng ánh sáng, sinh vật tiêu thụ các bậc sử dụng chất hữu cơ, còn sinh vật phân giải trả vật chất về môi trường. Khi một loài biến mất, các loài còn lại có thể bị ảnh hưởng gián tiếp, chẳng hạn loài săn mồi mất con mồi hoặc loài con mồi tăng số lượng quá mức.\nNhững loài có nhiều mối liên hệ với các loài khác được gọi là loài then chốt, vì sự thay đổi của chúng làm thay đổi cấu trúc cả quần xã. Để đánh giá khu bảo tồn, người ta xem xét không chỉ số loài mà còn độ phức tạp của lưới thức ăn, sự có mặt của các bậc dinh dưỡng và mức độ dư thừa chức năng giữa các loài. Một lưới thức ăn có nhiều đường chuyển hóa thay thế sẽ bền vững hơn trước biến động. Dữ liệu dưới đây là mô phỏng một lưới thức ăn nhỏ để luyện kĩ năng suy luận.\nViệc đánh giá thường kết hợp điều tra thực địa với mô hình hóa. Các nhà sinh thái học lập bảng ghi ai ăn ai, tính số mắt xích trung bình trên mỗi loài và dùng nó để dự đoán loài nào dễ bị ảnh hưởng nhất khi một loài biến mất. Cách làm này giúp khu bảo tồn xác định ưu tiên: bảo vệ trước các loài có vai trò then chốt hơn là chỉ bảo vệ loài có số lượng ít nhất.\nKhi đọc sơ đồ, cần phân biệt mũi tên chỉ hướng năng lượng với quan hệ ăn.\nSố liệu ở Bảng 2 và các xác suất sống sót do người biên soạn đặt ra.\n[Bảng 2. Sinh khối theo bậc dinh dưỡng (số liệu mô phỏng, tấn/ha): Sinh vật sản xuất: khu A 100, khu B 70. Động vật ăn thực vật: A 20, B 35. Động vật ăn thịt bậc 1: A 4, B 2,5. Động vật ăn thịt đầu bảng: A 0,8, B 0.]\nNguồn tham khảo: Tia Sáng: “Nửa còn thiếu của nhiều khu bảo tồn thiên nhiên” https://tiasang.com.vn/nua-con-thieu-cua-nhieu-khu-bao-ton-thien-nhien-5012616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khu B có sinh vật sản xuất ít hơn nên chắc chắn không còn loài ăn thịt nào"
+    },
+    {
+     "label": "B",
+     "text": "Ở A mỗi bậc bằng 20% bậc dưới; ở B ăn thịt bậc 1 chỉ bằng khoảng 7% bậc ăn thực vật nên không đủ nuôi bậc đầu bảng"
+    },
+    {
+     "label": "C",
+     "text": "Khu B có động vật ăn thực vật nhiều hơn nên mọi bậc trên đều tăng"
+    },
+    {
+     "label": "D",
+     "text": "Tỉ lệ sinh khối giữa các bậc ở hai khu như nhau nên mất loài là ngẫu nhiên"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de31khoahoc",
+  "short_code": "DRIVE50DE31KHOAHOC",
+  "title": "Drive TSA Đề 31 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "Mẫu B",
+     "Mẫu C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "Dây chuyền A",
+     "Dây chuyền C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "1,98 K",
+     "1,49 J"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "cellulose",
+     "xốp",
+     "15 lần"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "7,5–10%",
+     "ion fluoride",
+     "dạng bột"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "42,7 mg",
+     "28,0 mg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "một",
+     "cấu trúc",
+     "sinh dục"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: B. Tính sắt từ mở ra triển vọng điện tử học spin, nhưng đọc dữ liệu còn phụ thuộc điện trở, hiệu điện thế đọc và ngưỡng phát hiện; C sai vì điện trở lớn hơn cho dòng nhỏ hơn (I = U/R).",
+  "2": "Đáp án: D. Mẫu B: E0 = U²t/R0 = 0,1²×20 ns/1000 Ω = 0,20 pJ; E1 = 0,10 pJ; trung bình (0,20+0,10)/2 = 0,15 pJ.",
+  "3": "Đáp án: A. Mẫu C: ΔI = U(1/R0 − 1/R1) = U/12000; đạt 30 μA khi U = 0,36 V (tăng từ 0,3 V). Năng lượng tỉ lệ U² nên tăng (0,36/0,3)² − 1 = 44%.",
+  "4": "Đáp án: (1) Mẫu B; (2) Mẫu C. ΔI ban đầu: A ≈ 33,33 μA, B = 50 μA, C = 25 μA. Năng lượng đọc trung bình: A ≈ 0,167 pJ, B = 0,15 pJ, C = 0,09375 pJ — nhỏ nhất là mẫu C (chưa xét ngưỡng phát hiện).",
+  "5": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) ΔIA ≈ 33,33 μA, ΔIB = 50 μA, đều ≥ 30 μA. b) ΔI không phụ thuộc thời gian đọc. c) Tại U nhỏ nhất vừa đạt ngưỡng (A: 0,18 V; B: 0,06 V; C: 0,36 V), năng lượng trung bình: A = C = 0,135 pJ, B = 0,054 pJ — B nhỏ nhất. d) Mẫu C tại 0,5 V: ΔI = 0,5/12000 ≈ 41,67 μA, không phải 50 μA.",
+  "6": "Đáp án: C. d = kλ/NA phụ thuộc bước sóng, khẩu độ số và hệ số công nghệ; năng suất còn phụ thuộc thời gian xử lí và tỉ lệ đạt yêu cầu.",
+  "7": "Đáp án: B. dA = 0,28×193/1,35 ≈ 40,03 nm; dB = 0,40×13,5/0,33 ≈ 16,36 nm; tỉ số ≈ 2,45 lần.",
+  "8": "Đáp án: D. dA ≈ 40,03 nm > 20 nm (loại); B: d ≈ 16,36 nm, Y = 0,95² = 90,25%, năng suất kì vọng 3600/40×0,9025 = 81,225 wafer/giờ; C: d ≈ 9,82 nm, Y = 90%, năng suất 3600/30×0,90 = 108 wafer/giờ — lớn nhất.",
+  "9": "Đáp án: (1) Dây chuyền A; (2) Dây chuyền C. Y: A = 0,98⁴ ≈ 92,24%, B = 0,95² = 90,25%, C = 90%. Thời gian một wafer: A = 48 s, B = 40 s, C = 30 s.",
+  "10": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) d tỉ lệ nghịch NA: tỉ số 0,33/0,55 = 0,6, giảm đúng 40%. b) 0,95⁴ ≈ 81,45%, không còn 90,25%. c) k ≤ 20×1,35/193 ≈ 0,1399. d) Năng suất kì vọng B = 81,225 > A = 3600/48×0,9224 ≈ 69,18 wafer/giờ.",
+  "11": "Đáp án: A. Bh = ηB với Bmax = nb nên băng thông hữu ích còn phụ thuộc tốc độ mỗi đường và tỉ lệ hữu ích; tăng băng thông làm tăng công suất và nhiệt độ.",
+  "12": "Đáp án: C. Ở băng thông thô tối đa: A: Bh = 819,2 Gbit/s, P = 12,096 W, hiệu quả ≈ 67,72 Gbit/J; B: 1382,4 Gbit/s, 14,608 W, ≈ 94,63 Gbit/J; C: 1536 Gbit/s, 16,096 W, ≈ 95,43 Gbit/J — lớn nhất.",
+  "13": "Đáp án: B. Tại 46°C, Pmax = (65−46)/1,5 ≈ 12,667 W; băng thông thô tối đa của B = (12,667−10)/(3 pJ/bit) ≈ 888,9 Gbit/s, Bh ≈ 800 Gbit/s. So với 1382,4 Gbit/s ở 40°C, giảm (1382,4−800)/1382,4 ≈ 42,13%.",
+  "14": "Đáp án: (1) 1,98 K; (2) 1,49 J. B: băng thông thô 768/0,9 ≈ 853,3 Gbit/s, P = 12,56 W, T = 40 + 1,5×12,56 = 58,84°C. C: băng thông thô 768/0,75 = 1024 Gbit/s, P = 14,048 W, T = 40 + 1,2×14,048 ≈ 56,86°C. Chênh nhiệt độ ≈ 1,98 K; chênh năng lượng trong 1 s = 14,048 − 12,56 ≈ 1,49 J.",
+  "15": "Đáp án: D. A: Bh tối đa 819,2 Gbit/s, cần 1382,4/819,2 ≈ 1,69 s > 1,2 s (loại). B: truyền 1,0 s ở 14,608 W, nghỉ 0,2 s ở 10 W, P trung bình 13,84 W, T = 46 + 1,5×13,84 = 66,76°C > 65°C (loại). C: truyền 0,9 s ở 16,096 W, nghỉ 0,3 s ở 12 W, năng lượng chu kì ≈ 18,09 J, T ≈ 64,09°C ≤ 65°C — đạt cả hai điều kiện.",
+  "16": "Đáp án: B. Tỉ lệ 15 lần là tốc độ phân hủy tương đối; sau 36 tuần mẫu xốp mất 65–70% khối lượng, chưa biến mất hoàn toàn.",
+  "17": "Đáp án: A. Mẫu B mất 150 − 45 = 105 g (70% khối lượng ban đầu).",
+  "18": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. c) Mất 65–70% vẫn còn 30–35% khối lượng. d) Khay CDA mới là hướng hợp tác phát triển, chưa thay thế toàn bộ bao bì xốp trên thị trường.",
+  "19": "Đáp án: (1) cellulose; (2) xốp; (3) 15 lần.",
+  "20": "Đáp án: C. Mẫu A giảm 68%, còn 32%; 250×0,32 = 80 g.",
+  "21": "Đáp án: A. Monomer silyl ether tạo vị trí liên kết bị fluoride cắt, giúp phân hủy sau sử dụng mà vẫn giữ độ bền ở khoảng 7,5–10%.",
+  "22": "Đáp án: D. Mẫu C chuyển thành bột 95%: 2,4×0,95 = 2,28 kg.",
+  "23": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. a) Mạng liên kết chéo cộng hóa trị khiến nhựa nhiệt rắn khó nóng chảy lại. b) pDCPD là nhựa nhiệt rắn. c) Ngữ liệu chỉ nêu fluoride cắt liên kết silyl ether, không khẳng định chỉ fluoride mới phá vỡ được (lời giải nguồn còn nêu axit/bazơ). d) Bảng 2: tăng monomer từ 6% lên 12% thì độ bền còn lại giảm từ 100% xuống 88%.",
+  "24": "Đáp án: D. Độ bền ≥ 95%: A (100%), B (99%), C (98%) đạt, D (88%) loại. Bột thu từ 3,0 kg: B = 2,76 kg, C = 2,85 kg — mẫu C lớn nhất.",
+  "25": "Đáp án: (1) 7,5–10%; (2) ion fluoride; (3) dạng bột.",
+  "26": "Đáp án: C. Nghiên cứu phân hủy khoảng 40 mg PET trong vài giờ ở quy mô phòng thí nghiệm; mở rộng công nghiệp vẫn cần tối ưu hóa thêm.",
+  "27": "Đáp án: A. Mẻ P: PET chuyển hóa 40×0,80 = 32 mg; TPA lí thuyết 32×166/192 ≈ 27,67 mg; TPA tinh khiết 27,67×0,75×0,96 = 19,92 mg.",
+  "28": "Đáp án: B. Mẻ R: PET chuyển hóa 60×0,90 = 54 mg; nước cần 54×36/192 = 10,125 mg < 12 mg cấp nên nước không giới hạn; TPA lí thuyết 54×166/192 = 46,6875 mg; tinh khiết 46,6875×0,85×0,96 ≈ 38,1 mg.",
+  "29": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. a) 60×0,90 = 54 mg. b) Nước cần 10,125 mg < 12 mg. c) TPA tinh khiết = sản phẩm thô × 0,96, không phải chia. d) 46,6875 mg là TPA lí thuyết trước hiệu suất thu hồi và độ tinh khiết.",
+  "30": "Đáp án: (1) 42,7 mg; (2) 28,0 mg. Mẻ Q: 8,0 mg nước chuyển hóa tối đa 8,0×192/36 ≈ 42,7 mg PET (< 45,0 mg mục tiêu); TPA lí thuyết ≈ 36,89 mg; tinh khiết 36,89×0,80×0,95 ≈ 28,0 mg.",
+  "31": "Đáp án: C. Đột biến ở tế bào mầm có trong giao tử nên có thể truyền cho con; đột biến soma thường không truyền qua sinh sản hữu tính.",
+  "32": "Đáp án: B. Tổng số đột biến = 846 + 25 + 4 + 1 = 876; đột biến điểm chiếm 846/876 ≈ 96,6%.",
+  "33": "Đáp án: (1) một; (2) cấu trúc; (3) sinh dục.",
+  "34": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Đúng. a) 0,2. b) 0,2² = 0,04. c) 1 − 0,8² = 0,36, không phải 0,4. d) 2×0,2×0,8 = 0,32.",
+  "35": "Đáp án: A. Chưa có nhóm đối chứng không phơi nhiễm và tuổi bố là yếu tố gây nhiễu; 9 gia đình là mẫu nhỏ, số đột biến lớn không thay thế được đối chứng.",
+  "36": "Đáp án: A. Chỉ đếm loài bỏ sót mạng lưới tương tác giữa các loài, như quan hệ ăn – bị ăn.",
+  "37": "Đáp án: C. Bậc 2: 20 000×0,1 = 2000 kJ; bậc 3: 2000×0,1 = 200 kJ.",
+  "38": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Đúng. a) 20/100 = 0,2; 35/70 = 0,5. b) (4 − 2,5)/4 = 37,5%. c) 0,8/4 = 20%, không phải 10%. d) Khu B: ăn thực vật tăng (35 > 20), sinh vật sản xuất giảm (70 < 100).",
+  "39": "Đáp án: B. Khu A: 1 − 0,75⁴ ≈ 0,684; khu B: 1 − 0,60⁴ ≈ 0,870; chênh lệch ≈ 0,19.",
+  "40": "Đáp án: B. Khu A mỗi bậc bằng 20% bậc dưới; khu B ăn thịt bậc 1 chỉ bằng 2,5/35 ≈ 7% bậc ăn thực vật nên không đủ nuôi bậc đầu bảng (0 tấn/ha)."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 31 (ILPer TSA) phần Khoa học: Vật lí 15 câu + Hóa học 15 câu + Sinh học 10 câu = 40 câu, đánh số lại 1–40; Toán bỏ vì trùng Thực chiến Đề 01",
+  "khoang_cau_theo_mon": {
+   "vat_li": "Câu 1–15 (nguồn vat-ly Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn hoa-hoc Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn sinh-hoc Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/sinh-hoc/de.pdf"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-31/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_md5": {
+   "vat-ly/de.pdf": "ef9385865f634cd7fd5ce6a16cc68392",
+   "vat-ly/loi-giai.pdf": "21bdf2e5943b6c1b1455d7c54afa1860",
+   "hoa-hoc/de.pdf": "b456e14c4d3b3994e2658f3423eb5ea4",
+   "hoa-hoc/loi-giai.pdf": "fc8fedd84e428767e22b7ca937b1a16d",
+   "sinh-hoc/de.pdf": "995d9484c16d1b56d63aa4bb0d7fc182",
+   "sinh-hoc/loi-giai.pdf": "611149e2d0299992ec20dbd0bfa9d2d4"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán đáp án với phương án/bank và tính lại các câu số; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Ghép Lý (Câu 1–15) rồi Hóa (16–30) rồi Sinh (31–40); 8 ngữ liệu cụm 5 câu, lặp nguyên vào passage từng câu.",
+   "Bảng 1–3 Lý, Bảng 1–3 + Hình 1–3 Hóa (biểu đồ cột, số liệu trùng bảng, đã đọc render trang PDF), Bảng 1–2 Sinh: mô tả chữ đầy đủ số liệu trong [Bảng: ...]/[Hình: ...] trong passage.",
+   "Đã tính lại kiểm chứng đáp án số: Lý Q2–Q5, Q7–Q10, Q12–Q15; Hóa Q17, Q20, Q22, Q24, Q27–Q30; Sinh Q32, Q34, Q37–Q39 — khớp đáp án nguồn; không câu null.",
+   "Câu 23 (Hóa nguồn Câu 08) ý c: ngữ liệu đề chỉ nêu ion fluoride cắt liên kết silyl ether, lời giải nguồn còn nêu axit/bazơ; giữ đáp án Sai của nguồn vì mệnh đề khẳng định \"chỉ có ion fluoride\" không được ngữ liệu khẳng định.",
+   "Số liệu bảng/mô hình trong đề là giả định/mô phỏng của người biên soạn (đề ghi rõ), không phải kết quả bài báo Tia Sáng dẫn nguồn."
+  ],
+  "trung_lap": "Đối chiếu 2026-12-31 vs pool Khoa học live trong assets/data/tsa/ (1511 câu, gồm thuc-chien-de01-khoa-hoc) bằng logic doi-chieu-trung.py (norm/strings/item/ratio/compare + quét body riêng): không câu nào body_ratio ≥ 0,6."
+ }
+}

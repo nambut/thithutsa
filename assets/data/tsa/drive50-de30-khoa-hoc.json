@@ -1,0 +1,1369 @@
+{
+ "id": "drive50-de30-khoa-hoc",
+ "examId": "drive50de30khoahoc",
+ "code": "DRIVE50DE30KHOAHOC",
+ "name": "Drive TSA ĐỀ 30 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 26,
+  "drag": 7,
+  "tf": 7
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây giải thích chính xác nguyên lí hoạt động của cảm biến áp lực trong mô hình đang xét?",
+   "code": "DRIVE50DE30KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN ÁP LỰC HỮU CƠ VÀ PHÉP ĐO ĐIỆN DUNG\nViệc theo dõi biến dạng của cầu đường, công trình xây dựng và các bề mặt chịu tải có ý nghĩa quan trọng đối với công tác bảo đảm an toàn. Nhóm nghiên cứu tại Trường Đại học Giao thông vận tải đã phát triển cảm biến áp lực hữu cơ sử dụng vật liệu polymer nhằm giảm chi phí chế tạo và nâng cao khả năng ứng dụng thực tế.\nCảm biến được chế tạo bằng cách bố trí một lớp polymer giữa hai điện cực kim loại. Khi chịu tác dụng của áp lực, lớp polymer có thể biến dạng, làm thay đổi khoảng cách giữa hai điện cực và dẫn đến sự thay đổi điện dung. Mạch điện tử thu nhận tín hiệu, xử lí dữ liệu và truyền kết quả đến thiết bị giám sát.\nXét mô hình cảm biến có cấu tạo tương tự một tụ điện phẳng. Trong phạm vi làm việc, giả sử diện tích điện cực và hằng số điện môi của lớp polymer không thay đổi. Điện dung của cảm biến được xác định theo biểu thức: C = ε0·εr·S/d. Trong đó, S là diện tích phần đối diện của hai điện cực, d là khoảng cách giữa chúng, ε0 là hằng số điện môi chân không và εr là hằng số điện môi tương đối của polymer.\nGọi d0 và C0 lần lượt là khoảng cách giữa hai điện cực và điện dung khi chưa chịu áp suất nén. Trong mô hình đơn giản hóa, khoảng cách giữa hai điện cực giảm tuyến tính theo áp suất nén p với hệ số biến dạng α: d = d0(1−αp); C = C0/(1−αp).\nMạch đo chỉ có thể phát hiện sự thay đổi điện dung khi độ tăng điện dung đạt ít nhất giá trị ngưỡng ΔCmin. Điều này có nghĩa là cảm biến có độ biến dạng lớn chưa chắc phát hiện được áp suất nhỏ nhất nếu hệ thống đo không đủ nhạy. Ba mẫu cảm biến được khảo sát trong cùng khoảng áp suất, với các thông số giả định trình bày trong Bảng 1. Bỏ qua ảnh hưởng của nhiệt độ, độ ẩm và sự biến dạng không hồi phục của vật liệu.\n[Bảng 1: Thông số giả định của ba mẫu cảm biến áp lực hữu cơ. Cột: Thông số | Mẫu A | Mẫu B | Mẫu C. Hàng: C0 (pF): 40 | 60 | 30; α (10^-3 kPa^-1): 5 | 4 | 8; ΔCmin (pF): 2 | 3 | 1,5; Áp suất khảo sát thứ nhất (kPa): 20 | 20 | 20; Áp suất khảo sát thứ hai (kPa): 50 | 50 | 50; Áp suất làm việc cực đại (kPa): 60 | 60 | 60.]\nNguồn tham khảo: Tia Sáng: “Cảm biến áp lực hữu cơ” (29/8/2020). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Áp suất nén làm điện dung tăng vì diện tích điện cực luôn tăng theo áp suất."
+    },
+    {
+     "label": "B",
+     "text": "Áp suất nén làm khoảng cách giữa hai điện cực giảm, dẫn đến điện dung tăng khi các yếu tố còn lại không đổi."
+    },
+    {
+     "label": "C",
+     "text": "Điện dung của cảm biến giảm tuyến tính theo áp suất nén."
+    },
+    {
+     "label": "D",
+     "text": "Mọi biến dạng của lớp polymer đều có thể được mạch đo phát hiện, bất kể độ lớn biến dạng."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi mẫu cảm biến B chịu áp suất khảo sát thứ hai trong Bảng 1, điện dung của cảm biến bằng bao nhiêu?",
+   "code": "DRIVE50DE30KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN ÁP LỰC HỮU CƠ VÀ PHÉP ĐO ĐIỆN DUNG\nViệc theo dõi biến dạng của cầu đường, công trình xây dựng và các bề mặt chịu tải có ý nghĩa quan trọng đối với công tác bảo đảm an toàn. Nhóm nghiên cứu tại Trường Đại học Giao thông vận tải đã phát triển cảm biến áp lực hữu cơ sử dụng vật liệu polymer nhằm giảm chi phí chế tạo và nâng cao khả năng ứng dụng thực tế.\nCảm biến được chế tạo bằng cách bố trí một lớp polymer giữa hai điện cực kim loại. Khi chịu tác dụng của áp lực, lớp polymer có thể biến dạng, làm thay đổi khoảng cách giữa hai điện cực và dẫn đến sự thay đổi điện dung. Mạch điện tử thu nhận tín hiệu, xử lí dữ liệu và truyền kết quả đến thiết bị giám sát.\nXét mô hình cảm biến có cấu tạo tương tự một tụ điện phẳng. Trong phạm vi làm việc, giả sử diện tích điện cực và hằng số điện môi của lớp polymer không thay đổi. Điện dung của cảm biến được xác định theo biểu thức: C = ε0·εr·S/d. Trong đó, S là diện tích phần đối diện của hai điện cực, d là khoảng cách giữa chúng, ε0 là hằng số điện môi chân không và εr là hằng số điện môi tương đối của polymer.\nGọi d0 và C0 lần lượt là khoảng cách giữa hai điện cực và điện dung khi chưa chịu áp suất nén. Trong mô hình đơn giản hóa, khoảng cách giữa hai điện cực giảm tuyến tính theo áp suất nén p với hệ số biến dạng α: d = d0(1−αp); C = C0/(1−αp).\nMạch đo chỉ có thể phát hiện sự thay đổi điện dung khi độ tăng điện dung đạt ít nhất giá trị ngưỡng ΔCmin. Điều này có nghĩa là cảm biến có độ biến dạng lớn chưa chắc phát hiện được áp suất nhỏ nhất nếu hệ thống đo không đủ nhạy. Ba mẫu cảm biến được khảo sát trong cùng khoảng áp suất, với các thông số giả định trình bày trong Bảng 1. Bỏ qua ảnh hưởng của nhiệt độ, độ ẩm và sự biến dạng không hồi phục của vật liệu.\n[Bảng 1: Thông số giả định của ba mẫu cảm biến áp lực hữu cơ. Cột: Thông số | Mẫu A | Mẫu B | Mẫu C. Hàng: C0 (pF): 40 | 60 | 30; α (10^-3 kPa^-1): 5 | 4 | 8; ΔCmin (pF): 2 | 3 | 1,5; Áp suất khảo sát thứ nhất (kPa): 20 | 20 | 20; Áp suất khảo sát thứ hai (kPa): 50 | 50 | 50; Áp suất làm việc cực đại (kPa): 60 | 60 | 60.]\nNguồn tham khảo: Tia Sáng: “Cảm biến áp lực hữu cơ” (29/8/2020). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "48 pF."
+    },
+    {
+     "label": "B",
+     "text": "72 pF."
+    },
+    {
+     "label": "C",
+     "text": "62,4 pF."
+    },
+    {
+     "label": "D",
+     "text": "75 pF."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi cùng chịu áp suất khảo sát thứ hai, độ tăng điện dung so với trạng thái chưa chịu nén của mẫu C gấp bao nhiêu lần độ tăng điện dung của mẫu A?",
+   "code": "DRIVE50DE30KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN ÁP LỰC HỮU CƠ VÀ PHÉP ĐO ĐIỆN DUNG\nViệc theo dõi biến dạng của cầu đường, công trình xây dựng và các bề mặt chịu tải có ý nghĩa quan trọng đối với công tác bảo đảm an toàn. Nhóm nghiên cứu tại Trường Đại học Giao thông vận tải đã phát triển cảm biến áp lực hữu cơ sử dụng vật liệu polymer nhằm giảm chi phí chế tạo và nâng cao khả năng ứng dụng thực tế.\nCảm biến được chế tạo bằng cách bố trí một lớp polymer giữa hai điện cực kim loại. Khi chịu tác dụng của áp lực, lớp polymer có thể biến dạng, làm thay đổi khoảng cách giữa hai điện cực và dẫn đến sự thay đổi điện dung. Mạch điện tử thu nhận tín hiệu, xử lí dữ liệu và truyền kết quả đến thiết bị giám sát.\nXét mô hình cảm biến có cấu tạo tương tự một tụ điện phẳng. Trong phạm vi làm việc, giả sử diện tích điện cực và hằng số điện môi của lớp polymer không thay đổi. Điện dung của cảm biến được xác định theo biểu thức: C = ε0·εr·S/d. Trong đó, S là diện tích phần đối diện của hai điện cực, d là khoảng cách giữa chúng, ε0 là hằng số điện môi chân không và εr là hằng số điện môi tương đối của polymer.\nGọi d0 và C0 lần lượt là khoảng cách giữa hai điện cực và điện dung khi chưa chịu áp suất nén. Trong mô hình đơn giản hóa, khoảng cách giữa hai điện cực giảm tuyến tính theo áp suất nén p với hệ số biến dạng α: d = d0(1−αp); C = C0/(1−αp).\nMạch đo chỉ có thể phát hiện sự thay đổi điện dung khi độ tăng điện dung đạt ít nhất giá trị ngưỡng ΔCmin. Điều này có nghĩa là cảm biến có độ biến dạng lớn chưa chắc phát hiện được áp suất nhỏ nhất nếu hệ thống đo không đủ nhạy. Ba mẫu cảm biến được khảo sát trong cùng khoảng áp suất, với các thông số giả định trình bày trong Bảng 1. Bỏ qua ảnh hưởng của nhiệt độ, độ ẩm và sự biến dạng không hồi phục của vật liệu.\n[Bảng 1: Thông số giả định của ba mẫu cảm biến áp lực hữu cơ. Cột: Thông số | Mẫu A | Mẫu B | Mẫu C. Hàng: C0 (pF): 40 | 60 | 30; α (10^-3 kPa^-1): 5 | 4 | 8; ΔCmin (pF): 2 | 3 | 1,5; Áp suất khảo sát thứ nhất (kPa): 20 | 20 | 20; Áp suất khảo sát thứ hai (kPa): 50 | 50 | 50; Áp suất làm việc cực đại (kPa): 60 | 60 | 60.]\nNguồn tham khảo: Tia Sáng: “Cảm biến áp lực hữu cơ” (29/8/2020). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,50 lần."
+    },
+    {
+     "label": "B",
+     "text": "1,60 lần."
+    },
+    {
+     "label": "C",
+     "text": "0,94 lần."
+    },
+    {
+     "label": "D",
+     "text": "2,13 lần."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nÁp suất nhỏ nhất có thể phát hiện là áp suất làm độ tăng điện dung vừa đạt ngưỡng phát hiện của mạch đo.\nTrong ba cảm biến ở Bảng 1, [[1]] có khả năng phát hiện áp suất nén nhỏ nhất. Ngược lại, [[2]] cần áp suất nén lớn nhất để độ tăng điện dung vừa đạt ngưỡng phát hiện.",
+   "code": "DRIVE50DE30KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN ÁP LỰC HỮU CƠ VÀ PHÉP ĐO ĐIỆN DUNG\nViệc theo dõi biến dạng của cầu đường, công trình xây dựng và các bề mặt chịu tải có ý nghĩa quan trọng đối với công tác bảo đảm an toàn. Nhóm nghiên cứu tại Trường Đại học Giao thông vận tải đã phát triển cảm biến áp lực hữu cơ sử dụng vật liệu polymer nhằm giảm chi phí chế tạo và nâng cao khả năng ứng dụng thực tế.\nCảm biến được chế tạo bằng cách bố trí một lớp polymer giữa hai điện cực kim loại. Khi chịu tác dụng của áp lực, lớp polymer có thể biến dạng, làm thay đổi khoảng cách giữa hai điện cực và dẫn đến sự thay đổi điện dung. Mạch điện tử thu nhận tín hiệu, xử lí dữ liệu và truyền kết quả đến thiết bị giám sát.\nXét mô hình cảm biến có cấu tạo tương tự một tụ điện phẳng. Trong phạm vi làm việc, giả sử diện tích điện cực và hằng số điện môi của lớp polymer không thay đổi. Điện dung của cảm biến được xác định theo biểu thức: C = ε0·εr·S/d. Trong đó, S là diện tích phần đối diện của hai điện cực, d là khoảng cách giữa chúng, ε0 là hằng số điện môi chân không và εr là hằng số điện môi tương đối của polymer.\nGọi d0 và C0 lần lượt là khoảng cách giữa hai điện cực và điện dung khi chưa chịu áp suất nén. Trong mô hình đơn giản hóa, khoảng cách giữa hai điện cực giảm tuyến tính theo áp suất nén p với hệ số biến dạng α: d = d0(1−αp); C = C0/(1−αp).\nMạch đo chỉ có thể phát hiện sự thay đổi điện dung khi độ tăng điện dung đạt ít nhất giá trị ngưỡng ΔCmin. Điều này có nghĩa là cảm biến có độ biến dạng lớn chưa chắc phát hiện được áp suất nhỏ nhất nếu hệ thống đo không đủ nhạy. Ba mẫu cảm biến được khảo sát trong cùng khoảng áp suất, với các thông số giả định trình bày trong Bảng 1. Bỏ qua ảnh hưởng của nhiệt độ, độ ẩm và sự biến dạng không hồi phục của vật liệu.\n[Bảng 1: Thông số giả định của ba mẫu cảm biến áp lực hữu cơ. Cột: Thông số | Mẫu A | Mẫu B | Mẫu C. Hàng: C0 (pF): 40 | 60 | 30; α (10^-3 kPa^-1): 5 | 4 | 8; ΔCmin (pF): 2 | 3 | 1,5; Áp suất khảo sát thứ nhất (kPa): 20 | 20 | 20; Áp suất khảo sát thứ hai (kPa): 50 | 50 | 50; Áp suất làm việc cực đại (kPa): 60 | 60 | 60.]\nNguồn tham khảo: Tia Sáng: “Cảm biến áp lực hữu cơ” (29/8/2020). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Mẫu A",
+    "Mẫu B",
+    "Mẫu C",
+    "Cả ba mẫu có cùng giới hạn phát hiện"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mô hình điện dung và các thông số trong Bảng 1, xác định tính đúng hoặc sai của những nhận định sau.",
+   "code": "DRIVE50DE30KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN ÁP LỰC HỮU CƠ VÀ PHÉP ĐO ĐIỆN DUNG\nViệc theo dõi biến dạng của cầu đường, công trình xây dựng và các bề mặt chịu tải có ý nghĩa quan trọng đối với công tác bảo đảm an toàn. Nhóm nghiên cứu tại Trường Đại học Giao thông vận tải đã phát triển cảm biến áp lực hữu cơ sử dụng vật liệu polymer nhằm giảm chi phí chế tạo và nâng cao khả năng ứng dụng thực tế.\nCảm biến được chế tạo bằng cách bố trí một lớp polymer giữa hai điện cực kim loại. Khi chịu tác dụng của áp lực, lớp polymer có thể biến dạng, làm thay đổi khoảng cách giữa hai điện cực và dẫn đến sự thay đổi điện dung. Mạch điện tử thu nhận tín hiệu, xử lí dữ liệu và truyền kết quả đến thiết bị giám sát.\nXét mô hình cảm biến có cấu tạo tương tự một tụ điện phẳng. Trong phạm vi làm việc, giả sử diện tích điện cực và hằng số điện môi của lớp polymer không thay đổi. Điện dung của cảm biến được xác định theo biểu thức: C = ε0·εr·S/d. Trong đó, S là diện tích phần đối diện của hai điện cực, d là khoảng cách giữa chúng, ε0 là hằng số điện môi chân không và εr là hằng số điện môi tương đối của polymer.\nGọi d0 và C0 lần lượt là khoảng cách giữa hai điện cực và điện dung khi chưa chịu áp suất nén. Trong mô hình đơn giản hóa, khoảng cách giữa hai điện cực giảm tuyến tính theo áp suất nén p với hệ số biến dạng α: d = d0(1−αp); C = C0/(1−αp).\nMạch đo chỉ có thể phát hiện sự thay đổi điện dung khi độ tăng điện dung đạt ít nhất giá trị ngưỡng ΔCmin. Điều này có nghĩa là cảm biến có độ biến dạng lớn chưa chắc phát hiện được áp suất nhỏ nhất nếu hệ thống đo không đủ nhạy. Ba mẫu cảm biến được khảo sát trong cùng khoảng áp suất, với các thông số giả định trình bày trong Bảng 1. Bỏ qua ảnh hưởng của nhiệt độ, độ ẩm và sự biến dạng không hồi phục của vật liệu.\n[Bảng 1: Thông số giả định của ba mẫu cảm biến áp lực hữu cơ. Cột: Thông số | Mẫu A | Mẫu B | Mẫu C. Hàng: C0 (pF): 40 | 60 | 30; α (10^-3 kPa^-1): 5 | 4 | 8; ΔCmin (pF): 2 | 3 | 1,5; Áp suất khảo sát thứ nhất (kPa): 20 | 20 | 20; Áp suất khảo sát thứ hai (kPa): 50 | 50 | 50; Áp suất làm việc cực đại (kPa): 60 | 60 | 60.]\nNguồn tham khảo: Tia Sáng: “Cảm biến áp lực hữu cơ” (29/8/2020). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khi điện dung của mẫu A bằng 50 pF, áp suất nén tác dụng lên mẫu bằng 40 kPa.",
+    "Tại áp suất làm việc cực đại, điện dung của mẫu B bằng 74,4 pF.",
+    "Tại áp suất làm việc cực đại, điện dung của mẫu C tăng khoảng 92,31% so với điện dung ban đầu.",
+    "Đối với mẫu A, khi áp suất tăng từ áp suất khảo sát thứ nhất lên áp suất khảo sát thứ hai, điện dung tăng đúng 15% so với điện dung tại áp suất khảo sát thứ nhất."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nguyên lí thu nhận và xử lí tín hiệu PPG trong ngữ liệu?",
+   "code": "DRIVE50DE30KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — CẢM BIẾN QUANG HỌC PPG TRONG THEO DÕI NHỊP TIM\nCác thiết bị theo dõi sức khỏe hiện đại có thể sử dụng ánh sáng để thu nhận thông tin về hoạt động tuần hoàn. Nhóm nghiên cứu tại Trường Đại học Bách khoa Thành phố Hồ Chí Minh phối hợp với Bệnh viện Thống Nhất đã khảo sát khả năng kết hợp tín hiệu quang học PPG với trí tuệ nhân tạo nhằm hỗ trợ phát hiện nguy cơ tăng huyết áp và rối loạn nhịp tim.\nTrong một hệ thống PPG, nguồn sáng chiếu vào mô sinh học và đầu thu quang điện ghi nhận ánh sáng truyền qua hoặc phản xạ trở lại. Khi tim co bóp, lượng máu trong các mạch ngoại biên thay đổi theo thời gian, làm biến đổi lượng ánh sáng đến đầu thu. Sự biến thiên tuần hoàn của tín hiệu điện thu được có thể cung cấp thông tin về nhịp mạch.\nTuy nhiên, tín hiệu đo không chỉ phụ thuộc vào hoạt động tuần hoàn mà còn chịu ảnh hưởng của ánh sáng môi trường, vị trí đặt cảm biến và đặc tính quang học của mô. Để loại bỏ thành phần ánh sáng môi trường trong một mô hình đơn giản, thiết bị ghi nhận điện áp nền U0 khi nguồn sáng của cảm biến tắt.\nGọi Umax và Umin lần lượt là điện áp cực đại và cực tiểu của tín hiệu khi nguồn sáng hoạt động. Biên độ đỉnh-đỉnh A và điện áp trung bình của hai giá trị cực trị sau khi hiệu chỉnh nền Um được xác định theo: A = Umax − Umin; Um = (Umax + Umin)/2 − U0. Hệ số điều biến tương đối M được sử dụng để mô tả mức biến thiên tín hiệu so với điện áp nền hữu ích: M = (A/Um)×100%. Nếu thiết bị lấy mẫu với tần số fs và giữa hai đỉnh tín hiệu liên tiếp có N khoảng lấy mẫu, chu kì tín hiệu T và số nhịp trong một phút H được xác định theo: T = N/fs; H = 60/T.\nBa đoạn tín hiệu được khảo sát với giả thiết mỗi chu kì tín hiệu tương ứng đúng một nhịp tim, điện áp nền không đổi trong thời gian đo và các đỉnh được nhận diện chính xác. Những chỉ số tính từ mô hình chỉ phục vụ phân tích tín hiệu, không đủ để đưa ra chẩn đoán bệnh. Các số liệu điện áp, tần số lấy mẫu và mô hình tính hệ số điều biến do người biên soạn giả định. Hệ số điều biến trong bài không phải ngưỡng chẩn đoán bệnh tim mạch.\n[Bảng 2: Thông số giả định của ba đoạn tín hiệu quang học PPG. Cột: Thông số | Đoạn A | Đoạn B | Đoạn C. Hàng: U0 (V): 0,2 | 0,3 | 0,1; Umax (V): 1,4 | 1,9 | 1,1; Umin (V): 1,2 | 1,5 | 0,9; fs (Hz): 50 | 100 | 80; N (khoảng lấy mẫu): 40 | 80 | 50.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng tín hiệu quang học và AI trong tầm soát bệnh tim mạch” (5/12/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thiết bị PPG trực tiếp đo điện áp sinh học do tim tạo ra thông qua các điện cực đặt trên da."
+    },
+    {
+     "label": "B",
+     "text": "Điện áp cực đại của tín hiệu càng lớn thì nhịp tim luôn càng cao."
+    },
+    {
+     "label": "C",
+     "text": "Sự biến thiên lượng ánh sáng đến đầu thu có thể phản ánh hoạt động tuần hoàn, nhưng cần xử lí các thành phần tín hiệu không mong muốn."
+    },
+    {
+     "label": "D",
+     "text": "Sau khi trừ điện áp nền do ánh sáng môi trường, thiết bị có thể xác định chính xác mọi bệnh lí tim mạch."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ số điều biến tương đối của đoạn tín hiệu B sau khi hiệu chỉnh điện áp nền gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE30KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — CẢM BIẾN QUANG HỌC PPG TRONG THEO DÕI NHỊP TIM\nCác thiết bị theo dõi sức khỏe hiện đại có thể sử dụng ánh sáng để thu nhận thông tin về hoạt động tuần hoàn. Nhóm nghiên cứu tại Trường Đại học Bách khoa Thành phố Hồ Chí Minh phối hợp với Bệnh viện Thống Nhất đã khảo sát khả năng kết hợp tín hiệu quang học PPG với trí tuệ nhân tạo nhằm hỗ trợ phát hiện nguy cơ tăng huyết áp và rối loạn nhịp tim.\nTrong một hệ thống PPG, nguồn sáng chiếu vào mô sinh học và đầu thu quang điện ghi nhận ánh sáng truyền qua hoặc phản xạ trở lại. Khi tim co bóp, lượng máu trong các mạch ngoại biên thay đổi theo thời gian, làm biến đổi lượng ánh sáng đến đầu thu. Sự biến thiên tuần hoàn của tín hiệu điện thu được có thể cung cấp thông tin về nhịp mạch.\nTuy nhiên, tín hiệu đo không chỉ phụ thuộc vào hoạt động tuần hoàn mà còn chịu ảnh hưởng của ánh sáng môi trường, vị trí đặt cảm biến và đặc tính quang học của mô. Để loại bỏ thành phần ánh sáng môi trường trong một mô hình đơn giản, thiết bị ghi nhận điện áp nền U0 khi nguồn sáng của cảm biến tắt.\nGọi Umax và Umin lần lượt là điện áp cực đại và cực tiểu của tín hiệu khi nguồn sáng hoạt động. Biên độ đỉnh-đỉnh A và điện áp trung bình của hai giá trị cực trị sau khi hiệu chỉnh nền Um được xác định theo: A = Umax − Umin; Um = (Umax + Umin)/2 − U0. Hệ số điều biến tương đối M được sử dụng để mô tả mức biến thiên tín hiệu so với điện áp nền hữu ích: M = (A/Um)×100%. Nếu thiết bị lấy mẫu với tần số fs và giữa hai đỉnh tín hiệu liên tiếp có N khoảng lấy mẫu, chu kì tín hiệu T và số nhịp trong một phút H được xác định theo: T = N/fs; H = 60/T.\nBa đoạn tín hiệu được khảo sát với giả thiết mỗi chu kì tín hiệu tương ứng đúng một nhịp tim, điện áp nền không đổi trong thời gian đo và các đỉnh được nhận diện chính xác. Những chỉ số tính từ mô hình chỉ phục vụ phân tích tín hiệu, không đủ để đưa ra chẩn đoán bệnh. Các số liệu điện áp, tần số lấy mẫu và mô hình tính hệ số điều biến do người biên soạn giả định. Hệ số điều biến trong bài không phải ngưỡng chẩn đoán bệnh tim mạch.\n[Bảng 2: Thông số giả định của ba đoạn tín hiệu quang học PPG. Cột: Thông số | Đoạn A | Đoạn B | Đoạn C. Hàng: U0 (V): 0,2 | 0,3 | 0,1; Umax (V): 1,4 | 1,9 | 1,1; Umin (V): 1,2 | 1,5 | 0,9; fs (Hz): 50 | 100 | 80; N (khoảng lấy mẫu): 40 | 80 | 50.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng tín hiệu quang học và AI trong tầm soát bệnh tim mạch” (5/12/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "23,53%."
+    },
+    {
+     "label": "B",
+     "text": "28,57%."
+    },
+    {
+     "label": "C",
+     "text": "14,29%."
+    },
+    {
+     "label": "D",
+     "text": "26,67%."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Số nhịp trong một phút suy ra từ đoạn tín hiệu C lớn hơn số nhịp trong một phút suy ra từ đoạn tín hiệu A bao nhiêu phần trăm? Lấy số nhịp suy ra từ đoạn tín hiệu A làm mốc so sánh.",
+   "code": "DRIVE50DE30KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — CẢM BIẾN QUANG HỌC PPG TRONG THEO DÕI NHỊP TIM\nCác thiết bị theo dõi sức khỏe hiện đại có thể sử dụng ánh sáng để thu nhận thông tin về hoạt động tuần hoàn. Nhóm nghiên cứu tại Trường Đại học Bách khoa Thành phố Hồ Chí Minh phối hợp với Bệnh viện Thống Nhất đã khảo sát khả năng kết hợp tín hiệu quang học PPG với trí tuệ nhân tạo nhằm hỗ trợ phát hiện nguy cơ tăng huyết áp và rối loạn nhịp tim.\nTrong một hệ thống PPG, nguồn sáng chiếu vào mô sinh học và đầu thu quang điện ghi nhận ánh sáng truyền qua hoặc phản xạ trở lại. Khi tim co bóp, lượng máu trong các mạch ngoại biên thay đổi theo thời gian, làm biến đổi lượng ánh sáng đến đầu thu. Sự biến thiên tuần hoàn của tín hiệu điện thu được có thể cung cấp thông tin về nhịp mạch.\nTuy nhiên, tín hiệu đo không chỉ phụ thuộc vào hoạt động tuần hoàn mà còn chịu ảnh hưởng của ánh sáng môi trường, vị trí đặt cảm biến và đặc tính quang học của mô. Để loại bỏ thành phần ánh sáng môi trường trong một mô hình đơn giản, thiết bị ghi nhận điện áp nền U0 khi nguồn sáng của cảm biến tắt.\nGọi Umax và Umin lần lượt là điện áp cực đại và cực tiểu của tín hiệu khi nguồn sáng hoạt động. Biên độ đỉnh-đỉnh A và điện áp trung bình của hai giá trị cực trị sau khi hiệu chỉnh nền Um được xác định theo: A = Umax − Umin; Um = (Umax + Umin)/2 − U0. Hệ số điều biến tương đối M được sử dụng để mô tả mức biến thiên tín hiệu so với điện áp nền hữu ích: M = (A/Um)×100%. Nếu thiết bị lấy mẫu với tần số fs và giữa hai đỉnh tín hiệu liên tiếp có N khoảng lấy mẫu, chu kì tín hiệu T và số nhịp trong một phút H được xác định theo: T = N/fs; H = 60/T.\nBa đoạn tín hiệu được khảo sát với giả thiết mỗi chu kì tín hiệu tương ứng đúng một nhịp tim, điện áp nền không đổi trong thời gian đo và các đỉnh được nhận diện chính xác. Những chỉ số tính từ mô hình chỉ phục vụ phân tích tín hiệu, không đủ để đưa ra chẩn đoán bệnh. Các số liệu điện áp, tần số lấy mẫu và mô hình tính hệ số điều biến do người biên soạn giả định. Hệ số điều biến trong bài không phải ngưỡng chẩn đoán bệnh tim mạch.\n[Bảng 2: Thông số giả định của ba đoạn tín hiệu quang học PPG. Cột: Thông số | Đoạn A | Đoạn B | Đoạn C. Hàng: U0 (V): 0,2 | 0,3 | 0,1; Umax (V): 1,4 | 1,9 | 1,1; Umin (V): 1,2 | 1,5 | 0,9; fs (Hz): 50 | 100 | 80; N (khoảng lấy mẫu): 40 | 80 | 50.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng tín hiệu quang học và AI trong tầm soát bệnh tim mạch” (5/12/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "21,88%."
+    },
+    {
+     "label": "B",
+     "text": "25,00%."
+    },
+    {
+     "label": "C",
+     "text": "60,00%."
+    },
+    {
+     "label": "D",
+     "text": "28,00%."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nSau khi hiệu chỉnh điện áp nền, [[1]] có hệ số điều biến tương đối lớn nhất. Tuy nhiên, [[2]] mới là đoạn tín hiệu có chu kì nhỏ nhất và tương ứng với số nhịp trong một phút lớn nhất.",
+   "code": "DRIVE50DE30KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — CẢM BIẾN QUANG HỌC PPG TRONG THEO DÕI NHỊP TIM\nCác thiết bị theo dõi sức khỏe hiện đại có thể sử dụng ánh sáng để thu nhận thông tin về hoạt động tuần hoàn. Nhóm nghiên cứu tại Trường Đại học Bách khoa Thành phố Hồ Chí Minh phối hợp với Bệnh viện Thống Nhất đã khảo sát khả năng kết hợp tín hiệu quang học PPG với trí tuệ nhân tạo nhằm hỗ trợ phát hiện nguy cơ tăng huyết áp và rối loạn nhịp tim.\nTrong một hệ thống PPG, nguồn sáng chiếu vào mô sinh học và đầu thu quang điện ghi nhận ánh sáng truyền qua hoặc phản xạ trở lại. Khi tim co bóp, lượng máu trong các mạch ngoại biên thay đổi theo thời gian, làm biến đổi lượng ánh sáng đến đầu thu. Sự biến thiên tuần hoàn của tín hiệu điện thu được có thể cung cấp thông tin về nhịp mạch.\nTuy nhiên, tín hiệu đo không chỉ phụ thuộc vào hoạt động tuần hoàn mà còn chịu ảnh hưởng của ánh sáng môi trường, vị trí đặt cảm biến và đặc tính quang học của mô. Để loại bỏ thành phần ánh sáng môi trường trong một mô hình đơn giản, thiết bị ghi nhận điện áp nền U0 khi nguồn sáng của cảm biến tắt.\nGọi Umax và Umin lần lượt là điện áp cực đại và cực tiểu của tín hiệu khi nguồn sáng hoạt động. Biên độ đỉnh-đỉnh A và điện áp trung bình của hai giá trị cực trị sau khi hiệu chỉnh nền Um được xác định theo: A = Umax − Umin; Um = (Umax + Umin)/2 − U0. Hệ số điều biến tương đối M được sử dụng để mô tả mức biến thiên tín hiệu so với điện áp nền hữu ích: M = (A/Um)×100%. Nếu thiết bị lấy mẫu với tần số fs và giữa hai đỉnh tín hiệu liên tiếp có N khoảng lấy mẫu, chu kì tín hiệu T và số nhịp trong một phút H được xác định theo: T = N/fs; H = 60/T.\nBa đoạn tín hiệu được khảo sát với giả thiết mỗi chu kì tín hiệu tương ứng đúng một nhịp tim, điện áp nền không đổi trong thời gian đo và các đỉnh được nhận diện chính xác. Những chỉ số tính từ mô hình chỉ phục vụ phân tích tín hiệu, không đủ để đưa ra chẩn đoán bệnh. Các số liệu điện áp, tần số lấy mẫu và mô hình tính hệ số điều biến do người biên soạn giả định. Hệ số điều biến trong bài không phải ngưỡng chẩn đoán bệnh tim mạch.\n[Bảng 2: Thông số giả định của ba đoạn tín hiệu quang học PPG. Cột: Thông số | Đoạn A | Đoạn B | Đoạn C. Hàng: U0 (V): 0,2 | 0,3 | 0,1; Umax (V): 1,4 | 1,9 | 1,1; Umin (V): 1,2 | 1,5 | 0,9; fs (Hz): 50 | 100 | 80; N (khoảng lấy mẫu): 40 | 80 | 50.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng tín hiệu quang học và AI trong tầm soát bệnh tim mạch” (5/12/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Đoạn tín hiệu A",
+    "Đoạn tín hiệu B",
+    "Đoạn tín hiệu C",
+    "Cả ba đoạn tín hiệu"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các nhận định sau về ảnh hưởng của điện áp nền và tần số lấy mẫu đối với kết quả phân tích tín hiệu PPG.",
+   "code": "DRIVE50DE30KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — CẢM BIẾN QUANG HỌC PPG TRONG THEO DÕI NHỊP TIM\nCác thiết bị theo dõi sức khỏe hiện đại có thể sử dụng ánh sáng để thu nhận thông tin về hoạt động tuần hoàn. Nhóm nghiên cứu tại Trường Đại học Bách khoa Thành phố Hồ Chí Minh phối hợp với Bệnh viện Thống Nhất đã khảo sát khả năng kết hợp tín hiệu quang học PPG với trí tuệ nhân tạo nhằm hỗ trợ phát hiện nguy cơ tăng huyết áp và rối loạn nhịp tim.\nTrong một hệ thống PPG, nguồn sáng chiếu vào mô sinh học và đầu thu quang điện ghi nhận ánh sáng truyền qua hoặc phản xạ trở lại. Khi tim co bóp, lượng máu trong các mạch ngoại biên thay đổi theo thời gian, làm biến đổi lượng ánh sáng đến đầu thu. Sự biến thiên tuần hoàn của tín hiệu điện thu được có thể cung cấp thông tin về nhịp mạch.\nTuy nhiên, tín hiệu đo không chỉ phụ thuộc vào hoạt động tuần hoàn mà còn chịu ảnh hưởng của ánh sáng môi trường, vị trí đặt cảm biến và đặc tính quang học của mô. Để loại bỏ thành phần ánh sáng môi trường trong một mô hình đơn giản, thiết bị ghi nhận điện áp nền U0 khi nguồn sáng của cảm biến tắt.\nGọi Umax và Umin lần lượt là điện áp cực đại và cực tiểu của tín hiệu khi nguồn sáng hoạt động. Biên độ đỉnh-đỉnh A và điện áp trung bình của hai giá trị cực trị sau khi hiệu chỉnh nền Um được xác định theo: A = Umax − Umin; Um = (Umax + Umin)/2 − U0. Hệ số điều biến tương đối M được sử dụng để mô tả mức biến thiên tín hiệu so với điện áp nền hữu ích: M = (A/Um)×100%. Nếu thiết bị lấy mẫu với tần số fs và giữa hai đỉnh tín hiệu liên tiếp có N khoảng lấy mẫu, chu kì tín hiệu T và số nhịp trong một phút H được xác định theo: T = N/fs; H = 60/T.\nBa đoạn tín hiệu được khảo sát với giả thiết mỗi chu kì tín hiệu tương ứng đúng một nhịp tim, điện áp nền không đổi trong thời gian đo và các đỉnh được nhận diện chính xác. Những chỉ số tính từ mô hình chỉ phục vụ phân tích tín hiệu, không đủ để đưa ra chẩn đoán bệnh. Các số liệu điện áp, tần số lấy mẫu và mô hình tính hệ số điều biến do người biên soạn giả định. Hệ số điều biến trong bài không phải ngưỡng chẩn đoán bệnh tim mạch.\n[Bảng 2: Thông số giả định của ba đoạn tín hiệu quang học PPG. Cột: Thông số | Đoạn A | Đoạn B | Đoạn C. Hàng: U0 (V): 0,2 | 0,3 | 0,1; Umax (V): 1,4 | 1,9 | 1,1; Umin (V): 1,2 | 1,5 | 0,9; fs (Hz): 50 | 100 | 80; N (khoảng lấy mẫu): 40 | 80 | 50.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng tín hiệu quang học và AI trong tầm soát bệnh tim mạch” (5/12/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nếu bỏ qua điện áp nền khi phân tích đoạn tín hiệu A thì hệ số điều biến tính được lớn hơn giá trị đã hiệu chỉnh.",
+    "Đoạn tín hiệu B có biên độ đỉnh-đỉnh gấp đôi đoạn tín hiệu A, nhưng hai đoạn tín hiệu tương ứng với cùng số nhịp trong một phút.",
+    "Nếu phân tích đoạn tín hiệu C bằng cách thay nhầm tần số lấy mẫu của nó bằng tần số lấy mẫu của đoạn tín hiệu B, trong khi giữ nguyên số khoảng lấy mẫu, kết quả vẫn là 96 nhịp trong một phút.",
+    "Nếu tăng tần số lấy mẫu của đoạn tín hiệu B lên gấp đôi nhưng chu kì tín hiệu thực tế không đổi, số khoảng lấy mẫu giữa hai đỉnh liên tiếp sẽ tăng từ 80 lên 160."
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây giải thích hợp lí nhất vì sao hệ thống đo riêng lưu lượng qua hai lỗ mũi có thể cung cấp nhiều thông tin hơn thiết bị chỉ đếm số lần hít thở?",
+   "code": "DRIVE50DE30KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — THIẾT BỊ ĐEO ĐO LƯU LƯỢNG KHÍ VÀ PHÂN TÍCH ĐẶC TRƯNG HÔ HẤP\nNhịp thở và sự phân bố luồng không khí qua hai lỗ mũi có thể chứa những thông tin liên quan đến đặc điểm hô hấp của mỗi người. Các nhà nghiên cứu tại Viện Khoa học Weizmann đã phát triển một hệ thống thiết bị đeo có khả năng ghi nhận riêng lưu lượng khí qua từng lỗ mũi trong thời gian dài. Dữ liệu thu được được phân tích nhằm nhận diện những đặc điểm khác nhau của kiểu hít thở.\nKhác với phương pháp chỉ đếm số lần hít thở, hệ thống đo lưu lượng có thể cung cấp thêm thông tin về thể tích không khí, thời gian hít vào, thời gian thở ra và mức độ phân bố không khí qua hai đường dẫn. Những đại lượng này không nhất thiết thay đổi theo cùng một tỉ lệ khi nhịp thở thay đổi.\nXét một thiết bị mô phỏng gồm hai cảm biến lưu lượng, kí hiệu L và R, tương ứng với đường dẫn khí bên trái và bên phải. Trong phạm vi khảo sát, điện áp đầu ra của mỗi cảm biến phụ thuộc tuyến tính vào lưu lượng khí có dấu theo biểu thức: UL = U0L + kL·qL; UR = U0R + kR·qR. Trong đó, U0L và U0R là điện áp đầu ra khi không có luồng khí; kL và kR là hệ số chuyển đổi; qL và qR là lưu lượng thể tích. Quy ước lưu lượng dương khi hít vào và âm khi thở ra.\nTrong mô hình tính toán, lưu lượng được coi là không đổi trong từng giai đoạn hít vào hoặc thở ra. Gọi ti là thời gian hít vào, te là thời gian thở ra. Thể tích khí hít vào và độ lớn thể tích khí thở ra trong một chu kì được xác định theo: Vi = (qLi + qRi)·ti; Ve = |qLe + qRe|·te. Một chu kì hô hấp gồm đúng một giai đoạn hít vào và một giai đoạn thở ra, không có khoảng nghỉ. Lượng khí hít vào trung bình trong một phút được xác định từ tổng thể tích khí hít vào chia cho tổng thời gian quan sát tính bằng phút. Bảng 3 trình bày thông số hiệu chuẩn, ba kiểu thở giả định và kết quả của một phiên đo hỗn hợp chỉ gồm các chu kì hoàn chỉnh thuộc ba kiểu thở này.\nCác thông số hiệu chuẩn, điện áp, thời gian hô hấp và dữ liệu phiên đo hỗn hợp do người biên soạn giả định. Mô hình lưu lượng không đổi trong từng giai đoạn là mô hình đơn giản hóa, không phải mô tả đầy đủ quá trình hô hấp thực tế hoặc tiêu chuẩn chẩn đoán y khoa.\n[Bảng 3: Thông số hiệu chuẩn cảm biến, điện áp đo giả định của ba kiểu thở và dữ liệu tổng hợp của phiên đo hỗn hợp; dấu gạch ngang biểu thị thông số không được cung cấp hoặc không áp dụng. Cột: Thông số | Kiểu A | Kiểu B | Kiểu C | Phiên hỗn hợp. Hàng: U0L (V): 0,1 | 0,1 | 0,1 | 0,1; U0R (V): 0,2 | 0,2 | 0,2 | 0,2; kL (V·s/L): 2 | 2 | 2 | 2; kR (V·s/L): 4 | 4 | 4 | 4; ti (s): 2 | 1,5 | 2,5 | –; te (s): 4 | 2,5 | 2,5 | –; ULi (V): 0,5 | 0,7 | 0,3 | –; URi (V): 1 | 1 | 1,4 | –; ULe (V): −0,1 | −0,1 | −0,3 | –; URe (V): −0,2 | −0,6 | −0,6 | –; Tổng thời gian phiên đo (s): – | – | – | 60; Tổng số chu kì hoàn chỉnh: – | – | – | 12; Tổng thể tích khí hít vào (L): – | – | – | 10,65.]\nNguồn tham khảo: Tia Sáng: “Phát triển hệ thống nhận diện người bằng hơi thở” (23/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai người có cùng số chu kì hô hấp trong một phút vẫn có thể khác nhau về thể tích khí hít vào mỗi chu kì và sự phân bố lưu lượng qua hai lỗ mũi."
+    },
+    {
+     "label": "B",
+     "text": "Số chu kì hô hấp trong một phút luôn xác định duy nhất thể tích khí qua từng lỗ mũi."
+    },
+    {
+     "label": "C",
+     "text": "Hai cảm biến có hệ số chuyển đổi khác nhau sẽ luôn ghi được hai lưu lượng khác nhau, kể cả khi lưu lượng thực tế bằng nhau."
+    },
+    {
+     "label": "D",
+     "text": "Điện áp đầu ra âm chứng tỏ cảm biến ngừng hoạt động nên không thể dùng để phân tích giai đoạn thở ra."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một chu kì hô hấp thuộc kiểu B, thể tích khí hít vào qua đường dẫn bên trái chiếm bao nhiêu phần trăm tổng thể tích khí hít vào?",
+   "code": "DRIVE50DE30KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — THIẾT BỊ ĐEO ĐO LƯU LƯỢNG KHÍ VÀ PHÂN TÍCH ĐẶC TRƯNG HÔ HẤP\nNhịp thở và sự phân bố luồng không khí qua hai lỗ mũi có thể chứa những thông tin liên quan đến đặc điểm hô hấp của mỗi người. Các nhà nghiên cứu tại Viện Khoa học Weizmann đã phát triển một hệ thống thiết bị đeo có khả năng ghi nhận riêng lưu lượng khí qua từng lỗ mũi trong thời gian dài. Dữ liệu thu được được phân tích nhằm nhận diện những đặc điểm khác nhau của kiểu hít thở.\nKhác với phương pháp chỉ đếm số lần hít thở, hệ thống đo lưu lượng có thể cung cấp thêm thông tin về thể tích không khí, thời gian hít vào, thời gian thở ra và mức độ phân bố không khí qua hai đường dẫn. Những đại lượng này không nhất thiết thay đổi theo cùng một tỉ lệ khi nhịp thở thay đổi.\nXét một thiết bị mô phỏng gồm hai cảm biến lưu lượng, kí hiệu L và R, tương ứng với đường dẫn khí bên trái và bên phải. Trong phạm vi khảo sát, điện áp đầu ra của mỗi cảm biến phụ thuộc tuyến tính vào lưu lượng khí có dấu theo biểu thức: UL = U0L + kL·qL; UR = U0R + kR·qR. Trong đó, U0L và U0R là điện áp đầu ra khi không có luồng khí; kL và kR là hệ số chuyển đổi; qL và qR là lưu lượng thể tích. Quy ước lưu lượng dương khi hít vào và âm khi thở ra.\nTrong mô hình tính toán, lưu lượng được coi là không đổi trong từng giai đoạn hít vào hoặc thở ra. Gọi ti là thời gian hít vào, te là thời gian thở ra. Thể tích khí hít vào và độ lớn thể tích khí thở ra trong một chu kì được xác định theo: Vi = (qLi + qRi)·ti; Ve = |qLe + qRe|·te. Một chu kì hô hấp gồm đúng một giai đoạn hít vào và một giai đoạn thở ra, không có khoảng nghỉ. Lượng khí hít vào trung bình trong một phút được xác định từ tổng thể tích khí hít vào chia cho tổng thời gian quan sát tính bằng phút. Bảng 3 trình bày thông số hiệu chuẩn, ba kiểu thở giả định và kết quả của một phiên đo hỗn hợp chỉ gồm các chu kì hoàn chỉnh thuộc ba kiểu thở này.\nCác thông số hiệu chuẩn, điện áp, thời gian hô hấp và dữ liệu phiên đo hỗn hợp do người biên soạn giả định. Mô hình lưu lượng không đổi trong từng giai đoạn là mô hình đơn giản hóa, không phải mô tả đầy đủ quá trình hô hấp thực tế hoặc tiêu chuẩn chẩn đoán y khoa.\n[Bảng 3: Thông số hiệu chuẩn cảm biến, điện áp đo giả định của ba kiểu thở và dữ liệu tổng hợp của phiên đo hỗn hợp; dấu gạch ngang biểu thị thông số không được cung cấp hoặc không áp dụng. Cột: Thông số | Kiểu A | Kiểu B | Kiểu C | Phiên hỗn hợp. Hàng: U0L (V): 0,1 | 0,1 | 0,1 | 0,1; U0R (V): 0,2 | 0,2 | 0,2 | 0,2; kL (V·s/L): 2 | 2 | 2 | 2; kR (V·s/L): 4 | 4 | 4 | 4; ti (s): 2 | 1,5 | 2,5 | –; te (s): 4 | 2,5 | 2,5 | –; ULi (V): 0,5 | 0,7 | 0,3 | –; URi (V): 1 | 1 | 1,4 | –; ULe (V): −0,1 | −0,1 | −0,3 | –; URe (V): −0,2 | −0,6 | −0,6 | –; Tổng thời gian phiên đo (s): – | – | – | 60; Tổng số chu kì hoàn chỉnh: – | – | – | 12; Tổng thể tích khí hít vào (L): – | – | – | 10,65.]\nNguồn tham khảo: Tia Sáng: “Phát triển hệ thống nhận diện người bằng hơi thở” (23/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "41,18%."
+    },
+    {
+     "label": "B",
+     "text": "42,86%."
+    },
+    {
+     "label": "C",
+     "text": "60,00%."
+    },
+    {
+     "label": "D",
+     "text": "66,67%."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một phép đo mới kéo dài hai phút, người được khảo sát duy trì liên tục kiểu thở A trong phút thứ nhất và kiểu thở B trong phút thứ hai. Giả sử mỗi giai đoạn bắt đầu và kết thúc đúng tại ranh giới của các chu kì hô hấp hoàn chỉnh. Lượng khí hít vào trung bình trong một phút của toàn bộ phép đo là bao nhiêu? Làm tròn kết quả đến hai chữ số thập phân theo quy tắc làm tròn thông thường.",
+   "code": "DRIVE50DE30KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — THIẾT BỊ ĐEO ĐO LƯU LƯỢNG KHÍ VÀ PHÂN TÍCH ĐẶC TRƯNG HÔ HẤP\nNhịp thở và sự phân bố luồng không khí qua hai lỗ mũi có thể chứa những thông tin liên quan đến đặc điểm hô hấp của mỗi người. Các nhà nghiên cứu tại Viện Khoa học Weizmann đã phát triển một hệ thống thiết bị đeo có khả năng ghi nhận riêng lưu lượng khí qua từng lỗ mũi trong thời gian dài. Dữ liệu thu được được phân tích nhằm nhận diện những đặc điểm khác nhau của kiểu hít thở.\nKhác với phương pháp chỉ đếm số lần hít thở, hệ thống đo lưu lượng có thể cung cấp thêm thông tin về thể tích không khí, thời gian hít vào, thời gian thở ra và mức độ phân bố không khí qua hai đường dẫn. Những đại lượng này không nhất thiết thay đổi theo cùng một tỉ lệ khi nhịp thở thay đổi.\nXét một thiết bị mô phỏng gồm hai cảm biến lưu lượng, kí hiệu L và R, tương ứng với đường dẫn khí bên trái và bên phải. Trong phạm vi khảo sát, điện áp đầu ra của mỗi cảm biến phụ thuộc tuyến tính vào lưu lượng khí có dấu theo biểu thức: UL = U0L + kL·qL; UR = U0R + kR·qR. Trong đó, U0L và U0R là điện áp đầu ra khi không có luồng khí; kL và kR là hệ số chuyển đổi; qL và qR là lưu lượng thể tích. Quy ước lưu lượng dương khi hít vào và âm khi thở ra.\nTrong mô hình tính toán, lưu lượng được coi là không đổi trong từng giai đoạn hít vào hoặc thở ra. Gọi ti là thời gian hít vào, te là thời gian thở ra. Thể tích khí hít vào và độ lớn thể tích khí thở ra trong một chu kì được xác định theo: Vi = (qLi + qRi)·ti; Ve = |qLe + qRe|·te. Một chu kì hô hấp gồm đúng một giai đoạn hít vào và một giai đoạn thở ra, không có khoảng nghỉ. Lượng khí hít vào trung bình trong một phút được xác định từ tổng thể tích khí hít vào chia cho tổng thời gian quan sát tính bằng phút. Bảng 3 trình bày thông số hiệu chuẩn, ba kiểu thở giả định và kết quả của một phiên đo hỗn hợp chỉ gồm các chu kì hoàn chỉnh thuộc ba kiểu thở này.\nCác thông số hiệu chuẩn, điện áp, thời gian hô hấp và dữ liệu phiên đo hỗn hợp do người biên soạn giả định. Mô hình lưu lượng không đổi trong từng giai đoạn là mô hình đơn giản hóa, không phải mô tả đầy đủ quá trình hô hấp thực tế hoặc tiêu chuẩn chẩn đoán y khoa.\n[Bảng 3: Thông số hiệu chuẩn cảm biến, điện áp đo giả định của ba kiểu thở và dữ liệu tổng hợp của phiên đo hỗn hợp; dấu gạch ngang biểu thị thông số không được cung cấp hoặc không áp dụng. Cột: Thông số | Kiểu A | Kiểu B | Kiểu C | Phiên hỗn hợp. Hàng: U0L (V): 0,1 | 0,1 | 0,1 | 0,1; U0R (V): 0,2 | 0,2 | 0,2 | 0,2; kL (V·s/L): 2 | 2 | 2 | 2; kR (V·s/L): 4 | 4 | 4 | 4; ti (s): 2 | 1,5 | 2,5 | –; te (s): 4 | 2,5 | 2,5 | –; ULi (V): 0,5 | 0,7 | 0,3 | –; URi (V): 1 | 1 | 1,4 | –; ULe (V): −0,1 | −0,1 | −0,3 | –; URe (V): −0,2 | −0,6 | −0,6 | –; Tổng thời gian phiên đo (s): – | – | – | 60; Tổng số chu kì hoàn chỉnh: – | – | – | 12; Tổng thể tích khí hít vào (L): – | – | – | 10,65.]\nNguồn tham khảo: Tia Sáng: “Phát triển hệ thống nhận diện người bằng hơi thở” (23/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9,69 L/phút."
+    },
+    {
+     "label": "B",
+     "text": "19,25 L/phút."
+    },
+    {
+     "label": "C",
+     "text": "9,38 L/phút."
+    },
+    {
+     "label": "D",
+     "text": "9,63 L/phút."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Trong quá trình xử lí dữ liệu của kiểu thở C, phần mềm sử dụng đúng điện áp nền của cả hai cảm biến và đúng hệ số chuyển đổi của cảm biến L, nhưng sử dụng nhầm hệ số chuyển đổi của cảm biến L để tính lưu lượng của cảm biến R. Các điện áp đo và thời gian hô hấp không thay đổi so với Bảng 3. Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành nhận xét về sai lệch do lỗi hiệu chuẩn.\nThể tích khí hít vào do phần mềm tính sai lớn hơn thể tích khí hít vào tính theo thông số hiệu chuẩn đúng một lượng tương đối bằng [[1]]. Trong cùng một chu kì, thể tích khí hít vào do phần mềm tính sai lớn hơn độ lớn thể tích khí thở ra do phần mềm tính sai một lượng bằng [[2]].",
+   "code": "DRIVE50DE30KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — THIẾT BỊ ĐEO ĐO LƯU LƯỢNG KHÍ VÀ PHÂN TÍCH ĐẶC TRƯNG HÔ HẤP\nNhịp thở và sự phân bố luồng không khí qua hai lỗ mũi có thể chứa những thông tin liên quan đến đặc điểm hô hấp của mỗi người. Các nhà nghiên cứu tại Viện Khoa học Weizmann đã phát triển một hệ thống thiết bị đeo có khả năng ghi nhận riêng lưu lượng khí qua từng lỗ mũi trong thời gian dài. Dữ liệu thu được được phân tích nhằm nhận diện những đặc điểm khác nhau của kiểu hít thở.\nKhác với phương pháp chỉ đếm số lần hít thở, hệ thống đo lưu lượng có thể cung cấp thêm thông tin về thể tích không khí, thời gian hít vào, thời gian thở ra và mức độ phân bố không khí qua hai đường dẫn. Những đại lượng này không nhất thiết thay đổi theo cùng một tỉ lệ khi nhịp thở thay đổi.\nXét một thiết bị mô phỏng gồm hai cảm biến lưu lượng, kí hiệu L và R, tương ứng với đường dẫn khí bên trái và bên phải. Trong phạm vi khảo sát, điện áp đầu ra của mỗi cảm biến phụ thuộc tuyến tính vào lưu lượng khí có dấu theo biểu thức: UL = U0L + kL·qL; UR = U0R + kR·qR. Trong đó, U0L và U0R là điện áp đầu ra khi không có luồng khí; kL và kR là hệ số chuyển đổi; qL và qR là lưu lượng thể tích. Quy ước lưu lượng dương khi hít vào và âm khi thở ra.\nTrong mô hình tính toán, lưu lượng được coi là không đổi trong từng giai đoạn hít vào hoặc thở ra. Gọi ti là thời gian hít vào, te là thời gian thở ra. Thể tích khí hít vào và độ lớn thể tích khí thở ra trong một chu kì được xác định theo: Vi = (qLi + qRi)·ti; Ve = |qLe + qRe|·te. Một chu kì hô hấp gồm đúng một giai đoạn hít vào và một giai đoạn thở ra, không có khoảng nghỉ. Lượng khí hít vào trung bình trong một phút được xác định từ tổng thể tích khí hít vào chia cho tổng thời gian quan sát tính bằng phút. Bảng 3 trình bày thông số hiệu chuẩn, ba kiểu thở giả định và kết quả của một phiên đo hỗn hợp chỉ gồm các chu kì hoàn chỉnh thuộc ba kiểu thở này.\nCác thông số hiệu chuẩn, điện áp, thời gian hô hấp và dữ liệu phiên đo hỗn hợp do người biên soạn giả định. Mô hình lưu lượng không đổi trong từng giai đoạn là mô hình đơn giản hóa, không phải mô tả đầy đủ quá trình hô hấp thực tế hoặc tiêu chuẩn chẩn đoán y khoa.\n[Bảng 3: Thông số hiệu chuẩn cảm biến, điện áp đo giả định của ba kiểu thở và dữ liệu tổng hợp của phiên đo hỗn hợp; dấu gạch ngang biểu thị thông số không được cung cấp hoặc không áp dụng. Cột: Thông số | Kiểu A | Kiểu B | Kiểu C | Phiên hỗn hợp. Hàng: U0L (V): 0,1 | 0,1 | 0,1 | 0,1; U0R (V): 0,2 | 0,2 | 0,2 | 0,2; kL (V·s/L): 2 | 2 | 2 | 2; kR (V·s/L): 4 | 4 | 4 | 4; ti (s): 2 | 1,5 | 2,5 | –; te (s): 4 | 2,5 | 2,5 | –; ULi (V): 0,5 | 0,7 | 0,3 | –; URi (V): 1 | 1 | 1,4 | –; ULe (V): −0,1 | −0,1 | −0,3 | –; URe (V): −0,2 | −0,6 | −0,6 | –; Tổng thời gian phiên đo (s): – | – | – | 60; Tổng số chu kì hoàn chỉnh: – | – | – | 12; Tổng thể tích khí hít vào (L): – | – | – | 10,65.]\nNguồn tham khảo: Tia Sáng: “Phát triển hệ thống nhận diện người bằng hơi thở” (23/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "75,00%",
+    "42,86%",
+    "0,25 L",
+    "0,75 L"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Phiên đo hỗn hợp trong Bảng 3 gồm các chu kì hô hấp hoàn chỉnh thuộc kiểu A, kiểu B và kiểu C. Mỗi chu kì tuân theo đúng các thông số tương ứng trong bảng và không có khoảng nghỉ giữa các chu kì. Dựa vào tổng số chu kì, tổng thời gian và tổng thể tích khí hít vào của phiên đo hỗn hợp, hãy xác định tỉ lệ phần trăm thể tích khí hít vào qua đường dẫn bên trái so với tổng thể tích khí hít vào trong toàn bộ phiên đo. Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE30KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — THIẾT BỊ ĐEO ĐO LƯU LƯỢNG KHÍ VÀ PHÂN TÍCH ĐẶC TRƯNG HÔ HẤP\nNhịp thở và sự phân bố luồng không khí qua hai lỗ mũi có thể chứa những thông tin liên quan đến đặc điểm hô hấp của mỗi người. Các nhà nghiên cứu tại Viện Khoa học Weizmann đã phát triển một hệ thống thiết bị đeo có khả năng ghi nhận riêng lưu lượng khí qua từng lỗ mũi trong thời gian dài. Dữ liệu thu được được phân tích nhằm nhận diện những đặc điểm khác nhau của kiểu hít thở.\nKhác với phương pháp chỉ đếm số lần hít thở, hệ thống đo lưu lượng có thể cung cấp thêm thông tin về thể tích không khí, thời gian hít vào, thời gian thở ra và mức độ phân bố không khí qua hai đường dẫn. Những đại lượng này không nhất thiết thay đổi theo cùng một tỉ lệ khi nhịp thở thay đổi.\nXét một thiết bị mô phỏng gồm hai cảm biến lưu lượng, kí hiệu L và R, tương ứng với đường dẫn khí bên trái và bên phải. Trong phạm vi khảo sát, điện áp đầu ra của mỗi cảm biến phụ thuộc tuyến tính vào lưu lượng khí có dấu theo biểu thức: UL = U0L + kL·qL; UR = U0R + kR·qR. Trong đó, U0L và U0R là điện áp đầu ra khi không có luồng khí; kL và kR là hệ số chuyển đổi; qL và qR là lưu lượng thể tích. Quy ước lưu lượng dương khi hít vào và âm khi thở ra.\nTrong mô hình tính toán, lưu lượng được coi là không đổi trong từng giai đoạn hít vào hoặc thở ra. Gọi ti là thời gian hít vào, te là thời gian thở ra. Thể tích khí hít vào và độ lớn thể tích khí thở ra trong một chu kì được xác định theo: Vi = (qLi + qRi)·ti; Ve = |qLe + qRe|·te. Một chu kì hô hấp gồm đúng một giai đoạn hít vào và một giai đoạn thở ra, không có khoảng nghỉ. Lượng khí hít vào trung bình trong một phút được xác định từ tổng thể tích khí hít vào chia cho tổng thời gian quan sát tính bằng phút. Bảng 3 trình bày thông số hiệu chuẩn, ba kiểu thở giả định và kết quả của một phiên đo hỗn hợp chỉ gồm các chu kì hoàn chỉnh thuộc ba kiểu thở này.\nCác thông số hiệu chuẩn, điện áp, thời gian hô hấp và dữ liệu phiên đo hỗn hợp do người biên soạn giả định. Mô hình lưu lượng không đổi trong từng giai đoạn là mô hình đơn giản hóa, không phải mô tả đầy đủ quá trình hô hấp thực tế hoặc tiêu chuẩn chẩn đoán y khoa.\n[Bảng 3: Thông số hiệu chuẩn cảm biến, điện áp đo giả định của ba kiểu thở và dữ liệu tổng hợp của phiên đo hỗn hợp; dấu gạch ngang biểu thị thông số không được cung cấp hoặc không áp dụng. Cột: Thông số | Kiểu A | Kiểu B | Kiểu C | Phiên hỗn hợp. Hàng: U0L (V): 0,1 | 0,1 | 0,1 | 0,1; U0R (V): 0,2 | 0,2 | 0,2 | 0,2; kL (V·s/L): 2 | 2 | 2 | 2; kR (V·s/L): 4 | 4 | 4 | 4; ti (s): 2 | 1,5 | 2,5 | –; te (s): 4 | 2,5 | 2,5 | –; ULi (V): 0,5 | 0,7 | 0,3 | –; URi (V): 1 | 1 | 1,4 | –; ULe (V): −0,1 | −0,1 | −0,3 | –; URe (V): −0,2 | −0,6 | −0,6 | –; Tổng thời gian phiên đo (s): – | – | – | 60; Tổng số chu kì hoàn chỉnh: – | – | – | 12; Tổng thể tích khí hít vào (L): – | – | – | 10,65.]\nNguồn tham khảo: Tia Sáng: “Phát triển hệ thống nhận diện người bằng hơi thở” (23/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "45,00%."
+    },
+    {
+     "label": "B",
+     "text": "38,03%."
+    },
+    {
+     "label": "C",
+     "text": "42,50%."
+    },
+    {
+     "label": "D",
+     "text": "61,97%."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét bản chất hóa học của hai phương pháp khử oxit sắt bằng carbon và hydrogen. Nhận định nào giải thích chính xác nhất cơ sở hóa học giúp công nghệ sử dụng hydrogen có tiềm năng giảm phát thải trực tiếp tại công đoạn khử quặng?",
+   "code": "DRIVE50DE30KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — THÉP XANH – SỬ DỤNG HYDROGEN ĐỂ KHỬ QUẶNG SẮT\nTrong công nghiệp luyện thép truyền thống, than đá không chỉ cung cấp nhiệt mà còn tham gia vào quá trình khử oxit sắt để thu được kim loại sắt. Quá trình này tiêu thụ lượng lớn năng lượng và phát thải khí carbon dioxide, khiến ngành thép trở thành một trong những ngành công nghiệp gây áp lực đáng kể lên môi trường. Một hướng thay thế đang được nghiên cứu và triển khai là sử dụng hydrogen được sản xuất từ các nguồn năng lượng tái tạo thay cho than đá trong quá trình luyện thép. Dự án H2 Green Steel tại Boden, Thụy Điển, là một ví dụ tiêu biểu về định hướng phát triển công nghệ này. Theo thông tin được công bố, nhà máy hướng tới sản xuất thép với mức phát thải carbon dioxide thấp hơn đáng kể so với công nghệ truyền thống.\nVề bản chất hóa học, hydrogen có thể đóng vai trò chất khử, lấy oxygen ra khỏi oxit sắt. Trong mô hình phản ứng đơn giản sử dụng hematite, phản ứng khử được biểu diễn như sau: Fe2O3 + 3H2 → 2Fe + 3H2O. Khác với phương pháp sử dụng carbon, trong đó oxygen của quặng có thể kết hợp với carbon tạo thành carbon dioxide, phương pháp sử dụng hydrogen tạo ra nước. Tuy nhiên, mức độ giảm phát thải thực tế còn phụ thuộc vào nguồn năng lượng dùng để sản xuất hydrogen. Nếu hydrogen được điều chế từ nhiên liệu hóa thạch mà không kiểm soát phát thải, lợi ích môi trường của thép xanh sẽ bị suy giảm. Vì vậy, việc kết hợp điện gió, điện mặt trời với công nghệ điện phân nước để sản xuất hydrogen là một mắt xích quan trọng trong chuỗi sản xuất thép phát thải thấp.\nĐể khảo sát hiệu quả của quá trình khử, giả sử một cơ sở luyện thép tiếp nhận bốn mẻ quặng có thành phần và lượng hydrogen cấp vào khác nhau. Hàm lượng oxit sắt được xác định theo khối lượng quặng ban đầu. Độ tinh khiết của khí hydrogen biểu thị phần khối lượng hydrogen thực tế trong lượng khí được cấp. Mức chuyển hóa biểu thị phần oxit sắt đã tham gia phản ứng. Trong mô hình tính toán, chỉ xét phản ứng khử nêu trên, không xét các phản ứng phụ và sự thất thoát sản phẩm. Sử dụng các khối lượng mol: M(Fe2O3) = 160 g/mol, M(H2) = 2 g/mol, M(Fe) = 56 g/mol và M(H2O) = 18 g/mol. Mô hình chỉ xét phản ứng khử oxit sắt bằng hydrogen theo phương trình đã cho.\n[Bảng 1: Thành phần quặng và thông số vận hành giả định của bốn mẻ luyện thép. Cột: Mẻ quặng | Khối lượng quặng (kg) | Hàm lượng Fe2O3 (%) | Khối lượng khí H2 cấp (kg) | Độ tinh khiết H2 (%) | Mức chuyển hóa Fe2O3 (%). Hàng: P: 1000 | 80 | 40 | 95 | 90; Q: 1200 | 75 | 50 | 98 | 88; R: 1500 | 72 | 55 | 96 | 92; S: 800 | 85 | 38 | 94 | 90.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa Fe2O3 (%) của các mẻ quặng, trục tung 0–100%, trục hoành là mẻ quặng P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 88% (Q), 92% (R), 90% (S), khớp cột mức chuyển hóa trong Bảng 1.]\nNguồn tham khảo: Tia Sáng: Dự án “thép xanh” quy mô lớn đầu tiên trên thế giới (26/6/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hydrogen cung cấp nhiệt cho phản ứng nhưng không tham gia vào quá trình biến đổi hóa học của oxit sắt."
+    },
+    {
+     "label": "B",
+     "text": "Oxygen trong oxit sắt kết hợp với hydrogen tạo thành nước thay vì kết hợp với carbon tạo thành carbon dioxide."
+    },
+    {
+     "label": "C",
+     "text": "Hydrogen làm cho oxit sắt tự phân hủy thành sắt mà không cần chất khử."
+    },
+    {
+     "label": "D",
+     "text": "Hydrogen làm giảm lượng oxygen trong quặng bằng cách hấp phụ vật lí lên bề mặt oxit sắt."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình phản ứng trong ngữ liệu, khối lượng hydrogen tinh khiết tối thiểu cần thiết để khử hoàn toàn lượng Fe2O3 có trong mẻ P là bao nhiêu? Chưa xét mức chuyển hóa thực tế và lượng hydrogen dư.",
+   "code": "DRIVE50DE30KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — THÉP XANH – SỬ DỤNG HYDROGEN ĐỂ KHỬ QUẶNG SẮT\nTrong công nghiệp luyện thép truyền thống, than đá không chỉ cung cấp nhiệt mà còn tham gia vào quá trình khử oxit sắt để thu được kim loại sắt. Quá trình này tiêu thụ lượng lớn năng lượng và phát thải khí carbon dioxide, khiến ngành thép trở thành một trong những ngành công nghiệp gây áp lực đáng kể lên môi trường. Một hướng thay thế đang được nghiên cứu và triển khai là sử dụng hydrogen được sản xuất từ các nguồn năng lượng tái tạo thay cho than đá trong quá trình luyện thép. Dự án H2 Green Steel tại Boden, Thụy Điển, là một ví dụ tiêu biểu về định hướng phát triển công nghệ này. Theo thông tin được công bố, nhà máy hướng tới sản xuất thép với mức phát thải carbon dioxide thấp hơn đáng kể so với công nghệ truyền thống.\nVề bản chất hóa học, hydrogen có thể đóng vai trò chất khử, lấy oxygen ra khỏi oxit sắt. Trong mô hình phản ứng đơn giản sử dụng hematite, phản ứng khử được biểu diễn như sau: Fe2O3 + 3H2 → 2Fe + 3H2O. Khác với phương pháp sử dụng carbon, trong đó oxygen của quặng có thể kết hợp với carbon tạo thành carbon dioxide, phương pháp sử dụng hydrogen tạo ra nước. Tuy nhiên, mức độ giảm phát thải thực tế còn phụ thuộc vào nguồn năng lượng dùng để sản xuất hydrogen. Nếu hydrogen được điều chế từ nhiên liệu hóa thạch mà không kiểm soát phát thải, lợi ích môi trường của thép xanh sẽ bị suy giảm. Vì vậy, việc kết hợp điện gió, điện mặt trời với công nghệ điện phân nước để sản xuất hydrogen là một mắt xích quan trọng trong chuỗi sản xuất thép phát thải thấp.\nĐể khảo sát hiệu quả của quá trình khử, giả sử một cơ sở luyện thép tiếp nhận bốn mẻ quặng có thành phần và lượng hydrogen cấp vào khác nhau. Hàm lượng oxit sắt được xác định theo khối lượng quặng ban đầu. Độ tinh khiết của khí hydrogen biểu thị phần khối lượng hydrogen thực tế trong lượng khí được cấp. Mức chuyển hóa biểu thị phần oxit sắt đã tham gia phản ứng. Trong mô hình tính toán, chỉ xét phản ứng khử nêu trên, không xét các phản ứng phụ và sự thất thoát sản phẩm. Sử dụng các khối lượng mol: M(Fe2O3) = 160 g/mol, M(H2) = 2 g/mol, M(Fe) = 56 g/mol và M(H2O) = 18 g/mol. Mô hình chỉ xét phản ứng khử oxit sắt bằng hydrogen theo phương trình đã cho.\n[Bảng 1: Thành phần quặng và thông số vận hành giả định của bốn mẻ luyện thép. Cột: Mẻ quặng | Khối lượng quặng (kg) | Hàm lượng Fe2O3 (%) | Khối lượng khí H2 cấp (kg) | Độ tinh khiết H2 (%) | Mức chuyển hóa Fe2O3 (%). Hàng: P: 1000 | 80 | 40 | 95 | 90; Q: 1200 | 75 | 50 | 98 | 88; R: 1500 | 72 | 55 | 96 | 92; S: 800 | 85 | 38 | 94 | 90.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa Fe2O3 (%) của các mẻ quặng, trục tung 0–100%, trục hoành là mẻ quặng P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 88% (Q), 92% (R), 90% (S), khớp cột mức chuyển hóa trong Bảng 1.]\nNguồn tham khảo: Tia Sáng: Dự án “thép xanh” quy mô lớn đầu tiên trên thế giới (26/6/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "24 kg H2."
+    },
+    {
+     "label": "B",
+     "text": "38 kg H2."
+    },
+    {
+     "label": "C",
+     "text": "45 kg H2."
+    },
+    {
+     "label": "D",
+     "text": "30 kg H2."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu mẻ P vận hành theo đúng mức chuyển hóa Fe2O3 ghi trong Bảng 1, khối lượng sắt tối đa thu được theo mô hình phản ứng là bao nhiêu? Giả sử không có thất thoát sắt trong quá trình thu hồi.",
+   "code": "DRIVE50DE30KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — THÉP XANH – SỬ DỤNG HYDROGEN ĐỂ KHỬ QUẶNG SẮT\nTrong công nghiệp luyện thép truyền thống, than đá không chỉ cung cấp nhiệt mà còn tham gia vào quá trình khử oxit sắt để thu được kim loại sắt. Quá trình này tiêu thụ lượng lớn năng lượng và phát thải khí carbon dioxide, khiến ngành thép trở thành một trong những ngành công nghiệp gây áp lực đáng kể lên môi trường. Một hướng thay thế đang được nghiên cứu và triển khai là sử dụng hydrogen được sản xuất từ các nguồn năng lượng tái tạo thay cho than đá trong quá trình luyện thép. Dự án H2 Green Steel tại Boden, Thụy Điển, là một ví dụ tiêu biểu về định hướng phát triển công nghệ này. Theo thông tin được công bố, nhà máy hướng tới sản xuất thép với mức phát thải carbon dioxide thấp hơn đáng kể so với công nghệ truyền thống.\nVề bản chất hóa học, hydrogen có thể đóng vai trò chất khử, lấy oxygen ra khỏi oxit sắt. Trong mô hình phản ứng đơn giản sử dụng hematite, phản ứng khử được biểu diễn như sau: Fe2O3 + 3H2 → 2Fe + 3H2O. Khác với phương pháp sử dụng carbon, trong đó oxygen của quặng có thể kết hợp với carbon tạo thành carbon dioxide, phương pháp sử dụng hydrogen tạo ra nước. Tuy nhiên, mức độ giảm phát thải thực tế còn phụ thuộc vào nguồn năng lượng dùng để sản xuất hydrogen. Nếu hydrogen được điều chế từ nhiên liệu hóa thạch mà không kiểm soát phát thải, lợi ích môi trường của thép xanh sẽ bị suy giảm. Vì vậy, việc kết hợp điện gió, điện mặt trời với công nghệ điện phân nước để sản xuất hydrogen là một mắt xích quan trọng trong chuỗi sản xuất thép phát thải thấp.\nĐể khảo sát hiệu quả của quá trình khử, giả sử một cơ sở luyện thép tiếp nhận bốn mẻ quặng có thành phần và lượng hydrogen cấp vào khác nhau. Hàm lượng oxit sắt được xác định theo khối lượng quặng ban đầu. Độ tinh khiết của khí hydrogen biểu thị phần khối lượng hydrogen thực tế trong lượng khí được cấp. Mức chuyển hóa biểu thị phần oxit sắt đã tham gia phản ứng. Trong mô hình tính toán, chỉ xét phản ứng khử nêu trên, không xét các phản ứng phụ và sự thất thoát sản phẩm. Sử dụng các khối lượng mol: M(Fe2O3) = 160 g/mol, M(H2) = 2 g/mol, M(Fe) = 56 g/mol và M(H2O) = 18 g/mol. Mô hình chỉ xét phản ứng khử oxit sắt bằng hydrogen theo phương trình đã cho.\n[Bảng 1: Thành phần quặng và thông số vận hành giả định của bốn mẻ luyện thép. Cột: Mẻ quặng | Khối lượng quặng (kg) | Hàm lượng Fe2O3 (%) | Khối lượng khí H2 cấp (kg) | Độ tinh khiết H2 (%) | Mức chuyển hóa Fe2O3 (%). Hàng: P: 1000 | 80 | 40 | 95 | 90; Q: 1200 | 75 | 50 | 98 | 88; R: 1500 | 72 | 55 | 96 | 92; S: 800 | 85 | 38 | 94 | 90.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa Fe2O3 (%) của các mẻ quặng, trục tung 0–100%, trục hoành là mẻ quặng P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 88% (Q), 92% (R), 90% (S), khớp cột mức chuyển hóa trong Bảng 1.]\nNguồn tham khảo: Tia Sáng: Dự án “thép xanh” quy mô lớn đầu tiên trên thế giới (26/6/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "504 kg."
+    },
+    {
+     "label": "B",
+     "text": "560 kg."
+    },
+    {
+     "label": "C",
+     "text": "450 kg."
+    },
+    {
+     "label": "D",
+     "text": "630 kg."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một kĩ sư phân tích mẻ Q và đưa ra các nhận định sau. Hãy xác định mỗi nhận định là đúng hay sai theo mô hình phản ứng trong ngữ liệu.",
+   "code": "DRIVE50DE30KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — THÉP XANH – SỬ DỤNG HYDROGEN ĐỂ KHỬ QUẶNG SẮT\nTrong công nghiệp luyện thép truyền thống, than đá không chỉ cung cấp nhiệt mà còn tham gia vào quá trình khử oxit sắt để thu được kim loại sắt. Quá trình này tiêu thụ lượng lớn năng lượng và phát thải khí carbon dioxide, khiến ngành thép trở thành một trong những ngành công nghiệp gây áp lực đáng kể lên môi trường. Một hướng thay thế đang được nghiên cứu và triển khai là sử dụng hydrogen được sản xuất từ các nguồn năng lượng tái tạo thay cho than đá trong quá trình luyện thép. Dự án H2 Green Steel tại Boden, Thụy Điển, là một ví dụ tiêu biểu về định hướng phát triển công nghệ này. Theo thông tin được công bố, nhà máy hướng tới sản xuất thép với mức phát thải carbon dioxide thấp hơn đáng kể so với công nghệ truyền thống.\nVề bản chất hóa học, hydrogen có thể đóng vai trò chất khử, lấy oxygen ra khỏi oxit sắt. Trong mô hình phản ứng đơn giản sử dụng hematite, phản ứng khử được biểu diễn như sau: Fe2O3 + 3H2 → 2Fe + 3H2O. Khác với phương pháp sử dụng carbon, trong đó oxygen của quặng có thể kết hợp với carbon tạo thành carbon dioxide, phương pháp sử dụng hydrogen tạo ra nước. Tuy nhiên, mức độ giảm phát thải thực tế còn phụ thuộc vào nguồn năng lượng dùng để sản xuất hydrogen. Nếu hydrogen được điều chế từ nhiên liệu hóa thạch mà không kiểm soát phát thải, lợi ích môi trường của thép xanh sẽ bị suy giảm. Vì vậy, việc kết hợp điện gió, điện mặt trời với công nghệ điện phân nước để sản xuất hydrogen là một mắt xích quan trọng trong chuỗi sản xuất thép phát thải thấp.\nĐể khảo sát hiệu quả của quá trình khử, giả sử một cơ sở luyện thép tiếp nhận bốn mẻ quặng có thành phần và lượng hydrogen cấp vào khác nhau. Hàm lượng oxit sắt được xác định theo khối lượng quặng ban đầu. Độ tinh khiết của khí hydrogen biểu thị phần khối lượng hydrogen thực tế trong lượng khí được cấp. Mức chuyển hóa biểu thị phần oxit sắt đã tham gia phản ứng. Trong mô hình tính toán, chỉ xét phản ứng khử nêu trên, không xét các phản ứng phụ và sự thất thoát sản phẩm. Sử dụng các khối lượng mol: M(Fe2O3) = 160 g/mol, M(H2) = 2 g/mol, M(Fe) = 56 g/mol và M(H2O) = 18 g/mol. Mô hình chỉ xét phản ứng khử oxit sắt bằng hydrogen theo phương trình đã cho.\n[Bảng 1: Thành phần quặng và thông số vận hành giả định của bốn mẻ luyện thép. Cột: Mẻ quặng | Khối lượng quặng (kg) | Hàm lượng Fe2O3 (%) | Khối lượng khí H2 cấp (kg) | Độ tinh khiết H2 (%) | Mức chuyển hóa Fe2O3 (%). Hàng: P: 1000 | 80 | 40 | 95 | 90; Q: 1200 | 75 | 50 | 98 | 88; R: 1500 | 72 | 55 | 96 | 92; S: 800 | 85 | 38 | 94 | 90.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa Fe2O3 (%) của các mẻ quặng, trục tung 0–100%, trục hoành là mẻ quặng P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 88% (Q), 92% (R), 90% (S), khớp cột mức chuyển hóa trong Bảng 1.]\nNguồn tham khảo: Tia Sáng: Dự án “thép xanh” quy mô lớn đầu tiên trên thế giới (26/6/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Lượng Fe2O3 ban đầu trong mẻ Q là 5,625 kmol.",
+    "Khối lượng hydrogen tinh khiết thực tế được cấp vào mẻ Q là 49 kg.",
+    "Khối lượng hydrogen đã phản ứng trong mẻ Q là 33,75 kg.",
+    "Khối lượng sắt thu được trong mẻ Q là 554,4 kg."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả phân tích mẻ R. Lưu ý phân biệt khối lượng khí được cấp với khối lượng hydrogen tinh khiết thực tế.\nTrong mẻ R, khối lượng hydrogen tinh khiết được cấp vào là [[1]]. Khối lượng hydrogen thực sự tham gia phản ứng sau khi xét mức chuyển hóa của quặng là [[2]]. Khối lượng sắt thu được theo mô hình phản ứng là [[3]].",
+   "code": "DRIVE50DE30KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — THÉP XANH – SỬ DỤNG HYDROGEN ĐỂ KHỬ QUẶNG SẮT\nTrong công nghiệp luyện thép truyền thống, than đá không chỉ cung cấp nhiệt mà còn tham gia vào quá trình khử oxit sắt để thu được kim loại sắt. Quá trình này tiêu thụ lượng lớn năng lượng và phát thải khí carbon dioxide, khiến ngành thép trở thành một trong những ngành công nghiệp gây áp lực đáng kể lên môi trường. Một hướng thay thế đang được nghiên cứu và triển khai là sử dụng hydrogen được sản xuất từ các nguồn năng lượng tái tạo thay cho than đá trong quá trình luyện thép. Dự án H2 Green Steel tại Boden, Thụy Điển, là một ví dụ tiêu biểu về định hướng phát triển công nghệ này. Theo thông tin được công bố, nhà máy hướng tới sản xuất thép với mức phát thải carbon dioxide thấp hơn đáng kể so với công nghệ truyền thống.\nVề bản chất hóa học, hydrogen có thể đóng vai trò chất khử, lấy oxygen ra khỏi oxit sắt. Trong mô hình phản ứng đơn giản sử dụng hematite, phản ứng khử được biểu diễn như sau: Fe2O3 + 3H2 → 2Fe + 3H2O. Khác với phương pháp sử dụng carbon, trong đó oxygen của quặng có thể kết hợp với carbon tạo thành carbon dioxide, phương pháp sử dụng hydrogen tạo ra nước. Tuy nhiên, mức độ giảm phát thải thực tế còn phụ thuộc vào nguồn năng lượng dùng để sản xuất hydrogen. Nếu hydrogen được điều chế từ nhiên liệu hóa thạch mà không kiểm soát phát thải, lợi ích môi trường của thép xanh sẽ bị suy giảm. Vì vậy, việc kết hợp điện gió, điện mặt trời với công nghệ điện phân nước để sản xuất hydrogen là một mắt xích quan trọng trong chuỗi sản xuất thép phát thải thấp.\nĐể khảo sát hiệu quả của quá trình khử, giả sử một cơ sở luyện thép tiếp nhận bốn mẻ quặng có thành phần và lượng hydrogen cấp vào khác nhau. Hàm lượng oxit sắt được xác định theo khối lượng quặng ban đầu. Độ tinh khiết của khí hydrogen biểu thị phần khối lượng hydrogen thực tế trong lượng khí được cấp. Mức chuyển hóa biểu thị phần oxit sắt đã tham gia phản ứng. Trong mô hình tính toán, chỉ xét phản ứng khử nêu trên, không xét các phản ứng phụ và sự thất thoát sản phẩm. Sử dụng các khối lượng mol: M(Fe2O3) = 160 g/mol, M(H2) = 2 g/mol, M(Fe) = 56 g/mol và M(H2O) = 18 g/mol. Mô hình chỉ xét phản ứng khử oxit sắt bằng hydrogen theo phương trình đã cho.\n[Bảng 1: Thành phần quặng và thông số vận hành giả định của bốn mẻ luyện thép. Cột: Mẻ quặng | Khối lượng quặng (kg) | Hàm lượng Fe2O3 (%) | Khối lượng khí H2 cấp (kg) | Độ tinh khiết H2 (%) | Mức chuyển hóa Fe2O3 (%). Hàng: P: 1000 | 80 | 40 | 95 | 90; Q: 1200 | 75 | 50 | 98 | 88; R: 1500 | 72 | 55 | 96 | 92; S: 800 | 85 | 38 | 94 | 90.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa Fe2O3 (%) của các mẻ quặng, trục tung 0–100%, trục hoành là mẻ quặng P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 88% (Q), 92% (R), 90% (S), khớp cột mức chuyển hóa trong Bảng 1.]\nNguồn tham khảo: Tia Sáng: Dự án “thép xanh” quy mô lớn đầu tiên trên thế giới (26/6/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "52,8 kg",
+    "37,26 kg",
+    "695,52 kg",
+    "55 kg",
+    "40,5 kg",
+    "648 kg",
+    "15,54 kg"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ chế nào giải thích trực tiếp nhất khả năng hạn chế ăn mòn anode của lớp niken sulfide trong cấu trúc điện cực được mô tả?",
+   "code": "DRIVE50DE30KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — ĐIỆN PHÂN NƯỚC BIỂN – VẬT LIỆU ĐIỆN CỰC CHỐNG ĂN MÒN\nHydrogen có thể được sản xuất bằng phương pháp điện phân nước, trong đó năng lượng điện được sử dụng để phân tách nước thành hydrogen và oxygen. Đây là một công nghệ quan trọng trong quá trình phát triển nhiên liệu sạch, đặc biệt khi nguồn điện sử dụng được cung cấp từ năng lượng mặt trời hoặc năng lượng gió. Tuy nhiên, điện phân nước tinh khiết đòi hỏi nguồn nước đã qua xử lí, làm phát sinh chi phí và hạn chế khả năng triển khai tại những khu vực có nguồn nước ngọt khan hiếm.\nMột hướng nghiên cứu đáng chú ý là sử dụng nước biển làm nguyên liệu đầu vào. Về nguyên tắc, tại cathode, nước nhận electron và tạo thành khí hydrogen; tại anode, nước bị oxi hóa tạo thành khí oxygen. Phản ứng tổng quát được biểu diễn như sau: 2H2O → 2H2 + O2. Khó khăn lớn của phương pháp này nằm ở sự hiện diện của các ion chloride trong nước biển. Dưới điều kiện điện phân, chloride có thể tham gia phản ứng oxi hóa tại anode, tạo thành chlorine và gây ăn mòn điện cực. Phản ứng cạnh tranh này được biểu diễn bằng phương trình: 2Cl− → Cl2 + 2e−.\nCác nhà khoa học tại Đại học Stanford đã nghiên cứu một cấu trúc anode gồm lõi bọt niken được phủ các lớp sắt-niken hydroxit và niken sulfide. Trong quá trình hoạt động, lớp niken sulfide hình thành bề mặt mang điện tích âm, có khả năng đẩy các ion chloride cùng dấu ra khỏi vùng tiếp xúc với điện cực. Nhờ đó, sự tiếp cận của chloride tới lõi kim loại bị hạn chế, góp phần giảm ăn mòn và kéo dài tuổi thọ thiết bị. Đây là hướng tiếp cận kết hợp giữa thiết kế vật liệu và kiểm soát các phản ứng điện hóa cạnh tranh.\nĐể so sánh các cấu hình điện cực, giả sử tiến hành bốn thí nghiệm với các cường độ dòng điện, thời gian, điện áp và hiệu suất Faraday khác nhau. Hiệu suất Faraday là tỉ lệ điện lượng thực tế được sử dụng để tạo hydrogen so với điện lượng lí thuyết. Khi tính toán, sử dụng hằng số Faraday F = 96500 C/mol, thể tích mol khí Vm = 24 L/mol và khối lượng mol hydrogen M(H2) = 2 g/mol. Giả sử dòng điện không đổi trong toàn bộ thời gian điện phân. Các phép tính giả định dòng điện không đổi và hiệu suất Faraday không thay đổi trong thời gian điện phân.\n[Bảng 2: Số liệu mô phỏng của bốn thí nghiệm điện phân nước biển với các cấu hình điện cực. Cột: Thí nghiệm | Cường độ dòng điện (A) | Thời gian (h) | Điện áp (V) | Hiệu suất Faraday (%) | Khối lượng anode hao hụt (mg). Hàng: P: 8 | 2 | 1,80 | 90 | 4; Q: 10 | 1,5 | 1,90 | 92 | 6; R: 6 | 3 | 1,70 | 95 | 2; S: 8 | 2 | 2,00 | 88 | 12.]\n[Hình 2: Biểu đồ cột so sánh hiệu suất Faraday (%) của các thí nghiệm, trục tung 0–100%, trục hoành là thí nghiệm P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 92% (Q), 95% (R), 88% (S), khớp cột hiệu suất Faraday trong Bảng 2.]\nNguồn tham khảo: Tia Sáng: Công nghệ chuyển đổi nước biển thành nhiên liệu hydro (3/4/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lớp niken sulfide chuyển toàn bộ ion chloride thành ion oxygen trước khi chúng tiếp xúc với điện cực."
+    },
+    {
+     "label": "B",
+     "text": "Lớp niken sulfide làm tăng nồng độ chloride trong dung dịch để giảm tốc độ điện phân nước."
+    },
+    {
+     "label": "C",
+     "text": "Bề mặt niken sulfide mang điện tích âm, tạo lực đẩy tĩnh điện đối với các ion chloride mang điện tích âm."
+    },
+    {
+     "label": "D",
+     "text": "Lớp niken sulfide hấp thụ toàn bộ nước biển, ngăn không cho nước tiếp xúc với kim loại."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thí nghiệm P, thể tích khí hydrogen thu được ở điều kiện có thể tích mol 24 L/mol là bao nhiêu? Biết hiệu suất Faraday đã bao gồm các phản ứng cạnh tranh và thể tích khí được tính theo số mol hydrogen thực tế tạo thành.",
+   "code": "DRIVE50DE30KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — ĐIỆN PHÂN NƯỚC BIỂN – VẬT LIỆU ĐIỆN CỰC CHỐNG ĂN MÒN\nHydrogen có thể được sản xuất bằng phương pháp điện phân nước, trong đó năng lượng điện được sử dụng để phân tách nước thành hydrogen và oxygen. Đây là một công nghệ quan trọng trong quá trình phát triển nhiên liệu sạch, đặc biệt khi nguồn điện sử dụng được cung cấp từ năng lượng mặt trời hoặc năng lượng gió. Tuy nhiên, điện phân nước tinh khiết đòi hỏi nguồn nước đã qua xử lí, làm phát sinh chi phí và hạn chế khả năng triển khai tại những khu vực có nguồn nước ngọt khan hiếm.\nMột hướng nghiên cứu đáng chú ý là sử dụng nước biển làm nguyên liệu đầu vào. Về nguyên tắc, tại cathode, nước nhận electron và tạo thành khí hydrogen; tại anode, nước bị oxi hóa tạo thành khí oxygen. Phản ứng tổng quát được biểu diễn như sau: 2H2O → 2H2 + O2. Khó khăn lớn của phương pháp này nằm ở sự hiện diện của các ion chloride trong nước biển. Dưới điều kiện điện phân, chloride có thể tham gia phản ứng oxi hóa tại anode, tạo thành chlorine và gây ăn mòn điện cực. Phản ứng cạnh tranh này được biểu diễn bằng phương trình: 2Cl− → Cl2 + 2e−.\nCác nhà khoa học tại Đại học Stanford đã nghiên cứu một cấu trúc anode gồm lõi bọt niken được phủ các lớp sắt-niken hydroxit và niken sulfide. Trong quá trình hoạt động, lớp niken sulfide hình thành bề mặt mang điện tích âm, có khả năng đẩy các ion chloride cùng dấu ra khỏi vùng tiếp xúc với điện cực. Nhờ đó, sự tiếp cận của chloride tới lõi kim loại bị hạn chế, góp phần giảm ăn mòn và kéo dài tuổi thọ thiết bị. Đây là hướng tiếp cận kết hợp giữa thiết kế vật liệu và kiểm soát các phản ứng điện hóa cạnh tranh.\nĐể so sánh các cấu hình điện cực, giả sử tiến hành bốn thí nghiệm với các cường độ dòng điện, thời gian, điện áp và hiệu suất Faraday khác nhau. Hiệu suất Faraday là tỉ lệ điện lượng thực tế được sử dụng để tạo hydrogen so với điện lượng lí thuyết. Khi tính toán, sử dụng hằng số Faraday F = 96500 C/mol, thể tích mol khí Vm = 24 L/mol và khối lượng mol hydrogen M(H2) = 2 g/mol. Giả sử dòng điện không đổi trong toàn bộ thời gian điện phân. Các phép tính giả định dòng điện không đổi và hiệu suất Faraday không thay đổi trong thời gian điện phân.\n[Bảng 2: Số liệu mô phỏng của bốn thí nghiệm điện phân nước biển với các cấu hình điện cực. Cột: Thí nghiệm | Cường độ dòng điện (A) | Thời gian (h) | Điện áp (V) | Hiệu suất Faraday (%) | Khối lượng anode hao hụt (mg). Hàng: P: 8 | 2 | 1,80 | 90 | 4; Q: 10 | 1,5 | 1,90 | 92 | 6; R: 6 | 3 | 1,70 | 95 | 2; S: 8 | 2 | 2,00 | 88 | 12.]\n[Hình 2: Biểu đồ cột so sánh hiệu suất Faraday (%) của các thí nghiệm, trục tung 0–100%, trục hoành là thí nghiệm P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 92% (Q), 95% (R), 88% (S), khớp cột hiệu suất Faraday trong Bảng 2.]\nNguồn tham khảo: Tia Sáng: Công nghệ chuyển đổi nước biển thành nhiên liệu hydro (3/4/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5,80 L."
+    },
+    {
+     "label": "B",
+     "text": "6,45 L."
+    },
+    {
+     "label": "C",
+     "text": "7,16 L."
+    },
+    {
+     "label": "D",
+     "text": "8,06 L."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Để đánh giá hiệu quả năng lượng, người ta sử dụng đại lượng điện năng tiêu thụ trên mỗi mol hydrogen tạo thành. Xét bốn thí nghiệm trong Bảng 2, thí nghiệm nào có điện năng tiêu thụ trên một mol hydrogen nhỏ nhất? Bỏ qua điện năng phụ trợ của thiết bị.",
+   "code": "DRIVE50DE30KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — ĐIỆN PHÂN NƯỚC BIỂN – VẬT LIỆU ĐIỆN CỰC CHỐNG ĂN MÒN\nHydrogen có thể được sản xuất bằng phương pháp điện phân nước, trong đó năng lượng điện được sử dụng để phân tách nước thành hydrogen và oxygen. Đây là một công nghệ quan trọng trong quá trình phát triển nhiên liệu sạch, đặc biệt khi nguồn điện sử dụng được cung cấp từ năng lượng mặt trời hoặc năng lượng gió. Tuy nhiên, điện phân nước tinh khiết đòi hỏi nguồn nước đã qua xử lí, làm phát sinh chi phí và hạn chế khả năng triển khai tại những khu vực có nguồn nước ngọt khan hiếm.\nMột hướng nghiên cứu đáng chú ý là sử dụng nước biển làm nguyên liệu đầu vào. Về nguyên tắc, tại cathode, nước nhận electron và tạo thành khí hydrogen; tại anode, nước bị oxi hóa tạo thành khí oxygen. Phản ứng tổng quát được biểu diễn như sau: 2H2O → 2H2 + O2. Khó khăn lớn của phương pháp này nằm ở sự hiện diện của các ion chloride trong nước biển. Dưới điều kiện điện phân, chloride có thể tham gia phản ứng oxi hóa tại anode, tạo thành chlorine và gây ăn mòn điện cực. Phản ứng cạnh tranh này được biểu diễn bằng phương trình: 2Cl− → Cl2 + 2e−.\nCác nhà khoa học tại Đại học Stanford đã nghiên cứu một cấu trúc anode gồm lõi bọt niken được phủ các lớp sắt-niken hydroxit và niken sulfide. Trong quá trình hoạt động, lớp niken sulfide hình thành bề mặt mang điện tích âm, có khả năng đẩy các ion chloride cùng dấu ra khỏi vùng tiếp xúc với điện cực. Nhờ đó, sự tiếp cận của chloride tới lõi kim loại bị hạn chế, góp phần giảm ăn mòn và kéo dài tuổi thọ thiết bị. Đây là hướng tiếp cận kết hợp giữa thiết kế vật liệu và kiểm soát các phản ứng điện hóa cạnh tranh.\nĐể so sánh các cấu hình điện cực, giả sử tiến hành bốn thí nghiệm với các cường độ dòng điện, thời gian, điện áp và hiệu suất Faraday khác nhau. Hiệu suất Faraday là tỉ lệ điện lượng thực tế được sử dụng để tạo hydrogen so với điện lượng lí thuyết. Khi tính toán, sử dụng hằng số Faraday F = 96500 C/mol, thể tích mol khí Vm = 24 L/mol và khối lượng mol hydrogen M(H2) = 2 g/mol. Giả sử dòng điện không đổi trong toàn bộ thời gian điện phân. Các phép tính giả định dòng điện không đổi và hiệu suất Faraday không thay đổi trong thời gian điện phân.\n[Bảng 2: Số liệu mô phỏng của bốn thí nghiệm điện phân nước biển với các cấu hình điện cực. Cột: Thí nghiệm | Cường độ dòng điện (A) | Thời gian (h) | Điện áp (V) | Hiệu suất Faraday (%) | Khối lượng anode hao hụt (mg). Hàng: P: 8 | 2 | 1,80 | 90 | 4; Q: 10 | 1,5 | 1,90 | 92 | 6; R: 6 | 3 | 1,70 | 95 | 2; S: 8 | 2 | 2,00 | 88 | 12.]\n[Hình 2: Biểu đồ cột so sánh hiệu suất Faraday (%) của các thí nghiệm, trục tung 0–100%, trục hoành là thí nghiệm P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 92% (Q), 95% (R), 88% (S), khớp cột hiệu suất Faraday trong Bảng 2.]\nNguồn tham khảo: Tia Sáng: Công nghệ chuyển đổi nước biển thành nhiên liệu hydro (3/4/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thí nghiệm P."
+    },
+    {
+     "label": "B",
+     "text": "Thí nghiệm Q."
+    },
+    {
+     "label": "C",
+     "text": "Thí nghiệm S."
+    },
+    {
+     "label": "D",
+     "text": "Thí nghiệm R."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm nghiên cứu đánh giá bốn thí nghiệm điện phân dựa trên các số liệu trong Bảng 2. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE30KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — ĐIỆN PHÂN NƯỚC BIỂN – VẬT LIỆU ĐIỆN CỰC CHỐNG ĂN MÒN\nHydrogen có thể được sản xuất bằng phương pháp điện phân nước, trong đó năng lượng điện được sử dụng để phân tách nước thành hydrogen và oxygen. Đây là một công nghệ quan trọng trong quá trình phát triển nhiên liệu sạch, đặc biệt khi nguồn điện sử dụng được cung cấp từ năng lượng mặt trời hoặc năng lượng gió. Tuy nhiên, điện phân nước tinh khiết đòi hỏi nguồn nước đã qua xử lí, làm phát sinh chi phí và hạn chế khả năng triển khai tại những khu vực có nguồn nước ngọt khan hiếm.\nMột hướng nghiên cứu đáng chú ý là sử dụng nước biển làm nguyên liệu đầu vào. Về nguyên tắc, tại cathode, nước nhận electron và tạo thành khí hydrogen; tại anode, nước bị oxi hóa tạo thành khí oxygen. Phản ứng tổng quát được biểu diễn như sau: 2H2O → 2H2 + O2. Khó khăn lớn của phương pháp này nằm ở sự hiện diện của các ion chloride trong nước biển. Dưới điều kiện điện phân, chloride có thể tham gia phản ứng oxi hóa tại anode, tạo thành chlorine và gây ăn mòn điện cực. Phản ứng cạnh tranh này được biểu diễn bằng phương trình: 2Cl− → Cl2 + 2e−.\nCác nhà khoa học tại Đại học Stanford đã nghiên cứu một cấu trúc anode gồm lõi bọt niken được phủ các lớp sắt-niken hydroxit và niken sulfide. Trong quá trình hoạt động, lớp niken sulfide hình thành bề mặt mang điện tích âm, có khả năng đẩy các ion chloride cùng dấu ra khỏi vùng tiếp xúc với điện cực. Nhờ đó, sự tiếp cận của chloride tới lõi kim loại bị hạn chế, góp phần giảm ăn mòn và kéo dài tuổi thọ thiết bị. Đây là hướng tiếp cận kết hợp giữa thiết kế vật liệu và kiểm soát các phản ứng điện hóa cạnh tranh.\nĐể so sánh các cấu hình điện cực, giả sử tiến hành bốn thí nghiệm với các cường độ dòng điện, thời gian, điện áp và hiệu suất Faraday khác nhau. Hiệu suất Faraday là tỉ lệ điện lượng thực tế được sử dụng để tạo hydrogen so với điện lượng lí thuyết. Khi tính toán, sử dụng hằng số Faraday F = 96500 C/mol, thể tích mol khí Vm = 24 L/mol và khối lượng mol hydrogen M(H2) = 2 g/mol. Giả sử dòng điện không đổi trong toàn bộ thời gian điện phân. Các phép tính giả định dòng điện không đổi và hiệu suất Faraday không thay đổi trong thời gian điện phân.\n[Bảng 2: Số liệu mô phỏng của bốn thí nghiệm điện phân nước biển với các cấu hình điện cực. Cột: Thí nghiệm | Cường độ dòng điện (A) | Thời gian (h) | Điện áp (V) | Hiệu suất Faraday (%) | Khối lượng anode hao hụt (mg). Hàng: P: 8 | 2 | 1,80 | 90 | 4; Q: 10 | 1,5 | 1,90 | 92 | 6; R: 6 | 3 | 1,70 | 95 | 2; S: 8 | 2 | 2,00 | 88 | 12.]\n[Hình 2: Biểu đồ cột so sánh hiệu suất Faraday (%) của các thí nghiệm, trục tung 0–100%, trục hoành là thí nghiệm P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 92% (Q), 95% (R), 88% (S), khớp cột hiệu suất Faraday trong Bảng 2.]\nNguồn tham khảo: Tia Sáng: Công nghệ chuyển đổi nước biển thành nhiên liệu hydro (3/4/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Điện lượng đi qua bình điện phân trong thí nghiệm Q là 54000 C.",
+    "Số mol hydrogen thực tế thu được trong thí nghiệm Q xấp xỉ 0,2574 mol.",
+    "Điện năng tiêu thụ trong thí nghiệm R lớn hơn điện năng tiêu thụ trong thí nghiệm P.",
+    "Số mol hydrogen thực tế thu được trong thí nghiệm S lớn hơn số mol hydrogen thực tế thu được trong thí nghiệm P."
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả tên các thí nghiệm thích hợp vào chỗ trống để hoàn thành báo cáo so sánh hiệu quả của bốn cấu hình điện cực.\nThí nghiệm có lượng hydrogen thực tế tạo thành lớn nhất là [[1]]. Thí nghiệm có điện năng tiêu thụ trên mỗi mol hydrogen nhỏ nhất là [[2]]. Thí nghiệm có khối lượng anode hao hụt lớn nhất là [[3]].",
+   "code": "DRIVE50DE30KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — ĐIỆN PHÂN NƯỚC BIỂN – VẬT LIỆU ĐIỆN CỰC CHỐNG ĂN MÒN\nHydrogen có thể được sản xuất bằng phương pháp điện phân nước, trong đó năng lượng điện được sử dụng để phân tách nước thành hydrogen và oxygen. Đây là một công nghệ quan trọng trong quá trình phát triển nhiên liệu sạch, đặc biệt khi nguồn điện sử dụng được cung cấp từ năng lượng mặt trời hoặc năng lượng gió. Tuy nhiên, điện phân nước tinh khiết đòi hỏi nguồn nước đã qua xử lí, làm phát sinh chi phí và hạn chế khả năng triển khai tại những khu vực có nguồn nước ngọt khan hiếm.\nMột hướng nghiên cứu đáng chú ý là sử dụng nước biển làm nguyên liệu đầu vào. Về nguyên tắc, tại cathode, nước nhận electron và tạo thành khí hydrogen; tại anode, nước bị oxi hóa tạo thành khí oxygen. Phản ứng tổng quát được biểu diễn như sau: 2H2O → 2H2 + O2. Khó khăn lớn của phương pháp này nằm ở sự hiện diện của các ion chloride trong nước biển. Dưới điều kiện điện phân, chloride có thể tham gia phản ứng oxi hóa tại anode, tạo thành chlorine và gây ăn mòn điện cực. Phản ứng cạnh tranh này được biểu diễn bằng phương trình: 2Cl− → Cl2 + 2e−.\nCác nhà khoa học tại Đại học Stanford đã nghiên cứu một cấu trúc anode gồm lõi bọt niken được phủ các lớp sắt-niken hydroxit và niken sulfide. Trong quá trình hoạt động, lớp niken sulfide hình thành bề mặt mang điện tích âm, có khả năng đẩy các ion chloride cùng dấu ra khỏi vùng tiếp xúc với điện cực. Nhờ đó, sự tiếp cận của chloride tới lõi kim loại bị hạn chế, góp phần giảm ăn mòn và kéo dài tuổi thọ thiết bị. Đây là hướng tiếp cận kết hợp giữa thiết kế vật liệu và kiểm soát các phản ứng điện hóa cạnh tranh.\nĐể so sánh các cấu hình điện cực, giả sử tiến hành bốn thí nghiệm với các cường độ dòng điện, thời gian, điện áp và hiệu suất Faraday khác nhau. Hiệu suất Faraday là tỉ lệ điện lượng thực tế được sử dụng để tạo hydrogen so với điện lượng lí thuyết. Khi tính toán, sử dụng hằng số Faraday F = 96500 C/mol, thể tích mol khí Vm = 24 L/mol và khối lượng mol hydrogen M(H2) = 2 g/mol. Giả sử dòng điện không đổi trong toàn bộ thời gian điện phân. Các phép tính giả định dòng điện không đổi và hiệu suất Faraday không thay đổi trong thời gian điện phân.\n[Bảng 2: Số liệu mô phỏng của bốn thí nghiệm điện phân nước biển với các cấu hình điện cực. Cột: Thí nghiệm | Cường độ dòng điện (A) | Thời gian (h) | Điện áp (V) | Hiệu suất Faraday (%) | Khối lượng anode hao hụt (mg). Hàng: P: 8 | 2 | 1,80 | 90 | 4; Q: 10 | 1,5 | 1,90 | 92 | 6; R: 6 | 3 | 1,70 | 95 | 2; S: 8 | 2 | 2,00 | 88 | 12.]\n[Hình 2: Biểu đồ cột so sánh hiệu suất Faraday (%) của các thí nghiệm, trục tung 0–100%, trục hoành là thí nghiệm P, Q, R, S; chiều cao cột lần lượt khoảng 90% (P), 92% (Q), 95% (R), 88% (S), khớp cột hiệu suất Faraday trong Bảng 2.]\nNguồn tham khảo: Tia Sáng: Công nghệ chuyển đổi nước biển thành nhiên liệu hydro (3/4/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ cơ chế hoạt động của enzyme Huc được mô tả trong ngữ liệu, nhận định nào thể hiện đúng nhất vai trò của enzyme này trong việc khai thác năng lượng từ không khí?",
+   "code": "DRIVE50DE30KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — ENZYME HUC – KHAI THÁC HYDROGEN TRONG KHÔNG KHÍ ĐỂ TẠO ĐIỆN\nHydrogen thường được xem là một nguồn nhiên liệu tiềm năng cho các hệ thống năng lượng sạch. Tuy nhiên, hydrogen trong khí quyển tồn tại ở nồng độ rất thấp, khiến việc khai thác trực tiếp nguồn khí này trở thành một thách thức đối với công nghệ thông thường. Một phát hiện đáng chú ý của các nhà nghiên cứu tại Đại học Monash, Australia, là enzyme Huc do vi khuẩn Mycobacterium smegmatis tạo ra có khả năng sử dụng hydrogen trong không khí để tạo năng lượng. Loại vi khuẩn này thường xuất hiện trong đất và có thể tồn tại trong những môi trường nghèo dinh dưỡng nhờ khả năng khai thác nguồn hydrogen rất loãng.\nEnzyme Huc hoạt động như một chất xúc tác sinh học, hỗ trợ quá trình oxi hóa hydrogen và chuyển electron vào hệ thống tạo dòng điện. Nếu tích hợp enzyme này vào pin nhiên liệu, nguồn hydrogen trong môi trường có thể được khai thác để cung cấp năng lượng cho các thiết bị điện tử công suất thấp, chẳng hạn cảm biến sinh trắc học, thiết bị giám sát môi trường và đồng hồ kỹ thuật số. Phản ứng tổng quát của quá trình chuyển hóa hydrogen với oxygen trong một hệ thống pin nhiên liệu được biểu diễn như sau: H2 + (1/2)O2 → H2O. Trong phản ứng này, mỗi mol hydrogen bị oxi hóa giải phóng 2 mol electron. Electron di chuyển qua mạch ngoài tạo ra dòng điện, trong khi oxygen đóng vai trò chất nhận electron ở điện cực còn lại. Lượng điện năng thu được phụ thuộc vào số mol hydrogen thực sự tham gia phản ứng, điện áp của pin và hiệu suất chuyển đổi năng lượng của hệ thống. Vì vậy, không thể chỉ dựa vào thể tích không khí xử lí để đánh giá sản lượng điện mà cần xét thêm hàm lượng hydrogen rất thấp và mức độ khai thác của enzyme.\nMột ưu điểm đáng chú ý của Huc là khả năng hoạt động ở nồng độ hydrogen cực nhỏ, tương đương 0,00005% thể tích không khí. Ngoài ra, enzyme có khả năng duy trì hoạt tính trong điều kiện nhiệt độ biến đổi rộng, kể cả khi bị đông lạnh hoặc được làm nóng đến nhiệt độ cao. Tuy nhiên, việc tích hợp enzyme vào thiết bị thực tế vẫn cần giải quyết các vấn đề về độ bền vật liệu, diện tích tiếp xúc, khả năng thu nhận khí và hiệu suất chuyển đổi năng lượng. Do đó, ứng dụng trước mắt phù hợp hơn với những thiết bị có nhu cầu điện năng thấp thay vì các hệ thống tiêu thụ năng lượng lớn.\nĐể khảo sát tiềm năng tạo điện, giả sử có bốn mẫu không khí được đưa qua các hệ thống sử dụng Huc. Hàm lượng hydrogen được biểu diễn bằng ppm thể tích, trong đó 1 ppm = 10^−6 phần thể tích. Tỉ lệ chuyển hóa hydrogen là phần hydrogen ban đầu thực sự bị oxi hóa. Hiệu suất thu điện biểu thị phần điện năng hóa học được chuyển thành điện năng hữu ích. Sử dụng Vm = 24 L/mol, F = 96500 C/mol và M(H2O) = 18 g/mol. Giả sử oxygen trong không khí có thể tham gia phản ứng hoàn toàn và điện áp pin không đổi trong mỗi thí nghiệm. Giả sử khí lí tưởng, oxygen có sẵn trong không khí và phản ứng tổng quát diễn ra theo đúng tỉ lệ mol của phương trình đã cho.\n[Bảng 3: Số liệu mô phỏng của bốn mẫu không khí đi qua hệ thống pin nhiên liệu dùng enzyme Huc. Cột: Mẫu | Thể tích không khí (L) | Hàm lượng H2 (ppm) | Tỉ lệ chuyển hóa H2 (%) | Điện áp (V) | Hiệu suất thu điện (%) | Hàm lượng O2 (%). Hàng: P: 3000 | 0,6 | 70 | 0,80 | 55 | 20; Q: 3600 | 0,5 | 75 | 0,80 | 50 | 20; R: 4800 | 0,5 | 75 | 0,80 | 65 | 20; S: 6000 | 0,4 | 80 | 0,75 | 60 | 20.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất thu điện (%) của các mẫu, trục tung 0–70%, trục hoành là mẫu P, Q, R, S; chiều cao cột lần lượt khoảng 55% (P), 50% (Q), 65% (R), 60% (S), khớp cột hiệu suất thu điện trong Bảng 3.]\nNguồn tham khảo: Tia Sáng: Enzyme có thể biến không khí thành năng lượng (18/3/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Huc xúc tác quá trình oxi hóa hydrogen ở nồng độ rất thấp, tạo điều kiện giải phóng electron để hình thành dòng điện."
+    },
+    {
+     "label": "B",
+     "text": "Huc trực tiếp phân tách nước thành hydrogen và oxygen nhờ hấp thụ ánh sáng mặt trời."
+    },
+    {
+     "label": "C",
+     "text": "Huc biến carbon dioxide trong không khí thành hydrogen mà không cần nguồn cung cấp electron."
+    },
+    {
+     "label": "D",
+     "text": "Huc chỉ có thể tạo điện khi hydrogen được nén ở áp suất cao và đạt nồng độ lớn."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mẫu Q, số mol hydrogen thực sự bị enzyme Huc chuyển hóa là bao nhiêu? Biết thể tích mol khí là 24 L/mol và tỉ lệ chuyển hóa được xác định theo Bảng 3.",
+   "code": "DRIVE50DE30KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — ENZYME HUC – KHAI THÁC HYDROGEN TRONG KHÔNG KHÍ ĐỂ TẠO ĐIỆN\nHydrogen thường được xem là một nguồn nhiên liệu tiềm năng cho các hệ thống năng lượng sạch. Tuy nhiên, hydrogen trong khí quyển tồn tại ở nồng độ rất thấp, khiến việc khai thác trực tiếp nguồn khí này trở thành một thách thức đối với công nghệ thông thường. Một phát hiện đáng chú ý của các nhà nghiên cứu tại Đại học Monash, Australia, là enzyme Huc do vi khuẩn Mycobacterium smegmatis tạo ra có khả năng sử dụng hydrogen trong không khí để tạo năng lượng. Loại vi khuẩn này thường xuất hiện trong đất và có thể tồn tại trong những môi trường nghèo dinh dưỡng nhờ khả năng khai thác nguồn hydrogen rất loãng.\nEnzyme Huc hoạt động như một chất xúc tác sinh học, hỗ trợ quá trình oxi hóa hydrogen và chuyển electron vào hệ thống tạo dòng điện. Nếu tích hợp enzyme này vào pin nhiên liệu, nguồn hydrogen trong môi trường có thể được khai thác để cung cấp năng lượng cho các thiết bị điện tử công suất thấp, chẳng hạn cảm biến sinh trắc học, thiết bị giám sát môi trường và đồng hồ kỹ thuật số. Phản ứng tổng quát của quá trình chuyển hóa hydrogen với oxygen trong một hệ thống pin nhiên liệu được biểu diễn như sau: H2 + (1/2)O2 → H2O. Trong phản ứng này, mỗi mol hydrogen bị oxi hóa giải phóng 2 mol electron. Electron di chuyển qua mạch ngoài tạo ra dòng điện, trong khi oxygen đóng vai trò chất nhận electron ở điện cực còn lại. Lượng điện năng thu được phụ thuộc vào số mol hydrogen thực sự tham gia phản ứng, điện áp của pin và hiệu suất chuyển đổi năng lượng của hệ thống. Vì vậy, không thể chỉ dựa vào thể tích không khí xử lí để đánh giá sản lượng điện mà cần xét thêm hàm lượng hydrogen rất thấp và mức độ khai thác của enzyme.\nMột ưu điểm đáng chú ý của Huc là khả năng hoạt động ở nồng độ hydrogen cực nhỏ, tương đương 0,00005% thể tích không khí. Ngoài ra, enzyme có khả năng duy trì hoạt tính trong điều kiện nhiệt độ biến đổi rộng, kể cả khi bị đông lạnh hoặc được làm nóng đến nhiệt độ cao. Tuy nhiên, việc tích hợp enzyme vào thiết bị thực tế vẫn cần giải quyết các vấn đề về độ bền vật liệu, diện tích tiếp xúc, khả năng thu nhận khí và hiệu suất chuyển đổi năng lượng. Do đó, ứng dụng trước mắt phù hợp hơn với những thiết bị có nhu cầu điện năng thấp thay vì các hệ thống tiêu thụ năng lượng lớn.\nĐể khảo sát tiềm năng tạo điện, giả sử có bốn mẫu không khí được đưa qua các hệ thống sử dụng Huc. Hàm lượng hydrogen được biểu diễn bằng ppm thể tích, trong đó 1 ppm = 10^−6 phần thể tích. Tỉ lệ chuyển hóa hydrogen là phần hydrogen ban đầu thực sự bị oxi hóa. Hiệu suất thu điện biểu thị phần điện năng hóa học được chuyển thành điện năng hữu ích. Sử dụng Vm = 24 L/mol, F = 96500 C/mol và M(H2O) = 18 g/mol. Giả sử oxygen trong không khí có thể tham gia phản ứng hoàn toàn và điện áp pin không đổi trong mỗi thí nghiệm. Giả sử khí lí tưởng, oxygen có sẵn trong không khí và phản ứng tổng quát diễn ra theo đúng tỉ lệ mol của phương trình đã cho.\n[Bảng 3: Số liệu mô phỏng của bốn mẫu không khí đi qua hệ thống pin nhiên liệu dùng enzyme Huc. Cột: Mẫu | Thể tích không khí (L) | Hàm lượng H2 (ppm) | Tỉ lệ chuyển hóa H2 (%) | Điện áp (V) | Hiệu suất thu điện (%) | Hàm lượng O2 (%). Hàng: P: 3000 | 0,6 | 70 | 0,80 | 55 | 20; Q: 3600 | 0,5 | 75 | 0,80 | 50 | 20; R: 4800 | 0,5 | 75 | 0,80 | 65 | 20; S: 6000 | 0,4 | 80 | 0,75 | 60 | 20.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất thu điện (%) của các mẫu, trục tung 0–70%, trục hoành là mẫu P, Q, R, S; chiều cao cột lần lượt khoảng 55% (P), 50% (Q), 65% (R), 60% (S), khớp cột hiệu suất thu điện trong Bảng 3.]\nNguồn tham khảo: Tia Sáng: Enzyme có thể biến không khí thành năng lượng (18/3/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,50×10^−5 mol."
+    },
+    {
+     "label": "B",
+     "text": "6,00×10^−5 mol."
+    },
+    {
+     "label": "C",
+     "text": "5,625×10^−5 mol."
+    },
+    {
+     "label": "D",
+     "text": "4,50×10^−5 mol."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống sử dụng enzyme Huc xử lí mẫu R trong Bảng 3. Giả sử mỗi mol hydrogen thực sự bị oxi hóa giải phóng 2 mol electron, điện lượng được chuyển thành điện năng ở điện áp đã cho và hiệu suất thu điện của hệ thống là 65%. Điện năng hữu ích thu được là bao nhiêu mWh? Biết 1 Wh = 3600 J.",
+   "code": "DRIVE50DE30KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — ENZYME HUC – KHAI THÁC HYDROGEN TRONG KHÔNG KHÍ ĐỂ TẠO ĐIỆN\nHydrogen thường được xem là một nguồn nhiên liệu tiềm năng cho các hệ thống năng lượng sạch. Tuy nhiên, hydrogen trong khí quyển tồn tại ở nồng độ rất thấp, khiến việc khai thác trực tiếp nguồn khí này trở thành một thách thức đối với công nghệ thông thường. Một phát hiện đáng chú ý của các nhà nghiên cứu tại Đại học Monash, Australia, là enzyme Huc do vi khuẩn Mycobacterium smegmatis tạo ra có khả năng sử dụng hydrogen trong không khí để tạo năng lượng. Loại vi khuẩn này thường xuất hiện trong đất và có thể tồn tại trong những môi trường nghèo dinh dưỡng nhờ khả năng khai thác nguồn hydrogen rất loãng.\nEnzyme Huc hoạt động như một chất xúc tác sinh học, hỗ trợ quá trình oxi hóa hydrogen và chuyển electron vào hệ thống tạo dòng điện. Nếu tích hợp enzyme này vào pin nhiên liệu, nguồn hydrogen trong môi trường có thể được khai thác để cung cấp năng lượng cho các thiết bị điện tử công suất thấp, chẳng hạn cảm biến sinh trắc học, thiết bị giám sát môi trường và đồng hồ kỹ thuật số. Phản ứng tổng quát của quá trình chuyển hóa hydrogen với oxygen trong một hệ thống pin nhiên liệu được biểu diễn như sau: H2 + (1/2)O2 → H2O. Trong phản ứng này, mỗi mol hydrogen bị oxi hóa giải phóng 2 mol electron. Electron di chuyển qua mạch ngoài tạo ra dòng điện, trong khi oxygen đóng vai trò chất nhận electron ở điện cực còn lại. Lượng điện năng thu được phụ thuộc vào số mol hydrogen thực sự tham gia phản ứng, điện áp của pin và hiệu suất chuyển đổi năng lượng của hệ thống. Vì vậy, không thể chỉ dựa vào thể tích không khí xử lí để đánh giá sản lượng điện mà cần xét thêm hàm lượng hydrogen rất thấp và mức độ khai thác của enzyme.\nMột ưu điểm đáng chú ý của Huc là khả năng hoạt động ở nồng độ hydrogen cực nhỏ, tương đương 0,00005% thể tích không khí. Ngoài ra, enzyme có khả năng duy trì hoạt tính trong điều kiện nhiệt độ biến đổi rộng, kể cả khi bị đông lạnh hoặc được làm nóng đến nhiệt độ cao. Tuy nhiên, việc tích hợp enzyme vào thiết bị thực tế vẫn cần giải quyết các vấn đề về độ bền vật liệu, diện tích tiếp xúc, khả năng thu nhận khí và hiệu suất chuyển đổi năng lượng. Do đó, ứng dụng trước mắt phù hợp hơn với những thiết bị có nhu cầu điện năng thấp thay vì các hệ thống tiêu thụ năng lượng lớn.\nĐể khảo sát tiềm năng tạo điện, giả sử có bốn mẫu không khí được đưa qua các hệ thống sử dụng Huc. Hàm lượng hydrogen được biểu diễn bằng ppm thể tích, trong đó 1 ppm = 10^−6 phần thể tích. Tỉ lệ chuyển hóa hydrogen là phần hydrogen ban đầu thực sự bị oxi hóa. Hiệu suất thu điện biểu thị phần điện năng hóa học được chuyển thành điện năng hữu ích. Sử dụng Vm = 24 L/mol, F = 96500 C/mol và M(H2O) = 18 g/mol. Giả sử oxygen trong không khí có thể tham gia phản ứng hoàn toàn và điện áp pin không đổi trong mỗi thí nghiệm. Giả sử khí lí tưởng, oxygen có sẵn trong không khí và phản ứng tổng quát diễn ra theo đúng tỉ lệ mol của phương trình đã cho.\n[Bảng 3: Số liệu mô phỏng của bốn mẫu không khí đi qua hệ thống pin nhiên liệu dùng enzyme Huc. Cột: Mẫu | Thể tích không khí (L) | Hàm lượng H2 (ppm) | Tỉ lệ chuyển hóa H2 (%) | Điện áp (V) | Hiệu suất thu điện (%) | Hàm lượng O2 (%). Hàng: P: 3000 | 0,6 | 70 | 0,80 | 55 | 20; Q: 3600 | 0,5 | 75 | 0,80 | 50 | 20; R: 4800 | 0,5 | 75 | 0,80 | 65 | 20; S: 6000 | 0,4 | 80 | 0,75 | 60 | 20.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất thu điện (%) của các mẫu, trục tung 0–70%, trục hoành là mẫu P, Q, R, S; chiều cao cột lần lượt khoảng 55% (P), 50% (Q), 65% (R), 60% (S), khớp cột hiệu suất thu điện trong Bảng 3.]\nNguồn tham khảo: Tia Sáng: Enzyme có thể biến không khí thành năng lượng (18/3/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,79 mWh."
+    },
+    {
+     "label": "B",
+     "text": "2,09 mWh."
+    },
+    {
+     "label": "C",
+     "text": "3,22 mWh."
+    },
+    {
+     "label": "D",
+     "text": "4,29 mWh."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét riêng mẫu Q trong Bảng 3. Một nhóm nghiên cứu sử dụng phương trình phản ứng tổng quát để đánh giá lượng hydrogen bị oxi hóa và điện năng thu được. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE30KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — ENZYME HUC – KHAI THÁC HYDROGEN TRONG KHÔNG KHÍ ĐỂ TẠO ĐIỆN\nHydrogen thường được xem là một nguồn nhiên liệu tiềm năng cho các hệ thống năng lượng sạch. Tuy nhiên, hydrogen trong khí quyển tồn tại ở nồng độ rất thấp, khiến việc khai thác trực tiếp nguồn khí này trở thành một thách thức đối với công nghệ thông thường. Một phát hiện đáng chú ý của các nhà nghiên cứu tại Đại học Monash, Australia, là enzyme Huc do vi khuẩn Mycobacterium smegmatis tạo ra có khả năng sử dụng hydrogen trong không khí để tạo năng lượng. Loại vi khuẩn này thường xuất hiện trong đất và có thể tồn tại trong những môi trường nghèo dinh dưỡng nhờ khả năng khai thác nguồn hydrogen rất loãng.\nEnzyme Huc hoạt động như một chất xúc tác sinh học, hỗ trợ quá trình oxi hóa hydrogen và chuyển electron vào hệ thống tạo dòng điện. Nếu tích hợp enzyme này vào pin nhiên liệu, nguồn hydrogen trong môi trường có thể được khai thác để cung cấp năng lượng cho các thiết bị điện tử công suất thấp, chẳng hạn cảm biến sinh trắc học, thiết bị giám sát môi trường và đồng hồ kỹ thuật số. Phản ứng tổng quát của quá trình chuyển hóa hydrogen với oxygen trong một hệ thống pin nhiên liệu được biểu diễn như sau: H2 + (1/2)O2 → H2O. Trong phản ứng này, mỗi mol hydrogen bị oxi hóa giải phóng 2 mol electron. Electron di chuyển qua mạch ngoài tạo ra dòng điện, trong khi oxygen đóng vai trò chất nhận electron ở điện cực còn lại. Lượng điện năng thu được phụ thuộc vào số mol hydrogen thực sự tham gia phản ứng, điện áp của pin và hiệu suất chuyển đổi năng lượng của hệ thống. Vì vậy, không thể chỉ dựa vào thể tích không khí xử lí để đánh giá sản lượng điện mà cần xét thêm hàm lượng hydrogen rất thấp và mức độ khai thác của enzyme.\nMột ưu điểm đáng chú ý của Huc là khả năng hoạt động ở nồng độ hydrogen cực nhỏ, tương đương 0,00005% thể tích không khí. Ngoài ra, enzyme có khả năng duy trì hoạt tính trong điều kiện nhiệt độ biến đổi rộng, kể cả khi bị đông lạnh hoặc được làm nóng đến nhiệt độ cao. Tuy nhiên, việc tích hợp enzyme vào thiết bị thực tế vẫn cần giải quyết các vấn đề về độ bền vật liệu, diện tích tiếp xúc, khả năng thu nhận khí và hiệu suất chuyển đổi năng lượng. Do đó, ứng dụng trước mắt phù hợp hơn với những thiết bị có nhu cầu điện năng thấp thay vì các hệ thống tiêu thụ năng lượng lớn.\nĐể khảo sát tiềm năng tạo điện, giả sử có bốn mẫu không khí được đưa qua các hệ thống sử dụng Huc. Hàm lượng hydrogen được biểu diễn bằng ppm thể tích, trong đó 1 ppm = 10^−6 phần thể tích. Tỉ lệ chuyển hóa hydrogen là phần hydrogen ban đầu thực sự bị oxi hóa. Hiệu suất thu điện biểu thị phần điện năng hóa học được chuyển thành điện năng hữu ích. Sử dụng Vm = 24 L/mol, F = 96500 C/mol và M(H2O) = 18 g/mol. Giả sử oxygen trong không khí có thể tham gia phản ứng hoàn toàn và điện áp pin không đổi trong mỗi thí nghiệm. Giả sử khí lí tưởng, oxygen có sẵn trong không khí và phản ứng tổng quát diễn ra theo đúng tỉ lệ mol của phương trình đã cho.\n[Bảng 3: Số liệu mô phỏng của bốn mẫu không khí đi qua hệ thống pin nhiên liệu dùng enzyme Huc. Cột: Mẫu | Thể tích không khí (L) | Hàm lượng H2 (ppm) | Tỉ lệ chuyển hóa H2 (%) | Điện áp (V) | Hiệu suất thu điện (%) | Hàm lượng O2 (%). Hàng: P: 3000 | 0,6 | 70 | 0,80 | 55 | 20; Q: 3600 | 0,5 | 75 | 0,80 | 50 | 20; R: 4800 | 0,5 | 75 | 0,80 | 65 | 20; S: 6000 | 0,4 | 80 | 0,75 | 60 | 20.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất thu điện (%) của các mẫu, trục tung 0–70%, trục hoành là mẫu P, Q, R, S; chiều cao cột lần lượt khoảng 55% (P), 50% (Q), 65% (R), 60% (S), khớp cột hiệu suất thu điện trong Bảng 3.]\nNguồn tham khảo: Tia Sáng: Enzyme có thể biến không khí thành năng lượng (18/3/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Số mol hydrogen ban đầu trong mẫu Q là 7,50×10^−5 mol.",
+    "Số mol hydrogen thực sự bị oxi hóa trong mẫu Q là 5,625×10^−5 mol.",
+    "Điện lượng được tạo ra tương ứng với lượng hydrogen đã phản ứng là 10,85625 C.",
+    "Điện năng hữu ích sau khi xét hiệu suất thu điện của hệ thống là 8,685 J."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành báo cáo phân tích phản ứng trong mẫu S. Cần xét cả lượng hydrogen thực sự bị oxi hóa, lượng oxygen có sẵn và hiệu suất chuyển đổi điện năng.\nTrong mẫu S, sau khi xét tỉ lệ chuyển hóa của enzyme, chất giới hạn của phản ứng là [[1]]. Khối lượng nước tạo thành theo phương trình phản ứng là [[2]]. Điện năng hữu ích thu được sau khi xét điện áp và hiệu suất hệ thống là [[3]].",
+   "code": "DRIVE50DE30KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — ENZYME HUC – KHAI THÁC HYDROGEN TRONG KHÔNG KHÍ ĐỂ TẠO ĐIỆN\nHydrogen thường được xem là một nguồn nhiên liệu tiềm năng cho các hệ thống năng lượng sạch. Tuy nhiên, hydrogen trong khí quyển tồn tại ở nồng độ rất thấp, khiến việc khai thác trực tiếp nguồn khí này trở thành một thách thức đối với công nghệ thông thường. Một phát hiện đáng chú ý của các nhà nghiên cứu tại Đại học Monash, Australia, là enzyme Huc do vi khuẩn Mycobacterium smegmatis tạo ra có khả năng sử dụng hydrogen trong không khí để tạo năng lượng. Loại vi khuẩn này thường xuất hiện trong đất và có thể tồn tại trong những môi trường nghèo dinh dưỡng nhờ khả năng khai thác nguồn hydrogen rất loãng.\nEnzyme Huc hoạt động như một chất xúc tác sinh học, hỗ trợ quá trình oxi hóa hydrogen và chuyển electron vào hệ thống tạo dòng điện. Nếu tích hợp enzyme này vào pin nhiên liệu, nguồn hydrogen trong môi trường có thể được khai thác để cung cấp năng lượng cho các thiết bị điện tử công suất thấp, chẳng hạn cảm biến sinh trắc học, thiết bị giám sát môi trường và đồng hồ kỹ thuật số. Phản ứng tổng quát của quá trình chuyển hóa hydrogen với oxygen trong một hệ thống pin nhiên liệu được biểu diễn như sau: H2 + (1/2)O2 → H2O. Trong phản ứng này, mỗi mol hydrogen bị oxi hóa giải phóng 2 mol electron. Electron di chuyển qua mạch ngoài tạo ra dòng điện, trong khi oxygen đóng vai trò chất nhận electron ở điện cực còn lại. Lượng điện năng thu được phụ thuộc vào số mol hydrogen thực sự tham gia phản ứng, điện áp của pin và hiệu suất chuyển đổi năng lượng của hệ thống. Vì vậy, không thể chỉ dựa vào thể tích không khí xử lí để đánh giá sản lượng điện mà cần xét thêm hàm lượng hydrogen rất thấp và mức độ khai thác của enzyme.\nMột ưu điểm đáng chú ý của Huc là khả năng hoạt động ở nồng độ hydrogen cực nhỏ, tương đương 0,00005% thể tích không khí. Ngoài ra, enzyme có khả năng duy trì hoạt tính trong điều kiện nhiệt độ biến đổi rộng, kể cả khi bị đông lạnh hoặc được làm nóng đến nhiệt độ cao. Tuy nhiên, việc tích hợp enzyme vào thiết bị thực tế vẫn cần giải quyết các vấn đề về độ bền vật liệu, diện tích tiếp xúc, khả năng thu nhận khí và hiệu suất chuyển đổi năng lượng. Do đó, ứng dụng trước mắt phù hợp hơn với những thiết bị có nhu cầu điện năng thấp thay vì các hệ thống tiêu thụ năng lượng lớn.\nĐể khảo sát tiềm năng tạo điện, giả sử có bốn mẫu không khí được đưa qua các hệ thống sử dụng Huc. Hàm lượng hydrogen được biểu diễn bằng ppm thể tích, trong đó 1 ppm = 10^−6 phần thể tích. Tỉ lệ chuyển hóa hydrogen là phần hydrogen ban đầu thực sự bị oxi hóa. Hiệu suất thu điện biểu thị phần điện năng hóa học được chuyển thành điện năng hữu ích. Sử dụng Vm = 24 L/mol, F = 96500 C/mol và M(H2O) = 18 g/mol. Giả sử oxygen trong không khí có thể tham gia phản ứng hoàn toàn và điện áp pin không đổi trong mỗi thí nghiệm. Giả sử khí lí tưởng, oxygen có sẵn trong không khí và phản ứng tổng quát diễn ra theo đúng tỉ lệ mol của phương trình đã cho.\n[Bảng 3: Số liệu mô phỏng của bốn mẫu không khí đi qua hệ thống pin nhiên liệu dùng enzyme Huc. Cột: Mẫu | Thể tích không khí (L) | Hàm lượng H2 (ppm) | Tỉ lệ chuyển hóa H2 (%) | Điện áp (V) | Hiệu suất thu điện (%) | Hàm lượng O2 (%). Hàng: P: 3000 | 0,6 | 70 | 0,80 | 55 | 20; Q: 3600 | 0,5 | 75 | 0,80 | 50 | 20; R: 4800 | 0,5 | 75 | 0,80 | 65 | 20; S: 6000 | 0,4 | 80 | 0,75 | 60 | 20.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất thu điện (%) của các mẫu, trục tung 0–70%, trục hoành là mẫu P, Q, R, S; chiều cao cột lần lượt khoảng 55% (P), 50% (Q), 65% (R), 60% (S), khớp cột hiệu suất thu điện trong Bảng 3.]\nNguồn tham khảo: Tia Sáng: Enzyme có thể biến không khí thành năng lượng (18/3/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "H2",
+    "O2",
+    "1,44 mg",
+    "0,72 mg",
+    "6,95 J",
+    "11,58 J",
+    "13,90 J"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Vai trò chính của khu B (đối chứng) trong thiết kế thử nghiệm là",
+   "code": "DRIVE50DE30KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — MUỖI MANG WOLBACHIA VÀ PHÒNG CHỐNG SỐT XUẤT HUYẾT\nMuỗi vằn Aedes aegypti là vật trung gian truyền virus Dengue gây sốt xuất huyết. Một hướng kiểm soát bệnh là thả muỗi đã nhiễm vi khuẩn Wolbachia: vi khuẩn này sống trong tế bào muỗi và làm muỗi không còn truyền virus. Tại một thành phố ở Indonesia, thử nghiệm đối chứng ngẫu nhiên đã ghi nhận số ca sốt xuất huyết ở khu vực thả muỗi giảm 77%.\nWolbachia là một nhóm vi khuẩn sống nội bào, phổ biến ở nhiều loài côn trùng nhưng vốn không có sẵn trong muỗi Aedes aegypti, loài muỗi truyền virus gây sốt xuất huyết dengue. Khi được đưa vào muỗi, Wolbachia di truyền theo dòng mẹ qua tế bào chất của trứng và làm giảm khả năng virus nhân lên trong cơ thể muỗi. Vì vậy, muỗi mang Wolbachia khó truyền bệnh sang người hơn muỗi thường. Trong chương trình thử nghiệm, các nhà khoa học thả muỗi mang vi khuẩn này ra cộng đồng để chúng giao phối với muỗi hoang dã, nhờ đó tỉ lệ muỗi mang Wolbachia tăng dần qua các thế hệ.\nĐiểm đáng chú ý là giải pháp này không dùng hóa chất diệt muỗi. Nó dựa trên sự lan truyền của một đặc điểm di truyền bào chất trong quần thể, nên hiệu quả có thể duy trì lâu dài nếu tỉ lệ muỗi mang vi khuẩn đủ cao. Tuy nhiên, hiệu quả của biện pháp được đánh giá bằng số ca bệnh ở khu vực thả muỗi so với khu vực đối chứng, và bằng tỉ lệ muỗi mang Wolbachia theo thời gian. Để mô phỏng, giả sử một đợt thả làm 60% muỗi cái trong khu vực mang Wolbachia; mỗi ca sốt xuất huyết cần một muỗi cái nhiễm virus đốt người.\nMột ưu điểm khác là muỗi mang Wolbachia vẫn là muỗi sống trong môi trường tự nhiên nên không cần lặp lại việc phun hóa chất hằng tuần. Khi đọc số liệu, cần so sánh hai khu theo cùng thời gian và cùng quy mô dân số để loại trừ yếu tố nhiễu.\nĐể mô phỏng cách đánh giá hiệu quả, một nhóm nghiên cứu theo dõi hai khu dân cư có số dân bằng nhau trong một năm. Kết quả được tóm tắt ở Bảng 1. Khi tính xác suất, coi mỗi người mắc bệnh độc lập với nhau và xác suất mắc bằng tỉ lệ ca trên số dân của khu.\n[Bảng 1: Số ca sốt xuất huyết trong một năm ở hai khu (số liệu mô phỏng). Cột: Khu vực | Số dân theo dõi | Số ca sốt xuất huyết | Xử lí. Hàng: Khu A: 4000 | 32 | Thả muỗi mang Wolbachia; Khu B: 4000 | 140 | Không thả (đối chứng).]\nNguồn tham khảo: Tia Sáng: “Adi Utarini: Người chỉ huy cuộc chiến diệt muỗi”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "tăng số ca bệnh để mẫu nghiên cứu đủ lớn"
+    },
+    {
+     "label": "B",
+     "text": "tạo mốc so sánh để đánh giá tác động riêng của việc thả muỗi mang Wolbachia"
+    },
+    {
+     "label": "C",
+     "text": "cung cấp muỗi để thả sang khu A"
+    },
+    {
+     "label": "D",
+     "text": "làm giảm số dân phải theo dõi ở khu A"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, mức giảm tương đối nguy cơ mắc bệnh ở khu A so với khu B gần nhất với giá trị nào?",
+   "code": "DRIVE50DE30KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — MUỖI MANG WOLBACHIA VÀ PHÒNG CHỐNG SỐT XUẤT HUYẾT\nMuỗi vằn Aedes aegypti là vật trung gian truyền virus Dengue gây sốt xuất huyết. Một hướng kiểm soát bệnh là thả muỗi đã nhiễm vi khuẩn Wolbachia: vi khuẩn này sống trong tế bào muỗi và làm muỗi không còn truyền virus. Tại một thành phố ở Indonesia, thử nghiệm đối chứng ngẫu nhiên đã ghi nhận số ca sốt xuất huyết ở khu vực thả muỗi giảm 77%.\nWolbachia là một nhóm vi khuẩn sống nội bào, phổ biến ở nhiều loài côn trùng nhưng vốn không có sẵn trong muỗi Aedes aegypti, loài muỗi truyền virus gây sốt xuất huyết dengue. Khi được đưa vào muỗi, Wolbachia di truyền theo dòng mẹ qua tế bào chất của trứng và làm giảm khả năng virus nhân lên trong cơ thể muỗi. Vì vậy, muỗi mang Wolbachia khó truyền bệnh sang người hơn muỗi thường. Trong chương trình thử nghiệm, các nhà khoa học thả muỗi mang vi khuẩn này ra cộng đồng để chúng giao phối với muỗi hoang dã, nhờ đó tỉ lệ muỗi mang Wolbachia tăng dần qua các thế hệ.\nĐiểm đáng chú ý là giải pháp này không dùng hóa chất diệt muỗi. Nó dựa trên sự lan truyền của một đặc điểm di truyền bào chất trong quần thể, nên hiệu quả có thể duy trì lâu dài nếu tỉ lệ muỗi mang vi khuẩn đủ cao. Tuy nhiên, hiệu quả của biện pháp được đánh giá bằng số ca bệnh ở khu vực thả muỗi so với khu vực đối chứng, và bằng tỉ lệ muỗi mang Wolbachia theo thời gian. Để mô phỏng, giả sử một đợt thả làm 60% muỗi cái trong khu vực mang Wolbachia; mỗi ca sốt xuất huyết cần một muỗi cái nhiễm virus đốt người.\nMột ưu điểm khác là muỗi mang Wolbachia vẫn là muỗi sống trong môi trường tự nhiên nên không cần lặp lại việc phun hóa chất hằng tuần. Khi đọc số liệu, cần so sánh hai khu theo cùng thời gian và cùng quy mô dân số để loại trừ yếu tố nhiễu.\nĐể mô phỏng cách đánh giá hiệu quả, một nhóm nghiên cứu theo dõi hai khu dân cư có số dân bằng nhau trong một năm. Kết quả được tóm tắt ở Bảng 1. Khi tính xác suất, coi mỗi người mắc bệnh độc lập với nhau và xác suất mắc bằng tỉ lệ ca trên số dân của khu.\n[Bảng 1: Số ca sốt xuất huyết trong một năm ở hai khu (số liệu mô phỏng). Cột: Khu vực | Số dân theo dõi | Số ca sốt xuất huyết | Xử lí. Hàng: Khu A: 4000 | 32 | Thả muỗi mang Wolbachia; Khu B: 4000 | 140 | Không thả (đối chứng).]\nNguồn tham khảo: Tia Sáng: “Adi Utarini: Người chỉ huy cuộc chiến diệt muỗi”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "23%"
+    },
+    {
+     "label": "B",
+     "text": "2,7%"
+    },
+    {
+     "label": "C",
+     "text": "77%"
+    },
+    {
+     "label": "D",
+     "text": "44%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nWolbachia là [[1]] sống trong tế bào muỗi. Muỗi vằn đóng vai trò [[2]] truyền bệnh, còn tác nhân gây sốt xuất huyết là virus Dengue, loại tác nhân [[3]].",
+   "code": "DRIVE50DE30KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — MUỖI MANG WOLBACHIA VÀ PHÒNG CHỐNG SỐT XUẤT HUYẾT\nMuỗi vằn Aedes aegypti là vật trung gian truyền virus Dengue gây sốt xuất huyết. Một hướng kiểm soát bệnh là thả muỗi đã nhiễm vi khuẩn Wolbachia: vi khuẩn này sống trong tế bào muỗi và làm muỗi không còn truyền virus. Tại một thành phố ở Indonesia, thử nghiệm đối chứng ngẫu nhiên đã ghi nhận số ca sốt xuất huyết ở khu vực thả muỗi giảm 77%.\nWolbachia là một nhóm vi khuẩn sống nội bào, phổ biến ở nhiều loài côn trùng nhưng vốn không có sẵn trong muỗi Aedes aegypti, loài muỗi truyền virus gây sốt xuất huyết dengue. Khi được đưa vào muỗi, Wolbachia di truyền theo dòng mẹ qua tế bào chất của trứng và làm giảm khả năng virus nhân lên trong cơ thể muỗi. Vì vậy, muỗi mang Wolbachia khó truyền bệnh sang người hơn muỗi thường. Trong chương trình thử nghiệm, các nhà khoa học thả muỗi mang vi khuẩn này ra cộng đồng để chúng giao phối với muỗi hoang dã, nhờ đó tỉ lệ muỗi mang Wolbachia tăng dần qua các thế hệ.\nĐiểm đáng chú ý là giải pháp này không dùng hóa chất diệt muỗi. Nó dựa trên sự lan truyền của một đặc điểm di truyền bào chất trong quần thể, nên hiệu quả có thể duy trì lâu dài nếu tỉ lệ muỗi mang vi khuẩn đủ cao. Tuy nhiên, hiệu quả của biện pháp được đánh giá bằng số ca bệnh ở khu vực thả muỗi so với khu vực đối chứng, và bằng tỉ lệ muỗi mang Wolbachia theo thời gian. Để mô phỏng, giả sử một đợt thả làm 60% muỗi cái trong khu vực mang Wolbachia; mỗi ca sốt xuất huyết cần một muỗi cái nhiễm virus đốt người.\nMột ưu điểm khác là muỗi mang Wolbachia vẫn là muỗi sống trong môi trường tự nhiên nên không cần lặp lại việc phun hóa chất hằng tuần. Khi đọc số liệu, cần so sánh hai khu theo cùng thời gian và cùng quy mô dân số để loại trừ yếu tố nhiễu.\nĐể mô phỏng cách đánh giá hiệu quả, một nhóm nghiên cứu theo dõi hai khu dân cư có số dân bằng nhau trong một năm. Kết quả được tóm tắt ở Bảng 1. Khi tính xác suất, coi mỗi người mắc bệnh độc lập với nhau và xác suất mắc bằng tỉ lệ ca trên số dân của khu.\n[Bảng 1: Số ca sốt xuất huyết trong một năm ở hai khu (số liệu mô phỏng). Cột: Khu vực | Số dân theo dõi | Số ca sốt xuất huyết | Xử lí. Hàng: Khu A: 4000 | 32 | Thả muỗi mang Wolbachia; Khu B: 4000 | 140 | Không thả (đối chứng).]\nNguồn tham khảo: Tia Sáng: “Adi Utarini: Người chỉ huy cuộc chiến diệt muỗi”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "vi khuẩn",
+    "virus",
+    "vật trung gian",
+    "tế bào",
+    "không có cấu tạo tế bào"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1 và điều kiện ở phần lưu ý, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE30KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — MUỖI MANG WOLBACHIA VÀ PHÒNG CHỐNG SỐT XUẤT HUYẾT\nMuỗi vằn Aedes aegypti là vật trung gian truyền virus Dengue gây sốt xuất huyết. Một hướng kiểm soát bệnh là thả muỗi đã nhiễm vi khuẩn Wolbachia: vi khuẩn này sống trong tế bào muỗi và làm muỗi không còn truyền virus. Tại một thành phố ở Indonesia, thử nghiệm đối chứng ngẫu nhiên đã ghi nhận số ca sốt xuất huyết ở khu vực thả muỗi giảm 77%.\nWolbachia là một nhóm vi khuẩn sống nội bào, phổ biến ở nhiều loài côn trùng nhưng vốn không có sẵn trong muỗi Aedes aegypti, loài muỗi truyền virus gây sốt xuất huyết dengue. Khi được đưa vào muỗi, Wolbachia di truyền theo dòng mẹ qua tế bào chất của trứng và làm giảm khả năng virus nhân lên trong cơ thể muỗi. Vì vậy, muỗi mang Wolbachia khó truyền bệnh sang người hơn muỗi thường. Trong chương trình thử nghiệm, các nhà khoa học thả muỗi mang vi khuẩn này ra cộng đồng để chúng giao phối với muỗi hoang dã, nhờ đó tỉ lệ muỗi mang Wolbachia tăng dần qua các thế hệ.\nĐiểm đáng chú ý là giải pháp này không dùng hóa chất diệt muỗi. Nó dựa trên sự lan truyền của một đặc điểm di truyền bào chất trong quần thể, nên hiệu quả có thể duy trì lâu dài nếu tỉ lệ muỗi mang vi khuẩn đủ cao. Tuy nhiên, hiệu quả của biện pháp được đánh giá bằng số ca bệnh ở khu vực thả muỗi so với khu vực đối chứng, và bằng tỉ lệ muỗi mang Wolbachia theo thời gian. Để mô phỏng, giả sử một đợt thả làm 60% muỗi cái trong khu vực mang Wolbachia; mỗi ca sốt xuất huyết cần một muỗi cái nhiễm virus đốt người.\nMột ưu điểm khác là muỗi mang Wolbachia vẫn là muỗi sống trong môi trường tự nhiên nên không cần lặp lại việc phun hóa chất hằng tuần. Khi đọc số liệu, cần so sánh hai khu theo cùng thời gian và cùng quy mô dân số để loại trừ yếu tố nhiễu.\nĐể mô phỏng cách đánh giá hiệu quả, một nhóm nghiên cứu theo dõi hai khu dân cư có số dân bằng nhau trong một năm. Kết quả được tóm tắt ở Bảng 1. Khi tính xác suất, coi mỗi người mắc bệnh độc lập với nhau và xác suất mắc bằng tỉ lệ ca trên số dân của khu.\n[Bảng 1: Số ca sốt xuất huyết trong một năm ở hai khu (số liệu mô phỏng). Cột: Khu vực | Số dân theo dõi | Số ca sốt xuất huyết | Xử lí. Hàng: Khu A: 4000 | 32 | Thả muỗi mang Wolbachia; Khu B: 4000 | 140 | Không thả (đối chứng).]\nNguồn tham khảo: Tia Sáng: “Adi Utarini: Người chỉ huy cuộc chiến diệt muỗi”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất một người khu A mắc bệnh là 0,008.",
+    "Chọn ngẫu nhiên 2 người khu B, xác suất cả hai đều không mắc bệnh xấp xỉ 0,93.",
+    "Chọn ngẫu nhiên 1 người khu A và 1 người khu B, xác suất cả hai đều mắc bệnh là 0,043.",
+    "Nguy cơ mắc bệnh ở khu B gấp khoảng 2,7 lần khu A."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Khu A (4000 dân, thả muỗi mang Wolbachia) có 32 ca sốt xuất huyết, khu B (4000 dân, không thả) có 140 ca trong một năm. Một nhà báo kết luận: 'Wolbachia làm giảm bệnh khoảng 77%'. Thông tin bổ sung nào cần nhất để kết luận đó có cơ sở nhân quả?",
+   "code": "DRIVE50DE30KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — MUỖI MANG WOLBACHIA VÀ PHÒNG CHỐNG SỐT XUẤT HUYẾT\nMuỗi vằn Aedes aegypti là vật trung gian truyền virus Dengue gây sốt xuất huyết. Một hướng kiểm soát bệnh là thả muỗi đã nhiễm vi khuẩn Wolbachia: vi khuẩn này sống trong tế bào muỗi và làm muỗi không còn truyền virus. Tại một thành phố ở Indonesia, thử nghiệm đối chứng ngẫu nhiên đã ghi nhận số ca sốt xuất huyết ở khu vực thả muỗi giảm 77%.\nWolbachia là một nhóm vi khuẩn sống nội bào, phổ biến ở nhiều loài côn trùng nhưng vốn không có sẵn trong muỗi Aedes aegypti, loài muỗi truyền virus gây sốt xuất huyết dengue. Khi được đưa vào muỗi, Wolbachia di truyền theo dòng mẹ qua tế bào chất của trứng và làm giảm khả năng virus nhân lên trong cơ thể muỗi. Vì vậy, muỗi mang Wolbachia khó truyền bệnh sang người hơn muỗi thường. Trong chương trình thử nghiệm, các nhà khoa học thả muỗi mang vi khuẩn này ra cộng đồng để chúng giao phối với muỗi hoang dã, nhờ đó tỉ lệ muỗi mang Wolbachia tăng dần qua các thế hệ.\nĐiểm đáng chú ý là giải pháp này không dùng hóa chất diệt muỗi. Nó dựa trên sự lan truyền của một đặc điểm di truyền bào chất trong quần thể, nên hiệu quả có thể duy trì lâu dài nếu tỉ lệ muỗi mang vi khuẩn đủ cao. Tuy nhiên, hiệu quả của biện pháp được đánh giá bằng số ca bệnh ở khu vực thả muỗi so với khu vực đối chứng, và bằng tỉ lệ muỗi mang Wolbachia theo thời gian. Để mô phỏng, giả sử một đợt thả làm 60% muỗi cái trong khu vực mang Wolbachia; mỗi ca sốt xuất huyết cần một muỗi cái nhiễm virus đốt người.\nMột ưu điểm khác là muỗi mang Wolbachia vẫn là muỗi sống trong môi trường tự nhiên nên không cần lặp lại việc phun hóa chất hằng tuần. Khi đọc số liệu, cần so sánh hai khu theo cùng thời gian và cùng quy mô dân số để loại trừ yếu tố nhiễu.\nĐể mô phỏng cách đánh giá hiệu quả, một nhóm nghiên cứu theo dõi hai khu dân cư có số dân bằng nhau trong một năm. Kết quả được tóm tắt ở Bảng 1. Khi tính xác suất, coi mỗi người mắc bệnh độc lập với nhau và xác suất mắc bằng tỉ lệ ca trên số dân của khu.\n[Bảng 1: Số ca sốt xuất huyết trong một năm ở hai khu (số liệu mô phỏng). Cột: Khu vực | Số dân theo dõi | Số ca sốt xuất huyết | Xử lí. Hàng: Khu A: 4000 | 32 | Thả muỗi mang Wolbachia; Khu B: 4000 | 140 | Không thả (đối chứng).]\nNguồn tham khảo: Tia Sáng: “Adi Utarini: Người chỉ huy cuộc chiến diệt muỗi”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tổng số ca sốt xuất huyết của toàn tỉnh cùng năm"
+    },
+    {
+     "label": "B",
+     "text": "Số lượng muỗi mang Wolbachia được thả ở khu A trong năm đó"
+    },
+    {
+     "label": "C",
+     "text": "Tên serotype virus Dengue đang lưu hành ở cả nước"
+    },
+    {
+     "label": "D",
+     "text": "Hai khu có mật độ muỗi, điều kiện dân cư và mùa dịch tương đương trước khi thả muỗi"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong cơ chế được mô tả, vai trò của kháng sinh là",
+   "code": "DRIVE50DE30KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — KHÁNG KHÁNG SINH: CHỌN LỌC TỰ NHIÊN TRONG TRỰC KHUẨN VÀ PHẾ CẦU\nTrong một quần thể vi khuẩn gây bệnh, đa số cá thể nhạy cảm với kháng sinh bị tiêu diệt, trong khi số ít cá thể mang đặc tính kháng sống sót và nhân lên. Mỗi lần dùng kháng sinh là một lần chọn lọc tự nhiên, nên kháng kháng sinh là hệ quả tất yếu của việc dùng kháng sinh. Một khảo sát ở châu Á cho thấy phế cầu khuẩn ở Việt Nam có tỉ lệ kháng penicillin là 71,4% và kháng erythromycin là 92,1%.\nKháng sinh gây áp lực chọn lọc lên quần thể vi khuẩn. Trong một quần thể lớn, vài tế bào có sẵn đột biến hoặc gene kháng thuốc ngẫu nhiên; khi có kháng sinh, các tế bào nhạy cảm bị tiêu diệt, còn tế bào kháng sống sót và sinh sản, làm tần số allele kháng thuốc tăng dần. Đây là chọn lọc tự nhiên diễn ra trong thời gian rất ngắn do vi khuẩn sinh sản nhanh. Ngoài đột biến, vi khuẩn còn có thể nhận gene kháng thuốc từ tế bào khác nhờ biến nạp, tải nạp hoặc tiếp hợp, đặc biệt qua plasmid.\nHai loài được nhắc đến là trực khuẩn và phế cầu khuẩn, thường gây các bệnh nhiễm trùng hô hấp và máu. Việc dùng kháng sinh không đúng liều, không đủ thời gian hoặc dùng cho bệnh do virus làm tăng cơ hội cho các dòng kháng thuốc phát triển. Một thí nghiệm mô phỏng có thể nuôi cấy vi khuẩn nhiều thế hệ trong môi trường có nồng độ kháng sinh tăng dần và ghi lại tỉ lệ tế bào kháng. Kết quả thường cho thấy tỉ lệ kháng thuốc tăng theo số thế hệ tiếp xúc với kháng sinh, trong khi môi trường không có kháng sinh thì tỉ lệ kháng thay đổi chậm hơn nhiều.\nCần phân biệt giữa đột biến kháng thuốc có sẵn và đột biến do thuốc gây ra: kháng sinh chỉ chọn lọc, không tạo đột biến định hướng.\nĐể minh họa cơ chế chọn lọc, giả sử một quần thể có 1 000 000 vi khuẩn, trong đó 100 cá thể sẵn mang gene kháng. Mỗi đợt dùng thuốc tiêu diệt 99,9% cá thể nhạy và không tiêu diệt cá thể kháng. Sau mỗi đợt, quần thể tăng trưởng trở lại đúng 1 000 000 cá thể với tỉ lệ kiểu hình không đổi. Số liệu được tóm tắt ở Bảng 2. Các số liệu trong Bảng 2 và các giả thiết về hiệu lực thuốc, sự phục hồi quần thể do người biên soạn đặt ra. Tỉ lệ 71,4% và 92,1% là số liệu nêu trong bài báo; khi tính xác suất, coi hai đặc tính kháng là độc lập.\n[Bảng 2: Số cá thể theo thời điểm (số liệu giả định, đã làm tròn). Cột: Thời điểm | Cá thể nhạy | Cá thể kháng. Hàng: Ban đầu: 999 900 | 100; Ngay sau đợt 1: khoảng 1000 | 100; Sau đợt 1 và tăng trưởng lại: khoảng 909 091 | khoảng 90 909.]\nNguồn tham khảo: Tia Sáng: “Chống lại vi khuẩn kháng kháng sinh: Cuộc đua không cân sức”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "nguồn cung cấp gene kháng cho vi khuẩn"
+    },
+    {
+     "label": "B",
+     "text": "tác nhân gây đột biến kháng ở mọi cá thể"
+    },
+    {
+     "label": "C",
+     "text": "chất làm vi khuẩn nhạy chuyển thành kháng trong cơ thể người"
+    },
+    {
+     "label": "D",
+     "text": "nhân tố chọn lọc, làm tăng tỉ lệ cá thể kháng trong quần thể"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, tỉ lệ cá thể kháng sau đợt 1 và tăng trưởng lại gần nhất với",
+   "code": "DRIVE50DE30KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — KHÁNG KHÁNG SINH: CHỌN LỌC TỰ NHIÊN TRONG TRỰC KHUẨN VÀ PHẾ CẦU\nTrong một quần thể vi khuẩn gây bệnh, đa số cá thể nhạy cảm với kháng sinh bị tiêu diệt, trong khi số ít cá thể mang đặc tính kháng sống sót và nhân lên. Mỗi lần dùng kháng sinh là một lần chọn lọc tự nhiên, nên kháng kháng sinh là hệ quả tất yếu của việc dùng kháng sinh. Một khảo sát ở châu Á cho thấy phế cầu khuẩn ở Việt Nam có tỉ lệ kháng penicillin là 71,4% và kháng erythromycin là 92,1%.\nKháng sinh gây áp lực chọn lọc lên quần thể vi khuẩn. Trong một quần thể lớn, vài tế bào có sẵn đột biến hoặc gene kháng thuốc ngẫu nhiên; khi có kháng sinh, các tế bào nhạy cảm bị tiêu diệt, còn tế bào kháng sống sót và sinh sản, làm tần số allele kháng thuốc tăng dần. Đây là chọn lọc tự nhiên diễn ra trong thời gian rất ngắn do vi khuẩn sinh sản nhanh. Ngoài đột biến, vi khuẩn còn có thể nhận gene kháng thuốc từ tế bào khác nhờ biến nạp, tải nạp hoặc tiếp hợp, đặc biệt qua plasmid.\nHai loài được nhắc đến là trực khuẩn và phế cầu khuẩn, thường gây các bệnh nhiễm trùng hô hấp và máu. Việc dùng kháng sinh không đúng liều, không đủ thời gian hoặc dùng cho bệnh do virus làm tăng cơ hội cho các dòng kháng thuốc phát triển. Một thí nghiệm mô phỏng có thể nuôi cấy vi khuẩn nhiều thế hệ trong môi trường có nồng độ kháng sinh tăng dần và ghi lại tỉ lệ tế bào kháng. Kết quả thường cho thấy tỉ lệ kháng thuốc tăng theo số thế hệ tiếp xúc với kháng sinh, trong khi môi trường không có kháng sinh thì tỉ lệ kháng thay đổi chậm hơn nhiều.\nCần phân biệt giữa đột biến kháng thuốc có sẵn và đột biến do thuốc gây ra: kháng sinh chỉ chọn lọc, không tạo đột biến định hướng.\nĐể minh họa cơ chế chọn lọc, giả sử một quần thể có 1 000 000 vi khuẩn, trong đó 100 cá thể sẵn mang gene kháng. Mỗi đợt dùng thuốc tiêu diệt 99,9% cá thể nhạy và không tiêu diệt cá thể kháng. Sau mỗi đợt, quần thể tăng trưởng trở lại đúng 1 000 000 cá thể với tỉ lệ kiểu hình không đổi. Số liệu được tóm tắt ở Bảng 2. Các số liệu trong Bảng 2 và các giả thiết về hiệu lực thuốc, sự phục hồi quần thể do người biên soạn đặt ra. Tỉ lệ 71,4% và 92,1% là số liệu nêu trong bài báo; khi tính xác suất, coi hai đặc tính kháng là độc lập.\n[Bảng 2: Số cá thể theo thời điểm (số liệu giả định, đã làm tròn). Cột: Thời điểm | Cá thể nhạy | Cá thể kháng. Hàng: Ban đầu: 999 900 | 100; Ngay sau đợt 1: khoảng 1000 | 100; Sau đợt 1 và tăng trưởng lại: khoảng 909 091 | khoảng 90 909.]\nNguồn tham khảo: Tia Sáng: “Chống lại vi khuẩn kháng kháng sinh: Cuộc đua không cân sức”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9,1%"
+    },
+    {
+     "label": "B",
+     "text": "0,01%"
+    },
+    {
+     "label": "C",
+     "text": "50%"
+    },
+    {
+     "label": "D",
+     "text": "99%"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau (chọn ngẫu nhiên các cá thể từ quần thể sau đợt 1 và tăng trưởng lại).",
+   "code": "DRIVE50DE30KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — KHÁNG KHÁNG SINH: CHỌN LỌC TỰ NHIÊN TRONG TRỰC KHUẨN VÀ PHẾ CẦU\nTrong một quần thể vi khuẩn gây bệnh, đa số cá thể nhạy cảm với kháng sinh bị tiêu diệt, trong khi số ít cá thể mang đặc tính kháng sống sót và nhân lên. Mỗi lần dùng kháng sinh là một lần chọn lọc tự nhiên, nên kháng kháng sinh là hệ quả tất yếu của việc dùng kháng sinh. Một khảo sát ở châu Á cho thấy phế cầu khuẩn ở Việt Nam có tỉ lệ kháng penicillin là 71,4% và kháng erythromycin là 92,1%.\nKháng sinh gây áp lực chọn lọc lên quần thể vi khuẩn. Trong một quần thể lớn, vài tế bào có sẵn đột biến hoặc gene kháng thuốc ngẫu nhiên; khi có kháng sinh, các tế bào nhạy cảm bị tiêu diệt, còn tế bào kháng sống sót và sinh sản, làm tần số allele kháng thuốc tăng dần. Đây là chọn lọc tự nhiên diễn ra trong thời gian rất ngắn do vi khuẩn sinh sản nhanh. Ngoài đột biến, vi khuẩn còn có thể nhận gene kháng thuốc từ tế bào khác nhờ biến nạp, tải nạp hoặc tiếp hợp, đặc biệt qua plasmid.\nHai loài được nhắc đến là trực khuẩn và phế cầu khuẩn, thường gây các bệnh nhiễm trùng hô hấp và máu. Việc dùng kháng sinh không đúng liều, không đủ thời gian hoặc dùng cho bệnh do virus làm tăng cơ hội cho các dòng kháng thuốc phát triển. Một thí nghiệm mô phỏng có thể nuôi cấy vi khuẩn nhiều thế hệ trong môi trường có nồng độ kháng sinh tăng dần và ghi lại tỉ lệ tế bào kháng. Kết quả thường cho thấy tỉ lệ kháng thuốc tăng theo số thế hệ tiếp xúc với kháng sinh, trong khi môi trường không có kháng sinh thì tỉ lệ kháng thay đổi chậm hơn nhiều.\nCần phân biệt giữa đột biến kháng thuốc có sẵn và đột biến do thuốc gây ra: kháng sinh chỉ chọn lọc, không tạo đột biến định hướng.\nĐể minh họa cơ chế chọn lọc, giả sử một quần thể có 1 000 000 vi khuẩn, trong đó 100 cá thể sẵn mang gene kháng. Mỗi đợt dùng thuốc tiêu diệt 99,9% cá thể nhạy và không tiêu diệt cá thể kháng. Sau mỗi đợt, quần thể tăng trưởng trở lại đúng 1 000 000 cá thể với tỉ lệ kiểu hình không đổi. Số liệu được tóm tắt ở Bảng 2. Các số liệu trong Bảng 2 và các giả thiết về hiệu lực thuốc, sự phục hồi quần thể do người biên soạn đặt ra. Tỉ lệ 71,4% và 92,1% là số liệu nêu trong bài báo; khi tính xác suất, coi hai đặc tính kháng là độc lập.\n[Bảng 2: Số cá thể theo thời điểm (số liệu giả định, đã làm tròn). Cột: Thời điểm | Cá thể nhạy | Cá thể kháng. Hàng: Ban đầu: 999 900 | 100; Ngay sau đợt 1: khoảng 1000 | 100; Sau đợt 1 và tăng trưởng lại: khoảng 909 091 | khoảng 90 909.]\nNguồn tham khảo: Tia Sáng: “Chống lại vi khuẩn kháng kháng sinh: Cuộc đua không cân sức”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất chọn ngẫu nhiên 1 cá thể là cá thể kháng xấp xỉ 0,091.",
+    "Xác suất chọn ngẫu nhiên 2 cá thể (độc lập) đều nhạy xấp xỉ 0,83.",
+    "Xác suất chọn 2 cá thể (độc lập) đều kháng xấp xỉ 0,18.",
+    "Tần số cá thể kháng tăng từ 0,01% lên khoảng 9,1%, tức tăng hơn 900 lần."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau mỗi đợt dùng thuốc, quần thể lại phục hồi về 1 000 000 cá thể theo tỉ lệ mới. Cần tối thiểu bao nhiêu đợt dùng thuốc liên tiếp để tỉ lệ cá thể kháng vượt 99,99%?",
+   "code": "DRIVE50DE30KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — KHÁNG KHÁNG SINH: CHỌN LỌC TỰ NHIÊN TRONG TRỰC KHUẨN VÀ PHẾ CẦU\nTrong một quần thể vi khuẩn gây bệnh, đa số cá thể nhạy cảm với kháng sinh bị tiêu diệt, trong khi số ít cá thể mang đặc tính kháng sống sót và nhân lên. Mỗi lần dùng kháng sinh là một lần chọn lọc tự nhiên, nên kháng kháng sinh là hệ quả tất yếu của việc dùng kháng sinh. Một khảo sát ở châu Á cho thấy phế cầu khuẩn ở Việt Nam có tỉ lệ kháng penicillin là 71,4% và kháng erythromycin là 92,1%.\nKháng sinh gây áp lực chọn lọc lên quần thể vi khuẩn. Trong một quần thể lớn, vài tế bào có sẵn đột biến hoặc gene kháng thuốc ngẫu nhiên; khi có kháng sinh, các tế bào nhạy cảm bị tiêu diệt, còn tế bào kháng sống sót và sinh sản, làm tần số allele kháng thuốc tăng dần. Đây là chọn lọc tự nhiên diễn ra trong thời gian rất ngắn do vi khuẩn sinh sản nhanh. Ngoài đột biến, vi khuẩn còn có thể nhận gene kháng thuốc từ tế bào khác nhờ biến nạp, tải nạp hoặc tiếp hợp, đặc biệt qua plasmid.\nHai loài được nhắc đến là trực khuẩn và phế cầu khuẩn, thường gây các bệnh nhiễm trùng hô hấp và máu. Việc dùng kháng sinh không đúng liều, không đủ thời gian hoặc dùng cho bệnh do virus làm tăng cơ hội cho các dòng kháng thuốc phát triển. Một thí nghiệm mô phỏng có thể nuôi cấy vi khuẩn nhiều thế hệ trong môi trường có nồng độ kháng sinh tăng dần và ghi lại tỉ lệ tế bào kháng. Kết quả thường cho thấy tỉ lệ kháng thuốc tăng theo số thế hệ tiếp xúc với kháng sinh, trong khi môi trường không có kháng sinh thì tỉ lệ kháng thay đổi chậm hơn nhiều.\nCần phân biệt giữa đột biến kháng thuốc có sẵn và đột biến do thuốc gây ra: kháng sinh chỉ chọn lọc, không tạo đột biến định hướng.\nĐể minh họa cơ chế chọn lọc, giả sử một quần thể có 1 000 000 vi khuẩn, trong đó 100 cá thể sẵn mang gene kháng. Mỗi đợt dùng thuốc tiêu diệt 99,9% cá thể nhạy và không tiêu diệt cá thể kháng. Sau mỗi đợt, quần thể tăng trưởng trở lại đúng 1 000 000 cá thể với tỉ lệ kiểu hình không đổi. Số liệu được tóm tắt ở Bảng 2. Các số liệu trong Bảng 2 và các giả thiết về hiệu lực thuốc, sự phục hồi quần thể do người biên soạn đặt ra. Tỉ lệ 71,4% và 92,1% là số liệu nêu trong bài báo; khi tính xác suất, coi hai đặc tính kháng là độc lập.\n[Bảng 2: Số cá thể theo thời điểm (số liệu giả định, đã làm tròn). Cột: Thời điểm | Cá thể nhạy | Cá thể kháng. Hàng: Ban đầu: 999 900 | 100; Ngay sau đợt 1: khoảng 1000 | 100; Sau đợt 1 và tăng trưởng lại: khoảng 909 091 | khoảng 90 909.]\nNguồn tham khảo: Tia Sáng: “Chống lại vi khuẩn kháng kháng sinh: Cuộc đua không cân sức”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 đợt"
+    },
+    {
+     "label": "B",
+     "text": "3 đợt"
+    },
+    {
+     "label": "C",
+     "text": "4 đợt"
+    },
+    {
+     "label": "D",
+     "text": "5 đợt"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một quần thể 1 000 000 vi khuẩn có 100 cá thể kháng thuốc. Một đợt thuốc diệt 99,9% cá thể nhạy và không diệt cá thể kháng; sau đó cả hai nhóm tăng trưởng lại với cùng tốc độ. Phát biểu nào đúng?",
+   "code": "DRIVE50DE30KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — KHÁNG KHÁNG SINH: CHỌN LỌC TỰ NHIÊN TRONG TRỰC KHUẨN VÀ PHẾ CẦU\nTrong một quần thể vi khuẩn gây bệnh, đa số cá thể nhạy cảm với kháng sinh bị tiêu diệt, trong khi số ít cá thể mang đặc tính kháng sống sót và nhân lên. Mỗi lần dùng kháng sinh là một lần chọn lọc tự nhiên, nên kháng kháng sinh là hệ quả tất yếu của việc dùng kháng sinh. Một khảo sát ở châu Á cho thấy phế cầu khuẩn ở Việt Nam có tỉ lệ kháng penicillin là 71,4% và kháng erythromycin là 92,1%.\nKháng sinh gây áp lực chọn lọc lên quần thể vi khuẩn. Trong một quần thể lớn, vài tế bào có sẵn đột biến hoặc gene kháng thuốc ngẫu nhiên; khi có kháng sinh, các tế bào nhạy cảm bị tiêu diệt, còn tế bào kháng sống sót và sinh sản, làm tần số allele kháng thuốc tăng dần. Đây là chọn lọc tự nhiên diễn ra trong thời gian rất ngắn do vi khuẩn sinh sản nhanh. Ngoài đột biến, vi khuẩn còn có thể nhận gene kháng thuốc từ tế bào khác nhờ biến nạp, tải nạp hoặc tiếp hợp, đặc biệt qua plasmid.\nHai loài được nhắc đến là trực khuẩn và phế cầu khuẩn, thường gây các bệnh nhiễm trùng hô hấp và máu. Việc dùng kháng sinh không đúng liều, không đủ thời gian hoặc dùng cho bệnh do virus làm tăng cơ hội cho các dòng kháng thuốc phát triển. Một thí nghiệm mô phỏng có thể nuôi cấy vi khuẩn nhiều thế hệ trong môi trường có nồng độ kháng sinh tăng dần và ghi lại tỉ lệ tế bào kháng. Kết quả thường cho thấy tỉ lệ kháng thuốc tăng theo số thế hệ tiếp xúc với kháng sinh, trong khi môi trường không có kháng sinh thì tỉ lệ kháng thay đổi chậm hơn nhiều.\nCần phân biệt giữa đột biến kháng thuốc có sẵn và đột biến do thuốc gây ra: kháng sinh chỉ chọn lọc, không tạo đột biến định hướng.\nĐể minh họa cơ chế chọn lọc, giả sử một quần thể có 1 000 000 vi khuẩn, trong đó 100 cá thể sẵn mang gene kháng. Mỗi đợt dùng thuốc tiêu diệt 99,9% cá thể nhạy và không tiêu diệt cá thể kháng. Sau mỗi đợt, quần thể tăng trưởng trở lại đúng 1 000 000 cá thể với tỉ lệ kiểu hình không đổi. Số liệu được tóm tắt ở Bảng 2. Các số liệu trong Bảng 2 và các giả thiết về hiệu lực thuốc, sự phục hồi quần thể do người biên soạn đặt ra. Tỉ lệ 71,4% và 92,1% là số liệu nêu trong bài báo; khi tính xác suất, coi hai đặc tính kháng là độc lập.\n[Bảng 2: Số cá thể theo thời điểm (số liệu giả định, đã làm tròn). Cột: Thời điểm | Cá thể nhạy | Cá thể kháng. Hàng: Ban đầu: 999 900 | 100; Ngay sau đợt 1: khoảng 1000 | 100; Sau đợt 1 và tăng trưởng lại: khoảng 909 091 | khoảng 90 909.]\nNguồn tham khảo: Tia Sáng: “Chống lại vi khuẩn kháng kháng sinh: Cuộc đua không cân sức”. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tỉ lệ kháng tăng lên khoảng 9% sau đợt thuốc rồi giảm dần về 0,01% khi quần thể tăng trưởng lại"
+    },
+    {
+     "label": "B",
+     "text": "Tỉ lệ kháng tăng từ 0,01% lên khoảng 9% sau đợt thuốc và giữ khoảng 9% sau khi quần thể tăng trưởng lại"
+    },
+    {
+     "label": "C",
+     "text": "Tỉ lệ kháng vẫn là 0,01% vì thuốc không làm xuất hiện đột biến mới"
+    },
+    {
+     "label": "D",
+     "text": "Tỉ lệ kháng đạt khoảng 50% vì còn lại một nửa số cá thể ban đầu"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de30khoahoc",
+  "short_code": "DRIVE50DE30KHOAHOC",
+  "title": "Drive TSA ĐỀ 30 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "Mẫu C",
+     "Mẫu B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "Đoạn tín hiệu B",
+     "Đoạn tín hiệu C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "75,00%",
+     "0,25 L"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "52,8 kg",
+     "37,26 kg",
+     "695,52 kg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "R",
+     "R",
+     "S"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "H2",
+     "1,44 mg",
+     "6,95 J"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "vi khuẩn",
+     "vật trung gian",
+     "không có cấu tạo tế bào"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Diện tích điện cực và hằng số điện môi không đổi, C = ε0εrS/d; áp suất nén làm d giảm nên C tăng (không tuyến tính theo p). Mạch đo chỉ phát hiện khi ΔC đạt ngưỡng ΔCmin. Chọn B.",
+  "2": "Áp suất khảo sát thứ hai p = 50 kPa. CB = C0/(1−αp) = 60/(1−4×10^−3×50) = 60/0,8 = 75 pF. Chọn D.",
+  "3": "Ở p = 50 kPa: CA = 40/(1−0,005×50) = 160/3 pF, ΔCA = 40/3 pF; CC = 30/(1−0,008×50) = 50 pF, ΔCC = 20 pF. Tỉ số ΔCC/ΔCA = 20/(40/3) = 1,50. Chọn A.",
+  "4": "Tại ngưỡng: C0/(1−αpmin) − C0 = ΔCmin ⇒ pmin = ΔCmin/[α(C0+ΔCmin)]. Mẫu A: 2/[0,005×42] ≈ 9,52 kPa; mẫu B: 3/[0,004×63] ≈ 11,90 kPa; mẫu C: 1,5/[0,008×31,5] ≈ 5,95 kPa. Vậy (1) Mẫu C, (2) Mẫu B.",
+  "5": "a) Đúng: 50 = 40/(1−0,005p) ⇒ p = 40 kPa. b) Sai: ở 60 kPa, CB = 60/(1−0,004×60) = 60/0,76 ≈ 78,95 pF ≠ 74,4 pF. c) Đúng: CC = 30/(1−0,008×60) = 30/0,52 ≈ 57,69 pF, tăng (57,69−30)/30 ≈ 92,31%. d) Sai: CA ở 20 kPa là 40/0,9, ở 50 kPa là 40/0,75, tăng (0,9/0,75 − 1)×100% = 20%, không phải 15%.",
+  "6": "PPG ghi nhận ánh sáng truyền qua/phản xạ từ mô, biến thiên theo lượng máu nên phản ánh hoạt động tuần hoàn; phải hiệu chỉnh điện áp nền và các yếu tố nhiễu. Nhịp tim suy từ chu kì, không từ Umax; hiệu chỉnh nền không đủ để chẩn đoán mọi bệnh lí. Chọn C.",
+  "7": "Đoạn B: A = 1,9−1,5 = 0,4 V; Um = (1,9+1,5)/2 − 0,3 = 1,4 V; M = 0,4/1,4×100% ≈ 28,57%. Chọn B.",
+  "8": "Đoạn A: T = 40/50 = 0,8 s, H = 75 nhịp/phút. Đoạn C: T = 50/80 = 0,625 s, H = 96 nhịp/phút. Mức lớn hơn: (96−75)/75×100% = 28,00%. Chọn D.",
+  "9": "M: đoạn A = 0,2/[(1,4+1,2)/2−0,2] ≈ 18,18%; đoạn B ≈ 28,57%; đoạn C = 0,2/[(1,1+0,9)/2−0,1] ≈ 22,22% ⇒ lớn nhất là đoạn B. Chu kì: TA = 40/50 = 0,8 s; TB = 80/100 = 0,8 s; TC = 50/80 = 0,625 s ⇒ nhỏ nhất là đoạn C. Vậy (1) Đoạn tín hiệu B, (2) Đoạn tín hiệu C.",
+  "10": "a) Sai: bỏ qua nền, M′A = 0,2/1,3 ≈ 15,38% < 18,18% đã hiệu chỉnh. b) Đúng: AA = 0,2 V, AB = 0,4 V; TA = TB = 0,8 s nên cùng 75 nhịp/phút. c) Sai: T′C = 50/100 = 0,5 s ⇒ H′ = 120 nhịp/phút. d) Đúng: fs′ = 200 Hz, N′ = 200×0,8 = 160.",
+  "11": "Số chu kì chỉ cho tần suất; thể tích còn phụ thuộc lưu lượng và thời gian từng giai đoạn, cùng sự phân bố qua hai đường dẫn. Hệ số chuyển đổi khác nhau chỉ đổi quan hệ điện áp–lưu lượng; điện áp âm là tín hiệu hợp lệ khi thở ra. Chọn A.",
+  "12": "Kiểu B: qLi = (0,7−0,1)/2 = 0,3 L/s; qRi = (1−0,2)/4 = 0,2 L/s. Thể tích trái = 0,3×1,5 = 0,45 L; tổng = (0,3+0,2)×1,5 = 0,75 L; tỉ lệ = 60,00%. Chọn C.",
+  "13": "Kiểu A: qLi = (0,5−0,1)/2 = 0,2; qRi = (1−0,2)/4 = 0,2 L/s; Vi = 0,4×2 = 0,8 L/chu kì, chu kì 6 s ⇒ 10 chu kì/phút, 8 L. Kiểu B: Vi = 0,75 L/chu kì, chu kì 4 s ⇒ 15 chu kì/phút, 11,25 L. Tổng 19,25 L trong 2 phút ⇒ trung bình 9,625 ≈ 9,63 L/phút. Chọn D.",
+  "14": "Đúng: qLi = (0,3−0,1)/2 = 0,1; qRi = (1,4−0,2)/4 = 0,3 L/s; Vi = 0,4×2,5 = 1 L. Tính sai (dùng kL = 2 cho R): q′Ri = (1,4−0,2)/2 = 0,6 L/s; V′i = 0,7×2,5 = 1,75 L, lớn hơn tương đối (1,75−1)/1 = 75,00%. Thở ra tính sai: qLe = (−0,3−0,1)/2 = −0,2; q′Re = (−0,6−0,2)/2 = −0,4 L/s; V′e = 0,6×2,5 = 1,5 L. Chênh lệch 1,75−1,5 = 0,25 L. Vậy (1) 75,00%, (2) 0,25 L.",
+  "15": "Mỗi chu kì: A: 6 s, Vi = 0,8 L (trái 0,4 L); B: 4 s, Vi = 0,75 L (trái 0,45 L); C: 5 s, Vi = 1 L (trái 0,1×2,5 = 0,25 L). Gọi số chu kì a, b, c: a+b+c = 12; 6a+4b+5c = 60; 0,8a+0,75b+c = 10,65 ⇒ a = 3, b = 3, c = 6. Thể tích trái = 3×0,4+3×0,45+6×0,25 = 4,05 L; tỉ lệ = 4,05/10,65×100% ≈ 38,03%. Chọn B.",
+  "16": "Fe2O3 + 3H2 → 2Fe + 3H2O: hydrogen là chất khử, lấy oxygen tạo nước thay vì CO2 như khi dùng carbon. Chọn B.",
+  "17": "Mẻ P: m(Fe2O3) = 1000×80% = 800 kg = 5000 mol. n(H2) = 3×5000 = 15000 mol ⇒ m = 30 kg. Chọn D.",
+  "18": "Fe2O3 phản ứng: 5000×90% = 4500 mol ⇒ n(Fe) = 9000 mol ⇒ m = 9000×56 = 504 kg. Chọn A.",
+  "19": "a) Đúng: 1200×75% = 900 kg ⇒ 900/160 = 5,625 kmol. b) Đúng: 50×98% = 49 kg. c) Sai: H2 phản ứng = 5,625×88%×3×2 = 29,7 kg. d) Đúng: Fe2O3 phản ứng 4,95 kmol ⇒ m(Fe) = 4,95×2×56 = 554,4 kg.",
+  "20": "Mẻ R: Fe2O3 = 1500×72% = 1080 kg = 6,75 kmol; phản ứng 6,75×92% = 6,21 kmol. H2 tinh khiết cấp: 55×96% = 52,8 kg. H2 phản ứng: 6,21×3×2 = 37,26 kg. Sắt: 6,21×2×56 = 695,52 kg. Vậy (1) 52,8 kg, (2) 37,26 kg, (3) 695,52 kg.",
+  "21": "Bề mặt niken sulfide mang điện tích âm, đẩy tĩnh điện ion Cl− cùng dấu, hạn chế chloride tiếp cận anode. Chọn C.",
+  "22": "Q = 8×2×3600 = 57600 C; n(H2) = 57600×90%/(2×96500) ≈ 0,2686 mol; V = 0,2686×24 ≈ 6,45 L. Chọn B.",
+  "23": "Điện năng/mol H2 = 2FU/η: P = 2×96500×1,80/0,90 = 386,00 kJ/mol; Q ≈ 398,59; R = 2×96500×1,70/0,95 ≈ 345,37; S ≈ 438,64 kJ/mol. Nhỏ nhất là R. Chọn D.",
+  "24": "a) Đúng: Q = 10×1,5×3600 = 54000 C. b) Đúng: n = 54000×0,92/193000 ≈ 0,2574 mol. c) Đúng: R: 1,70×6×3 = 30,6 Wh > P: 1,80×8×2 = 28,8 Wh. d) Sai: S tạo ≈ 0,2626 mol < P ≈ 0,2686 mol.",
+  "25": "n(H2) tỉ lệ với Itη: P, Q, R, S tỉ lệ 14,4; 13,8; 17,1; 14,08 ⇒ R lớn nhất. Điện năng/mol nhỏ nhất là R (câu 23). Anode hao hụt lớn nhất là S (12 mg). Vậy (1) R, (2) R, (3) S.",
+  "26": "Huc xúc tác oxi hóa H2 ở nồng độ cực thấp, giải phóng electron tạo dòng điện. Chọn A.",
+  "27": "n(không khí) = 3600/24 = 150 mol; n(H2) ban đầu = 150×0,5×10^−6 = 7,50×10^−5 mol; chuyển hóa 75% ⇒ 5,625×10^−5 mol. Chọn C.",
+  "28": "Mẫu R: n(không khí) = 200 mol; n(H2) đầu = 1,0×10^−4 mol; phản ứng 75% ⇒ 7,5×10^−5 mol; Q = 2×7,5×10^−5×96500 = 14,475 C; E hữu ích = 14,475×0,80×65% = 7,527 J = 7,527/3,6 ≈ 2,09 mWh. Chọn B.",
+  "29": "a) Đúng: 150×0,5×10^−6 = 7,50×10^−5 mol. b) Đúng: ×75% = 5,625×10^−5 mol. c) Đúng: Q = 2×5,625×10^−5×96500 = 10,85625 C. d) Sai: 8,685 J là điện năng trước hiệu suất (10,85625×0,80); hữu ích = 8,685×50% = 4,3425 J.",
+  "30": "Mẫu S: n(không khí) = 250 mol; n(H2) đầu = 250×0,4×10^−6 = 1,0×10^−4 mol; phản ứng 80% ⇒ 8,0×10^−5 mol; O2 cần 4,0×10^−5 mol, rất nhỏ so với 50 mol O2 sẵn có ⇒ H2 là chất giới hạn. Nước: 8,0×10^−5 mol × 18 = 1,44 mg. Q = 2×8,0×10^−5×96500 = 15,44 C; E hữu ích = 15,44×0,75×60% ≈ 6,95 J. Vậy (1) H2, (2) 1,44 mg, (3) 6,95 J.",
+  "31": "Khu B không thả muỗi cho mức bệnh khi không can thiệp; so sánh A với B mới tách được hiệu quả của biện pháp. Chọn B.",
+  "32": "Nguy cơ A = 32/4000 = 0,008; B = 140/4000 = 0,035. Mức giảm tương đối = (0,035−0,008)/0,035 ≈ 77%. Chọn C.",
+  "33": "Wolbachia là vi khuẩn nội bào; muỗi vằn là vật trung gian truyền bệnh; virus Dengue không có cấu tạo tế bào. Vậy (1) vi khuẩn, (2) vật trung gian, (3) không có cấu tạo tế bào.",
+  "34": "a) Đúng: 32/4000 = 0,008. b) Đúng: (1−0,035)^2 = 0,965^2 ≈ 0,93. c) Sai: 0,008×0,035 = 0,00028. d) Sai: 0,035/0,008 ≈ 4,4 lần.",
+  "35": "Cần loại trừ yếu tố gây nhiễu: hai khu phải tương đương trước can thiệp (hoặc phân bổ ngẫu nhiên) thì chênh lệch mới quy cho Wolbachia được. Chọn D.",
+  "36": "Gene kháng có sẵn; thuốc loại bỏ cá thể nhạy nên tỉ lệ cá thể kháng tăng: kháng sinh là nhân tố chọn lọc. Chọn D.",
+  "37": "Sau đợt 1: 100/(100+1000) ≈ 9,1%, giữ nguyên sau tăng trưởng lại (90 909/1 000 000). Chọn A.",
+  "38": "a) Đúng: 90 909/1 000 000 ≈ 0,091. b) Đúng: 0,909^2 ≈ 0,83. c) Sai: 0,091^2 ≈ 0,0083. d) Đúng: 9,09%/0,01% ≈ 909 lần.",
+  "39": "Tỉ số nhạy:kháng ban đầu ≈ 9999, mỗi đợt nhân 0,001. Sau 2 đợt tỉ số ≈ 0,01 (kháng ≈ 99,0%, chưa đủ); sau 3 đợt ≈ 10^−5 (kháng ≈ 99,999%). Tối thiểu 3 đợt. Chọn B.",
+  "40": "Sau thuốc: nhạy còn ≈ 1000, kháng 100 ⇒ tỉ lệ kháng ≈ 9,1%; tăng trưởng cùng tốc độ giữ nguyên tỉ lệ. Chọn B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 30 (ILP), phần Khoa học ghép Vật lý Câu 01–15 + Hóa học Câu 01–15 + Sinh học Câu 01–10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lý Câu 01–15",
+   "16-30": "Hóa học Câu 01–15",
+   "31-40": "Sinh học Câu 01–10"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": {
+   "vat-ly/de.pdf": "990cd0c0347480e4575280f3b3bf08b3",
+   "hoa-hoc/de.pdf": "1b3fb4ee7b2952124c8a9eed7fe20930",
+   "sinh-hoc/de.pdf": "d787a80aa3a2ad41698ad47154424673"
+  },
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-30/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": {
+   "vat-ly/loi-giai.pdf": "9b1d552264ce327f9d1917c18b8f1689",
+   "hoa-hoc/loi-giai.pdf": "ace4716e9bdb956609de0712179c9b5e",
+   "sinh-hoc/loi-giai.pdf": "fe29750e000bc1eb7643718d2bf9c2dc"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán với phương án/kết luận lời giải và tính lại các câu số, chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "cau_null": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage: 8 bảng (Lý Bảng 1–3, Hóa Bảng 1–3, Sinh Bảng 1–2) và 3 biểu đồ cột Hóa Hình 1–3 đọc từ render trang gốc hoa-hoc/de.pdf (pdftoppm -r 110, trang 2/6/10); chiều cao cột khớp cột số liệu tương ứng trong bảng.",
+   "Kiểm nhất quán 40/40: đáp án nguồn đều có trong phương án/ngân hàng thẻ, khớp kết luận lời giải; câu tính toán tính lại khớp. Không câu nào phải để null.",
+   "Chưa phản biện độc lập.",
+   "Dedupe: đối chiếu body_ratio ≥ 0,6 với pool Khoa học live 1511 câu trong ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ theo logic doi-chieu-trung.py; không câu nào trùng (0/40), meta.trung_lap rỗng."
+  ]
+ }
+}

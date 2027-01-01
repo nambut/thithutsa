@@ -1,0 +1,1514 @@
+{
+ "id": "drive50-de33-khoa-hoc",
+ "examId": "drive50de33khoahoc",
+ "code": "DRIVE50DE33KHOAHOC",
+ "name": "Drive TSA Đề 33 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "tf": 7,
+  "drag": 5
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây phản ánh chính xác nguyên nhân vật lí khiến việc nâng điện áp truyền tải có thể giảm tổn thất điện năng?",
+   "code": "DRIVE50DE33KHOAHOC-Q01",
+   "passage": "TRUYỀN TẢI ĐIỆN MỘT CHIỀU CAO ÁP VÀ BÀI TOÁN GIẢM TỔN THẤT NĂNG LƯỢNG Việc xây dựng các nhà máy điện ở xa khu vực tiêu thụ đặt ra thách thức lớn đối với hệ thống truyền tải điện. Bên cạnh công nghệ truyền tải điện xoay chiều cao áp (HVAC), truyền tải điện một chiều cao áp (HVDC) đang được quan tâm nhờ khả năng vận chuyển công suất lớn trên những khoảng cách dài. Trong hệ thống HVDC, điện xoay chiều được chuyển thành điện một chiều tại trạm phát, truyền qua đường dây cao áp rồi chuyển trở lại thành điện xoay chiều tại trạm nhận.\nMột nguyên nhân gây tổn thất năng lượng trên đường dây là hiệu ứng nhiệt Joule. Khi dòng điện chạy qua dây dẫn có điện trở, một phần điện năng chuyển thành nhiệt năng. Với cùng công suất đưa vào đường dây, tăng điện áp truyền tải giúp giảm cường độ dòng điện, từ đó giảm công suất hao phí. Tuy nhiên, nâng điện áp cũng đặt ra yêu cầu cao hơn đối với vật liệu cách điện và thiết bị bảo vệ.\nXét mô hình truyền tải một chiều có công suất điện xoay chiều đầu vào là P0, hiệu suất bộ chuyển đổi tại trạm phát là η1, hiệu suất bộ chuyển đổi tại trạm nhận là η2. Điện áp một chiều ở đầu đường dây là U, tổng điện trở của mạch đường dây là R. Công suất đưa vào đường dây P1, cường độ dòng điện I và công suất hao phí Ph được xác định bởi: P1 = η1P0; I = P1/U; Ph = I^2R. Công suất điện xoay chiều hữu ích tại đầu ra của trạm nhận và hiệu suất toàn hệ thống lần lượt là: P2 = η2(P1 − Ph); H = P2/P0.\nBảng 1. Thông số giả định của ba phương án truyền tải điện HVDC.\n[Bảng 1: Phương án A/B/C — P0 (MW): 100/100/100; U (kV): 100/200/200; R (Ω): 10/10/15; η1 (%): 98/98/97; η2 (%): 98/98/97; thời gian vận hành t (h): 5/5/5.]\nBa phương án trong bảng được khảo sát với cùng công suất đầu vào và thời gian vận hành. Công suất, điện áp và điện trở được coi là không đổi trong suốt thời gian khảo sát. Việc lựa chọn phương án cần dựa trên hiệu suất của toàn bộ hệ thống thay vì chỉ xét riêng tổn thất trên đường dây.\nNguồn tham khảo: Tia Sáng: “Thách thức hạ tầng truyền tải, vận chuyển năng lượng tái tạo” (16/5/2026). https://tiasang.com.vn/thach-thuc-ha-tang-truyen-tai-van-chuyen-nang-luong-tai-tao-5074028.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Điện áp tăng làm điện trở của đường dây giảm tương ứng."
+    },
+    {
+     "label": "B",
+     "text": "Điện áp tăng làm hiệu suất của mọi bộ chuyển đổi đạt tuyệt đối."
+    },
+    {
+     "label": "C",
+     "text": "Với cùng công suất đưa vào đường dây, điện áp tăng làm cường độ dòng điện giảm."
+    },
+    {
+     "label": "D",
+     "text": "Dòng điện một chiều không gây ra hiệu ứng nhiệt Joule."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Cường độ dòng điện chạy trên đường dây của phương án B bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q02",
+   "passage": "TRUYỀN TẢI ĐIỆN MỘT CHIỀU CAO ÁP VÀ BÀI TOÁN GIẢM TỔN THẤT NĂNG LƯỢNG Việc xây dựng các nhà máy điện ở xa khu vực tiêu thụ đặt ra thách thức lớn đối với hệ thống truyền tải điện. Bên cạnh công nghệ truyền tải điện xoay chiều cao áp (HVAC), truyền tải điện một chiều cao áp (HVDC) đang được quan tâm nhờ khả năng vận chuyển công suất lớn trên những khoảng cách dài. Trong hệ thống HVDC, điện xoay chiều được chuyển thành điện một chiều tại trạm phát, truyền qua đường dây cao áp rồi chuyển trở lại thành điện xoay chiều tại trạm nhận.\nMột nguyên nhân gây tổn thất năng lượng trên đường dây là hiệu ứng nhiệt Joule. Khi dòng điện chạy qua dây dẫn có điện trở, một phần điện năng chuyển thành nhiệt năng. Với cùng công suất đưa vào đường dây, tăng điện áp truyền tải giúp giảm cường độ dòng điện, từ đó giảm công suất hao phí. Tuy nhiên, nâng điện áp cũng đặt ra yêu cầu cao hơn đối với vật liệu cách điện và thiết bị bảo vệ.\nXét mô hình truyền tải một chiều có công suất điện xoay chiều đầu vào là P0, hiệu suất bộ chuyển đổi tại trạm phát là η1, hiệu suất bộ chuyển đổi tại trạm nhận là η2. Điện áp một chiều ở đầu đường dây là U, tổng điện trở của mạch đường dây là R. Công suất đưa vào đường dây P1, cường độ dòng điện I và công suất hao phí Ph được xác định bởi: P1 = η1P0; I = P1/U; Ph = I^2R. Công suất điện xoay chiều hữu ích tại đầu ra của trạm nhận và hiệu suất toàn hệ thống lần lượt là: P2 = η2(P1 − Ph); H = P2/P0.\nBảng 1. Thông số giả định của ba phương án truyền tải điện HVDC.\n[Bảng 1: Phương án A/B/C — P0 (MW): 100/100/100; U (kV): 100/200/200; R (Ω): 10/10/15; η1 (%): 98/98/97; η2 (%): 98/98/97; thời gian vận hành t (h): 5/5/5.]\nBa phương án trong bảng được khảo sát với cùng công suất đầu vào và thời gian vận hành. Công suất, điện áp và điện trở được coi là không đổi trong suốt thời gian khảo sát. Việc lựa chọn phương án cần dựa trên hiệu suất của toàn bộ hệ thống thay vì chỉ xét riêng tổn thất trên đường dây.\nNguồn tham khảo: Tia Sáng: “Thách thức hạ tầng truyền tải, vận chuyển năng lượng tái tạo” (16/5/2026). https://tiasang.com.vn/thach-thuc-ha-tang-truyen-tai-van-chuyen-nang-luong-tai-tao-5074028.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "490 A"
+    },
+    {
+     "label": "B",
+     "text": "500 A"
+    },
+    {
+     "label": "C",
+     "text": "980 A"
+    },
+    {
+     "label": "D",
+     "text": "480,2 A"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Hiệu suất toàn bộ hệ thống truyền tải theo phương án C bằng bao nhiêu? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE33KHOAHOC-Q03",
+   "passage": "TRUYỀN TẢI ĐIỆN MỘT CHIỀU CAO ÁP VÀ BÀI TOÁN GIẢM TỔN THẤT NĂNG LƯỢNG Việc xây dựng các nhà máy điện ở xa khu vực tiêu thụ đặt ra thách thức lớn đối với hệ thống truyền tải điện. Bên cạnh công nghệ truyền tải điện xoay chiều cao áp (HVAC), truyền tải điện một chiều cao áp (HVDC) đang được quan tâm nhờ khả năng vận chuyển công suất lớn trên những khoảng cách dài. Trong hệ thống HVDC, điện xoay chiều được chuyển thành điện một chiều tại trạm phát, truyền qua đường dây cao áp rồi chuyển trở lại thành điện xoay chiều tại trạm nhận.\nMột nguyên nhân gây tổn thất năng lượng trên đường dây là hiệu ứng nhiệt Joule. Khi dòng điện chạy qua dây dẫn có điện trở, một phần điện năng chuyển thành nhiệt năng. Với cùng công suất đưa vào đường dây, tăng điện áp truyền tải giúp giảm cường độ dòng điện, từ đó giảm công suất hao phí. Tuy nhiên, nâng điện áp cũng đặt ra yêu cầu cao hơn đối với vật liệu cách điện và thiết bị bảo vệ.\nXét mô hình truyền tải một chiều có công suất điện xoay chiều đầu vào là P0, hiệu suất bộ chuyển đổi tại trạm phát là η1, hiệu suất bộ chuyển đổi tại trạm nhận là η2. Điện áp một chiều ở đầu đường dây là U, tổng điện trở của mạch đường dây là R. Công suất đưa vào đường dây P1, cường độ dòng điện I và công suất hao phí Ph được xác định bởi: P1 = η1P0; I = P1/U; Ph = I^2R. Công suất điện xoay chiều hữu ích tại đầu ra của trạm nhận và hiệu suất toàn hệ thống lần lượt là: P2 = η2(P1 − Ph); H = P2/P0.\nBảng 1. Thông số giả định của ba phương án truyền tải điện HVDC.\n[Bảng 1: Phương án A/B/C — P0 (MW): 100/100/100; U (kV): 100/200/200; R (Ω): 10/10/15; η1 (%): 98/98/97; η2 (%): 98/98/97; thời gian vận hành t (h): 5/5/5.]\nBa phương án trong bảng được khảo sát với cùng công suất đầu vào và thời gian vận hành. Công suất, điện áp và điện trở được coi là không đổi trong suốt thời gian khảo sát. Việc lựa chọn phương án cần dựa trên hiệu suất của toàn bộ hệ thống thay vì chỉ xét riêng tổn thất trên đường dây.\nNguồn tham khảo: Tia Sáng: “Thách thức hạ tầng truyền tải, vận chuyển năng lượng tái tạo” (16/5/2026). https://tiasang.com.vn/thach-thuc-ha-tang-truyen-tai-van-chuyen-nang-luong-tai-tao-5074028.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "93,47%"
+    },
+    {
+     "label": "B",
+     "text": "94,09%"
+    },
+    {
+     "label": "C",
+     "text": "96,47%"
+    },
+    {
+     "label": "D",
+     "text": "90,67%"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1 và mô hình truyền tải điện, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE33KHOAHOC-Q04",
+   "passage": "TRUYỀN TẢI ĐIỆN MỘT CHIỀU CAO ÁP VÀ BÀI TOÁN GIẢM TỔN THẤT NĂNG LƯỢNG Việc xây dựng các nhà máy điện ở xa khu vực tiêu thụ đặt ra thách thức lớn đối với hệ thống truyền tải điện. Bên cạnh công nghệ truyền tải điện xoay chiều cao áp (HVAC), truyền tải điện một chiều cao áp (HVDC) đang được quan tâm nhờ khả năng vận chuyển công suất lớn trên những khoảng cách dài. Trong hệ thống HVDC, điện xoay chiều được chuyển thành điện một chiều tại trạm phát, truyền qua đường dây cao áp rồi chuyển trở lại thành điện xoay chiều tại trạm nhận.\nMột nguyên nhân gây tổn thất năng lượng trên đường dây là hiệu ứng nhiệt Joule. Khi dòng điện chạy qua dây dẫn có điện trở, một phần điện năng chuyển thành nhiệt năng. Với cùng công suất đưa vào đường dây, tăng điện áp truyền tải giúp giảm cường độ dòng điện, từ đó giảm công suất hao phí. Tuy nhiên, nâng điện áp cũng đặt ra yêu cầu cao hơn đối với vật liệu cách điện và thiết bị bảo vệ.\nXét mô hình truyền tải một chiều có công suất điện xoay chiều đầu vào là P0, hiệu suất bộ chuyển đổi tại trạm phát là η1, hiệu suất bộ chuyển đổi tại trạm nhận là η2. Điện áp một chiều ở đầu đường dây là U, tổng điện trở của mạch đường dây là R. Công suất đưa vào đường dây P1, cường độ dòng điện I và công suất hao phí Ph được xác định bởi: P1 = η1P0; I = P1/U; Ph = I^2R. Công suất điện xoay chiều hữu ích tại đầu ra của trạm nhận và hiệu suất toàn hệ thống lần lượt là: P2 = η2(P1 − Ph); H = P2/P0.\nBảng 1. Thông số giả định của ba phương án truyền tải điện HVDC.\n[Bảng 1: Phương án A/B/C — P0 (MW): 100/100/100; U (kV): 100/200/200; R (Ω): 10/10/15; η1 (%): 98/98/97; η2 (%): 98/98/97; thời gian vận hành t (h): 5/5/5.]\nBa phương án trong bảng được khảo sát với cùng công suất đầu vào và thời gian vận hành. Công suất, điện áp và điện trở được coi là không đổi trong suốt thời gian khảo sát. Việc lựa chọn phương án cần dựa trên hiệu suất của toàn bộ hệ thống thay vì chỉ xét riêng tổn thất trên đường dây.\nNguồn tham khảo: Tia Sáng: “Thách thức hạ tầng truyền tải, vận chuyển năng lượng tái tạo” (16/5/2026). https://tiasang.com.vn/thach-thuc-ha-tang-truyen-tai-van-chuyen-nang-luong-tai-tao-5074028.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Cường độ dòng điện trên đường dây của phương án A gấp đôi  phương án B.",
+    "Công suất hao phí trên đường dây của phương án B bằng một  nửa phương án A.",
+    "Công suất hao phí trên đường dây của phương án C lớn hơn  phương án B mặc dù dòng điện của phương án C nhỏ hơn.",
+    "Hiệu suất toàn hệ thống của phương án C cao hơn phương án  B vì cường độ dòng điện nhỏ hơn."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu thay thế phương án A bằng phương án B, điện năng hữu ích cung cấp thêm tại đầu ra của trạm nhận trong thời gian vận hành được ghi ở Bảng 1 bằng bao nhiêu? Làm tròn đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE33KHOAHOC-Q05",
+   "passage": "TRUYỀN TẢI ĐIỆN MỘT CHIỀU CAO ÁP VÀ BÀI TOÁN GIẢM TỔN THẤT NĂNG LƯỢNG Việc xây dựng các nhà máy điện ở xa khu vực tiêu thụ đặt ra thách thức lớn đối với hệ thống truyền tải điện. Bên cạnh công nghệ truyền tải điện xoay chiều cao áp (HVAC), truyền tải điện một chiều cao áp (HVDC) đang được quan tâm nhờ khả năng vận chuyển công suất lớn trên những khoảng cách dài. Trong hệ thống HVDC, điện xoay chiều được chuyển thành điện một chiều tại trạm phát, truyền qua đường dây cao áp rồi chuyển trở lại thành điện xoay chiều tại trạm nhận.\nMột nguyên nhân gây tổn thất năng lượng trên đường dây là hiệu ứng nhiệt Joule. Khi dòng điện chạy qua dây dẫn có điện trở, một phần điện năng chuyển thành nhiệt năng. Với cùng công suất đưa vào đường dây, tăng điện áp truyền tải giúp giảm cường độ dòng điện, từ đó giảm công suất hao phí. Tuy nhiên, nâng điện áp cũng đặt ra yêu cầu cao hơn đối với vật liệu cách điện và thiết bị bảo vệ.\nXét mô hình truyền tải một chiều có công suất điện xoay chiều đầu vào là P0, hiệu suất bộ chuyển đổi tại trạm phát là η1, hiệu suất bộ chuyển đổi tại trạm nhận là η2. Điện áp một chiều ở đầu đường dây là U, tổng điện trở của mạch đường dây là R. Công suất đưa vào đường dây P1, cường độ dòng điện I và công suất hao phí Ph được xác định bởi: P1 = η1P0; I = P1/U; Ph = I^2R. Công suất điện xoay chiều hữu ích tại đầu ra của trạm nhận và hiệu suất toàn hệ thống lần lượt là: P2 = η2(P1 − Ph); H = P2/P0.\nBảng 1. Thông số giả định của ba phương án truyền tải điện HVDC.\n[Bảng 1: Phương án A/B/C — P0 (MW): 100/100/100; U (kV): 100/200/200; R (Ω): 10/10/15; η1 (%): 98/98/97; η2 (%): 98/98/97; thời gian vận hành t (h): 5/5/5.]\nBa phương án trong bảng được khảo sát với cùng công suất đầu vào và thời gian vận hành. Công suất, điện áp và điện trở được coi là không đổi trong suốt thời gian khảo sát. Việc lựa chọn phương án cần dựa trên hiệu suất của toàn bộ hệ thống thay vì chỉ xét riêng tổn thất trên đường dây.\nNguồn tham khảo: Tia Sáng: “Thách thức hạ tầng truyền tải, vận chuyển năng lượng tái tạo” (16/5/2026). https://tiasang.com.vn/thach-thuc-ha-tang-truyen-tai-van-chuyen-nang-luong-tai-tao-5074028.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "36,02 MWh"
+    },
+    {
+     "label": "B",
+     "text": "35,29 MWh"
+    },
+    {
+     "label": "C",
+     "text": "7,06 MWh"
+    },
+    {
+     "label": "D",
+     "text": "34,59 MWh"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp với sự khác biệt giữa động cơ IM và PMSM được trình bày trong ngữ liệu?",
+   "code": "DRIVE50DE33KHOAHOC-Q06",
+   "passage": "ĐỘNG CƠ ĐIỆN CÔNG NGHIỆP VÀ HIỆU QUẢ CHUYỂN ĐỔI NĂNG LƯỢNG Động cơ điện là thiết bị chuyển đổi điện năng thành cơ năng, được sử dụng rộng rãi trong máy bơm, máy nén, dây chuyền sản xuất và phương tiện giao thông. Tại Viện Khoa học và Công nghệ Việt Nam - Hàn Quốc (VKIST), nghiên cứu làm chủ công nghệ động cơ điện tập trung vào động cơ cảm ứng và động cơ đồng bộ nam châm vĩnh cửu, đồng thời phát triển các bộ điều khiển tương ứng.\nTrong động cơ cảm ứng (IM), dòng điện xoay chiều chạy qua các cuộn dây stato tạo ra từ trường quay. Chuyển động tương đối giữa từ trường quay và rôto gây ra dòng điện cảm ứng trong rôto. Sự tương tác điện từ tạo mômen quay. Khi động cơ làm việc ở chế độ kéo tải thông thường, rôto quay chậm hơn từ trường quay. Ngược lại, trong động cơ đồng bộ nam châm vĩnh cửu (PMSM), rôto có nam châm và quay đồng bộ với từ trường stato khi vận hành ổn định.\nNếu tần số nguồn điện là f và số đôi cực từ là p, tốc độ quay đồng bộ ns, tính bằng vòng/phút, và hệ số trượt s của động cơ cảm ứng được tính theo: ns = 60f/p; s = (ns − n)/ns. Với tốc độ quay thực tế n, mômen trên trục M, công suất cơ hữu ích Pc, công suất điện đầu vào Pe và hiệu suất η, ta có: ω = 2πn/60; Pc = Mω; Pe = Pc/η. Ngữ liệu được biên tập từ nội dung nghiên cứu động cơ điện được giới thiệu trong bài báo. Toàn bộ số liệu thử nghiệm và điều kiện khảo sát do người biên soạn giả định.\nBảng 2. Kết quả thử nghiệm giả định của hai động cơ tại các chế độ tải.\n[Bảng 2: IM tải thấp/IM tải cao/PMSM tải thấp/PMSM tải cao — f (Hz): 50/50/50/50; số đôi cực từ p: 2/2/2/2; n (vòng/phút): 1440/1410/1500/1500; Pc (kW): 12/24/12/24; η (%): 80/88/90/94; thời gian hoạt động mỗi ngày t (h): 3/5/3/5.]\nTrong khảo sát, hai động cơ thực hiện cùng yêu cầu về công suất cơ và thời gian hoạt động ở từng chế độ tải, không bắt buộc có cùng tốc độ quay. Các thông số được coi là ổn định trong từng chế độ. Hiệu suất đã bao gồm toàn bộ tổn thất bên trong động cơ nhưng chưa tính tổn thất của bộ điều khiển bên ngoài. Việc so sánh hiệu quả năng lượng cần căn cứ vào điện năng thực tế tiêu thụ để thực hiện cùng lượng công cơ học.\nNguồn tham khảo: Tia Sáng: “VKIST: Làm theo nhu cầu của thị trường” (7/6/2020). https://tiasang.com.vn/vkist-lam-theo-nhu-cau-cua-thi-truong-5025376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Rôto của động cơ IM phải quay đồng bộ với từ trường stato để tạo dòng điện cảm ứng."
+    },
+    {
+     "label": "B",
+     "text": "Ở chế độ vận hành ổn định được mô tả, rôto PMSM quay đồng bộ với từ trường stato."
+    },
+    {
+     "label": "C",
+     "text": "Động cơ PMSM tạo cơ năng mà không cần nhận điện năng."
+    },
+    {
+     "label": "D",
+     "text": "Mọi động cơ IM đều có hiệu suất không đổi khi tải thay đổi."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ số trượt của động cơ IM ở chế độ tải cao bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q07",
+   "passage": "ĐỘNG CƠ ĐIỆN CÔNG NGHIỆP VÀ HIỆU QUẢ CHUYỂN ĐỔI NĂNG LƯỢNG Động cơ điện là thiết bị chuyển đổi điện năng thành cơ năng, được sử dụng rộng rãi trong máy bơm, máy nén, dây chuyền sản xuất và phương tiện giao thông. Tại Viện Khoa học và Công nghệ Việt Nam - Hàn Quốc (VKIST), nghiên cứu làm chủ công nghệ động cơ điện tập trung vào động cơ cảm ứng và động cơ đồng bộ nam châm vĩnh cửu, đồng thời phát triển các bộ điều khiển tương ứng.\nTrong động cơ cảm ứng (IM), dòng điện xoay chiều chạy qua các cuộn dây stato tạo ra từ trường quay. Chuyển động tương đối giữa từ trường quay và rôto gây ra dòng điện cảm ứng trong rôto. Sự tương tác điện từ tạo mômen quay. Khi động cơ làm việc ở chế độ kéo tải thông thường, rôto quay chậm hơn từ trường quay. Ngược lại, trong động cơ đồng bộ nam châm vĩnh cửu (PMSM), rôto có nam châm và quay đồng bộ với từ trường stato khi vận hành ổn định.\nNếu tần số nguồn điện là f và số đôi cực từ là p, tốc độ quay đồng bộ ns, tính bằng vòng/phút, và hệ số trượt s của động cơ cảm ứng được tính theo: ns = 60f/p; s = (ns − n)/ns. Với tốc độ quay thực tế n, mômen trên trục M, công suất cơ hữu ích Pc, công suất điện đầu vào Pe và hiệu suất η, ta có: ω = 2πn/60; Pc = Mω; Pe = Pc/η. Ngữ liệu được biên tập từ nội dung nghiên cứu động cơ điện được giới thiệu trong bài báo. Toàn bộ số liệu thử nghiệm và điều kiện khảo sát do người biên soạn giả định.\nBảng 2. Kết quả thử nghiệm giả định của hai động cơ tại các chế độ tải.\n[Bảng 2: IM tải thấp/IM tải cao/PMSM tải thấp/PMSM tải cao — f (Hz): 50/50/50/50; số đôi cực từ p: 2/2/2/2; n (vòng/phút): 1440/1410/1500/1500; Pc (kW): 12/24/12/24; η (%): 80/88/90/94; thời gian hoạt động mỗi ngày t (h): 3/5/3/5.]\nTrong khảo sát, hai động cơ thực hiện cùng yêu cầu về công suất cơ và thời gian hoạt động ở từng chế độ tải, không bắt buộc có cùng tốc độ quay. Các thông số được coi là ổn định trong từng chế độ. Hiệu suất đã bao gồm toàn bộ tổn thất bên trong động cơ nhưng chưa tính tổn thất của bộ điều khiển bên ngoài. Việc so sánh hiệu quả năng lượng cần căn cứ vào điện năng thực tế tiêu thụ để thực hiện cùng lượng công cơ học.\nNguồn tham khảo: Tia Sáng: “VKIST: Làm theo nhu cầu của thị trường” (7/6/2020). https://tiasang.com.vn/vkist-lam-theo-nhu-cau-cua-thi-truong-5025376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4%"
+    },
+    {
+     "label": "B",
+     "text": "94%"
+    },
+    {
+     "label": "C",
+     "text": "6,38%"
+    },
+    {
+     "label": "D",
+     "text": "6%"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong toàn bộ thời gian vận hành ở chế độ tải cao mỗi ngày, năng lượng tổn thất bên trong động cơ IM bằng bao nhiêu? Làm tròn đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE33KHOAHOC-Q08",
+   "passage": "ĐỘNG CƠ ĐIỆN CÔNG NGHIỆP VÀ HIỆU QUẢ CHUYỂN ĐỔI NĂNG LƯỢNG Động cơ điện là thiết bị chuyển đổi điện năng thành cơ năng, được sử dụng rộng rãi trong máy bơm, máy nén, dây chuyền sản xuất và phương tiện giao thông. Tại Viện Khoa học và Công nghệ Việt Nam - Hàn Quốc (VKIST), nghiên cứu làm chủ công nghệ động cơ điện tập trung vào động cơ cảm ứng và động cơ đồng bộ nam châm vĩnh cửu, đồng thời phát triển các bộ điều khiển tương ứng.\nTrong động cơ cảm ứng (IM), dòng điện xoay chiều chạy qua các cuộn dây stato tạo ra từ trường quay. Chuyển động tương đối giữa từ trường quay và rôto gây ra dòng điện cảm ứng trong rôto. Sự tương tác điện từ tạo mômen quay. Khi động cơ làm việc ở chế độ kéo tải thông thường, rôto quay chậm hơn từ trường quay. Ngược lại, trong động cơ đồng bộ nam châm vĩnh cửu (PMSM), rôto có nam châm và quay đồng bộ với từ trường stato khi vận hành ổn định.\nNếu tần số nguồn điện là f và số đôi cực từ là p, tốc độ quay đồng bộ ns, tính bằng vòng/phút, và hệ số trượt s của động cơ cảm ứng được tính theo: ns = 60f/p; s = (ns − n)/ns. Với tốc độ quay thực tế n, mômen trên trục M, công suất cơ hữu ích Pc, công suất điện đầu vào Pe và hiệu suất η, ta có: ω = 2πn/60; Pc = Mω; Pe = Pc/η. Ngữ liệu được biên tập từ nội dung nghiên cứu động cơ điện được giới thiệu trong bài báo. Toàn bộ số liệu thử nghiệm và điều kiện khảo sát do người biên soạn giả định.\nBảng 2. Kết quả thử nghiệm giả định của hai động cơ tại các chế độ tải.\n[Bảng 2: IM tải thấp/IM tải cao/PMSM tải thấp/PMSM tải cao — f (Hz): 50/50/50/50; số đôi cực từ p: 2/2/2/2; n (vòng/phút): 1440/1410/1500/1500; Pc (kW): 12/24/12/24; η (%): 80/88/90/94; thời gian hoạt động mỗi ngày t (h): 3/5/3/5.]\nTrong khảo sát, hai động cơ thực hiện cùng yêu cầu về công suất cơ và thời gian hoạt động ở từng chế độ tải, không bắt buộc có cùng tốc độ quay. Các thông số được coi là ổn định trong từng chế độ. Hiệu suất đã bao gồm toàn bộ tổn thất bên trong động cơ nhưng chưa tính tổn thất của bộ điều khiển bên ngoài. Việc so sánh hiệu quả năng lượng cần căn cứ vào điện năng thực tế tiêu thụ để thực hiện cùng lượng công cơ học.\nNguồn tham khảo: Tia Sáng: “VKIST: Làm theo nhu cầu của thị trường” (7/6/2020). https://tiasang.com.vn/vkist-lam-theo-nhu-cau-cua-thi-truong-5025376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "16,36 kWh"
+    },
+    {
+     "label": "B",
+     "text": "14,40 kWh"
+    },
+    {
+     "label": "C",
+     "text": "3,27 kWh"
+    },
+    {
+     "label": "D",
+     "text": "136,36 kWh"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nỞ chế độ tải thấp, động cơ có mômen trên trục lớn hơn là [[1]]. Mômen trên trục của động cơ này gần bằng [[2]].",
+   "code": "DRIVE50DE33KHOAHOC-Q09",
+   "passage": "ĐỘNG CƠ ĐIỆN CÔNG NGHIỆP VÀ HIỆU QUẢ CHUYỂN ĐỔI NĂNG LƯỢNG Động cơ điện là thiết bị chuyển đổi điện năng thành cơ năng, được sử dụng rộng rãi trong máy bơm, máy nén, dây chuyền sản xuất và phương tiện giao thông. Tại Viện Khoa học và Công nghệ Việt Nam - Hàn Quốc (VKIST), nghiên cứu làm chủ công nghệ động cơ điện tập trung vào động cơ cảm ứng và động cơ đồng bộ nam châm vĩnh cửu, đồng thời phát triển các bộ điều khiển tương ứng.\nTrong động cơ cảm ứng (IM), dòng điện xoay chiều chạy qua các cuộn dây stato tạo ra từ trường quay. Chuyển động tương đối giữa từ trường quay và rôto gây ra dòng điện cảm ứng trong rôto. Sự tương tác điện từ tạo mômen quay. Khi động cơ làm việc ở chế độ kéo tải thông thường, rôto quay chậm hơn từ trường quay. Ngược lại, trong động cơ đồng bộ nam châm vĩnh cửu (PMSM), rôto có nam châm và quay đồng bộ với từ trường stato khi vận hành ổn định.\nNếu tần số nguồn điện là f và số đôi cực từ là p, tốc độ quay đồng bộ ns, tính bằng vòng/phút, và hệ số trượt s của động cơ cảm ứng được tính theo: ns = 60f/p; s = (ns − n)/ns. Với tốc độ quay thực tế n, mômen trên trục M, công suất cơ hữu ích Pc, công suất điện đầu vào Pe và hiệu suất η, ta có: ω = 2πn/60; Pc = Mω; Pe = Pc/η. Ngữ liệu được biên tập từ nội dung nghiên cứu động cơ điện được giới thiệu trong bài báo. Toàn bộ số liệu thử nghiệm và điều kiện khảo sát do người biên soạn giả định.\nBảng 2. Kết quả thử nghiệm giả định của hai động cơ tại các chế độ tải.\n[Bảng 2: IM tải thấp/IM tải cao/PMSM tải thấp/PMSM tải cao — f (Hz): 50/50/50/50; số đôi cực từ p: 2/2/2/2; n (vòng/phút): 1440/1410/1500/1500; Pc (kW): 12/24/12/24; η (%): 80/88/90/94; thời gian hoạt động mỗi ngày t (h): 3/5/3/5.]\nTrong khảo sát, hai động cơ thực hiện cùng yêu cầu về công suất cơ và thời gian hoạt động ở từng chế độ tải, không bắt buộc có cùng tốc độ quay. Các thông số được coi là ổn định trong từng chế độ. Hiệu suất đã bao gồm toàn bộ tổn thất bên trong động cơ nhưng chưa tính tổn thất của bộ điều khiển bên ngoài. Việc so sánh hiệu quả năng lượng cần căn cứ vào điện năng thực tế tiêu thụ để thực hiện cùng lượng công cơ học.\nNguồn tham khảo: Tia Sáng: “VKIST: Làm theo nhu cầu của thị trường” (7/6/2020). https://tiasang.com.vn/vkist-lam-theo-nhu-cau-cua-thi-truong-5025376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "IM",
+    "PMSM",
+    "79,58 N⋅m",
+    "76,39 N⋅m",
+    "83,33 N⋅m"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy thay động cơ IM bằng động cơ PMSM, giữ nguyên công suất cơ hữu ích và thời gian vận hành ở cả hai chế độ tải như Bảng 2. Điện năng tiêu thụ giảm được mỗi ngày bằng bao nhiêu? Làm tròn đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE33KHOAHOC-Q10",
+   "passage": "ĐỘNG CƠ ĐIỆN CÔNG NGHIỆP VÀ HIỆU QUẢ CHUYỂN ĐỔI NĂNG LƯỢNG Động cơ điện là thiết bị chuyển đổi điện năng thành cơ năng, được sử dụng rộng rãi trong máy bơm, máy nén, dây chuyền sản xuất và phương tiện giao thông. Tại Viện Khoa học và Công nghệ Việt Nam - Hàn Quốc (VKIST), nghiên cứu làm chủ công nghệ động cơ điện tập trung vào động cơ cảm ứng và động cơ đồng bộ nam châm vĩnh cửu, đồng thời phát triển các bộ điều khiển tương ứng.\nTrong động cơ cảm ứng (IM), dòng điện xoay chiều chạy qua các cuộn dây stato tạo ra từ trường quay. Chuyển động tương đối giữa từ trường quay và rôto gây ra dòng điện cảm ứng trong rôto. Sự tương tác điện từ tạo mômen quay. Khi động cơ làm việc ở chế độ kéo tải thông thường, rôto quay chậm hơn từ trường quay. Ngược lại, trong động cơ đồng bộ nam châm vĩnh cửu (PMSM), rôto có nam châm và quay đồng bộ với từ trường stato khi vận hành ổn định.\nNếu tần số nguồn điện là f và số đôi cực từ là p, tốc độ quay đồng bộ ns, tính bằng vòng/phút, và hệ số trượt s của động cơ cảm ứng được tính theo: ns = 60f/p; s = (ns − n)/ns. Với tốc độ quay thực tế n, mômen trên trục M, công suất cơ hữu ích Pc, công suất điện đầu vào Pe và hiệu suất η, ta có: ω = 2πn/60; Pc = Mω; Pe = Pc/η. Ngữ liệu được biên tập từ nội dung nghiên cứu động cơ điện được giới thiệu trong bài báo. Toàn bộ số liệu thử nghiệm và điều kiện khảo sát do người biên soạn giả định.\nBảng 2. Kết quả thử nghiệm giả định của hai động cơ tại các chế độ tải.\n[Bảng 2: IM tải thấp/IM tải cao/PMSM tải thấp/PMSM tải cao — f (Hz): 50/50/50/50; số đôi cực từ p: 2/2/2/2; n (vòng/phút): 1440/1410/1500/1500; Pc (kW): 12/24/12/24; η (%): 80/88/90/94; thời gian hoạt động mỗi ngày t (h): 3/5/3/5.]\nTrong khảo sát, hai động cơ thực hiện cùng yêu cầu về công suất cơ và thời gian hoạt động ở từng chế độ tải, không bắt buộc có cùng tốc độ quay. Các thông số được coi là ổn định trong từng chế độ. Hiệu suất đã bao gồm toàn bộ tổn thất bên trong động cơ nhưng chưa tính tổn thất của bộ điều khiển bên ngoài. Việc so sánh hiệu quả năng lượng cần căn cứ vào điện năng thực tế tiêu thụ để thực hiện cùng lượng công cơ học.\nNguồn tham khảo: Tia Sáng: “VKIST: Làm theo nhu cầu của thị trường” (7/6/2020). https://tiasang.com.vn/vkist-lam-theo-nhu-cau-cua-thi-truong-5025376.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "8,70 kWh"
+    },
+    {
+     "label": "B",
+     "text": "10,80 kWh"
+    },
+    {
+     "label": "C",
+     "text": "13,70 kWh"
+    },
+    {
+     "label": "D",
+     "text": "15,60 kWh"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ thông tin trong ngữ liệu, nhận định nào sau đây là chính xác?",
+   "code": "DRIVE50DE33KHOAHOC-Q11",
+   "passage": "NAM CHÂM SIÊU DẪN VÀ KIỂM SOÁT NĂNG LƯỢNG TỪ TRƯỜNG Trong các thiết bị nghiên cứu phản ứng nhiệt hạch, nam châm siêu dẫn có nhiệm vụ tạo ra từ trường mạnh để kiểm soát chuyển động của plasma. Nhờ khả năng duy trì dòng điện lớn với điện trở gần như bằng không khi ở trạng thái siêu dẫn, các cuộn nam châm có thể tạo từ trường mạnh mà hạn chế tổn thất nhiệt Joule. Tuy nhiên, hệ thống vẫn cần tiêu thụ điện để làm lạnh và vận hành các thiết bị phụ trợ.\nXét cuộn nam châm có độ tự cảm không đổi L. Trong giai đoạn nạp, dòng điện tăng tuyến tính từ không đến giá trị I0 trong thời gian tn. Năng lượng từ trường tích trữ W, độ lớn điện áp hai đầu cuộn dây Un và công suất điện tức thời cực đại đưa vào cuộn dây Pmax được xác định bởi: W = (1/2)LI0^2; Un = LI0/tn; Pmax = UnI0. Bộ nguồn có hiệu suất nạp ηn. Khi kết thúc giai đoạn duy trì dòng điện kéo dài tg, hệ thống xả năng lượng bình thường và thu hồi được phần năng lượng bằng kW. Thiết bị phụ trợ tiêu thụ công suất không đổi Pa trong giai đoạn nạp và duy trì. Bỏ qua điện năng phụ trợ trong giai đoạn xả. Điện năng ròng lấy từ lưới trong một chu trình bình thường là: E = W/ηn − kW + Pa(tn + tg). Nếu xảy ra sự cố mất trạng thái siêu dẫn khi dòng điện đạt I0, cuộn dây có điện trở trong r và được nối với điện trở bảo vệ ngoài R. Giả sử hai điện trở không đổi trong suốt quá trình xả sự cố. Năng lượng từ trường chuyển hoàn toàn thành nhiệt trên hai điện trở. Nhiệt lượng sinh ra trong cuộn dây và điện áp ban đầu trên điện trở ngoài là: Qr = W·r/(R + r); UR = I0R. Số liệu bảng, mô hình chu trình nạp - duy trì - xả và các giới hạn kĩ thuật được người biên soạn giả định, đơn giản hóa để phục vụ bài thi. Đây không phải thông số thực tế của hệ thống nam châm được giới thiệu trong bài báo.\nBảng 3. Thông số giả định của ba cuộn nam châm siêu dẫn và các giới hạn kĩ thuật.\n[Bảng 3: Cuộn A/B/C — L (H): 2/3/4; I0 (kA): 3/4/3,5; tn (s): 120/150/200; tg (s): 300/300/300; ηn (%): 80/75/80; k (%): 60/60/60; Pa (kW): 20/30/25; R (Ω): 0,10/0,12/0,18; r (Ω): 0,02/0,03/0,02; giới hạn Qr (MJ): 3/3/3; giới hạn UR (V): 600/600/600; giới hạn điện áp nạp Un (V): 75/90/75; giới hạn công suất nạp Pmax (kW): 250/350/250; mức năng lượng mục tiêu khi thiết kế lại Wm (MJ): 9/18/18.]\nMột phương án xả sự cố được coi là đạt yêu cầu nếu đồng thời không vượt giới hạn nhiệt lượng trong cuộn dây và điện áp trên điện trở bảo vệ. Các giới hạn điện áp và công suất nạp trong bảng được xét trực tiếp tại cuộn dây.\nNguồn tham khảo: Tia Sáng: “Nam châm siêu dẫn 582 tấn đưa Trung Quốc gần hơn tới đích 'Mặt Trời nhân tạo'” (5/8/2026). https://tiasang.com.vn/nam-cham-sieu-dan-582-tan-dua-trung-quoc-gan-hon-toi-dich-mat-troi-nhan-tao-5105416.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nam châm siêu dẫn không cần bất kì nguồn năng lượng nào trong quá trình vận hành."
+    },
+    {
+     "label": "B",
+     "text": "Khi dòng điện không đổi, cuộn dây không còn tích trữ năng lượng từ trường."
+    },
+    {
+     "label": "C",
+     "text": "Khi mất trạng thái siêu dẫn, toàn bộ năng lượng từ trường tự biến mất."
+    },
+    {
+     "label": "D",
+     "text": "Điện trở gần bằng không giúp hạn chế tổn thất nhiệt trong cuộn dây nhưng hệ thống vẫn có thể tiêu thụ điện cho các thiết bị phụ trợ."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Với chế độ nạp ban đầu của cuộn C trong Bảng 3, điện áp nạp và công suất điện tức thời cực đại đưa vào cuộn dây lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q12",
+   "passage": "NAM CHÂM SIÊU DẪN VÀ KIỂM SOÁT NĂNG LƯỢNG TỪ TRƯỜNG Trong các thiết bị nghiên cứu phản ứng nhiệt hạch, nam châm siêu dẫn có nhiệm vụ tạo ra từ trường mạnh để kiểm soát chuyển động của plasma. Nhờ khả năng duy trì dòng điện lớn với điện trở gần như bằng không khi ở trạng thái siêu dẫn, các cuộn nam châm có thể tạo từ trường mạnh mà hạn chế tổn thất nhiệt Joule. Tuy nhiên, hệ thống vẫn cần tiêu thụ điện để làm lạnh và vận hành các thiết bị phụ trợ.\nXét cuộn nam châm có độ tự cảm không đổi L. Trong giai đoạn nạp, dòng điện tăng tuyến tính từ không đến giá trị I0 trong thời gian tn. Năng lượng từ trường tích trữ W, độ lớn điện áp hai đầu cuộn dây Un và công suất điện tức thời cực đại đưa vào cuộn dây Pmax được xác định bởi: W = (1/2)LI0^2; Un = LI0/tn; Pmax = UnI0. Bộ nguồn có hiệu suất nạp ηn. Khi kết thúc giai đoạn duy trì dòng điện kéo dài tg, hệ thống xả năng lượng bình thường và thu hồi được phần năng lượng bằng kW. Thiết bị phụ trợ tiêu thụ công suất không đổi Pa trong giai đoạn nạp và duy trì. Bỏ qua điện năng phụ trợ trong giai đoạn xả. Điện năng ròng lấy từ lưới trong một chu trình bình thường là: E = W/ηn − kW + Pa(tn + tg). Nếu xảy ra sự cố mất trạng thái siêu dẫn khi dòng điện đạt I0, cuộn dây có điện trở trong r và được nối với điện trở bảo vệ ngoài R. Giả sử hai điện trở không đổi trong suốt quá trình xả sự cố. Năng lượng từ trường chuyển hoàn toàn thành nhiệt trên hai điện trở. Nhiệt lượng sinh ra trong cuộn dây và điện áp ban đầu trên điện trở ngoài là: Qr = W·r/(R + r); UR = I0R. Số liệu bảng, mô hình chu trình nạp - duy trì - xả và các giới hạn kĩ thuật được người biên soạn giả định, đơn giản hóa để phục vụ bài thi. Đây không phải thông số thực tế của hệ thống nam châm được giới thiệu trong bài báo.\nBảng 3. Thông số giả định của ba cuộn nam châm siêu dẫn và các giới hạn kĩ thuật.\n[Bảng 3: Cuộn A/B/C — L (H): 2/3/4; I0 (kA): 3/4/3,5; tn (s): 120/150/200; tg (s): 300/300/300; ηn (%): 80/75/80; k (%): 60/60/60; Pa (kW): 20/30/25; R (Ω): 0,10/0,12/0,18; r (Ω): 0,02/0,03/0,02; giới hạn Qr (MJ): 3/3/3; giới hạn UR (V): 600/600/600; giới hạn điện áp nạp Un (V): 75/90/75; giới hạn công suất nạp Pmax (kW): 250/350/250; mức năng lượng mục tiêu khi thiết kế lại Wm (MJ): 9/18/18.]\nMột phương án xả sự cố được coi là đạt yêu cầu nếu đồng thời không vượt giới hạn nhiệt lượng trong cuộn dây và điện áp trên điện trở bảo vệ. Các giới hạn điện áp và công suất nạp trong bảng được xét trực tiếp tại cuộn dây.\nNguồn tham khảo: Tia Sáng: “Nam châm siêu dẫn 582 tấn đưa Trung Quốc gần hơn tới đích 'Mặt Trời nhân tạo'” (5/8/2026). https://tiasang.com.vn/nam-cham-sieu-dan-582-tan-dua-trung-quoc-gan-hon-toi-dich-mat-troi-nhan-tao-5105416.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "70 V và 122,5 kW"
+    },
+    {
+     "label": "B",
+     "text": "70 V và 245 kW"
+    },
+    {
+     "label": "C",
+     "text": "75 V và 262,5 kW"
+    },
+    {
+     "label": "D",
+     "text": "56 V và 196 kW"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Cuộn B thực hiện một chu trình vận hành bình thường gồm nạp đến dòng điện thiết kế, duy trì dòng điện và xả thu hồi năng lượng. Sau khi tính cả tổn thất bộ nguồn, điện năng phụ trợ và điện năng được thu hồi, điện năng ròng lấy từ lưới bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q13",
+   "passage": "NAM CHÂM SIÊU DẪN VÀ KIỂM SOÁT NĂNG LƯỢNG TỪ TRƯỜNG Trong các thiết bị nghiên cứu phản ứng nhiệt hạch, nam châm siêu dẫn có nhiệm vụ tạo ra từ trường mạnh để kiểm soát chuyển động của plasma. Nhờ khả năng duy trì dòng điện lớn với điện trở gần như bằng không khi ở trạng thái siêu dẫn, các cuộn nam châm có thể tạo từ trường mạnh mà hạn chế tổn thất nhiệt Joule. Tuy nhiên, hệ thống vẫn cần tiêu thụ điện để làm lạnh và vận hành các thiết bị phụ trợ.\nXét cuộn nam châm có độ tự cảm không đổi L. Trong giai đoạn nạp, dòng điện tăng tuyến tính từ không đến giá trị I0 trong thời gian tn. Năng lượng từ trường tích trữ W, độ lớn điện áp hai đầu cuộn dây Un và công suất điện tức thời cực đại đưa vào cuộn dây Pmax được xác định bởi: W = (1/2)LI0^2; Un = LI0/tn; Pmax = UnI0. Bộ nguồn có hiệu suất nạp ηn. Khi kết thúc giai đoạn duy trì dòng điện kéo dài tg, hệ thống xả năng lượng bình thường và thu hồi được phần năng lượng bằng kW. Thiết bị phụ trợ tiêu thụ công suất không đổi Pa trong giai đoạn nạp và duy trì. Bỏ qua điện năng phụ trợ trong giai đoạn xả. Điện năng ròng lấy từ lưới trong một chu trình bình thường là: E = W/ηn − kW + Pa(tn + tg). Nếu xảy ra sự cố mất trạng thái siêu dẫn khi dòng điện đạt I0, cuộn dây có điện trở trong r và được nối với điện trở bảo vệ ngoài R. Giả sử hai điện trở không đổi trong suốt quá trình xả sự cố. Năng lượng từ trường chuyển hoàn toàn thành nhiệt trên hai điện trở. Nhiệt lượng sinh ra trong cuộn dây và điện áp ban đầu trên điện trở ngoài là: Qr = W·r/(R + r); UR = I0R. Số liệu bảng, mô hình chu trình nạp - duy trì - xả và các giới hạn kĩ thuật được người biên soạn giả định, đơn giản hóa để phục vụ bài thi. Đây không phải thông số thực tế của hệ thống nam châm được giới thiệu trong bài báo.\nBảng 3. Thông số giả định của ba cuộn nam châm siêu dẫn và các giới hạn kĩ thuật.\n[Bảng 3: Cuộn A/B/C — L (H): 2/3/4; I0 (kA): 3/4/3,5; tn (s): 120/150/200; tg (s): 300/300/300; ηn (%): 80/75/80; k (%): 60/60/60; Pa (kW): 20/30/25; R (Ω): 0,10/0,12/0,18; r (Ω): 0,02/0,03/0,02; giới hạn Qr (MJ): 3/3/3; giới hạn UR (V): 600/600/600; giới hạn điện áp nạp Un (V): 75/90/75; giới hạn công suất nạp Pmax (kW): 250/350/250; mức năng lượng mục tiêu khi thiết kế lại Wm (MJ): 9/18/18.]\nMột phương án xả sự cố được coi là đạt yêu cầu nếu đồng thời không vượt giới hạn nhiệt lượng trong cuộn dây và điện áp trên điện trở bảo vệ. Các giới hạn điện áp và công suất nạp trong bảng được xét trực tiếp tại cuộn dây.\nNguồn tham khảo: Tia Sáng: “Nam châm siêu dẫn 582 tấn đưa Trung Quốc gần hơn tới đích 'Mặt Trời nhân tạo'” (5/8/2026). https://tiasang.com.vn/nam-cham-sieu-dan-582-tan-dua-trung-quoc-gan-hon-toi-dich-mat-troi-nhan-tao-5105416.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "31,1 MJ"
+    },
+    {
+     "label": "B",
+     "text": "23,1 MJ"
+    },
+    {
+     "label": "C",
+     "text": "27,5 MJ"
+    },
+    {
+     "label": "D",
+     "text": "45,5 MJ"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Giả sử từng cuộn nam châm xảy ra sự cố mất trạng thái siêu dẫn ngay sau khi đạt dòng điện thiết kế trong Bảng 3. Đánh giá tính đúng hoặc sai của các nhận định về hệ thống xả sự cố.",
+   "code": "DRIVE50DE33KHOAHOC-Q14",
+   "passage": "NAM CHÂM SIÊU DẪN VÀ KIỂM SOÁT NĂNG LƯỢNG TỪ TRƯỜNG Trong các thiết bị nghiên cứu phản ứng nhiệt hạch, nam châm siêu dẫn có nhiệm vụ tạo ra từ trường mạnh để kiểm soát chuyển động của plasma. Nhờ khả năng duy trì dòng điện lớn với điện trở gần như bằng không khi ở trạng thái siêu dẫn, các cuộn nam châm có thể tạo từ trường mạnh mà hạn chế tổn thất nhiệt Joule. Tuy nhiên, hệ thống vẫn cần tiêu thụ điện để làm lạnh và vận hành các thiết bị phụ trợ.\nXét cuộn nam châm có độ tự cảm không đổi L. Trong giai đoạn nạp, dòng điện tăng tuyến tính từ không đến giá trị I0 trong thời gian tn. Năng lượng từ trường tích trữ W, độ lớn điện áp hai đầu cuộn dây Un và công suất điện tức thời cực đại đưa vào cuộn dây Pmax được xác định bởi: W = (1/2)LI0^2; Un = LI0/tn; Pmax = UnI0. Bộ nguồn có hiệu suất nạp ηn. Khi kết thúc giai đoạn duy trì dòng điện kéo dài tg, hệ thống xả năng lượng bình thường và thu hồi được phần năng lượng bằng kW. Thiết bị phụ trợ tiêu thụ công suất không đổi Pa trong giai đoạn nạp và duy trì. Bỏ qua điện năng phụ trợ trong giai đoạn xả. Điện năng ròng lấy từ lưới trong một chu trình bình thường là: E = W/ηn − kW + Pa(tn + tg). Nếu xảy ra sự cố mất trạng thái siêu dẫn khi dòng điện đạt I0, cuộn dây có điện trở trong r và được nối với điện trở bảo vệ ngoài R. Giả sử hai điện trở không đổi trong suốt quá trình xả sự cố. Năng lượng từ trường chuyển hoàn toàn thành nhiệt trên hai điện trở. Nhiệt lượng sinh ra trong cuộn dây và điện áp ban đầu trên điện trở ngoài là: Qr = W·r/(R + r); UR = I0R. Số liệu bảng, mô hình chu trình nạp - duy trì - xả và các giới hạn kĩ thuật được người biên soạn giả định, đơn giản hóa để phục vụ bài thi. Đây không phải thông số thực tế của hệ thống nam châm được giới thiệu trong bài báo.\nBảng 3. Thông số giả định của ba cuộn nam châm siêu dẫn và các giới hạn kĩ thuật.\n[Bảng 3: Cuộn A/B/C — L (H): 2/3/4; I0 (kA): 3/4/3,5; tn (s): 120/150/200; tg (s): 300/300/300; ηn (%): 80/75/80; k (%): 60/60/60; Pa (kW): 20/30/25; R (Ω): 0,10/0,12/0,18; r (Ω): 0,02/0,03/0,02; giới hạn Qr (MJ): 3/3/3; giới hạn UR (V): 600/600/600; giới hạn điện áp nạp Un (V): 75/90/75; giới hạn công suất nạp Pmax (kW): 250/350/250; mức năng lượng mục tiêu khi thiết kế lại Wm (MJ): 9/18/18.]\nMột phương án xả sự cố được coi là đạt yêu cầu nếu đồng thời không vượt giới hạn nhiệt lượng trong cuộn dây và điện áp trên điện trở bảo vệ. Các giới hạn điện áp và công suất nạp trong bảng được xét trực tiếp tại cuộn dây.\nNguồn tham khảo: Tia Sáng: “Nam châm siêu dẫn 582 tấn đưa Trung Quốc gần hơn tới đích 'Mặt Trời nhân tạo'” (5/8/2026). https://tiasang.com.vn/nam-cham-sieu-dan-582-tan-dua-trung-quoc-gan-hon-toi-dich-mat-troi-nhan-tao-5105416.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Cuộn A đáp ứng đồng thời cả giới hạn nhiệt lượng sinh ra  trong cuộn dây và giới hạn điện áp trên điện trở bảo vệ.",
+    "Cuộn B đáp ứng yêu cầu xả sự cố vì điện áp ban đầu trên điện  trở bảo vệ nhỏ hơn giới hạn cho phép.",
+    "Cuộn C đáp ứng giới hạn nhiệt lượng sinh ra trong cuộn dây  nhưng không đáp ứng giới hạn điện áp trên điện trở bảo vệ.",
+    "Cuộn C có năng lượng từ trường tích trữ lớn hơn cuộn B nên  nhiệt lượng sinh ra bên trong cuộn C cũng lớn hơn cuộn B."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Các kĩ sư thiết kế lại chế độ nạp của cuộn C sao cho năng lượng từ trường khi kết thúc quá trình nạp đúng bằng mức năng lượng mục tiêu trong Bảng 3. Dòng điện\nvẫn tăng tuyến tính từ không và thời gian nạp được chọn ngắn nhất có thể, đồng thời không vượt cả giới hạn điện áp nạp lẫn giới hạn công suất nạp.\nGiữ nguyên độ tự cảm, hiệu suất bộ nguồn, tỉ lệ thu hồi năng lượng, công suất phụ trợ và thời gian duy trì của cuộn C. Điện năng ròng lấy từ lưới trong chu trình vận hành bình thường sau khi thiết kế lại bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q15",
+   "passage": "NAM CHÂM SIÊU DẪN VÀ KIỂM SOÁT NĂNG LƯỢNG TỪ TRƯỜNG Trong các thiết bị nghiên cứu phản ứng nhiệt hạch, nam châm siêu dẫn có nhiệm vụ tạo ra từ trường mạnh để kiểm soát chuyển động của plasma. Nhờ khả năng duy trì dòng điện lớn với điện trở gần như bằng không khi ở trạng thái siêu dẫn, các cuộn nam châm có thể tạo từ trường mạnh mà hạn chế tổn thất nhiệt Joule. Tuy nhiên, hệ thống vẫn cần tiêu thụ điện để làm lạnh và vận hành các thiết bị phụ trợ.\nXét cuộn nam châm có độ tự cảm không đổi L. Trong giai đoạn nạp, dòng điện tăng tuyến tính từ không đến giá trị I0 trong thời gian tn. Năng lượng từ trường tích trữ W, độ lớn điện áp hai đầu cuộn dây Un và công suất điện tức thời cực đại đưa vào cuộn dây Pmax được xác định bởi: W = (1/2)LI0^2; Un = LI0/tn; Pmax = UnI0. Bộ nguồn có hiệu suất nạp ηn. Khi kết thúc giai đoạn duy trì dòng điện kéo dài tg, hệ thống xả năng lượng bình thường và thu hồi được phần năng lượng bằng kW. Thiết bị phụ trợ tiêu thụ công suất không đổi Pa trong giai đoạn nạp và duy trì. Bỏ qua điện năng phụ trợ trong giai đoạn xả. Điện năng ròng lấy từ lưới trong một chu trình bình thường là: E = W/ηn − kW + Pa(tn + tg). Nếu xảy ra sự cố mất trạng thái siêu dẫn khi dòng điện đạt I0, cuộn dây có điện trở trong r và được nối với điện trở bảo vệ ngoài R. Giả sử hai điện trở không đổi trong suốt quá trình xả sự cố. Năng lượng từ trường chuyển hoàn toàn thành nhiệt trên hai điện trở. Nhiệt lượng sinh ra trong cuộn dây và điện áp ban đầu trên điện trở ngoài là: Qr = W·r/(R + r); UR = I0R. Số liệu bảng, mô hình chu trình nạp - duy trì - xả và các giới hạn kĩ thuật được người biên soạn giả định, đơn giản hóa để phục vụ bài thi. Đây không phải thông số thực tế của hệ thống nam châm được giới thiệu trong bài báo.\nBảng 3. Thông số giả định của ba cuộn nam châm siêu dẫn và các giới hạn kĩ thuật.\n[Bảng 3: Cuộn A/B/C — L (H): 2/3/4; I0 (kA): 3/4/3,5; tn (s): 120/150/200; tg (s): 300/300/300; ηn (%): 80/75/80; k (%): 60/60/60; Pa (kW): 20/30/25; R (Ω): 0,10/0,12/0,18; r (Ω): 0,02/0,03/0,02; giới hạn Qr (MJ): 3/3/3; giới hạn UR (V): 600/600/600; giới hạn điện áp nạp Un (V): 75/90/75; giới hạn công suất nạp Pmax (kW): 250/350/250; mức năng lượng mục tiêu khi thiết kế lại Wm (MJ): 9/18/18.]\nMột phương án xả sự cố được coi là đạt yêu cầu nếu đồng thời không vượt giới hạn nhiệt lượng trong cuộn dây và điện áp trên điện trở bảo vệ. Các giới hạn điện áp và công suất nạp trong bảng được xét trực tiếp tại cuộn dây.\nNguồn tham khảo: Tia Sáng: “Nam châm siêu dẫn 582 tấn đưa Trung Quốc gần hơn tới đích 'Mặt Trời nhân tạo'” (5/8/2026). https://tiasang.com.vn/nam-cham-sieu-dan-582-tan-dua-trung-quoc-gan-hon-toi-dich-mat-troi-nhan-tao-5105416.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "22,8 MJ"
+    },
+    {
+     "label": "B",
+     "text": "21,2 MJ"
+    },
+    {
+     "label": "C",
+     "text": "23,2 MJ"
+    },
+    {
+     "label": "D",
+     "text": "34,0 MJ"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại sao việc làm chủ công nghệ sản xuất enzyme trong nước có thể đem lại lợi ích cho doanh nghiệp chế biến thực phẩm?",
+   "code": "DRIVE50DE33KHOAHOC-Q16",
+   "passage": "SẢN XUẤT ENZYME VÀ CHẾ PHẨM SINH HỌC QUY MÔ CÔNG NGHIỆP Enzyme là chất xúc tác sinh học có khả năng làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa, đồng thời có tính chọn lọc tương đối cao đối với cơ chất. Trong công nghiệp thực phẩm, dược phẩm và chế biến nông sản, enzyme được sử dụng để phân giải tinh bột, protein, cellulose và nhiều hợp chất hữu cơ khác. Tuy nhiên, việc phụ thuộc vào nguyên liệu enzyme nhập khẩu có thể làm tăng chi phí sản xuất và gây khó khăn khi bảo quản do hoạt lực của chế phẩm có thể suy giảm trong điều kiện khí hậu không phù hợp. Năm 2018, Tia Sáng giới thiệu việc Công ty TNHH Tư vấn Y dược Quốc tế (IMC) làm chủ công nghệ sản xuất quy mô công nghiệp một số chế phẩm vi sinh, enzyme và protein. Việc phát triển công nghệ nội địa giúp doanh nghiệp chủ động hơn về nguyên liệu và có thể giảm khoảng 20–30% chi phí so với việc nhập khẩu một số chế phẩm sinh học. Một ứng dụng quan trọng của enzyme công nghiệp là thủy phân tinh bột thành glucose nhờ enzyme amylase. Tinh bột là polymer có các mắt xích cấu tạo tương ứng với đơn vị C6H10O5. Khi thủy phân hoàn toàn, mỗi mắt xích kết hợp với một phân tử nước để tạo thành một phân tử glucose:\n(C6H10O5)n +nH2O→nC6H12O6 Khối lượng mol của một mắt xích tinh bột là 162 g mol−1, còn khối lượng mol glucose là 180 g mol−1. Vì có sự tham gia của nước, khối lượng glucose lý thuyết thu được có thể lớn hơn khối lượng tinh bột đã phản ứng. Trong sản xuất thực tế, lượng glucose thu hồi còn phụ thuộc mức độ chuyển hóa tinh bột, hiệu quả lọc và tinh chế. Ngoài ra, lượng enzyme sử dụng cần được tối ưu hóa: sử dụng quá ít có thể khiến phản ứng diễn ra chậm, trong khi sử dụng quá nhiều làm tăng chi phí mà không nhất thiết làm tăng tương ứng lượng sản phẩm. Để đánh giá hiệu quả các mẻ thủy phân, giả sử các điều kiện phản ứng được kiểm\nsoát và enzyme không bị tiêu hao theo tỷ lệ mol của phản ứng. Dữ liệu mô phỏng về một số mẻ sản xuất được trình bày dưới đây. m_glucose = m_tinh bột × H_chuyển hóa × (180/162) × H_thu hồi. Giả sử tinh bột được biểu diễn theo mắt xích C6H10O5, phản ứng thủy phân hoàn toàn tạo glucose theo tỷ lệ mol 1: 1 và hiệu suất thu hồi được tính trên lượng glucose lý thuyết.\nBảng 1. Số liệu mô phỏng các mẻ thủy phân tinh bột bằng enzyme công nghiệp.\n[Bảng 1: Mẻ A/B/C/D — tinh bột ban đầu (kg): 10/10/12/12; mức chuyển hóa (%): 80/85/90/88; hiệu suất thu hồi glucose (%): 90/92/88/95; liều enzyme (g/kg tinh bột): 20/18/16/15; mức giảm chi phí (%): 20/25/30/28.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa của các mẻ A, B, C, D lần lượt 80%, 85%, 90%, 88% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “IMC làm chủ công nghệ sản xuất một số chế phẩm vi sinh quy mô công nghiệp” (3/11/2018). https://tiasang.com.vn/imc-lam-chu-cong-nghe-san-xuat-mot-so-che-pham-vi-sinh-quy-mo-cong-nghiep-5019560.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giúp chủ động nguồn nguyên liệu, giảm phụ thuộc nhập khẩu và có điều kiện kiểm soát hoạt lực chế phẩm phù hợp với điều kiện sử dụng."
+    },
+    {
+     "label": "B",
+     "text": "Làm cho mọi phản ứng sử dụng enzyme xảy ra hoàn toàn mà không cần kiểm soát nhiệt độ và pH."
+    },
+    {
+     "label": "C",
+     "text": "Giúp enzyme trở thành chất phản ứng bị tiêu hao hoàn toàn sau mỗi lần sử dụng."
+    },
+    {
+     "label": "D",
+     "text": "Cho phép loại bỏ toàn bộ công đoạn kiểm nghiệm chất lượng trong sản xuất thực phẩm."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mẻ C, khối lượng glucose thực tế thu được sau thủy phân và tinh chế gần nhất bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q17",
+   "passage": "SẢN XUẤT ENZYME VÀ CHẾ PHẨM SINH HỌC QUY MÔ CÔNG NGHIỆP Enzyme là chất xúc tác sinh học có khả năng làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa, đồng thời có tính chọn lọc tương đối cao đối với cơ chất. Trong công nghiệp thực phẩm, dược phẩm và chế biến nông sản, enzyme được sử dụng để phân giải tinh bột, protein, cellulose và nhiều hợp chất hữu cơ khác. Tuy nhiên, việc phụ thuộc vào nguyên liệu enzyme nhập khẩu có thể làm tăng chi phí sản xuất và gây khó khăn khi bảo quản do hoạt lực của chế phẩm có thể suy giảm trong điều kiện khí hậu không phù hợp. Năm 2018, Tia Sáng giới thiệu việc Công ty TNHH Tư vấn Y dược Quốc tế (IMC) làm chủ công nghệ sản xuất quy mô công nghiệp một số chế phẩm vi sinh, enzyme và protein. Việc phát triển công nghệ nội địa giúp doanh nghiệp chủ động hơn về nguyên liệu và có thể giảm khoảng 20–30% chi phí so với việc nhập khẩu một số chế phẩm sinh học. Một ứng dụng quan trọng của enzyme công nghiệp là thủy phân tinh bột thành glucose nhờ enzyme amylase. Tinh bột là polymer có các mắt xích cấu tạo tương ứng với đơn vị C6H10O5. Khi thủy phân hoàn toàn, mỗi mắt xích kết hợp với một phân tử nước để tạo thành một phân tử glucose:\n(C6H10O5)n +nH2O→nC6H12O6 Khối lượng mol của một mắt xích tinh bột là 162 g mol−1, còn khối lượng mol glucose là 180 g mol−1. Vì có sự tham gia của nước, khối lượng glucose lý thuyết thu được có thể lớn hơn khối lượng tinh bột đã phản ứng. Trong sản xuất thực tế, lượng glucose thu hồi còn phụ thuộc mức độ chuyển hóa tinh bột, hiệu quả lọc và tinh chế. Ngoài ra, lượng enzyme sử dụng cần được tối ưu hóa: sử dụng quá ít có thể khiến phản ứng diễn ra chậm, trong khi sử dụng quá nhiều làm tăng chi phí mà không nhất thiết làm tăng tương ứng lượng sản phẩm. Để đánh giá hiệu quả các mẻ thủy phân, giả sử các điều kiện phản ứng được kiểm\nsoát và enzyme không bị tiêu hao theo tỷ lệ mol của phản ứng. Dữ liệu mô phỏng về một số mẻ sản xuất được trình bày dưới đây. m_glucose = m_tinh bột × H_chuyển hóa × (180/162) × H_thu hồi. Giả sử tinh bột được biểu diễn theo mắt xích C6H10O5, phản ứng thủy phân hoàn toàn tạo glucose theo tỷ lệ mol 1: 1 và hiệu suất thu hồi được tính trên lượng glucose lý thuyết.\nBảng 1. Số liệu mô phỏng các mẻ thủy phân tinh bột bằng enzyme công nghiệp.\n[Bảng 1: Mẻ A/B/C/D — tinh bột ban đầu (kg): 10/10/12/12; mức chuyển hóa (%): 80/85/90/88; hiệu suất thu hồi glucose (%): 90/92/88/95; liều enzyme (g/kg tinh bột): 20/18/16/15; mức giảm chi phí (%): 20/25/30/28.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa của các mẻ A, B, C, D lần lượt 80%, 85%, 90%, 88% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “IMC làm chủ công nghệ sản xuất một số chế phẩm vi sinh quy mô công nghiệp” (3/11/2018). https://tiasang.com.vn/imc-lam-chu-cong-nghe-san-xuat-mot-so-che-pham-vi-sinh-quy-mo-cong-nghiep-5019560.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9,60 kg."
+    },
+    {
+     "label": "B",
+     "text": "10,56 kg."
+    },
+    {
+     "label": "C",
+     "text": "12,00 kg."
+    },
+    {
+     "label": "D",
+     "text": "13,33 kg."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mẻ D, cần sử dụng đồng thời 12 kg tinh bột và enzyme theo liều lượng quy định. Khối lượng glucose thực tế thu được gần nhất bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q18",
+   "passage": "SẢN XUẤT ENZYME VÀ CHẾ PHẨM SINH HỌC QUY MÔ CÔNG NGHIỆP Enzyme là chất xúc tác sinh học có khả năng làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa, đồng thời có tính chọn lọc tương đối cao đối với cơ chất. Trong công nghiệp thực phẩm, dược phẩm và chế biến nông sản, enzyme được sử dụng để phân giải tinh bột, protein, cellulose và nhiều hợp chất hữu cơ khác. Tuy nhiên, việc phụ thuộc vào nguyên liệu enzyme nhập khẩu có thể làm tăng chi phí sản xuất và gây khó khăn khi bảo quản do hoạt lực của chế phẩm có thể suy giảm trong điều kiện khí hậu không phù hợp. Năm 2018, Tia Sáng giới thiệu việc Công ty TNHH Tư vấn Y dược Quốc tế (IMC) làm chủ công nghệ sản xuất quy mô công nghiệp một số chế phẩm vi sinh, enzyme và protein. Việc phát triển công nghệ nội địa giúp doanh nghiệp chủ động hơn về nguyên liệu và có thể giảm khoảng 20–30% chi phí so với việc nhập khẩu một số chế phẩm sinh học. Một ứng dụng quan trọng của enzyme công nghiệp là thủy phân tinh bột thành glucose nhờ enzyme amylase. Tinh bột là polymer có các mắt xích cấu tạo tương ứng với đơn vị C6H10O5. Khi thủy phân hoàn toàn, mỗi mắt xích kết hợp với một phân tử nước để tạo thành một phân tử glucose:\n(C6H10O5)n +nH2O→nC6H12O6 Khối lượng mol của một mắt xích tinh bột là 162 g mol−1, còn khối lượng mol glucose là 180 g mol−1. Vì có sự tham gia của nước, khối lượng glucose lý thuyết thu được có thể lớn hơn khối lượng tinh bột đã phản ứng. Trong sản xuất thực tế, lượng glucose thu hồi còn phụ thuộc mức độ chuyển hóa tinh bột, hiệu quả lọc và tinh chế. Ngoài ra, lượng enzyme sử dụng cần được tối ưu hóa: sử dụng quá ít có thể khiến phản ứng diễn ra chậm, trong khi sử dụng quá nhiều làm tăng chi phí mà không nhất thiết làm tăng tương ứng lượng sản phẩm. Để đánh giá hiệu quả các mẻ thủy phân, giả sử các điều kiện phản ứng được kiểm\nsoát và enzyme không bị tiêu hao theo tỷ lệ mol của phản ứng. Dữ liệu mô phỏng về một số mẻ sản xuất được trình bày dưới đây. m_glucose = m_tinh bột × H_chuyển hóa × (180/162) × H_thu hồi. Giả sử tinh bột được biểu diễn theo mắt xích C6H10O5, phản ứng thủy phân hoàn toàn tạo glucose theo tỷ lệ mol 1: 1 và hiệu suất thu hồi được tính trên lượng glucose lý thuyết.\nBảng 1. Số liệu mô phỏng các mẻ thủy phân tinh bột bằng enzyme công nghiệp.\n[Bảng 1: Mẻ A/B/C/D — tinh bột ban đầu (kg): 10/10/12/12; mức chuyển hóa (%): 80/85/90/88; hiệu suất thu hồi glucose (%): 90/92/88/95; liều enzyme (g/kg tinh bột): 20/18/16/15; mức giảm chi phí (%): 20/25/30/28.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa của các mẻ A, B, C, D lần lượt 80%, 85%, 90%, 88% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “IMC làm chủ công nghệ sản xuất một số chế phẩm vi sinh quy mô công nghiệp” (3/11/2018). https://tiasang.com.vn/imc-lam-chu-cong-nghe-san-xuat-mot-so-che-pham-vi-sinh-quy-mo-cong-nghiep-5019560.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10,56 kg."
+    },
+    {
+     "label": "B",
+     "text": "10,88 kg."
+    },
+    {
+     "label": "C",
+     "text": "11,15 kg."
+    },
+    {
+     "label": "D",
+     "text": "12,67 kg."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào phản ứng thủy phân tinh bột và dữ liệu trong Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE33KHOAHOC-Q19",
+   "passage": "SẢN XUẤT ENZYME VÀ CHẾ PHẨM SINH HỌC QUY MÔ CÔNG NGHIỆP Enzyme là chất xúc tác sinh học có khả năng làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa, đồng thời có tính chọn lọc tương đối cao đối với cơ chất. Trong công nghiệp thực phẩm, dược phẩm và chế biến nông sản, enzyme được sử dụng để phân giải tinh bột, protein, cellulose và nhiều hợp chất hữu cơ khác. Tuy nhiên, việc phụ thuộc vào nguyên liệu enzyme nhập khẩu có thể làm tăng chi phí sản xuất và gây khó khăn khi bảo quản do hoạt lực của chế phẩm có thể suy giảm trong điều kiện khí hậu không phù hợp. Năm 2018, Tia Sáng giới thiệu việc Công ty TNHH Tư vấn Y dược Quốc tế (IMC) làm chủ công nghệ sản xuất quy mô công nghiệp một số chế phẩm vi sinh, enzyme và protein. Việc phát triển công nghệ nội địa giúp doanh nghiệp chủ động hơn về nguyên liệu và có thể giảm khoảng 20–30% chi phí so với việc nhập khẩu một số chế phẩm sinh học. Một ứng dụng quan trọng của enzyme công nghiệp là thủy phân tinh bột thành glucose nhờ enzyme amylase. Tinh bột là polymer có các mắt xích cấu tạo tương ứng với đơn vị C6H10O5. Khi thủy phân hoàn toàn, mỗi mắt xích kết hợp với một phân tử nước để tạo thành một phân tử glucose:\n(C6H10O5)n +nH2O→nC6H12O6 Khối lượng mol của một mắt xích tinh bột là 162 g mol−1, còn khối lượng mol glucose là 180 g mol−1. Vì có sự tham gia của nước, khối lượng glucose lý thuyết thu được có thể lớn hơn khối lượng tinh bột đã phản ứng. Trong sản xuất thực tế, lượng glucose thu hồi còn phụ thuộc mức độ chuyển hóa tinh bột, hiệu quả lọc và tinh chế. Ngoài ra, lượng enzyme sử dụng cần được tối ưu hóa: sử dụng quá ít có thể khiến phản ứng diễn ra chậm, trong khi sử dụng quá nhiều làm tăng chi phí mà không nhất thiết làm tăng tương ứng lượng sản phẩm. Để đánh giá hiệu quả các mẻ thủy phân, giả sử các điều kiện phản ứng được kiểm\nsoát và enzyme không bị tiêu hao theo tỷ lệ mol của phản ứng. Dữ liệu mô phỏng về một số mẻ sản xuất được trình bày dưới đây. m_glucose = m_tinh bột × H_chuyển hóa × (180/162) × H_thu hồi. Giả sử tinh bột được biểu diễn theo mắt xích C6H10O5, phản ứng thủy phân hoàn toàn tạo glucose theo tỷ lệ mol 1: 1 và hiệu suất thu hồi được tính trên lượng glucose lý thuyết.\nBảng 1. Số liệu mô phỏng các mẻ thủy phân tinh bột bằng enzyme công nghiệp.\n[Bảng 1: Mẻ A/B/C/D — tinh bột ban đầu (kg): 10/10/12/12; mức chuyển hóa (%): 80/85/90/88; hiệu suất thu hồi glucose (%): 90/92/88/95; liều enzyme (g/kg tinh bột): 20/18/16/15; mức giảm chi phí (%): 20/25/30/28.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa của các mẻ A, B, C, D lần lượt 80%, 85%, 90%, 88% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “IMC làm chủ công nghệ sản xuất một số chế phẩm vi sinh quy mô công nghiệp” (3/11/2018). https://tiasang.com.vn/imc-lam-chu-cong-nghe-san-xuat-mot-so-che-pham-vi-sinh-quy-mo-cong-nghiep-5019560.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Một mắt xích tinh bột cần kết hợp với một phân tử nước để tạo  một phân tử glucose.",
+    "Enzyme amylase bị tiêu hao hoàn toàn theo tỷ lệ mol 1: 1 với  tinh bột.",
+    "Mẻ C thu được 10,56 kg glucose sau công đoạn thu hồi.",
+    "Khối lượng enzyme sử dụng trong mẻ D là 180 g."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành quá trình thủy phân tinh bột.\nTrong quá trình thủy phân, [[1]] là cơ chất ban đầu, enzyme [[2]] xúc tác phản ứng và sản phẩm đường đơn thu được là [[3]].",
+   "code": "DRIVE50DE33KHOAHOC-Q20",
+   "passage": "SẢN XUẤT ENZYME VÀ CHẾ PHẨM SINH HỌC QUY MÔ CÔNG NGHIỆP Enzyme là chất xúc tác sinh học có khả năng làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa, đồng thời có tính chọn lọc tương đối cao đối với cơ chất. Trong công nghiệp thực phẩm, dược phẩm và chế biến nông sản, enzyme được sử dụng để phân giải tinh bột, protein, cellulose và nhiều hợp chất hữu cơ khác. Tuy nhiên, việc phụ thuộc vào nguyên liệu enzyme nhập khẩu có thể làm tăng chi phí sản xuất và gây khó khăn khi bảo quản do hoạt lực của chế phẩm có thể suy giảm trong điều kiện khí hậu không phù hợp. Năm 2018, Tia Sáng giới thiệu việc Công ty TNHH Tư vấn Y dược Quốc tế (IMC) làm chủ công nghệ sản xuất quy mô công nghiệp một số chế phẩm vi sinh, enzyme và protein. Việc phát triển công nghệ nội địa giúp doanh nghiệp chủ động hơn về nguyên liệu và có thể giảm khoảng 20–30% chi phí so với việc nhập khẩu một số chế phẩm sinh học. Một ứng dụng quan trọng của enzyme công nghiệp là thủy phân tinh bột thành glucose nhờ enzyme amylase. Tinh bột là polymer có các mắt xích cấu tạo tương ứng với đơn vị C6H10O5. Khi thủy phân hoàn toàn, mỗi mắt xích kết hợp với một phân tử nước để tạo thành một phân tử glucose:\n(C6H10O5)n +nH2O→nC6H12O6 Khối lượng mol của một mắt xích tinh bột là 162 g mol−1, còn khối lượng mol glucose là 180 g mol−1. Vì có sự tham gia của nước, khối lượng glucose lý thuyết thu được có thể lớn hơn khối lượng tinh bột đã phản ứng. Trong sản xuất thực tế, lượng glucose thu hồi còn phụ thuộc mức độ chuyển hóa tinh bột, hiệu quả lọc và tinh chế. Ngoài ra, lượng enzyme sử dụng cần được tối ưu hóa: sử dụng quá ít có thể khiến phản ứng diễn ra chậm, trong khi sử dụng quá nhiều làm tăng chi phí mà không nhất thiết làm tăng tương ứng lượng sản phẩm. Để đánh giá hiệu quả các mẻ thủy phân, giả sử các điều kiện phản ứng được kiểm\nsoát và enzyme không bị tiêu hao theo tỷ lệ mol của phản ứng. Dữ liệu mô phỏng về một số mẻ sản xuất được trình bày dưới đây. m_glucose = m_tinh bột × H_chuyển hóa × (180/162) × H_thu hồi. Giả sử tinh bột được biểu diễn theo mắt xích C6H10O5, phản ứng thủy phân hoàn toàn tạo glucose theo tỷ lệ mol 1: 1 và hiệu suất thu hồi được tính trên lượng glucose lý thuyết.\nBảng 1. Số liệu mô phỏng các mẻ thủy phân tinh bột bằng enzyme công nghiệp.\n[Bảng 1: Mẻ A/B/C/D — tinh bột ban đầu (kg): 10/10/12/12; mức chuyển hóa (%): 80/85/90/88; hiệu suất thu hồi glucose (%): 90/92/88/95; liều enzyme (g/kg tinh bột): 20/18/16/15; mức giảm chi phí (%): 20/25/30/28.]\n[Hình 1: Biểu đồ cột so sánh mức chuyển hóa của các mẻ A, B, C, D lần lượt 80%, 85%, 90%, 88% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “IMC làm chủ công nghệ sản xuất một số chế phẩm vi sinh quy mô công nghiệp” (3/11/2018). https://tiasang.com.vn/imc-lam-chu-cong-nghe-san-xuat-mot-so-che-pham-vi-sinh-quy-mo-cong-nghiep-5019560.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Tinh bột",
+    "Amylase",
+    "Glucose",
+    "Ethanol",
+    "Oxygen"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Một kỹ thuật viên cho rằng khối lượng amino acid hình thành trong quá trình thủy phân không thể lớn hơn khối lượng protein đã chuyển hóa vì enzyme protease\nchỉ đóng vai trò chất xúc tác. Nhận định nào sau đây đánh giá đúng nhất lập luận của kỹ thuật viên?",
+   "code": "DRIVE50DE33KHOAHOC-Q21",
+   "passage": "ỨNG DỤNG ENZYME PROTEASE CHUYỂN HÓA PHỤ PHẨM CÁ THÀNH PHÂN BÓN HỮU CƠ Trong công nghiệp chế biến cá tra và cá basa, một lượng lớn đầu cá, xương cá và các phần thịt còn sót lại được tạo ra sau quá trình sản xuất. Những phụ phẩm này chứa protein có giá trị dinh dưỡng nhưng dễ phân hủy, gây mùi và làm tăng tải lượng chất hữu cơ trong nước thải. Các nhà khoa học thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, đã phát triển quy trình sản xuất enzyme protease từ vi khuẩn Bacillus subtilis để thủy phân phụ phẩm cá, tạo nguyên liệu sản xuất phân bón hữu cơ và thức ăn chăn nuôi.\nProtease là chất xúc tác sinh học có khả năng thúc đẩy phản ứng thủy phân liên kết peptide trong phân tử protein. Khi các liên kết peptide bị phá vỡ, những chuỗi polypeptide dài được chuyển thành các peptide ngắn hơn và amino acid. Phản ứng thủy phân một liên kết peptide có thể biểu diễn tổng quát như sau: protease R1CONHR2 +H2O → R1COOH+H2NR2 Trong mô hình tính toán đơn giản hóa, protein được xem là polymer gồm các gốc amino acid có khối lượng mol trung bình 110 g mol−1. Bỏ qua ảnh hưởng của hai đầu mạch, mỗi mol gốc amino acid được chuyển hóa hoàn toàn sẽ kết hợp với một mol nước để tạo thành một mol amino acid tự do có khối lượng mol trung bình 128 g mol−1.\nĐộ chuyển hóa protein là tỉ lệ khối lượng protein ban đầu được thủy phân hoàn toàn thành amino acid. Hiệu suất thu hồi là tỉ lệ khối lượng amino acid thực tế thu được sau công đoạn lọc, tách so với lượng amino acid đã hình thành trong phản ứng. Phần amino acid không được thu hồi bị giữ lại trong bã hoặc thất thoát khi xử lý.\nĐể đánh giá hiệu quả của các chế độ vận hành, nhóm kỹ thuật xây dựng bốn mẻ thí nghiệm mô phỏng. Nồng độ amino acid trong dịch thành phẩm được xác định bằng khối lượng amino acid thực tế thu hồi chia cho thể tích dịch thành phẩm. Khi phối trộn hoặc pha loãng các dịch thành phẩm, giả sử amino acid không tiếp tục phản ứng, không bị thất thoát và thể tích dung dịch có tính cộng được.\nBối cảnh ứng dụng enzyme protease được biên tập từ bài báo Tia Sáng đã xác minh tên bài, ngày đăng và đường dẫn.\nBảng 2. Thông số mô phỏng quá trình thủy phân phụ phẩm cá bằng enzyme protease. Yêu cầu đối với dịch phối trộn là nồng độ amino acid không thấp hơn 150 g L−1. Nồng độ amino acid mục tiêu khi pha loãng để thực hiện thí nghiệm tiếp theo là 100 g L−1.\n[Bảng 2: Mẻ P/Q/R/S — khối lượng phụ phẩm cá (kg): 100/120/80/150; hàm lượng protein (% khối lượng): 22,0/22,0/27,5/22,0; độ chuyển hóa protein (%): 75/80/90/60; hiệu suất thu hồi amino acid (%): 80/75/90/85; thể tích dịch thành phẩm (L): 120/160/100/180.]\n[Hình 2: Biểu đồ cột so sánh khối lượng phụ phẩm cá của các mẻ P, Q, R, S lần lượt 100 kg, 120 kg, 80 kg, 150 kg (trục tung 0–160 kg).]\nNguồn tham khảo: Tia Sáng: Thủy phân phụ phẩm cá tra làm phân bón hữu cơ (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lập luận đúng vì chất xúc tác không làm thay đổi khối lượng của các chất trước và sau phản ứng."
+    },
+    {
+     "label": "B",
+     "text": "Lập luận đúng vì phản ứng thủy phân chỉ làm thay đổi kích thước phân tử protein mà không có chất khác tham gia."
+    },
+    {
+     "label": "C",
+     "text": "Lập luận sai vì nước tham gia phản ứng và một phần khối lượng nước được chuyển vào cấu trúc của sản phẩm thủy phân."
+    },
+    {
+     "label": "D",
+     "text": "Lập luận sai vì enzyme protease bị tiêu thụ hoàn toàn và chuyển thành amino acid trong mỗi mẻ phản ứng."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mẻ Q, sau khi hoàn thành phản ứng thủy phân và công đoạn lọc, tách sản phẩm, nồng độ amino acid trong dịch thành phẩm bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q22",
+   "passage": "ỨNG DỤNG ENZYME PROTEASE CHUYỂN HÓA PHỤ PHẨM CÁ THÀNH PHÂN BÓN HỮU CƠ Trong công nghiệp chế biến cá tra và cá basa, một lượng lớn đầu cá, xương cá và các phần thịt còn sót lại được tạo ra sau quá trình sản xuất. Những phụ phẩm này chứa protein có giá trị dinh dưỡng nhưng dễ phân hủy, gây mùi và làm tăng tải lượng chất hữu cơ trong nước thải. Các nhà khoa học thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, đã phát triển quy trình sản xuất enzyme protease từ vi khuẩn Bacillus subtilis để thủy phân phụ phẩm cá, tạo nguyên liệu sản xuất phân bón hữu cơ và thức ăn chăn nuôi.\nProtease là chất xúc tác sinh học có khả năng thúc đẩy phản ứng thủy phân liên kết peptide trong phân tử protein. Khi các liên kết peptide bị phá vỡ, những chuỗi polypeptide dài được chuyển thành các peptide ngắn hơn và amino acid. Phản ứng thủy phân một liên kết peptide có thể biểu diễn tổng quát như sau: protease R1CONHR2 +H2O → R1COOH+H2NR2 Trong mô hình tính toán đơn giản hóa, protein được xem là polymer gồm các gốc amino acid có khối lượng mol trung bình 110 g mol−1. Bỏ qua ảnh hưởng của hai đầu mạch, mỗi mol gốc amino acid được chuyển hóa hoàn toàn sẽ kết hợp với một mol nước để tạo thành một mol amino acid tự do có khối lượng mol trung bình 128 g mol−1.\nĐộ chuyển hóa protein là tỉ lệ khối lượng protein ban đầu được thủy phân hoàn toàn thành amino acid. Hiệu suất thu hồi là tỉ lệ khối lượng amino acid thực tế thu được sau công đoạn lọc, tách so với lượng amino acid đã hình thành trong phản ứng. Phần amino acid không được thu hồi bị giữ lại trong bã hoặc thất thoát khi xử lý.\nĐể đánh giá hiệu quả của các chế độ vận hành, nhóm kỹ thuật xây dựng bốn mẻ thí nghiệm mô phỏng. Nồng độ amino acid trong dịch thành phẩm được xác định bằng khối lượng amino acid thực tế thu hồi chia cho thể tích dịch thành phẩm. Khi phối trộn hoặc pha loãng các dịch thành phẩm, giả sử amino acid không tiếp tục phản ứng, không bị thất thoát và thể tích dung dịch có tính cộng được.\nBối cảnh ứng dụng enzyme protease được biên tập từ bài báo Tia Sáng đã xác minh tên bài, ngày đăng và đường dẫn.\nBảng 2. Thông số mô phỏng quá trình thủy phân phụ phẩm cá bằng enzyme protease. Yêu cầu đối với dịch phối trộn là nồng độ amino acid không thấp hơn 150 g L−1. Nồng độ amino acid mục tiêu khi pha loãng để thực hiện thí nghiệm tiếp theo là 100 g L−1.\n[Bảng 2: Mẻ P/Q/R/S — khối lượng phụ phẩm cá (kg): 100/120/80/150; hàm lượng protein (% khối lượng): 22,0/22,0/27,5/22,0; độ chuyển hóa protein (%): 75/80/90/60; hiệu suất thu hồi amino acid (%): 80/75/90/85; thể tích dịch thành phẩm (L): 120/160/100/180.]\n[Hình 2: Biểu đồ cột so sánh khối lượng phụ phẩm cá của các mẻ P, Q, R, S lần lượt 100 kg, 120 kg, 80 kg, 150 kg (trục tung 0–160 kg).]\nNguồn tham khảo: Tia Sáng: Thủy phân phụ phẩm cá tra làm phân bón hữu cơ (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "115,2 g L−1"
+    },
+    {
+     "label": "B",
+     "text": "99,0 g L−1"
+    },
+    {
+     "label": "C",
+     "text": "153,6 g L−1"
+    },
+    {
+     "label": "D",
+     "text": "144,0 g L−1"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sản xuất được phép lựa chọn đúng hai mẻ khác nhau trong Bảng 1 và phối trộn toàn bộ dịch thành phẩm của hai mẻ đó. Dịch hỗn hợp phải đạt yêu cầu nồng độ amino acid ghi tại chú thích bảng. Nếu mục tiêu là thu được thể tích dịch hỗn hợp lớn nhất, cơ sở cần lựa chọn phương án nào sau đây?",
+   "code": "DRIVE50DE33KHOAHOC-Q23",
+   "passage": "ỨNG DỤNG ENZYME PROTEASE CHUYỂN HÓA PHỤ PHẨM CÁ THÀNH PHÂN BÓN HỮU CƠ Trong công nghiệp chế biến cá tra và cá basa, một lượng lớn đầu cá, xương cá và các phần thịt còn sót lại được tạo ra sau quá trình sản xuất. Những phụ phẩm này chứa protein có giá trị dinh dưỡng nhưng dễ phân hủy, gây mùi và làm tăng tải lượng chất hữu cơ trong nước thải. Các nhà khoa học thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, đã phát triển quy trình sản xuất enzyme protease từ vi khuẩn Bacillus subtilis để thủy phân phụ phẩm cá, tạo nguyên liệu sản xuất phân bón hữu cơ và thức ăn chăn nuôi.\nProtease là chất xúc tác sinh học có khả năng thúc đẩy phản ứng thủy phân liên kết peptide trong phân tử protein. Khi các liên kết peptide bị phá vỡ, những chuỗi polypeptide dài được chuyển thành các peptide ngắn hơn và amino acid. Phản ứng thủy phân một liên kết peptide có thể biểu diễn tổng quát như sau: protease R1CONHR2 +H2O → R1COOH+H2NR2 Trong mô hình tính toán đơn giản hóa, protein được xem là polymer gồm các gốc amino acid có khối lượng mol trung bình 110 g mol−1. Bỏ qua ảnh hưởng của hai đầu mạch, mỗi mol gốc amino acid được chuyển hóa hoàn toàn sẽ kết hợp với một mol nước để tạo thành một mol amino acid tự do có khối lượng mol trung bình 128 g mol−1.\nĐộ chuyển hóa protein là tỉ lệ khối lượng protein ban đầu được thủy phân hoàn toàn thành amino acid. Hiệu suất thu hồi là tỉ lệ khối lượng amino acid thực tế thu được sau công đoạn lọc, tách so với lượng amino acid đã hình thành trong phản ứng. Phần amino acid không được thu hồi bị giữ lại trong bã hoặc thất thoát khi xử lý.\nĐể đánh giá hiệu quả của các chế độ vận hành, nhóm kỹ thuật xây dựng bốn mẻ thí nghiệm mô phỏng. Nồng độ amino acid trong dịch thành phẩm được xác định bằng khối lượng amino acid thực tế thu hồi chia cho thể tích dịch thành phẩm. Khi phối trộn hoặc pha loãng các dịch thành phẩm, giả sử amino acid không tiếp tục phản ứng, không bị thất thoát và thể tích dung dịch có tính cộng được.\nBối cảnh ứng dụng enzyme protease được biên tập từ bài báo Tia Sáng đã xác minh tên bài, ngày đăng và đường dẫn.\nBảng 2. Thông số mô phỏng quá trình thủy phân phụ phẩm cá bằng enzyme protease. Yêu cầu đối với dịch phối trộn là nồng độ amino acid không thấp hơn 150 g L−1. Nồng độ amino acid mục tiêu khi pha loãng để thực hiện thí nghiệm tiếp theo là 100 g L−1.\n[Bảng 2: Mẻ P/Q/R/S — khối lượng phụ phẩm cá (kg): 100/120/80/150; hàm lượng protein (% khối lượng): 22,0/22,0/27,5/22,0; độ chuyển hóa protein (%): 75/80/90/60; hiệu suất thu hồi amino acid (%): 80/75/90/85; thể tích dịch thành phẩm (L): 120/160/100/180.]\n[Hình 2: Biểu đồ cột so sánh khối lượng phụ phẩm cá của các mẻ P, Q, R, S lần lượt 100 kg, 120 kg, 80 kg, 150 kg (trục tung 0–160 kg).]\nNguồn tham khảo: Tia Sáng: Thủy phân phụ phẩm cá tra làm phân bón hữu cơ (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẻ P và mẻ S, thu được 300 L dịch hỗn hợp."
+    },
+    {
+     "label": "B",
+     "text": "Mẻ P và mẻ R, thu được 220 L dịch hỗn hợp."
+    },
+    {
+     "label": "C",
+     "text": "Mẻ R và mẻ S, thu được 280 L dịch hỗn hợp."
+    },
+    {
+     "label": "D",
+     "text": "Mẻ Q và mẻ R, thu được 260 L dịch hỗn hợp."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mô hình phản ứng thủy phân protein và số liệu Bảng 1, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE33KHOAHOC-Q24",
+   "passage": "ỨNG DỤNG ENZYME PROTEASE CHUYỂN HÓA PHỤ PHẨM CÁ THÀNH PHÂN BÓN HỮU CƠ Trong công nghiệp chế biến cá tra và cá basa, một lượng lớn đầu cá, xương cá và các phần thịt còn sót lại được tạo ra sau quá trình sản xuất. Những phụ phẩm này chứa protein có giá trị dinh dưỡng nhưng dễ phân hủy, gây mùi và làm tăng tải lượng chất hữu cơ trong nước thải. Các nhà khoa học thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, đã phát triển quy trình sản xuất enzyme protease từ vi khuẩn Bacillus subtilis để thủy phân phụ phẩm cá, tạo nguyên liệu sản xuất phân bón hữu cơ và thức ăn chăn nuôi.\nProtease là chất xúc tác sinh học có khả năng thúc đẩy phản ứng thủy phân liên kết peptide trong phân tử protein. Khi các liên kết peptide bị phá vỡ, những chuỗi polypeptide dài được chuyển thành các peptide ngắn hơn và amino acid. Phản ứng thủy phân một liên kết peptide có thể biểu diễn tổng quát như sau: protease R1CONHR2 +H2O → R1COOH+H2NR2 Trong mô hình tính toán đơn giản hóa, protein được xem là polymer gồm các gốc amino acid có khối lượng mol trung bình 110 g mol−1. Bỏ qua ảnh hưởng của hai đầu mạch, mỗi mol gốc amino acid được chuyển hóa hoàn toàn sẽ kết hợp với một mol nước để tạo thành một mol amino acid tự do có khối lượng mol trung bình 128 g mol−1.\nĐộ chuyển hóa protein là tỉ lệ khối lượng protein ban đầu được thủy phân hoàn toàn thành amino acid. Hiệu suất thu hồi là tỉ lệ khối lượng amino acid thực tế thu được sau công đoạn lọc, tách so với lượng amino acid đã hình thành trong phản ứng. Phần amino acid không được thu hồi bị giữ lại trong bã hoặc thất thoát khi xử lý.\nĐể đánh giá hiệu quả của các chế độ vận hành, nhóm kỹ thuật xây dựng bốn mẻ thí nghiệm mô phỏng. Nồng độ amino acid trong dịch thành phẩm được xác định bằng khối lượng amino acid thực tế thu hồi chia cho thể tích dịch thành phẩm. Khi phối trộn hoặc pha loãng các dịch thành phẩm, giả sử amino acid không tiếp tục phản ứng, không bị thất thoát và thể tích dung dịch có tính cộng được.\nBối cảnh ứng dụng enzyme protease được biên tập từ bài báo Tia Sáng đã xác minh tên bài, ngày đăng và đường dẫn.\nBảng 2. Thông số mô phỏng quá trình thủy phân phụ phẩm cá bằng enzyme protease. Yêu cầu đối với dịch phối trộn là nồng độ amino acid không thấp hơn 150 g L−1. Nồng độ amino acid mục tiêu khi pha loãng để thực hiện thí nghiệm tiếp theo là 100 g L−1.\n[Bảng 2: Mẻ P/Q/R/S — khối lượng phụ phẩm cá (kg): 100/120/80/150; hàm lượng protein (% khối lượng): 22,0/22,0/27,5/22,0; độ chuyển hóa protein (%): 75/80/90/60; hiệu suất thu hồi amino acid (%): 80/75/90/85; thể tích dịch thành phẩm (L): 120/160/100/180.]\n[Hình 2: Biểu đồ cột so sánh khối lượng phụ phẩm cá của các mẻ P, Q, R, S lần lượt 100 kg, 120 kg, 80 kg, 150 kg (trục tung 0–160 kg).]\nNguồn tham khảo: Tia Sáng: Thủy phân phụ phẩm cá tra làm phân bón hữu cơ (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mặc dù độ chuyển hóa protein và hiệu suất thu hồi của hai mẻ P và Q khác nhau, lượng amino acid thực tế thu được trên mỗi  kilôgam protein ban đầu của hai mẻ bằng nhau.",
+    "Trong mẻ R, khối lượng nước trực tiếp tham gia phản ứng  thủy phân hoàn toàn phần protein đã chuyển hóa bằng 3,60 kg.",
+    "Mẻ R và mẻ S tạo thành cùng một khối lượng amino acid trước công đoạn thu hồi, nhưng mẻ R thu hồi được nhiều amino acid  hơn mẻ S.",
+    "Nếu bổ sung vào toàn bộ dịch thành phẩm của mẻ Q một lượng nước có thể tích bằng thể tích dịch thành phẩm ban đầu thì  nồng độ amino acid sau pha loãng vẫn đạt ít nhất 60 g L−1."
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Phòng thí nghiệm sử dụng toàn bộ dịch thành phẩm của một trong bốn mẻ để pha loãng đến nồng độ amino acid mục tiêu ghi tại chú thích Bảng 1. Mục tiêu là thu được thể tích dung dịch sau pha loãng lớn nhất tính trên mỗi kilôgam phụ phẩm cá ban đầu.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết luận sau.\nĐể đạt mục tiêu đề ra, phòng thí nghiệm cần lựa chọn [[1]]. Thể tích dung dịch đạt nồng độ mục tiêu thu được trên mỗi kilôgam phụ phẩm cá ban đầu bằng [[2]]. Thể tích nước cần bổ sung vào toàn bộ dịch thành phẩm của mẻ được chọn bằng [[3]].",
+   "code": "DRIVE50DE33KHOAHOC-Q25",
+   "passage": "ỨNG DỤNG ENZYME PROTEASE CHUYỂN HÓA PHỤ PHẨM CÁ THÀNH PHÂN BÓN HỮU CƠ Trong công nghiệp chế biến cá tra và cá basa, một lượng lớn đầu cá, xương cá và các phần thịt còn sót lại được tạo ra sau quá trình sản xuất. Những phụ phẩm này chứa protein có giá trị dinh dưỡng nhưng dễ phân hủy, gây mùi và làm tăng tải lượng chất hữu cơ trong nước thải. Các nhà khoa học thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, đã phát triển quy trình sản xuất enzyme protease từ vi khuẩn Bacillus subtilis để thủy phân phụ phẩm cá, tạo nguyên liệu sản xuất phân bón hữu cơ và thức ăn chăn nuôi.\nProtease là chất xúc tác sinh học có khả năng thúc đẩy phản ứng thủy phân liên kết peptide trong phân tử protein. Khi các liên kết peptide bị phá vỡ, những chuỗi polypeptide dài được chuyển thành các peptide ngắn hơn và amino acid. Phản ứng thủy phân một liên kết peptide có thể biểu diễn tổng quát như sau: protease R1CONHR2 +H2O → R1COOH+H2NR2 Trong mô hình tính toán đơn giản hóa, protein được xem là polymer gồm các gốc amino acid có khối lượng mol trung bình 110 g mol−1. Bỏ qua ảnh hưởng của hai đầu mạch, mỗi mol gốc amino acid được chuyển hóa hoàn toàn sẽ kết hợp với một mol nước để tạo thành một mol amino acid tự do có khối lượng mol trung bình 128 g mol−1.\nĐộ chuyển hóa protein là tỉ lệ khối lượng protein ban đầu được thủy phân hoàn toàn thành amino acid. Hiệu suất thu hồi là tỉ lệ khối lượng amino acid thực tế thu được sau công đoạn lọc, tách so với lượng amino acid đã hình thành trong phản ứng. Phần amino acid không được thu hồi bị giữ lại trong bã hoặc thất thoát khi xử lý.\nĐể đánh giá hiệu quả của các chế độ vận hành, nhóm kỹ thuật xây dựng bốn mẻ thí nghiệm mô phỏng. Nồng độ amino acid trong dịch thành phẩm được xác định bằng khối lượng amino acid thực tế thu hồi chia cho thể tích dịch thành phẩm. Khi phối trộn hoặc pha loãng các dịch thành phẩm, giả sử amino acid không tiếp tục phản ứng, không bị thất thoát và thể tích dung dịch có tính cộng được.\nBối cảnh ứng dụng enzyme protease được biên tập từ bài báo Tia Sáng đã xác minh tên bài, ngày đăng và đường dẫn.\nBảng 2. Thông số mô phỏng quá trình thủy phân phụ phẩm cá bằng enzyme protease. Yêu cầu đối với dịch phối trộn là nồng độ amino acid không thấp hơn 150 g L−1. Nồng độ amino acid mục tiêu khi pha loãng để thực hiện thí nghiệm tiếp theo là 100 g L−1.\n[Bảng 2: Mẻ P/Q/R/S — khối lượng phụ phẩm cá (kg): 100/120/80/150; hàm lượng protein (% khối lượng): 22,0/22,0/27,5/22,0; độ chuyển hóa protein (%): 75/80/90/60; hiệu suất thu hồi amino acid (%): 80/75/90/85; thể tích dịch thành phẩm (L): 120/160/100/180.]\n[Hình 2: Biểu đồ cột so sánh khối lượng phụ phẩm cá của các mẻ P, Q, R, S lần lượt 100 kg, 120 kg, 80 kg, 150 kg (trục tung 0–160 kg).]\nNguồn tham khảo: Tia Sáng: Thủy phân phụ phẩm cá tra làm phân bón hữu cơ (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "mẻ R",
+    "mẻ S",
+    "2,592 L kg^-1",
+    "2,304 L kg^-1",
+    "107,36 L"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu sử dụng tảo làm nguyên liệu sản xuất diesel sinh học. Nhận định nào mô tả đúng nhất mối liên hệ giữa quá trình sinh trưởng của tảo và quá trình tạo nhiên liệu?",
+   "code": "DRIVE50DE33KHOAHOC-Q26",
+   "passage": "CHUYỂN HÓA SINH KHỐI TẢO THÀNH NHIÊN LIỆU DIESEL SINH HỌC Tảo là nhóm sinh vật có khả năng quang hợp, hấp thụ carbon dioxide và chuyển hóa năng lượng ánh sáng thành năng lượng hóa học tích lũy trong sinh khối. Nhờ tốc độ sinh trưởng tương đối nhanh và khả năng tích lũy lipid ở một số chủng, tảo được xem là nguồn nguyên liệu tiềm năng để sản xuất nhiên liệu sinh học. Năm 2024, Tia Sáng giới thiệu dự án REFAB – Năng lượng tái tạo từ sinh khối tảo – do các nhà khoa học thuộc Viện Công nghệ và Môi trường và Đại học Công nghiệp Thành phố Hồ Chí Minh thực hiện. Mục tiêu của dự án là phát triển quy trình chuyển hóa sinh khối tảo thành diesel sinh học nhằm giảm sự phụ thuộc vào nhiên liệu hóa thạch. Quy trình cơ bản gồm nuôi cấy tảo, thu hoạch, tách lipid và chuyển hóa lipid thành nhiên liệu. Tuy nhiên, dầu thô thu được sau khi chiết xuất chưa phải là sản phẩm diesel tinh khiết. Vì vậy, cần phối hợp các công đoạn phân tách, lọc, xử lý nhiệt và sử dụng xúc tác để nâng cao hiệu suất thu hồi. Một phản ứng quan trọng trong sản xuất diesel sinh học là phản ứng chuyển ester của triglyceride với methanol, tạo thành methyl ester của acid béo và glycerol. Để đơn giản hóa tính toán, giả sử triglyceride trong dầu tảo được mô hình hóa bằng triolein:\nC57H104O6 +3CH3OH→3C19H36O2 +C3H8O3 Trong đó, methyl oleate là một thành phần đại diện của diesel sinh học. Khối lượng mol được lấy lần lượt là: triolein 885,5 g mol−1, methanol 32,04 g mol−1 và methyl oleate 296,5 g mol−1. Phản ứng cho thấy một mol triglyceride cần ba mol methanol và tạo ba mol methyl ester. Trong sản xuất thực tế, lượng lipid thu được phụ thuộc hàm lượng lipid trong tảo và hiệu suất chiết xuất; lượng ester thu được còn phụ thuộc hiệu suất chuyển hóa và hiệu suất tinh chế. Vì vậy, không thể lấy trực tiếp khối lượng sinh khối nhân với hàm lượng lipid để xác định khối lượng diesel cuối cùng. Một yếu tố khác cần quan tâm là lượng methanol: nếu lượng methanol cấp nhỏ hơn lượng cần theo phương trình thì methanol trở thành chất giới hạn, làm giảm lượng sản phẩm tối đa. Các mẻ mô phỏng dưới đây được sử dụng để đánh giá hiệu quả chuyển hóa và thu hồi diesel sinh học.\nm_lipid = m_tảo × w_lipid × H_chiết.\nGiả sử toàn bộ lipid được mô hình hóa thành triolein, methyl oleate là sản phẩm ester đại diện, phản ứng chuyển ester theo tỷ lệ mol 1: 3 và hiệu suất tinh chế áp dụng cho lượng ester đã tạo thành.\nBảng 3. Số liệu mô phỏng các công đoạn sản xuất diesel sinh học từ sinh khối tảo.\n[Bảng 3: Chủng A/B/C/D — sinh khối khô (kg): 1,00/1,20/1,50/1,60; hàm lượng lipid (%): 25/30/28/32; hiệu suất chiết lipid (%): 80/85/90/90; hiệu suất chuyển ester (%): 90/92/88/95; methanol cấp (g): 80/100/120/160; hiệu suất tinh chế (%): 90/92/90/92.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất chiết lipid của các chủng A, B, C, D lần lượt 80%, 85%, 90%, 90% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “Ước mơ nhiên liệu sinh học từ sinh khối tảo” (1/1/2024). https://tiasang.com.vn/uoc-mo-nhien-lieu-sinh-hoc-tu-sinh-khoi-tao-5035392.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tảo trực tiếp chuyển toàn bộ carbon dioxide thành methanol mà không cần quá trình xử lý sinh khối."
+    },
+    {
+     "label": "B",
+     "text": "Tảo chỉ có vai trò làm chất xúc tác, không đóng góp nguyên liệu carbon cho nhiên liệu."
+    },
+    {
+     "label": "C",
+     "text": "Tảo quang hợp tạo sinh khối, trong đó lipid được tách chiết và chuyển hóa thành nhiên liệu qua các công đoạn hóa học."
+    },
+    {
+     "label": "D",
+     "text": "Lượng diesel thu được luôn bằng khối lượng sinh khối khô vì toàn bộ sinh khối chuyển thành ester."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong chủng C, khối lượng lipid thực tế thu được sau công đoạn chiết xuất gần nhất bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q27",
+   "passage": "CHUYỂN HÓA SINH KHỐI TẢO THÀNH NHIÊN LIỆU DIESEL SINH HỌC Tảo là nhóm sinh vật có khả năng quang hợp, hấp thụ carbon dioxide và chuyển hóa năng lượng ánh sáng thành năng lượng hóa học tích lũy trong sinh khối. Nhờ tốc độ sinh trưởng tương đối nhanh và khả năng tích lũy lipid ở một số chủng, tảo được xem là nguồn nguyên liệu tiềm năng để sản xuất nhiên liệu sinh học. Năm 2024, Tia Sáng giới thiệu dự án REFAB – Năng lượng tái tạo từ sinh khối tảo – do các nhà khoa học thuộc Viện Công nghệ và Môi trường và Đại học Công nghiệp Thành phố Hồ Chí Minh thực hiện. Mục tiêu của dự án là phát triển quy trình chuyển hóa sinh khối tảo thành diesel sinh học nhằm giảm sự phụ thuộc vào nhiên liệu hóa thạch. Quy trình cơ bản gồm nuôi cấy tảo, thu hoạch, tách lipid và chuyển hóa lipid thành nhiên liệu. Tuy nhiên, dầu thô thu được sau khi chiết xuất chưa phải là sản phẩm diesel tinh khiết. Vì vậy, cần phối hợp các công đoạn phân tách, lọc, xử lý nhiệt và sử dụng xúc tác để nâng cao hiệu suất thu hồi. Một phản ứng quan trọng trong sản xuất diesel sinh học là phản ứng chuyển ester của triglyceride với methanol, tạo thành methyl ester của acid béo và glycerol. Để đơn giản hóa tính toán, giả sử triglyceride trong dầu tảo được mô hình hóa bằng triolein:\nC57H104O6 +3CH3OH→3C19H36O2 +C3H8O3 Trong đó, methyl oleate là một thành phần đại diện của diesel sinh học. Khối lượng mol được lấy lần lượt là: triolein 885,5 g mol−1, methanol 32,04 g mol−1 và methyl oleate 296,5 g mol−1. Phản ứng cho thấy một mol triglyceride cần ba mol methanol và tạo ba mol methyl ester. Trong sản xuất thực tế, lượng lipid thu được phụ thuộc hàm lượng lipid trong tảo và hiệu suất chiết xuất; lượng ester thu được còn phụ thuộc hiệu suất chuyển hóa và hiệu suất tinh chế. Vì vậy, không thể lấy trực tiếp khối lượng sinh khối nhân với hàm lượng lipid để xác định khối lượng diesel cuối cùng. Một yếu tố khác cần quan tâm là lượng methanol: nếu lượng methanol cấp nhỏ hơn lượng cần theo phương trình thì methanol trở thành chất giới hạn, làm giảm lượng sản phẩm tối đa. Các mẻ mô phỏng dưới đây được sử dụng để đánh giá hiệu quả chuyển hóa và thu hồi diesel sinh học.\nm_lipid = m_tảo × w_lipid × H_chiết.\nGiả sử toàn bộ lipid được mô hình hóa thành triolein, methyl oleate là sản phẩm ester đại diện, phản ứng chuyển ester theo tỷ lệ mol 1: 3 và hiệu suất tinh chế áp dụng cho lượng ester đã tạo thành.\nBảng 3. Số liệu mô phỏng các công đoạn sản xuất diesel sinh học từ sinh khối tảo.\n[Bảng 3: Chủng A/B/C/D — sinh khối khô (kg): 1,00/1,20/1,50/1,60; hàm lượng lipid (%): 25/30/28/32; hiệu suất chiết lipid (%): 80/85/90/90; hiệu suất chuyển ester (%): 90/92/88/95; methanol cấp (g): 80/100/120/160; hiệu suất tinh chế (%): 90/92/90/92.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất chiết lipid của các chủng A, B, C, D lần lượt 80%, 85%, 90%, 90% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “Ước mơ nhiên liệu sinh học từ sinh khối tảo” (1/1/2024). https://tiasang.com.vn/uoc-mo-nhien-lieu-sinh-hoc-tu-sinh-khoi-tao-5035392.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "306,0 g."
+    },
+    {
+     "label": "B",
+     "text": "460,8 g."
+    },
+    {
+     "label": "C",
+     "text": "300,7 g."
+    },
+    {
+     "label": "D",
+     "text": "378,0 g."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét chủng D. Tính khối lượng methyl oleate tinh chế thu được, biết methanol phản ứng hết theo tỷ lệ 3 mol methanol trên 1 mol triolein nếu đủ lượng; hiệu suất chuyển ester là 95% và hiệu suất tinh chế là 92%. Khối lượng sản phẩm gần nhất bằng bao nhiêu?",
+   "code": "DRIVE50DE33KHOAHOC-Q28",
+   "passage": "CHUYỂN HÓA SINH KHỐI TẢO THÀNH NHIÊN LIỆU DIESEL SINH HỌC Tảo là nhóm sinh vật có khả năng quang hợp, hấp thụ carbon dioxide và chuyển hóa năng lượng ánh sáng thành năng lượng hóa học tích lũy trong sinh khối. Nhờ tốc độ sinh trưởng tương đối nhanh và khả năng tích lũy lipid ở một số chủng, tảo được xem là nguồn nguyên liệu tiềm năng để sản xuất nhiên liệu sinh học. Năm 2024, Tia Sáng giới thiệu dự án REFAB – Năng lượng tái tạo từ sinh khối tảo – do các nhà khoa học thuộc Viện Công nghệ và Môi trường và Đại học Công nghiệp Thành phố Hồ Chí Minh thực hiện. Mục tiêu của dự án là phát triển quy trình chuyển hóa sinh khối tảo thành diesel sinh học nhằm giảm sự phụ thuộc vào nhiên liệu hóa thạch. Quy trình cơ bản gồm nuôi cấy tảo, thu hoạch, tách lipid và chuyển hóa lipid thành nhiên liệu. Tuy nhiên, dầu thô thu được sau khi chiết xuất chưa phải là sản phẩm diesel tinh khiết. Vì vậy, cần phối hợp các công đoạn phân tách, lọc, xử lý nhiệt và sử dụng xúc tác để nâng cao hiệu suất thu hồi. Một phản ứng quan trọng trong sản xuất diesel sinh học là phản ứng chuyển ester của triglyceride với methanol, tạo thành methyl ester của acid béo và glycerol. Để đơn giản hóa tính toán, giả sử triglyceride trong dầu tảo được mô hình hóa bằng triolein:\nC57H104O6 +3CH3OH→3C19H36O2 +C3H8O3 Trong đó, methyl oleate là một thành phần đại diện của diesel sinh học. Khối lượng mol được lấy lần lượt là: triolein 885,5 g mol−1, methanol 32,04 g mol−1 và methyl oleate 296,5 g mol−1. Phản ứng cho thấy một mol triglyceride cần ba mol methanol và tạo ba mol methyl ester. Trong sản xuất thực tế, lượng lipid thu được phụ thuộc hàm lượng lipid trong tảo và hiệu suất chiết xuất; lượng ester thu được còn phụ thuộc hiệu suất chuyển hóa và hiệu suất tinh chế. Vì vậy, không thể lấy trực tiếp khối lượng sinh khối nhân với hàm lượng lipid để xác định khối lượng diesel cuối cùng. Một yếu tố khác cần quan tâm là lượng methanol: nếu lượng methanol cấp nhỏ hơn lượng cần theo phương trình thì methanol trở thành chất giới hạn, làm giảm lượng sản phẩm tối đa. Các mẻ mô phỏng dưới đây được sử dụng để đánh giá hiệu quả chuyển hóa và thu hồi diesel sinh học.\nm_lipid = m_tảo × w_lipid × H_chiết.\nGiả sử toàn bộ lipid được mô hình hóa thành triolein, methyl oleate là sản phẩm ester đại diện, phản ứng chuyển ester theo tỷ lệ mol 1: 3 và hiệu suất tinh chế áp dụng cho lượng ester đã tạo thành.\nBảng 3. Số liệu mô phỏng các công đoạn sản xuất diesel sinh học từ sinh khối tảo.\n[Bảng 3: Chủng A/B/C/D — sinh khối khô (kg): 1,00/1,20/1,50/1,60; hàm lượng lipid (%): 25/30/28/32; hiệu suất chiết lipid (%): 80/85/90/90; hiệu suất chuyển ester (%): 90/92/88/95; methanol cấp (g): 80/100/120/160; hiệu suất tinh chế (%): 90/92/90/92.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất chiết lipid của các chủng A, B, C, D lần lượt 80%, 85%, 90%, 90% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “Ước mơ nhiên liệu sinh học từ sinh khối tảo” (1/1/2024). https://tiasang.com.vn/uoc-mo-nhien-lieu-sinh-hoc-tu-sinh-khoi-tao-5035392.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "300,7 g."
+    },
+    {
+     "label": "B",
+     "text": "439,7 g."
+    },
+    {
+     "label": "C",
+     "text": "460,8 g."
+    },
+    {
+     "label": "D",
+     "text": "404,6 g."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét chủng D và các điều kiện phản ứng đã cho. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE33KHOAHOC-Q29",
+   "passage": "CHUYỂN HÓA SINH KHỐI TẢO THÀNH NHIÊN LIỆU DIESEL SINH HỌC Tảo là nhóm sinh vật có khả năng quang hợp, hấp thụ carbon dioxide và chuyển hóa năng lượng ánh sáng thành năng lượng hóa học tích lũy trong sinh khối. Nhờ tốc độ sinh trưởng tương đối nhanh và khả năng tích lũy lipid ở một số chủng, tảo được xem là nguồn nguyên liệu tiềm năng để sản xuất nhiên liệu sinh học. Năm 2024, Tia Sáng giới thiệu dự án REFAB – Năng lượng tái tạo từ sinh khối tảo – do các nhà khoa học thuộc Viện Công nghệ và Môi trường và Đại học Công nghiệp Thành phố Hồ Chí Minh thực hiện. Mục tiêu của dự án là phát triển quy trình chuyển hóa sinh khối tảo thành diesel sinh học nhằm giảm sự phụ thuộc vào nhiên liệu hóa thạch. Quy trình cơ bản gồm nuôi cấy tảo, thu hoạch, tách lipid và chuyển hóa lipid thành nhiên liệu. Tuy nhiên, dầu thô thu được sau khi chiết xuất chưa phải là sản phẩm diesel tinh khiết. Vì vậy, cần phối hợp các công đoạn phân tách, lọc, xử lý nhiệt và sử dụng xúc tác để nâng cao hiệu suất thu hồi. Một phản ứng quan trọng trong sản xuất diesel sinh học là phản ứng chuyển ester của triglyceride với methanol, tạo thành methyl ester của acid béo và glycerol. Để đơn giản hóa tính toán, giả sử triglyceride trong dầu tảo được mô hình hóa bằng triolein:\nC57H104O6 +3CH3OH→3C19H36O2 +C3H8O3 Trong đó, methyl oleate là một thành phần đại diện của diesel sinh học. Khối lượng mol được lấy lần lượt là: triolein 885,5 g mol−1, methanol 32,04 g mol−1 và methyl oleate 296,5 g mol−1. Phản ứng cho thấy một mol triglyceride cần ba mol methanol và tạo ba mol methyl ester. Trong sản xuất thực tế, lượng lipid thu được phụ thuộc hàm lượng lipid trong tảo và hiệu suất chiết xuất; lượng ester thu được còn phụ thuộc hiệu suất chuyển hóa và hiệu suất tinh chế. Vì vậy, không thể lấy trực tiếp khối lượng sinh khối nhân với hàm lượng lipid để xác định khối lượng diesel cuối cùng. Một yếu tố khác cần quan tâm là lượng methanol: nếu lượng methanol cấp nhỏ hơn lượng cần theo phương trình thì methanol trở thành chất giới hạn, làm giảm lượng sản phẩm tối đa. Các mẻ mô phỏng dưới đây được sử dụng để đánh giá hiệu quả chuyển hóa và thu hồi diesel sinh học.\nm_lipid = m_tảo × w_lipid × H_chiết.\nGiả sử toàn bộ lipid được mô hình hóa thành triolein, methyl oleate là sản phẩm ester đại diện, phản ứng chuyển ester theo tỷ lệ mol 1: 3 và hiệu suất tinh chế áp dụng cho lượng ester đã tạo thành.\nBảng 3. Số liệu mô phỏng các công đoạn sản xuất diesel sinh học từ sinh khối tảo.\n[Bảng 3: Chủng A/B/C/D — sinh khối khô (kg): 1,00/1,20/1,50/1,60; hàm lượng lipid (%): 25/30/28/32; hiệu suất chiết lipid (%): 80/85/90/90; hiệu suất chuyển ester (%): 90/92/88/95; methanol cấp (g): 80/100/120/160; hiệu suất tinh chế (%): 90/92/90/92.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất chiết lipid của các chủng A, B, C, D lần lượt 80%, 85%, 90%, 90% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “Ước mơ nhiên liệu sinh học từ sinh khối tảo” (1/1/2024). https://tiasang.com.vn/uoc-mo-nhien-lieu-sinh-hoc-tu-sinh-khoi-tao-5035392.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng lipid thực tế thu hồi từ sinh khối D là 460,8 g.",
+    "Theo phương trình chuyển ester, lượng methanol cần theo lý  thuyết xấp xỉ 50,0 g; do đó lượng methanol cấp 160 g là dư.",
+    "Khối lượng methyl oleate tinh chế thu được là khoảng 439,7 g.",
+    "Sau khi tính cả hiệu suất chuyển ester và tinh chế, khối lượng  methyl oleate cuối cùng xấp xỉ 404,6 g."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét chủng C. Toàn bộ lipid thu hồi được đưa vào phản ứng chuyển ester. Methanol được cấp theo dữ liệu trong bảng, hiệu suất chuyển ester là 88% và hiệu suất tinh chế là 90%. Kéo thả các kết quả thích hợp vào chỗ trống.\nKhối lượng methanol cần theo tỷ lệ phản ứng là [[1]]. Khối lượng methanol dư sau phản ứng là [[2]]. Khối lượng methyl oleate tinh chế thu được gần nhất là [[3]].",
+   "code": "DRIVE50DE33KHOAHOC-Q30",
+   "passage": "CHUYỂN HÓA SINH KHỐI TẢO THÀNH NHIÊN LIỆU DIESEL SINH HỌC Tảo là nhóm sinh vật có khả năng quang hợp, hấp thụ carbon dioxide và chuyển hóa năng lượng ánh sáng thành năng lượng hóa học tích lũy trong sinh khối. Nhờ tốc độ sinh trưởng tương đối nhanh và khả năng tích lũy lipid ở một số chủng, tảo được xem là nguồn nguyên liệu tiềm năng để sản xuất nhiên liệu sinh học. Năm 2024, Tia Sáng giới thiệu dự án REFAB – Năng lượng tái tạo từ sinh khối tảo – do các nhà khoa học thuộc Viện Công nghệ và Môi trường và Đại học Công nghiệp Thành phố Hồ Chí Minh thực hiện. Mục tiêu của dự án là phát triển quy trình chuyển hóa sinh khối tảo thành diesel sinh học nhằm giảm sự phụ thuộc vào nhiên liệu hóa thạch. Quy trình cơ bản gồm nuôi cấy tảo, thu hoạch, tách lipid và chuyển hóa lipid thành nhiên liệu. Tuy nhiên, dầu thô thu được sau khi chiết xuất chưa phải là sản phẩm diesel tinh khiết. Vì vậy, cần phối hợp các công đoạn phân tách, lọc, xử lý nhiệt và sử dụng xúc tác để nâng cao hiệu suất thu hồi. Một phản ứng quan trọng trong sản xuất diesel sinh học là phản ứng chuyển ester của triglyceride với methanol, tạo thành methyl ester của acid béo và glycerol. Để đơn giản hóa tính toán, giả sử triglyceride trong dầu tảo được mô hình hóa bằng triolein:\nC57H104O6 +3CH3OH→3C19H36O2 +C3H8O3 Trong đó, methyl oleate là một thành phần đại diện của diesel sinh học. Khối lượng mol được lấy lần lượt là: triolein 885,5 g mol−1, methanol 32,04 g mol−1 và methyl oleate 296,5 g mol−1. Phản ứng cho thấy một mol triglyceride cần ba mol methanol và tạo ba mol methyl ester. Trong sản xuất thực tế, lượng lipid thu được phụ thuộc hàm lượng lipid trong tảo và hiệu suất chiết xuất; lượng ester thu được còn phụ thuộc hiệu suất chuyển hóa và hiệu suất tinh chế. Vì vậy, không thể lấy trực tiếp khối lượng sinh khối nhân với hàm lượng lipid để xác định khối lượng diesel cuối cùng. Một yếu tố khác cần quan tâm là lượng methanol: nếu lượng methanol cấp nhỏ hơn lượng cần theo phương trình thì methanol trở thành chất giới hạn, làm giảm lượng sản phẩm tối đa. Các mẻ mô phỏng dưới đây được sử dụng để đánh giá hiệu quả chuyển hóa và thu hồi diesel sinh học.\nm_lipid = m_tảo × w_lipid × H_chiết.\nGiả sử toàn bộ lipid được mô hình hóa thành triolein, methyl oleate là sản phẩm ester đại diện, phản ứng chuyển ester theo tỷ lệ mol 1: 3 và hiệu suất tinh chế áp dụng cho lượng ester đã tạo thành.\nBảng 3. Số liệu mô phỏng các công đoạn sản xuất diesel sinh học từ sinh khối tảo.\n[Bảng 3: Chủng A/B/C/D — sinh khối khô (kg): 1,00/1,20/1,50/1,60; hàm lượng lipid (%): 25/30/28/32; hiệu suất chiết lipid (%): 80/85/90/90; hiệu suất chuyển ester (%): 90/92/88/95; methanol cấp (g): 80/100/120/160; hiệu suất tinh chế (%): 90/92/90/92.]\n[Hình 3: Biểu đồ cột so sánh hiệu suất chiết lipid của các chủng A, B, C, D lần lượt 80%, 85%, 90%, 90% (trục tung 0–100%).]\nNguồn tham khảo: Tia Sáng: “Ước mơ nhiên liệu sinh học từ sinh khối tảo” (1/1/2024). https://tiasang.com.vn/uoc-mo-nhien-lieu-sinh-hoc-tu-sinh-khoi-tao-5035392.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "41,0 g",
+    "79,0 g",
+    "300,7 g",
+    "50,0 g",
+    "120,0 g",
+    "334,1 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Nguyên nhân chính khiến năng lượng giảm dần qua các bậc dinh dưỡng là",
+   "code": "DRIVE50DE33KHOAHOC-Q31",
+   "passage": "NĂNG LƯỢNG TRONG CHUỖI THỨC ĂN: TỪ CỎ ĐẾN BÒ VÀ NGƯỜI Trong chuỗi thức ăn, năng lượng không được chuyển nguyên vẹn từ loài này sang loài khác. Khi cỏ được bò ăn rồi bò trở thành thức ăn cho người, mỗi lần chuyển bậc phần lớn năng lượng bị hao hụt qua tiêu hóa, vận động và tỏa nhiệt. Mặt khác, chăn thả được quản lí hợp lí có thể giúp duy trì đồng cỏ, kích thích thực vật tái sinh, phân phối chất dinh dưỡng qua phân thải và thúc đẩy hệ rễ phát triển nên góp phần tích lũy carbon trong đất. Số liệu mô phỏng cho một hệ chăn thả ở Bảng 1.\nNăng lượng đi vào hệ sinh thái chủ yếu là năng lượng ánh sáng, được sinh vật sản xuất chuyển thành năng lượng hóa học trong chất hữu cơ. Khi chuyển từ bậc dinh dưỡng này sang bậc kế tiếp, phần lớn năng lượng bị mất đi do hô hấp, sinh nhiệt, chất thải và phần không được sử dụng. Hiệu suất sinh thái, tức tỉ lệ năng lượng được tích lũy ở bậc sau so với bậc trước, thường chỉ khoảng một phần mười, nên chuỗi thức ăn thường không quá dài.\nHệ quả là sinh khối và năng lượng của các bậc dinh dưỡng giảm dần theo hình tháp. Một người ăn thịt bò nhận năng lượng đã qua nhiều khâu hao hụt: cỏ quang hợp, bò ăn cỏ, rồi người ăn bò. Ăn trực tiếp thực vật thì rút ngắn chuỗi, nhưng không có nghĩa là mọi trường hợp đều tốt hơn, vì còn các yếu tố dinh dưỡng, văn hóa và kinh tế. Đối với bài toán năng lượng, ta chỉ xét tính toán theo hiệu suất chuyển hóa giữa các bậc. Dữ liệu dưới đây là mô phỏng để luyện tính toán.\nĐể tính năng lượng ở mỗi bậc, ta nhân năng lượng của bậc trước với hiệu suất sinh thái. Nếu hiệu suất khác nhau giữa các bậc thì phải tính từng bước. Cần phân biệt năng lượng đồng hóa, tức phần được cơ thể hấp thụ, với phần thải ra qua phân. Phần đồng hóa lại bị\nchia thành năng lượng dùng cho hô hấp và năng lượng dùng cho sinh trưởng; chỉ phần sinh trưởng mới trở thành sinh khối mà bậc sau có thể sử dụng.\nSố liệu ở Bảng 1 do người biên soạn đặt ra, không phải số đo thực tế.\nBảng 1. Năng lượng tích lũy ở mỗi bậc (số liệu mô phỏng).\n[Bảng 1: Năng lượng tích lũy (kcal/ha/năm) — Cỏ (sinh vật sản xuất): 50 000; Bò: 4000; Người: 360.]\nNguồn tham khảo: Tia Sáng: “Tính đúng - sai của việc ăn thịt”\nhttps://tiasang.com.vn/tinh-dung-sai-cua-viec-an-thit-5074556.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "năng lượng được chuyển hoàn toàn thành sinh khối ở bậc sau"
+    },
+    {
+     "label": "B",
+     "text": "phần lớn năng lượng bị mất qua hô hấp, tỏa nhiệt và chất thải không đồng hóa"
+    },
+    {
+     "label": "C",
+     "text": "sinh vật bậc sau luôn quang hợp được"
+    },
+    {
+     "label": "D",
+     "text": "cỏ không chứa năng lượng hóa học"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, hiệu suất chuyển hóa năng lượng từ bò sang người là",
+   "code": "DRIVE50DE33KHOAHOC-Q32",
+   "passage": "NĂNG LƯỢNG TRONG CHUỖI THỨC ĂN: TỪ CỎ ĐẾN BÒ VÀ NGƯỜI Trong chuỗi thức ăn, năng lượng không được chuyển nguyên vẹn từ loài này sang loài khác. Khi cỏ được bò ăn rồi bò trở thành thức ăn cho người, mỗi lần chuyển bậc phần lớn năng lượng bị hao hụt qua tiêu hóa, vận động và tỏa nhiệt. Mặt khác, chăn thả được quản lí hợp lí có thể giúp duy trì đồng cỏ, kích thích thực vật tái sinh, phân phối chất dinh dưỡng qua phân thải và thúc đẩy hệ rễ phát triển nên góp phần tích lũy carbon trong đất. Số liệu mô phỏng cho một hệ chăn thả ở Bảng 1.\nNăng lượng đi vào hệ sinh thái chủ yếu là năng lượng ánh sáng, được sinh vật sản xuất chuyển thành năng lượng hóa học trong chất hữu cơ. Khi chuyển từ bậc dinh dưỡng này sang bậc kế tiếp, phần lớn năng lượng bị mất đi do hô hấp, sinh nhiệt, chất thải và phần không được sử dụng. Hiệu suất sinh thái, tức tỉ lệ năng lượng được tích lũy ở bậc sau so với bậc trước, thường chỉ khoảng một phần mười, nên chuỗi thức ăn thường không quá dài.\nHệ quả là sinh khối và năng lượng của các bậc dinh dưỡng giảm dần theo hình tháp. Một người ăn thịt bò nhận năng lượng đã qua nhiều khâu hao hụt: cỏ quang hợp, bò ăn cỏ, rồi người ăn bò. Ăn trực tiếp thực vật thì rút ngắn chuỗi, nhưng không có nghĩa là mọi trường hợp đều tốt hơn, vì còn các yếu tố dinh dưỡng, văn hóa và kinh tế. Đối với bài toán năng lượng, ta chỉ xét tính toán theo hiệu suất chuyển hóa giữa các bậc. Dữ liệu dưới đây là mô phỏng để luyện tính toán.\nĐể tính năng lượng ở mỗi bậc, ta nhân năng lượng của bậc trước với hiệu suất sinh thái. Nếu hiệu suất khác nhau giữa các bậc thì phải tính từng bước. Cần phân biệt năng lượng đồng hóa, tức phần được cơ thể hấp thụ, với phần thải ra qua phân. Phần đồng hóa lại bị\nchia thành năng lượng dùng cho hô hấp và năng lượng dùng cho sinh trưởng; chỉ phần sinh trưởng mới trở thành sinh khối mà bậc sau có thể sử dụng.\nSố liệu ở Bảng 1 do người biên soạn đặt ra, không phải số đo thực tế.\nBảng 1. Năng lượng tích lũy ở mỗi bậc (số liệu mô phỏng).\n[Bảng 1: Năng lượng tích lũy (kcal/ha/năm) — Cỏ (sinh vật sản xuất): 50 000; Bò: 4000; Người: 360.]\nNguồn tham khảo: Tia Sáng: “Tính đúng - sai của việc ăn thịt”\nhttps://tiasang.com.vn/tinh-dung-sai-cua-viec-an-thit-5074556.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "90%"
+    },
+    {
+     "label": "B",
+     "text": "0,9%"
+    },
+    {
+     "label": "C",
+     "text": "7,2%"
+    },
+    {
+     "label": "D",
+     "text": "9%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nCỏ là sinh vật [[1]]. Bò ăn cỏ là sinh vật tiêu thụ bậc [[2]]. Người ăn thịt bò là sinh vật tiêu thụ bậc [[3]].",
+   "code": "DRIVE50DE33KHOAHOC-Q33",
+   "passage": "NĂNG LƯỢNG TRONG CHUỖI THỨC ĂN: TỪ CỎ ĐẾN BÒ VÀ NGƯỜI Trong chuỗi thức ăn, năng lượng không được chuyển nguyên vẹn từ loài này sang loài khác. Khi cỏ được bò ăn rồi bò trở thành thức ăn cho người, mỗi lần chuyển bậc phần lớn năng lượng bị hao hụt qua tiêu hóa, vận động và tỏa nhiệt. Mặt khác, chăn thả được quản lí hợp lí có thể giúp duy trì đồng cỏ, kích thích thực vật tái sinh, phân phối chất dinh dưỡng qua phân thải và thúc đẩy hệ rễ phát triển nên góp phần tích lũy carbon trong đất. Số liệu mô phỏng cho một hệ chăn thả ở Bảng 1.\nNăng lượng đi vào hệ sinh thái chủ yếu là năng lượng ánh sáng, được sinh vật sản xuất chuyển thành năng lượng hóa học trong chất hữu cơ. Khi chuyển từ bậc dinh dưỡng này sang bậc kế tiếp, phần lớn năng lượng bị mất đi do hô hấp, sinh nhiệt, chất thải và phần không được sử dụng. Hiệu suất sinh thái, tức tỉ lệ năng lượng được tích lũy ở bậc sau so với bậc trước, thường chỉ khoảng một phần mười, nên chuỗi thức ăn thường không quá dài.\nHệ quả là sinh khối và năng lượng của các bậc dinh dưỡng giảm dần theo hình tháp. Một người ăn thịt bò nhận năng lượng đã qua nhiều khâu hao hụt: cỏ quang hợp, bò ăn cỏ, rồi người ăn bò. Ăn trực tiếp thực vật thì rút ngắn chuỗi, nhưng không có nghĩa là mọi trường hợp đều tốt hơn, vì còn các yếu tố dinh dưỡng, văn hóa và kinh tế. Đối với bài toán năng lượng, ta chỉ xét tính toán theo hiệu suất chuyển hóa giữa các bậc. Dữ liệu dưới đây là mô phỏng để luyện tính toán.\nĐể tính năng lượng ở mỗi bậc, ta nhân năng lượng của bậc trước với hiệu suất sinh thái. Nếu hiệu suất khác nhau giữa các bậc thì phải tính từng bước. Cần phân biệt năng lượng đồng hóa, tức phần được cơ thể hấp thụ, với phần thải ra qua phân. Phần đồng hóa lại bị\nchia thành năng lượng dùng cho hô hấp và năng lượng dùng cho sinh trưởng; chỉ phần sinh trưởng mới trở thành sinh khối mà bậc sau có thể sử dụng.\nSố liệu ở Bảng 1 do người biên soạn đặt ra, không phải số đo thực tế.\nBảng 1. Năng lượng tích lũy ở mỗi bậc (số liệu mô phỏng).\n[Bảng 1: Năng lượng tích lũy (kcal/ha/năm) — Cỏ (sinh vật sản xuất): 50 000; Bò: 4000; Người: 360.]\nNguồn tham khảo: Tia Sáng: “Tính đúng - sai của việc ăn thịt”\nhttps://tiasang.com.vn/tinh-dung-sai-cua-viec-an-thit-5074556.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "sản xuất",
+    "phân giải",
+    "1",
+    "2",
+    "3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE33KHOAHOC-Q34",
+   "passage": "NĂNG LƯỢNG TRONG CHUỖI THỨC ĂN: TỪ CỎ ĐẾN BÒ VÀ NGƯỜI Trong chuỗi thức ăn, năng lượng không được chuyển nguyên vẹn từ loài này sang loài khác. Khi cỏ được bò ăn rồi bò trở thành thức ăn cho người, mỗi lần chuyển bậc phần lớn năng lượng bị hao hụt qua tiêu hóa, vận động và tỏa nhiệt. Mặt khác, chăn thả được quản lí hợp lí có thể giúp duy trì đồng cỏ, kích thích thực vật tái sinh, phân phối chất dinh dưỡng qua phân thải và thúc đẩy hệ rễ phát triển nên góp phần tích lũy carbon trong đất. Số liệu mô phỏng cho một hệ chăn thả ở Bảng 1.\nNăng lượng đi vào hệ sinh thái chủ yếu là năng lượng ánh sáng, được sinh vật sản xuất chuyển thành năng lượng hóa học trong chất hữu cơ. Khi chuyển từ bậc dinh dưỡng này sang bậc kế tiếp, phần lớn năng lượng bị mất đi do hô hấp, sinh nhiệt, chất thải và phần không được sử dụng. Hiệu suất sinh thái, tức tỉ lệ năng lượng được tích lũy ở bậc sau so với bậc trước, thường chỉ khoảng một phần mười, nên chuỗi thức ăn thường không quá dài.\nHệ quả là sinh khối và năng lượng của các bậc dinh dưỡng giảm dần theo hình tháp. Một người ăn thịt bò nhận năng lượng đã qua nhiều khâu hao hụt: cỏ quang hợp, bò ăn cỏ, rồi người ăn bò. Ăn trực tiếp thực vật thì rút ngắn chuỗi, nhưng không có nghĩa là mọi trường hợp đều tốt hơn, vì còn các yếu tố dinh dưỡng, văn hóa và kinh tế. Đối với bài toán năng lượng, ta chỉ xét tính toán theo hiệu suất chuyển hóa giữa các bậc. Dữ liệu dưới đây là mô phỏng để luyện tính toán.\nĐể tính năng lượng ở mỗi bậc, ta nhân năng lượng của bậc trước với hiệu suất sinh thái. Nếu hiệu suất khác nhau giữa các bậc thì phải tính từng bước. Cần phân biệt năng lượng đồng hóa, tức phần được cơ thể hấp thụ, với phần thải ra qua phân. Phần đồng hóa lại bị\nchia thành năng lượng dùng cho hô hấp và năng lượng dùng cho sinh trưởng; chỉ phần sinh trưởng mới trở thành sinh khối mà bậc sau có thể sử dụng.\nSố liệu ở Bảng 1 do người biên soạn đặt ra, không phải số đo thực tế.\nBảng 1. Năng lượng tích lũy ở mỗi bậc (số liệu mô phỏng).\n[Bảng 1: Năng lượng tích lũy (kcal/ha/năm) — Cỏ (sinh vật sản xuất): 50 000; Bò: 4000; Người: 360.]\nNguồn tham khảo: Tia Sáng: “Tính đúng - sai của việc ăn thịt”\nhttps://tiasang.com.vn/tinh-dung-sai-cua-viec-an-thit-5074556.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hiệu suất chuyển hóa năng lượng từ cỏ sang bò là 8%.",
+    "Từ cỏ đến người, năng lượng hao hụt khoảng 99,28%.",
+    "Hiệu suất chuyển hóa năng lượng từ bò sang người là 90%.",
+    "Nếu người ăn trực tiếp cỏ với hiệu suất 10% thì nhận được  năng lượng gấp khoảng 1,4 lần so với khi qua bò."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà quản lí cho rằng chăn thả gia súc luôn làm tăng lượng carbon tích lũy trong đất đồng cỏ. Quan sát nào sau đây làm yếu nhất giả thuyết này?",
+   "code": "DRIVE50DE33KHOAHOC-Q35",
+   "passage": "NĂNG LƯỢNG TRONG CHUỖI THỨC ĂN: TỪ CỎ ĐẾN BÒ VÀ NGƯỜI Trong chuỗi thức ăn, năng lượng không được chuyển nguyên vẹn từ loài này sang loài khác. Khi cỏ được bò ăn rồi bò trở thành thức ăn cho người, mỗi lần chuyển bậc phần lớn năng lượng bị hao hụt qua tiêu hóa, vận động và tỏa nhiệt. Mặt khác, chăn thả được quản lí hợp lí có thể giúp duy trì đồng cỏ, kích thích thực vật tái sinh, phân phối chất dinh dưỡng qua phân thải và thúc đẩy hệ rễ phát triển nên góp phần tích lũy carbon trong đất. Số liệu mô phỏng cho một hệ chăn thả ở Bảng 1.\nNăng lượng đi vào hệ sinh thái chủ yếu là năng lượng ánh sáng, được sinh vật sản xuất chuyển thành năng lượng hóa học trong chất hữu cơ. Khi chuyển từ bậc dinh dưỡng này sang bậc kế tiếp, phần lớn năng lượng bị mất đi do hô hấp, sinh nhiệt, chất thải và phần không được sử dụng. Hiệu suất sinh thái, tức tỉ lệ năng lượng được tích lũy ở bậc sau so với bậc trước, thường chỉ khoảng một phần mười, nên chuỗi thức ăn thường không quá dài.\nHệ quả là sinh khối và năng lượng của các bậc dinh dưỡng giảm dần theo hình tháp. Một người ăn thịt bò nhận năng lượng đã qua nhiều khâu hao hụt: cỏ quang hợp, bò ăn cỏ, rồi người ăn bò. Ăn trực tiếp thực vật thì rút ngắn chuỗi, nhưng không có nghĩa là mọi trường hợp đều tốt hơn, vì còn các yếu tố dinh dưỡng, văn hóa và kinh tế. Đối với bài toán năng lượng, ta chỉ xét tính toán theo hiệu suất chuyển hóa giữa các bậc. Dữ liệu dưới đây là mô phỏng để luyện tính toán.\nĐể tính năng lượng ở mỗi bậc, ta nhân năng lượng của bậc trước với hiệu suất sinh thái. Nếu hiệu suất khác nhau giữa các bậc thì phải tính từng bước. Cần phân biệt năng lượng đồng hóa, tức phần được cơ thể hấp thụ, với phần thải ra qua phân. Phần đồng hóa lại bị\nchia thành năng lượng dùng cho hô hấp và năng lượng dùng cho sinh trưởng; chỉ phần sinh trưởng mới trở thành sinh khối mà bậc sau có thể sử dụng.\nSố liệu ở Bảng 1 do người biên soạn đặt ra, không phải số đo thực tế.\nBảng 1. Năng lượng tích lũy ở mỗi bậc (số liệu mô phỏng).\n[Bảng 1: Năng lượng tích lũy (kcal/ha/năm) — Cỏ (sinh vật sản xuất): 50 000; Bò: 4000; Người: 360.]\nNguồn tham khảo: Tia Sáng: “Tính đúng - sai của việc ăn thịt”\nhttps://tiasang.com.vn/tinh-dung-sai-cua-viec-an-thit-5074556.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cỏ mọc lại nhanh sau khi bị gặm nên sinh khối rễ tăng"
+    },
+    {
+     "label": "B",
+     "text": "Ở bãi chăn vừa phải, rễ cỏ phát triển mạnh sau mỗi lần gia súc gặm cỏ"
+    },
+    {
+     "label": "C",
+     "text": "Phân gia súc bổ sung chất hữu cơ và dinh dưỡng cho đất"
+    },
+    {
+     "label": "D",
+     "text": "Ở bãi chăn quá tải, lớp phủ cỏ và hệ rễ suy giảm, đất xói mòn và hàm lượng chất hữu cơ giảm"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Phản ứng SOS ở vi khuẩn là",
+   "code": "DRIVE50DE33KHOAHOC-Q36",
+   "passage": "PHẢN ỨNG SOS: KHI DNA BỊ TỔN THƯƠNG, TẾ BÀO TỰ SỬA CHỮA Nhà khoa học Evelyn Witkin đặt mẫu vi khuẩn E. coli dưới đèn cực tím diệt khuẩn. Hầu hết tế bào chết, chỉ bốn quần thể sống sót. Bà đặt giả thuyết rằng một đột biến đã giúp chúng kháng được tia cực tím. Qua gần nửa thế kỉ nghiên cứu, bà xác định những gene thường im lặng nhưng được kích hoạt khi DNA bị hư hỏng; hơn 40 gene như vậy khởi động một chuỗi quá trình giúp tế bào sống sót, gọi là phản ứng SOS. Để mô phỏng, một thí nghiệm dùng 5 đĩa nuôi cấy, mỗi đĩa có 2 000 000 tế bào được chiếu tia cực tím, kết quả ở Bảng 2.\nDNA thường xuyên bị tổn thương do tia tử ngoại, hóa chất hoặc sai sót khi nhân đôi. Tế bào có nhiều cơ chế sửa chữa, trong đó ở vi khuẩn có phản ứng SOS: khi DNA hư hại nghiêm trọng, protein cảm biến kích hoạt hàng loạt gene sửa chữa, đồng thời làm tế bào tạm ngừng phân chia để có thời gian khắc phục. Phản ứng này giúp vi khuẩn sống sót, nhưng một số enzyme sửa chữa trong SOS dễ gây sai sót, nên làm tăng tốc độ đột biến.\nĐiều này có ý nghĩa với kháng thuốc: một số kháng sinh làm tổn thương DNA và kích hoạt SOS, vô tình làm tăng tần số đột biến, qua đó tăng nguồn biến dị cho chọn lọc. Để nghiên cứu phản ứng SOS, người ta chiếu tia tử ngoại lên vi khuẩn với các liều khác nhau, rồi đếm tỉ lệ sống và tỉ lệ đột biến. Các tế bào thiếu gene điều hòa SOS thường nhạy cảm hơn với tia tử ngoại. Số liệu dưới đây là mô phỏng để luyện kĩ năng phân tích kết quả thí nghiệm.\nNếu tế bào không sửa chữa kịp, tổn thương DNA có thể gây chết tế bào hoặc để lại đột biến di truyền. Vì vậy, chiếu tia tử ngoại ở liều rất thấp thường ít ảnh hưởng, còn ở liều rất cao hầu hết tế bào chết. Ở vùng liều trung bình, các tế bào sống sót có tần số đột biến tăng cao. Đồ thị tỉ lệ sống theo liều chiếu của dòng bình thường và dòng khuyết tật sửa chữa vì thế có dạng khác nhau, và sự khác biệt này là cơ sở để suy luận vai trò của gene.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Ở các câu xác suất, coi số tế bào kháng trong mỗi đĩa có trung bình 0,8 và tuân theo công thức P(X=k) = e^-0,8·0,8^k/k!, lấy e^-0,8 ≈ 0,449;\ncác đĩa độc lập với nhau.\nBảng 2. Kết quả chiếu tia cực tím (số liệu mô phỏng).\n[Bảng 2: Đĩa 1/2/3/4/5 — số tế bào chiếu tia: 2 000 000 mỗi đĩa; số tế bào sống sót: 1/0/2/0/1.]\nNguồn tham khảo: Tia Sáng: “Evelyn M. Witkin - người phát hiện cơ chế tự sửa chữa của ADN” https://tiasang.com.vn/evelyn-m-witkin-nguoi-phat-hien-co-che-tu-sua-chua-cua-adn-5034574.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "sự phân chia tế bào nhanh để thay thế tế bào chết"
+    },
+    {
+     "label": "B",
+     "text": "quá trình vi khuẩn tạo bào tử để chống chịu tia cực tím"
+    },
+    {
+     "label": "C",
+     "text": "tập hợp các gene thường im lặng được kích hoạt khi DNA bị hư hỏng"
+    },
+    {
+     "label": "D",
+     "text": "quá trình tế bào chủ động gây đột biến để chết"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, tỉ lệ tế bào sống sót sau khi chiếu tia cực tím là",
+   "code": "DRIVE50DE33KHOAHOC-Q37",
+   "passage": "PHẢN ỨNG SOS: KHI DNA BỊ TỔN THƯƠNG, TẾ BÀO TỰ SỬA CHỮA Nhà khoa học Evelyn Witkin đặt mẫu vi khuẩn E. coli dưới đèn cực tím diệt khuẩn. Hầu hết tế bào chết, chỉ bốn quần thể sống sót. Bà đặt giả thuyết rằng một đột biến đã giúp chúng kháng được tia cực tím. Qua gần nửa thế kỉ nghiên cứu, bà xác định những gene thường im lặng nhưng được kích hoạt khi DNA bị hư hỏng; hơn 40 gene như vậy khởi động một chuỗi quá trình giúp tế bào sống sót, gọi là phản ứng SOS. Để mô phỏng, một thí nghiệm dùng 5 đĩa nuôi cấy, mỗi đĩa có 2 000 000 tế bào được chiếu tia cực tím, kết quả ở Bảng 2.\nDNA thường xuyên bị tổn thương do tia tử ngoại, hóa chất hoặc sai sót khi nhân đôi. Tế bào có nhiều cơ chế sửa chữa, trong đó ở vi khuẩn có phản ứng SOS: khi DNA hư hại nghiêm trọng, protein cảm biến kích hoạt hàng loạt gene sửa chữa, đồng thời làm tế bào tạm ngừng phân chia để có thời gian khắc phục. Phản ứng này giúp vi khuẩn sống sót, nhưng một số enzyme sửa chữa trong SOS dễ gây sai sót, nên làm tăng tốc độ đột biến.\nĐiều này có ý nghĩa với kháng thuốc: một số kháng sinh làm tổn thương DNA và kích hoạt SOS, vô tình làm tăng tần số đột biến, qua đó tăng nguồn biến dị cho chọn lọc. Để nghiên cứu phản ứng SOS, người ta chiếu tia tử ngoại lên vi khuẩn với các liều khác nhau, rồi đếm tỉ lệ sống và tỉ lệ đột biến. Các tế bào thiếu gene điều hòa SOS thường nhạy cảm hơn với tia tử ngoại. Số liệu dưới đây là mô phỏng để luyện kĩ năng phân tích kết quả thí nghiệm.\nNếu tế bào không sửa chữa kịp, tổn thương DNA có thể gây chết tế bào hoặc để lại đột biến di truyền. Vì vậy, chiếu tia tử ngoại ở liều rất thấp thường ít ảnh hưởng, còn ở liều rất cao hầu hết tế bào chết. Ở vùng liều trung bình, các tế bào sống sót có tần số đột biến tăng cao. Đồ thị tỉ lệ sống theo liều chiếu của dòng bình thường và dòng khuyết tật sửa chữa vì thế có dạng khác nhau, và sự khác biệt này là cơ sở để suy luận vai trò của gene.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Ở các câu xác suất, coi số tế bào kháng trong mỗi đĩa có trung bình 0,8 và tuân theo công thức P(X=k) = e^-0,8·0,8^k/k!, lấy e^-0,8 ≈ 0,449;\ncác đĩa độc lập với nhau.\nBảng 2. Kết quả chiếu tia cực tím (số liệu mô phỏng).\n[Bảng 2: Đĩa 1/2/3/4/5 — số tế bào chiếu tia: 2 000 000 mỗi đĩa; số tế bào sống sót: 1/0/2/0/1.]\nNguồn tham khảo: Tia Sáng: “Evelyn M. Witkin - người phát hiện cơ chế tự sửa chữa của ADN” https://tiasang.com.vn/evelyn-m-witkin-nguoi-phat-hien-co-che-tu-sua-chua-cua-adn-5034574.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2×10^-7"
+    },
+    {
+     "label": "B",
+     "text": "4×10^-6"
+    },
+    {
+     "label": "C",
+     "text": "4×10^-7"
+    },
+    {
+     "label": "D",
+     "text": "8×10^-7"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào ngữ liệu và phần lưu ý (số tế bào kháng trong một đĩa có trung bình 0,8), hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE33KHOAHOC-Q38",
+   "passage": "PHẢN ỨNG SOS: KHI DNA BỊ TỔN THƯƠNG, TẾ BÀO TỰ SỬA CHỮA Nhà khoa học Evelyn Witkin đặt mẫu vi khuẩn E. coli dưới đèn cực tím diệt khuẩn. Hầu hết tế bào chết, chỉ bốn quần thể sống sót. Bà đặt giả thuyết rằng một đột biến đã giúp chúng kháng được tia cực tím. Qua gần nửa thế kỉ nghiên cứu, bà xác định những gene thường im lặng nhưng được kích hoạt khi DNA bị hư hỏng; hơn 40 gene như vậy khởi động một chuỗi quá trình giúp tế bào sống sót, gọi là phản ứng SOS. Để mô phỏng, một thí nghiệm dùng 5 đĩa nuôi cấy, mỗi đĩa có 2 000 000 tế bào được chiếu tia cực tím, kết quả ở Bảng 2.\nDNA thường xuyên bị tổn thương do tia tử ngoại, hóa chất hoặc sai sót khi nhân đôi. Tế bào có nhiều cơ chế sửa chữa, trong đó ở vi khuẩn có phản ứng SOS: khi DNA hư hại nghiêm trọng, protein cảm biến kích hoạt hàng loạt gene sửa chữa, đồng thời làm tế bào tạm ngừng phân chia để có thời gian khắc phục. Phản ứng này giúp vi khuẩn sống sót, nhưng một số enzyme sửa chữa trong SOS dễ gây sai sót, nên làm tăng tốc độ đột biến.\nĐiều này có ý nghĩa với kháng thuốc: một số kháng sinh làm tổn thương DNA và kích hoạt SOS, vô tình làm tăng tần số đột biến, qua đó tăng nguồn biến dị cho chọn lọc. Để nghiên cứu phản ứng SOS, người ta chiếu tia tử ngoại lên vi khuẩn với các liều khác nhau, rồi đếm tỉ lệ sống và tỉ lệ đột biến. Các tế bào thiếu gene điều hòa SOS thường nhạy cảm hơn với tia tử ngoại. Số liệu dưới đây là mô phỏng để luyện kĩ năng phân tích kết quả thí nghiệm.\nNếu tế bào không sửa chữa kịp, tổn thương DNA có thể gây chết tế bào hoặc để lại đột biến di truyền. Vì vậy, chiếu tia tử ngoại ở liều rất thấp thường ít ảnh hưởng, còn ở liều rất cao hầu hết tế bào chết. Ở vùng liều trung bình, các tế bào sống sót có tần số đột biến tăng cao. Đồ thị tỉ lệ sống theo liều chiếu của dòng bình thường và dòng khuyết tật sửa chữa vì thế có dạng khác nhau, và sự khác biệt này là cơ sở để suy luận vai trò của gene.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Ở các câu xác suất, coi số tế bào kháng trong mỗi đĩa có trung bình 0,8 và tuân theo công thức P(X=k) = e^-0,8·0,8^k/k!, lấy e^-0,8 ≈ 0,449;\ncác đĩa độc lập với nhau.\nBảng 2. Kết quả chiếu tia cực tím (số liệu mô phỏng).\n[Bảng 2: Đĩa 1/2/3/4/5 — số tế bào chiếu tia: 2 000 000 mỗi đĩa; số tế bào sống sót: 1/0/2/0/1.]\nNguồn tham khảo: Tia Sáng: “Evelyn M. Witkin - người phát hiện cơ chế tự sửa chữa của ADN” https://tiasang.com.vn/evelyn-m-witkin-nguoi-phat-hien-co-che-tu-sua-chua-cua-adn-5034574.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất một tế bào được chọn ngẫu nhiên là tế bào sống sót là  4 × 10−7.",
+    "Xác suất một đĩa không có tế bào kháng nào xấp xỉ 0,45.",
+    "Số tế bào kháng kì vọng trên một đĩa là 0,8.",
+    "Xác suất một đĩa có ít nhất một tế bào kháng xấp xỉ 0,8."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Với 5 đĩa độc lập, xác suất có đúng 2 đĩa có ít nhất một tế bào kháng xấp xỉ",
+   "code": "DRIVE50DE33KHOAHOC-Q39",
+   "passage": "PHẢN ỨNG SOS: KHI DNA BỊ TỔN THƯƠNG, TẾ BÀO TỰ SỬA CHỮA Nhà khoa học Evelyn Witkin đặt mẫu vi khuẩn E. coli dưới đèn cực tím diệt khuẩn. Hầu hết tế bào chết, chỉ bốn quần thể sống sót. Bà đặt giả thuyết rằng một đột biến đã giúp chúng kháng được tia cực tím. Qua gần nửa thế kỉ nghiên cứu, bà xác định những gene thường im lặng nhưng được kích hoạt khi DNA bị hư hỏng; hơn 40 gene như vậy khởi động một chuỗi quá trình giúp tế bào sống sót, gọi là phản ứng SOS. Để mô phỏng, một thí nghiệm dùng 5 đĩa nuôi cấy, mỗi đĩa có 2 000 000 tế bào được chiếu tia cực tím, kết quả ở Bảng 2.\nDNA thường xuyên bị tổn thương do tia tử ngoại, hóa chất hoặc sai sót khi nhân đôi. Tế bào có nhiều cơ chế sửa chữa, trong đó ở vi khuẩn có phản ứng SOS: khi DNA hư hại nghiêm trọng, protein cảm biến kích hoạt hàng loạt gene sửa chữa, đồng thời làm tế bào tạm ngừng phân chia để có thời gian khắc phục. Phản ứng này giúp vi khuẩn sống sót, nhưng một số enzyme sửa chữa trong SOS dễ gây sai sót, nên làm tăng tốc độ đột biến.\nĐiều này có ý nghĩa với kháng thuốc: một số kháng sinh làm tổn thương DNA và kích hoạt SOS, vô tình làm tăng tần số đột biến, qua đó tăng nguồn biến dị cho chọn lọc. Để nghiên cứu phản ứng SOS, người ta chiếu tia tử ngoại lên vi khuẩn với các liều khác nhau, rồi đếm tỉ lệ sống và tỉ lệ đột biến. Các tế bào thiếu gene điều hòa SOS thường nhạy cảm hơn với tia tử ngoại. Số liệu dưới đây là mô phỏng để luyện kĩ năng phân tích kết quả thí nghiệm.\nNếu tế bào không sửa chữa kịp, tổn thương DNA có thể gây chết tế bào hoặc để lại đột biến di truyền. Vì vậy, chiếu tia tử ngoại ở liều rất thấp thường ít ảnh hưởng, còn ở liều rất cao hầu hết tế bào chết. Ở vùng liều trung bình, các tế bào sống sót có tần số đột biến tăng cao. Đồ thị tỉ lệ sống theo liều chiếu của dòng bình thường và dòng khuyết tật sửa chữa vì thế có dạng khác nhau, và sự khác biệt này là cơ sở để suy luận vai trò của gene.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Ở các câu xác suất, coi số tế bào kháng trong mỗi đĩa có trung bình 0,8 và tuân theo công thức P(X=k) = e^-0,8·0,8^k/k!, lấy e^-0,8 ≈ 0,449;\ncác đĩa độc lập với nhau.\nBảng 2. Kết quả chiếu tia cực tím (số liệu mô phỏng).\n[Bảng 2: Đĩa 1/2/3/4/5 — số tế bào chiếu tia: 2 000 000 mỗi đĩa; số tế bào sống sót: 1/0/2/0/1.]\nNguồn tham khảo: Tia Sáng: “Evelyn M. Witkin - người phát hiện cơ chế tự sửa chữa của ADN” https://tiasang.com.vn/evelyn-m-witkin-nguoi-phat-hien-co-che-tu-sua-chua-cua-adn-5034574.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,09"
+    },
+    {
+     "label": "B",
+     "text": "0,28"
+    },
+    {
+     "label": "C",
+     "text": "0,45"
+    },
+    {
+     "label": "D",
+     "text": "0,55"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Chiếu tia UV cho 5 đĩa, mỗi đĩa 2 000 000 tế bào, số tế bào sống sót trên các đĩa là 1; 0; 2; 0; 1. Nếu tính kháng đã có sẵn từ các lần nhân đôi trước khi chiếu (kiểu 'jackpot') thì số tế bào kháng giữa các đĩa dao động rất lớn (phương sai vượt xa trung bình). Số liệu trên cho thấy",
+   "code": "DRIVE50DE33KHOAHOC-Q40",
+   "passage": "PHẢN ỨNG SOS: KHI DNA BỊ TỔN THƯƠNG, TẾ BÀO TỰ SỬA CHỮA Nhà khoa học Evelyn Witkin đặt mẫu vi khuẩn E. coli dưới đèn cực tím diệt khuẩn. Hầu hết tế bào chết, chỉ bốn quần thể sống sót. Bà đặt giả thuyết rằng một đột biến đã giúp chúng kháng được tia cực tím. Qua gần nửa thế kỉ nghiên cứu, bà xác định những gene thường im lặng nhưng được kích hoạt khi DNA bị hư hỏng; hơn 40 gene như vậy khởi động một chuỗi quá trình giúp tế bào sống sót, gọi là phản ứng SOS. Để mô phỏng, một thí nghiệm dùng 5 đĩa nuôi cấy, mỗi đĩa có 2 000 000 tế bào được chiếu tia cực tím, kết quả ở Bảng 2.\nDNA thường xuyên bị tổn thương do tia tử ngoại, hóa chất hoặc sai sót khi nhân đôi. Tế bào có nhiều cơ chế sửa chữa, trong đó ở vi khuẩn có phản ứng SOS: khi DNA hư hại nghiêm trọng, protein cảm biến kích hoạt hàng loạt gene sửa chữa, đồng thời làm tế bào tạm ngừng phân chia để có thời gian khắc phục. Phản ứng này giúp vi khuẩn sống sót, nhưng một số enzyme sửa chữa trong SOS dễ gây sai sót, nên làm tăng tốc độ đột biến.\nĐiều này có ý nghĩa với kháng thuốc: một số kháng sinh làm tổn thương DNA và kích hoạt SOS, vô tình làm tăng tần số đột biến, qua đó tăng nguồn biến dị cho chọn lọc. Để nghiên cứu phản ứng SOS, người ta chiếu tia tử ngoại lên vi khuẩn với các liều khác nhau, rồi đếm tỉ lệ sống và tỉ lệ đột biến. Các tế bào thiếu gene điều hòa SOS thường nhạy cảm hơn với tia tử ngoại. Số liệu dưới đây là mô phỏng để luyện kĩ năng phân tích kết quả thí nghiệm.\nNếu tế bào không sửa chữa kịp, tổn thương DNA có thể gây chết tế bào hoặc để lại đột biến di truyền. Vì vậy, chiếu tia tử ngoại ở liều rất thấp thường ít ảnh hưởng, còn ở liều rất cao hầu hết tế bào chết. Ở vùng liều trung bình, các tế bào sống sót có tần số đột biến tăng cao. Đồ thị tỉ lệ sống theo liều chiếu của dòng bình thường và dòng khuyết tật sửa chữa vì thế có dạng khác nhau, và sự khác biệt này là cơ sở để suy luận vai trò của gene.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Ở các câu xác suất, coi số tế bào kháng trong mỗi đĩa có trung bình 0,8 và tuân theo công thức P(X=k) = e^-0,8·0,8^k/k!, lấy e^-0,8 ≈ 0,449;\ncác đĩa độc lập với nhau.\nBảng 2. Kết quả chiếu tia cực tím (số liệu mô phỏng).\n[Bảng 2: Đĩa 1/2/3/4/5 — số tế bào chiếu tia: 2 000 000 mỗi đĩa; số tế bào sống sót: 1/0/2/0/1.]\nNguồn tham khảo: Tia Sáng: “Evelyn M. Witkin - người phát hiện cơ chế tự sửa chữa của ADN” https://tiasang.com.vn/evelyn-m-witkin-nguoi-phat-hien-co-che-tu-sua-chua-cua-adn-5034574.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "phương sai (0,7) xấp xỉ trung bình (0,8), phù hợp với biến dị xuất hiện ngẫu nhiên độc lập, không ủng hộ kiểu 'jackpot'"
+    },
+    {
+     "label": "B",
+     "text": "phương sai lớn gấp nhiều lần trung bình, ủng hộ kiểu 'jackpot' do kháng có sẵn từ sớm"
+    },
+    {
+     "label": "C",
+     "text": "trung bình bằng 0 nên không có tế bào nào kháng thuốc"
+    },
+    {
+     "label": "D",
+     "text": "phương sai nhỏ hơn trung bình nhiều lần, chứng tỏ mọi đĩa đều như nhau"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de33khoahoc",
+  "short_code": "DRIVE50DE33KHOAHOC",
+  "title": "Drive TSA Đề 33 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "IM",
+     "79,58 N⋅m"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "Tinh bột",
+     "Amylase",
+     "Glucose"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "mẻ R",
+     "2,592 L kg^-1",
+     "107,36 L"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "41,0 g",
+     "79,0 g",
+     "300,7 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "sản xuất",
+     "1",
+     "2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: C.\nP Theo ngữ liệu, I= U1 và Ph =I2 R.\nKhi P1 và R không đổi, tăng U làm giảm I, từ đó giảm Ph.\nĐiện trở không nhất thiết giảm khi điện áp tăng; bộ chuyển đổi vẫn có tổn thất và dòng điện một chiều vẫn gây hiệu ứng nhiệt Joule. Chọn C.",
+  "2": "Đáp án: A.\nCông suất đưa vào đường dây: P1 =0,98×100=98 MW Cường độ dòng điện: 98×106 I= =490 A 200×103 Giá trị 500 A xuất hiện nếu bỏ qua tổn thất tại bộ chuyển đổi trạm phát. Các giá trị còn lại không phù hợp với điện áp và công suất của phương án B. Chọn A.",
+  "3": "Đáp án: D.\nCông suất đưa vào đường dây:\nP1 =0,97×100=97 MW Cường độ dòng điện: 97×106 I= =485 A 200×103 Công suất hao phí trên đường dây: Ph =4852 ×15=3,528375 MW Công suất hữu ích tại trạm nhận: P2 =0,97(97−3,528375)=90,66747625 MW Hiệu suất toàn hệ thống: 90,66747625 H= ×100%≈90,67% 100 Các phương án nhiễu xuất hiện khi bỏ qua một hoặc nhiều khâu gây tổn thất năng lượng. Chọn D.",
+  "4": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Hai phương án có cùng công suất đưa vào đường dây nhưng điện áp của B gấp đôi A, nên IA =980 A=2IB. P 1 2 1 b) Sai. Hai đường dây có cùng điện trở nên h,B = () =. Ph,A 2 4\nc) Đúng. Phương án C có công suất hao phí 3,528375 MW, lớn hơn giá trị 2,401 MW của B do điện trở đường dây lớn hơn. d) Sai. Hiệu suất của B bằng 93,68702%, cao hơn hiệu suất 90,66747625% của C.",
+  "5": "Đáp án: B.\nHai phương án có cùng công suất đưa vào đường dây là 98 MW. Công suất hao phí của phương án A: Ph,A =9802 ×10=9,604 MW Công suất hao phí của phương án B: Ph,B =4902 ×10=2,401 MW Công suất hữu ích tương ứng: P2,A =0,98(98−9,604)=86,62808 MW P2,B =0,98(98−2,401)=93,68702 MW Điện năng hữu ích tăng thêm: ΔE=(93,68702−86,62808)×5=35,2947 MWh≈35,29 MWh Giá trị 36,02 MWh bỏ qua hiệu suất trạm nhận; giá trị 7,06 chỉ tương ứng với độ tăng công suất tính theo megawatt. Chọn B.",
+  "6": "Đáp án: B.\nĐộng cơ IM cần chuyển động tương đối giữa rôto và từ trường quay để tạo dòng điện cảm ứng ở chế độ kéo tải. Động cơ PMSM có rôto quay đồng bộ với từ trường stato khi vận hành ổn định. Cả hai đều cần điện năng để tạo cơ năng và hiệu suất có thể thay đổi theo chế độ tải. Chọn B.",
+  "7": "Đáp án: D.\nTốc độ đồng bộ: 60×50 ns = =1500 vòng/phút 2 Hệ số trượt ở chế độ tải cao: 1500−1410 s= ×100%=6% 1500 Giá trị 4% ứng với chế độ tải thấp. Giá trị 6,38% sử dụng sai mẫu số là tốc độ thực tế của rôto. Chọn D.",
+  "8": "Đáp án: A.\nCông suất điện đầu vào ở chế độ tải cao: 24 Pe = kW 0,88 Năng lượng tổn thất trong thời gian hoạt động:\n24 Eh = (−24) ×5≈16,36 kWh 0,88 Giá trị 14,40 kWh xuất hiện khi tính sai tổn thất bằng công suất cơ nhân với phần hiệu suất bị thiếu. Giá trị 3,27 gần bằng công suất tổn thất tính theo kilowatt, còn 136,36 kWh là điện năng đầu vào. Chọn A.",
+  "9": "Đáp án: (1) IM; (2) 79,58 N⋅m.\nỞ chế độ tải thấp, hai động cơ đều có công suất cơ 12000 W. Động cơ IM quay chậm hơn nên có mômen trên trục lớn hơn. 2π×1440 ωIM = =48π rad/s 60 12000 MIM = ≈79,58 N⋅m 48π 12000 Mômen của PMSM bằng ≈76,39 N⋅m, nhỏ hơn mômen của IM. 50π",
+  "10": "Đáp án: C.\nĐiện năng tiêu thụ mỗi ngày của động cơ IM: 12 24 EIM = ×3+ ×5≈181,36 kWh 0,80 0,88 Điện năng tiêu thụ mỗi ngày của động cơ PMSM: 12 24 EPMSM = ×3+ ×5≈167,66 kWh 0,90 0,94 Sử dụng các giá trị chưa làm tròn để tính điện năng tiết kiệm: 12 12 24 24 ΔE=3 (−) +5 (−) ≈13,70 kWh 0,80 0,90 0,88 0,94 Giá trị 8,70 kWh chỉ tính phần tiết kiệm ở chế độ tải cao. Không thể tính điện năng tiết kiệm chính xác bằng cách nhân trực tiếp công suất cơ với chênh lệch hiệu suất. Chọn C.",
+  "11": "Đáp án: D.\nỞ trạng thái siêu dẫn, điện trở gần như bằng không nên tổn thất nhiệt Joule trong cuộn dây rất nhỏ. Tuy nhiên, hệ thống làm lạnh và thiết bị phụ trợ vẫn cần điện năng. Cuộn dây có dòng điện không đổi vẫn tích trữ năng lượng từ trường. Khi xả sự cố, năng lượng chuyển thành nhiệt chứ không tự biến mất. Chọn D.",
+  "12": "Đáp án: B.\nĐiện áp nạp của cuộn C: 4×3500 Un = =70 V 200 Công suất điện tức thời đạt cực đại khi dòng điện đạt giá trị lớn nhất: Pmax =70×3500=245000 W=245 kW Giá trị 122,5 kW là công suất trung bình đưa vào cuộn dây trong quá trình nạp tuyến tính. Hiệu suất bộ nguồn không được nhân vào điện áp và công suất xác định trực tiếp tại cuộn dây. Chọn B.",
+  "13": "Đáp án: A.\nBước 1. Năng lượng từ trường tích trữ trong cuộn B: 1 W= ×3×40002 =24 MJ 2 Bước 2. Điện năng lấy từ lưới để nạp cuộn nam châm: 24 En = =32 MJ 0,75 Bước 3. Điện năng thu hồi trong quá trình xả bình thường: Ethu =0,60×24=14,4 MJ Bước 4. Điện năng phụ trợ trong thời gian nạp và duy trì: Ea =30×103 ×(150+300)=13,5 MJ Bước 5. Điện năng ròng lấy từ lưới: E=32−14,4+13,5=31,1 MJ Giá trị 23,1 MJ bỏ qua tổn thất bộ nguồn; giá trị 45,5 MJ bỏ qua điện năng thu hồi. Giá trị 27,5 MJ xuất hiện khi tính phần thu hồi theo điện năng đầu vào thay vì năng lượng từ trường. Chọn A.",
+  "14": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Với cuộn A, năng lượng từ trường là: 1 WA = ×2×30002 =9 MJ 2 0,02 Qr,A =9× =1,5 MJ 0,10+0,02 UR,A =3000×0,10=300 V Cả hai giá trị đều nhỏ hơn giới hạn tương ứng là 3 MJ và 600 V. b) Sai. Với cuộn B, năng lượng từ trường bằng 24 MJ. 0,03 Qr,B =24× =4,8 MJ 0,12+0,03\nUR,B =4000×0,12=480 V Cuộn B đạt giới hạn điện áp nhưng vượt giới hạn nhiệt lượng, nên không đáp ứng yêu cầu xả sự cố. c) Đúng. Với cuộn C: 1 WC = ×4×35002 =24,5 MJ 2 0,02 Qr,C =24,5× =2,45 MJ 0,18+0,02 UR,C =3500×0,18=630 V Nhiệt lượng nhỏ hơn 3 MJ nhưng điện áp lớn hơn 600 V. d) Sai. Mặc dù WC >WB, tỉ lệ năng lượng tiêu tán bên trong cuộn C chỉ bằng 10%, trong khi của cuộn B bằng 20%. Do đó, Qr,C =2,45 MJ<Qr,B =4,8 MJ.",
+  "15": "Đáp án: C.\nBước 1. Năng lượng mục tiêu của cuộn C là Wm =18 MJ. Dòng điện cần đạt sau khi nạp:\n2Wm 2×18×106 Im = √ =√ =3000 A L 4\nBước 2. Xét giới hạn điện áp nạp: LIm ≤75 tn 4×3000 tn ≥ =160 s 75 Bước 3. Xét giới hạn công suất điện tức thời cực đại: LI2m Pmax = ≤250000 tn 4×30002 tn ≥ =144 s 250000 Bước 4. Để đồng thời thỏa mãn cả hai giới hạn, thời gian nạp ngắn nhất là: tn,min =max(160;144)=160 s Khi đó, điện áp nạp bằng 75 V và công suất cực đại bằng 225 kW, đều không vượt giới hạn cho phép. Bước 5. Điện năng đầu vào của bộ nguồn và điện năng thu hồi: 18 En = =22,5 MJ 0,80 Ethu =0,60×18=10,8 MJ Bước 6. Điện năng phụ trợ trong giai đoạn nạp và duy trì: Ea =25×103 ×(160+300)=11,5 MJ Bước 7. Điện năng ròng lấy từ lưới: E=22,5−10,8+11,5=23,2 MJ Giá trị 22,8 MJ ứng với thời gian nạp 144 s, vi phạm giới hạn điện áp. Giá trị 21,2 MJ xuất hiện khi chỉ tính điện năng phụ trợ trong giai đoạn duy trì nhưng bỏ qua điện năng phụ trợ khi nạp một phần thời gian không phù hợp. Giá trị 34,0 MJ bỏ qua điện năng thu hồi. Chọn C.",
+  "16": "Đáp án: A.\nSản xuất enzyme trong nước giúp giảm phụ thuộc nhập khẩu, chủ động nguồn nguyên liệu và kiểm soát hoạt lực chế phẩm phù hợp với điều kiện sử dụng. Enzyme là chất xúc tác, không phải chất phản ứng bị tiêu hao theo tỷ lệ mol. Chọn A.",
+  "17": "Đáp án: B.\nKhối lượng tinh bột đã chuyển hóa: 12×0,90=10,8 kg. 180 mglucose,lt =10,8× =12,0 kg 162 mglucose,thực =12,0×0,88=10,56 kg\nKhông được bỏ qua khối lượng nước tham gia vào phản ứng thủy phân hoặc hiệu suất thu hồi 88%. Chọn B.",
+  "18": "Đáp án: C.\nKhối lượng tinh bột đã chuyển hóa: 12×0,88=10,56 kg. Khối lượng glucose lý thuyết: 10,56×180/162=11,7333 kg. mglucose =11,7333×0,95=11,1467 kg Kết quả làm tròn là 11,15 kg. Chọn C.",
+  "19": "Đáp án: Đúng | Sai | Đúng | Đúng.\na) Đúng. Phương trình thủy phân cho tỷ lệ một mắt xích tinh bột kết hợp một phân tử nước tạo glucose. b) Sai. Enzyme là chất xúc tác sinh học, không bị tiêu hao theo tỷ lệ mol của phản ứng. c) Đúng. 12×0,90×180/162×0,88=10,56 kg. d) Đúng. 12×15=180 g enzyme.",
+  "20": "Đáp án: (1) Tinh bột; (2) Amylase; (3) Glucose.\nTinh bột là cơ chất; amylase xúc tác phản ứng thủy phân; glucose là sản phẩm của quá trình thủy phân hoàn toàn.",
+  "21": "Đáp án: C.\nProtease có vai trò xúc tác, không phải nguyên liệu được tính vào khối lượng amino acid tạo thành trong mô hình. Nước trực tiếp tham gia phản ứng thủy phân liên kết peptide. Trong mô hình đã cho, mỗi mol gốc amino acid có khối lượng 110 g kết hợp với 18 g nước tạo thành 128 g amino acid. Vì vậy, khối lượng amino acid hình thành có thể lớn hơn khối lượng protein đã chuyển hóa mà không vi phạm định luật bảo toàn khối lượng. Chọn C.",
+  "22": "Đáp án: A.\nKhối lượng protein ban đầu trong mẻ Q là: m0 =120×0,22=26,4 kg Khối lượng protein được thủy phân hoàn toàn: m1 =26,4×0,80=21,12 kg Khối lượng amino acid hình thành sau phản ứng: 128 m2 =21,12× =24,576 kg 110 Khối lượng amino acid thực tế thu hồi: m3 =24,576×0,75=18,432 kg Nồng độ amino acid trong dịch thành phẩm: 18,432×1000 C= =115,2 g L−1 160 Giá trị 99,0 g L−1 thu được nếu bỏ qua lượng nước tham gia phản ứng. Giá trị 153,6 g L−1 thu được nếu bỏ qua tổn thất trong công đoạn thu hồi sản phẩm. Chọn A.",
+  "23": "Đáp án: D.\nKhối lượng amino acid thực tế thu hồi được tính theo công thức: 128 m=m0 ×w×H1 × ×H2 110 Trong đó m0 là khối lượng phụ phẩm, w là hàm lượng protein, H1 là độ chuyển hóa và H2 là hiệu suất thu hồi, các tỉ lệ được biểu diễn dưới dạng số thập phân. 128 mP =100×0,22×0,75× ×0,80=15,360 kg 110 mQ =18,432 kg 128 mR =80×0,275×0,90× ×0,90=20,736 kg 110 128 mS =150×0,22×0,60× ×0,85=19,584 kg 110 Nồng độ amino acid của sáu hỗn hợp có thể tạo thành là: 15360+18432 CP+Q = ≈120,69 g L−1 280 15360+20736 CP+R = ≈164,07 g L−1 220 15360+19584 CP+S = =116,48 g L−1 300 18432+20736 CQ+R = ≈150,65 g L−1 260 18432+19584 CQ+S = ≈111,81 g L−1 340 20736+19584 CR+S = =144,00 g L−1 280 Chỉ có hai hỗn hợp P và R, Q và R đạt yêu cầu nồng độ không thấp hơn 150 g L−1. Trong hai hỗn hợp đạt yêu cầu, hỗn hợp Q và R có thể tích lớn hơn, bằng 260 L. Chọn D.",
+  "24": "Đáp án: Đúng | Sai | Đúng | Sai.\na) Đúng. Lượng amino acid thực tế thu hồi trên mỗi kilôgam protein ban đầu được xác định theo biểu thức: 128 k=H1 ×H2 × 110 Đối với mẻ P: H1 H2 =0,75×0,80=0,60\nĐối với mẻ Q: H1 H2 =0,80×0,75=0,60 Hai mẻ có cùng giá trị k, mặc dù độ chuyển hóa và hiệu suất thu hồi riêng lẻ khác nhau. b) Sai. Khối lượng protein đã chuyển hóa trong mẻ R là: m1 =80×0,275×0,90=19,8 kg Theo mô hình, cứ 110 g gốc amino acid được thủy phân cần 18 g nước. 18 mH2O =19,8× =3,24 kg 110 Giá trị 3,60 kg tương ứng với giả định toàn bộ protein ban đầu được chuyển hóa, không phù hợp với độ chuyển hóa 90% của mẻ R. c) Đúng. Khối lượng protein đã chuyển hóa trong hai mẻ R và S lần lượt là: mR =80×0,275×0,90=19,8 kg mS =150×0,22×0,60=19,8 kg Hai mẻ đều tạo thành: 128 19,8× =23,04 kg 110 Khối lượng amino acid thực tế thu hồi của mẻ R và S lần lượt bằng 20,736 kg và 19,584 kg. Mẻ R thu hồi được nhiều hơn do hiệu suất thu hồi cao hơn. d) Sai. Nồng độ amino acid ban đầu của dịch thành phẩm mẻ Q bằng 115,2 g L−1. Khi bổ sung nước có thể tích bằng thể tích dịch ban đầu, tổng thể tích tăng gấp đôi. 115,2 Csau pha = =57,6 g L−1 2 Nồng độ này thấp hơn 60 g L−1.",
+  "25": "Đáp án: (1) mẻ R; (2) 2,592 L kg^-1; (3) 107,36 L.\nKhối lượng amino acid thực tế thu hồi của bốn mẻ P, Q, R và S lần lượt là 15,360; 18,432; 20,736 và 19,584 kg. Nồng độ amino acid ban đầu của dịch thành phẩm tương ứng là 128,0; 115,2; 207,36 và 108,8 g L−1. Cả bốn mẻ đều có thể được pha loãng đến nồng độ mục tiêu 100 g L−1. Theo bảo toàn khối lượng amino acid, thể tích dung dịch sau pha loãng được tính bằng: 1000m V= 100 Trong đó m là khối lượng amino acid thực tế thu hồi tính bằng kilôgam. Thể tích dung dịch sau pha loãng của từng mẻ là: VP =153,60 L VQ =184,32 L VR =207,36 L VS =195,84 L Tính thể tích dung dịch sau pha loãng trên mỗi kilôgam phụ phẩm ban đầu: 153,60 kP = =1,536 L kg−1 100 184,32 kQ = =1,536 L kg−1 120 207,36 kR = =2,592 L kg−1 80 195,84 kS = =1,3056 L kg−1 150 Mẻ R có giá trị lớn nhất nên đáp ứng mục tiêu sử dụng nguyên liệu hiệu quả nhất theo tiêu chí đã cho. Thể tích nước cần bổ sung vào dịch thành phẩm mẻ R là: Vnước =207,36−100=107,36 L Không được đồng nhất thể tích dung dịch sau pha loãng với thể tích nước cần bổ sung. Đồng thời, cần xét cả hàm lượng protein, độ chuyển hóa và hiệu suất thu hồi khi so sánh hiệu quả sử dụng nguyên liệu.",
+  "26": "Đáp án: C.\nTảo hấp thụ carbon dioxide và tạo sinh khối bằng quang hợp. Lipid trong sinh khối được chiết xuất rồi chuyển hóa thành methyl ester qua phản ứng với methanol. Chọn C.",
+  "27": "Đáp án: D.\nKhối lượng lipid có trong sinh khối: 1500×0,28=420 g. mlipid =420×0,90=378 g Không lấy toàn bộ 420 g làm lượng lipid thu hồi vì hiệu suất chiết chỉ đạt 90%. Chọn D.",
+  "28": "Đáp án: D.\nKhối lượng lipid thu hồi: 1600×0,32×0,90=460,8 g. Số mol triolein: n=460,8/885,5=0,520384 mol. Methanol cần theo tỷ lệ phản ứng: 3×0,520384×32,04=50,02 g. Do lượng methanol cấp là 160 g nên methanol dư, triolein là chất giới hạn. Khối lượng methyl oleate lý thuyết: 0,520384×3×296,5=462,88 g. Sau chuyển hóa 95%: 462,88×0,95=439,74 g. Sau tinh chế: 439,74×0,92=404,56 g. Kết quả là 404,6 g. Bẫy quan trọng là không nhầm khối lượng ester thô với khối lượng sản phẩm sau tinh chế. Chọn D.",
+  "29": "Đáp án: Đúng | Đúng | Sai | Đúng.\na) Đúng. 1600×0,32×0,90=460,8 g. b) Đúng. ntriolein =460,8/885,5=0,520384 mol; methanol cần khoảng 50,02 g, nhỏ hơn 160 g được cấp. c) Sai. 439,7 g là khối lượng ester sau chuyển hóa nhưng trước tinh chế. d) Đúng. 439,74×0,92=404,56 g.",
+  "30": "Đáp án: (1) 41,0 g; (2) 79,0 g; (3) 300,7 g.\nLipid thu hồi: 1500×0,28×0,90=378 g. Số mol triolein: 378/885,5=0,426877 mol. Methanol cần: 0,426877×3×32,04=41,03 g. Methanol dư: 120−41,03=78,97 g. Methyl oleate lý thuyết: 0,426877×3×296,5=379,71 g. Sau chuyển ester: 379,71×0,88=334,14 g. Sau tinh chế: 334,14×0,90=300,73 g. Làm tròn lần lượt được 41,0 g; 79,0 g và 300,7 g.",
+  "31": "Đáp án: B.\nMỗi bậc chỉ giữ lại một phần nhỏ năng lượng đồng hóa vào sinh khối. Phần còn lại mất qua hô hấp, nhiệt và chất thải. Chọn B.",
+  "32": "Đáp án: D.\n360/4000= 0,09= 9%. 7,2% là hiệu suất từ cỏ sang người nếu sai bậc (360/5000). Chọn D.\n[Đính chính khi tách: lời giải nguồn ghi “360/5000”; tỉ lệ cỏ→người đúng là 360/50 000 = 0,72%, không phải 7,2%. Đáp án D (9% bò→người) không đổi.]",
+  "33": "Đáp án: (1) sản xuất; (2) 1; (3) 2.\n{1}: cỏ quang hợp nên là sinh vật sản xuất. {2}: bò ăn sinh vật sản xuất nên là bậc 1. {3}: người ăn bò nên là bậc 2.",
+  "34": "Đáp án: Đúng | Đúng | Sai | Sai.\na) Đúng. 4000/50 000=8%. b) Đúng. 360/50 000=0,72%; hao hụt 99,28%. c) Sai. 360/4000=9%. d) Sai. 10%×50 000=5000 kcal, gấp 5000/360≈14 lần.",
+  "35": "Đáp án: D.\nCác quan sát B, C, D đều ủng hộ cơ chế tích lũy carbon (rễ, phân, cỏ mọc lại).\nQuá tải làm mất lớp phủ thực vật và rễ nên mất carbon, nghĩa là chăn thả không 'luôn' tăng carbon. Chọn D.\n[Đính chính khi tách: lời giải nguồn ghi “B, C, D đều ủng hộ”; đúng phải là A, B, C ủng hộ, D làm yếu giả thuyết. Đáp án D không đổi.]",
+  "36": "Đáp án: C.\nHơn 40 gene được kích hoạt khi DNA hỏng, khởi động các quá trình sửa chữa. Các phương án còn lại không đúng với mô tả. Chọn C.",
+  "37": "Đáp án: C.\nTổng sống sót: 1+0+2+0+1=4. Tổng tế bào: 5×2 000 000=10 000 000. Tỉ lệ = 4/107 = 4 × 10−7. Chọn C.",
+  "38": "Đáp án: Đúng | Đúng | Đúng | Sai.\na) Đúng. Theo tỉ lệ ở câu trước. b) Đúng. P(X = 0) = e−0,8 ≈0,449. c) Đúng. 2 000 000×4 × 10−7 = 0,8. d) Sai. 1−0,449≈0,551.",
+  "39": "Đáp án: B.\np= 1−0,449= 0,551; q = 0,449. P = C(5,2) × p2 × q3 = 10×0,3036×0,0905. P ≈ 0,275≈0,28. Chọn B.",
+  "40": "Đáp án: A.\nTrung bình = (1+0+2+0+1)/5= 0,8. Phương sai mẫu = (0,04+0,64+1,44+0,64+0,04)/4= 0,7. Tỉ số phương sai/trung bình ≈ 0,9≈1: đặc trưng của phân bố Poisson (biến cố ngẫu nhiên độc lập), không có 'jackpot'. Chọn A."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 33 (ILPer TSA) — Khoa học ghép Vật lý 15 + Hóa học 15 + Sinh học 10, đánh số lại 1–40",
+  "file_goc": {
+   "vat-ly": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/vat-ly/de.pdf (md5 5d077996802981ef22851ea2518a8f94)",
+   "hoa-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/hoa-hoc/de.pdf (md5 a36ee1c38627eb78daaa38dc815c652f)",
+   "sinh-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/sinh-hoc/de.pdf (md5 b785a6e05d1324f8cc8f34264513d08e)"
+  },
+  "file_dap_an": {
+   "vat-ly": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/vat-ly/loi-giai.pdf (md5 953e80c24c72d2bd0a9db9fc823a9db2)",
+   "hoa-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/hoa-hoc/loi-giai.pdf (md5 f18ab4098f1fa0fa8e641ae734bb8ba7)",
+   "sinh-hoc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-33/sinh-hoc/loi-giai.pdf (md5 a2f97cd2cc6a5854a4c4bb9047fe0390)"
+  },
+  "so_cau": 40,
+  "phan": "Tư duy Khoa học (Lý Q1–15, Hóa Q16–30, Sinh Q31–40)",
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, chưa phản biện độc lập; đã kiểm nhất quán đáp án–phương án/bank–kết luận lời giải và tính lại các câu số chính khi tách",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "nguon_mon_tung_cau": {
+   "1": {
+    "mon": "Vật lý",
+    "cau_goc": 1
+   },
+   "2": {
+    "mon": "Vật lý",
+    "cau_goc": 2
+   },
+   "3": {
+    "mon": "Vật lý",
+    "cau_goc": 3
+   },
+   "4": {
+    "mon": "Vật lý",
+    "cau_goc": 4
+   },
+   "5": {
+    "mon": "Vật lý",
+    "cau_goc": 5
+   },
+   "6": {
+    "mon": "Vật lý",
+    "cau_goc": 6
+   },
+   "7": {
+    "mon": "Vật lý",
+    "cau_goc": 7
+   },
+   "8": {
+    "mon": "Vật lý",
+    "cau_goc": 8
+   },
+   "9": {
+    "mon": "Vật lý",
+    "cau_goc": 9
+   },
+   "10": {
+    "mon": "Vật lý",
+    "cau_goc": 10
+   },
+   "11": {
+    "mon": "Vật lý",
+    "cau_goc": 11
+   },
+   "12": {
+    "mon": "Vật lý",
+    "cau_goc": 12
+   },
+   "13": {
+    "mon": "Vật lý",
+    "cau_goc": 13
+   },
+   "14": {
+    "mon": "Vật lý",
+    "cau_goc": 14
+   },
+   "15": {
+    "mon": "Vật lý",
+    "cau_goc": 15
+   },
+   "16": {
+    "mon": "Hóa học",
+    "cau_goc": 1
+   },
+   "17": {
+    "mon": "Hóa học",
+    "cau_goc": 2
+   },
+   "18": {
+    "mon": "Hóa học",
+    "cau_goc": 3
+   },
+   "19": {
+    "mon": "Hóa học",
+    "cau_goc": 4
+   },
+   "20": {
+    "mon": "Hóa học",
+    "cau_goc": 5
+   },
+   "21": {
+    "mon": "Hóa học",
+    "cau_goc": 6
+   },
+   "22": {
+    "mon": "Hóa học",
+    "cau_goc": 7
+   },
+   "23": {
+    "mon": "Hóa học",
+    "cau_goc": 8
+   },
+   "24": {
+    "mon": "Hóa học",
+    "cau_goc": 9
+   },
+   "25": {
+    "mon": "Hóa học",
+    "cau_goc": 10
+   },
+   "26": {
+    "mon": "Hóa học",
+    "cau_goc": 11
+   },
+   "27": {
+    "mon": "Hóa học",
+    "cau_goc": 12
+   },
+   "28": {
+    "mon": "Hóa học",
+    "cau_goc": 13
+   },
+   "29": {
+    "mon": "Hóa học",
+    "cau_goc": 14
+   },
+   "30": {
+    "mon": "Hóa học",
+    "cau_goc": 15
+   },
+   "31": {
+    "mon": "Sinh học",
+    "cau_goc": 1
+   },
+   "32": {
+    "mon": "Sinh học",
+    "cau_goc": 2
+   },
+   "33": {
+    "mon": "Sinh học",
+    "cau_goc": 3
+   },
+   "34": {
+    "mon": "Sinh học",
+    "cau_goc": 4
+   },
+   "35": {
+    "mon": "Sinh học",
+    "cau_goc": 5
+   },
+   "36": {
+    "mon": "Sinh học",
+    "cau_goc": 6
+   },
+   "37": {
+    "mon": "Sinh học",
+    "cau_goc": 7
+   },
+   "38": {
+    "mon": "Sinh học",
+    "cau_goc": 8
+   },
+   "39": {
+    "mon": "Sinh học",
+    "cau_goc": 9
+   },
+   "40": {
+    "mon": "Sinh học",
+    "cau_goc": 10
+   }
+  },
+  "dedupe": "Đối chiếu body_ratio (stem+options/statements/bank) >=0,6 vs pool live Khoa học 1511 câu (114 file assets/data/tsa/) bằng logic doi-chieu-trung.py: 0 cặp >=0,6. Riêng thuc-chien-de04-khoa-hoc (40 câu): body_ratio cao nhất 0,244 (Q7 vs TC04 Q6), không trùng.",
+  "trung_lap": [],
+  "ghi_chu": [
+   "8 ngữ liệu (Lý 3, Hóa 3, Sinh 2), lặp vào passage từng câu; bảng/biểu đồ mô tả chữ [Bảng: ...]/[Hình: ...] đầy đủ số liệu (Hình 1–3 Hóa đọc từ ảnh render pdftoppm, số liệu khớp bảng kèm theo).",
+   "Chưa phản biện độc lập. Toán Đề 33 bỏ theo quy ước (trùng Thực chiến Đề 04); Khoa học không trùng TC04 theo dedupe trên.",
+   "Không câu null: mọi đáp án có trong phương án/bank và khớp kết luận lời giải; các phép tính chính (Lý Q2/Q3/Q5/Q8/Q10/Q13/Q15, Hóa Q17/Q18/Q22/Q23/Q28/Q30, Sinh Q32/Q34/Q37/Q39) tính lại khớp.",
+   "Cờ đỏ nguồn (giữ nguyên đề/đáp án, đã ghi đính chính trong _solutions): Q32 lời giải ghi 360/5000 (đúng 360/50 000 = 0,72%); Q35 lời giải ghi “B, C, D đều ủng hộ” (đúng A, B, C). Q23–Q25 (Hóa gốc Câu 08–10) đề dẫn “Bảng 1” nhưng bảng của ngữ liệu protease in là Bảng 2 — giữ nguyên văn đề."
+  ]
+ }
+}

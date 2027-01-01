@@ -1,0 +1,1363 @@
+{
+ "id": "drive50-de32-khoa-hoc",
+ "examId": "drive50de32khoahoc",
+ "code": "DRIVE50DE32KHOAHOC",
+ "name": "Drive TSA Đề 32 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "combo_ngau_nhien": false,
+ "typeCounts": {
+  "single": 26,
+  "drag": 7,
+  "tf": 7,
+  "input": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây phù hợp nhất với mối quan hệ giữa mật độ năng lượng và tuổi thọ của pin kim loại lithium?",
+   "code": "DRIVE50DE32KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01\nPIN KIM LOẠI LITHIUM: MẬT ĐỘ NĂNG LƯỢNG VÀ TUỔI THỌ SỬ DỤNG Việc nâng cao mật độ năng lượng của pin là một hướng nghiên cứu quan trọng nhằm tăng quãng đường hoạt động của xe điện mà không làm tăng quá nhiều khối lượng phương tiện. Các nhà khoa học tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương của Hoa Kỳ đã nghiên cứu pin sử dụng lithium kim loại và đạt được những tiến bộ đáng chú ý về tuổi thọ.\nTrong quá trình hoạt động của pin kim loại lithium, các phản ứng giữa điện cực và chất điện phân có thể hình thành một lớp liên pha điện ly rắn, thường được gọi là SEI. Lớp này có thể hỗ trợ sự dịch chuyển của ion lithium đồng thời hạn chế những phản ứng phụ không mong muốn. Tuy nhiên, nếu cấu trúc lớp liên pha không phù hợp, một phần lithium có thể không còn tham gia hiệu quả vào quá trình tích trữ năng lượng.\nKết quả nghiên cứu cho thấy tăng lượng lithium trong điện cực không nhất thiết làm tăng tuổi thọ của pin. Việc lựa chọn chiều dày điện cực phù hợp có thể giúp cải thiện đồng thời khả năng tích trữ và độ bền khi phóng nạp.\nXét ba bộ pin giả định có khối lượng m và mật độ năng lượng ban đầu w. Năng lượng hữu ích tối đa khi bộ pin còn mới được xác định theo:\nE0 = m·w Gọi N là số chu kì phóng nạp tại thời điểm kết thúc thử nghiệm và h là tỉ lệ năng lượng hữu ích tối đa còn lại sau N chu kì so với ban đầu. Trong mô hình đơn giản hóa, năng lượng hữu ích tối đa giảm tuyến tính theo số chu kì đã hoàn thành n: E(n) = E0[1 − (1−h)n/N]\nKhi tính tổng năng lượng cung cấp trong nhiều chu kì, giả sử mỗi chu kì bắt đầu với bộ pin được nạp đầy và kết thúc khi toàn bộ năng lượng hữu ích của chu kì đó đã được sử dụng. Năng lượng cung cấp trong chu kì thứ nhất bằng E(0), trong chu kì thứ hai bằng E(1) và tiếp tục theo quy luật tương tự. Mô hình chỉ được sử dụng trong khoảng từ khi pin còn mới đến thời điểm kết thúc thử nghiệm, không dùng để ngoại suy toàn bộ vòng đời thực tế của pin.\nCác thông số của ba bộ pin, yêu cầu năng lượng tối thiểu và mô hình suy giảm tuyến tính do người biên soạn giả định. Một số giá trị được lựa chọn dựa trên bối cảnh nghiên cứu nhưng bảng không phải dữ liệu thực nghiệm được công bố trong bài báo.\n[Bảng 1. Thông số giả định của ba bộ pin và kết quả thử nghiệm độ bền: Bộ pin A: m = 100 kg, w = 250 Wh/kg, N = 1000 chu kì, h = 80%, năng lượng hữu ích tối thiểu theo yêu cầu sử dụng = 24 kWh. Bộ pin B: m = 80 kg, w = 350 Wh/kg, N = 600 chu kì, h = 76%, yêu cầu tối thiểu = 24 kWh. Bộ pin C: m = 90 kg, w = 300 Wh/kg, N = 800 chu kì, h = 85%, yêu cầu tối thiểu = 24 kWh.]\nNguồn tham khảo: Tia Sáng: “Pin kim loại lithium tuổi thọ cao: Bước tiến cho xe điện” (12/7/2021). https://tiasang.com.vn/pin-kim-loai-lithium-tuoi-tho-cao-buoc-tien-cho-xe-dien-4971677.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng chiều dày điện cực lithium luôn làm tăng số chu kì phóng nạp mà pin có thể thực hiện."
+    },
+    {
+     "label": "B",
+     "text": "Mật độ năng lượng cao có thể giúp giảm khối lượng pin cần thiết, nhưng không đủ để khẳng định pin có tuổi thọ dài hơn."
+    },
+    {
+     "label": "C",
+     "text": "Mọi lớp liên pha hình thành giữa điện cực và chất điện phân đều làm giảm hiệu quả hoạt động của pin."
+    },
+    {
+     "label": "D",
+     "text": "Nếu pin có mật độ năng lượng cao thì năng lượng hữu ích tối đa của pin không suy giảm sau các chu kì phóng nạp."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Năng lượng hữu ích tối đa của bộ pin B khi còn mới bằng bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01\nPIN KIM LOẠI LITHIUM: MẬT ĐỘ NĂNG LƯỢNG VÀ TUỔI THỌ SỬ DỤNG Việc nâng cao mật độ năng lượng của pin là một hướng nghiên cứu quan trọng nhằm tăng quãng đường hoạt động của xe điện mà không làm tăng quá nhiều khối lượng phương tiện. Các nhà khoa học tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương của Hoa Kỳ đã nghiên cứu pin sử dụng lithium kim loại và đạt được những tiến bộ đáng chú ý về tuổi thọ.\nTrong quá trình hoạt động của pin kim loại lithium, các phản ứng giữa điện cực và chất điện phân có thể hình thành một lớp liên pha điện ly rắn, thường được gọi là SEI. Lớp này có thể hỗ trợ sự dịch chuyển của ion lithium đồng thời hạn chế những phản ứng phụ không mong muốn. Tuy nhiên, nếu cấu trúc lớp liên pha không phù hợp, một phần lithium có thể không còn tham gia hiệu quả vào quá trình tích trữ năng lượng.\nKết quả nghiên cứu cho thấy tăng lượng lithium trong điện cực không nhất thiết làm tăng tuổi thọ của pin. Việc lựa chọn chiều dày điện cực phù hợp có thể giúp cải thiện đồng thời khả năng tích trữ và độ bền khi phóng nạp.\nXét ba bộ pin giả định có khối lượng m và mật độ năng lượng ban đầu w. Năng lượng hữu ích tối đa khi bộ pin còn mới được xác định theo:\nE0 = m·w Gọi N là số chu kì phóng nạp tại thời điểm kết thúc thử nghiệm và h là tỉ lệ năng lượng hữu ích tối đa còn lại sau N chu kì so với ban đầu. Trong mô hình đơn giản hóa, năng lượng hữu ích tối đa giảm tuyến tính theo số chu kì đã hoàn thành n: E(n) = E0[1 − (1−h)n/N]\nKhi tính tổng năng lượng cung cấp trong nhiều chu kì, giả sử mỗi chu kì bắt đầu với bộ pin được nạp đầy và kết thúc khi toàn bộ năng lượng hữu ích của chu kì đó đã được sử dụng. Năng lượng cung cấp trong chu kì thứ nhất bằng E(0), trong chu kì thứ hai bằng E(1) và tiếp tục theo quy luật tương tự. Mô hình chỉ được sử dụng trong khoảng từ khi pin còn mới đến thời điểm kết thúc thử nghiệm, không dùng để ngoại suy toàn bộ vòng đời thực tế của pin.\nCác thông số của ba bộ pin, yêu cầu năng lượng tối thiểu và mô hình suy giảm tuyến tính do người biên soạn giả định. Một số giá trị được lựa chọn dựa trên bối cảnh nghiên cứu nhưng bảng không phải dữ liệu thực nghiệm được công bố trong bài báo.\n[Bảng 1. Thông số giả định của ba bộ pin và kết quả thử nghiệm độ bền: Bộ pin A: m = 100 kg, w = 250 Wh/kg, N = 1000 chu kì, h = 80%, năng lượng hữu ích tối thiểu theo yêu cầu sử dụng = 24 kWh. Bộ pin B: m = 80 kg, w = 350 Wh/kg, N = 600 chu kì, h = 76%, yêu cầu tối thiểu = 24 kWh. Bộ pin C: m = 90 kg, w = 300 Wh/kg, N = 800 chu kì, h = 85%, yêu cầu tối thiểu = 24 kWh.]\nNguồn tham khảo: Tia Sáng: “Pin kim loại lithium tuổi thọ cao: Bước tiến cho xe điện” (12/7/2021). https://tiasang.com.vn/pin-kim-loai-lithium-tuoi-tho-cao-buoc-tien-cho-xe-dien-4971677.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "22,8 kWh."
+    },
+    {
+     "label": "B",
+     "text": "35 kWh."
+    },
+    {
+     "label": "C",
+     "text": "21,28 kWh."
+    },
+    {
+     "label": "D",
+     "text": "28 kWh."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại thời điểm kết thúc thử nghiệm riêng của từng bộ pin, năng lượng hữu ích tối đa còn lại của bộ pin B lớn hơn năng lượng hữu ích tối đa còn lại của bộ pin A bao nhiêu phần trăm?\nLấy năng lượng hữu ích tối đa còn lại của bộ pin A làm mốc so sánh.",
+   "code": "DRIVE50DE32KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01\nPIN KIM LOẠI LITHIUM: MẬT ĐỘ NĂNG LƯỢNG VÀ TUỔI THỌ SỬ DỤNG Việc nâng cao mật độ năng lượng của pin là một hướng nghiên cứu quan trọng nhằm tăng quãng đường hoạt động của xe điện mà không làm tăng quá nhiều khối lượng phương tiện. Các nhà khoa học tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương của Hoa Kỳ đã nghiên cứu pin sử dụng lithium kim loại và đạt được những tiến bộ đáng chú ý về tuổi thọ.\nTrong quá trình hoạt động của pin kim loại lithium, các phản ứng giữa điện cực và chất điện phân có thể hình thành một lớp liên pha điện ly rắn, thường được gọi là SEI. Lớp này có thể hỗ trợ sự dịch chuyển của ion lithium đồng thời hạn chế những phản ứng phụ không mong muốn. Tuy nhiên, nếu cấu trúc lớp liên pha không phù hợp, một phần lithium có thể không còn tham gia hiệu quả vào quá trình tích trữ năng lượng.\nKết quả nghiên cứu cho thấy tăng lượng lithium trong điện cực không nhất thiết làm tăng tuổi thọ của pin. Việc lựa chọn chiều dày điện cực phù hợp có thể giúp cải thiện đồng thời khả năng tích trữ và độ bền khi phóng nạp.\nXét ba bộ pin giả định có khối lượng m và mật độ năng lượng ban đầu w. Năng lượng hữu ích tối đa khi bộ pin còn mới được xác định theo:\nE0 = m·w Gọi N là số chu kì phóng nạp tại thời điểm kết thúc thử nghiệm và h là tỉ lệ năng lượng hữu ích tối đa còn lại sau N chu kì so với ban đầu. Trong mô hình đơn giản hóa, năng lượng hữu ích tối đa giảm tuyến tính theo số chu kì đã hoàn thành n: E(n) = E0[1 − (1−h)n/N]\nKhi tính tổng năng lượng cung cấp trong nhiều chu kì, giả sử mỗi chu kì bắt đầu với bộ pin được nạp đầy và kết thúc khi toàn bộ năng lượng hữu ích của chu kì đó đã được sử dụng. Năng lượng cung cấp trong chu kì thứ nhất bằng E(0), trong chu kì thứ hai bằng E(1) và tiếp tục theo quy luật tương tự. Mô hình chỉ được sử dụng trong khoảng từ khi pin còn mới đến thời điểm kết thúc thử nghiệm, không dùng để ngoại suy toàn bộ vòng đời thực tế của pin.\nCác thông số của ba bộ pin, yêu cầu năng lượng tối thiểu và mô hình suy giảm tuyến tính do người biên soạn giả định. Một số giá trị được lựa chọn dựa trên bối cảnh nghiên cứu nhưng bảng không phải dữ liệu thực nghiệm được công bố trong bài báo.\n[Bảng 1. Thông số giả định của ba bộ pin và kết quả thử nghiệm độ bền: Bộ pin A: m = 100 kg, w = 250 Wh/kg, N = 1000 chu kì, h = 80%, năng lượng hữu ích tối thiểu theo yêu cầu sử dụng = 24 kWh. Bộ pin B: m = 80 kg, w = 350 Wh/kg, N = 600 chu kì, h = 76%, yêu cầu tối thiểu = 24 kWh. Bộ pin C: m = 90 kg, w = 300 Wh/kg, N = 800 chu kì, h = 85%, yêu cầu tối thiểu = 24 kWh.]\nNguồn tham khảo: Tia Sáng: “Pin kim loại lithium tuổi thọ cao: Bước tiến cho xe điện” (12/7/2021). https://tiasang.com.vn/pin-kim-loai-lithium-tuoi-tho-cao-buoc-tien-cho-xe-dien-4971677.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "6,40%."
+    },
+    {
+     "label": "B",
+     "text": "12,00%."
+    },
+    {
+     "label": "C",
+     "text": "4,00%."
+    },
+    {
+     "label": "D",
+     "text": "6,02%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nGiả sử mỗi bộ pin thực hiện đầy đủ số chu kì thử nghiệm tương ứng và năng lượng cung cấp trong từng chu kì tuân theo mô hình đã cho.\nTrong ba bộ pin, [[1]] có năng lượng hữu ích tối đa lớn nhất khi còn mới. Tuy nhiên, [[2]] có tổng năng lượng cung cấp lớn nhất trong toàn bộ số chu kì thử nghiệm tương ứng của nó.",
+   "code": "DRIVE50DE32KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01\nPIN KIM LOẠI LITHIUM: MẬT ĐỘ NĂNG LƯỢNG VÀ TUỔI THỌ SỬ DỤNG Việc nâng cao mật độ năng lượng của pin là một hướng nghiên cứu quan trọng nhằm tăng quãng đường hoạt động của xe điện mà không làm tăng quá nhiều khối lượng phương tiện. Các nhà khoa học tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương của Hoa Kỳ đã nghiên cứu pin sử dụng lithium kim loại và đạt được những tiến bộ đáng chú ý về tuổi thọ.\nTrong quá trình hoạt động của pin kim loại lithium, các phản ứng giữa điện cực và chất điện phân có thể hình thành một lớp liên pha điện ly rắn, thường được gọi là SEI. Lớp này có thể hỗ trợ sự dịch chuyển của ion lithium đồng thời hạn chế những phản ứng phụ không mong muốn. Tuy nhiên, nếu cấu trúc lớp liên pha không phù hợp, một phần lithium có thể không còn tham gia hiệu quả vào quá trình tích trữ năng lượng.\nKết quả nghiên cứu cho thấy tăng lượng lithium trong điện cực không nhất thiết làm tăng tuổi thọ của pin. Việc lựa chọn chiều dày điện cực phù hợp có thể giúp cải thiện đồng thời khả năng tích trữ và độ bền khi phóng nạp.\nXét ba bộ pin giả định có khối lượng m và mật độ năng lượng ban đầu w. Năng lượng hữu ích tối đa khi bộ pin còn mới được xác định theo:\nE0 = m·w Gọi N là số chu kì phóng nạp tại thời điểm kết thúc thử nghiệm và h là tỉ lệ năng lượng hữu ích tối đa còn lại sau N chu kì so với ban đầu. Trong mô hình đơn giản hóa, năng lượng hữu ích tối đa giảm tuyến tính theo số chu kì đã hoàn thành n: E(n) = E0[1 − (1−h)n/N]\nKhi tính tổng năng lượng cung cấp trong nhiều chu kì, giả sử mỗi chu kì bắt đầu với bộ pin được nạp đầy và kết thúc khi toàn bộ năng lượng hữu ích của chu kì đó đã được sử dụng. Năng lượng cung cấp trong chu kì thứ nhất bằng E(0), trong chu kì thứ hai bằng E(1) và tiếp tục theo quy luật tương tự. Mô hình chỉ được sử dụng trong khoảng từ khi pin còn mới đến thời điểm kết thúc thử nghiệm, không dùng để ngoại suy toàn bộ vòng đời thực tế của pin.\nCác thông số của ba bộ pin, yêu cầu năng lượng tối thiểu và mô hình suy giảm tuyến tính do người biên soạn giả định. Một số giá trị được lựa chọn dựa trên bối cảnh nghiên cứu nhưng bảng không phải dữ liệu thực nghiệm được công bố trong bài báo.\n[Bảng 1. Thông số giả định của ba bộ pin và kết quả thử nghiệm độ bền: Bộ pin A: m = 100 kg, w = 250 Wh/kg, N = 1000 chu kì, h = 80%, năng lượng hữu ích tối thiểu theo yêu cầu sử dụng = 24 kWh. Bộ pin B: m = 80 kg, w = 350 Wh/kg, N = 600 chu kì, h = 76%, yêu cầu tối thiểu = 24 kWh. Bộ pin C: m = 90 kg, w = 300 Wh/kg, N = 800 chu kì, h = 85%, yêu cầu tối thiểu = 24 kWh.]\nNguồn tham khảo: Tia Sáng: “Pin kim loại lithium tuổi thọ cao: Bước tiến cho xe điện” (12/7/2021). https://tiasang.com.vn/pin-kim-loai-lithium-tuoi-tho-cao-buoc-tien-cho-xe-dien-4971677.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Bộ pin A",
+    "Bộ pin B",
+    "Bộ pin C",
+    "Cả ba bộ pin"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một thiết bị chỉ tiếp tục sử dụng bộ pin khi năng lượng hữu ích tối đa tại thời điểm kiểm tra không nhỏ hơn mức yêu cầu trong Bảng 1.\nXác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01\nPIN KIM LOẠI LITHIUM: MẬT ĐỘ NĂNG LƯỢNG VÀ TUỔI THỌ SỬ DỤNG Việc nâng cao mật độ năng lượng của pin là một hướng nghiên cứu quan trọng nhằm tăng quãng đường hoạt động của xe điện mà không làm tăng quá nhiều khối lượng phương tiện. Các nhà khoa học tại Phòng thí nghiệm Quốc gia Tây Bắc Thái Bình Dương của Hoa Kỳ đã nghiên cứu pin sử dụng lithium kim loại và đạt được những tiến bộ đáng chú ý về tuổi thọ.\nTrong quá trình hoạt động của pin kim loại lithium, các phản ứng giữa điện cực và chất điện phân có thể hình thành một lớp liên pha điện ly rắn, thường được gọi là SEI. Lớp này có thể hỗ trợ sự dịch chuyển của ion lithium đồng thời hạn chế những phản ứng phụ không mong muốn. Tuy nhiên, nếu cấu trúc lớp liên pha không phù hợp, một phần lithium có thể không còn tham gia hiệu quả vào quá trình tích trữ năng lượng.\nKết quả nghiên cứu cho thấy tăng lượng lithium trong điện cực không nhất thiết làm tăng tuổi thọ của pin. Việc lựa chọn chiều dày điện cực phù hợp có thể giúp cải thiện đồng thời khả năng tích trữ và độ bền khi phóng nạp.\nXét ba bộ pin giả định có khối lượng m và mật độ năng lượng ban đầu w. Năng lượng hữu ích tối đa khi bộ pin còn mới được xác định theo:\nE0 = m·w Gọi N là số chu kì phóng nạp tại thời điểm kết thúc thử nghiệm và h là tỉ lệ năng lượng hữu ích tối đa còn lại sau N chu kì so với ban đầu. Trong mô hình đơn giản hóa, năng lượng hữu ích tối đa giảm tuyến tính theo số chu kì đã hoàn thành n: E(n) = E0[1 − (1−h)n/N]\nKhi tính tổng năng lượng cung cấp trong nhiều chu kì, giả sử mỗi chu kì bắt đầu với bộ pin được nạp đầy và kết thúc khi toàn bộ năng lượng hữu ích của chu kì đó đã được sử dụng. Năng lượng cung cấp trong chu kì thứ nhất bằng E(0), trong chu kì thứ hai bằng E(1) và tiếp tục theo quy luật tương tự. Mô hình chỉ được sử dụng trong khoảng từ khi pin còn mới đến thời điểm kết thúc thử nghiệm, không dùng để ngoại suy toàn bộ vòng đời thực tế của pin.\nCác thông số của ba bộ pin, yêu cầu năng lượng tối thiểu và mô hình suy giảm tuyến tính do người biên soạn giả định. Một số giá trị được lựa chọn dựa trên bối cảnh nghiên cứu nhưng bảng không phải dữ liệu thực nghiệm được công bố trong bài báo.\n[Bảng 1. Thông số giả định của ba bộ pin và kết quả thử nghiệm độ bền: Bộ pin A: m = 100 kg, w = 250 Wh/kg, N = 1000 chu kì, h = 80%, năng lượng hữu ích tối thiểu theo yêu cầu sử dụng = 24 kWh. Bộ pin B: m = 80 kg, w = 350 Wh/kg, N = 600 chu kì, h = 76%, yêu cầu tối thiểu = 24 kWh. Bộ pin C: m = 90 kg, w = 300 Wh/kg, N = 800 chu kì, h = 85%, yêu cầu tối thiểu = 24 kWh.]\nNguồn tham khảo: Tia Sáng: “Pin kim loại lithium tuổi thọ cao: Bước tiến cho xe điện” (12/7/2021). https://tiasang.com.vn/pin-kim-loai-lithium-tuoi-tho-cao-buoc-tien-cho-xe-dien-4971677.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Sau khi hoàn thành 200 chu kì, bộ pin A vẫn vừa đủ đáp ứng yêu cầu về năng lượng hữu ích tối đa.",
+    "Sau khi hoàn thành 400 chu kì, bộ pin B vẫn đáp ứng yêu cầu về năng lượng hữu ích tối đa.",
+    "Số chu kì nguyên lớn nhất mà bộ pin C có thể hoàn thành trong khi năng lượng hữu ích tối đa tại thời điểm kiểm tra vẫn đáp ứng yêu cầu là 592 chu kì.",
+    "Trong ba bộ pin, bộ pin B duy trì được năng lượng hữu ích tối đa không nhỏ hơn mức yêu cầu trong số chu kì nhiều nhất."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây giải thích chính xác nhất vì sao cải thiện cấu trúc điện cực có thể hỗ trợ quá trình sạc nhanh?",
+   "code": "DRIVE50DE32KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02\nSẠC SIÊU NHANH CHO XE ĐIỆN VÀ TỔN HAO NHIỆT TRONG BỘ PIN Thời gian nạp điện là một trong những yếu tố ảnh hưởng đến khả năng sử dụng xe điện trong các hành trình dài. Các nhà sản xuất đang nghiên cứu những phương pháp cải thiện cấu trúc điện cực và phát triển trạm sạc công suất cao nhằm rút ngắn thời gian bổ sung năng lượng cho pin.\nKhi tốc độ nạp điện tăng, quá trình vận chuyển ion và các hiện tượng điện hóa bên trong pin có thể trở thành yếu tố giới hạn. Dòng điện lớn cũng làm tăng nhiệt lượng phát sinh do điện trở trong. Vì vậy, để phát triển hệ thống sạc nhanh, cần cải thiện khả năng tiếp nhận điện năng của pin đồng thời bảo đảm khả năng kiểm soát nhiệt.\nXét một mô hình đơn giản trong đó bộ pin khi được sạc có suất phản điện không đổi E và điện trở trong r. Khi dòng điện nạp có cường độ I, hiệu điện thế tại hai cực bộ pin được xác định theo:\nU = E + Ir Công suất điện mà bộ pin tiếp nhận tại hai cực, công suất tích trữ năng lượng và công suất tỏa nhiệt trong pin lần lượt là:\nPin = UI; Ph = EI; Pn = I²r Do đó, công suất tiếp nhận bằng tổng công suất tích trữ năng lượng và công suất tỏa nhiệt. Một bộ pin có điện trở trong nhỏ hơn có thể cho phép sử dụng dòng điện nạp lớn hơn mà không nhất thiết làm tăng công suất tỏa nhiệt.\nBa bộ pin giả định được nạp theo hai giai đoạn. Trong mỗi giai đoạn, dòng điện nạp được giữ không đổi. Khi mức năng lượng tích trữ đạt ngưỡng chuyển giai đoạn, hệ thống giảm dòng điện nạp để hạn chế phát sinh nhiệt.\nGọi W là năng lượng hữu ích tối đa của bộ pin và s là tỉ lệ năng lượng đang tích trữ so với W. Nếu mức năng lượng tăng từ s1 lên s2 , năng lượng tích trữ tăng thêm là:\nΔE = W(s2 − s1) Thời gian sạc được tính từ năng lượng tích trữ tăng thêm và công suất tích trữ tương ứng. Bỏ qua sự thay đổi suất phản điện, điện trở trong theo nhiệt độ và mức năng lượng đang tích trữ. Không xét tổn hao của bộ chuyển đổi điện bên ngoài pin.\nCác thông số điện, mức năng lượng, giới hạn nhiệt và chế độ nạp hai giai đoạn do người biên soạn giả định. Mô hình suất phản điện và điện trở trong không đổi chỉ phục vụ bài toán vật lí, không phải quy trình sạc thực tế của bất kì mẫu xe điện nào.\n[Bảng 2. Thông số giả định của ba bộ pin và chế độ nạp điện hai giai đoạn: cả ba bộ pin có W = 60 kWh, E = 400 V, mức năng lượng ban đầu 20%, mức chuyển giai đoạn 60%, mức kết thúc sạc 80%, công suất tỏa nhiệt tối đa cho phép 3,5 kW. Bộ pin A: r = 0,08 Ω, I1 = 200 A, I2 = 100 A. Bộ pin B: r = 0,04 Ω, I1 = 300 A, I2 = 150 A. Bộ pin C: r = 0,02 Ω, I1 = 400 A, I2 = 200 A.]\nNguồn tham khảo: Tia Sáng: “Xe điện sạc nhanh ngang đổ xăng sắp thành hiện thực” (22/3/2026). https://tiasang.com.vn/xe-dien-sac-nhanh-ngang-do-xang-sap-thanh-hien-thuc-5052616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khi dòng điện nạp tăng thì công suất tỏa nhiệt trong pin luôn giảm."
+    },
+    {
+     "label": "B",
+     "text": "Toàn bộ công suất điện tiếp nhận tại hai cực pin đều được chuyển thành năng lượng tích trữ hữu ích."
+    },
+    {
+     "label": "C",
+     "text": "Việc giảm điện trở trong có thể cho phép tăng dòng điện nạp mà vẫn kiểm soát được công suất tỏa nhiệt."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ cần tăng công suất của trạm sạc thì mọi bộ pin đều có thể tiếp nhận điện năng ở cùng tốc độ mà không phát sinh thêm nhiệt."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong giai đoạn sạc thứ nhất của bộ pin B, công suất điện tiếp nhận tại hai cực bộ pin bằng bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02\nSẠC SIÊU NHANH CHO XE ĐIỆN VÀ TỔN HAO NHIỆT TRONG BỘ PIN Thời gian nạp điện là một trong những yếu tố ảnh hưởng đến khả năng sử dụng xe điện trong các hành trình dài. Các nhà sản xuất đang nghiên cứu những phương pháp cải thiện cấu trúc điện cực và phát triển trạm sạc công suất cao nhằm rút ngắn thời gian bổ sung năng lượng cho pin.\nKhi tốc độ nạp điện tăng, quá trình vận chuyển ion và các hiện tượng điện hóa bên trong pin có thể trở thành yếu tố giới hạn. Dòng điện lớn cũng làm tăng nhiệt lượng phát sinh do điện trở trong. Vì vậy, để phát triển hệ thống sạc nhanh, cần cải thiện khả năng tiếp nhận điện năng của pin đồng thời bảo đảm khả năng kiểm soát nhiệt.\nXét một mô hình đơn giản trong đó bộ pin khi được sạc có suất phản điện không đổi E và điện trở trong r. Khi dòng điện nạp có cường độ I, hiệu điện thế tại hai cực bộ pin được xác định theo:\nU = E + Ir Công suất điện mà bộ pin tiếp nhận tại hai cực, công suất tích trữ năng lượng và công suất tỏa nhiệt trong pin lần lượt là:\nPin = UI; Ph = EI; Pn = I²r Do đó, công suất tiếp nhận bằng tổng công suất tích trữ năng lượng và công suất tỏa nhiệt. Một bộ pin có điện trở trong nhỏ hơn có thể cho phép sử dụng dòng điện nạp lớn hơn mà không nhất thiết làm tăng công suất tỏa nhiệt.\nBa bộ pin giả định được nạp theo hai giai đoạn. Trong mỗi giai đoạn, dòng điện nạp được giữ không đổi. Khi mức năng lượng tích trữ đạt ngưỡng chuyển giai đoạn, hệ thống giảm dòng điện nạp để hạn chế phát sinh nhiệt.\nGọi W là năng lượng hữu ích tối đa của bộ pin và s là tỉ lệ năng lượng đang tích trữ so với W. Nếu mức năng lượng tăng từ s1 lên s2 , năng lượng tích trữ tăng thêm là:\nΔE = W(s2 − s1) Thời gian sạc được tính từ năng lượng tích trữ tăng thêm và công suất tích trữ tương ứng. Bỏ qua sự thay đổi suất phản điện, điện trở trong theo nhiệt độ và mức năng lượng đang tích trữ. Không xét tổn hao của bộ chuyển đổi điện bên ngoài pin.\nCác thông số điện, mức năng lượng, giới hạn nhiệt và chế độ nạp hai giai đoạn do người biên soạn giả định. Mô hình suất phản điện và điện trở trong không đổi chỉ phục vụ bài toán vật lí, không phải quy trình sạc thực tế của bất kì mẫu xe điện nào.\n[Bảng 2. Thông số giả định của ba bộ pin và chế độ nạp điện hai giai đoạn: cả ba bộ pin có W = 60 kWh, E = 400 V, mức năng lượng ban đầu 20%, mức chuyển giai đoạn 60%, mức kết thúc sạc 80%, công suất tỏa nhiệt tối đa cho phép 3,5 kW. Bộ pin A: r = 0,08 Ω, I1 = 200 A, I2 = 100 A. Bộ pin B: r = 0,04 Ω, I1 = 300 A, I2 = 150 A. Bộ pin C: r = 0,02 Ω, I1 = 400 A, I2 = 200 A.]\nNguồn tham khảo: Tia Sáng: “Xe điện sạc nhanh ngang đổ xăng sắp thành hiện thực” (22/3/2026). https://tiasang.com.vn/xe-dien-sac-nhanh-ngang-do-xang-sap-thanh-hien-thuc-5052616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "120 kW."
+    },
+    {
+     "label": "B",
+     "text": "123,6 kW."
+    },
+    {
+     "label": "C",
+     "text": "116,4 kW."
+    },
+    {
+     "label": "D",
+     "text": "132 kW."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu thực hiện đầy đủ hai giai đoạn sạc theo chế độ trong Bảng 2, tổng nhiệt lượng phát sinh bên trong bộ pin C nhỏ hơn tổng nhiệt lượng phát sinh bên trong bộ pin A bao nhiêu phần trăm?\nTrong câu này chỉ tính theo chế độ sạc đã cho, chưa xét điều kiện giới hạn công suất tỏa nhiệt.",
+   "code": "DRIVE50DE32KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02\nSẠC SIÊU NHANH CHO XE ĐIỆN VÀ TỔN HAO NHIỆT TRONG BỘ PIN Thời gian nạp điện là một trong những yếu tố ảnh hưởng đến khả năng sử dụng xe điện trong các hành trình dài. Các nhà sản xuất đang nghiên cứu những phương pháp cải thiện cấu trúc điện cực và phát triển trạm sạc công suất cao nhằm rút ngắn thời gian bổ sung năng lượng cho pin.\nKhi tốc độ nạp điện tăng, quá trình vận chuyển ion và các hiện tượng điện hóa bên trong pin có thể trở thành yếu tố giới hạn. Dòng điện lớn cũng làm tăng nhiệt lượng phát sinh do điện trở trong. Vì vậy, để phát triển hệ thống sạc nhanh, cần cải thiện khả năng tiếp nhận điện năng của pin đồng thời bảo đảm khả năng kiểm soát nhiệt.\nXét một mô hình đơn giản trong đó bộ pin khi được sạc có suất phản điện không đổi E và điện trở trong r. Khi dòng điện nạp có cường độ I, hiệu điện thế tại hai cực bộ pin được xác định theo:\nU = E + Ir Công suất điện mà bộ pin tiếp nhận tại hai cực, công suất tích trữ năng lượng và công suất tỏa nhiệt trong pin lần lượt là:\nPin = UI; Ph = EI; Pn = I²r Do đó, công suất tiếp nhận bằng tổng công suất tích trữ năng lượng và công suất tỏa nhiệt. Một bộ pin có điện trở trong nhỏ hơn có thể cho phép sử dụng dòng điện nạp lớn hơn mà không nhất thiết làm tăng công suất tỏa nhiệt.\nBa bộ pin giả định được nạp theo hai giai đoạn. Trong mỗi giai đoạn, dòng điện nạp được giữ không đổi. Khi mức năng lượng tích trữ đạt ngưỡng chuyển giai đoạn, hệ thống giảm dòng điện nạp để hạn chế phát sinh nhiệt.\nGọi W là năng lượng hữu ích tối đa của bộ pin và s là tỉ lệ năng lượng đang tích trữ so với W. Nếu mức năng lượng tăng từ s1 lên s2 , năng lượng tích trữ tăng thêm là:\nΔE = W(s2 − s1) Thời gian sạc được tính từ năng lượng tích trữ tăng thêm và công suất tích trữ tương ứng. Bỏ qua sự thay đổi suất phản điện, điện trở trong theo nhiệt độ và mức năng lượng đang tích trữ. Không xét tổn hao của bộ chuyển đổi điện bên ngoài pin.\nCác thông số điện, mức năng lượng, giới hạn nhiệt và chế độ nạp hai giai đoạn do người biên soạn giả định. Mô hình suất phản điện và điện trở trong không đổi chỉ phục vụ bài toán vật lí, không phải quy trình sạc thực tế của bất kì mẫu xe điện nào.\n[Bảng 2. Thông số giả định của ba bộ pin và chế độ nạp điện hai giai đoạn: cả ba bộ pin có W = 60 kWh, E = 400 V, mức năng lượng ban đầu 20%, mức chuyển giai đoạn 60%, mức kết thúc sạc 80%, công suất tỏa nhiệt tối đa cho phép 3,5 kW. Bộ pin A: r = 0,08 Ω, I1 = 200 A, I2 = 100 A. Bộ pin B: r = 0,04 Ω, I1 = 300 A, I2 = 150 A. Bộ pin C: r = 0,02 Ω, I1 = 400 A, I2 = 200 A.]\nNguồn tham khảo: Tia Sáng: “Xe điện sạc nhanh ngang đổ xăng sắp thành hiện thực” (22/3/2026). https://tiasang.com.vn/xe-dien-sac-nhanh-ngang-do-xang-sap-thanh-hien-thuc-5052616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "25%."
+    },
+    {
+     "label": "B",
+     "text": "75%."
+    },
+    {
+     "label": "C",
+     "text": "0%."
+    },
+    {
+     "label": "D",
+     "text": "50%."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nXét chế độ sạc nguyên bản của từng bộ pin theo Bảng 2.\nTrong ba bộ pin, [[1]] hoàn thành quá trình sạc hai giai đoạn trong thời gian ngắn nhất. Tuy nhiên, [[2]] có công suất tỏa nhiệt trong giai đoạn sạc thứ nhất vượt quá giới hạn cho phép.",
+   "code": "DRIVE50DE32KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02\nSẠC SIÊU NHANH CHO XE ĐIỆN VÀ TỔN HAO NHIỆT TRONG BỘ PIN Thời gian nạp điện là một trong những yếu tố ảnh hưởng đến khả năng sử dụng xe điện trong các hành trình dài. Các nhà sản xuất đang nghiên cứu những phương pháp cải thiện cấu trúc điện cực và phát triển trạm sạc công suất cao nhằm rút ngắn thời gian bổ sung năng lượng cho pin.\nKhi tốc độ nạp điện tăng, quá trình vận chuyển ion và các hiện tượng điện hóa bên trong pin có thể trở thành yếu tố giới hạn. Dòng điện lớn cũng làm tăng nhiệt lượng phát sinh do điện trở trong. Vì vậy, để phát triển hệ thống sạc nhanh, cần cải thiện khả năng tiếp nhận điện năng của pin đồng thời bảo đảm khả năng kiểm soát nhiệt.\nXét một mô hình đơn giản trong đó bộ pin khi được sạc có suất phản điện không đổi E và điện trở trong r. Khi dòng điện nạp có cường độ I, hiệu điện thế tại hai cực bộ pin được xác định theo:\nU = E + Ir Công suất điện mà bộ pin tiếp nhận tại hai cực, công suất tích trữ năng lượng và công suất tỏa nhiệt trong pin lần lượt là:\nPin = UI; Ph = EI; Pn = I²r Do đó, công suất tiếp nhận bằng tổng công suất tích trữ năng lượng và công suất tỏa nhiệt. Một bộ pin có điện trở trong nhỏ hơn có thể cho phép sử dụng dòng điện nạp lớn hơn mà không nhất thiết làm tăng công suất tỏa nhiệt.\nBa bộ pin giả định được nạp theo hai giai đoạn. Trong mỗi giai đoạn, dòng điện nạp được giữ không đổi. Khi mức năng lượng tích trữ đạt ngưỡng chuyển giai đoạn, hệ thống giảm dòng điện nạp để hạn chế phát sinh nhiệt.\nGọi W là năng lượng hữu ích tối đa của bộ pin và s là tỉ lệ năng lượng đang tích trữ so với W. Nếu mức năng lượng tăng từ s1 lên s2 , năng lượng tích trữ tăng thêm là:\nΔE = W(s2 − s1) Thời gian sạc được tính từ năng lượng tích trữ tăng thêm và công suất tích trữ tương ứng. Bỏ qua sự thay đổi suất phản điện, điện trở trong theo nhiệt độ và mức năng lượng đang tích trữ. Không xét tổn hao của bộ chuyển đổi điện bên ngoài pin.\nCác thông số điện, mức năng lượng, giới hạn nhiệt và chế độ nạp hai giai đoạn do người biên soạn giả định. Mô hình suất phản điện và điện trở trong không đổi chỉ phục vụ bài toán vật lí, không phải quy trình sạc thực tế của bất kì mẫu xe điện nào.\n[Bảng 2. Thông số giả định của ba bộ pin và chế độ nạp điện hai giai đoạn: cả ba bộ pin có W = 60 kWh, E = 400 V, mức năng lượng ban đầu 20%, mức chuyển giai đoạn 60%, mức kết thúc sạc 80%, công suất tỏa nhiệt tối đa cho phép 3,5 kW. Bộ pin A: r = 0,08 Ω, I1 = 200 A, I2 = 100 A. Bộ pin B: r = 0,04 Ω, I1 = 300 A, I2 = 150 A. Bộ pin C: r = 0,02 Ω, I1 = 400 A, I2 = 200 A.]\nNguồn tham khảo: Tia Sáng: “Xe điện sạc nhanh ngang đổ xăng sắp thành hiện thực” (22/3/2026). https://tiasang.com.vn/xe-dien-sac-nhanh-ngang-do-xang-sap-thanh-hien-thuc-5052616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Bộ pin A",
+    "Bộ pin B",
+    "Bộ pin C",
+    "Cả ba bộ pin"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các nhận định sau về hiệu suất và giới hạn dòng điện trong quá trình sạc.\nHiệu suất sạc của bộ pin được xác định bằng tỉ số giữa năng lượng tích trữ tăng thêm và tổng điện năng tiếp nhận tại hai cực pin.",
+   "code": "DRIVE50DE32KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02\nSẠC SIÊU NHANH CHO XE ĐIỆN VÀ TỔN HAO NHIỆT TRONG BỘ PIN Thời gian nạp điện là một trong những yếu tố ảnh hưởng đến khả năng sử dụng xe điện trong các hành trình dài. Các nhà sản xuất đang nghiên cứu những phương pháp cải thiện cấu trúc điện cực và phát triển trạm sạc công suất cao nhằm rút ngắn thời gian bổ sung năng lượng cho pin.\nKhi tốc độ nạp điện tăng, quá trình vận chuyển ion và các hiện tượng điện hóa bên trong pin có thể trở thành yếu tố giới hạn. Dòng điện lớn cũng làm tăng nhiệt lượng phát sinh do điện trở trong. Vì vậy, để phát triển hệ thống sạc nhanh, cần cải thiện khả năng tiếp nhận điện năng của pin đồng thời bảo đảm khả năng kiểm soát nhiệt.\nXét một mô hình đơn giản trong đó bộ pin khi được sạc có suất phản điện không đổi E và điện trở trong r. Khi dòng điện nạp có cường độ I, hiệu điện thế tại hai cực bộ pin được xác định theo:\nU = E + Ir Công suất điện mà bộ pin tiếp nhận tại hai cực, công suất tích trữ năng lượng và công suất tỏa nhiệt trong pin lần lượt là:\nPin = UI; Ph = EI; Pn = I²r Do đó, công suất tiếp nhận bằng tổng công suất tích trữ năng lượng và công suất tỏa nhiệt. Một bộ pin có điện trở trong nhỏ hơn có thể cho phép sử dụng dòng điện nạp lớn hơn mà không nhất thiết làm tăng công suất tỏa nhiệt.\nBa bộ pin giả định được nạp theo hai giai đoạn. Trong mỗi giai đoạn, dòng điện nạp được giữ không đổi. Khi mức năng lượng tích trữ đạt ngưỡng chuyển giai đoạn, hệ thống giảm dòng điện nạp để hạn chế phát sinh nhiệt.\nGọi W là năng lượng hữu ích tối đa của bộ pin và s là tỉ lệ năng lượng đang tích trữ so với W. Nếu mức năng lượng tăng từ s1 lên s2 , năng lượng tích trữ tăng thêm là:\nΔE = W(s2 − s1) Thời gian sạc được tính từ năng lượng tích trữ tăng thêm và công suất tích trữ tương ứng. Bỏ qua sự thay đổi suất phản điện, điện trở trong theo nhiệt độ và mức năng lượng đang tích trữ. Không xét tổn hao của bộ chuyển đổi điện bên ngoài pin.\nCác thông số điện, mức năng lượng, giới hạn nhiệt và chế độ nạp hai giai đoạn do người biên soạn giả định. Mô hình suất phản điện và điện trở trong không đổi chỉ phục vụ bài toán vật lí, không phải quy trình sạc thực tế của bất kì mẫu xe điện nào.\n[Bảng 2. Thông số giả định của ba bộ pin và chế độ nạp điện hai giai đoạn: cả ba bộ pin có W = 60 kWh, E = 400 V, mức năng lượng ban đầu 20%, mức chuyển giai đoạn 60%, mức kết thúc sạc 80%, công suất tỏa nhiệt tối đa cho phép 3,5 kW. Bộ pin A: r = 0,08 Ω, I1 = 200 A, I2 = 100 A. Bộ pin B: r = 0,04 Ω, I1 = 300 A, I2 = 150 A. Bộ pin C: r = 0,02 Ω, I1 = 400 A, I2 = 200 A.]\nNguồn tham khảo: Tia Sáng: “Xe điện sạc nhanh ngang đổ xăng sắp thành hiện thực” (22/3/2026). https://tiasang.com.vn/xe-dien-sac-nhanh-ngang-do-xang-sap-thanh-hien-thuc-5052616.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nếu chưa xét giới hạn công suất tỏa nhiệt, hiệu suất toàn bộ quá trình sạc hai giai đoạn của bộ pin B xấp xỉ 97,56%.",
+    "Nếu giảm cường độ dòng điện nạp của bộ pin A xuống còn một nửa thì công suất tỏa nhiệt trong pin cũng giảm xuống còn một nửa.",
+    "Cường độ dòng điện nạp lớn nhất của bộ pin B để không vượt quá giới hạn công suất tỏa nhiệt trong Bảng 2 xấp xỉ 295,80 A.",
+    "Nếu sử dụng cường độ dòng điện nạp lớn nhất theo giới hạn công suất tỏa nhiệt của bộ pin B trong giai đoạn thứ nhất, thời gian hoàn thành giai đoạn này sẽ ngắn hơn 12 phút."
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây giải thích chính xác nhất vì sao mẻ nguyên liệu có tỉ lệ thu hồi chì cao hơn chưa chắc có hiệu quả sử dụng điện năng tốt hơn?",
+   "code": "DRIVE50DE32KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03\nTÁI CHẾ ẮC QUY CHÌ: CÂN BẰNG NHIỆT LƯỢNG VÀ HIỆU QUẢ THU HỒI VẬT LIỆU Ắc quy chì đã qua sử dụng vẫn chứa những vật liệu có giá trị đối với ngành sản xuất thiết bị lưu trữ điện. Tại Trung Quốc, một số doanh nghiệp đã kết hợp hệ thống thu gom, phân loại tự động và công nghệ luyện kim để thu hồi chì từ ắc quy thải bỏ. Quy trình công nghiệp được kiểm soát giúp hạn chế thất thoát nguyên liệu và giảm nguy cơ phát tán các chất gây ô nhiễm.\nSau khi phân tách vỏ nhựa và dung dịch điện phân, phần vật liệu chứa chì được chuyển đến các công đoạn luyện kim và tinh chế thích hợp. Hiệu quả của dây chuyền không chỉ được đánh giá bằng tỉ lệ chì thu hồi mà còn bằng lượng điện năng cần tiêu thụ để tạo ra một đơn vị khối lượng sản phẩm.\nXét mô hình nhiệt học đơn giản hóa của ba loại mẻ nguyên liệu A, B và C. Gọi M là khối lượng ắc quy thải bỏ đưa vào dây chuyền, x là phần khối lượng chì trong nguyên liệu ban đầu và y là tỉ lệ chì được thu hồi thành sản phẩm hữu ích. Khối lượng chì ban đầu và khối lượng chì thu hồi được xác định theo:\nm0 = Mx; mh = Mxy Sau khi phân loại, khối vật liệu đưa vào công đoạn gia nhiệt có khối lượng m. Gọi c là nhiệt dung riêng hiệu dụng của hỗn hợp vật liệu, ΔT là độ tăng nhiệt độ và L là nhiệt lượng chuyển pha hiệu dụng tính trên một đơn vị khối lượng chì ban đầu. Nhiệt lượng hữu ích mà công đoạn gia nhiệt cần nhận được là:\nQ = mcΔT + m0L Thiết bị gia nhiệt có hiệu suất chuyển điện năng thành nhiệt lượng hữu ích bằng η. Các thiết bị phân loại và phụ trợ tiêu thụ thêm điện năng Ep trong mỗi mẻ. Tổng điện năng tiêu thụ của một mẻ, khi biểu diễn bằng kilôoát giờ, được tính theo: E = Q/(3600η) + Ep Trong biểu thức này, nhiệt lượng Q được tính bằng kilôjun. Suất tiêu thụ điện năng riêng là điện năng tiêu thụ trên mỗi kilôgam chì thu hồi: e = E/mh\nNếu hệ thống thu hồi nhiệt cung cấp lại một phần nhiệt lượng hữu ích cần thiết cho mẻ đang xử lí thì thiết bị gia nhiệt chỉ phải cung cấp phần nhiệt lượng còn thiếu. Giả sử việc thu hồi nhiệt không làm thay đổi tỉ lệ thu hồi chì hoặc điện năng phụ trợ.\nBài báo cung cấp bối cảnh về công nghệ phân tách và tái chế ắc quy chì tại Trung Quốc. Toàn bộ thông số trong bảng, mô hình nhiệt học, hiệu suất gia nhiệt và điều kiện tối ưu sản xuất do người biên soạn giả định. Mô hình không phải quy trình luyện chì thực tế hoặc hướng dẫn xử lí ắc quy thải bỏ.\n[Bảng 3. Thông số giả định của ba loại mẻ tái chế ắc quy chì và yêu cầu chung: Mẻ A: M = 100 kg, x = 60%, y = 90%, m = 75 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 75%, Ep = 2 kWh. Mẻ B: M = 120 kg, x = 60%, y = 95%, m = 90 kg, c = 0,5 kJ/(kg·K), ΔT = 300 K, L = 30 kJ/kg, η = 80%, Ep = 3 kWh. Mẻ C: M = 80 kg, x = 75%, y = 95%, m = 70 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 70%, Ep = 1 kWh. Yêu cầu chung của kế hoạch sản xuất: số mẻ trong kế hoạch = 3, tổng khối lượng nguyên liệu tối thiểu = 300 kg, tổng khối lượng chì thu hồi tối thiểu = 180 kg.]\nNguồn tham khảo: Tia Sáng: “Công nghệ giúp Trung Quốc thu hồi 90% vật liệu từ pin mặt trời, ắc quy cũ” (16/10/2026). https://tiasang.com.vn/cong-nghe-giup-trung-quoc-thu-hoi-90-vat-lieu-tu-pin-mat-troi-ac-quy-cu-5132781.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Suất tiêu thụ điện năng riêng còn phụ thuộc vào khối lượng chì thực tế thu hồi, nhiệt lượng cần cung cấp, hiệu suất gia nhiệt và điện năng phụ trợ."
+    },
+    {
+     "label": "B",
+     "text": "Tỉ lệ thu hồi chì càng cao thì nhiệt lượng cần cung cấp cho quá trình gia nhiệt luôn càng nhỏ."
+    },
+    {
+     "label": "C",
+     "text": "Hai mẻ nguyên liệu có cùng tỉ lệ thu hồi chì thì luôn có cùng suất tiêu thụ điện năng riêng."
+    },
+    {
+     "label": "D",
+     "text": "Hiệu suất gia nhiệt cao đồng nghĩa với toàn bộ chì trong nguyên liệu được thu hồi thành sản phẩm hữu ích."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo các thông số trong Bảng 3, khối lượng chì thu hồi thành sản phẩm hữu ích sau khi xử lí hoàn toàn một mẻ nguyên liệu B bằng bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03\nTÁI CHẾ ẮC QUY CHÌ: CÂN BẰNG NHIỆT LƯỢNG VÀ HIỆU QUẢ THU HỒI VẬT LIỆU Ắc quy chì đã qua sử dụng vẫn chứa những vật liệu có giá trị đối với ngành sản xuất thiết bị lưu trữ điện. Tại Trung Quốc, một số doanh nghiệp đã kết hợp hệ thống thu gom, phân loại tự động và công nghệ luyện kim để thu hồi chì từ ắc quy thải bỏ. Quy trình công nghiệp được kiểm soát giúp hạn chế thất thoát nguyên liệu và giảm nguy cơ phát tán các chất gây ô nhiễm.\nSau khi phân tách vỏ nhựa và dung dịch điện phân, phần vật liệu chứa chì được chuyển đến các công đoạn luyện kim và tinh chế thích hợp. Hiệu quả của dây chuyền không chỉ được đánh giá bằng tỉ lệ chì thu hồi mà còn bằng lượng điện năng cần tiêu thụ để tạo ra một đơn vị khối lượng sản phẩm.\nXét mô hình nhiệt học đơn giản hóa của ba loại mẻ nguyên liệu A, B và C. Gọi M là khối lượng ắc quy thải bỏ đưa vào dây chuyền, x là phần khối lượng chì trong nguyên liệu ban đầu và y là tỉ lệ chì được thu hồi thành sản phẩm hữu ích. Khối lượng chì ban đầu và khối lượng chì thu hồi được xác định theo:\nm0 = Mx; mh = Mxy Sau khi phân loại, khối vật liệu đưa vào công đoạn gia nhiệt có khối lượng m. Gọi c là nhiệt dung riêng hiệu dụng của hỗn hợp vật liệu, ΔT là độ tăng nhiệt độ và L là nhiệt lượng chuyển pha hiệu dụng tính trên một đơn vị khối lượng chì ban đầu. Nhiệt lượng hữu ích mà công đoạn gia nhiệt cần nhận được là:\nQ = mcΔT + m0L Thiết bị gia nhiệt có hiệu suất chuyển điện năng thành nhiệt lượng hữu ích bằng η. Các thiết bị phân loại và phụ trợ tiêu thụ thêm điện năng Ep trong mỗi mẻ. Tổng điện năng tiêu thụ của một mẻ, khi biểu diễn bằng kilôoát giờ, được tính theo: E = Q/(3600η) + Ep Trong biểu thức này, nhiệt lượng Q được tính bằng kilôjun. Suất tiêu thụ điện năng riêng là điện năng tiêu thụ trên mỗi kilôgam chì thu hồi: e = E/mh\nNếu hệ thống thu hồi nhiệt cung cấp lại một phần nhiệt lượng hữu ích cần thiết cho mẻ đang xử lí thì thiết bị gia nhiệt chỉ phải cung cấp phần nhiệt lượng còn thiếu. Giả sử việc thu hồi nhiệt không làm thay đổi tỉ lệ thu hồi chì hoặc điện năng phụ trợ.\nBài báo cung cấp bối cảnh về công nghệ phân tách và tái chế ắc quy chì tại Trung Quốc. Toàn bộ thông số trong bảng, mô hình nhiệt học, hiệu suất gia nhiệt và điều kiện tối ưu sản xuất do người biên soạn giả định. Mô hình không phải quy trình luyện chì thực tế hoặc hướng dẫn xử lí ắc quy thải bỏ.\n[Bảng 3. Thông số giả định của ba loại mẻ tái chế ắc quy chì và yêu cầu chung: Mẻ A: M = 100 kg, x = 60%, y = 90%, m = 75 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 75%, Ep = 2 kWh. Mẻ B: M = 120 kg, x = 60%, y = 95%, m = 90 kg, c = 0,5 kJ/(kg·K), ΔT = 300 K, L = 30 kJ/kg, η = 80%, Ep = 3 kWh. Mẻ C: M = 80 kg, x = 75%, y = 95%, m = 70 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 70%, Ep = 1 kWh. Yêu cầu chung của kế hoạch sản xuất: số mẻ trong kế hoạch = 3, tổng khối lượng nguyên liệu tối thiểu = 300 kg, tổng khối lượng chì thu hồi tối thiểu = 180 kg.]\nNguồn tham khảo: Tia Sáng: “Công nghệ giúp Trung Quốc thu hồi 90% vật liệu từ pin mặt trời, ắc quy cũ” (16/10/2026). https://tiasang.com.vn/cong-nghe-giup-trung-quoc-thu-hoi-90-vat-lieu-tu-pin-mat-troi-ac-quy-cu-5132781.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "72 kg."
+    },
+    {
+     "label": "B",
+     "text": "114 kg."
+    },
+    {
+     "label": "C",
+     "text": "68,4 kg."
+    },
+    {
+     "label": "D",
+     "text": "51,3 kg."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong điều kiện chưa sử dụng hệ thống thu hồi nhiệt, một kĩ sư muốn so sánh hiệu quả sử dụng điện năng của hai loại mẻ nguyên liệu B và C.\nSuất tiêu thụ điện năng riêng của mẻ C nhỏ hơn suất tiêu thụ điện năng riêng của mẻ B bao nhiêu phần trăm? Lấy suất tiêu thụ điện năng riêng của mẻ B làm mốc so sánh. Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE32KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03\nTÁI CHẾ ẮC QUY CHÌ: CÂN BẰNG NHIỆT LƯỢNG VÀ HIỆU QUẢ THU HỒI VẬT LIỆU Ắc quy chì đã qua sử dụng vẫn chứa những vật liệu có giá trị đối với ngành sản xuất thiết bị lưu trữ điện. Tại Trung Quốc, một số doanh nghiệp đã kết hợp hệ thống thu gom, phân loại tự động và công nghệ luyện kim để thu hồi chì từ ắc quy thải bỏ. Quy trình công nghiệp được kiểm soát giúp hạn chế thất thoát nguyên liệu và giảm nguy cơ phát tán các chất gây ô nhiễm.\nSau khi phân tách vỏ nhựa và dung dịch điện phân, phần vật liệu chứa chì được chuyển đến các công đoạn luyện kim và tinh chế thích hợp. Hiệu quả của dây chuyền không chỉ được đánh giá bằng tỉ lệ chì thu hồi mà còn bằng lượng điện năng cần tiêu thụ để tạo ra một đơn vị khối lượng sản phẩm.\nXét mô hình nhiệt học đơn giản hóa của ba loại mẻ nguyên liệu A, B và C. Gọi M là khối lượng ắc quy thải bỏ đưa vào dây chuyền, x là phần khối lượng chì trong nguyên liệu ban đầu và y là tỉ lệ chì được thu hồi thành sản phẩm hữu ích. Khối lượng chì ban đầu và khối lượng chì thu hồi được xác định theo:\nm0 = Mx; mh = Mxy Sau khi phân loại, khối vật liệu đưa vào công đoạn gia nhiệt có khối lượng m. Gọi c là nhiệt dung riêng hiệu dụng của hỗn hợp vật liệu, ΔT là độ tăng nhiệt độ và L là nhiệt lượng chuyển pha hiệu dụng tính trên một đơn vị khối lượng chì ban đầu. Nhiệt lượng hữu ích mà công đoạn gia nhiệt cần nhận được là:\nQ = mcΔT + m0L Thiết bị gia nhiệt có hiệu suất chuyển điện năng thành nhiệt lượng hữu ích bằng η. Các thiết bị phân loại và phụ trợ tiêu thụ thêm điện năng Ep trong mỗi mẻ. Tổng điện năng tiêu thụ của một mẻ, khi biểu diễn bằng kilôoát giờ, được tính theo: E = Q/(3600η) + Ep Trong biểu thức này, nhiệt lượng Q được tính bằng kilôjun. Suất tiêu thụ điện năng riêng là điện năng tiêu thụ trên mỗi kilôgam chì thu hồi: e = E/mh\nNếu hệ thống thu hồi nhiệt cung cấp lại một phần nhiệt lượng hữu ích cần thiết cho mẻ đang xử lí thì thiết bị gia nhiệt chỉ phải cung cấp phần nhiệt lượng còn thiếu. Giả sử việc thu hồi nhiệt không làm thay đổi tỉ lệ thu hồi chì hoặc điện năng phụ trợ.\nBài báo cung cấp bối cảnh về công nghệ phân tách và tái chế ắc quy chì tại Trung Quốc. Toàn bộ thông số trong bảng, mô hình nhiệt học, hiệu suất gia nhiệt và điều kiện tối ưu sản xuất do người biên soạn giả định. Mô hình không phải quy trình luyện chì thực tế hoặc hướng dẫn xử lí ắc quy thải bỏ.\n[Bảng 3. Thông số giả định của ba loại mẻ tái chế ắc quy chì và yêu cầu chung: Mẻ A: M = 100 kg, x = 60%, y = 90%, m = 75 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 75%, Ep = 2 kWh. Mẻ B: M = 120 kg, x = 60%, y = 95%, m = 90 kg, c = 0,5 kJ/(kg·K), ΔT = 300 K, L = 30 kJ/kg, η = 80%, Ep = 3 kWh. Mẻ C: M = 80 kg, x = 75%, y = 95%, m = 70 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 70%, Ep = 1 kWh. Yêu cầu chung của kế hoạch sản xuất: số mẻ trong kế hoạch = 3, tổng khối lượng nguyên liệu tối thiểu = 300 kg, tổng khối lượng chì thu hồi tối thiểu = 180 kg.]\nNguồn tham khảo: Tia Sáng: “Công nghệ giúp Trung Quốc thu hồi 90% vật liệu từ pin mặt trời, ắc quy cũ” (16/10/2026). https://tiasang.com.vn/cong-nghe-giup-trung-quoc-thu-hoi-90-vat-lieu-tu-pin-mat-troi-ac-quy-cu-5132781.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "41,59%."
+    },
+    {
+     "label": "B",
+     "text": "29,90%."
+    },
+    {
+     "label": "C",
+     "text": "42,66%."
+    },
+    {
+     "label": "D",
+     "text": "70,10%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhà máy cải tiến công đoạn xử lí mẻ B bằng cách bổ sung hệ thống thu hồi nhiệt. Hệ thống cung cấp trực tiếp cho mẻ B một phần nhiệt lượng hữu ích cần thiết, nhờ đó giảm lượng điện năng mà thiết bị gia nhiệt phải tiêu thụ.\nMục tiêu của nhà máy là đưa suất tiêu thụ điện năng riêng của mẻ B xuống bằng đúng suất tiêu thụ điện năng riêng của mẻ A khi chưa sử dụng hệ thống thu hồi nhiệt. Giữ nguyên toàn bộ thông số trong Bảng 3, bao gồm hiệu suất thiết bị gia nhiệt, điện năng phụ trợ và khối lượng chì thu hồi. Bỏ qua điện năng tiêu thụ thêm của hệ thống thu hồi nhiệt. Kéo thả các phương án thích hợp vào chỗ trống. Làm tròn kết quả đến hai chữ số thập phân.\nĐể đạt mục tiêu, hệ thống thu hồi nhiệt phải cung cấp trực tiếp cho mỗi mẻ B một nhiệt lượng bằng [[1]]. Nhiệt lượng này chiếm [[2]] tổng nhiệt lượng hữu ích cần thiết của mẻ B trước khi cải tiến.",
+   "code": "DRIVE50DE32KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03\nTÁI CHẾ ẮC QUY CHÌ: CÂN BẰNG NHIỆT LƯỢNG VÀ HIỆU QUẢ THU HỒI VẬT LIỆU Ắc quy chì đã qua sử dụng vẫn chứa những vật liệu có giá trị đối với ngành sản xuất thiết bị lưu trữ điện. Tại Trung Quốc, một số doanh nghiệp đã kết hợp hệ thống thu gom, phân loại tự động và công nghệ luyện kim để thu hồi chì từ ắc quy thải bỏ. Quy trình công nghiệp được kiểm soát giúp hạn chế thất thoát nguyên liệu và giảm nguy cơ phát tán các chất gây ô nhiễm.\nSau khi phân tách vỏ nhựa và dung dịch điện phân, phần vật liệu chứa chì được chuyển đến các công đoạn luyện kim và tinh chế thích hợp. Hiệu quả của dây chuyền không chỉ được đánh giá bằng tỉ lệ chì thu hồi mà còn bằng lượng điện năng cần tiêu thụ để tạo ra một đơn vị khối lượng sản phẩm.\nXét mô hình nhiệt học đơn giản hóa của ba loại mẻ nguyên liệu A, B và C. Gọi M là khối lượng ắc quy thải bỏ đưa vào dây chuyền, x là phần khối lượng chì trong nguyên liệu ban đầu và y là tỉ lệ chì được thu hồi thành sản phẩm hữu ích. Khối lượng chì ban đầu và khối lượng chì thu hồi được xác định theo:\nm0 = Mx; mh = Mxy Sau khi phân loại, khối vật liệu đưa vào công đoạn gia nhiệt có khối lượng m. Gọi c là nhiệt dung riêng hiệu dụng của hỗn hợp vật liệu, ΔT là độ tăng nhiệt độ và L là nhiệt lượng chuyển pha hiệu dụng tính trên một đơn vị khối lượng chì ban đầu. Nhiệt lượng hữu ích mà công đoạn gia nhiệt cần nhận được là:\nQ = mcΔT + m0L Thiết bị gia nhiệt có hiệu suất chuyển điện năng thành nhiệt lượng hữu ích bằng η. Các thiết bị phân loại và phụ trợ tiêu thụ thêm điện năng Ep trong mỗi mẻ. Tổng điện năng tiêu thụ của một mẻ, khi biểu diễn bằng kilôoát giờ, được tính theo: E = Q/(3600η) + Ep Trong biểu thức này, nhiệt lượng Q được tính bằng kilôjun. Suất tiêu thụ điện năng riêng là điện năng tiêu thụ trên mỗi kilôgam chì thu hồi: e = E/mh\nNếu hệ thống thu hồi nhiệt cung cấp lại một phần nhiệt lượng hữu ích cần thiết cho mẻ đang xử lí thì thiết bị gia nhiệt chỉ phải cung cấp phần nhiệt lượng còn thiếu. Giả sử việc thu hồi nhiệt không làm thay đổi tỉ lệ thu hồi chì hoặc điện năng phụ trợ.\nBài báo cung cấp bối cảnh về công nghệ phân tách và tái chế ắc quy chì tại Trung Quốc. Toàn bộ thông số trong bảng, mô hình nhiệt học, hiệu suất gia nhiệt và điều kiện tối ưu sản xuất do người biên soạn giả định. Mô hình không phải quy trình luyện chì thực tế hoặc hướng dẫn xử lí ắc quy thải bỏ.\n[Bảng 3. Thông số giả định của ba loại mẻ tái chế ắc quy chì và yêu cầu chung: Mẻ A: M = 100 kg, x = 60%, y = 90%, m = 75 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 75%, Ep = 2 kWh. Mẻ B: M = 120 kg, x = 60%, y = 95%, m = 90 kg, c = 0,5 kJ/(kg·K), ΔT = 300 K, L = 30 kJ/kg, η = 80%, Ep = 3 kWh. Mẻ C: M = 80 kg, x = 75%, y = 95%, m = 70 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 70%, Ep = 1 kWh. Yêu cầu chung của kế hoạch sản xuất: số mẻ trong kế hoạch = 3, tổng khối lượng nguyên liệu tối thiểu = 300 kg, tổng khối lượng chì thu hồi tối thiểu = 180 kg.]\nNguồn tham khảo: Tia Sáng: “Công nghệ giúp Trung Quốc thu hồi 90% vật liệu từ pin mặt trời, ắc quy cũ” (16/10/2026). https://tiasang.com.vn/cong-nghe-giup-trung-quoc-thu-hoi-90-vat-lieu-tu-pin-mat-troi-ac-quy-cu-5132781.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "2817,33 kJ",
+    "17,99%",
+    "3521,67 kJ",
+    "22,49%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy lập kế hoạch tái chế gồm đúng số mẻ quy định trong Bảng 3. Mỗi mẻ có thể thuộc loại A, B hoặc C và một loại mẻ có thể được lựa chọn nhiều lần.\nKế hoạch phải đồng thời đáp ứng yêu cầu về tổng khối lượng nguyên liệu xử lí tối thiểu và tổng khối lượng chì thu hồi tối thiểu được quy định trong bảng. Giả sử các mẻ hoạt động độc lập theo đúng thông số ban đầu, chưa sử dụng hệ thống thu hồi nhiệt và không phát sinh thêm điện năng khi chuyển đổi giữa các mẻ. Kế hoạch nào thỏa mãn đồng thời tất cả các yêu cầu và có tổng điện năng tiêu thụ nhỏ nhất? Làm tròn tổng điện năng tiêu thụ đến hai chữ số thập phân.",
+   "code": "DRIVE50DE32KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03\nTÁI CHẾ ẮC QUY CHÌ: CÂN BẰNG NHIỆT LƯỢNG VÀ HIỆU QUẢ THU HỒI VẬT LIỆU Ắc quy chì đã qua sử dụng vẫn chứa những vật liệu có giá trị đối với ngành sản xuất thiết bị lưu trữ điện. Tại Trung Quốc, một số doanh nghiệp đã kết hợp hệ thống thu gom, phân loại tự động và công nghệ luyện kim để thu hồi chì từ ắc quy thải bỏ. Quy trình công nghiệp được kiểm soát giúp hạn chế thất thoát nguyên liệu và giảm nguy cơ phát tán các chất gây ô nhiễm.\nSau khi phân tách vỏ nhựa và dung dịch điện phân, phần vật liệu chứa chì được chuyển đến các công đoạn luyện kim và tinh chế thích hợp. Hiệu quả của dây chuyền không chỉ được đánh giá bằng tỉ lệ chì thu hồi mà còn bằng lượng điện năng cần tiêu thụ để tạo ra một đơn vị khối lượng sản phẩm.\nXét mô hình nhiệt học đơn giản hóa của ba loại mẻ nguyên liệu A, B và C. Gọi M là khối lượng ắc quy thải bỏ đưa vào dây chuyền, x là phần khối lượng chì trong nguyên liệu ban đầu và y là tỉ lệ chì được thu hồi thành sản phẩm hữu ích. Khối lượng chì ban đầu và khối lượng chì thu hồi được xác định theo:\nm0 = Mx; mh = Mxy Sau khi phân loại, khối vật liệu đưa vào công đoạn gia nhiệt có khối lượng m. Gọi c là nhiệt dung riêng hiệu dụng của hỗn hợp vật liệu, ΔT là độ tăng nhiệt độ và L là nhiệt lượng chuyển pha hiệu dụng tính trên một đơn vị khối lượng chì ban đầu. Nhiệt lượng hữu ích mà công đoạn gia nhiệt cần nhận được là:\nQ = mcΔT + m0L Thiết bị gia nhiệt có hiệu suất chuyển điện năng thành nhiệt lượng hữu ích bằng η. Các thiết bị phân loại và phụ trợ tiêu thụ thêm điện năng Ep trong mỗi mẻ. Tổng điện năng tiêu thụ của một mẻ, khi biểu diễn bằng kilôoát giờ, được tính theo: E = Q/(3600η) + Ep Trong biểu thức này, nhiệt lượng Q được tính bằng kilôjun. Suất tiêu thụ điện năng riêng là điện năng tiêu thụ trên mỗi kilôgam chì thu hồi: e = E/mh\nNếu hệ thống thu hồi nhiệt cung cấp lại một phần nhiệt lượng hữu ích cần thiết cho mẻ đang xử lí thì thiết bị gia nhiệt chỉ phải cung cấp phần nhiệt lượng còn thiếu. Giả sử việc thu hồi nhiệt không làm thay đổi tỉ lệ thu hồi chì hoặc điện năng phụ trợ.\nBài báo cung cấp bối cảnh về công nghệ phân tách và tái chế ắc quy chì tại Trung Quốc. Toàn bộ thông số trong bảng, mô hình nhiệt học, hiệu suất gia nhiệt và điều kiện tối ưu sản xuất do người biên soạn giả định. Mô hình không phải quy trình luyện chì thực tế hoặc hướng dẫn xử lí ắc quy thải bỏ.\n[Bảng 3. Thông số giả định của ba loại mẻ tái chế ắc quy chì và yêu cầu chung: Mẻ A: M = 100 kg, x = 60%, y = 90%, m = 75 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 75%, Ep = 2 kWh. Mẻ B: M = 120 kg, x = 60%, y = 95%, m = 90 kg, c = 0,5 kJ/(kg·K), ΔT = 300 K, L = 30 kJ/kg, η = 80%, Ep = 3 kWh. Mẻ C: M = 80 kg, x = 75%, y = 95%, m = 70 kg, c = 0,4 kJ/(kg·K), ΔT = 300 K, L = 25 kJ/kg, η = 70%, Ep = 1 kWh. Yêu cầu chung của kế hoạch sản xuất: số mẻ trong kế hoạch = 3, tổng khối lượng nguyên liệu tối thiểu = 300 kg, tổng khối lượng chì thu hồi tối thiểu = 180 kg.]\nNguồn tham khảo: Tia Sáng: “Công nghệ giúp Trung Quốc thu hồi 90% vật liệu từ pin mặt trời, ắc quy cũ” (16/10/2026). https://tiasang.com.vn/cong-nghe-giup-trung-quoc-thu-hoi-90-vat-lieu-tu-pin-mat-troi-ac-quy-cu-5132781.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Một mẻ B và hai mẻ C; 18,29 kWh."
+    },
+    {
+     "label": "B",
+     "text": "Một mẻ A và hai mẻ B; 22,76 kWh."
+    },
+    {
+     "label": "C",
+     "text": "Mỗi loại một mẻ; 19,26 kWh."
+    },
+    {
+     "label": "D",
+     "text": "Hai mẻ B và một mẻ C; 21,80 kWh."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ ngữ liệu, cách giải thích nào phù hợp nhất với việc quả mặc nưa có thể tạo màu đen cho lụa?",
+   "code": "DRIVE50DE32KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01\nCHIẾT XUẤT THUỐC NHUỘM TỰ NHIÊN TỪ QUẢ MẶC NƯA Lãnh Mỹ A là một loại lụa truyền thống ở Tân Châu, An Giang, nổi bật bởi độ óng mượt và màu đen bóng bền. Một bí quyết tạo màu của loại lụa này là sử dụng quả mặc nưa. Quả chứa diospyrol, một hợp chất dễ bị oxi hóa khi tiếp xúc với không khí nên nhanh chóng chuyển sang màu đen. Vải nhuộm bằng chiết xuất mặc nưa được ghi nhận có độ bền màu, độ thoáng khí và một số đặc tính kháng khuẩn, chống tia cực tím. Tuy vậy, quy trình truyền thống khá tốn công: quả tươi được nghiền, rây, hòa với nước tạo mủ, sau đó vải phải trải qua nhiều lượt nhuộm và phơi nắng.\nĐể chủ động hơn về chất lượng thuốc nhuộm, nhóm nghiên cứu từ các trường đại học đã khảo sát phương pháp chiết xuất Soxhlet. Đây là phương pháp dùng dung môi tuần hoàn liên tục qua nguyên liệu, giúp hòa tan và thu hồi các hợp chất phenolic cùng những chất chuyển hóa thứ cấp. Dịch chiết có thể được cô đặc, định lượng và sử dụng theo mẻ, nhờ đó thuận lợi hơn cho việc kiểm soát lượng chất màu so với cách dùng trực tiếp quả nghiền. Trong bài toán dưới đây, hiệu suất cao chiết được hiểu là phần trăm khối lượng nguyên liệu khô chuyển thành cao thô; tỷ lệ chất màu là phần trăm khối lượng chất màu có trong cao thô.\nĐể mô hình hóa sự sẫm màu do oxi hóa của một hợp chất phenolic, có thể tham khảo phản ứng đại diện của hydroquinone:\n2C6H6O2 + O2 → 2C6H4O2 + 2H2O Phản ứng trên chỉ là mô hình minh họa cho sự oxi hóa một hợp chất phenolic, không phải công thức phân tử được khẳng định của diospyrol. Khi tính toán hiệu suất, cần phân biệt khối lượng cao thô với khối lượng chất màu thực có trong cao; hai đại lượng này không đồng nhất.\n[Bảng 1. Thông số mô phỏng của bốn mẻ chiết xuất thuốc nhuộm từ quả mặc nưa: Mẻ A: quả mặc nưa khô 500 g, dung môi 4000 mL, hiệu suất cao chiết 12,0%, tỉ lệ chất màu trong cao 65%. Mẻ B: 600 g, 5000 mL, 14,0%, 60%. Mẻ C: 500 g, 3500 mL, 15,0%, 55%. Mẻ D: 700 g, 5000 mL, 13,0%, 70%.]\n[Hình 1. Biểu đồ cột so sánh hiệu suất cao chiết của các mẻ: A = 12,0%, B = 14,0%, C = 15,0%, D = 13,0%.]\nNguồn tham khảo: Tia Sáng: “Tối ưu quy trình chiết xuất màu nhuộm từ quả mặc nưa” (7/5/2025). https://tiasang.com.vn/toi-uu-quy-trinh-chiet-xuat-mau-nhuom-tu-qua-mac-nua-5038293.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quả mặc nưa chứa carbon nguyên tố nên chỉ cần nghiền là tạo ra muội than bám lên vải."
+    },
+    {
+     "label": "B",
+     "text": "Diospyrol bị khử khi tiếp xúc với không khí, tạo thành chất không màu bám vào sợi."
+    },
+    {
+     "label": "C",
+     "text": "Hợp chất diospyrol dễ bị oxi hóa khi tiếp xúc không khí, góp phần làm xuất hiện màu đen."
+    },
+    {
+     "label": "D",
+     "text": "Màu đen hình thành do dung môi Soxhlet tự chuyển thành thuốc nhuộm khi đun nóng."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, khối lượng cao chiết thô thu được ở mẻ B là bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01\nCHIẾT XUẤT THUỐC NHUỘM TỰ NHIÊN TỪ QUẢ MẶC NƯA Lãnh Mỹ A là một loại lụa truyền thống ở Tân Châu, An Giang, nổi bật bởi độ óng mượt và màu đen bóng bền. Một bí quyết tạo màu của loại lụa này là sử dụng quả mặc nưa. Quả chứa diospyrol, một hợp chất dễ bị oxi hóa khi tiếp xúc với không khí nên nhanh chóng chuyển sang màu đen. Vải nhuộm bằng chiết xuất mặc nưa được ghi nhận có độ bền màu, độ thoáng khí và một số đặc tính kháng khuẩn, chống tia cực tím. Tuy vậy, quy trình truyền thống khá tốn công: quả tươi được nghiền, rây, hòa với nước tạo mủ, sau đó vải phải trải qua nhiều lượt nhuộm và phơi nắng.\nĐể chủ động hơn về chất lượng thuốc nhuộm, nhóm nghiên cứu từ các trường đại học đã khảo sát phương pháp chiết xuất Soxhlet. Đây là phương pháp dùng dung môi tuần hoàn liên tục qua nguyên liệu, giúp hòa tan và thu hồi các hợp chất phenolic cùng những chất chuyển hóa thứ cấp. Dịch chiết có thể được cô đặc, định lượng và sử dụng theo mẻ, nhờ đó thuận lợi hơn cho việc kiểm soát lượng chất màu so với cách dùng trực tiếp quả nghiền. Trong bài toán dưới đây, hiệu suất cao chiết được hiểu là phần trăm khối lượng nguyên liệu khô chuyển thành cao thô; tỷ lệ chất màu là phần trăm khối lượng chất màu có trong cao thô.\nĐể mô hình hóa sự sẫm màu do oxi hóa của một hợp chất phenolic, có thể tham khảo phản ứng đại diện của hydroquinone:\n2C6H6O2 + O2 → 2C6H4O2 + 2H2O Phản ứng trên chỉ là mô hình minh họa cho sự oxi hóa một hợp chất phenolic, không phải công thức phân tử được khẳng định của diospyrol. Khi tính toán hiệu suất, cần phân biệt khối lượng cao thô với khối lượng chất màu thực có trong cao; hai đại lượng này không đồng nhất.\n[Bảng 1. Thông số mô phỏng của bốn mẻ chiết xuất thuốc nhuộm từ quả mặc nưa: Mẻ A: quả mặc nưa khô 500 g, dung môi 4000 mL, hiệu suất cao chiết 12,0%, tỉ lệ chất màu trong cao 65%. Mẻ B: 600 g, 5000 mL, 14,0%, 60%. Mẻ C: 500 g, 3500 mL, 15,0%, 55%. Mẻ D: 700 g, 5000 mL, 13,0%, 70%.]\n[Hình 1. Biểu đồ cột so sánh hiệu suất cao chiết của các mẻ: A = 12,0%, B = 14,0%, C = 15,0%, D = 13,0%.]\nNguồn tham khảo: Tia Sáng: “Tối ưu quy trình chiết xuất màu nhuộm từ quả mặc nưa” (7/5/2025). https://tiasang.com.vn/toi-uu-quy-trinh-chiet-xuat-mau-nhuom-tu-qua-mac-nua-5038293.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "84 g"
+    },
+    {
+     "label": "B",
+     "text": "72 g"
+    },
+    {
+     "label": "C",
+     "text": "90 g"
+    },
+    {
+     "label": "D",
+     "text": "91 g"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ D, khối lượng chất màu thực có trong cao chiết là bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01\nCHIẾT XUẤT THUỐC NHUỘM TỰ NHIÊN TỪ QUẢ MẶC NƯA Lãnh Mỹ A là một loại lụa truyền thống ở Tân Châu, An Giang, nổi bật bởi độ óng mượt và màu đen bóng bền. Một bí quyết tạo màu của loại lụa này là sử dụng quả mặc nưa. Quả chứa diospyrol, một hợp chất dễ bị oxi hóa khi tiếp xúc với không khí nên nhanh chóng chuyển sang màu đen. Vải nhuộm bằng chiết xuất mặc nưa được ghi nhận có độ bền màu, độ thoáng khí và một số đặc tính kháng khuẩn, chống tia cực tím. Tuy vậy, quy trình truyền thống khá tốn công: quả tươi được nghiền, rây, hòa với nước tạo mủ, sau đó vải phải trải qua nhiều lượt nhuộm và phơi nắng.\nĐể chủ động hơn về chất lượng thuốc nhuộm, nhóm nghiên cứu từ các trường đại học đã khảo sát phương pháp chiết xuất Soxhlet. Đây là phương pháp dùng dung môi tuần hoàn liên tục qua nguyên liệu, giúp hòa tan và thu hồi các hợp chất phenolic cùng những chất chuyển hóa thứ cấp. Dịch chiết có thể được cô đặc, định lượng và sử dụng theo mẻ, nhờ đó thuận lợi hơn cho việc kiểm soát lượng chất màu so với cách dùng trực tiếp quả nghiền. Trong bài toán dưới đây, hiệu suất cao chiết được hiểu là phần trăm khối lượng nguyên liệu khô chuyển thành cao thô; tỷ lệ chất màu là phần trăm khối lượng chất màu có trong cao thô.\nĐể mô hình hóa sự sẫm màu do oxi hóa của một hợp chất phenolic, có thể tham khảo phản ứng đại diện của hydroquinone:\n2C6H6O2 + O2 → 2C6H4O2 + 2H2O Phản ứng trên chỉ là mô hình minh họa cho sự oxi hóa một hợp chất phenolic, không phải công thức phân tử được khẳng định của diospyrol. Khi tính toán hiệu suất, cần phân biệt khối lượng cao thô với khối lượng chất màu thực có trong cao; hai đại lượng này không đồng nhất.\n[Bảng 1. Thông số mô phỏng của bốn mẻ chiết xuất thuốc nhuộm từ quả mặc nưa: Mẻ A: quả mặc nưa khô 500 g, dung môi 4000 mL, hiệu suất cao chiết 12,0%, tỉ lệ chất màu trong cao 65%. Mẻ B: 600 g, 5000 mL, 14,0%, 60%. Mẻ C: 500 g, 3500 mL, 15,0%, 55%. Mẻ D: 700 g, 5000 mL, 13,0%, 70%.]\n[Hình 1. Biểu đồ cột so sánh hiệu suất cao chiết của các mẻ: A = 12,0%, B = 14,0%, C = 15,0%, D = 13,0%.]\nNguồn tham khảo: Tia Sáng: “Tối ưu quy trình chiết xuất màu nhuộm từ quả mặc nưa” (7/5/2025). https://tiasang.com.vn/toi-uu-quy-trinh-chiet-xuat-mau-nhuom-tu-qua-mac-nua-5038293.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "45,5 g"
+    },
+    {
+     "label": "B",
+     "text": "52,0 g"
+    },
+    {
+     "label": "C",
+     "text": "60,0 g"
+    },
+    {
+     "label": "D",
+     "text": "63,7 g"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nPhương pháp Soxhlet dựa trên sự tuần hoàn liên tục của [[1]] để thu hồi các [[2]]; hợp chất diospyrol trong quả mặc nưa dễ bị [[3]] khi tiếp xúc với không khí.",
+   "code": "DRIVE50DE32KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01\nCHIẾT XUẤT THUỐC NHUỘM TỰ NHIÊN TỪ QUẢ MẶC NƯA Lãnh Mỹ A là một loại lụa truyền thống ở Tân Châu, An Giang, nổi bật bởi độ óng mượt và màu đen bóng bền. Một bí quyết tạo màu của loại lụa này là sử dụng quả mặc nưa. Quả chứa diospyrol, một hợp chất dễ bị oxi hóa khi tiếp xúc với không khí nên nhanh chóng chuyển sang màu đen. Vải nhuộm bằng chiết xuất mặc nưa được ghi nhận có độ bền màu, độ thoáng khí và một số đặc tính kháng khuẩn, chống tia cực tím. Tuy vậy, quy trình truyền thống khá tốn công: quả tươi được nghiền, rây, hòa với nước tạo mủ, sau đó vải phải trải qua nhiều lượt nhuộm và phơi nắng.\nĐể chủ động hơn về chất lượng thuốc nhuộm, nhóm nghiên cứu từ các trường đại học đã khảo sát phương pháp chiết xuất Soxhlet. Đây là phương pháp dùng dung môi tuần hoàn liên tục qua nguyên liệu, giúp hòa tan và thu hồi các hợp chất phenolic cùng những chất chuyển hóa thứ cấp. Dịch chiết có thể được cô đặc, định lượng và sử dụng theo mẻ, nhờ đó thuận lợi hơn cho việc kiểm soát lượng chất màu so với cách dùng trực tiếp quả nghiền. Trong bài toán dưới đây, hiệu suất cao chiết được hiểu là phần trăm khối lượng nguyên liệu khô chuyển thành cao thô; tỷ lệ chất màu là phần trăm khối lượng chất màu có trong cao thô.\nĐể mô hình hóa sự sẫm màu do oxi hóa của một hợp chất phenolic, có thể tham khảo phản ứng đại diện của hydroquinone:\n2C6H6O2 + O2 → 2C6H4O2 + 2H2O Phản ứng trên chỉ là mô hình minh họa cho sự oxi hóa một hợp chất phenolic, không phải công thức phân tử được khẳng định của diospyrol. Khi tính toán hiệu suất, cần phân biệt khối lượng cao thô với khối lượng chất màu thực có trong cao; hai đại lượng này không đồng nhất.\n[Bảng 1. Thông số mô phỏng của bốn mẻ chiết xuất thuốc nhuộm từ quả mặc nưa: Mẻ A: quả mặc nưa khô 500 g, dung môi 4000 mL, hiệu suất cao chiết 12,0%, tỉ lệ chất màu trong cao 65%. Mẻ B: 600 g, 5000 mL, 14,0%, 60%. Mẻ C: 500 g, 3500 mL, 15,0%, 55%. Mẻ D: 700 g, 5000 mL, 13,0%, 70%.]\n[Hình 1. Biểu đồ cột so sánh hiệu suất cao chiết của các mẻ: A = 12,0%, B = 14,0%, C = 15,0%, D = 13,0%.]\nNguồn tham khảo: Tia Sáng: “Tối ưu quy trình chiết xuất màu nhuộm từ quả mặc nưa” (7/5/2025). https://tiasang.com.vn/toi-uu-quy-trinh-chiet-xuat-mau-nhuom-tu-qua-mac-nua-5038293.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "dung môi",
+    "hợp chất phenolic",
+    "oxi hóa",
+    "chất béo",
+    "khử"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01\nCHIẾT XUẤT THUỐC NHUỘM TỰ NHIÊN TỪ QUẢ MẶC NƯA Lãnh Mỹ A là một loại lụa truyền thống ở Tân Châu, An Giang, nổi bật bởi độ óng mượt và màu đen bóng bền. Một bí quyết tạo màu của loại lụa này là sử dụng quả mặc nưa. Quả chứa diospyrol, một hợp chất dễ bị oxi hóa khi tiếp xúc với không khí nên nhanh chóng chuyển sang màu đen. Vải nhuộm bằng chiết xuất mặc nưa được ghi nhận có độ bền màu, độ thoáng khí và một số đặc tính kháng khuẩn, chống tia cực tím. Tuy vậy, quy trình truyền thống khá tốn công: quả tươi được nghiền, rây, hòa với nước tạo mủ, sau đó vải phải trải qua nhiều lượt nhuộm và phơi nắng.\nĐể chủ động hơn về chất lượng thuốc nhuộm, nhóm nghiên cứu từ các trường đại học đã khảo sát phương pháp chiết xuất Soxhlet. Đây là phương pháp dùng dung môi tuần hoàn liên tục qua nguyên liệu, giúp hòa tan và thu hồi các hợp chất phenolic cùng những chất chuyển hóa thứ cấp. Dịch chiết có thể được cô đặc, định lượng và sử dụng theo mẻ, nhờ đó thuận lợi hơn cho việc kiểm soát lượng chất màu so với cách dùng trực tiếp quả nghiền. Trong bài toán dưới đây, hiệu suất cao chiết được hiểu là phần trăm khối lượng nguyên liệu khô chuyển thành cao thô; tỷ lệ chất màu là phần trăm khối lượng chất màu có trong cao thô.\nĐể mô hình hóa sự sẫm màu do oxi hóa của một hợp chất phenolic, có thể tham khảo phản ứng đại diện của hydroquinone:\n2C6H6O2 + O2 → 2C6H4O2 + 2H2O Phản ứng trên chỉ là mô hình minh họa cho sự oxi hóa một hợp chất phenolic, không phải công thức phân tử được khẳng định của diospyrol. Khi tính toán hiệu suất, cần phân biệt khối lượng cao thô với khối lượng chất màu thực có trong cao; hai đại lượng này không đồng nhất.\n[Bảng 1. Thông số mô phỏng của bốn mẻ chiết xuất thuốc nhuộm từ quả mặc nưa: Mẻ A: quả mặc nưa khô 500 g, dung môi 4000 mL, hiệu suất cao chiết 12,0%, tỉ lệ chất màu trong cao 65%. Mẻ B: 600 g, 5000 mL, 14,0%, 60%. Mẻ C: 500 g, 3500 mL, 15,0%, 55%. Mẻ D: 700 g, 5000 mL, 13,0%, 70%.]\n[Hình 1. Biểu đồ cột so sánh hiệu suất cao chiết của các mẻ: A = 12,0%, B = 14,0%, C = 15,0%, D = 13,0%.]\nNguồn tham khảo: Tia Sáng: “Tối ưu quy trình chiết xuất màu nhuộm từ quả mặc nưa” (7/5/2025). https://tiasang.com.vn/toi-uu-quy-trinh-chiet-xuat-mau-nhuom-tu-qua-mac-nua-5038293.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng cao thô của mẻ B là 84 g.",
+    "Mẻ C có hiệu suất cao chiết lớn nhất trong bốn mẻ.",
+    "Mẻ D chứa 63,7 g chất màu trong cao chiết.",
+    "Mỗi kilogram nguyên liệu khô ở mẻ A chỉ cần 4,0 L dung môi."
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Lý do trực tiếp nhất khiến tinh dầu thảo quả được chuyển sang dạng vi nang là gì?",
+   "code": "DRIVE50DE32KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02\nVI NANG HÓA TINH DẦU THẢO QUẢ THÀNH BỘT HƯƠNG LIỆU Thảo quả là gia vị và dược liệu phổ biến ở một số vùng núi Tây Bắc, có mùi thơm cùng vị cay ngọt đặc trưng. Việc sử dụng quả khô nguyên quả hoặc nghiền thành bột còn hạn chế khả năng phối trộn vào nhiều sản phẩm, đồng thời kéo dài thời gian trích ly và gây khó khăn cho bảo quản, vận chuyển. Tinh dầu thảo quả có thể được tách ra để làm hương liệu, nhưng ở dạng lỏng, tinh dầu dễ bay hơi, dễ mất mùi và không tan trong nước. Vì thế, việc đưa tinh dầu sang dạng bột có thể mở rộng cách sử dụng trong thực phẩm.\nMột hướng xử lý là vi nang hóa: bao gói những giọt tinh dầu rất nhỏ trong vật liệu mang để tạo các hạt có kích thước nhỏ. Lớp vỏ giúp hạn chế tiếp xúc trực tiếp giữa tinh dầu với môi trường, giảm thất thoát cấu tử dễ bay hơi và hỗ trợ phân tán khi phối trộn với nước. Trong quy trình được giới thiệu, tinh dầu được hòa với ethanol để làm giàu, sau đó phối hợp với beta-cyclodextrin, một oligosaccharide dạng vòng có nguồn gốc từ tinh bột nhờ chuyển hóa enzyme. Hỗn hợp tạo phức bao gói rồi được sấy phun để thu bột hương liệu.\nBeta-cyclodextrin có nguồn gốc từ tinh bột thông qua chuyển hóa enzyme. Một phản ứng thủy phân tinh bột bằng enzyme có thể được minh họa giản lược như sau (không phải phương trình tạo trực tiếp beta-cyclodextrin): (C6H10O5)n + nH2O --enzyme--> nC6H12O6 Quá trình bao gói có thể biểu diễn giản lược bằng cân bằng tạo phức chủ-khách:\nTinh dầu + β-CD ⇌ [Tinh dầu ⊂ β-CD] Đây là mô hình tạo phức bao gói, không hàm ý tinh dầu bị biến đổi thành một chất mới bằng liên kết cộng hóa trị. Khi bột được hòa vào nước, cấu trúc vi nang có thể giải phóng các cấu tử hương, giúp mùi thơm xuất hiện trong sản phẩm. Khi đánh giá một mẻ, cần phân biệt hiệu suất bao gói tinh dầu với hiệu suất thu hồi tổng khối lượng bột; hai tỷ lệ này có mẫu số khác nhau.\nHiệu suất bao gói được tính trên khối lượng tinh dầu đầu vào; hiệu suất thu hồi bột được tính trên tổng khối lượng chất rắn đầu vào.\n[Bảng 2. Thông số mô phỏng của bốn mẻ vi nang hóa tinh dầu thảo quả: Mẻ P: tinh dầu đầu vào 20 g, beta-cyclodextrin 80 g, hiệu suất bao gói dầu 75%, hiệu suất thu hồi bột 90%. Mẻ Q: 25 g, 100 g, 80%, 88%. Mẻ R: 20 g, 100 g, 85%, 92%. Mẻ S: 30 g, 120 g, 70%, 95%.]\n[Hình 2. Biểu đồ cột so sánh hiệu suất bao gói dầu của các mẻ: P = 75%, Q = 80%, R = 85%, S = 70%.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng công nghệ vi nang tạo bột hương liệu thực phẩm từ tinh dầu thảo quả” (23/6/2024). https://tiasang.com.vn/ung-dung-cong-nghe-vi-nang-tao-bot-huong-lieu-thuc-pham-tu-tinh-dau-thao-qua-4967145.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vi nang làm tinh dầu tự chuyển thành chất tan hoàn toàn trong nước mà không cần vật liệu mang."
+    },
+    {
+     "label": "B",
+     "text": "Vỏ vi nang giúp hạn chế bay hơi, bảo vệ cấu tử hương và hỗ trợ phân tán khi phối trộn."
+    },
+    {
+     "label": "C",
+     "text": "Vi nang làm tăng khối lượng tinh dầu ban đầu bằng phản ứng hóa học với nước."
+    },
+    {
+     "label": "D",
+     "text": "Vi nang thay thế hoàn toàn bước chiết xuất tinh dầu từ quả thảo quả."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, khối lượng tinh dầu được bao gói trong mẻ R là bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02\nVI NANG HÓA TINH DẦU THẢO QUẢ THÀNH BỘT HƯƠNG LIỆU Thảo quả là gia vị và dược liệu phổ biến ở một số vùng núi Tây Bắc, có mùi thơm cùng vị cay ngọt đặc trưng. Việc sử dụng quả khô nguyên quả hoặc nghiền thành bột còn hạn chế khả năng phối trộn vào nhiều sản phẩm, đồng thời kéo dài thời gian trích ly và gây khó khăn cho bảo quản, vận chuyển. Tinh dầu thảo quả có thể được tách ra để làm hương liệu, nhưng ở dạng lỏng, tinh dầu dễ bay hơi, dễ mất mùi và không tan trong nước. Vì thế, việc đưa tinh dầu sang dạng bột có thể mở rộng cách sử dụng trong thực phẩm.\nMột hướng xử lý là vi nang hóa: bao gói những giọt tinh dầu rất nhỏ trong vật liệu mang để tạo các hạt có kích thước nhỏ. Lớp vỏ giúp hạn chế tiếp xúc trực tiếp giữa tinh dầu với môi trường, giảm thất thoát cấu tử dễ bay hơi và hỗ trợ phân tán khi phối trộn với nước. Trong quy trình được giới thiệu, tinh dầu được hòa với ethanol để làm giàu, sau đó phối hợp với beta-cyclodextrin, một oligosaccharide dạng vòng có nguồn gốc từ tinh bột nhờ chuyển hóa enzyme. Hỗn hợp tạo phức bao gói rồi được sấy phun để thu bột hương liệu.\nBeta-cyclodextrin có nguồn gốc từ tinh bột thông qua chuyển hóa enzyme. Một phản ứng thủy phân tinh bột bằng enzyme có thể được minh họa giản lược như sau (không phải phương trình tạo trực tiếp beta-cyclodextrin): (C6H10O5)n + nH2O --enzyme--> nC6H12O6 Quá trình bao gói có thể biểu diễn giản lược bằng cân bằng tạo phức chủ-khách:\nTinh dầu + β-CD ⇌ [Tinh dầu ⊂ β-CD] Đây là mô hình tạo phức bao gói, không hàm ý tinh dầu bị biến đổi thành một chất mới bằng liên kết cộng hóa trị. Khi bột được hòa vào nước, cấu trúc vi nang có thể giải phóng các cấu tử hương, giúp mùi thơm xuất hiện trong sản phẩm. Khi đánh giá một mẻ, cần phân biệt hiệu suất bao gói tinh dầu với hiệu suất thu hồi tổng khối lượng bột; hai tỷ lệ này có mẫu số khác nhau.\nHiệu suất bao gói được tính trên khối lượng tinh dầu đầu vào; hiệu suất thu hồi bột được tính trên tổng khối lượng chất rắn đầu vào.\n[Bảng 2. Thông số mô phỏng của bốn mẻ vi nang hóa tinh dầu thảo quả: Mẻ P: tinh dầu đầu vào 20 g, beta-cyclodextrin 80 g, hiệu suất bao gói dầu 75%, hiệu suất thu hồi bột 90%. Mẻ Q: 25 g, 100 g, 80%, 88%. Mẻ R: 20 g, 100 g, 85%, 92%. Mẻ S: 30 g, 120 g, 70%, 95%.]\n[Hình 2. Biểu đồ cột so sánh hiệu suất bao gói dầu của các mẻ: P = 75%, Q = 80%, R = 85%, S = 70%.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng công nghệ vi nang tạo bột hương liệu thực phẩm từ tinh dầu thảo quả” (23/6/2024). https://tiasang.com.vn/ung-dung-cong-nghe-vi-nang-tao-bot-huong-lieu-thuc-pham-tu-tinh-dau-thao-qua-4967145.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "15 g"
+    },
+    {
+     "label": "B",
+     "text": "16 g"
+    },
+    {
+     "label": "C",
+     "text": "17 g"
+    },
+    {
+     "label": "D",
+     "text": "18 g"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ Q, phần trăm khối lượng tinh dầu đã bao gói trong lượng bột thu hồi là bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02\nVI NANG HÓA TINH DẦU THẢO QUẢ THÀNH BỘT HƯƠNG LIỆU Thảo quả là gia vị và dược liệu phổ biến ở một số vùng núi Tây Bắc, có mùi thơm cùng vị cay ngọt đặc trưng. Việc sử dụng quả khô nguyên quả hoặc nghiền thành bột còn hạn chế khả năng phối trộn vào nhiều sản phẩm, đồng thời kéo dài thời gian trích ly và gây khó khăn cho bảo quản, vận chuyển. Tinh dầu thảo quả có thể được tách ra để làm hương liệu, nhưng ở dạng lỏng, tinh dầu dễ bay hơi, dễ mất mùi và không tan trong nước. Vì thế, việc đưa tinh dầu sang dạng bột có thể mở rộng cách sử dụng trong thực phẩm.\nMột hướng xử lý là vi nang hóa: bao gói những giọt tinh dầu rất nhỏ trong vật liệu mang để tạo các hạt có kích thước nhỏ. Lớp vỏ giúp hạn chế tiếp xúc trực tiếp giữa tinh dầu với môi trường, giảm thất thoát cấu tử dễ bay hơi và hỗ trợ phân tán khi phối trộn với nước. Trong quy trình được giới thiệu, tinh dầu được hòa với ethanol để làm giàu, sau đó phối hợp với beta-cyclodextrin, một oligosaccharide dạng vòng có nguồn gốc từ tinh bột nhờ chuyển hóa enzyme. Hỗn hợp tạo phức bao gói rồi được sấy phun để thu bột hương liệu.\nBeta-cyclodextrin có nguồn gốc từ tinh bột thông qua chuyển hóa enzyme. Một phản ứng thủy phân tinh bột bằng enzyme có thể được minh họa giản lược như sau (không phải phương trình tạo trực tiếp beta-cyclodextrin): (C6H10O5)n + nH2O --enzyme--> nC6H12O6 Quá trình bao gói có thể biểu diễn giản lược bằng cân bằng tạo phức chủ-khách:\nTinh dầu + β-CD ⇌ [Tinh dầu ⊂ β-CD] Đây là mô hình tạo phức bao gói, không hàm ý tinh dầu bị biến đổi thành một chất mới bằng liên kết cộng hóa trị. Khi bột được hòa vào nước, cấu trúc vi nang có thể giải phóng các cấu tử hương, giúp mùi thơm xuất hiện trong sản phẩm. Khi đánh giá một mẻ, cần phân biệt hiệu suất bao gói tinh dầu với hiệu suất thu hồi tổng khối lượng bột; hai tỷ lệ này có mẫu số khác nhau.\nHiệu suất bao gói được tính trên khối lượng tinh dầu đầu vào; hiệu suất thu hồi bột được tính trên tổng khối lượng chất rắn đầu vào.\n[Bảng 2. Thông số mô phỏng của bốn mẻ vi nang hóa tinh dầu thảo quả: Mẻ P: tinh dầu đầu vào 20 g, beta-cyclodextrin 80 g, hiệu suất bao gói dầu 75%, hiệu suất thu hồi bột 90%. Mẻ Q: 25 g, 100 g, 80%, 88%. Mẻ R: 20 g, 100 g, 85%, 92%. Mẻ S: 30 g, 120 g, 70%, 95%.]\n[Hình 2. Biểu đồ cột so sánh hiệu suất bao gói dầu của các mẻ: P = 75%, Q = 80%, R = 85%, S = 70%.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng công nghệ vi nang tạo bột hương liệu thực phẩm từ tinh dầu thảo quả” (23/6/2024). https://tiasang.com.vn/ung-dung-cong-nghe-vi-nang-tao-bot-huong-lieu-thuc-pham-tu-tinh-dau-thao-qua-4967145.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "18,18%"
+    },
+    {
+     "label": "B",
+     "text": "20,00%"
+    },
+    {
+     "label": "C",
+     "text": "22,73%"
+    },
+    {
+     "label": "D",
+     "text": "16,00%"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành quy trình vi nang hóa.\nTinh dầu thảo quả được hòa với [[1]] để làm giàu, sau đó phối hợp với [[2]] để tạo phức bao gói; cuối cùng hỗn hợp được đưa qua công đoạn [[3]] để thu bột hương liệu.",
+   "code": "DRIVE50DE32KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02\nVI NANG HÓA TINH DẦU THẢO QUẢ THÀNH BỘT HƯƠNG LIỆU Thảo quả là gia vị và dược liệu phổ biến ở một số vùng núi Tây Bắc, có mùi thơm cùng vị cay ngọt đặc trưng. Việc sử dụng quả khô nguyên quả hoặc nghiền thành bột còn hạn chế khả năng phối trộn vào nhiều sản phẩm, đồng thời kéo dài thời gian trích ly và gây khó khăn cho bảo quản, vận chuyển. Tinh dầu thảo quả có thể được tách ra để làm hương liệu, nhưng ở dạng lỏng, tinh dầu dễ bay hơi, dễ mất mùi và không tan trong nước. Vì thế, việc đưa tinh dầu sang dạng bột có thể mở rộng cách sử dụng trong thực phẩm.\nMột hướng xử lý là vi nang hóa: bao gói những giọt tinh dầu rất nhỏ trong vật liệu mang để tạo các hạt có kích thước nhỏ. Lớp vỏ giúp hạn chế tiếp xúc trực tiếp giữa tinh dầu với môi trường, giảm thất thoát cấu tử dễ bay hơi và hỗ trợ phân tán khi phối trộn với nước. Trong quy trình được giới thiệu, tinh dầu được hòa với ethanol để làm giàu, sau đó phối hợp với beta-cyclodextrin, một oligosaccharide dạng vòng có nguồn gốc từ tinh bột nhờ chuyển hóa enzyme. Hỗn hợp tạo phức bao gói rồi được sấy phun để thu bột hương liệu.\nBeta-cyclodextrin có nguồn gốc từ tinh bột thông qua chuyển hóa enzyme. Một phản ứng thủy phân tinh bột bằng enzyme có thể được minh họa giản lược như sau (không phải phương trình tạo trực tiếp beta-cyclodextrin): (C6H10O5)n + nH2O --enzyme--> nC6H12O6 Quá trình bao gói có thể biểu diễn giản lược bằng cân bằng tạo phức chủ-khách:\nTinh dầu + β-CD ⇌ [Tinh dầu ⊂ β-CD] Đây là mô hình tạo phức bao gói, không hàm ý tinh dầu bị biến đổi thành một chất mới bằng liên kết cộng hóa trị. Khi bột được hòa vào nước, cấu trúc vi nang có thể giải phóng các cấu tử hương, giúp mùi thơm xuất hiện trong sản phẩm. Khi đánh giá một mẻ, cần phân biệt hiệu suất bao gói tinh dầu với hiệu suất thu hồi tổng khối lượng bột; hai tỷ lệ này có mẫu số khác nhau.\nHiệu suất bao gói được tính trên khối lượng tinh dầu đầu vào; hiệu suất thu hồi bột được tính trên tổng khối lượng chất rắn đầu vào.\n[Bảng 2. Thông số mô phỏng của bốn mẻ vi nang hóa tinh dầu thảo quả: Mẻ P: tinh dầu đầu vào 20 g, beta-cyclodextrin 80 g, hiệu suất bao gói dầu 75%, hiệu suất thu hồi bột 90%. Mẻ Q: 25 g, 100 g, 80%, 88%. Mẻ R: 20 g, 100 g, 85%, 92%. Mẻ S: 30 g, 120 g, 70%, 95%.]\n[Hình 2. Biểu đồ cột so sánh hiệu suất bao gói dầu của các mẻ: P = 75%, Q = 80%, R = 85%, S = 70%.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng công nghệ vi nang tạo bột hương liệu thực phẩm từ tinh dầu thảo quả” (23/6/2024). https://tiasang.com.vn/ung-dung-cong-nghe-vi-nang-tao-bot-huong-lieu-thuc-pham-tu-tinh-dau-thao-qua-4967145.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "ethanol",
+    "beta-cyclodextrin",
+    "sấy phun",
+    "nước muối",
+    "lọc chân không"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02\nVI NANG HÓA TINH DẦU THẢO QUẢ THÀNH BỘT HƯƠNG LIỆU Thảo quả là gia vị và dược liệu phổ biến ở một số vùng núi Tây Bắc, có mùi thơm cùng vị cay ngọt đặc trưng. Việc sử dụng quả khô nguyên quả hoặc nghiền thành bột còn hạn chế khả năng phối trộn vào nhiều sản phẩm, đồng thời kéo dài thời gian trích ly và gây khó khăn cho bảo quản, vận chuyển. Tinh dầu thảo quả có thể được tách ra để làm hương liệu, nhưng ở dạng lỏng, tinh dầu dễ bay hơi, dễ mất mùi và không tan trong nước. Vì thế, việc đưa tinh dầu sang dạng bột có thể mở rộng cách sử dụng trong thực phẩm.\nMột hướng xử lý là vi nang hóa: bao gói những giọt tinh dầu rất nhỏ trong vật liệu mang để tạo các hạt có kích thước nhỏ. Lớp vỏ giúp hạn chế tiếp xúc trực tiếp giữa tinh dầu với môi trường, giảm thất thoát cấu tử dễ bay hơi và hỗ trợ phân tán khi phối trộn với nước. Trong quy trình được giới thiệu, tinh dầu được hòa với ethanol để làm giàu, sau đó phối hợp với beta-cyclodextrin, một oligosaccharide dạng vòng có nguồn gốc từ tinh bột nhờ chuyển hóa enzyme. Hỗn hợp tạo phức bao gói rồi được sấy phun để thu bột hương liệu.\nBeta-cyclodextrin có nguồn gốc từ tinh bột thông qua chuyển hóa enzyme. Một phản ứng thủy phân tinh bột bằng enzyme có thể được minh họa giản lược như sau (không phải phương trình tạo trực tiếp beta-cyclodextrin): (C6H10O5)n + nH2O --enzyme--> nC6H12O6 Quá trình bao gói có thể biểu diễn giản lược bằng cân bằng tạo phức chủ-khách:\nTinh dầu + β-CD ⇌ [Tinh dầu ⊂ β-CD] Đây là mô hình tạo phức bao gói, không hàm ý tinh dầu bị biến đổi thành một chất mới bằng liên kết cộng hóa trị. Khi bột được hòa vào nước, cấu trúc vi nang có thể giải phóng các cấu tử hương, giúp mùi thơm xuất hiện trong sản phẩm. Khi đánh giá một mẻ, cần phân biệt hiệu suất bao gói tinh dầu với hiệu suất thu hồi tổng khối lượng bột; hai tỷ lệ này có mẫu số khác nhau.\nHiệu suất bao gói được tính trên khối lượng tinh dầu đầu vào; hiệu suất thu hồi bột được tính trên tổng khối lượng chất rắn đầu vào.\n[Bảng 2. Thông số mô phỏng của bốn mẻ vi nang hóa tinh dầu thảo quả: Mẻ P: tinh dầu đầu vào 20 g, beta-cyclodextrin 80 g, hiệu suất bao gói dầu 75%, hiệu suất thu hồi bột 90%. Mẻ Q: 25 g, 100 g, 80%, 88%. Mẻ R: 20 g, 100 g, 85%, 92%. Mẻ S: 30 g, 120 g, 70%, 95%.]\n[Hình 2. Biểu đồ cột so sánh hiệu suất bao gói dầu của các mẻ: P = 75%, Q = 80%, R = 85%, S = 70%.]\nNguồn tham khảo: Tia Sáng: “Ứng dụng công nghệ vi nang tạo bột hương liệu thực phẩm từ tinh dầu thảo quả” (23/6/2024). https://tiasang.com.vn/ung-dung-cong-nghe-vi-nang-tao-bot-huong-lieu-thuc-pham-tu-tinh-dau-thao-qua-4967145.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẻ R bao gói được 17 g tinh dầu.",
+    "Mẻ Q thu hồi được 110 g bột.",
+    "Mẻ S bao gói được 21 g tinh dầu.",
+    "Mẻ P thu hồi được 100 g bột."
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong Bảng 3, cách hiểu nào đúng về hiệu suất trích ly dầu?",
+   "code": "DRIVE50DE32KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03\nTRÍCH LY DẦU BƠ LÀM NGUYÊN LIỆU MỸ PHẨM Quả bơ Đắk Nông có hàm lượng dầu tương đối cao, thường nằm trong khoảng 15–30% khối lượng thịt quả. Dầu bơ chứa nhiều chất béo không bão hòa và có thể được sử dụng làm nguyên liệu cho các sản phẩm chăm sóc da, tóc và môi. Tuy nhiên, nếu chỉ tiêu thụ quả tươi hoặc chế biến thành một số sản phẩm thực phẩm thông thường, giá trị gia tăng của vùng nguyên liệu còn hạn chế. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng công nghệ lên men để hỗ trợ trích ly dầu, đồng thời tận dụng phần bã sau trích ly làm bột dinh dưỡng.\nNhóm nghiên cứu đã phân lập các chủng vi khuẩn lactic và nấm men có khả năng sinh acid lactic, cùng hoạt tính enzyme amylase và cellulase. Điều kiện lên men được tối ưu trong một quy trình thử nghiệm ở pH=6,5, thời gian 48 h và nhiệt độ 37 °C. Sau đó, dầu được thu hồi bằng phương pháp enzyme với hiệu suất đạt 73% trong nghiên cứu được nêu. Từ dầu bơ, nhóm xây dựng công thức sáp chống khô da, mặt nạ làm sáng da, lotion chăm sóc tóc và son dưỡng môi. Các sản phẩm cần được đánh giá đặc tính hóa lý, độ ổn định và tính an toàn trước khi ứng dụng.\nVi khuẩn lactic có thể chuyển hóa đường thành acid lactic theo phương trình tổng quát:\nC6H12O6 → 2C3H6O3 Trong bài toán mô phỏng, hàm lượng dầu là phần trăm khối lượng dầu tiềm năng có trong thịt quả; hiệu suất trích ly là phần dầu tiềm năng được thu hồi. Phần dầu không bão hòa được tính trên lượng dầu đã trích ly, còn tỷ lệ giữ lại sau tinh chế tính trên lượng dầu không bão hòa. Vì vậy, muốn xác định nguyên liệu cuối cùng cho mỹ phẩm phải áp dụng lần lượt các tỷ lệ này, không được coi hiệu suất trích ly là phần trăm trực tiếp của khối lượng quả.\nCác giá trị phần trăm được áp dụng tuần tự theo định nghĩa trong ngữ liệu; định mức 50 g/hộp cũng là giả định phục vụ bài toán.\n[Bảng 3. Thông số mô phỏng của bốn mẻ trích ly dầu bơ và định mức phối chế sản phẩm: Mẻ A: thịt bơ 10 kg, hàm lượng dầu 20%, hiệu suất trích ly 73%, phần dầu không bão hòa 82%, tỉ lệ giữ lại sau tinh chế 95%, định mức dầu/hộp 50 g. Mẻ B: 12 kg, 25%, 70%, 80%, 95%, 50 g. Mẻ C: 8 kg, 30%, 75%, 78%, 92%, 50 g. Mẻ D: 15 kg, 18%, 80%, 85%, 95%, 50 g.]\n[Hình 3. Biểu đồ cột so sánh hiệu suất trích ly của các mẻ: A = 73%, B = 70%, C = 75%, D = 80%.]\nNguồn tham khảo: Tia Sáng: “Đắk Nông: Sản xuất mỹ phẩm từ trái bơ” (23/2/2024). https://tiasang.com.vn/dak-nong-san-xuat-my-pham-tu-trai-bo-5035682.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đó là phần trăm khối lượng dầu thu được tính trực tiếp trên toàn bộ khối lượng thịt bơ."
+    },
+    {
+     "label": "B",
+     "text": "Đó là phần trăm khối lượng thịt bơ bị mất đi trong quá trình lên men."
+    },
+    {
+     "label": "C",
+     "text": "Đó là tỷ lệ phần dầu không bão hòa trong dầu bơ sau tinh chế."
+    },
+    {
+     "label": "D",
+     "text": "Đó là phần trăm lượng dầu tiềm năng có trong thịt bơ được thu hồi thành dầu trích ly."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, khối lượng dầu bơ trích ly được ở mẻ C là bao nhiêu?",
+   "code": "DRIVE50DE32KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03\nTRÍCH LY DẦU BƠ LÀM NGUYÊN LIỆU MỸ PHẨM Quả bơ Đắk Nông có hàm lượng dầu tương đối cao, thường nằm trong khoảng 15–30% khối lượng thịt quả. Dầu bơ chứa nhiều chất béo không bão hòa và có thể được sử dụng làm nguyên liệu cho các sản phẩm chăm sóc da, tóc và môi. Tuy nhiên, nếu chỉ tiêu thụ quả tươi hoặc chế biến thành một số sản phẩm thực phẩm thông thường, giá trị gia tăng của vùng nguyên liệu còn hạn chế. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng công nghệ lên men để hỗ trợ trích ly dầu, đồng thời tận dụng phần bã sau trích ly làm bột dinh dưỡng.\nNhóm nghiên cứu đã phân lập các chủng vi khuẩn lactic và nấm men có khả năng sinh acid lactic, cùng hoạt tính enzyme amylase và cellulase. Điều kiện lên men được tối ưu trong một quy trình thử nghiệm ở pH=6,5, thời gian 48 h và nhiệt độ 37 °C. Sau đó, dầu được thu hồi bằng phương pháp enzyme với hiệu suất đạt 73% trong nghiên cứu được nêu. Từ dầu bơ, nhóm xây dựng công thức sáp chống khô da, mặt nạ làm sáng da, lotion chăm sóc tóc và son dưỡng môi. Các sản phẩm cần được đánh giá đặc tính hóa lý, độ ổn định và tính an toàn trước khi ứng dụng.\nVi khuẩn lactic có thể chuyển hóa đường thành acid lactic theo phương trình tổng quát:\nC6H12O6 → 2C3H6O3 Trong bài toán mô phỏng, hàm lượng dầu là phần trăm khối lượng dầu tiềm năng có trong thịt quả; hiệu suất trích ly là phần dầu tiềm năng được thu hồi. Phần dầu không bão hòa được tính trên lượng dầu đã trích ly, còn tỷ lệ giữ lại sau tinh chế tính trên lượng dầu không bão hòa. Vì vậy, muốn xác định nguyên liệu cuối cùng cho mỹ phẩm phải áp dụng lần lượt các tỷ lệ này, không được coi hiệu suất trích ly là phần trăm trực tiếp của khối lượng quả.\nCác giá trị phần trăm được áp dụng tuần tự theo định nghĩa trong ngữ liệu; định mức 50 g/hộp cũng là giả định phục vụ bài toán.\n[Bảng 3. Thông số mô phỏng của bốn mẻ trích ly dầu bơ và định mức phối chế sản phẩm: Mẻ A: thịt bơ 10 kg, hàm lượng dầu 20%, hiệu suất trích ly 73%, phần dầu không bão hòa 82%, tỉ lệ giữ lại sau tinh chế 95%, định mức dầu/hộp 50 g. Mẻ B: 12 kg, 25%, 70%, 80%, 95%, 50 g. Mẻ C: 8 kg, 30%, 75%, 78%, 92%, 50 g. Mẻ D: 15 kg, 18%, 80%, 85%, 95%, 50 g.]\n[Hình 3. Biểu đồ cột so sánh hiệu suất trích ly của các mẻ: A = 73%, B = 70%, C = 75%, D = 80%.]\nNguồn tham khảo: Tia Sáng: “Đắk Nông: Sản xuất mỹ phẩm từ trái bơ” (23/2/2024). https://tiasang.com.vn/dak-nong-san-xuat-my-pham-tu-trai-bo-5035682.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,44 kg"
+    },
+    {
+     "label": "B",
+     "text": "1,80 kg"
+    },
+    {
+     "label": "C",
+     "text": "2,40 kg"
+    },
+    {
+     "label": "D",
+     "text": "2,25 kg"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ D, sau khi trích ly và tinh chế, khối lượng dầu không bão hòa còn lại xấp xỉ bao nhiêu? Cần xét tuần tự hàm lượng dầu, hiệu suất trích ly, phần dầu không bão hòa và tỉ lệ giữ lại.",
+   "code": "DRIVE50DE32KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03\nTRÍCH LY DẦU BƠ LÀM NGUYÊN LIỆU MỸ PHẨM Quả bơ Đắk Nông có hàm lượng dầu tương đối cao, thường nằm trong khoảng 15–30% khối lượng thịt quả. Dầu bơ chứa nhiều chất béo không bão hòa và có thể được sử dụng làm nguyên liệu cho các sản phẩm chăm sóc da, tóc và môi. Tuy nhiên, nếu chỉ tiêu thụ quả tươi hoặc chế biến thành một số sản phẩm thực phẩm thông thường, giá trị gia tăng của vùng nguyên liệu còn hạn chế. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng công nghệ lên men để hỗ trợ trích ly dầu, đồng thời tận dụng phần bã sau trích ly làm bột dinh dưỡng.\nNhóm nghiên cứu đã phân lập các chủng vi khuẩn lactic và nấm men có khả năng sinh acid lactic, cùng hoạt tính enzyme amylase và cellulase. Điều kiện lên men được tối ưu trong một quy trình thử nghiệm ở pH=6,5, thời gian 48 h và nhiệt độ 37 °C. Sau đó, dầu được thu hồi bằng phương pháp enzyme với hiệu suất đạt 73% trong nghiên cứu được nêu. Từ dầu bơ, nhóm xây dựng công thức sáp chống khô da, mặt nạ làm sáng da, lotion chăm sóc tóc và son dưỡng môi. Các sản phẩm cần được đánh giá đặc tính hóa lý, độ ổn định và tính an toàn trước khi ứng dụng.\nVi khuẩn lactic có thể chuyển hóa đường thành acid lactic theo phương trình tổng quát:\nC6H12O6 → 2C3H6O3 Trong bài toán mô phỏng, hàm lượng dầu là phần trăm khối lượng dầu tiềm năng có trong thịt quả; hiệu suất trích ly là phần dầu tiềm năng được thu hồi. Phần dầu không bão hòa được tính trên lượng dầu đã trích ly, còn tỷ lệ giữ lại sau tinh chế tính trên lượng dầu không bão hòa. Vì vậy, muốn xác định nguyên liệu cuối cùng cho mỹ phẩm phải áp dụng lần lượt các tỷ lệ này, không được coi hiệu suất trích ly là phần trăm trực tiếp của khối lượng quả.\nCác giá trị phần trăm được áp dụng tuần tự theo định nghĩa trong ngữ liệu; định mức 50 g/hộp cũng là giả định phục vụ bài toán.\n[Bảng 3. Thông số mô phỏng của bốn mẻ trích ly dầu bơ và định mức phối chế sản phẩm: Mẻ A: thịt bơ 10 kg, hàm lượng dầu 20%, hiệu suất trích ly 73%, phần dầu không bão hòa 82%, tỉ lệ giữ lại sau tinh chế 95%, định mức dầu/hộp 50 g. Mẻ B: 12 kg, 25%, 70%, 80%, 95%, 50 g. Mẻ C: 8 kg, 30%, 75%, 78%, 92%, 50 g. Mẻ D: 15 kg, 18%, 80%, 85%, 95%, 50 g.]\n[Hình 3. Biểu đồ cột so sánh hiệu suất trích ly của các mẻ: A = 73%, B = 70%, C = 75%, D = 80%.]\nNguồn tham khảo: Tia Sáng: “Đắk Nông: Sản xuất mỹ phẩm từ trái bơ” (23/2/2024). https://tiasang.com.vn/dak-nong-san-xuat-my-pham-tu-trai-bo-5035682.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,8360 kg"
+    },
+    {
+     "label": "B",
+     "text": "2,1600 kg"
+    },
+    {
+     "label": "C",
+     "text": "1,7442 kg"
+    },
+    {
+     "label": "D",
+     "text": "2,5650 kg"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào các thông số của mẻ D trong Bảng 3, hãy xác định tính đúng/sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03\nTRÍCH LY DẦU BƠ LÀM NGUYÊN LIỆU MỸ PHẨM Quả bơ Đắk Nông có hàm lượng dầu tương đối cao, thường nằm trong khoảng 15–30% khối lượng thịt quả. Dầu bơ chứa nhiều chất béo không bão hòa và có thể được sử dụng làm nguyên liệu cho các sản phẩm chăm sóc da, tóc và môi. Tuy nhiên, nếu chỉ tiêu thụ quả tươi hoặc chế biến thành một số sản phẩm thực phẩm thông thường, giá trị gia tăng của vùng nguyên liệu còn hạn chế. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng công nghệ lên men để hỗ trợ trích ly dầu, đồng thời tận dụng phần bã sau trích ly làm bột dinh dưỡng.\nNhóm nghiên cứu đã phân lập các chủng vi khuẩn lactic và nấm men có khả năng sinh acid lactic, cùng hoạt tính enzyme amylase và cellulase. Điều kiện lên men được tối ưu trong một quy trình thử nghiệm ở pH=6,5, thời gian 48 h và nhiệt độ 37 °C. Sau đó, dầu được thu hồi bằng phương pháp enzyme với hiệu suất đạt 73% trong nghiên cứu được nêu. Từ dầu bơ, nhóm xây dựng công thức sáp chống khô da, mặt nạ làm sáng da, lotion chăm sóc tóc và son dưỡng môi. Các sản phẩm cần được đánh giá đặc tính hóa lý, độ ổn định và tính an toàn trước khi ứng dụng.\nVi khuẩn lactic có thể chuyển hóa đường thành acid lactic theo phương trình tổng quát:\nC6H12O6 → 2C3H6O3 Trong bài toán mô phỏng, hàm lượng dầu là phần trăm khối lượng dầu tiềm năng có trong thịt quả; hiệu suất trích ly là phần dầu tiềm năng được thu hồi. Phần dầu không bão hòa được tính trên lượng dầu đã trích ly, còn tỷ lệ giữ lại sau tinh chế tính trên lượng dầu không bão hòa. Vì vậy, muốn xác định nguyên liệu cuối cùng cho mỹ phẩm phải áp dụng lần lượt các tỷ lệ này, không được coi hiệu suất trích ly là phần trăm trực tiếp của khối lượng quả.\nCác giá trị phần trăm được áp dụng tuần tự theo định nghĩa trong ngữ liệu; định mức 50 g/hộp cũng là giả định phục vụ bài toán.\n[Bảng 3. Thông số mô phỏng của bốn mẻ trích ly dầu bơ và định mức phối chế sản phẩm: Mẻ A: thịt bơ 10 kg, hàm lượng dầu 20%, hiệu suất trích ly 73%, phần dầu không bão hòa 82%, tỉ lệ giữ lại sau tinh chế 95%, định mức dầu/hộp 50 g. Mẻ B: 12 kg, 25%, 70%, 80%, 95%, 50 g. Mẻ C: 8 kg, 30%, 75%, 78%, 92%, 50 g. Mẻ D: 15 kg, 18%, 80%, 85%, 95%, 50 g.]\n[Hình 3. Biểu đồ cột so sánh hiệu suất trích ly của các mẻ: A = 73%, B = 70%, C = 75%, D = 80%.]\nNguồn tham khảo: Tia Sáng: “Đắk Nông: Sản xuất mỹ phẩm từ trái bơ” (23/2/2024). https://tiasang.com.vn/dak-nong-san-xuat-my-pham-tu-trai-bo-5035682.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng dầu tiềm năng có trong thịt bơ là 2,70 kg.",
+    "Khối lượng dầu được thu hồi sau trích ly là 2,16 kg.",
+    "Khối lượng dầu không bão hòa còn lại sau tinh chế là 1,7442 kg.",
+    "Khối lượng dầu không bão hòa trước tinh chế là 1,7442 kg."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết luận cho mẻ C.\nSau khi lần lượt áp dụng hàm lượng dầu, hiệu suất trích ly, phần dầu không bão hòa và tỉ lệ giữ lại sau tinh chế, mẻ C thu được [[1]] dầu không bão hòa tinh chế; với định mức dầu trong Bảng 3, có thể làm đủ [[2]] hộp nguyên vẹn.",
+   "code": "DRIVE50DE32KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03\nTRÍCH LY DẦU BƠ LÀM NGUYÊN LIỆU MỸ PHẨM Quả bơ Đắk Nông có hàm lượng dầu tương đối cao, thường nằm trong khoảng 15–30% khối lượng thịt quả. Dầu bơ chứa nhiều chất béo không bão hòa và có thể được sử dụng làm nguyên liệu cho các sản phẩm chăm sóc da, tóc và môi. Tuy nhiên, nếu chỉ tiêu thụ quả tươi hoặc chế biến thành một số sản phẩm thực phẩm thông thường, giá trị gia tăng của vùng nguyên liệu còn hạn chế. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng công nghệ lên men để hỗ trợ trích ly dầu, đồng thời tận dụng phần bã sau trích ly làm bột dinh dưỡng.\nNhóm nghiên cứu đã phân lập các chủng vi khuẩn lactic và nấm men có khả năng sinh acid lactic, cùng hoạt tính enzyme amylase và cellulase. Điều kiện lên men được tối ưu trong một quy trình thử nghiệm ở pH=6,5, thời gian 48 h và nhiệt độ 37 °C. Sau đó, dầu được thu hồi bằng phương pháp enzyme với hiệu suất đạt 73% trong nghiên cứu được nêu. Từ dầu bơ, nhóm xây dựng công thức sáp chống khô da, mặt nạ làm sáng da, lotion chăm sóc tóc và son dưỡng môi. Các sản phẩm cần được đánh giá đặc tính hóa lý, độ ổn định và tính an toàn trước khi ứng dụng.\nVi khuẩn lactic có thể chuyển hóa đường thành acid lactic theo phương trình tổng quát:\nC6H12O6 → 2C3H6O3 Trong bài toán mô phỏng, hàm lượng dầu là phần trăm khối lượng dầu tiềm năng có trong thịt quả; hiệu suất trích ly là phần dầu tiềm năng được thu hồi. Phần dầu không bão hòa được tính trên lượng dầu đã trích ly, còn tỷ lệ giữ lại sau tinh chế tính trên lượng dầu không bão hòa. Vì vậy, muốn xác định nguyên liệu cuối cùng cho mỹ phẩm phải áp dụng lần lượt các tỷ lệ này, không được coi hiệu suất trích ly là phần trăm trực tiếp của khối lượng quả.\nCác giá trị phần trăm được áp dụng tuần tự theo định nghĩa trong ngữ liệu; định mức 50 g/hộp cũng là giả định phục vụ bài toán.\n[Bảng 3. Thông số mô phỏng của bốn mẻ trích ly dầu bơ và định mức phối chế sản phẩm: Mẻ A: thịt bơ 10 kg, hàm lượng dầu 20%, hiệu suất trích ly 73%, phần dầu không bão hòa 82%, tỉ lệ giữ lại sau tinh chế 95%, định mức dầu/hộp 50 g. Mẻ B: 12 kg, 25%, 70%, 80%, 95%, 50 g. Mẻ C: 8 kg, 30%, 75%, 78%, 92%, 50 g. Mẻ D: 15 kg, 18%, 80%, 85%, 95%, 50 g.]\n[Hình 3. Biểu đồ cột so sánh hiệu suất trích ly của các mẻ: A = 73%, B = 70%, C = 75%, D = 80%.]\nNguồn tham khảo: Tia Sáng: “Đắk Nông: Sản xuất mỹ phẩm từ trái bơ” (23/2/2024). https://tiasang.com.vn/dak-nong-san-xuat-my-pham-tu-trai-bo-5035682.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,29168 kg",
+    "1,404 kg",
+    "25 hộp",
+    "28 hộp"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Vai trò của enzyme Rubisco trong quang hợp là",
+   "code": "DRIVE50DE32KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01\nCHỈNH SỬA GENE ĐỂ CẢI THIỆN QUANG HỢP Để nuôi 9 tỉ người vào năm 2050, nhân loại cần thêm khoảng 50% lương thực trên diện tích đất vốn hạn chế, nên nhiều nhà thực vật học tìm cách cải thiện quang hợp. Enzyme Rubisco lấy CO2 từ không khí và cố định thành hợp chất hữu cơ. Một nhóm nghiên cứu dùng công nghệ CRISPR/Cas9 để vô hiệu hóa gene mã hóa enzyme carbonic anhydrase trong lục lạp, nhằm chuẩn bị cho việc lắp ráp một hệ thống tập trung CO2 ở cây trồng. Để mô phỏng, tốc độ quang hợp của cây dại và cây đã chỉnh sửa được ghi ở Bảng 1.\nQuang hợp là quá trình cây xanh dùng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO2 và nước, đồng thời giải phóng O2 . Quá trình này gồm pha sáng ở màng thylakoid, tạo ATP và NADPH, và pha tối ở chất nền lục lạp, sử dụng ATP và NADPH để cố định CO2 trong chu trình Calvin. Enzyme RuBisCO xúc tác bước cố định CO2 , nhưng enzyme này cũng có thể gắn nhầm O2 , dẫn đến quang hô hấp, một con đường gây lãng phí năng lượng và làm giảm năng suất cây trồng.\nVì vậy, giảm tổn thất do quang hô hấp là một hướng để tăng năng suất. Công nghệ chỉnh sửa gene như CRISPR cho phép thay đổi chính xác một gene hoặc một đoạn điều hòa của cây. Một số nghiên cứu hướng tới việc thay đổi con đường xử lí sản phẩm của quang hô hấp hoặc điều chỉnh cách cây đóng mở khí khổng. Để đánh giá hiệu quả, các nhà khoa học trồng song song cây chỉnh sửa gene và cây đối chứng trong cùng điều kiện, rồi đo tốc độ quang hợp và khối lượng hạt hoặc sinh khối. Số liệu mô phỏng dưới đây chỉ phục vụ luyện tập.\nNgoài chỉ tiêu sinh khối, cần đo cả chất lượng hạt, vì thay đổi chuyển hóa có thể làm đổi hàm lượng tinh bột hoặc protein. Cây chỉnh sửa gene cũng phải được đánh giá an toàn sinh học trước khi sử dụng rộng rãi. Cuối cùng, kết quả ở phòng thí nghiệm hoặc nhà kính cần được kiểm tra lại ngoài đồng ruộng, vì ánh sáng, nhiệt độ và nước ngoài tự nhiên biến động nhiều hơn rất nhiều.\nSố liệu ở Bảng 1 do người biên soạn đặt ra. Ở câu 4, giả sử alen a (mất chức năng gene carbonic anhydrase) là alen lặn, alen A bình thường.\n[Bảng 1. Tốc độ quang hợp (đơn vị tùy ý) theo cường độ ánh sáng (số liệu mô phỏng): cường độ ánh sáng 200: cây dại 8,0, cây chỉnh sửa gene 8,0; cường độ 600: cây dại 16,0, cây chỉnh sửa gene 14,0; cường độ 1000: cây dại 20,0, cây chỉnh sửa gene 15,0.]\nNguồn tham khảo: Tia Sáng: “Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng” https://tiasang.com.vn/cai-thien-kha-nang-quang-hop-nham-tang-nang-suat-cay-trong-4971415.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "xúc tác phân li nước giải phóng O2 ở pha sáng"
+    },
+    {
+     "label": "B",
+     "text": "xúc tác cố định CO2 thành hợp chất hữu cơ"
+    },
+    {
+     "label": "C",
+     "text": "hấp thụ ánh sáng ở màng thylakoid"
+    },
+    {
+     "label": "D",
+     "text": "vận chuyển đường sucrose đến rễ"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở cường độ ánh sáng 1000, mức giảm tốc độ quang hợp tương đối của cây chỉnh sửa so với cây dại là",
+   "code": "DRIVE50DE32KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01\nCHỈNH SỬA GENE ĐỂ CẢI THIỆN QUANG HỢP Để nuôi 9 tỉ người vào năm 2050, nhân loại cần thêm khoảng 50% lương thực trên diện tích đất vốn hạn chế, nên nhiều nhà thực vật học tìm cách cải thiện quang hợp. Enzyme Rubisco lấy CO2 từ không khí và cố định thành hợp chất hữu cơ. Một nhóm nghiên cứu dùng công nghệ CRISPR/Cas9 để vô hiệu hóa gene mã hóa enzyme carbonic anhydrase trong lục lạp, nhằm chuẩn bị cho việc lắp ráp một hệ thống tập trung CO2 ở cây trồng. Để mô phỏng, tốc độ quang hợp của cây dại và cây đã chỉnh sửa được ghi ở Bảng 1.\nQuang hợp là quá trình cây xanh dùng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO2 và nước, đồng thời giải phóng O2 . Quá trình này gồm pha sáng ở màng thylakoid, tạo ATP và NADPH, và pha tối ở chất nền lục lạp, sử dụng ATP và NADPH để cố định CO2 trong chu trình Calvin. Enzyme RuBisCO xúc tác bước cố định CO2 , nhưng enzyme này cũng có thể gắn nhầm O2 , dẫn đến quang hô hấp, một con đường gây lãng phí năng lượng và làm giảm năng suất cây trồng.\nVì vậy, giảm tổn thất do quang hô hấp là một hướng để tăng năng suất. Công nghệ chỉnh sửa gene như CRISPR cho phép thay đổi chính xác một gene hoặc một đoạn điều hòa của cây. Một số nghiên cứu hướng tới việc thay đổi con đường xử lí sản phẩm của quang hô hấp hoặc điều chỉnh cách cây đóng mở khí khổng. Để đánh giá hiệu quả, các nhà khoa học trồng song song cây chỉnh sửa gene và cây đối chứng trong cùng điều kiện, rồi đo tốc độ quang hợp và khối lượng hạt hoặc sinh khối. Số liệu mô phỏng dưới đây chỉ phục vụ luyện tập.\nNgoài chỉ tiêu sinh khối, cần đo cả chất lượng hạt, vì thay đổi chuyển hóa có thể làm đổi hàm lượng tinh bột hoặc protein. Cây chỉnh sửa gene cũng phải được đánh giá an toàn sinh học trước khi sử dụng rộng rãi. Cuối cùng, kết quả ở phòng thí nghiệm hoặc nhà kính cần được kiểm tra lại ngoài đồng ruộng, vì ánh sáng, nhiệt độ và nước ngoài tự nhiên biến động nhiều hơn rất nhiều.\nSố liệu ở Bảng 1 do người biên soạn đặt ra. Ở câu 4, giả sử alen a (mất chức năng gene carbonic anhydrase) là alen lặn, alen A bình thường.\n[Bảng 1. Tốc độ quang hợp (đơn vị tùy ý) theo cường độ ánh sáng (số liệu mô phỏng): cường độ ánh sáng 200: cây dại 8,0, cây chỉnh sửa gene 8,0; cường độ 600: cây dại 16,0, cây chỉnh sửa gene 14,0; cường độ 1000: cây dại 20,0, cây chỉnh sửa gene 15,0.]\nNguồn tham khảo: Tia Sáng: “Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng” https://tiasang.com.vn/cai-thien-kha-nang-quang-hop-nham-tang-nang-suat-cay-trong-4971415.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5%"
+    },
+    {
+     "label": "B",
+     "text": "33%"
+    },
+    {
+     "label": "C",
+     "text": "25%"
+    },
+    {
+     "label": "D",
+     "text": "75%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong CRISPR/Cas9, phân tử [[1]] dẫn đường giúp enzyme Cas9 cắt [[2]] tại vị trí đặc hiệu. Khi gene bị vô hiệu hóa, enzyme tương ứng [[3]] tổng hợp đầy đủ.",
+   "code": "DRIVE50DE32KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01\nCHỈNH SỬA GENE ĐỂ CẢI THIỆN QUANG HỢP Để nuôi 9 tỉ người vào năm 2050, nhân loại cần thêm khoảng 50% lương thực trên diện tích đất vốn hạn chế, nên nhiều nhà thực vật học tìm cách cải thiện quang hợp. Enzyme Rubisco lấy CO2 từ không khí và cố định thành hợp chất hữu cơ. Một nhóm nghiên cứu dùng công nghệ CRISPR/Cas9 để vô hiệu hóa gene mã hóa enzyme carbonic anhydrase trong lục lạp, nhằm chuẩn bị cho việc lắp ráp một hệ thống tập trung CO2 ở cây trồng. Để mô phỏng, tốc độ quang hợp của cây dại và cây đã chỉnh sửa được ghi ở Bảng 1.\nQuang hợp là quá trình cây xanh dùng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO2 và nước, đồng thời giải phóng O2 . Quá trình này gồm pha sáng ở màng thylakoid, tạo ATP và NADPH, và pha tối ở chất nền lục lạp, sử dụng ATP và NADPH để cố định CO2 trong chu trình Calvin. Enzyme RuBisCO xúc tác bước cố định CO2 , nhưng enzyme này cũng có thể gắn nhầm O2 , dẫn đến quang hô hấp, một con đường gây lãng phí năng lượng và làm giảm năng suất cây trồng.\nVì vậy, giảm tổn thất do quang hô hấp là một hướng để tăng năng suất. Công nghệ chỉnh sửa gene như CRISPR cho phép thay đổi chính xác một gene hoặc một đoạn điều hòa của cây. Một số nghiên cứu hướng tới việc thay đổi con đường xử lí sản phẩm của quang hô hấp hoặc điều chỉnh cách cây đóng mở khí khổng. Để đánh giá hiệu quả, các nhà khoa học trồng song song cây chỉnh sửa gene và cây đối chứng trong cùng điều kiện, rồi đo tốc độ quang hợp và khối lượng hạt hoặc sinh khối. Số liệu mô phỏng dưới đây chỉ phục vụ luyện tập.\nNgoài chỉ tiêu sinh khối, cần đo cả chất lượng hạt, vì thay đổi chuyển hóa có thể làm đổi hàm lượng tinh bột hoặc protein. Cây chỉnh sửa gene cũng phải được đánh giá an toàn sinh học trước khi sử dụng rộng rãi. Cuối cùng, kết quả ở phòng thí nghiệm hoặc nhà kính cần được kiểm tra lại ngoài đồng ruộng, vì ánh sáng, nhiệt độ và nước ngoài tự nhiên biến động nhiều hơn rất nhiều.\nSố liệu ở Bảng 1 do người biên soạn đặt ra. Ở câu 4, giả sử alen a (mất chức năng gene carbonic anhydrase) là alen lặn, alen A bình thường.\n[Bảng 1. Tốc độ quang hợp (đơn vị tùy ý) theo cường độ ánh sáng (số liệu mô phỏng): cường độ ánh sáng 200: cây dại 8,0, cây chỉnh sửa gene 8,0; cường độ 600: cây dại 16,0, cây chỉnh sửa gene 14,0; cường độ 1000: cây dại 20,0, cây chỉnh sửa gene 15,0.]\nNguồn tham khảo: Tia Sáng: “Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng” https://tiasang.com.vn/cai-thien-kha-nang-quang-hop-nham-tang-nang-suat-cay-trong-4971415.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "ARN",
+    "protein",
+    "DNA",
+    "lipid",
+    "không được",
+    "vẫn được"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Cây T0 có kiểu gene Aa tự thụ phấn, các cây con phân li theo quy luật Menđen. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01\nCHỈNH SỬA GENE ĐỂ CẢI THIỆN QUANG HỢP Để nuôi 9 tỉ người vào năm 2050, nhân loại cần thêm khoảng 50% lương thực trên diện tích đất vốn hạn chế, nên nhiều nhà thực vật học tìm cách cải thiện quang hợp. Enzyme Rubisco lấy CO2 từ không khí và cố định thành hợp chất hữu cơ. Một nhóm nghiên cứu dùng công nghệ CRISPR/Cas9 để vô hiệu hóa gene mã hóa enzyme carbonic anhydrase trong lục lạp, nhằm chuẩn bị cho việc lắp ráp một hệ thống tập trung CO2 ở cây trồng. Để mô phỏng, tốc độ quang hợp của cây dại và cây đã chỉnh sửa được ghi ở Bảng 1.\nQuang hợp là quá trình cây xanh dùng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO2 và nước, đồng thời giải phóng O2 . Quá trình này gồm pha sáng ở màng thylakoid, tạo ATP và NADPH, và pha tối ở chất nền lục lạp, sử dụng ATP và NADPH để cố định CO2 trong chu trình Calvin. Enzyme RuBisCO xúc tác bước cố định CO2 , nhưng enzyme này cũng có thể gắn nhầm O2 , dẫn đến quang hô hấp, một con đường gây lãng phí năng lượng và làm giảm năng suất cây trồng.\nVì vậy, giảm tổn thất do quang hô hấp là một hướng để tăng năng suất. Công nghệ chỉnh sửa gene như CRISPR cho phép thay đổi chính xác một gene hoặc một đoạn điều hòa của cây. Một số nghiên cứu hướng tới việc thay đổi con đường xử lí sản phẩm của quang hô hấp hoặc điều chỉnh cách cây đóng mở khí khổng. Để đánh giá hiệu quả, các nhà khoa học trồng song song cây chỉnh sửa gene và cây đối chứng trong cùng điều kiện, rồi đo tốc độ quang hợp và khối lượng hạt hoặc sinh khối. Số liệu mô phỏng dưới đây chỉ phục vụ luyện tập.\nNgoài chỉ tiêu sinh khối, cần đo cả chất lượng hạt, vì thay đổi chuyển hóa có thể làm đổi hàm lượng tinh bột hoặc protein. Cây chỉnh sửa gene cũng phải được đánh giá an toàn sinh học trước khi sử dụng rộng rãi. Cuối cùng, kết quả ở phòng thí nghiệm hoặc nhà kính cần được kiểm tra lại ngoài đồng ruộng, vì ánh sáng, nhiệt độ và nước ngoài tự nhiên biến động nhiều hơn rất nhiều.\nSố liệu ở Bảng 1 do người biên soạn đặt ra. Ở câu 4, giả sử alen a (mất chức năng gene carbonic anhydrase) là alen lặn, alen A bình thường.\n[Bảng 1. Tốc độ quang hợp (đơn vị tùy ý) theo cường độ ánh sáng (số liệu mô phỏng): cường độ ánh sáng 200: cây dại 8,0, cây chỉnh sửa gene 8,0; cường độ 600: cây dại 16,0, cây chỉnh sửa gene 14,0; cường độ 1000: cây dại 20,0, cây chỉnh sửa gene 15,0.]\nNguồn tham khảo: Tia Sáng: “Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng” https://tiasang.com.vn/cai-thien-kha-nang-quang-hop-nham-tang-nang-suat-cay-trong-4971415.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất một cây con có kiểu gene aa là 1/4.",
+    "Xác suất một cây con dị hợp là 1/4.",
+    "Chọn ngẫu nhiên 3 cây con, xác suất có đúng 1 cây aa là 27/64.",
+    "Chọn ngẫu nhiên một cây con có kiểu hình bình thường, xác suất cây đó dị hợp là 1/2."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Tốc độ quang hợp (đơn vị tùy ý) của cây dại ở cường độ ánh sáng 200; 600; 1000 lần lượt là 8; 16; 20, của cây chỉnh sửa gene là 8; 14; 15. Kết luận nào được dữ liệu ủng hộ?",
+   "code": "DRIVE50DE32KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01\nCHỈNH SỬA GENE ĐỂ CẢI THIỆN QUANG HỢP Để nuôi 9 tỉ người vào năm 2050, nhân loại cần thêm khoảng 50% lương thực trên diện tích đất vốn hạn chế, nên nhiều nhà thực vật học tìm cách cải thiện quang hợp. Enzyme Rubisco lấy CO2 từ không khí và cố định thành hợp chất hữu cơ. Một nhóm nghiên cứu dùng công nghệ CRISPR/Cas9 để vô hiệu hóa gene mã hóa enzyme carbonic anhydrase trong lục lạp, nhằm chuẩn bị cho việc lắp ráp một hệ thống tập trung CO2 ở cây trồng. Để mô phỏng, tốc độ quang hợp của cây dại và cây đã chỉnh sửa được ghi ở Bảng 1.\nQuang hợp là quá trình cây xanh dùng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO2 và nước, đồng thời giải phóng O2 . Quá trình này gồm pha sáng ở màng thylakoid, tạo ATP và NADPH, và pha tối ở chất nền lục lạp, sử dụng ATP và NADPH để cố định CO2 trong chu trình Calvin. Enzyme RuBisCO xúc tác bước cố định CO2 , nhưng enzyme này cũng có thể gắn nhầm O2 , dẫn đến quang hô hấp, một con đường gây lãng phí năng lượng và làm giảm năng suất cây trồng.\nVì vậy, giảm tổn thất do quang hô hấp là một hướng để tăng năng suất. Công nghệ chỉnh sửa gene như CRISPR cho phép thay đổi chính xác một gene hoặc một đoạn điều hòa của cây. Một số nghiên cứu hướng tới việc thay đổi con đường xử lí sản phẩm của quang hô hấp hoặc điều chỉnh cách cây đóng mở khí khổng. Để đánh giá hiệu quả, các nhà khoa học trồng song song cây chỉnh sửa gene và cây đối chứng trong cùng điều kiện, rồi đo tốc độ quang hợp và khối lượng hạt hoặc sinh khối. Số liệu mô phỏng dưới đây chỉ phục vụ luyện tập.\nNgoài chỉ tiêu sinh khối, cần đo cả chất lượng hạt, vì thay đổi chuyển hóa có thể làm đổi hàm lượng tinh bột hoặc protein. Cây chỉnh sửa gene cũng phải được đánh giá an toàn sinh học trước khi sử dụng rộng rãi. Cuối cùng, kết quả ở phòng thí nghiệm hoặc nhà kính cần được kiểm tra lại ngoài đồng ruộng, vì ánh sáng, nhiệt độ và nước ngoài tự nhiên biến động nhiều hơn rất nhiều.\nSố liệu ở Bảng 1 do người biên soạn đặt ra. Ở câu 4, giả sử alen a (mất chức năng gene carbonic anhydrase) là alen lặn, alen A bình thường.\n[Bảng 1. Tốc độ quang hợp (đơn vị tùy ý) theo cường độ ánh sáng (số liệu mô phỏng): cường độ ánh sáng 200: cây dại 8,0, cây chỉnh sửa gene 8,0; cường độ 600: cây dại 16,0, cây chỉnh sửa gene 14,0; cường độ 1000: cây dại 20,0, cây chỉnh sửa gene 15,0.]\nNguồn tham khảo: Tia Sáng: “Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng” https://tiasang.com.vn/cai-thien-kha-nang-quang-hop-nham-tang-nang-suat-cay-trong-4971415.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giả thuyết 'chỉnh sửa gene làm tăng quang hợp ở mọi cường độ ánh sáng' bị bác bỏ; ở 200 ánh sáng là yếu tố giới hạn chung"
+    },
+    {
+     "label": "B",
+     "text": "Chỉnh sửa gene làm tăng quang hợp ở mọi cường độ vì ở 200 hai cây bằng nhau"
+    },
+    {
+     "label": "C",
+     "text": "Cây chỉnh sửa gene quang hợp tốt hơn cây dại ở cường độ cao vì đạt bão hòa sớm hơn"
+    },
+    {
+     "label": "D",
+     "text": "Ở 200 hai cây bằng nhau chứng tỏ gene chỉnh sửa không có chức năng"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Quan hệ “một số loài cung cấp chất cho nhau” giữa các vi sinh vật trong ruột là quan hệ",
+   "code": "DRIVE50DE32KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02\nHỆ VI SINH VẬT ĐƯỜNG RUỘT: MỖI NGƯỜI MỘT SINH CẢNH Hàng tỉ vi sinh vật cùng sống trong ruột kết của người; hệ vi sinh này mang tính cá nhân như dấu vân tay. Gộp lại, chúng nặng khoảng một kilogram. Đã xác định hơn một nghìn loại; giữa chúng có cạnh tranh và hợp tác, một số loài bổ sung cho nhau hoặc cung cấp chất cho nhau. Để mô phỏng, thành phần bốn nhóm vi khuẩn ở hai người được cho ở Bảng 2.\nRuột người chứa hàng nghìn tỉ vi sinh vật thuộc nhiều loài, tạo thành hệ vi sinh vật đường ruột. Chúng tham gia phân giải chất xơ, tổng hợp một số vitamin, huấn luyện hệ miễn dịch và cạnh tranh với vi khuẩn gây bệnh. Thành phần hệ vi sinh vật khác nhau giữa các cá thể do chế độ ăn, tuổi, môi trường sống, thuốc kháng sinh và yếu tố di truyền. Có thể xem cơ thể mỗi người như một sinh cảnh, trong đó các quần thể vi sinh vật tương tác với nhau và với vật chủ.\nĐa dạng của hệ vi sinh vật thường được mô tả bằng số loài và độ đồng đều giữa các loài. Khi dùng kháng sinh phổ rộng, nhiều loài có lợi cũng bị ảnh hưởng, độ đa dạng giảm, và loài gây bệnh cơ hội có thể phát triển. Vì thế, đánh giá tác động của một can thiệp lên hệ vi sinh vật cần đo trước và sau can thiệp trên cùng nhóm người, đồng thời có nhóm đối chứng để loại trừ biến động tự nhiên. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nMột khái niệm hữu ích là đa dạng alpha, mô tả độ đa dạng trong cùng một người, và đa dạng beta, mô tả mức khác biệt giữa hai người. Hai người sống cùng nhà thường có hệ vi sinh vật giống nhau hơn hai người ở xa nhau, cho thấy môi trường chung ảnh hưởng đáng kể. Cấy ghép phân từ người khỏe sang người bệnh nhiễm khuẩn tái phát là ví dụ về việc khôi phục hệ vi sinh vật để điều trị.\nKhi phân tích, nên so sánh cùng một người trước và sau can thiệp thay vì so hai người khác nhau, vì sai khác giữa các cá thể là rất lớn.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Khi nói chọn ngẫu nhiên hai vi khuẩn, coi hai lần chọn độc lập và xác suất chọn một nhóm bằng tỉ lệ nhóm đó.\n[Bảng 2. Tỉ lệ các nhóm vi khuẩn (số liệu mô phỏng): Bacteroidetes: người P1 40%, người P2 70%. Firmicutes: P1 40%, P2 20%. Actinobacteria: P1 10%, P2 5%. Nhóm khác: P1 10%, P2 5%.]\nNguồn tham khảo: Tia Sáng: “Mỗi con người là một sinh cảnh” https://tiasang.com.vn/doi-moi-sang-tao/moi-con-nguoi-la-mot-sinh-canh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "hỗ trợ giữa các loài"
+    },
+    {
+     "label": "B",
+     "text": "cạnh tranh khác loài"
+    },
+    {
+     "label": "C",
+     "text": "ký sinh"
+    },
+    {
+     "label": "D",
+     "text": "ăn thịt đồng loại"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, tỉ số Bacteroidetes : Firmicutes ở người P2 là",
+   "code": "DRIVE50DE32KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02\nHỆ VI SINH VẬT ĐƯỜNG RUỘT: MỖI NGƯỜI MỘT SINH CẢNH Hàng tỉ vi sinh vật cùng sống trong ruột kết của người; hệ vi sinh này mang tính cá nhân như dấu vân tay. Gộp lại, chúng nặng khoảng một kilogram. Đã xác định hơn một nghìn loại; giữa chúng có cạnh tranh và hợp tác, một số loài bổ sung cho nhau hoặc cung cấp chất cho nhau. Để mô phỏng, thành phần bốn nhóm vi khuẩn ở hai người được cho ở Bảng 2.\nRuột người chứa hàng nghìn tỉ vi sinh vật thuộc nhiều loài, tạo thành hệ vi sinh vật đường ruột. Chúng tham gia phân giải chất xơ, tổng hợp một số vitamin, huấn luyện hệ miễn dịch và cạnh tranh với vi khuẩn gây bệnh. Thành phần hệ vi sinh vật khác nhau giữa các cá thể do chế độ ăn, tuổi, môi trường sống, thuốc kháng sinh và yếu tố di truyền. Có thể xem cơ thể mỗi người như một sinh cảnh, trong đó các quần thể vi sinh vật tương tác với nhau và với vật chủ.\nĐa dạng của hệ vi sinh vật thường được mô tả bằng số loài và độ đồng đều giữa các loài. Khi dùng kháng sinh phổ rộng, nhiều loài có lợi cũng bị ảnh hưởng, độ đa dạng giảm, và loài gây bệnh cơ hội có thể phát triển. Vì thế, đánh giá tác động của một can thiệp lên hệ vi sinh vật cần đo trước và sau can thiệp trên cùng nhóm người, đồng thời có nhóm đối chứng để loại trừ biến động tự nhiên. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nMột khái niệm hữu ích là đa dạng alpha, mô tả độ đa dạng trong cùng một người, và đa dạng beta, mô tả mức khác biệt giữa hai người. Hai người sống cùng nhà thường có hệ vi sinh vật giống nhau hơn hai người ở xa nhau, cho thấy môi trường chung ảnh hưởng đáng kể. Cấy ghép phân từ người khỏe sang người bệnh nhiễm khuẩn tái phát là ví dụ về việc khôi phục hệ vi sinh vật để điều trị.\nKhi phân tích, nên so sánh cùng một người trước và sau can thiệp thay vì so hai người khác nhau, vì sai khác giữa các cá thể là rất lớn.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Khi nói chọn ngẫu nhiên hai vi khuẩn, coi hai lần chọn độc lập và xác suất chọn một nhóm bằng tỉ lệ nhóm đó.\n[Bảng 2. Tỉ lệ các nhóm vi khuẩn (số liệu mô phỏng): Bacteroidetes: người P1 40%, người P2 70%. Firmicutes: P1 40%, P2 20%. Actinobacteria: P1 10%, P2 5%. Nhóm khác: P1 10%, P2 5%.]\nNguồn tham khảo: Tia Sáng: “Mỗi con người là một sinh cảnh” https://tiasang.com.vn/doi-moi-sang-tao/moi-con-nguoi-la-mot-sinh-canh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,0"
+    },
+    {
+     "label": "B",
+     "text": "0,29"
+    },
+    {
+     "label": "C",
+     "text": "7,0"
+    },
+    {
+     "label": "D",
+     "text": "3,5"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Chọn ngẫu nhiên hai vi khuẩn từ cùng một người. Dựa vào Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE32KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02\nHỆ VI SINH VẬT ĐƯỜNG RUỘT: MỖI NGƯỜI MỘT SINH CẢNH Hàng tỉ vi sinh vật cùng sống trong ruột kết của người; hệ vi sinh này mang tính cá nhân như dấu vân tay. Gộp lại, chúng nặng khoảng một kilogram. Đã xác định hơn một nghìn loại; giữa chúng có cạnh tranh và hợp tác, một số loài bổ sung cho nhau hoặc cung cấp chất cho nhau. Để mô phỏng, thành phần bốn nhóm vi khuẩn ở hai người được cho ở Bảng 2.\nRuột người chứa hàng nghìn tỉ vi sinh vật thuộc nhiều loài, tạo thành hệ vi sinh vật đường ruột. Chúng tham gia phân giải chất xơ, tổng hợp một số vitamin, huấn luyện hệ miễn dịch và cạnh tranh với vi khuẩn gây bệnh. Thành phần hệ vi sinh vật khác nhau giữa các cá thể do chế độ ăn, tuổi, môi trường sống, thuốc kháng sinh và yếu tố di truyền. Có thể xem cơ thể mỗi người như một sinh cảnh, trong đó các quần thể vi sinh vật tương tác với nhau và với vật chủ.\nĐa dạng của hệ vi sinh vật thường được mô tả bằng số loài và độ đồng đều giữa các loài. Khi dùng kháng sinh phổ rộng, nhiều loài có lợi cũng bị ảnh hưởng, độ đa dạng giảm, và loài gây bệnh cơ hội có thể phát triển. Vì thế, đánh giá tác động của một can thiệp lên hệ vi sinh vật cần đo trước và sau can thiệp trên cùng nhóm người, đồng thời có nhóm đối chứng để loại trừ biến động tự nhiên. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nMột khái niệm hữu ích là đa dạng alpha, mô tả độ đa dạng trong cùng một người, và đa dạng beta, mô tả mức khác biệt giữa hai người. Hai người sống cùng nhà thường có hệ vi sinh vật giống nhau hơn hai người ở xa nhau, cho thấy môi trường chung ảnh hưởng đáng kể. Cấy ghép phân từ người khỏe sang người bệnh nhiễm khuẩn tái phát là ví dụ về việc khôi phục hệ vi sinh vật để điều trị.\nKhi phân tích, nên so sánh cùng một người trước và sau can thiệp thay vì so hai người khác nhau, vì sai khác giữa các cá thể là rất lớn.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Khi nói chọn ngẫu nhiên hai vi khuẩn, coi hai lần chọn độc lập và xác suất chọn một nhóm bằng tỉ lệ nhóm đó.\n[Bảng 2. Tỉ lệ các nhóm vi khuẩn (số liệu mô phỏng): Bacteroidetes: người P1 40%, người P2 70%. Firmicutes: P1 40%, P2 20%. Actinobacteria: P1 10%, P2 5%. Nhóm khác: P1 10%, P2 5%.]\nNguồn tham khảo: Tia Sáng: “Mỗi con người là một sinh cảnh” https://tiasang.com.vn/doi-moi-sang-tao/moi-con-nguoi-la-mot-sinh-canh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Xác suất hai vi khuẩn thuộc cùng một nhóm ở P1 là 0,34.",
+    "Tỉ số Firmicutes : Bacteroidetes ở P1 là 0,5.",
+    "Hai nhóm chiếm ưu thế ở P2 chiếm tổng cộng 80%.",
+    "Xác suất hai vi khuẩn thuộc cùng một nhóm ở P2 xấp xỉ 0,54."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Chênh lệch giữa xác suất hai vi khuẩn chọn ngẫu nhiên thuộc hai nhóm khác nhau ở P1 và ở P2 (P1 trừ P2 ) là",
+   "code": "DRIVE50DE32KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02\nHỆ VI SINH VẬT ĐƯỜNG RUỘT: MỖI NGƯỜI MỘT SINH CẢNH Hàng tỉ vi sinh vật cùng sống trong ruột kết của người; hệ vi sinh này mang tính cá nhân như dấu vân tay. Gộp lại, chúng nặng khoảng một kilogram. Đã xác định hơn một nghìn loại; giữa chúng có cạnh tranh và hợp tác, một số loài bổ sung cho nhau hoặc cung cấp chất cho nhau. Để mô phỏng, thành phần bốn nhóm vi khuẩn ở hai người được cho ở Bảng 2.\nRuột người chứa hàng nghìn tỉ vi sinh vật thuộc nhiều loài, tạo thành hệ vi sinh vật đường ruột. Chúng tham gia phân giải chất xơ, tổng hợp một số vitamin, huấn luyện hệ miễn dịch và cạnh tranh với vi khuẩn gây bệnh. Thành phần hệ vi sinh vật khác nhau giữa các cá thể do chế độ ăn, tuổi, môi trường sống, thuốc kháng sinh và yếu tố di truyền. Có thể xem cơ thể mỗi người như một sinh cảnh, trong đó các quần thể vi sinh vật tương tác với nhau và với vật chủ.\nĐa dạng của hệ vi sinh vật thường được mô tả bằng số loài và độ đồng đều giữa các loài. Khi dùng kháng sinh phổ rộng, nhiều loài có lợi cũng bị ảnh hưởng, độ đa dạng giảm, và loài gây bệnh cơ hội có thể phát triển. Vì thế, đánh giá tác động của một can thiệp lên hệ vi sinh vật cần đo trước và sau can thiệp trên cùng nhóm người, đồng thời có nhóm đối chứng để loại trừ biến động tự nhiên. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nMột khái niệm hữu ích là đa dạng alpha, mô tả độ đa dạng trong cùng một người, và đa dạng beta, mô tả mức khác biệt giữa hai người. Hai người sống cùng nhà thường có hệ vi sinh vật giống nhau hơn hai người ở xa nhau, cho thấy môi trường chung ảnh hưởng đáng kể. Cấy ghép phân từ người khỏe sang người bệnh nhiễm khuẩn tái phát là ví dụ về việc khôi phục hệ vi sinh vật để điều trị.\nKhi phân tích, nên so sánh cùng một người trước và sau can thiệp thay vì so hai người khác nhau, vì sai khác giữa các cá thể là rất lớn.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Khi nói chọn ngẫu nhiên hai vi khuẩn, coi hai lần chọn độc lập và xác suất chọn một nhóm bằng tỉ lệ nhóm đó.\n[Bảng 2. Tỉ lệ các nhóm vi khuẩn (số liệu mô phỏng): Bacteroidetes: người P1 40%, người P2 70%. Firmicutes: P1 40%, P2 20%. Actinobacteria: P1 10%, P2 5%. Nhóm khác: P1 10%, P2 5%.]\nNguồn tham khảo: Tia Sáng: “Mỗi con người là một sinh cảnh” https://tiasang.com.vn/doi-moi-sang-tao/moi-con-nguoi-la-mot-sinh-canh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,195"
+    },
+    {
+     "label": "B",
+     "text": "0,34"
+    },
+    {
+     "label": "C",
+     "text": "0,535"
+    },
+    {
+     "label": "D",
+     "text": "0,66"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi dùng kháng sinh làm giảm 90% cả Bacteroidetes lẫn Firmicutes ở cả hai người, người P1 (trước đó 40%; 40%; 10%; 10% cho Bacteroidetes, Firmicutes, Actinobacteria, nhóm khác) và P2 (70%; 20%; 5%; 5%) được so sánh bằng xác suất hai vi khuẩn lấy ngẫu nhiên thuộc cùng một nhóm. Phát biểu nào đúng?",
+   "code": "DRIVE50DE32KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02\nHỆ VI SINH VẬT ĐƯỜNG RUỘT: MỖI NGƯỜI MỘT SINH CẢNH Hàng tỉ vi sinh vật cùng sống trong ruột kết của người; hệ vi sinh này mang tính cá nhân như dấu vân tay. Gộp lại, chúng nặng khoảng một kilogram. Đã xác định hơn một nghìn loại; giữa chúng có cạnh tranh và hợp tác, một số loài bổ sung cho nhau hoặc cung cấp chất cho nhau. Để mô phỏng, thành phần bốn nhóm vi khuẩn ở hai người được cho ở Bảng 2.\nRuột người chứa hàng nghìn tỉ vi sinh vật thuộc nhiều loài, tạo thành hệ vi sinh vật đường ruột. Chúng tham gia phân giải chất xơ, tổng hợp một số vitamin, huấn luyện hệ miễn dịch và cạnh tranh với vi khuẩn gây bệnh. Thành phần hệ vi sinh vật khác nhau giữa các cá thể do chế độ ăn, tuổi, môi trường sống, thuốc kháng sinh và yếu tố di truyền. Có thể xem cơ thể mỗi người như một sinh cảnh, trong đó các quần thể vi sinh vật tương tác với nhau và với vật chủ.\nĐa dạng của hệ vi sinh vật thường được mô tả bằng số loài và độ đồng đều giữa các loài. Khi dùng kháng sinh phổ rộng, nhiều loài có lợi cũng bị ảnh hưởng, độ đa dạng giảm, và loài gây bệnh cơ hội có thể phát triển. Vì thế, đánh giá tác động của một can thiệp lên hệ vi sinh vật cần đo trước và sau can thiệp trên cùng nhóm người, đồng thời có nhóm đối chứng để loại trừ biến động tự nhiên. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nMột khái niệm hữu ích là đa dạng alpha, mô tả độ đa dạng trong cùng một người, và đa dạng beta, mô tả mức khác biệt giữa hai người. Hai người sống cùng nhà thường có hệ vi sinh vật giống nhau hơn hai người ở xa nhau, cho thấy môi trường chung ảnh hưởng đáng kể. Cấy ghép phân từ người khỏe sang người bệnh nhiễm khuẩn tái phát là ví dụ về việc khôi phục hệ vi sinh vật để điều trị.\nKhi phân tích, nên so sánh cùng một người trước và sau can thiệp thay vì so hai người khác nhau, vì sai khác giữa các cá thể là rất lớn.\nSố liệu ở Bảng 2 do người biên soạn đặt ra. Khi nói chọn ngẫu nhiên hai vi khuẩn, coi hai lần chọn độc lập và xác suất chọn một nhóm bằng tỉ lệ nhóm đó.\n[Bảng 2. Tỉ lệ các nhóm vi khuẩn (số liệu mô phỏng): Bacteroidetes: người P1 40%, người P2 70%. Firmicutes: P1 40%, P2 20%. Actinobacteria: P1 10%, P2 5%. Nhóm khác: P1 10%, P2 5%.]\nNguồn tham khảo: Tia Sáng: “Mỗi con người là một sinh cảnh” https://tiasang.com.vn/doi-moi-sang-tao/moi-con-nguoi-la-mot-sinh-canh/ Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Kháng sinh làm xác suất cùng nhóm của cả hai người tăng lên trên 0,5"
+    },
+    {
+     "label": "B",
+     "text": "Xác suất cùng nhóm của P2 vẫn gần gấp đôi P1 như trước kháng sinh"
+    },
+    {
+     "label": "C",
+     "text": "Xác suất cùng nhóm của P1 giảm còn khoảng 0,06 và của P2 khoảng 0,19"
+    },
+    {
+     "label": "D",
+     "text": "Xác suất cùng nhóm của P1 ≈ 0,30 và của P2 ≈ 0,29; so với trước kháng sinh (0,34 và 0,54) khác biệt giữa hai người gần như biến mất"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50-de32-khoa-hoc",
+  "short_code": "DRIVE50DE32KHOAHOC",
+  "title": "Drive TSA Đề 32 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "Bộ pin B",
+     "Bộ pin A"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "Bộ pin C",
+     "Bộ pin B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "2817,33 kJ",
+     "17,99%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "dung môi",
+     "hợp chất phenolic",
+     "oxi hóa"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": [
+     "ethanol",
+     "beta-cyclodextrin",
+     "sấy phun"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "1,29168 kg",
+     "25 hộp"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "ARN",
+     "DNA",
+     "không được"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: B. E0 = m·w nên mật độ năng lượng cao cho phép dùng pin nhẹ hơn cho cùng năng lượng ban đầu; nhưng tuổi thọ còn phụ thuộc cấu trúc điện cực, lớp liên pha SEI và phản ứng phụ, tăng chiều dày điện cực không bảo đảm tăng số chu kì.",
+  "2": "Đáp án: D. E0B = 80 × 350 = 28000 Wh = 28 kWh.",
+  "3": "Đáp án: A. Cuối thử nghiệm: A còn 25 × 0,80 = 20 kWh; B còn 28 × 0,76 = 21,28 kWh. B lớn hơn A (21,28 − 20)/20 × 100% = 6,40%.",
+  "4": "Đáp án: (1) Bộ pin B; (2) Bộ pin A. Năng lượng ban đầu A/B/C lần lượt 25/28/27 kWh nên B lớn nhất. Tổng năng lượng qua N chu kì là cấp số cộng E0[N − (1−h)(N−1)/2]: A = 22502,5 kWh, B = 14787,36 kWh, C = 19982,025 kWh nên A lớn nhất.",
+  "5": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) EA(200) = 25(1 − 0,20×200/1000) = 24 kWh, vừa đủ yêu cầu. b) EB(400) = 28(1 − 0,24×400/600) = 23,52 kWh < 24 kWh. c) 27(1 − 0,15n/800) ≥ 24 cho n ≤ 592,59 nên số nguyên lớn nhất là 592. d) Giới hạn của A/B/C lần lượt 200/357/592 chu kì nên C duy trì lâu nhất, không phải B.",
+  "6": "Đáp án: C. Pn = I²r: giảm điện trở trong cho phép tăng dòng nạp mà công suất tỏa nhiệt vẫn trong giới hạn; điện năng tiếp nhận gồm phần tích trữ và phần tỏa nhiệt.",
+  "7": "Đáp án: B. U = 400 + 300 × 0,04 = 412 V; Pin = 412 × 300 = 123600 W = 123,6 kW.",
+  "8": "Đáp án: D. Năng lượng tích trữ tăng hai giai đoạn là 24 kWh và 12 kWh. Pin A: thời gian 0,3 h + 0,3 h, nhiệt lượng 0,96 + 0,24 = 1,2 kWh. Pin C: thời gian 0,15 h + 0,15 h, nhiệt lượng 0,48 + 0,12 = 0,6 kWh. C nhỏ hơn A (1,2 − 0,6)/1,2 × 100% = 50%.",
+  "9": "Đáp án: (1) Bộ pin C; (2) Bộ pin B. Tổng thời gian sạc A/B/C lần lượt 0,6 h/0,4 h/0,3 h nên C nhanh nhất. Công suất tỏa nhiệt giai đoạn 1 của A/B/C lần lượt 3,2/3,6/3,2 kW, chỉ B vượt giới hạn 3,5 kW.",
+  "10": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) B tích trữ thêm 36 kWh, nhiệt lượng 0,72 + 0,18 = 0,9 kWh, hiệu suất 36/36,9 ≈ 97,56%. b) Pn tỉ lệ I² nên giảm dòng một nửa thì Pn còn một phần tư. c) I² × 0,04 ≤ 3500 cho Imax = √(3500/0,04) ≈ 295,80 A. d) Với dòng đó công suất tích trữ ≈ 118,32 kW, thời gian giai đoạn 1 = 24/118,32 h ≈ 12,17 phút > 12 phút.",
+  "11": "Đáp án: A. e = [Q/(3600η) + Ep]/(Mxy) phụ thuộc khối lượng chì thu hồi, nhiệt lượng cần cấp, hiệu suất gia nhiệt và điện năng phụ trợ, không chỉ tỉ lệ thu hồi chì.",
+  "12": "Đáp án: C. Chì ban đầu của mẻ B: 120 × 0,60 = 72 kg; thu hồi 72 × 0,95 = 68,4 kg.",
+  "13": "Đáp án: B. QB = 90×0,5×300 + 72×30 = 15660 kJ, EB = 15660/(3600×0,80) + 3 = 8,4375 kWh, eB = 8,4375/68,4 ≈ 0,123355 kWh/kg. QC = 70×0,4×300 + 60×25 = 9900 kJ, EC = 9900/(3600×0,70) + 1 = 69/14 kWh, eC = (69/14)/57 ≈ 0,086466 kWh/kg. Mức giảm (eB − eC)/eB ≈ 29,90%.",
+  "14": "Đáp án: (1) 2817,33 kJ; (2) 17,99%. Mẻ A: QA = 10500 kJ, EA = 53/9 kWh, eA = 53/486 kWh/kg. Mục tiêu của B: E*B = (53/486) × 68,4 = 1007/135 kWh. Với QB = 15660 kJ, (15660 − Qr)/(3600×0,80) + 3 = 1007/135 cho Qr = 8452/3 ≈ 2817,33 kJ, chiếm 2817,33/15660 ≈ 17,99% QB.",
+  "15": "Đáp án: D. Điện năng mỗi mẻ A/B/C lần lượt 53/9, 135/16, 69/14 kWh; chì thu hồi 54/68,4/57 kg. Với a + b + c = 3, điều kiện nguyên liệu cho b ≥ c và điều kiện chì cho 14,4b + 3c ≥ 18; các tổ hợp khả thi là (1,2,0), (0,3,0), (0,2,1) với điện năng ≈ 22,76, 25,31, 21,80 kWh. Nhỏ nhất là hai mẻ B và một mẻ C (320 kg nguyên liệu, 193,8 kg chì), 21,80 kWh.",
+  "16": "Đáp án: C. Diospyrol dễ bị oxi hóa khi tiếp xúc không khí, góp phần tạo màu đen cho lụa; không phải muội than hay dung môi tự biến thành thuốc nhuộm.",
+  "17": "Đáp án: A. Cao thô mẻ B = 600 × 14,0% = 84 g (không nhân thêm tỉ lệ chất màu).",
+  "18": "Đáp án: D. Cao thô mẻ D = 700 × 13,0% = 91 g; chất màu = 91 × 70% = 63,7 g.",
+  "19": "Đáp án: (1) dung môi; (2) hợp chất phenolic; (3) oxi hóa. Soxhlet dùng dung môi tuần hoàn liên tục để thu hồi các hợp chất phenolic; diospyrol dễ bị oxi hóa trong không khí.",
+  "20": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) 600 × 14,0% = 84 g. b) 15,0% của mẻ C lớn nhất. c) 700 × 13,0% × 70% = 63,7 g. d) Mẻ A dùng 4000 mL cho 500 g, tương đương 8,0 L/kg, không phải 4,0 L/kg.",
+  "21": "Đáp án: B. Vỏ vi nang hạn chế tiếp xúc trực tiếp, giảm bay hơi/thất thoát cấu tử hương và hỗ trợ phân tán khi phối trộn.",
+  "22": "Đáp án: C. Tinh dầu bao gói mẻ R = 20 × 85% = 17 g.",
+  "23": "Đáp án: A. Mẻ Q bao gói 25 × 80% = 20 g dầu; bột thu hồi (25 + 100) × 88% = 110 g; tỉ lệ dầu trong bột = 20/110 × 100% ≈ 18,18%.",
+  "24": "Đáp án: (1) ethanol; (2) beta-cyclodextrin; (3) sấy phun. Tinh dầu hòa với ethanol để làm giàu, phối hợp beta-cyclodextrin tạo phức bao gói, rồi sấy phun thu bột hương liệu.",
+  "25": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) 20 × 85% = 17 g. b) (25 + 100) × 88% = 110 g. c) 30 × 70% = 21 g. d) (20 + 80) × 90% = 90 g, không phải 100 g.",
+  "26": "Đáp án: D. Hiệu suất trích ly là phần trăm lượng dầu tiềm năng trong thịt bơ được thu hồi, không phải phần trăm trực tiếp của khối lượng thịt bơ.",
+  "27": "Đáp án: B. Dầu tiềm năng mẻ C = 8 × 30% = 2,40 kg; dầu trích ly = 2,40 × 75% = 1,80 kg.",
+  "28": "Đáp án: C. Mẻ D: dầu tiềm năng 15 × 18% = 2,70 kg; trích ly 2,70 × 80% = 2,16 kg; không bão hòa 2,16 × 85% = 1,836 kg; sau tinh chế 1,836 × 95% = 1,7442 kg.",
+  "29": "Đáp án: a) Đúng; b) Đúng; c) Đúng; d) Sai. a) 15 × 18% = 2,70 kg. b) 2,70 × 80% = 2,16 kg. c) 2,16 × 85% × 95% = 1,7442 kg. d) Trước tinh chế là 2,16 × 85% = 1,836 kg.",
+  "30": "Đáp án: (1) 1,29168 kg; (2) 25 hộp. Mẻ C: 8 × 30% × 75% × 78% × 92% = 1,29168 kg = 1291,68 g; 1291,68/50 = 25,8336 nên đủ 25 hộp nguyên vẹn.",
+  "31": "Đáp án: B. Rubisco xúc tác cố định CO2 thành hợp chất hữu cơ; phân li nước và hấp thụ ánh sáng thuộc pha sáng.",
+  "32": "Đáp án: C. Mức giảm tương đối ở cường độ 1000: (20,0 − 15,0)/20,0 = 25%.",
+  "33": "Đáp án: (1) ARN; (2) DNA; (3) không được. ARN dẫn đường giúp Cas9 cắt DNA tại vị trí đặc hiệu; gene bị vô hiệu hóa thì enzyme tương ứng không được tổng hợp đầy đủ.",
+  "34": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. Aa × Aa cho 1AA : 2Aa : 1aa. a) aa = 1/4. b) Dị hợp = 1/2. c) 3 × (1/4) × (3/4)² = 27/64. d) Trong nhóm kiểu hình bình thường (3/4), dị hợp chiếm (1/2)/(3/4) = 2/3.",
+  "35": "Đáp án: A. Ở 200 hai cây bằng nhau (8 = 8, ánh sáng là yếu tố giới hạn chung); ở 600 và 1000 cây chỉnh sửa thấp hơn cây dại (14 < 16; 15 < 20) nên giả thuyết tăng ở mọi cường độ bị bác bỏ.",
+  "36": "Đáp án: A. Các loài cung cấp chất cho nhau là quan hệ hỗ trợ giữa các loài, không có bên bị hại như cạnh tranh hay ký sinh.",
+  "37": "Đáp án: D. Tỉ số Bacteroidetes : Firmicutes ở P2 = 70% : 20% = 3,5.",
+  "38": "Đáp án: a) Đúng; b) Sai; c) Sai; d) Đúng. Xác suất cùng nhóm bằng tổng bình phương tỉ lệ. a) P1: 0,4² + 0,4² + 0,1² + 0,1² = 0,34. b) 40% : 40% = 1. c) 70% + 20% = 90%. d) P2: 0,7² + 0,2² + 0,05² + 0,05² = 0,535 ≈ 0,54.",
+  "39": "Đáp án: A. Xác suất khác nhóm P1 = 1 − 0,34 = 0,66; P2 = 1 − 0,535 = 0,465; chênh lệch 0,66 − 0,465 = 0,195.",
+  "40": "Đáp án: D. Sau kháng sinh P1 còn 4; 4; 10; 10 (tổng 28), xác suất cùng nhóm = 232/784 ≈ 0,30; P2 còn 7; 2; 5; 5 (tổng 19), xác suất = 103/361 ≈ 0,29. Trước kháng sinh là 0,34 và 0,535 nên khác biệt gần như biến mất."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 32 (ILP), phần Tư duy Khoa học ghép Vật lí + Hóa học + Sinh học",
+  "mon_nguon": {
+   "vat_ly": "Câu 1–15 (nguồn vat-ly Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn hoa-hoc Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn sinh-hoc Câu 01–10)"
+  },
+  "file_goc": [
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/vat-ly/de.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/hoa-hoc/de.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": [
+   "a5ff07cb4454a20016907dd2be716155",
+   "25f583ba2731df68096cbf310bec9a2f",
+   "7d29197f2ccc410f450104ad2343858b"
+  ],
+  "file_dap_an": [
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/vat-ly/loi-giai.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/hoa-hoc/loi-giai.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-32/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": [
+   "01a1d961fc62522237385deeaf070e78",
+   "1b943bfa507db5419f02ece0bce62b1a",
+   "92080d9a4ae14feb80174bfc202d1929"
+  ],
+  "so_cau": 40,
+  "phan": "Tư duy Khoa học (Lý 15 + Hóa 15 + Sinh 10, đánh số lại 1–40)",
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải từ loi-giai.pdf của nguồn, đã kiểm nhất quán/tính lại các câu số; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": "Dedupe 2026-12-31 vs pool live assets/data/tsa (Khoa học: section sci, 1511 câu) bằng helpers doi-chieu-trung.py (norm/strings/item/ratio, body_ratio = stem+options/statements/bank): 0 câu body_ratio ≥ 0,6, kể cả vs thuc-chien-de02-khoa-hoc.",
+  "ghi_chu": [
+   "Ghép theo thứ tự Vật lí (Q1–15) → Hóa học (Q16–30) → Sinh học (Q31–40); ngữ liệu từng cụm lặp nguyên vào passage từng câu.",
+   "Bảng 1–3 Lý, Bảng 1–3 Hóa, Bảng 1–2 Sinh và Hình 1–3 Hóa (biểu đồ cột, số liệu đọc từ render trang PDF) mô tả bằng chữ đầy đủ số liệu trong [Bảng: ...]/[Hình: ...] trong passage.",
+   "Chưa phản biện độc lập. Đáp án kiểm nhất quán: single có trong phương án, drag có trong bank, các câu tính toán tính lại khớp kết luận lời giải nguồn; 0 câu null.",
+   "Toán của ĐỀ 32 không tách (trùng Thực chiến Đề 02 theo quy ước)."
+  ]
+ }
+}

@@ -1,0 +1,1368 @@
+{
+ "id": "drive50-de35-khoa-hoc",
+ "examId": "drive50de35khoahoc",
+ "code": "DRIVE50DE35KHOAHOC",
+ "name": "Drive TSA Đề 35 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "drag": 5,
+  "tf": 7,
+  "input": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây mô tả chính xác khả năng đo vận tốc dòng chảy của hệ thống radar?",
+   "code": "DRIVE50DE35KHOAHOC-Q01",
+   "passage": "RADAR ĐO BIỂN VÀ PHƯƠNG PHÁP XÁC ĐỊNH VẬN TỐC DÒNG CHẢY BỀ MẶT Việc thu thập thông tin về dòng chảy bề mặt biển có ý nghĩa quan trọng đối với dự báo khí tượng thủy văn, giao thông hàng hải và phòng chống thiên tai. Trung tâm Động lực học Thủy khí Môi trường thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội, đã triển khai hệ thống radar đo biển WERA nhằm nâng cao khả năng quan trắc các vùng biển ven bờ. Hệ thống sử dụng sóng điện từ cao tần để thu thập thông tin từ xa mà không cần đặt thiết bị đo trực tiếp tại mọi vị trí trên mặt biển.\nKhi sóng điện từ truyền tới mặt biển, một phần năng lượng bị tán xạ trở lại anten thu. Chuyển động của các cấu trúc trên mặt nước và dòng chảy bề mặt làm thay đổi tần số của tín hiệu phản hồi. Thông qua việc phân tích phổ tần số, các nhà nghiên cứu có thể xác định thành phần vận tốc dòng chảy theo phương quan sát của radar.\nTrong mô hình đơn giản hóa, gọi f là tần số sóng phát, c là tốc độ truyền sóng điện từ và λ là bước sóng. Sau khi loại bỏ thành phần dịch chuyển tần số do chuyển động riêng của sóng biển, độ dịch tần Doppler còn lại Δf do dòng chảy gây ra được xác định theo: λ = c/f; Δf = 2vr/λ Trong đó, vr là thành phần vận tốc dòng chảy theo phương quan sát. Quy ước vr > 0 khi dòng chảy hướng về phía radar và vr < 0 khi dòng chảy hướng ra xa radar.\nNếu hai trạm radar quan sát cùng một vùng biển theo hai phương vuông góc, các thành phần vận tốc thu được lần lượt là vx và vy . Độ lớn vận tốc dòng chảy bề mặt tại vùng biển đó được xác định bởi:\nv = √(vx² + vy²)\nSố liệu bảng, ngưỡng cảnh báo và mô hình xử lí tín hiệu do người biên soạn giả định. Các độ dịch tần trong bảng đã được hiệu chỉnh để loại bỏ thành phần do chuyển động riêng của sóng biển.\n[Bảng 1. Thông số giả định của hai trạm radar khi quan trắc ba vùng biển: Tần số trạm X (MHz): vùng A 15, B 20, C 25; Tần số trạm Y (MHz): A 20, B 15, C 25; Độ dịch tần trạm X (Hz): A 0,08, B 0,12, C −0,15; Độ dịch tần trạm Y (Hz): A 0,08, B 0,12, C 0,10; c = 3×10^8 m/s ở cả ba vùng; Thời gian khảo sát 20 min; Ngưỡng vận tốc cảnh báo 1,20 m/s.] Giả sử vận tốc dòng chảy tại mỗi vùng biển không đổi trong thời gian khảo sát. Các thành phần vận tốc được biểu diễn trong cùng một hệ tọa độ trực chuẩn. Một vùng biển được đưa vào danh sách cảnh báo khi độ lớn vận tốc dòng chảy không nhỏ hơn ngưỡng quy định. Nguồn tham khảo: Tia Sáng: “Ứng dụng hệ thống radar đo biển WERA trong dự báo thời tiết” (30/1/2022). https://tiasang.com.vn/ung-dung-he-thong-radar-do-bien-wera-trong-du-bao-thoi-tiet-4970477.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Một trạm radar luôn xác định được đầy đủ vectơ vận tốc dòng chảy tại mọi vị trí."
+    },
+    {
+     "label": "B",
+     "text": "Radar chỉ đo được vận tốc dòng chảy khi thiết bị thu được đặt chìm dưới mặt biển."
+    },
+    {
+     "label": "C",
+     "text": "Độ dịch tần Doppler đã hiệu chỉnh cho phép xác định thành phần vận tốc dòng chảy theo phương quan sát."
+    },
+    {
+     "label": "D",
+     "text": "Độ dịch tần bằng không chứng tỏ dòng chảy chắc chắn đứng yên."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Bước sóng điện từ do trạm X phát ra khi quan trắc vùng A bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q02",
+   "passage": "RADAR ĐO BIỂN VÀ PHƯƠNG PHÁP XÁC ĐỊNH VẬN TỐC DÒNG CHẢY BỀ MẶT Việc thu thập thông tin về dòng chảy bề mặt biển có ý nghĩa quan trọng đối với dự báo khí tượng thủy văn, giao thông hàng hải và phòng chống thiên tai. Trung tâm Động lực học Thủy khí Môi trường thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội, đã triển khai hệ thống radar đo biển WERA nhằm nâng cao khả năng quan trắc các vùng biển ven bờ. Hệ thống sử dụng sóng điện từ cao tần để thu thập thông tin từ xa mà không cần đặt thiết bị đo trực tiếp tại mọi vị trí trên mặt biển.\nKhi sóng điện từ truyền tới mặt biển, một phần năng lượng bị tán xạ trở lại anten thu. Chuyển động của các cấu trúc trên mặt nước và dòng chảy bề mặt làm thay đổi tần số của tín hiệu phản hồi. Thông qua việc phân tích phổ tần số, các nhà nghiên cứu có thể xác định thành phần vận tốc dòng chảy theo phương quan sát của radar.\nTrong mô hình đơn giản hóa, gọi f là tần số sóng phát, c là tốc độ truyền sóng điện từ và λ là bước sóng. Sau khi loại bỏ thành phần dịch chuyển tần số do chuyển động riêng của sóng biển, độ dịch tần Doppler còn lại Δf do dòng chảy gây ra được xác định theo: λ = c/f; Δf = 2vr/λ Trong đó, vr là thành phần vận tốc dòng chảy theo phương quan sát. Quy ước vr > 0 khi dòng chảy hướng về phía radar và vr < 0 khi dòng chảy hướng ra xa radar.\nNếu hai trạm radar quan sát cùng một vùng biển theo hai phương vuông góc, các thành phần vận tốc thu được lần lượt là vx và vy . Độ lớn vận tốc dòng chảy bề mặt tại vùng biển đó được xác định bởi:\nv = √(vx² + vy²)\nSố liệu bảng, ngưỡng cảnh báo và mô hình xử lí tín hiệu do người biên soạn giả định. Các độ dịch tần trong bảng đã được hiệu chỉnh để loại bỏ thành phần do chuyển động riêng của sóng biển.\n[Bảng 1. Thông số giả định của hai trạm radar khi quan trắc ba vùng biển: Tần số trạm X (MHz): vùng A 15, B 20, C 25; Tần số trạm Y (MHz): A 20, B 15, C 25; Độ dịch tần trạm X (Hz): A 0,08, B 0,12, C −0,15; Độ dịch tần trạm Y (Hz): A 0,08, B 0,12, C 0,10; c = 3×10^8 m/s ở cả ba vùng; Thời gian khảo sát 20 min; Ngưỡng vận tốc cảnh báo 1,20 m/s.] Giả sử vận tốc dòng chảy tại mỗi vùng biển không đổi trong thời gian khảo sát. Các thành phần vận tốc được biểu diễn trong cùng một hệ tọa độ trực chuẩn. Một vùng biển được đưa vào danh sách cảnh báo khi độ lớn vận tốc dòng chảy không nhỏ hơn ngưỡng quy định. Nguồn tham khảo: Tia Sáng: “Ứng dụng hệ thống radar đo biển WERA trong dự báo thời tiết” (30/1/2022). https://tiasang.com.vn/ung-dung-he-thong-radar-do-bien-wera-trong-du-bao-thoi-tiet-4970477.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20 m"
+    },
+    {
+     "label": "B",
+     "text": "15 m"
+    },
+    {
+     "label": "C",
+     "text": "10 m"
+    },
+    {
+     "label": "D",
+     "text": "40 m"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Độ lớn vận tốc dòng chảy bề mặt tại vùng B bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q03",
+   "passage": "RADAR ĐO BIỂN VÀ PHƯƠNG PHÁP XÁC ĐỊNH VẬN TỐC DÒNG CHẢY BỀ MẶT Việc thu thập thông tin về dòng chảy bề mặt biển có ý nghĩa quan trọng đối với dự báo khí tượng thủy văn, giao thông hàng hải và phòng chống thiên tai. Trung tâm Động lực học Thủy khí Môi trường thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội, đã triển khai hệ thống radar đo biển WERA nhằm nâng cao khả năng quan trắc các vùng biển ven bờ. Hệ thống sử dụng sóng điện từ cao tần để thu thập thông tin từ xa mà không cần đặt thiết bị đo trực tiếp tại mọi vị trí trên mặt biển.\nKhi sóng điện từ truyền tới mặt biển, một phần năng lượng bị tán xạ trở lại anten thu. Chuyển động của các cấu trúc trên mặt nước và dòng chảy bề mặt làm thay đổi tần số của tín hiệu phản hồi. Thông qua việc phân tích phổ tần số, các nhà nghiên cứu có thể xác định thành phần vận tốc dòng chảy theo phương quan sát của radar.\nTrong mô hình đơn giản hóa, gọi f là tần số sóng phát, c là tốc độ truyền sóng điện từ và λ là bước sóng. Sau khi loại bỏ thành phần dịch chuyển tần số do chuyển động riêng của sóng biển, độ dịch tần Doppler còn lại Δf do dòng chảy gây ra được xác định theo: λ = c/f; Δf = 2vr/λ Trong đó, vr là thành phần vận tốc dòng chảy theo phương quan sát. Quy ước vr > 0 khi dòng chảy hướng về phía radar và vr < 0 khi dòng chảy hướng ra xa radar.\nNếu hai trạm radar quan sát cùng một vùng biển theo hai phương vuông góc, các thành phần vận tốc thu được lần lượt là vx và vy . Độ lớn vận tốc dòng chảy bề mặt tại vùng biển đó được xác định bởi:\nv = √(vx² + vy²)\nSố liệu bảng, ngưỡng cảnh báo và mô hình xử lí tín hiệu do người biên soạn giả định. Các độ dịch tần trong bảng đã được hiệu chỉnh để loại bỏ thành phần do chuyển động riêng của sóng biển.\n[Bảng 1. Thông số giả định của hai trạm radar khi quan trắc ba vùng biển: Tần số trạm X (MHz): vùng A 15, B 20, C 25; Tần số trạm Y (MHz): A 20, B 15, C 25; Độ dịch tần trạm X (Hz): A 0,08, B 0,12, C −0,15; Độ dịch tần trạm Y (Hz): A 0,08, B 0,12, C 0,10; c = 3×10^8 m/s ở cả ba vùng; Thời gian khảo sát 20 min; Ngưỡng vận tốc cảnh báo 1,20 m/s.] Giả sử vận tốc dòng chảy tại mỗi vùng biển không đổi trong thời gian khảo sát. Các thành phần vận tốc được biểu diễn trong cùng một hệ tọa độ trực chuẩn. Một vùng biển được đưa vào danh sách cảnh báo khi độ lớn vận tốc dòng chảy không nhỏ hơn ngưỡng quy định. Nguồn tham khảo: Tia Sáng: “Ứng dụng hệ thống radar đo biển WERA trong dự báo thời tiết” (30/1/2022). https://tiasang.com.vn/ung-dung-he-thong-radar-do-bien-wera-trong-du-bao-thoi-tiet-4970477.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,90 m/s"
+    },
+    {
+     "label": "B",
+     "text": "1,20 m/s"
+    },
+    {
+     "label": "C",
+     "text": "2,10 m/s"
+    },
+    {
+     "label": "D",
+     "text": "1,50 m/s"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q04",
+   "passage": "RADAR ĐO BIỂN VÀ PHƯƠNG PHÁP XÁC ĐỊNH VẬN TỐC DÒNG CHẢY BỀ MẶT Việc thu thập thông tin về dòng chảy bề mặt biển có ý nghĩa quan trọng đối với dự báo khí tượng thủy văn, giao thông hàng hải và phòng chống thiên tai. Trung tâm Động lực học Thủy khí Môi trường thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội, đã triển khai hệ thống radar đo biển WERA nhằm nâng cao khả năng quan trắc các vùng biển ven bờ. Hệ thống sử dụng sóng điện từ cao tần để thu thập thông tin từ xa mà không cần đặt thiết bị đo trực tiếp tại mọi vị trí trên mặt biển.\nKhi sóng điện từ truyền tới mặt biển, một phần năng lượng bị tán xạ trở lại anten thu. Chuyển động của các cấu trúc trên mặt nước và dòng chảy bề mặt làm thay đổi tần số của tín hiệu phản hồi. Thông qua việc phân tích phổ tần số, các nhà nghiên cứu có thể xác định thành phần vận tốc dòng chảy theo phương quan sát của radar.\nTrong mô hình đơn giản hóa, gọi f là tần số sóng phát, c là tốc độ truyền sóng điện từ và λ là bước sóng. Sau khi loại bỏ thành phần dịch chuyển tần số do chuyển động riêng của sóng biển, độ dịch tần Doppler còn lại Δf do dòng chảy gây ra được xác định theo: λ = c/f; Δf = 2vr/λ Trong đó, vr là thành phần vận tốc dòng chảy theo phương quan sát. Quy ước vr > 0 khi dòng chảy hướng về phía radar và vr < 0 khi dòng chảy hướng ra xa radar.\nNếu hai trạm radar quan sát cùng một vùng biển theo hai phương vuông góc, các thành phần vận tốc thu được lần lượt là vx và vy . Độ lớn vận tốc dòng chảy bề mặt tại vùng biển đó được xác định bởi:\nv = √(vx² + vy²)\nSố liệu bảng, ngưỡng cảnh báo và mô hình xử lí tín hiệu do người biên soạn giả định. Các độ dịch tần trong bảng đã được hiệu chỉnh để loại bỏ thành phần do chuyển động riêng của sóng biển.\n[Bảng 1. Thông số giả định của hai trạm radar khi quan trắc ba vùng biển: Tần số trạm X (MHz): vùng A 15, B 20, C 25; Tần số trạm Y (MHz): A 20, B 15, C 25; Độ dịch tần trạm X (Hz): A 0,08, B 0,12, C −0,15; Độ dịch tần trạm Y (Hz): A 0,08, B 0,12, C 0,10; c = 3×10^8 m/s ở cả ba vùng; Thời gian khảo sát 20 min; Ngưỡng vận tốc cảnh báo 1,20 m/s.] Giả sử vận tốc dòng chảy tại mỗi vùng biển không đổi trong thời gian khảo sát. Các thành phần vận tốc được biểu diễn trong cùng một hệ tọa độ trực chuẩn. Một vùng biển được đưa vào danh sách cảnh báo khi độ lớn vận tốc dòng chảy không nhỏ hơn ngưỡng quy định. Nguồn tham khảo: Tia Sáng: “Ứng dụng hệ thống radar đo biển WERA trong dự báo thời tiết” (30/1/2022). https://tiasang.com.vn/ung-dung-he-thong-radar-do-bien-wera-trong-du-bao-thoi-tiet-4970477.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Tại vùng A, độ lớn vận tốc dòng chảy bằng 1,00 m/s.",
+    "Tại vùng C, dòng chảy có cả hai thành phần vận tốc hướng về",
+    "Mặc dù độ lớn độ dịch tần của trạm X tại vùng C lớn hơn tại vùng B, độ lớn thành phần vận tốc theo phương X của hai vùng",
+    "Vùng C đạt ngưỡng vận tốc cảnh báo quy định trong bảng."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai phao trôi tự do lần lượt được thả tại vùng B và vùng C. Giả sử mỗi phao chuyển động cùng vận tốc dòng chảy tại vùng tương ứng trong suốt thời gian khảo sát.\nĐộ lớn hiệu hai vectơ độ dịch chuyển của hai phao sau thời gian khảo sát bằng bao nhiêu? Làm tròn đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE35KHOAHOC-Q05",
+   "passage": "RADAR ĐO BIỂN VÀ PHƯƠNG PHÁP XÁC ĐỊNH VẬN TỐC DÒNG CHẢY BỀ MẶT Việc thu thập thông tin về dòng chảy bề mặt biển có ý nghĩa quan trọng đối với dự báo khí tượng thủy văn, giao thông hàng hải và phòng chống thiên tai. Trung tâm Động lực học Thủy khí Môi trường thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội, đã triển khai hệ thống radar đo biển WERA nhằm nâng cao khả năng quan trắc các vùng biển ven bờ. Hệ thống sử dụng sóng điện từ cao tần để thu thập thông tin từ xa mà không cần đặt thiết bị đo trực tiếp tại mọi vị trí trên mặt biển.\nKhi sóng điện từ truyền tới mặt biển, một phần năng lượng bị tán xạ trở lại anten thu. Chuyển động của các cấu trúc trên mặt nước và dòng chảy bề mặt làm thay đổi tần số của tín hiệu phản hồi. Thông qua việc phân tích phổ tần số, các nhà nghiên cứu có thể xác định thành phần vận tốc dòng chảy theo phương quan sát của radar.\nTrong mô hình đơn giản hóa, gọi f là tần số sóng phát, c là tốc độ truyền sóng điện từ và λ là bước sóng. Sau khi loại bỏ thành phần dịch chuyển tần số do chuyển động riêng của sóng biển, độ dịch tần Doppler còn lại Δf do dòng chảy gây ra được xác định theo: λ = c/f; Δf = 2vr/λ Trong đó, vr là thành phần vận tốc dòng chảy theo phương quan sát. Quy ước vr > 0 khi dòng chảy hướng về phía radar và vr < 0 khi dòng chảy hướng ra xa radar.\nNếu hai trạm radar quan sát cùng một vùng biển theo hai phương vuông góc, các thành phần vận tốc thu được lần lượt là vx và vy . Độ lớn vận tốc dòng chảy bề mặt tại vùng biển đó được xác định bởi:\nv = √(vx² + vy²)\nSố liệu bảng, ngưỡng cảnh báo và mô hình xử lí tín hiệu do người biên soạn giả định. Các độ dịch tần trong bảng đã được hiệu chỉnh để loại bỏ thành phần do chuyển động riêng của sóng biển.\n[Bảng 1. Thông số giả định của hai trạm radar khi quan trắc ba vùng biển: Tần số trạm X (MHz): vùng A 15, B 20, C 25; Tần số trạm Y (MHz): A 20, B 15, C 25; Độ dịch tần trạm X (Hz): A 0,08, B 0,12, C −0,15; Độ dịch tần trạm Y (Hz): A 0,08, B 0,12, C 0,10; c = 3×10^8 m/s ở cả ba vùng; Thời gian khảo sát 20 min; Ngưỡng vận tốc cảnh báo 1,20 m/s.] Giả sử vận tốc dòng chảy tại mỗi vùng biển không đổi trong thời gian khảo sát. Các thành phần vận tốc được biểu diễn trong cùng một hệ tọa độ trực chuẩn. Một vùng biển được đưa vào danh sách cảnh báo khi độ lớn vận tốc dòng chảy không nhỏ hơn ngưỡng quy định. Nguồn tham khảo: Tia Sáng: “Ứng dụng hệ thống radar đo biển WERA trong dự báo thời tiết” (30/1/2022). https://tiasang.com.vn/ung-dung-he-thong-radar-do-bien-wera-trong-du-bao-thoi-tiet-4970477.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,50 km"
+    },
+    {
+     "label": "B",
+     "text": "2,28 km"
+    },
+    {
+     "label": "C",
+     "text": "2,59 km"
+    },
+    {
+     "label": "D",
+     "text": "3,10 km"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây giải thích đúng ưu điểm vật lí của công nghệ điều khiển búp sóng?",
+   "code": "DRIVE50DE35KHOAHOC-Q06",
+   "passage": "ANTEN ĐỊNH HƯỚNG VÀ CÔNG NGHỆ ĐIỀU KHIỂN BÚP SÓNG TRONG MẠNG 5G Trong các hệ thống thông tin di động, chất lượng kết nối phụ thuộc vào khả năng truyền tín hiệu điện từ từ trạm phát đến thiết bị người dùng. Một hướng nghiên cứu quan trọng của công nghệ viễn thông hiện đại là sử dụng hệ anten nhiều phần tử kết hợp với kĩ thuật điều khiển búp sóng, còn gọi là beamforming. Nhóm nghiên cứu thuộc Viện Điện tử Viễn thông, Trường Đại học Bách khoa Hà Nội, đã phát triển nguyên mẫu công nghệ này để phục vụ nghiên cứu mạng di động thế hệ mới.\nKhi nhiều phần tử anten phát các sóng có quan hệ pha thích hợp, sự chồng chất sóng có thể làm tăng cường độ tín hiệu theo một số hướng nhất định và giảm cường độ theo các hướng khác. Nhờ điều chỉnh tín hiệu cấp cho từng phần tử, hệ thống có thể thay đổi hướng tập trung năng lượng mà không nhất thiết phải xoay toàn bộ anten.\nXét một mô hình truyền sóng đơn giản trong đó anten phát công suất điện từ P phân bố đều trong một búp sóng có góc khối Ω. Tại khoảng cách d đủ xa anten, diện tích mặt cầu nằm trong búp sóng bằng Ωd2 . Hệ số truyền qua môi trường a biểu thị phần công suất còn lại sau khi xét sự hấp thụ và các tổn thất bổ sung.\nMật độ công suất sóng tại vị trí thiết bị thu được xác định bởi: S = aP/(Ωd²) Thiết bị thu có diện tích thu hiệu dụng Ae . Công suất tín hiệu thu được là Pr = S·Ae . Nếu công suất nhiễu tổng cộng tại đầu thu bằng Pn , tỉ số tín hiệu trên nhiễu dạng tuyến tính là: γ = Pr/Pn Mô hình phân bố công suất đều trong búp sóng, thông số anten, hệ số truyền qua và ngưỡng tín hiệu trên nhiễu do người biên soạn giả định.\n[Bảng 2. Thông số giả định của ba chế độ phát sóng định hướng: Tần số phát f (GHz): chế độ A 3,5, B 5,8, C 5,8; Công suất phát P (W): A 20, B 12, C 8; Góc khối búp sóng Ω (sr): A 0,80, B 0,20, C 0,10; Hệ số truyền qua a: A 0,80, B 0,60, C 0,50; Khoảng cách ban đầu d = 200 m; Ae = 0,002 m²; Pn = 0,02 μW; Tỉ số tín hiệu trên nhiễu tối thiểu 50; Khoảng cách khảo sát bổ sung 250 m; Thời gian phát tín hiệu 120 s (các giá trị sau giống nhau ở ba chế độ).] Các hệ số trong bảng được coi là không đổi khi thay đổi khoảng cách trong phạm vi khảo sát. Thiết bị thu luôn nằm trong búp sóng và được coi là có kết nối đạt yêu cầu nếu tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình không xét hiện tượng phản xạ nhiều đường truyền. Nguồn tham khảo: Tia Sáng: “Phát triển nguyên mẫu công nghệ MIMO beamforming” (20/8/2020). https://tiasang.com.vn/phat-trien-nguyen-mau-cong-nghe-mimo-beamforming-5026079.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Anten tạo thêm năng lượng điện từ mà không cần tăng năng lượng đầu vào."
+    },
+    {
+     "label": "B",
+     "text": "Sự chồng chất các sóng cho phép tập trung năng lượng điện từ theo hướng mong muốn."
+    },
+    {
+     "label": "C",
+     "text": "Sóng điện từ truyền nhanh hơn trong không khí khi được tập trung thành búp sóng hẹp."
+    },
+    {
+     "label": "D",
+     "text": "Điều khiển búp sóng loại bỏ hoàn toàn mọi tổn thất và nguồn nhiễu."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại khoảng cách ban đầu trong Bảng 2, mật độ công suất sóng của chế độ B bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q07",
+   "passage": "ANTEN ĐỊNH HƯỚNG VÀ CÔNG NGHỆ ĐIỀU KHIỂN BÚP SÓNG TRONG MẠNG 5G Trong các hệ thống thông tin di động, chất lượng kết nối phụ thuộc vào khả năng truyền tín hiệu điện từ từ trạm phát đến thiết bị người dùng. Một hướng nghiên cứu quan trọng của công nghệ viễn thông hiện đại là sử dụng hệ anten nhiều phần tử kết hợp với kĩ thuật điều khiển búp sóng, còn gọi là beamforming. Nhóm nghiên cứu thuộc Viện Điện tử Viễn thông, Trường Đại học Bách khoa Hà Nội, đã phát triển nguyên mẫu công nghệ này để phục vụ nghiên cứu mạng di động thế hệ mới.\nKhi nhiều phần tử anten phát các sóng có quan hệ pha thích hợp, sự chồng chất sóng có thể làm tăng cường độ tín hiệu theo một số hướng nhất định và giảm cường độ theo các hướng khác. Nhờ điều chỉnh tín hiệu cấp cho từng phần tử, hệ thống có thể thay đổi hướng tập trung năng lượng mà không nhất thiết phải xoay toàn bộ anten.\nXét một mô hình truyền sóng đơn giản trong đó anten phát công suất điện từ P phân bố đều trong một búp sóng có góc khối Ω. Tại khoảng cách d đủ xa anten, diện tích mặt cầu nằm trong búp sóng bằng Ωd2 . Hệ số truyền qua môi trường a biểu thị phần công suất còn lại sau khi xét sự hấp thụ và các tổn thất bổ sung.\nMật độ công suất sóng tại vị trí thiết bị thu được xác định bởi: S = aP/(Ωd²) Thiết bị thu có diện tích thu hiệu dụng Ae . Công suất tín hiệu thu được là Pr = S·Ae . Nếu công suất nhiễu tổng cộng tại đầu thu bằng Pn , tỉ số tín hiệu trên nhiễu dạng tuyến tính là: γ = Pr/Pn Mô hình phân bố công suất đều trong búp sóng, thông số anten, hệ số truyền qua và ngưỡng tín hiệu trên nhiễu do người biên soạn giả định.\n[Bảng 2. Thông số giả định của ba chế độ phát sóng định hướng: Tần số phát f (GHz): chế độ A 3,5, B 5,8, C 5,8; Công suất phát P (W): A 20, B 12, C 8; Góc khối búp sóng Ω (sr): A 0,80, B 0,20, C 0,10; Hệ số truyền qua a: A 0,80, B 0,60, C 0,50; Khoảng cách ban đầu d = 200 m; Ae = 0,002 m²; Pn = 0,02 μW; Tỉ số tín hiệu trên nhiễu tối thiểu 50; Khoảng cách khảo sát bổ sung 250 m; Thời gian phát tín hiệu 120 s (các giá trị sau giống nhau ở ba chế độ).] Các hệ số trong bảng được coi là không đổi khi thay đổi khoảng cách trong phạm vi khảo sát. Thiết bị thu luôn nằm trong búp sóng và được coi là có kết nối đạt yêu cầu nếu tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình không xét hiện tượng phản xạ nhiều đường truyền. Nguồn tham khảo: Tia Sáng: “Phát triển nguyên mẫu công nghệ MIMO beamforming” (20/8/2020). https://tiasang.com.vn/phat-trien-nguyen-mau-cong-nghe-mimo-beamforming-5026079.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,50×10^-3 W/m²"
+    },
+    {
+     "label": "B",
+     "text": "3,60×10^-4 W/m²"
+    },
+    {
+     "label": "C",
+     "text": "4,50×10^-3 W/m²"
+    },
+    {
+     "label": "D",
+     "text": "9,00×10^-4 W/m²"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi thiết bị thu hoạt động ở khoảng cách ban đầu, tỉ số tín hiệu trên nhiễu của chế độ C lớn hơn chế độ A bao nhiêu lần?",
+   "code": "DRIVE50DE35KHOAHOC-Q08",
+   "passage": "ANTEN ĐỊNH HƯỚNG VÀ CÔNG NGHỆ ĐIỀU KHIỂN BÚP SÓNG TRONG MẠNG 5G Trong các hệ thống thông tin di động, chất lượng kết nối phụ thuộc vào khả năng truyền tín hiệu điện từ từ trạm phát đến thiết bị người dùng. Một hướng nghiên cứu quan trọng của công nghệ viễn thông hiện đại là sử dụng hệ anten nhiều phần tử kết hợp với kĩ thuật điều khiển búp sóng, còn gọi là beamforming. Nhóm nghiên cứu thuộc Viện Điện tử Viễn thông, Trường Đại học Bách khoa Hà Nội, đã phát triển nguyên mẫu công nghệ này để phục vụ nghiên cứu mạng di động thế hệ mới.\nKhi nhiều phần tử anten phát các sóng có quan hệ pha thích hợp, sự chồng chất sóng có thể làm tăng cường độ tín hiệu theo một số hướng nhất định và giảm cường độ theo các hướng khác. Nhờ điều chỉnh tín hiệu cấp cho từng phần tử, hệ thống có thể thay đổi hướng tập trung năng lượng mà không nhất thiết phải xoay toàn bộ anten.\nXét một mô hình truyền sóng đơn giản trong đó anten phát công suất điện từ P phân bố đều trong một búp sóng có góc khối Ω. Tại khoảng cách d đủ xa anten, diện tích mặt cầu nằm trong búp sóng bằng Ωd2 . Hệ số truyền qua môi trường a biểu thị phần công suất còn lại sau khi xét sự hấp thụ và các tổn thất bổ sung.\nMật độ công suất sóng tại vị trí thiết bị thu được xác định bởi: S = aP/(Ωd²) Thiết bị thu có diện tích thu hiệu dụng Ae . Công suất tín hiệu thu được là Pr = S·Ae . Nếu công suất nhiễu tổng cộng tại đầu thu bằng Pn , tỉ số tín hiệu trên nhiễu dạng tuyến tính là: γ = Pr/Pn Mô hình phân bố công suất đều trong búp sóng, thông số anten, hệ số truyền qua và ngưỡng tín hiệu trên nhiễu do người biên soạn giả định.\n[Bảng 2. Thông số giả định của ba chế độ phát sóng định hướng: Tần số phát f (GHz): chế độ A 3,5, B 5,8, C 5,8; Công suất phát P (W): A 20, B 12, C 8; Góc khối búp sóng Ω (sr): A 0,80, B 0,20, C 0,10; Hệ số truyền qua a: A 0,80, B 0,60, C 0,50; Khoảng cách ban đầu d = 200 m; Ae = 0,002 m²; Pn = 0,02 μW; Tỉ số tín hiệu trên nhiễu tối thiểu 50; Khoảng cách khảo sát bổ sung 250 m; Thời gian phát tín hiệu 120 s (các giá trị sau giống nhau ở ba chế độ).] Các hệ số trong bảng được coi là không đổi khi thay đổi khoảng cách trong phạm vi khảo sát. Thiết bị thu luôn nằm trong búp sóng và được coi là có kết nối đạt yêu cầu nếu tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình không xét hiện tượng phản xạ nhiều đường truyền. Nguồn tham khảo: Tia Sáng: “Phát triển nguyên mẫu công nghệ MIMO beamforming” (20/8/2020). https://tiasang.com.vn/phat-trien-nguyen-mau-cong-nghe-mimo-beamforming-5026079.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 lần"
+    },
+    {
+     "label": "B",
+     "text": "4 lần"
+    },
+    {
+     "label": "C",
+     "text": "0,40 lần"
+    },
+    {
+     "label": "D",
+     "text": "1,25 lần"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong ba chế độ phát sóng, chế độ cho phép thiết bị thu cách anten xa nhất mà vẫn đạt ngưỡng tín hiệu trên nhiễu là [[1]]. Khoảng cách lớn nhất tương ứng gần bằng [[2]].",
+   "code": "DRIVE50DE35KHOAHOC-Q09",
+   "passage": "ANTEN ĐỊNH HƯỚNG VÀ CÔNG NGHỆ ĐIỀU KHIỂN BÚP SÓNG TRONG MẠNG 5G Trong các hệ thống thông tin di động, chất lượng kết nối phụ thuộc vào khả năng truyền tín hiệu điện từ từ trạm phát đến thiết bị người dùng. Một hướng nghiên cứu quan trọng của công nghệ viễn thông hiện đại là sử dụng hệ anten nhiều phần tử kết hợp với kĩ thuật điều khiển búp sóng, còn gọi là beamforming. Nhóm nghiên cứu thuộc Viện Điện tử Viễn thông, Trường Đại học Bách khoa Hà Nội, đã phát triển nguyên mẫu công nghệ này để phục vụ nghiên cứu mạng di động thế hệ mới.\nKhi nhiều phần tử anten phát các sóng có quan hệ pha thích hợp, sự chồng chất sóng có thể làm tăng cường độ tín hiệu theo một số hướng nhất định và giảm cường độ theo các hướng khác. Nhờ điều chỉnh tín hiệu cấp cho từng phần tử, hệ thống có thể thay đổi hướng tập trung năng lượng mà không nhất thiết phải xoay toàn bộ anten.\nXét một mô hình truyền sóng đơn giản trong đó anten phát công suất điện từ P phân bố đều trong một búp sóng có góc khối Ω. Tại khoảng cách d đủ xa anten, diện tích mặt cầu nằm trong búp sóng bằng Ωd2 . Hệ số truyền qua môi trường a biểu thị phần công suất còn lại sau khi xét sự hấp thụ và các tổn thất bổ sung.\nMật độ công suất sóng tại vị trí thiết bị thu được xác định bởi: S = aP/(Ωd²) Thiết bị thu có diện tích thu hiệu dụng Ae . Công suất tín hiệu thu được là Pr = S·Ae . Nếu công suất nhiễu tổng cộng tại đầu thu bằng Pn , tỉ số tín hiệu trên nhiễu dạng tuyến tính là: γ = Pr/Pn Mô hình phân bố công suất đều trong búp sóng, thông số anten, hệ số truyền qua và ngưỡng tín hiệu trên nhiễu do người biên soạn giả định.\n[Bảng 2. Thông số giả định của ba chế độ phát sóng định hướng: Tần số phát f (GHz): chế độ A 3,5, B 5,8, C 5,8; Công suất phát P (W): A 20, B 12, C 8; Góc khối búp sóng Ω (sr): A 0,80, B 0,20, C 0,10; Hệ số truyền qua a: A 0,80, B 0,60, C 0,50; Khoảng cách ban đầu d = 200 m; Ae = 0,002 m²; Pn = 0,02 μW; Tỉ số tín hiệu trên nhiễu tối thiểu 50; Khoảng cách khảo sát bổ sung 250 m; Thời gian phát tín hiệu 120 s (các giá trị sau giống nhau ở ba chế độ).] Các hệ số trong bảng được coi là không đổi khi thay đổi khoảng cách trong phạm vi khảo sát. Thiết bị thu luôn nằm trong búp sóng và được coi là có kết nối đạt yêu cầu nếu tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình không xét hiện tượng phản xạ nhiều đường truyền. Nguồn tham khảo: Tia Sáng: “Phát triển nguyên mẫu công nghệ MIMO beamforming” (20/8/2020). https://tiasang.com.vn/phat-trien-nguyen-mau-cong-nghe-mimo-beamforming-5026079.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "chế độ A",
+    "chế độ B",
+    "chế độ C",
+    "282,84 m",
+    "268,33 m"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi thiết bị thu chuyển đến khoảng cách khảo sát bổ sung trong Bảng 2, các kĩ sư điều chỉnh công suất phát của mỗi chế độ xuống hoặc lên đúng mức tối thiểu cần thiết để duy trì kết nối đạt yêu cầu. Các thông số khác được giữ nguyên.\nNếu lựa chọn chế độ tiêu thụ ít năng lượng điện từ phát ra nhất, năng lượng phát ra tiết kiệm được trong thời gian khảo sát so với phương án điều chỉnh công suất của chế độ A bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q10",
+   "passage": "ANTEN ĐỊNH HƯỚNG VÀ CÔNG NGHỆ ĐIỀU KHIỂN BÚP SÓNG TRONG MẠNG 5G Trong các hệ thống thông tin di động, chất lượng kết nối phụ thuộc vào khả năng truyền tín hiệu điện từ từ trạm phát đến thiết bị người dùng. Một hướng nghiên cứu quan trọng của công nghệ viễn thông hiện đại là sử dụng hệ anten nhiều phần tử kết hợp với kĩ thuật điều khiển búp sóng, còn gọi là beamforming. Nhóm nghiên cứu thuộc Viện Điện tử Viễn thông, Trường Đại học Bách khoa Hà Nội, đã phát triển nguyên mẫu công nghệ này để phục vụ nghiên cứu mạng di động thế hệ mới.\nKhi nhiều phần tử anten phát các sóng có quan hệ pha thích hợp, sự chồng chất sóng có thể làm tăng cường độ tín hiệu theo một số hướng nhất định và giảm cường độ theo các hướng khác. Nhờ điều chỉnh tín hiệu cấp cho từng phần tử, hệ thống có thể thay đổi hướng tập trung năng lượng mà không nhất thiết phải xoay toàn bộ anten.\nXét một mô hình truyền sóng đơn giản trong đó anten phát công suất điện từ P phân bố đều trong một búp sóng có góc khối Ω. Tại khoảng cách d đủ xa anten, diện tích mặt cầu nằm trong búp sóng bằng Ωd2 . Hệ số truyền qua môi trường a biểu thị phần công suất còn lại sau khi xét sự hấp thụ và các tổn thất bổ sung.\nMật độ công suất sóng tại vị trí thiết bị thu được xác định bởi: S = aP/(Ωd²) Thiết bị thu có diện tích thu hiệu dụng Ae . Công suất tín hiệu thu được là Pr = S·Ae . Nếu công suất nhiễu tổng cộng tại đầu thu bằng Pn , tỉ số tín hiệu trên nhiễu dạng tuyến tính là: γ = Pr/Pn Mô hình phân bố công suất đều trong búp sóng, thông số anten, hệ số truyền qua và ngưỡng tín hiệu trên nhiễu do người biên soạn giả định.\n[Bảng 2. Thông số giả định của ba chế độ phát sóng định hướng: Tần số phát f (GHz): chế độ A 3,5, B 5,8, C 5,8; Công suất phát P (W): A 20, B 12, C 8; Góc khối búp sóng Ω (sr): A 0,80, B 0,20, C 0,10; Hệ số truyền qua a: A 0,80, B 0,60, C 0,50; Khoảng cách ban đầu d = 200 m; Ae = 0,002 m²; Pn = 0,02 μW; Tỉ số tín hiệu trên nhiễu tối thiểu 50; Khoảng cách khảo sát bổ sung 250 m; Thời gian phát tín hiệu 120 s (các giá trị sau giống nhau ở ba chế độ).] Các hệ số trong bảng được coi là không đổi khi thay đổi khoảng cách trong phạm vi khảo sát. Thiết bị thu luôn nằm trong búp sóng và được coi là có kết nối đạt yêu cầu nếu tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình không xét hiện tượng phản xạ nhiều đường truyền. Nguồn tham khảo: Tia Sáng: “Phát triển nguyên mẫu công nghệ MIMO beamforming” (20/8/2020). https://tiasang.com.vn/phat-trien-nguyen-mau-cong-nghe-mimo-beamforming-5026079.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,50 kJ"
+    },
+    {
+     "label": "B",
+     "text": "2,40 kJ"
+    },
+    {
+     "label": "C",
+     "text": "3,00 kJ"
+    },
+    {
+     "label": "D",
+     "text": "3,75 kJ"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây phân biệt đúng khả năng phân giải góc và khả năng phát hiện tín hiệu yếu của kính thiên văn vô tuyến?",
+   "code": "DRIVE50DE35KHOAHOC-Q11",
+   "passage": "KÍNH THIÊN VĂN VÔ TUYẾN SKA VÀ KHẢ NĂNG PHÂN GIẢI TÍN HIỆU YẾU Square Kilometre Array (SKA) là dự án kính thiên văn vô tuyến quy mô lớn được triển khai tại Úc và Nam Phi. Thay vì chỉ sử dụng một anten riêng lẻ, hệ thống kết hợp tín hiệu thu được từ nhiều anten đặt tại các vị trí khác nhau. Kĩ thuật giao thoa vô tuyến giúp các nhà thiên văn khai thác thông tin về những nguồn phát sóng ở rất xa trong vũ trụ, đồng thời nâng cao khả năng phân biệt các nguồn có vị trí biểu kiến gần nhau.\nMột đặc trưng quan trọng của hệ thống giao thoa là đường cơ sở cực đại D, biểu thị khoảng cách lớn nhất giữa hai anten tham gia quan sát. Trong mô hình gần đúng, giới hạn phân giải góc θmin của hệ thống phụ thuộc vào bước sóng quan sát λ và đường cơ sở cực đại theo biểu thức: λ = c/f; θmin ≈ λ/D Hai nguồn phát có khoảng cách góc biểu kiến θs được coi là có thể phân giải nếu θs ≥ θmin . Góc phân giải càng nhỏ thì khả năng phân biệt hai nguồn ở gần nhau trên bầu trời càng tốt.\nNgoài độ phân giải góc, độ nhạy của hệ thống cũng quyết định khả năng phát hiện những nguồn phát yếu. Xét mô hình gồm N anten giống nhau, mỗi cặp anten tạo thành một kênh đo giao thoa. Số cặp anten khác nhau được xác định bởi:\nK = N(N−1)/2 Giả sử nhiễu của các kênh đo độc lập và thời gian tích lũy tín hiệu là t, tính bằng phút. Độ lệch chuẩn nhiễu của phép đo tổng hợp được mô hình hóa bởi: σ = σ0/√(K·(t/t0)) Trong đó, σ0 là mức nhiễu của một kênh đo trong thời gian tham chiếu t0 . Với nguồn phát có mật độ thông lượng tín hiệu F, tỉ số tín hiệu trên nhiễu là q = F/σ. Đơn vị mJy thường được dùng để biểu diễn mật độ thông lượng trong thiên văn vô tuyến.\nNội dung vật lí được biên tập và mở rộng từ nguyên lí giao thoa của hệ thống SKA. Số lượng anten, đường cơ sở, thông số nhiễu và yêu cầu quan sát trong bảng là giả định phục vụ bài thi, không phải thông số kĩ thuật thực tế của SKA.\n[Bảng 3. Các cấu hình giao thoa vô tuyến giả định và yêu cầu quan sát: Số anten N: cấu hình A 5, B 9, C 16; Đường cơ sở cực đại D (km): A 2, B 4, C 5; Tần số quan sát f (GHz): A 1,0, B 1,5, C 2,0; Thời gian tích lũy ban đầu t (min): A 10, B 4, C 7,5; σ0 = 120 mJy; Thời gian tham chiếu t0 = 1 min; c = 3×10^8 m/s; Khoảng cách góc hai nguồn θs = 60 μrad; Mật độ thông lượng nguồn mạnh 50 mJy, nguồn yếu 30 mJy; Tỉ số tín hiệu trên nhiễu tối thiểu 5; Số trường quan sát khi thiết kế lại 4; Thời gian chuẩn bị mỗi trường 1 min; Tổng thời gian tối đa khi thiết kế lại 20 min (các giá trị sau giống nhau ở ba cấu hình).] Một phép quan sát thành công phải đồng thời phân giải được hai nguồn và phát hiện được từng nguồn với tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình giả định mật độ thông lượng của các nguồn không đổi trong dải tần khảo sát và bỏ qua các nguồn sai số hệ thống. Nguồn tham khảo: Tia Sáng: “Kính thiên văn lớn nhất thế giới tạm dừng mở rộng do thiếu vốn” (4/10/2024). https://tiasang.com.vn/kinh-thien-van-lon-nhat-the-gioi-tam-dung-mo-rong-do-thieu-von-5037203.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ cần tăng thời gian tích lũy tín hiệu thì mọi nguồn phát ở gần nhau đều được phân giải."
+    },
+    {
+     "label": "B",
+     "text": "Đường cơ sở cực đại càng lớn thì tỉ số tín hiệu trên nhiễu luôn càng nhỏ."
+    },
+    {
+     "label": "C",
+     "text": "Hai nguồn được phân giải về vị trí chắc chắn đều được phát hiện, bất kể mật độ thông lượng của chúng."
+    },
+    {
+     "label": "D",
+     "text": "Khả năng phân giải phụ thuộc vào bước sóng và đường cơ sở, trong khi khả năng phát hiện còn phụ thuộc vào mức nhiễu và mật độ thông lượng tín hiệu."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Giới hạn phân giải góc của cấu hình B bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q12",
+   "passage": "KÍNH THIÊN VĂN VÔ TUYẾN SKA VÀ KHẢ NĂNG PHÂN GIẢI TÍN HIỆU YẾU Square Kilometre Array (SKA) là dự án kính thiên văn vô tuyến quy mô lớn được triển khai tại Úc và Nam Phi. Thay vì chỉ sử dụng một anten riêng lẻ, hệ thống kết hợp tín hiệu thu được từ nhiều anten đặt tại các vị trí khác nhau. Kĩ thuật giao thoa vô tuyến giúp các nhà thiên văn khai thác thông tin về những nguồn phát sóng ở rất xa trong vũ trụ, đồng thời nâng cao khả năng phân biệt các nguồn có vị trí biểu kiến gần nhau.\nMột đặc trưng quan trọng của hệ thống giao thoa là đường cơ sở cực đại D, biểu thị khoảng cách lớn nhất giữa hai anten tham gia quan sát. Trong mô hình gần đúng, giới hạn phân giải góc θmin của hệ thống phụ thuộc vào bước sóng quan sát λ và đường cơ sở cực đại theo biểu thức: λ = c/f; θmin ≈ λ/D Hai nguồn phát có khoảng cách góc biểu kiến θs được coi là có thể phân giải nếu θs ≥ θmin . Góc phân giải càng nhỏ thì khả năng phân biệt hai nguồn ở gần nhau trên bầu trời càng tốt.\nNgoài độ phân giải góc, độ nhạy của hệ thống cũng quyết định khả năng phát hiện những nguồn phát yếu. Xét mô hình gồm N anten giống nhau, mỗi cặp anten tạo thành một kênh đo giao thoa. Số cặp anten khác nhau được xác định bởi:\nK = N(N−1)/2 Giả sử nhiễu của các kênh đo độc lập và thời gian tích lũy tín hiệu là t, tính bằng phút. Độ lệch chuẩn nhiễu của phép đo tổng hợp được mô hình hóa bởi: σ = σ0/√(K·(t/t0)) Trong đó, σ0 là mức nhiễu của một kênh đo trong thời gian tham chiếu t0 . Với nguồn phát có mật độ thông lượng tín hiệu F, tỉ số tín hiệu trên nhiễu là q = F/σ. Đơn vị mJy thường được dùng để biểu diễn mật độ thông lượng trong thiên văn vô tuyến.\nNội dung vật lí được biên tập và mở rộng từ nguyên lí giao thoa của hệ thống SKA. Số lượng anten, đường cơ sở, thông số nhiễu và yêu cầu quan sát trong bảng là giả định phục vụ bài thi, không phải thông số kĩ thuật thực tế của SKA.\n[Bảng 3. Các cấu hình giao thoa vô tuyến giả định và yêu cầu quan sát: Số anten N: cấu hình A 5, B 9, C 16; Đường cơ sở cực đại D (km): A 2, B 4, C 5; Tần số quan sát f (GHz): A 1,0, B 1,5, C 2,0; Thời gian tích lũy ban đầu t (min): A 10, B 4, C 7,5; σ0 = 120 mJy; Thời gian tham chiếu t0 = 1 min; c = 3×10^8 m/s; Khoảng cách góc hai nguồn θs = 60 μrad; Mật độ thông lượng nguồn mạnh 50 mJy, nguồn yếu 30 mJy; Tỉ số tín hiệu trên nhiễu tối thiểu 5; Số trường quan sát khi thiết kế lại 4; Thời gian chuẩn bị mỗi trường 1 min; Tổng thời gian tối đa khi thiết kế lại 20 min (các giá trị sau giống nhau ở ba cấu hình).] Một phép quan sát thành công phải đồng thời phân giải được hai nguồn và phát hiện được từng nguồn với tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình giả định mật độ thông lượng của các nguồn không đổi trong dải tần khảo sát và bỏ qua các nguồn sai số hệ thống. Nguồn tham khảo: Tia Sáng: “Kính thiên văn lớn nhất thế giới tạm dừng mở rộng do thiếu vốn” (4/10/2024). https://tiasang.com.vn/kinh-thien-van-lon-nhat-the-gioi-tam-dung-mo-rong-do-thieu-von-5037203.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "75 μrad"
+    },
+    {
+     "label": "B",
+     "text": "50 μrad"
+    },
+    {
+     "label": "C",
+     "text": "30 μrad"
+    },
+    {
+     "label": "D",
+     "text": "150 μrad"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Các nhà thiên văn muốn quan sát đồng thời hai nguồn phát có khoảng cách góc và mật độ thông lượng như Bảng 3. Giả sử có thể điều chỉnh thời gian tích lũy tín hiệu của từng cấu hình nhưng không thay đổi số anten, đường cơ sở và tần số quan sát.\nTrong số các cấu hình có khả năng phân giải hai nguồn, việc sử dụng cấu hình cần thời gian tích lũy ngắn nhất giúp tiết kiệm bao nhiêu thời gian so với cấu hình còn lại, nếu cả hai đều được điều chỉnh đến đúng thời gian tối thiểu để phép quan sát thành công? Làm tròn đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE35KHOAHOC-Q13",
+   "passage": "KÍNH THIÊN VĂN VÔ TUYẾN SKA VÀ KHẢ NĂNG PHÂN GIẢI TÍN HIỆU YẾU Square Kilometre Array (SKA) là dự án kính thiên văn vô tuyến quy mô lớn được triển khai tại Úc và Nam Phi. Thay vì chỉ sử dụng một anten riêng lẻ, hệ thống kết hợp tín hiệu thu được từ nhiều anten đặt tại các vị trí khác nhau. Kĩ thuật giao thoa vô tuyến giúp các nhà thiên văn khai thác thông tin về những nguồn phát sóng ở rất xa trong vũ trụ, đồng thời nâng cao khả năng phân biệt các nguồn có vị trí biểu kiến gần nhau.\nMột đặc trưng quan trọng của hệ thống giao thoa là đường cơ sở cực đại D, biểu thị khoảng cách lớn nhất giữa hai anten tham gia quan sát. Trong mô hình gần đúng, giới hạn phân giải góc θmin của hệ thống phụ thuộc vào bước sóng quan sát λ và đường cơ sở cực đại theo biểu thức: λ = c/f; θmin ≈ λ/D Hai nguồn phát có khoảng cách góc biểu kiến θs được coi là có thể phân giải nếu θs ≥ θmin . Góc phân giải càng nhỏ thì khả năng phân biệt hai nguồn ở gần nhau trên bầu trời càng tốt.\nNgoài độ phân giải góc, độ nhạy của hệ thống cũng quyết định khả năng phát hiện những nguồn phát yếu. Xét mô hình gồm N anten giống nhau, mỗi cặp anten tạo thành một kênh đo giao thoa. Số cặp anten khác nhau được xác định bởi:\nK = N(N−1)/2 Giả sử nhiễu của các kênh đo độc lập và thời gian tích lũy tín hiệu là t, tính bằng phút. Độ lệch chuẩn nhiễu của phép đo tổng hợp được mô hình hóa bởi: σ = σ0/√(K·(t/t0)) Trong đó, σ0 là mức nhiễu của một kênh đo trong thời gian tham chiếu t0 . Với nguồn phát có mật độ thông lượng tín hiệu F, tỉ số tín hiệu trên nhiễu là q = F/σ. Đơn vị mJy thường được dùng để biểu diễn mật độ thông lượng trong thiên văn vô tuyến.\nNội dung vật lí được biên tập và mở rộng từ nguyên lí giao thoa của hệ thống SKA. Số lượng anten, đường cơ sở, thông số nhiễu và yêu cầu quan sát trong bảng là giả định phục vụ bài thi, không phải thông số kĩ thuật thực tế của SKA.\n[Bảng 3. Các cấu hình giao thoa vô tuyến giả định và yêu cầu quan sát: Số anten N: cấu hình A 5, B 9, C 16; Đường cơ sở cực đại D (km): A 2, B 4, C 5; Tần số quan sát f (GHz): A 1,0, B 1,5, C 2,0; Thời gian tích lũy ban đầu t (min): A 10, B 4, C 7,5; σ0 = 120 mJy; Thời gian tham chiếu t0 = 1 min; c = 3×10^8 m/s; Khoảng cách góc hai nguồn θs = 60 μrad; Mật độ thông lượng nguồn mạnh 50 mJy, nguồn yếu 30 mJy; Tỉ số tín hiệu trên nhiễu tối thiểu 5; Số trường quan sát khi thiết kế lại 4; Thời gian chuẩn bị mỗi trường 1 min; Tổng thời gian tối đa khi thiết kế lại 20 min (các giá trị sau giống nhau ở ba cấu hình).] Một phép quan sát thành công phải đồng thời phân giải được hai nguồn và phát hiện được từng nguồn với tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình giả định mật độ thông lượng của các nguồn không đổi trong dải tần khảo sát và bỏ qua các nguồn sai số hệ thống. Nguồn tham khảo: Tia Sáng: “Kính thiên văn lớn nhất thế giới tạm dừng mở rộng do thiếu vốn” (4/10/2024). https://tiasang.com.vn/kinh-thien-van-lon-nhat-the-gioi-tam-dung-mo-rong-do-thieu-von-5037203.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,78 min"
+    },
+    {
+     "label": "B",
+     "text": "2,80 min"
+    },
+    {
+     "label": "C",
+     "text": "11,11 min"
+    },
+    {
+     "label": "D",
+     "text": "3,33 min"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Ba cấu hình kính thiên văn hoạt động với toàn bộ thông số ban đầu trong Bảng 3. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q14",
+   "passage": "KÍNH THIÊN VĂN VÔ TUYẾN SKA VÀ KHẢ NĂNG PHÂN GIẢI TÍN HIỆU YẾU Square Kilometre Array (SKA) là dự án kính thiên văn vô tuyến quy mô lớn được triển khai tại Úc và Nam Phi. Thay vì chỉ sử dụng một anten riêng lẻ, hệ thống kết hợp tín hiệu thu được từ nhiều anten đặt tại các vị trí khác nhau. Kĩ thuật giao thoa vô tuyến giúp các nhà thiên văn khai thác thông tin về những nguồn phát sóng ở rất xa trong vũ trụ, đồng thời nâng cao khả năng phân biệt các nguồn có vị trí biểu kiến gần nhau.\nMột đặc trưng quan trọng của hệ thống giao thoa là đường cơ sở cực đại D, biểu thị khoảng cách lớn nhất giữa hai anten tham gia quan sát. Trong mô hình gần đúng, giới hạn phân giải góc θmin của hệ thống phụ thuộc vào bước sóng quan sát λ và đường cơ sở cực đại theo biểu thức: λ = c/f; θmin ≈ λ/D Hai nguồn phát có khoảng cách góc biểu kiến θs được coi là có thể phân giải nếu θs ≥ θmin . Góc phân giải càng nhỏ thì khả năng phân biệt hai nguồn ở gần nhau trên bầu trời càng tốt.\nNgoài độ phân giải góc, độ nhạy của hệ thống cũng quyết định khả năng phát hiện những nguồn phát yếu. Xét mô hình gồm N anten giống nhau, mỗi cặp anten tạo thành một kênh đo giao thoa. Số cặp anten khác nhau được xác định bởi:\nK = N(N−1)/2 Giả sử nhiễu của các kênh đo độc lập và thời gian tích lũy tín hiệu là t, tính bằng phút. Độ lệch chuẩn nhiễu của phép đo tổng hợp được mô hình hóa bởi: σ = σ0/√(K·(t/t0)) Trong đó, σ0 là mức nhiễu của một kênh đo trong thời gian tham chiếu t0 . Với nguồn phát có mật độ thông lượng tín hiệu F, tỉ số tín hiệu trên nhiễu là q = F/σ. Đơn vị mJy thường được dùng để biểu diễn mật độ thông lượng trong thiên văn vô tuyến.\nNội dung vật lí được biên tập và mở rộng từ nguyên lí giao thoa của hệ thống SKA. Số lượng anten, đường cơ sở, thông số nhiễu và yêu cầu quan sát trong bảng là giả định phục vụ bài thi, không phải thông số kĩ thuật thực tế của SKA.\n[Bảng 3. Các cấu hình giao thoa vô tuyến giả định và yêu cầu quan sát: Số anten N: cấu hình A 5, B 9, C 16; Đường cơ sở cực đại D (km): A 2, B 4, C 5; Tần số quan sát f (GHz): A 1,0, B 1,5, C 2,0; Thời gian tích lũy ban đầu t (min): A 10, B 4, C 7,5; σ0 = 120 mJy; Thời gian tham chiếu t0 = 1 min; c = 3×10^8 m/s; Khoảng cách góc hai nguồn θs = 60 μrad; Mật độ thông lượng nguồn mạnh 50 mJy, nguồn yếu 30 mJy; Tỉ số tín hiệu trên nhiễu tối thiểu 5; Số trường quan sát khi thiết kế lại 4; Thời gian chuẩn bị mỗi trường 1 min; Tổng thời gian tối đa khi thiết kế lại 20 min (các giá trị sau giống nhau ở ba cấu hình).] Một phép quan sát thành công phải đồng thời phân giải được hai nguồn và phát hiện được từng nguồn với tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình giả định mật độ thông lượng của các nguồn không đổi trong dải tần khảo sát và bỏ qua các nguồn sai số hệ thống. Nguồn tham khảo: Tia Sáng: “Kính thiên văn lớn nhất thế giới tạm dừng mở rộng do thiếu vốn” (4/10/2024). https://tiasang.com.vn/kinh-thien-van-lon-nhat-the-gioi-tam-dung-mo-rong-do-thieu-von-5037203.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Cấu hình A không phân giải được hai nguồn và cũng không phát hiện được nguồn mạnh theo ngưỡng tín hiệu trên nhiễu đã",
+    "Cấu hình B thực hiện thành công phép quan sát đồng thời hai nguồn vì giới hạn phân giải góc nhỏ hơn khoảng cách góc giữa",
+    "Tại thời gian tích lũy ban đầu, tỉ số tín hiệu trên nhiễu đối với nguồn yếu của cấu hình C lớn gấp 2,50 lần giá trị tương ứng của",
+    "Nếu tăng thời gian tích lũy của cấu hình A đến mức đủ phát hiện nguồn yếu, cấu hình này sẽ đồng thời phân giải được hai"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Các kĩ sư thiết kế lại cấu hình B để khảo sát số trường quan sát được quy định trong Bảng 3. Mỗi trường chứa hai nguồn phát có khoảng cách góc và mật độ thông lượng giống các nguồn trong bảng.\nGiữ nguyên đường cơ sở cực đại, tần số quan sát và thông số nhiễu của mỗi kênh đo. Có thể tăng số anten mà không làm thay đổi đường cơ sở cực đại. Mỗi trường quan sát cần cùng một thời gian tích lũy và một khoảng thời gian chuẩn bị riêng. Để hoàn thành thành công tất cả các trường quan sát trong tổng thời gian cho phép, số anten tối thiểu cần sử dụng và tổng thời gian thực hiện ngắn nhất tương ứng lần lượt bằng bao nhiêu? Làm tròn thời gian đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE35KHOAHOC-Q15",
+   "passage": "KÍNH THIÊN VĂN VÔ TUYẾN SKA VÀ KHẢ NĂNG PHÂN GIẢI TÍN HIỆU YẾU Square Kilometre Array (SKA) là dự án kính thiên văn vô tuyến quy mô lớn được triển khai tại Úc và Nam Phi. Thay vì chỉ sử dụng một anten riêng lẻ, hệ thống kết hợp tín hiệu thu được từ nhiều anten đặt tại các vị trí khác nhau. Kĩ thuật giao thoa vô tuyến giúp các nhà thiên văn khai thác thông tin về những nguồn phát sóng ở rất xa trong vũ trụ, đồng thời nâng cao khả năng phân biệt các nguồn có vị trí biểu kiến gần nhau.\nMột đặc trưng quan trọng của hệ thống giao thoa là đường cơ sở cực đại D, biểu thị khoảng cách lớn nhất giữa hai anten tham gia quan sát. Trong mô hình gần đúng, giới hạn phân giải góc θmin của hệ thống phụ thuộc vào bước sóng quan sát λ và đường cơ sở cực đại theo biểu thức: λ = c/f; θmin ≈ λ/D Hai nguồn phát có khoảng cách góc biểu kiến θs được coi là có thể phân giải nếu θs ≥ θmin . Góc phân giải càng nhỏ thì khả năng phân biệt hai nguồn ở gần nhau trên bầu trời càng tốt.\nNgoài độ phân giải góc, độ nhạy của hệ thống cũng quyết định khả năng phát hiện những nguồn phát yếu. Xét mô hình gồm N anten giống nhau, mỗi cặp anten tạo thành một kênh đo giao thoa. Số cặp anten khác nhau được xác định bởi:\nK = N(N−1)/2 Giả sử nhiễu của các kênh đo độc lập và thời gian tích lũy tín hiệu là t, tính bằng phút. Độ lệch chuẩn nhiễu của phép đo tổng hợp được mô hình hóa bởi: σ = σ0/√(K·(t/t0)) Trong đó, σ0 là mức nhiễu của một kênh đo trong thời gian tham chiếu t0 . Với nguồn phát có mật độ thông lượng tín hiệu F, tỉ số tín hiệu trên nhiễu là q = F/σ. Đơn vị mJy thường được dùng để biểu diễn mật độ thông lượng trong thiên văn vô tuyến.\nNội dung vật lí được biên tập và mở rộng từ nguyên lí giao thoa của hệ thống SKA. Số lượng anten, đường cơ sở, thông số nhiễu và yêu cầu quan sát trong bảng là giả định phục vụ bài thi, không phải thông số kĩ thuật thực tế của SKA.\n[Bảng 3. Các cấu hình giao thoa vô tuyến giả định và yêu cầu quan sát: Số anten N: cấu hình A 5, B 9, C 16; Đường cơ sở cực đại D (km): A 2, B 4, C 5; Tần số quan sát f (GHz): A 1,0, B 1,5, C 2,0; Thời gian tích lũy ban đầu t (min): A 10, B 4, C 7,5; σ0 = 120 mJy; Thời gian tham chiếu t0 = 1 min; c = 3×10^8 m/s; Khoảng cách góc hai nguồn θs = 60 μrad; Mật độ thông lượng nguồn mạnh 50 mJy, nguồn yếu 30 mJy; Tỉ số tín hiệu trên nhiễu tối thiểu 5; Số trường quan sát khi thiết kế lại 4; Thời gian chuẩn bị mỗi trường 1 min; Tổng thời gian tối đa khi thiết kế lại 20 min (các giá trị sau giống nhau ở ba cấu hình).] Một phép quan sát thành công phải đồng thời phân giải được hai nguồn và phát hiện được từng nguồn với tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định. Mô hình giả định mật độ thông lượng của các nguồn không đổi trong dải tần khảo sát và bỏ qua các nguồn sai số hệ thống. Nguồn tham khảo: Tia Sáng: “Kính thiên văn lớn nhất thế giới tạm dừng mở rộng do thiếu vốn” (4/10/2024). https://tiasang.com.vn/kinh-thien-van-lon-nhat-the-gioi-tam-dung-mo-rong-do-thieu-von-5037203.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "14 anten và 21,58 min"
+    },
+    {
+     "label": "B",
+     "text": "16 anten và 17,33 min"
+    },
+    {
+     "label": "C",
+     "text": "15 anten và 19,24 min"
+    },
+    {
+     "label": "D",
+     "text": "15 anten và 15,24 min"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô tả trong bài viết, đặc điểm nào giải thích trực tiếp vì sao mô hình ESCO có thể giảm rào cản đầu tư ban đầu cho trang trại?",
+   "code": "DRIVE50DE35KHOAHOC-Q16",
+   "passage": "KHÍ SINH HỌC VÀ MÔ HÌNH ESCO TRONG CHĂN NUÔI Khí sinh học (biogas) được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện yếm khí. Hỗn hợp khí thu được thường chứa methane, carbon dioxide và một lượng nhỏ tạp chất như hydrogen sulfide, hơi nước. Để mô tả đơn giản quá trình tạo methane, có thể dùng phản ứng phân hủy glucose:\nC6H12O6 → 3CH4 + 3CO2 Methane là thành phần cháy được, có thể cung cấp nhiệt hoặc chạy máy phát điện. Khi cháy hoàn toàn, methane phản ứng với oxygen tạo carbon dioxide và nước:\nCH4 + 2O2 → CO2 + 2H2O Bài viết của Tia Sáng giới thiệu EGreen, doanh nghiệp cung cấp giải pháp khí sinh học cho ngành chăn nuôi. Trong dự án Năng lượng sinh học cho các trang trại chăn nuôi tại Việt Nam (BeCA), các đối tác đặt mục tiêu phát triển 300 hệ thống máy phát điện khí sinh học tại chín tỉnh, thành. Một hệ thống hoàn chỉnh có thể gồm máy phát điện và bộ lọc khí, giúp loại bỏ tạp chất, hydrogen sulfide và hơi nước trước khi sử dụng khí làm nhiên liệu. Điện tạo ra được dùng tại chỗ cho các thiết bị của trang trại; phần bã sau xử lý có thể được tận dụng làm phân bón hữu cơ chứa các chất dinh dưỡng như nitơ, phospho và kali.\nBài báo cho biết hệ thống đã được lắp đặt tại gần 20 trang trại với tổng công suất 720 kW. Một trang trại gần 3.000 con lợn vận hành máy phát khoảng 6–8 giờ mỗi ngày. EGreen ước tính công nghệ có thể giúp giảm ít nhất 50% chi phí điện và thu hồi vốn trong khoảng hai năm. Với mô hình ESCO, doanh nghiệp đầu tư, lắp đặt máy phát rồi cung cấp điện theo hợp đồng 3–5 năm; trang trại không phải bỏ vốn ban đầu mà thanh toán định kỳ theo lượng điện sử dụng. Cách làm này giảm rào cản đầu tư, đồng thời gắn việc xử lý chất thải với nhu cầu năng lượng tại chỗ.\n[Bảng 1. Thông số mô phỏng của bốn hệ thống khí sinh học (Trang trại | Biogas (m³/ngày) | CH4 (% thể tích) | H2S trước lọc (ppm) | H2S sau lọc (ppm) | Hiệu suất phát điện (%) | Nhiệt trị CH4 (kWh·m−3)): P | 180 | 60 | 1800 | 18 | 32 | 9,94; Q | 150 | 62 | 2000 | 20 | 30 | 9,94; R | 210 | 58 | 1600 | 16 | 34 | 9,94; S | 135 | 64 | 2200 | 22 | 31 | 9,94.] [Hình 1. Biểu đồ cột so sánh biogas của các trang trại (m³/ngày): P 180, Q 150, R 210, S 135.] Nguồn tham khảo: Tia Sáng: “Mô hình ESCO xử lý khí sinh học hỗ trợ chăn nuôi” (17/6/2022). https://tiasang.com.vn/mo-hinh-esco-xu-ly-khi-sinh-hoc-ho-tro-chan-nuoi-5031575.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Trang trại tự mua toàn bộ máy phát rồi bán điện dư cho EGreen."
+    },
+    {
+     "label": "B",
+     "text": "Nhà nước cấp miễn phí nhiên liệu cho mọi trang trại tham gia."
+    },
+    {
+     "label": "C",
+     "text": "EGreen chỉ bán bộ lọc, còn trang trại phải tự xây dựng toàn bộ hệ thống phát điện."
+    },
+    {
+     "label": "D",
+     "text": "EGreen đầu tư, lắp đặt hệ thống và cung cấp điện theo hợp đồng; trang trại thanh toán định kỳ thay vì phải bỏ vốn ban đầu."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, thể tích methane có trong lượng biogas mà trang trại R thu được trong một ngày là bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q17",
+   "passage": "KHÍ SINH HỌC VÀ MÔ HÌNH ESCO TRONG CHĂN NUÔI Khí sinh học (biogas) được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện yếm khí. Hỗn hợp khí thu được thường chứa methane, carbon dioxide và một lượng nhỏ tạp chất như hydrogen sulfide, hơi nước. Để mô tả đơn giản quá trình tạo methane, có thể dùng phản ứng phân hủy glucose:\nC6H12O6 → 3CH4 + 3CO2 Methane là thành phần cháy được, có thể cung cấp nhiệt hoặc chạy máy phát điện. Khi cháy hoàn toàn, methane phản ứng với oxygen tạo carbon dioxide và nước:\nCH4 + 2O2 → CO2 + 2H2O Bài viết của Tia Sáng giới thiệu EGreen, doanh nghiệp cung cấp giải pháp khí sinh học cho ngành chăn nuôi. Trong dự án Năng lượng sinh học cho các trang trại chăn nuôi tại Việt Nam (BeCA), các đối tác đặt mục tiêu phát triển 300 hệ thống máy phát điện khí sinh học tại chín tỉnh, thành. Một hệ thống hoàn chỉnh có thể gồm máy phát điện và bộ lọc khí, giúp loại bỏ tạp chất, hydrogen sulfide và hơi nước trước khi sử dụng khí làm nhiên liệu. Điện tạo ra được dùng tại chỗ cho các thiết bị của trang trại; phần bã sau xử lý có thể được tận dụng làm phân bón hữu cơ chứa các chất dinh dưỡng như nitơ, phospho và kali.\nBài báo cho biết hệ thống đã được lắp đặt tại gần 20 trang trại với tổng công suất 720 kW. Một trang trại gần 3.000 con lợn vận hành máy phát khoảng 6–8 giờ mỗi ngày. EGreen ước tính công nghệ có thể giúp giảm ít nhất 50% chi phí điện và thu hồi vốn trong khoảng hai năm. Với mô hình ESCO, doanh nghiệp đầu tư, lắp đặt máy phát rồi cung cấp điện theo hợp đồng 3–5 năm; trang trại không phải bỏ vốn ban đầu mà thanh toán định kỳ theo lượng điện sử dụng. Cách làm này giảm rào cản đầu tư, đồng thời gắn việc xử lý chất thải với nhu cầu năng lượng tại chỗ.\n[Bảng 1. Thông số mô phỏng của bốn hệ thống khí sinh học (Trang trại | Biogas (m³/ngày) | CH4 (% thể tích) | H2S trước lọc (ppm) | H2S sau lọc (ppm) | Hiệu suất phát điện (%) | Nhiệt trị CH4 (kWh·m−3)): P | 180 | 60 | 1800 | 18 | 32 | 9,94; Q | 150 | 62 | 2000 | 20 | 30 | 9,94; R | 210 | 58 | 1600 | 16 | 34 | 9,94; S | 135 | 64 | 2200 | 22 | 31 | 9,94.] [Hình 1. Biểu đồ cột so sánh biogas của các trang trại (m³/ngày): P 180, Q 150, R 210, S 135.] Nguồn tham khảo: Tia Sáng: “Mô hình ESCO xử lý khí sinh học hỗ trợ chăn nuôi” (17/6/2022). https://tiasang.com.vn/mo-hinh-esco-xu-ly-khi-sinh-hoc-ho-tro-chan-nuoi-5031575.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "116,8 m³"
+    },
+    {
+     "label": "B",
+     "text": "121,8 m³"
+    },
+    {
+     "label": "C",
+     "text": "128,4 m³"
+    },
+    {
+     "label": "D",
+     "text": "134,4 m³"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Dùng nhiệt trị methane và hiệu suất phát điện của trang trại P trong Bảng 1, điện năng P có thể tạo ra trong một ngày xấp xỉ bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q18",
+   "passage": "KHÍ SINH HỌC VÀ MÔ HÌNH ESCO TRONG CHĂN NUÔI Khí sinh học (biogas) được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện yếm khí. Hỗn hợp khí thu được thường chứa methane, carbon dioxide và một lượng nhỏ tạp chất như hydrogen sulfide, hơi nước. Để mô tả đơn giản quá trình tạo methane, có thể dùng phản ứng phân hủy glucose:\nC6H12O6 → 3CH4 + 3CO2 Methane là thành phần cháy được, có thể cung cấp nhiệt hoặc chạy máy phát điện. Khi cháy hoàn toàn, methane phản ứng với oxygen tạo carbon dioxide và nước:\nCH4 + 2O2 → CO2 + 2H2O Bài viết của Tia Sáng giới thiệu EGreen, doanh nghiệp cung cấp giải pháp khí sinh học cho ngành chăn nuôi. Trong dự án Năng lượng sinh học cho các trang trại chăn nuôi tại Việt Nam (BeCA), các đối tác đặt mục tiêu phát triển 300 hệ thống máy phát điện khí sinh học tại chín tỉnh, thành. Một hệ thống hoàn chỉnh có thể gồm máy phát điện và bộ lọc khí, giúp loại bỏ tạp chất, hydrogen sulfide và hơi nước trước khi sử dụng khí làm nhiên liệu. Điện tạo ra được dùng tại chỗ cho các thiết bị của trang trại; phần bã sau xử lý có thể được tận dụng làm phân bón hữu cơ chứa các chất dinh dưỡng như nitơ, phospho và kali.\nBài báo cho biết hệ thống đã được lắp đặt tại gần 20 trang trại với tổng công suất 720 kW. Một trang trại gần 3.000 con lợn vận hành máy phát khoảng 6–8 giờ mỗi ngày. EGreen ước tính công nghệ có thể giúp giảm ít nhất 50% chi phí điện và thu hồi vốn trong khoảng hai năm. Với mô hình ESCO, doanh nghiệp đầu tư, lắp đặt máy phát rồi cung cấp điện theo hợp đồng 3–5 năm; trang trại không phải bỏ vốn ban đầu mà thanh toán định kỳ theo lượng điện sử dụng. Cách làm này giảm rào cản đầu tư, đồng thời gắn việc xử lý chất thải với nhu cầu năng lượng tại chỗ.\n[Bảng 1. Thông số mô phỏng của bốn hệ thống khí sinh học (Trang trại | Biogas (m³/ngày) | CH4 (% thể tích) | H2S trước lọc (ppm) | H2S sau lọc (ppm) | Hiệu suất phát điện (%) | Nhiệt trị CH4 (kWh·m−3)): P | 180 | 60 | 1800 | 18 | 32 | 9,94; Q | 150 | 62 | 2000 | 20 | 30 | 9,94; R | 210 | 58 | 1600 | 16 | 34 | 9,94; S | 135 | 64 | 2200 | 22 | 31 | 9,94.] [Hình 1. Biểu đồ cột so sánh biogas của các trang trại (m³/ngày): P 180, Q 150, R 210, S 135.] Nguồn tham khảo: Tia Sáng: “Mô hình ESCO xử lý khí sinh học hỗ trợ chăn nuôi” (17/6/2022). https://tiasang.com.vn/mo-hinh-esco-xu-ly-khi-sinh-hoc-ho-tro-chan-nuoi-5031575.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "343,5 kWh"
+    },
+    {
+     "label": "B",
+     "text": "337,9 kWh"
+    },
+    {
+     "label": "C",
+     "text": "358,0 kWh"
+    },
+    {
+     "label": "D",
+     "text": "386,1 kWh"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau. 3",
+   "code": "DRIVE50DE35KHOAHOC-Q19",
+   "passage": "KHÍ SINH HỌC VÀ MÔ HÌNH ESCO TRONG CHĂN NUÔI Khí sinh học (biogas) được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện yếm khí. Hỗn hợp khí thu được thường chứa methane, carbon dioxide và một lượng nhỏ tạp chất như hydrogen sulfide, hơi nước. Để mô tả đơn giản quá trình tạo methane, có thể dùng phản ứng phân hủy glucose:\nC6H12O6 → 3CH4 + 3CO2 Methane là thành phần cháy được, có thể cung cấp nhiệt hoặc chạy máy phát điện. Khi cháy hoàn toàn, methane phản ứng với oxygen tạo carbon dioxide và nước:\nCH4 + 2O2 → CO2 + 2H2O Bài viết của Tia Sáng giới thiệu EGreen, doanh nghiệp cung cấp giải pháp khí sinh học cho ngành chăn nuôi. Trong dự án Năng lượng sinh học cho các trang trại chăn nuôi tại Việt Nam (BeCA), các đối tác đặt mục tiêu phát triển 300 hệ thống máy phát điện khí sinh học tại chín tỉnh, thành. Một hệ thống hoàn chỉnh có thể gồm máy phát điện và bộ lọc khí, giúp loại bỏ tạp chất, hydrogen sulfide và hơi nước trước khi sử dụng khí làm nhiên liệu. Điện tạo ra được dùng tại chỗ cho các thiết bị của trang trại; phần bã sau xử lý có thể được tận dụng làm phân bón hữu cơ chứa các chất dinh dưỡng như nitơ, phospho và kali.\nBài báo cho biết hệ thống đã được lắp đặt tại gần 20 trang trại với tổng công suất 720 kW. Một trang trại gần 3.000 con lợn vận hành máy phát khoảng 6–8 giờ mỗi ngày. EGreen ước tính công nghệ có thể giúp giảm ít nhất 50% chi phí điện và thu hồi vốn trong khoảng hai năm. Với mô hình ESCO, doanh nghiệp đầu tư, lắp đặt máy phát rồi cung cấp điện theo hợp đồng 3–5 năm; trang trại không phải bỏ vốn ban đầu mà thanh toán định kỳ theo lượng điện sử dụng. Cách làm này giảm rào cản đầu tư, đồng thời gắn việc xử lý chất thải với nhu cầu năng lượng tại chỗ.\n[Bảng 1. Thông số mô phỏng của bốn hệ thống khí sinh học (Trang trại | Biogas (m³/ngày) | CH4 (% thể tích) | H2S trước lọc (ppm) | H2S sau lọc (ppm) | Hiệu suất phát điện (%) | Nhiệt trị CH4 (kWh·m−3)): P | 180 | 60 | 1800 | 18 | 32 | 9,94; Q | 150 | 62 | 2000 | 20 | 30 | 9,94; R | 210 | 58 | 1600 | 16 | 34 | 9,94; S | 135 | 64 | 2200 | 22 | 31 | 9,94.] [Hình 1. Biểu đồ cột so sánh biogas của các trang trại (m³/ngày): P 180, Q 150, R 210, S 135.] Nguồn tham khảo: Tia Sáng: “Mô hình ESCO xử lý khí sinh học hỗ trợ chăn nuôi” (17/6/2022). https://tiasang.com.vn/mo-hinh-esco-xu-ly-khi-sinh-hoc-ho-tro-chan-nuoi-5031575.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Thể tích methane trong biogas của trang trại P là 108 m /ngày.",
+    "Hiệu suất loại bỏ H2S của bộ lọc tại trang trại Q là 99%.",
+    "Trong bốn trang trại, S có tỉ lệ methane thấp nhất.",
+    "Nếu so sánh cùng một thể tích biogas, trang trại S cung cấp thể"
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong mô hình đơn giản hóa, chất hữu cơ được vi sinh vật phân hủy trong điều kiện [[1]]; thành phần cháy được chủ yếu của biogas là [[2]]; khi thành phần này cháy hoàn toàn, một sản phẩm khí tạo thành là [[3]].",
+   "code": "DRIVE50DE35KHOAHOC-Q20",
+   "passage": "KHÍ SINH HỌC VÀ MÔ HÌNH ESCO TRONG CHĂN NUÔI Khí sinh học (biogas) được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện yếm khí. Hỗn hợp khí thu được thường chứa methane, carbon dioxide và một lượng nhỏ tạp chất như hydrogen sulfide, hơi nước. Để mô tả đơn giản quá trình tạo methane, có thể dùng phản ứng phân hủy glucose:\nC6H12O6 → 3CH4 + 3CO2 Methane là thành phần cháy được, có thể cung cấp nhiệt hoặc chạy máy phát điện. Khi cháy hoàn toàn, methane phản ứng với oxygen tạo carbon dioxide và nước:\nCH4 + 2O2 → CO2 + 2H2O Bài viết của Tia Sáng giới thiệu EGreen, doanh nghiệp cung cấp giải pháp khí sinh học cho ngành chăn nuôi. Trong dự án Năng lượng sinh học cho các trang trại chăn nuôi tại Việt Nam (BeCA), các đối tác đặt mục tiêu phát triển 300 hệ thống máy phát điện khí sinh học tại chín tỉnh, thành. Một hệ thống hoàn chỉnh có thể gồm máy phát điện và bộ lọc khí, giúp loại bỏ tạp chất, hydrogen sulfide và hơi nước trước khi sử dụng khí làm nhiên liệu. Điện tạo ra được dùng tại chỗ cho các thiết bị của trang trại; phần bã sau xử lý có thể được tận dụng làm phân bón hữu cơ chứa các chất dinh dưỡng như nitơ, phospho và kali.\nBài báo cho biết hệ thống đã được lắp đặt tại gần 20 trang trại với tổng công suất 720 kW. Một trang trại gần 3.000 con lợn vận hành máy phát khoảng 6–8 giờ mỗi ngày. EGreen ước tính công nghệ có thể giúp giảm ít nhất 50% chi phí điện và thu hồi vốn trong khoảng hai năm. Với mô hình ESCO, doanh nghiệp đầu tư, lắp đặt máy phát rồi cung cấp điện theo hợp đồng 3–5 năm; trang trại không phải bỏ vốn ban đầu mà thanh toán định kỳ theo lượng điện sử dụng. Cách làm này giảm rào cản đầu tư, đồng thời gắn việc xử lý chất thải với nhu cầu năng lượng tại chỗ.\n[Bảng 1. Thông số mô phỏng của bốn hệ thống khí sinh học (Trang trại | Biogas (m³/ngày) | CH4 (% thể tích) | H2S trước lọc (ppm) | H2S sau lọc (ppm) | Hiệu suất phát điện (%) | Nhiệt trị CH4 (kWh·m−3)): P | 180 | 60 | 1800 | 18 | 32 | 9,94; Q | 150 | 62 | 2000 | 20 | 30 | 9,94; R | 210 | 58 | 1600 | 16 | 34 | 9,94; S | 135 | 64 | 2200 | 22 | 31 | 9,94.] [Hình 1. Biểu đồ cột so sánh biogas của các trang trại (m³/ngày): P 180, Q 150, R 210, S 135.] Nguồn tham khảo: Tia Sáng: “Mô hình ESCO xử lý khí sinh học hỗ trợ chăn nuôi” (17/6/2022). https://tiasang.com.vn/mo-hinh-esco-xu-ly-khi-sinh-hoc-ho-tro-chan-nuoi-5031575.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "yếm khí",
+    "hiếu khí",
+    "CH4",
+    "CO2",
+    "H2S",
+    "N2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách giải thích nào phù hợp nhất với cơ chế và quy trình vận hành COF-999 được mô tả trong bài viết?",
+   "code": "DRIVE50DE35KHOAHOC-Q21",
+   "passage": "VẬT LIỆU COF-999 THU GIỮ CARBON DIOXIDE TỪ KHÔNG KHÍ Thu giữ carbon dioxide trực tiếp từ không khí là một hướng nghiên cứu nhằm giảm lượng khí nhà kính trong khí quyển. Bài viết của Tia Sáng giới thiệu COF-999, một vật liệu thuộc nhóm khung hữu cơ cộng hóa trị (COF), được chế tạo dưới dạng bột xốp. Cấu trúc có nhiều lỗ rỗng làm tăng diện tích bề mặt tiếp xúc, trong khi các nhóm amin trên vật liệu có khả năng liên kết với CO2 . Nhờ đó, vật liệu có thể giữ CO2 ngay ở nhiệt độ phòng, dù nồng độ khí này trong không khí thấp.\nTheo thông tin được bài báo dẫn lại, 200 g COF-999 có thể hấp thụ 20 kg CO2 trong một năm. Vật liệu có thể được tái sử dụng ít nhất 100 lần mà không giảm hiệu suất. Sau giai đoạn hấp thụ, người ta gia nhiệt vật liệu đến khoảng 60 °C để giải phóng CO2 . Khí được thu hồi có thể làm nguyên liệu sản xuất các vật liệu khác, chẳng hạn nhựa sinh học, hoặc được lưu trữ lâu dài. Như vậy, quá trình không nhất thiết biến CO2 thành chất rắn vĩnh viễn ngay tại bước hấp thụ; vật liệu đóng vai trò giữ khí có thể tái sinh qua chu trình hấp thụ – giải phóng.\nCó thể biểu diễn giản lược sự gắn CO2 lên các nhóm amin bằng cân bằng tạo thành carbamate:\n2RNH2 + CO2 ⇌ RNHCOO⁻ + RNH3⁺ Khi gia nhiệt, cân bằng có thể chuyển theo chiều giải phóng CO2 , nhờ đó các vị trí hoạt động trên vật liệu được tái tạo để tiếp tục sử dụng. Hiệu quả thực tế của một hệ thu giữ phụ thuộc đồng thời vào khối lượng vật liệu, lượng CO2 giữ được trong mỗi chu kỳ và số chu kỳ vận hành. Vì thế, khi so sánh hai mẫu có khối lượng khác nhau, cần quy đổi về cùng đơn vị khối lượng và cùng khoảng thời gian; chỉ so sánh tổng lượng CO2 hấp thụ có thể dẫn đến kết luận sai về hiệu suất riêng của vật liệu.\nMẫu P được đặt tương ứng với mốc 200 g vật liệu hấp thụ 20 kg carbon dioxide mỗi năm; dung lượng mỗi chu kỳ và số chu kỳ của các mẫu còn lại là giả định để tính toán. Giả định hiệu suất không suy giảm trong số chu kỳ nêu ở bảng.\n[Bảng 2. Thông số mô phỏng của bốn mẫu vật liệu COF-999 (Mẫu | Khối lượng COF-999 (g) | CO2 hấp phụ mỗi chu kỳ (g/g vật liệu) | Số chu kỳ mỗi năm | Nhiệt độ tái sinh (°C)): P | 200 | 1 | 100 | 60; Q | 250 | 0,9 | 100 | 60; R | 300 | 0,75 | 120 | 60; S | 400 | 0,65 | 100 | 60.] [Hình 2. Biểu đồ cột so sánh khối lượng COF-999 của các mẫu (g): P 200, Q 250, R 300, S 400.] Nguồn tham khảo: Tia Sáng: “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” (31/10/2024). https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "COF-999 giữ CO2 vĩnh viễn nên không cần công đoạn tái sinh vật liệu."
+    },
+    {
+     "label": "B",
+     "text": "COF-999 chỉ hấp thụ CO2 khi được gia nhiệt đến 60 °C."
+    },
+    {
+     "label": "C",
+     "text": "Các nhóm amin liên kết với CO2 ở nhiệt độ phòng; gia nhiệt khoảng 60 °C giúp giải phóng CO2 để tái sử dụng vật liệu."
+    },
+    {
+     "label": "D",
+     "text": "Mốc 20 kg CO2 là lượng khí mà 200 g vật liệu hấp thụ trong mỗi chu kỳ."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 2, tổng khối lượng CO2 mà mẫu Q hấp phụ trong một năm là bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q22",
+   "passage": "VẬT LIỆU COF-999 THU GIỮ CARBON DIOXIDE TỪ KHÔNG KHÍ Thu giữ carbon dioxide trực tiếp từ không khí là một hướng nghiên cứu nhằm giảm lượng khí nhà kính trong khí quyển. Bài viết của Tia Sáng giới thiệu COF-999, một vật liệu thuộc nhóm khung hữu cơ cộng hóa trị (COF), được chế tạo dưới dạng bột xốp. Cấu trúc có nhiều lỗ rỗng làm tăng diện tích bề mặt tiếp xúc, trong khi các nhóm amin trên vật liệu có khả năng liên kết với CO2 . Nhờ đó, vật liệu có thể giữ CO2 ngay ở nhiệt độ phòng, dù nồng độ khí này trong không khí thấp.\nTheo thông tin được bài báo dẫn lại, 200 g COF-999 có thể hấp thụ 20 kg CO2 trong một năm. Vật liệu có thể được tái sử dụng ít nhất 100 lần mà không giảm hiệu suất. Sau giai đoạn hấp thụ, người ta gia nhiệt vật liệu đến khoảng 60 °C để giải phóng CO2 . Khí được thu hồi có thể làm nguyên liệu sản xuất các vật liệu khác, chẳng hạn nhựa sinh học, hoặc được lưu trữ lâu dài. Như vậy, quá trình không nhất thiết biến CO2 thành chất rắn vĩnh viễn ngay tại bước hấp thụ; vật liệu đóng vai trò giữ khí có thể tái sinh qua chu trình hấp thụ – giải phóng.\nCó thể biểu diễn giản lược sự gắn CO2 lên các nhóm amin bằng cân bằng tạo thành carbamate:\n2RNH2 + CO2 ⇌ RNHCOO⁻ + RNH3⁺ Khi gia nhiệt, cân bằng có thể chuyển theo chiều giải phóng CO2 , nhờ đó các vị trí hoạt động trên vật liệu được tái tạo để tiếp tục sử dụng. Hiệu quả thực tế của một hệ thu giữ phụ thuộc đồng thời vào khối lượng vật liệu, lượng CO2 giữ được trong mỗi chu kỳ và số chu kỳ vận hành. Vì thế, khi so sánh hai mẫu có khối lượng khác nhau, cần quy đổi về cùng đơn vị khối lượng và cùng khoảng thời gian; chỉ so sánh tổng lượng CO2 hấp thụ có thể dẫn đến kết luận sai về hiệu suất riêng của vật liệu.\nMẫu P được đặt tương ứng với mốc 200 g vật liệu hấp thụ 20 kg carbon dioxide mỗi năm; dung lượng mỗi chu kỳ và số chu kỳ của các mẫu còn lại là giả định để tính toán. Giả định hiệu suất không suy giảm trong số chu kỳ nêu ở bảng.\n[Bảng 2. Thông số mô phỏng của bốn mẫu vật liệu COF-999 (Mẫu | Khối lượng COF-999 (g) | CO2 hấp phụ mỗi chu kỳ (g/g vật liệu) | Số chu kỳ mỗi năm | Nhiệt độ tái sinh (°C)): P | 200 | 1 | 100 | 60; Q | 250 | 0,9 | 100 | 60; R | 300 | 0,75 | 120 | 60; S | 400 | 0,65 | 100 | 60.] [Hình 2. Biểu đồ cột so sánh khối lượng COF-999 của các mẫu (g): P 200, Q 250, R 300, S 400.] Nguồn tham khảo: Tia Sáng: “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” (31/10/2024). https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "22,5 kg"
+    },
+    {
+     "label": "B",
+     "text": "20,0 kg"
+    },
+    {
+     "label": "C",
+     "text": "25,0 kg"
+    },
+    {
+     "label": "D",
+     "text": "27,0 kg"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "So sánh lượng CO2 hấp phụ trong một năm tính trên mỗi gam vật liệu của mẫu R với mẫu S. Tỉ số R/S xấp xỉ bằng bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q23",
+   "passage": "VẬT LIỆU COF-999 THU GIỮ CARBON DIOXIDE TỪ KHÔNG KHÍ Thu giữ carbon dioxide trực tiếp từ không khí là một hướng nghiên cứu nhằm giảm lượng khí nhà kính trong khí quyển. Bài viết của Tia Sáng giới thiệu COF-999, một vật liệu thuộc nhóm khung hữu cơ cộng hóa trị (COF), được chế tạo dưới dạng bột xốp. Cấu trúc có nhiều lỗ rỗng làm tăng diện tích bề mặt tiếp xúc, trong khi các nhóm amin trên vật liệu có khả năng liên kết với CO2 . Nhờ đó, vật liệu có thể giữ CO2 ngay ở nhiệt độ phòng, dù nồng độ khí này trong không khí thấp.\nTheo thông tin được bài báo dẫn lại, 200 g COF-999 có thể hấp thụ 20 kg CO2 trong một năm. Vật liệu có thể được tái sử dụng ít nhất 100 lần mà không giảm hiệu suất. Sau giai đoạn hấp thụ, người ta gia nhiệt vật liệu đến khoảng 60 °C để giải phóng CO2 . Khí được thu hồi có thể làm nguyên liệu sản xuất các vật liệu khác, chẳng hạn nhựa sinh học, hoặc được lưu trữ lâu dài. Như vậy, quá trình không nhất thiết biến CO2 thành chất rắn vĩnh viễn ngay tại bước hấp thụ; vật liệu đóng vai trò giữ khí có thể tái sinh qua chu trình hấp thụ – giải phóng.\nCó thể biểu diễn giản lược sự gắn CO2 lên các nhóm amin bằng cân bằng tạo thành carbamate:\n2RNH2 + CO2 ⇌ RNHCOO⁻ + RNH3⁺ Khi gia nhiệt, cân bằng có thể chuyển theo chiều giải phóng CO2 , nhờ đó các vị trí hoạt động trên vật liệu được tái tạo để tiếp tục sử dụng. Hiệu quả thực tế của một hệ thu giữ phụ thuộc đồng thời vào khối lượng vật liệu, lượng CO2 giữ được trong mỗi chu kỳ và số chu kỳ vận hành. Vì thế, khi so sánh hai mẫu có khối lượng khác nhau, cần quy đổi về cùng đơn vị khối lượng và cùng khoảng thời gian; chỉ so sánh tổng lượng CO2 hấp thụ có thể dẫn đến kết luận sai về hiệu suất riêng của vật liệu.\nMẫu P được đặt tương ứng với mốc 200 g vật liệu hấp thụ 20 kg carbon dioxide mỗi năm; dung lượng mỗi chu kỳ và số chu kỳ của các mẫu còn lại là giả định để tính toán. Giả định hiệu suất không suy giảm trong số chu kỳ nêu ở bảng.\n[Bảng 2. Thông số mô phỏng của bốn mẫu vật liệu COF-999 (Mẫu | Khối lượng COF-999 (g) | CO2 hấp phụ mỗi chu kỳ (g/g vật liệu) | Số chu kỳ mỗi năm | Nhiệt độ tái sinh (°C)): P | 200 | 1 | 100 | 60; Q | 250 | 0,9 | 100 | 60; R | 300 | 0,75 | 120 | 60; S | 400 | 0,65 | 100 | 60.] [Hình 2. Biểu đồ cột so sánh khối lượng COF-999 của các mẫu (g): P 200, Q 250, R 300, S 400.] Nguồn tham khảo: Tia Sáng: “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” (31/10/2024). https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,15"
+    },
+    {
+     "label": "B",
+     "text": "1,25"
+    },
+    {
+     "label": "C",
+     "text": "1,30"
+    },
+    {
+     "label": "D",
+     "text": "1,38"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào thông tin về COF-999 và Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q24",
+   "passage": "VẬT LIỆU COF-999 THU GIỮ CARBON DIOXIDE TỪ KHÔNG KHÍ Thu giữ carbon dioxide trực tiếp từ không khí là một hướng nghiên cứu nhằm giảm lượng khí nhà kính trong khí quyển. Bài viết của Tia Sáng giới thiệu COF-999, một vật liệu thuộc nhóm khung hữu cơ cộng hóa trị (COF), được chế tạo dưới dạng bột xốp. Cấu trúc có nhiều lỗ rỗng làm tăng diện tích bề mặt tiếp xúc, trong khi các nhóm amin trên vật liệu có khả năng liên kết với CO2 . Nhờ đó, vật liệu có thể giữ CO2 ngay ở nhiệt độ phòng, dù nồng độ khí này trong không khí thấp.\nTheo thông tin được bài báo dẫn lại, 200 g COF-999 có thể hấp thụ 20 kg CO2 trong một năm. Vật liệu có thể được tái sử dụng ít nhất 100 lần mà không giảm hiệu suất. Sau giai đoạn hấp thụ, người ta gia nhiệt vật liệu đến khoảng 60 °C để giải phóng CO2 . Khí được thu hồi có thể làm nguyên liệu sản xuất các vật liệu khác, chẳng hạn nhựa sinh học, hoặc được lưu trữ lâu dài. Như vậy, quá trình không nhất thiết biến CO2 thành chất rắn vĩnh viễn ngay tại bước hấp thụ; vật liệu đóng vai trò giữ khí có thể tái sinh qua chu trình hấp thụ – giải phóng.\nCó thể biểu diễn giản lược sự gắn CO2 lên các nhóm amin bằng cân bằng tạo thành carbamate:\n2RNH2 + CO2 ⇌ RNHCOO⁻ + RNH3⁺ Khi gia nhiệt, cân bằng có thể chuyển theo chiều giải phóng CO2 , nhờ đó các vị trí hoạt động trên vật liệu được tái tạo để tiếp tục sử dụng. Hiệu quả thực tế của một hệ thu giữ phụ thuộc đồng thời vào khối lượng vật liệu, lượng CO2 giữ được trong mỗi chu kỳ và số chu kỳ vận hành. Vì thế, khi so sánh hai mẫu có khối lượng khác nhau, cần quy đổi về cùng đơn vị khối lượng và cùng khoảng thời gian; chỉ so sánh tổng lượng CO2 hấp thụ có thể dẫn đến kết luận sai về hiệu suất riêng của vật liệu.\nMẫu P được đặt tương ứng với mốc 200 g vật liệu hấp thụ 20 kg carbon dioxide mỗi năm; dung lượng mỗi chu kỳ và số chu kỳ của các mẫu còn lại là giả định để tính toán. Giả định hiệu suất không suy giảm trong số chu kỳ nêu ở bảng.\n[Bảng 2. Thông số mô phỏng của bốn mẫu vật liệu COF-999 (Mẫu | Khối lượng COF-999 (g) | CO2 hấp phụ mỗi chu kỳ (g/g vật liệu) | Số chu kỳ mỗi năm | Nhiệt độ tái sinh (°C)): P | 200 | 1 | 100 | 60; Q | 250 | 0,9 | 100 | 60; R | 300 | 0,75 | 120 | 60; S | 400 | 0,65 | 100 | 60.] [Hình 2. Biểu đồ cột so sánh khối lượng COF-999 của các mẫu (g): P 200, Q 250, R 300, S 400.] Nguồn tham khảo: Tia Sáng: “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” (31/10/2024). https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Theo các giả định của bảng, mẫu P hấp phụ 20 kg CO2 trong",
+    "Mỗi gam mẫu R hấp phụ 90 g CO2 trong một năm.",
+    "Nếu tăng gấp đôi khối lượng mẫu S mà dung lượng mỗi chu kỳ và số chu kỳ không đổi, tổng lượng CO2 hấp phụ mỗi năm vẫn",
+    "Gia nhiệt đến khoảng 60 °C giúp giải phóng CO2 , tạo điều kiện"
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nỞ nhiệt độ phòng, các nhóm amin của COF-999 tạo [[1]] với CO2. Khi gia nhiệt vật liệu đến khoảng [[2]], CO2 được giải phóng; sau đó vật liệu có thể được [[3]].",
+   "code": "DRIVE50DE35KHOAHOC-Q25",
+   "passage": "VẬT LIỆU COF-999 THU GIỮ CARBON DIOXIDE TỪ KHÔNG KHÍ Thu giữ carbon dioxide trực tiếp từ không khí là một hướng nghiên cứu nhằm giảm lượng khí nhà kính trong khí quyển. Bài viết của Tia Sáng giới thiệu COF-999, một vật liệu thuộc nhóm khung hữu cơ cộng hóa trị (COF), được chế tạo dưới dạng bột xốp. Cấu trúc có nhiều lỗ rỗng làm tăng diện tích bề mặt tiếp xúc, trong khi các nhóm amin trên vật liệu có khả năng liên kết với CO2 . Nhờ đó, vật liệu có thể giữ CO2 ngay ở nhiệt độ phòng, dù nồng độ khí này trong không khí thấp.\nTheo thông tin được bài báo dẫn lại, 200 g COF-999 có thể hấp thụ 20 kg CO2 trong một năm. Vật liệu có thể được tái sử dụng ít nhất 100 lần mà không giảm hiệu suất. Sau giai đoạn hấp thụ, người ta gia nhiệt vật liệu đến khoảng 60 °C để giải phóng CO2 . Khí được thu hồi có thể làm nguyên liệu sản xuất các vật liệu khác, chẳng hạn nhựa sinh học, hoặc được lưu trữ lâu dài. Như vậy, quá trình không nhất thiết biến CO2 thành chất rắn vĩnh viễn ngay tại bước hấp thụ; vật liệu đóng vai trò giữ khí có thể tái sinh qua chu trình hấp thụ – giải phóng.\nCó thể biểu diễn giản lược sự gắn CO2 lên các nhóm amin bằng cân bằng tạo thành carbamate:\n2RNH2 + CO2 ⇌ RNHCOO⁻ + RNH3⁺ Khi gia nhiệt, cân bằng có thể chuyển theo chiều giải phóng CO2 , nhờ đó các vị trí hoạt động trên vật liệu được tái tạo để tiếp tục sử dụng. Hiệu quả thực tế của một hệ thu giữ phụ thuộc đồng thời vào khối lượng vật liệu, lượng CO2 giữ được trong mỗi chu kỳ và số chu kỳ vận hành. Vì thế, khi so sánh hai mẫu có khối lượng khác nhau, cần quy đổi về cùng đơn vị khối lượng và cùng khoảng thời gian; chỉ so sánh tổng lượng CO2 hấp thụ có thể dẫn đến kết luận sai về hiệu suất riêng của vật liệu.\nMẫu P được đặt tương ứng với mốc 200 g vật liệu hấp thụ 20 kg carbon dioxide mỗi năm; dung lượng mỗi chu kỳ và số chu kỳ của các mẫu còn lại là giả định để tính toán. Giả định hiệu suất không suy giảm trong số chu kỳ nêu ở bảng.\n[Bảng 2. Thông số mô phỏng của bốn mẫu vật liệu COF-999 (Mẫu | Khối lượng COF-999 (g) | CO2 hấp phụ mỗi chu kỳ (g/g vật liệu) | Số chu kỳ mỗi năm | Nhiệt độ tái sinh (°C)): P | 200 | 1 | 100 | 60; Q | 250 | 0,9 | 100 | 60; R | 300 | 0,75 | 120 | 60; S | 400 | 0,65 | 100 | 60.] [Hình 2. Biểu đồ cột so sánh khối lượng COF-999 của các mẫu (g): P 200, Q 250, R 300, S 400.] Nguồn tham khảo: Tia Sáng: “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” (31/10/2024). https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "liên kết thuận nghịch",
+    "60 °C",
+    "tái sử dụng",
+    "bị phân hủy hoàn toàn",
+    "100 °C",
+    "chuyển thành kim loại"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào phản ánh đúng nhất thông điệp của bài viết về việc áp dụng công nghệ phát điện sinh khối tại Việt Nam?",
+   "code": "DRIVE50DE35KHOAHOC-Q26",
+   "passage": "PHÁT ĐIỆN TỪ BÃ MÍA VÀ BÀI TOÁN HIỆU QUẢ CÔNG NGHỆ Bã mía là phần xơ còn lại sau khi ép cây mía lấy nước để sản xuất đường. Đây là một dạng sinh khối có thể được sử dụng làm nhiên liệu cho nhà máy đường, thay vì chỉ xem là phụ phẩm cần thải bỏ. Bài viết của Tia Sáng nêu ví dụ phát điện sinh khối từ bã mía tại Việt Nam: nhiều nhà máy đường quy mô vừa và nhỏ sử dụng dây chuyền có vốn đầu tư thấp, thường tạo được khoảng 100–120 kWh điện từ mỗi tấn bã mía; trong khi công nghệ tiên tiến ở một số nước phát triển có thể đạt khoảng 350 kWh/tấn.\nSự chênh lệch này cho thấy hiệu quả không chỉ phụ thuộc vào tên gọi hay giá mua thiết bị. Công nghệ có hiệu suất cao ở nơi khác có thể không phát huy tương tự nếu điều kiện hạ tầng, nguyên liệu, nhân lực vận hành và bảo dưỡng tại nơi tiếp nhận không phù hợp. Vì vậy, bài viết nhấn mạnh yêu cầu nghiên cứu để làm chủ, nội địa hóa và điều chỉnh công nghệ theo điều kiện khai thác ở Việt Nam, thay vì nhập khẩu rồi áp dụng nguyên trạng. Các chỉ tiêu kỹ thuật và môi trường cũng cần được kiểm định, công bố minh bạch trước khi nhân rộng.\nVề mặt hóa học, cellulose là một thành phần quan trọng của xơ thực vật. Có thể dùng mắt xích cellulose có công thức C6H10O5 để mô hình hóa phản ứng cháy hoàn toàn:\nC6H10O5 + 6O2 → 6CO2 + 5H2O Trong các phép tính, dùng M(C6H10O5) = 162 g/mol và M(CO2) = 44 g/mol .\nTheo phương trình, một mol mắt xích cellulose tạo ra sáu mol carbon dioxide. Khi ước tính phát thải từ một lượng bã mía nhất định, không thể coi toàn bộ khối lượng bã mía ẩm là cellulose: trước hết cần loại phần nước, sau đó mới xác định phần cellulose trong chất khô. Ngoài ra, suất điện theo kWh trên mỗi tấn bã mía cho phép suy ra lượng nhiên liệu cần dùng để đạt một sản lượng điện mục tiêu. Hai phép quy đổi này phải được kết hợp đúng thứ tự để tránh nhầm lẫn giữa tấn bã mía ẩm, tấn chất khô và tấn cellulose.\nSuất điện tính trên mỗi tấn bã mía ẩm đầu vào; độ ẩm và tỉ lệ cellulose là giả định để luyện tập. Giả định cellulose cháy hoàn toàn, các thành phần khác của bã mía không được tính vào lượng carbon dioxide trong câu hỏi.\n[Bảng 3. Thông số mô phỏng của bốn phương án phát điện từ bã mía (Nhà máy | Bã mía sẵn có (tấn/ngày) | Điện tạo ra (kWh/tấn bã mía) | Độ ẩm (%) | Cellulose trong chất khô (%)): P | 800 | 110 | 45 | 40; Q | 700 | 120 | 40 | 42; R | 900 | 300 | 50 | 38; S | 600 | 350 | 35 | 45.] [Hình 3. Biểu đồ cột so sánh bã mía sẵn có của các nhà máy (tấn/ngày): P 800, Q 700, R 900, S 600.] Nguồn tham khảo: Tia Sáng: “Nội địa hóa công nghệ sản xuất năng lượng tái tạo” (20/9/2017). https://tiasang.com.vn/noi-dia-hoa-cong-nghe-san-xuat-nang-luong-tai-tao-4975122.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cứ chọn công nghệ có hiệu suất danh nghĩa cao nhất, không cần xét điều kiện vận hành trong nước."
+    },
+    {
+     "label": "B",
+     "text": "Công nghệ tiên tiến cần được nghiên cứu, điều chỉnh và nội địa hóa để phù hợp hạ tầng, nguyên liệu và năng lực vận hành tại Việt Nam."
+    },
+    {
+     "label": "C",
+     "text": "Công nghệ giá thấp luôn tạo ra nhiều điện hơn công nghệ có vốn đầu tư cao."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ cần công bố giá mua thiết bị là đủ để kết luận một dây chuyền có thể thương mại hóa."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Giả sử mỗi nhà máy sử dụng hết lượng bã mía sẵn có ghi trong Bảng 3, điện năng mỗi ngày của R lớn hơn P bao nhiêu?",
+   "code": "DRIVE50DE35KHOAHOC-Q27",
+   "passage": "PHÁT ĐIỆN TỪ BÃ MÍA VÀ BÀI TOÁN HIỆU QUẢ CÔNG NGHỆ Bã mía là phần xơ còn lại sau khi ép cây mía lấy nước để sản xuất đường. Đây là một dạng sinh khối có thể được sử dụng làm nhiên liệu cho nhà máy đường, thay vì chỉ xem là phụ phẩm cần thải bỏ. Bài viết của Tia Sáng nêu ví dụ phát điện sinh khối từ bã mía tại Việt Nam: nhiều nhà máy đường quy mô vừa và nhỏ sử dụng dây chuyền có vốn đầu tư thấp, thường tạo được khoảng 100–120 kWh điện từ mỗi tấn bã mía; trong khi công nghệ tiên tiến ở một số nước phát triển có thể đạt khoảng 350 kWh/tấn.\nSự chênh lệch này cho thấy hiệu quả không chỉ phụ thuộc vào tên gọi hay giá mua thiết bị. Công nghệ có hiệu suất cao ở nơi khác có thể không phát huy tương tự nếu điều kiện hạ tầng, nguyên liệu, nhân lực vận hành và bảo dưỡng tại nơi tiếp nhận không phù hợp. Vì vậy, bài viết nhấn mạnh yêu cầu nghiên cứu để làm chủ, nội địa hóa và điều chỉnh công nghệ theo điều kiện khai thác ở Việt Nam, thay vì nhập khẩu rồi áp dụng nguyên trạng. Các chỉ tiêu kỹ thuật và môi trường cũng cần được kiểm định, công bố minh bạch trước khi nhân rộng.\nVề mặt hóa học, cellulose là một thành phần quan trọng của xơ thực vật. Có thể dùng mắt xích cellulose có công thức C6H10O5 để mô hình hóa phản ứng cháy hoàn toàn:\nC6H10O5 + 6O2 → 6CO2 + 5H2O Trong các phép tính, dùng M(C6H10O5) = 162 g/mol và M(CO2) = 44 g/mol .\nTheo phương trình, một mol mắt xích cellulose tạo ra sáu mol carbon dioxide. Khi ước tính phát thải từ một lượng bã mía nhất định, không thể coi toàn bộ khối lượng bã mía ẩm là cellulose: trước hết cần loại phần nước, sau đó mới xác định phần cellulose trong chất khô. Ngoài ra, suất điện theo kWh trên mỗi tấn bã mía cho phép suy ra lượng nhiên liệu cần dùng để đạt một sản lượng điện mục tiêu. Hai phép quy đổi này phải được kết hợp đúng thứ tự để tránh nhầm lẫn giữa tấn bã mía ẩm, tấn chất khô và tấn cellulose.\nSuất điện tính trên mỗi tấn bã mía ẩm đầu vào; độ ẩm và tỉ lệ cellulose là giả định để luyện tập. Giả định cellulose cháy hoàn toàn, các thành phần khác của bã mía không được tính vào lượng carbon dioxide trong câu hỏi.\n[Bảng 3. Thông số mô phỏng của bốn phương án phát điện từ bã mía (Nhà máy | Bã mía sẵn có (tấn/ngày) | Điện tạo ra (kWh/tấn bã mía) | Độ ẩm (%) | Cellulose trong chất khô (%)): P | 800 | 110 | 45 | 40; Q | 700 | 120 | 40 | 42; R | 900 | 300 | 50 | 38; S | 600 | 350 | 35 | 45.] [Hình 3. Biểu đồ cột so sánh bã mía sẵn có của các nhà máy (tấn/ngày): P 800, Q 700, R 900, S 600.] Nguồn tham khảo: Tia Sáng: “Nội địa hóa công nghệ sản xuất năng lượng tái tạo” (20/9/2017). https://tiasang.com.vn/noi-dia-hoa-cong-nghe-san-xuat-nang-luong-tai-tao-4975122.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "180 000 kWh"
+    },
+    {
+     "label": "B",
+     "text": "181 000 kWh"
+    },
+    {
+     "label": "C",
+     "text": "182 000 kWh"
+    },
+    {
+     "label": "D",
+     "text": "188 000 kWh"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhà máy R cần tạo ra 90 000 kWh điện trong một ngày. Dựa vào Bảng 3 và phương trình cháy cellulose trong bài, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q28",
+   "passage": "PHÁT ĐIỆN TỪ BÃ MÍA VÀ BÀI TOÁN HIỆU QUẢ CÔNG NGHỆ Bã mía là phần xơ còn lại sau khi ép cây mía lấy nước để sản xuất đường. Đây là một dạng sinh khối có thể được sử dụng làm nhiên liệu cho nhà máy đường, thay vì chỉ xem là phụ phẩm cần thải bỏ. Bài viết của Tia Sáng nêu ví dụ phát điện sinh khối từ bã mía tại Việt Nam: nhiều nhà máy đường quy mô vừa và nhỏ sử dụng dây chuyền có vốn đầu tư thấp, thường tạo được khoảng 100–120 kWh điện từ mỗi tấn bã mía; trong khi công nghệ tiên tiến ở một số nước phát triển có thể đạt khoảng 350 kWh/tấn.\nSự chênh lệch này cho thấy hiệu quả không chỉ phụ thuộc vào tên gọi hay giá mua thiết bị. Công nghệ có hiệu suất cao ở nơi khác có thể không phát huy tương tự nếu điều kiện hạ tầng, nguyên liệu, nhân lực vận hành và bảo dưỡng tại nơi tiếp nhận không phù hợp. Vì vậy, bài viết nhấn mạnh yêu cầu nghiên cứu để làm chủ, nội địa hóa và điều chỉnh công nghệ theo điều kiện khai thác ở Việt Nam, thay vì nhập khẩu rồi áp dụng nguyên trạng. Các chỉ tiêu kỹ thuật và môi trường cũng cần được kiểm định, công bố minh bạch trước khi nhân rộng.\nVề mặt hóa học, cellulose là một thành phần quan trọng của xơ thực vật. Có thể dùng mắt xích cellulose có công thức C6H10O5 để mô hình hóa phản ứng cháy hoàn toàn:\nC6H10O5 + 6O2 → 6CO2 + 5H2O Trong các phép tính, dùng M(C6H10O5) = 162 g/mol và M(CO2) = 44 g/mol .\nTheo phương trình, một mol mắt xích cellulose tạo ra sáu mol carbon dioxide. Khi ước tính phát thải từ một lượng bã mía nhất định, không thể coi toàn bộ khối lượng bã mía ẩm là cellulose: trước hết cần loại phần nước, sau đó mới xác định phần cellulose trong chất khô. Ngoài ra, suất điện theo kWh trên mỗi tấn bã mía cho phép suy ra lượng nhiên liệu cần dùng để đạt một sản lượng điện mục tiêu. Hai phép quy đổi này phải được kết hợp đúng thứ tự để tránh nhầm lẫn giữa tấn bã mía ẩm, tấn chất khô và tấn cellulose.\nSuất điện tính trên mỗi tấn bã mía ẩm đầu vào; độ ẩm và tỉ lệ cellulose là giả định để luyện tập. Giả định cellulose cháy hoàn toàn, các thành phần khác của bã mía không được tính vào lượng carbon dioxide trong câu hỏi.\n[Bảng 3. Thông số mô phỏng của bốn phương án phát điện từ bã mía (Nhà máy | Bã mía sẵn có (tấn/ngày) | Điện tạo ra (kWh/tấn bã mía) | Độ ẩm (%) | Cellulose trong chất khô (%)): P | 800 | 110 | 45 | 40; Q | 700 | 120 | 40 | 42; R | 900 | 300 | 50 | 38; S | 600 | 350 | 35 | 45.] [Hình 3. Biểu đồ cột so sánh bã mía sẵn có của các nhà máy (tấn/ngày): P 800, Q 700, R 900, S 600.] Nguồn tham khảo: Tia Sáng: “Nội địa hóa công nghệ sản xuất năng lượng tái tạo” (20/9/2017). https://tiasang.com.vn/noi-dia-hoa-cong-nghe-san-xuat-nang-luong-tai-tao-4975122.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Lượng bã mía ẩm cần dùng là 300 tấn.",
+    "Sau khi loại phần nước, khối lượng chất khô thu được là 180",
+    "Khối lượng cellulose trong lượng bã mía cần dùng là 57 tấn.",
+    "Nếu cellulose cháy hoàn toàn, khối lượng CO2 tạo thành xấp xỉ"
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhà máy Q cần tạo ra 60 000 kWh điện trong một ngày. Dựa vào Bảng 3 và phương trình cháy cellulose trong bài, kéo thả các kết quả thích hợp vào chỗ trống.\nKhối lượng bã mía ẩm cần dùng là [[1]]. Sau khi trừ 40% độ ẩm và lấy 42% cellulose trong chất khô, khối lượng cellulose là [[2]]; khối lượng CO2 tạo thành khi cellulose cháy hoàn toàn xấp xỉ [[3]].",
+   "code": "DRIVE50DE35KHOAHOC-Q29",
+   "passage": "PHÁT ĐIỆN TỪ BÃ MÍA VÀ BÀI TOÁN HIỆU QUẢ CÔNG NGHỆ Bã mía là phần xơ còn lại sau khi ép cây mía lấy nước để sản xuất đường. Đây là một dạng sinh khối có thể được sử dụng làm nhiên liệu cho nhà máy đường, thay vì chỉ xem là phụ phẩm cần thải bỏ. Bài viết của Tia Sáng nêu ví dụ phát điện sinh khối từ bã mía tại Việt Nam: nhiều nhà máy đường quy mô vừa và nhỏ sử dụng dây chuyền có vốn đầu tư thấp, thường tạo được khoảng 100–120 kWh điện từ mỗi tấn bã mía; trong khi công nghệ tiên tiến ở một số nước phát triển có thể đạt khoảng 350 kWh/tấn.\nSự chênh lệch này cho thấy hiệu quả không chỉ phụ thuộc vào tên gọi hay giá mua thiết bị. Công nghệ có hiệu suất cao ở nơi khác có thể không phát huy tương tự nếu điều kiện hạ tầng, nguyên liệu, nhân lực vận hành và bảo dưỡng tại nơi tiếp nhận không phù hợp. Vì vậy, bài viết nhấn mạnh yêu cầu nghiên cứu để làm chủ, nội địa hóa và điều chỉnh công nghệ theo điều kiện khai thác ở Việt Nam, thay vì nhập khẩu rồi áp dụng nguyên trạng. Các chỉ tiêu kỹ thuật và môi trường cũng cần được kiểm định, công bố minh bạch trước khi nhân rộng.\nVề mặt hóa học, cellulose là một thành phần quan trọng của xơ thực vật. Có thể dùng mắt xích cellulose có công thức C6H10O5 để mô hình hóa phản ứng cháy hoàn toàn:\nC6H10O5 + 6O2 → 6CO2 + 5H2O Trong các phép tính, dùng M(C6H10O5) = 162 g/mol và M(CO2) = 44 g/mol .\nTheo phương trình, một mol mắt xích cellulose tạo ra sáu mol carbon dioxide. Khi ước tính phát thải từ một lượng bã mía nhất định, không thể coi toàn bộ khối lượng bã mía ẩm là cellulose: trước hết cần loại phần nước, sau đó mới xác định phần cellulose trong chất khô. Ngoài ra, suất điện theo kWh trên mỗi tấn bã mía cho phép suy ra lượng nhiên liệu cần dùng để đạt một sản lượng điện mục tiêu. Hai phép quy đổi này phải được kết hợp đúng thứ tự để tránh nhầm lẫn giữa tấn bã mía ẩm, tấn chất khô và tấn cellulose.\nSuất điện tính trên mỗi tấn bã mía ẩm đầu vào; độ ẩm và tỉ lệ cellulose là giả định để luyện tập. Giả định cellulose cháy hoàn toàn, các thành phần khác của bã mía không được tính vào lượng carbon dioxide trong câu hỏi.\n[Bảng 3. Thông số mô phỏng của bốn phương án phát điện từ bã mía (Nhà máy | Bã mía sẵn có (tấn/ngày) | Điện tạo ra (kWh/tấn bã mía) | Độ ẩm (%) | Cellulose trong chất khô (%)): P | 800 | 110 | 45 | 40; Q | 700 | 120 | 40 | 42; R | 900 | 300 | 50 | 38; S | 600 | 350 | 35 | 45.] [Hình 3. Biểu đồ cột so sánh bã mía sẵn có của các nhà máy (tấn/ngày): P 800, Q 700, R 900, S 600.] Nguồn tham khảo: Tia Sáng: “Nội địa hóa công nghệ sản xuất năng lượng tái tạo” (20/9/2017). https://tiasang.com.vn/noi-dia-hoa-cong-nghe-san-xuat-nang-luong-tai-tao-4975122.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "500 tấn",
+    "300 tấn",
+    "126 tấn",
+    "205,3 tấn",
+    "210,0 tấn",
+    "250 tấn"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhà máy S có 600 tấn bã mía sẵn có trong ngày và cần tạo ra 105 000 kWh điện. Giả sử suất điện trong Bảng 3 tính theo mỗi tấn bã mía ẩm đầu vào; cellulose chiếm 45% khối lượng chất khô. Với phản ứng cháy hoàn toàn của một mắt xích cellulose trong bài, khối lượng CO2 tạo thành gần nhất là bao nhiêu? Cho M(C6 H10 O5 ) = 162 g mol−1 và M(CO2 ) = 44 g mol−1 .",
+   "code": "DRIVE50DE35KHOAHOC-Q30",
+   "passage": "PHÁT ĐIỆN TỪ BÃ MÍA VÀ BÀI TOÁN HIỆU QUẢ CÔNG NGHỆ Bã mía là phần xơ còn lại sau khi ép cây mía lấy nước để sản xuất đường. Đây là một dạng sinh khối có thể được sử dụng làm nhiên liệu cho nhà máy đường, thay vì chỉ xem là phụ phẩm cần thải bỏ. Bài viết của Tia Sáng nêu ví dụ phát điện sinh khối từ bã mía tại Việt Nam: nhiều nhà máy đường quy mô vừa và nhỏ sử dụng dây chuyền có vốn đầu tư thấp, thường tạo được khoảng 100–120 kWh điện từ mỗi tấn bã mía; trong khi công nghệ tiên tiến ở một số nước phát triển có thể đạt khoảng 350 kWh/tấn.\nSự chênh lệch này cho thấy hiệu quả không chỉ phụ thuộc vào tên gọi hay giá mua thiết bị. Công nghệ có hiệu suất cao ở nơi khác có thể không phát huy tương tự nếu điều kiện hạ tầng, nguyên liệu, nhân lực vận hành và bảo dưỡng tại nơi tiếp nhận không phù hợp. Vì vậy, bài viết nhấn mạnh yêu cầu nghiên cứu để làm chủ, nội địa hóa và điều chỉnh công nghệ theo điều kiện khai thác ở Việt Nam, thay vì nhập khẩu rồi áp dụng nguyên trạng. Các chỉ tiêu kỹ thuật và môi trường cũng cần được kiểm định, công bố minh bạch trước khi nhân rộng.\nVề mặt hóa học, cellulose là một thành phần quan trọng của xơ thực vật. Có thể dùng mắt xích cellulose có công thức C6H10O5 để mô hình hóa phản ứng cháy hoàn toàn:\nC6H10O5 + 6O2 → 6CO2 + 5H2O Trong các phép tính, dùng M(C6H10O5) = 162 g/mol và M(CO2) = 44 g/mol .\nTheo phương trình, một mol mắt xích cellulose tạo ra sáu mol carbon dioxide. Khi ước tính phát thải từ một lượng bã mía nhất định, không thể coi toàn bộ khối lượng bã mía ẩm là cellulose: trước hết cần loại phần nước, sau đó mới xác định phần cellulose trong chất khô. Ngoài ra, suất điện theo kWh trên mỗi tấn bã mía cho phép suy ra lượng nhiên liệu cần dùng để đạt một sản lượng điện mục tiêu. Hai phép quy đổi này phải được kết hợp đúng thứ tự để tránh nhầm lẫn giữa tấn bã mía ẩm, tấn chất khô và tấn cellulose.\nSuất điện tính trên mỗi tấn bã mía ẩm đầu vào; độ ẩm và tỉ lệ cellulose là giả định để luyện tập. Giả định cellulose cháy hoàn toàn, các thành phần khác của bã mía không được tính vào lượng carbon dioxide trong câu hỏi.\n[Bảng 3. Thông số mô phỏng của bốn phương án phát điện từ bã mía (Nhà máy | Bã mía sẵn có (tấn/ngày) | Điện tạo ra (kWh/tấn bã mía) | Độ ẩm (%) | Cellulose trong chất khô (%)): P | 800 | 110 | 45 | 40; Q | 700 | 120 | 40 | 42; R | 900 | 300 | 50 | 38; S | 600 | 350 | 35 | 45.] [Hình 3. Biểu đồ cột so sánh bã mía sẵn có của các nhà máy (tấn/ngày): P 800, Q 700, R 900, S 600.] Nguồn tham khảo: Tia Sáng: “Nội địa hóa công nghệ sản xuất năng lượng tái tạo” (20/9/2017). https://tiasang.com.vn/noi-dia-hoa-cong-nghe-san-xuat-nang-luong-tai-tao-4975122.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "119,1 tấn"
+    },
+    {
+     "label": "B",
+     "text": "128,7 tấn"
+    },
+    {
+     "label": "C",
+     "text": "220,0 tấn"
+    },
+    {
+     "label": "D",
+     "text": "143,0 tấn"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Thiên địch là các sinh vật",
+   "code": "DRIVE50DE35KHOAHOC-Q31",
+   "passage": "ĐA DẠNG SINH HỌC VÀ THIÊN ĐỊCH: GIẢM PHỤ THUỘC THUỐC TRỪ SÂU Một hướng canh tác mới thiết kế vườn nhiều tầng, có cây gỗ lâu năm và cây họ đậu cố định đạm, nhiều thời điểm thu hoạch. Sự đa dạng ấy mời gọi mạng lưới thiên địch như kiến vàng, ong, chim, giun đất quay lại kiểm soát sâu bệnh thay cho thuốc trừ sâu. Bài báo nêu rằng thiên địch tiêu diệt hơn một nửa số rệp hại trong 24 giờ, giun đất phục hồi lên hàng trăm con mỗi mét vuông và lượng nước ngấm gần gấp đôi so với ruộng đơn canh. Số liệu mô phỏng hai kiểu vườn ở [Bảng 1. So sánh hai kiểu vườn (số liệu mô phỏng): Số rệp trên mỗi cây ban đầu: vườn đơn canh 400, vườn đa dạng 400; Số rệp trên mỗi cây sau 24 giờ: đơn canh 380, đa dạng 160; Giun đất (con/m²): đơn canh 40, đa dạng 300; Nước ngấm (lít/m2/giờ): đơn canh 12, đa dạng 23.] Nguồn tham khảo: Tia Sáng: “Tìm lối thoát khỏi sự phụ thuộc đắt đỏ vào phân bón và thuốc trừ sâu” https://tiasang.com.vn/tim-loi-thoat-khoi-su-phu-thuoc-dat-do-vao-phan-bon-va-thuoc-tru-sau-5126231.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "sử dụng sinh vật gây hại làm thức ăn nên làm giảm số lượng sinh vật gây hại"
+    },
+    {
+     "label": "B",
+     "text": "chỉ sống bằng cách hút nước từ thực vật"
+    },
+    {
+     "label": "C",
+     "text": "luôn cạnh tranh nơi ở với cây trồng"
+    },
+    {
+     "label": "D",
+     "text": "không có quan hệ dinh dưỡng với sâu hại"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, ở vườn đa dạng, tỉ lệ rệp bị tiêu diệt sau 24 giờ là",
+   "code": "DRIVE50DE35KHOAHOC-Q32",
+   "passage": "ĐA DẠNG SINH HỌC VÀ THIÊN ĐỊCH: GIẢM PHỤ THUỘC THUỐC TRỪ SÂU Một hướng canh tác mới thiết kế vườn nhiều tầng, có cây gỗ lâu năm và cây họ đậu cố định đạm, nhiều thời điểm thu hoạch. Sự đa dạng ấy mời gọi mạng lưới thiên địch như kiến vàng, ong, chim, giun đất quay lại kiểm soát sâu bệnh thay cho thuốc trừ sâu. Bài báo nêu rằng thiên địch tiêu diệt hơn một nửa số rệp hại trong 24 giờ, giun đất phục hồi lên hàng trăm con mỗi mét vuông và lượng nước ngấm gần gấp đôi so với ruộng đơn canh. Số liệu mô phỏng hai kiểu vườn ở [Bảng 1. So sánh hai kiểu vườn (số liệu mô phỏng): Số rệp trên mỗi cây ban đầu: vườn đơn canh 400, vườn đa dạng 400; Số rệp trên mỗi cây sau 24 giờ: đơn canh 380, đa dạng 160; Giun đất (con/m²): đơn canh 40, đa dạng 300; Nước ngấm (lít/m2/giờ): đơn canh 12, đa dạng 23.] Nguồn tham khảo: Tia Sáng: “Tìm lối thoát khỏi sự phụ thuộc đắt đỏ vào phân bón và thuốc trừ sâu” https://tiasang.com.vn/tim-loi-thoat-khoi-su-phu-thuoc-dat-do-vao-phan-bon-va-thuoc-tru-sau-5126231.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "40%"
+    },
+    {
+     "label": "B",
+     "text": "60%"
+    },
+    {
+     "label": "C",
+     "text": "5%"
+    },
+    {
+     "label": "D",
+     "text": "95%"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nKiến vàng và ong là [[1]] của sâu hại. Quan hệ giữa kiến vàng và rệp là quan hệ [[2]]. Dùng thiên địch thay thuốc trừ sâu là biện pháp phòng trừ [[3]].",
+   "code": "DRIVE50DE35KHOAHOC-Q33",
+   "passage": "ĐA DẠNG SINH HỌC VÀ THIÊN ĐỊCH: GIẢM PHỤ THUỘC THUỐC TRỪ SÂU Một hướng canh tác mới thiết kế vườn nhiều tầng, có cây gỗ lâu năm và cây họ đậu cố định đạm, nhiều thời điểm thu hoạch. Sự đa dạng ấy mời gọi mạng lưới thiên địch như kiến vàng, ong, chim, giun đất quay lại kiểm soát sâu bệnh thay cho thuốc trừ sâu. Bài báo nêu rằng thiên địch tiêu diệt hơn một nửa số rệp hại trong 24 giờ, giun đất phục hồi lên hàng trăm con mỗi mét vuông và lượng nước ngấm gần gấp đôi so với ruộng đơn canh. Số liệu mô phỏng hai kiểu vườn ở [Bảng 1. So sánh hai kiểu vườn (số liệu mô phỏng): Số rệp trên mỗi cây ban đầu: vườn đơn canh 400, vườn đa dạng 400; Số rệp trên mỗi cây sau 24 giờ: đơn canh 380, đa dạng 160; Giun đất (con/m²): đơn canh 40, đa dạng 300; Nước ngấm (lít/m2/giờ): đơn canh 12, đa dạng 23.] Nguồn tham khảo: Tia Sáng: “Tìm lối thoát khỏi sự phụ thuộc đắt đỏ vào phân bón và thuốc trừ sâu” https://tiasang.com.vn/tim-loi-thoat-khoi-su-phu-thuoc-dat-do-vao-phan-bon-va-thuoc-tru-sau-5126231.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "thiên địch",
+    "sinh vật ăn thịt – con mồi",
+    "cạnh tranh",
+    "sinh học",
+    "hóa học"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q34",
+   "passage": "ĐA DẠNG SINH HỌC VÀ THIÊN ĐỊCH: GIẢM PHỤ THUỘC THUỐC TRỪ SÂU Một hướng canh tác mới thiết kế vườn nhiều tầng, có cây gỗ lâu năm và cây họ đậu cố định đạm, nhiều thời điểm thu hoạch. Sự đa dạng ấy mời gọi mạng lưới thiên địch như kiến vàng, ong, chim, giun đất quay lại kiểm soát sâu bệnh thay cho thuốc trừ sâu. Bài báo nêu rằng thiên địch tiêu diệt hơn một nửa số rệp hại trong 24 giờ, giun đất phục hồi lên hàng trăm con mỗi mét vuông và lượng nước ngấm gần gấp đôi so với ruộng đơn canh. Số liệu mô phỏng hai kiểu vườn ở [Bảng 1. So sánh hai kiểu vườn (số liệu mô phỏng): Số rệp trên mỗi cây ban đầu: vườn đơn canh 400, vườn đa dạng 400; Số rệp trên mỗi cây sau 24 giờ: đơn canh 380, đa dạng 160; Giun đất (con/m²): đơn canh 40, đa dạng 300; Nước ngấm (lít/m2/giờ): đơn canh 12, đa dạng 23.] Nguồn tham khảo: Tia Sáng: “Tìm lối thoát khỏi sự phụ thuộc đắt đỏ vào phân bón và thuốc trừ sâu” https://tiasang.com.vn/tim-loi-thoat-khoi-su-phu-thuoc-dat-do-vao-phan-bon-va-thuoc-tru-sau-5126231.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mật độ giun đất ở vườn đa dạng gấp 7,5 lần vườn đơn canh.",
+    "Lượng nước ngấm ở vườn đa dạng cao hơn vườn đơn canh",
+    "Ở vườn đơn canh, số rệp giảm 5% sau 24 giờ.",
+    "Ở vườn đơn canh, hơn một nửa số rệp bị tiêu diệt sau 24 giờ."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Vườn đơn canh: số rệp trên cây giảm từ 400 xuống 380 sau 24 giờ; vườn đa dạng: giảm từ 400 xuống 160. Kết luận nào chính xác nhất?",
+   "code": "DRIVE50DE35KHOAHOC-Q35",
+   "passage": "ĐA DẠNG SINH HỌC VÀ THIÊN ĐỊCH: GIẢM PHỤ THUỘC THUỐC TRỪ SÂU Một hướng canh tác mới thiết kế vườn nhiều tầng, có cây gỗ lâu năm và cây họ đậu cố định đạm, nhiều thời điểm thu hoạch. Sự đa dạng ấy mời gọi mạng lưới thiên địch như kiến vàng, ong, chim, giun đất quay lại kiểm soát sâu bệnh thay cho thuốc trừ sâu. Bài báo nêu rằng thiên địch tiêu diệt hơn một nửa số rệp hại trong 24 giờ, giun đất phục hồi lên hàng trăm con mỗi mét vuông và lượng nước ngấm gần gấp đôi so với ruộng đơn canh. Số liệu mô phỏng hai kiểu vườn ở [Bảng 1. So sánh hai kiểu vườn (số liệu mô phỏng): Số rệp trên mỗi cây ban đầu: vườn đơn canh 400, vườn đa dạng 400; Số rệp trên mỗi cây sau 24 giờ: đơn canh 380, đa dạng 160; Giun đất (con/m²): đơn canh 40, đa dạng 300; Nước ngấm (lít/m2/giờ): đơn canh 12, đa dạng 23.] Nguồn tham khảo: Tia Sáng: “Tìm lối thoát khỏi sự phụ thuộc đắt đỏ vào phân bón và thuốc trừ sâu” https://tiasang.com.vn/tim-loi-thoat-khoi-su-phu-thuoc-dat-do-vao-phan-bon-va-thuoc-tru-sau-5126231.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thiên địch ở vườn đa dạng là nguyên nhân khả dĩ, nhưng muốn kết luận nhân quả phải loại thiên địch khỏi vườn đa dạng (hoặc thêm vào vườn đơn canh) rồi so sánh"
+    },
+    {
+     "label": "B",
+     "text": "Vườn đa dạng chắc chắn có thiên địch nên đã chứng minh được thiên địch diệt rệp"
+    },
+    {
+     "label": "C",
+     "text": "Rệp giảm 60% ở vườn đa dạng nên vườn đơn canh không có thiên địch"
+    },
+    {
+     "label": "D",
+     "text": "Số rệp ban đầu bằng nhau nên mọi khác biệt đều do thiên địch"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình, cây có kiểu gene AAbb vươn thân nhanh vì",
+   "code": "DRIVE50DE35KHOAHOC-Q36",
+   "passage": "HAI GENE KIỂM SOÁT CHIỀU CAO CỦA LÚA: GENE TĂNG TỐC VÀ GENE PHANH Các nhà nghiên cứu Nhật Bản đã phát hiện hai gene cùng kiểm soát chiều cao cây lúa: một gene đẩy nhanh tốc độ lớn của thân và gene còn lại hoạt động như chiếc “phanh” để kìm hãm. Cơ chế này giúp lúa nước sâu vươn thân nhanh khi bị ngập, mở ra hướng tạo giống lúa chịu lũ. Để mô phỏng, giả sử hai gene nằm trên hai cặp nhiễm sắc thể khác nhau, phân li độc lập. Alen A (tăng tốc) trội hoàn toàn so với a; alen B (phanh) trội hoàn toàn so với b. Cây có thể vươn thân vượt nước (chịu lũ) khi có ít nhất một alen A và có kiểu gene bb (mất phanh).\nChiều cao cây lúa ảnh hưởng đến khả năng chống đổ và khả năng sống sót khi ngập nước. Một số gene điều khiển chiều cao theo cách trái ngược nhau: gene tăng tốc làm thân vươn dài nhanh khi cây bị ngập để thò lá lên khỏi mặt nước, còn gene phanh hạn chế sự vươn dài để cây không cạn kiệt năng lượng. Cây sống sót qua lũ khi có sự cân bằng thích hợp giữa hai gene này.\nCác giống lúa chịu lũ thường mang allele giúp cây tiết kiệm năng lượng dự trữ khi bị ngập, rồi phục hồi nhanh khi nước rút. Để xác định vai trò của từng gene, các nhà nghiên cứu lai các dòng lúa có kiểu gene khác nhau, theo dõi chiều cao và tỉ lệ sống sau một thời gian ngập. Phân tích di truyền cho thấy tính trạng này có thể do một hoặc vài gene quy định, và kết quả phân li ở thế hệ con cho biết quy luật di truyền. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nViệc phân tích kết quả lai cần chú ý nhiều khía cạnh. Nếu hai gene nằm trên các nhiễm sắc thể khác nhau thì chúng phân li độc lập theo quy luật Mendel. Nếu tính trạng chịu tác động của cả hai gene thì tỉ lệ kiểu hình ở đời con khác với tỉ lệ 3:1 quen thuộc. Biết tỉ lệ này, ta có thể tính xác suất để một cây ở đời con mang tổ hợp allele mong muốn, từ đó quyết định cần gieo bao nhiêu hạt.\nQuy ước kiểu gene – kiểu hình ở Bảng 2 do người biên soạn đặt ra để luyện tập. Không xét đột biến và hoán vị gene.\n[Bảng 2. Quy ước kiểu hình (mô phỏng): Có alen A và bb — Vươn thân nhanh, chịu lũ; Có alen A và có alen B — Vươn thân chậm, không chịu lũ; aa (bất kì B hoặc b) — Không vươn thân, không chịu lũ.] Nguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” https://tiasang.com.vn/cac-gene-kiem-soat-chieu-cao-cua-thuc-vat-co-the-tao-ra-lua-chiu-lu-4972675.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "có alen phanh B nên kìm hãm mạnh"
+    },
+    {
+     "label": "B",
+     "text": "có alen tăng tốc và không có alen phanh B"
+    },
+    {
+     "label": "C",
+     "text": "mang kiểu gene aa nên gene tăng tốc hoạt động"
+    },
+    {
+     "label": "D",
+     "text": "gene A và gene B cùng nằm trên một nhiễm sắc thể"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Cho cây AaBb tự thụ phấn. Tỉ lệ cây con chịu lũ là",
+   "code": "DRIVE50DE35KHOAHOC-Q37",
+   "passage": "HAI GENE KIỂM SOÁT CHIỀU CAO CỦA LÚA: GENE TĂNG TỐC VÀ GENE PHANH Các nhà nghiên cứu Nhật Bản đã phát hiện hai gene cùng kiểm soát chiều cao cây lúa: một gene đẩy nhanh tốc độ lớn của thân và gene còn lại hoạt động như chiếc “phanh” để kìm hãm. Cơ chế này giúp lúa nước sâu vươn thân nhanh khi bị ngập, mở ra hướng tạo giống lúa chịu lũ. Để mô phỏng, giả sử hai gene nằm trên hai cặp nhiễm sắc thể khác nhau, phân li độc lập. Alen A (tăng tốc) trội hoàn toàn so với a; alen B (phanh) trội hoàn toàn so với b. Cây có thể vươn thân vượt nước (chịu lũ) khi có ít nhất một alen A và có kiểu gene bb (mất phanh).\nChiều cao cây lúa ảnh hưởng đến khả năng chống đổ và khả năng sống sót khi ngập nước. Một số gene điều khiển chiều cao theo cách trái ngược nhau: gene tăng tốc làm thân vươn dài nhanh khi cây bị ngập để thò lá lên khỏi mặt nước, còn gene phanh hạn chế sự vươn dài để cây không cạn kiệt năng lượng. Cây sống sót qua lũ khi có sự cân bằng thích hợp giữa hai gene này.\nCác giống lúa chịu lũ thường mang allele giúp cây tiết kiệm năng lượng dự trữ khi bị ngập, rồi phục hồi nhanh khi nước rút. Để xác định vai trò của từng gene, các nhà nghiên cứu lai các dòng lúa có kiểu gene khác nhau, theo dõi chiều cao và tỉ lệ sống sau một thời gian ngập. Phân tích di truyền cho thấy tính trạng này có thể do một hoặc vài gene quy định, và kết quả phân li ở thế hệ con cho biết quy luật di truyền. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nViệc phân tích kết quả lai cần chú ý nhiều khía cạnh. Nếu hai gene nằm trên các nhiễm sắc thể khác nhau thì chúng phân li độc lập theo quy luật Mendel. Nếu tính trạng chịu tác động của cả hai gene thì tỉ lệ kiểu hình ở đời con khác với tỉ lệ 3:1 quen thuộc. Biết tỉ lệ này, ta có thể tính xác suất để một cây ở đời con mang tổ hợp allele mong muốn, từ đó quyết định cần gieo bao nhiêu hạt.\nQuy ước kiểu gene – kiểu hình ở Bảng 2 do người biên soạn đặt ra để luyện tập. Không xét đột biến và hoán vị gene.\n[Bảng 2. Quy ước kiểu hình (mô phỏng): Có alen A và bb — Vươn thân nhanh, chịu lũ; Có alen A và có alen B — Vươn thân chậm, không chịu lũ; aa (bất kì B hoặc b) — Không vươn thân, không chịu lũ.] Nguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” https://tiasang.com.vn/cac-gene-kiem-soat-chieu-cao-cua-thuc-vat-co-the-tao-ra-lua-chiu-lu-4972675.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3/16"
+    },
+    {
+     "label": "B",
+     "text": "9/16"
+    },
+    {
+     "label": "C",
+     "text": "1/16"
+    },
+    {
+     "label": "D",
+     "text": "1/4"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Cho cây AaBb tự thụ phấn. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE35KHOAHOC-Q38",
+   "passage": "HAI GENE KIỂM SOÁT CHIỀU CAO CỦA LÚA: GENE TĂNG TỐC VÀ GENE PHANH Các nhà nghiên cứu Nhật Bản đã phát hiện hai gene cùng kiểm soát chiều cao cây lúa: một gene đẩy nhanh tốc độ lớn của thân và gene còn lại hoạt động như chiếc “phanh” để kìm hãm. Cơ chế này giúp lúa nước sâu vươn thân nhanh khi bị ngập, mở ra hướng tạo giống lúa chịu lũ. Để mô phỏng, giả sử hai gene nằm trên hai cặp nhiễm sắc thể khác nhau, phân li độc lập. Alen A (tăng tốc) trội hoàn toàn so với a; alen B (phanh) trội hoàn toàn so với b. Cây có thể vươn thân vượt nước (chịu lũ) khi có ít nhất một alen A và có kiểu gene bb (mất phanh).\nChiều cao cây lúa ảnh hưởng đến khả năng chống đổ và khả năng sống sót khi ngập nước. Một số gene điều khiển chiều cao theo cách trái ngược nhau: gene tăng tốc làm thân vươn dài nhanh khi cây bị ngập để thò lá lên khỏi mặt nước, còn gene phanh hạn chế sự vươn dài để cây không cạn kiệt năng lượng. Cây sống sót qua lũ khi có sự cân bằng thích hợp giữa hai gene này.\nCác giống lúa chịu lũ thường mang allele giúp cây tiết kiệm năng lượng dự trữ khi bị ngập, rồi phục hồi nhanh khi nước rút. Để xác định vai trò của từng gene, các nhà nghiên cứu lai các dòng lúa có kiểu gene khác nhau, theo dõi chiều cao và tỉ lệ sống sau một thời gian ngập. Phân tích di truyền cho thấy tính trạng này có thể do một hoặc vài gene quy định, và kết quả phân li ở thế hệ con cho biết quy luật di truyền. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nViệc phân tích kết quả lai cần chú ý nhiều khía cạnh. Nếu hai gene nằm trên các nhiễm sắc thể khác nhau thì chúng phân li độc lập theo quy luật Mendel. Nếu tính trạng chịu tác động của cả hai gene thì tỉ lệ kiểu hình ở đời con khác với tỉ lệ 3:1 quen thuộc. Biết tỉ lệ này, ta có thể tính xác suất để một cây ở đời con mang tổ hợp allele mong muốn, từ đó quyết định cần gieo bao nhiêu hạt.\nQuy ước kiểu gene – kiểu hình ở Bảng 2 do người biên soạn đặt ra để luyện tập. Không xét đột biến và hoán vị gene.\n[Bảng 2. Quy ước kiểu hình (mô phỏng): Có alen A và bb — Vươn thân nhanh, chịu lũ; Có alen A và có alen B — Vươn thân chậm, không chịu lũ; aa (bất kì B hoặc b) — Không vươn thân, không chịu lũ.] Nguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” https://tiasang.com.vn/cac-gene-kiem-soat-chieu-cao-cua-thuc-vat-co-the-tao-ra-lua-chiu-lu-4972675.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Cây con chịu lũ chiếm tỉ lệ 3/16.",
+    "Có 2 kiểu gene quy định kiểu hình chịu lũ.",
+    "Cây con có kiểu gene AAbb chiếm tỉ lệ 1/8.",
+    "Trong số cây chịu lũ, cây thuần chủng chiếm 1/3."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Chọn ngẫu nhiên 4 cây con từ phép lai AaBb tự thụ. Xác suất có ít nhất 1 cây chịu lũ xấp xỉ",
+   "code": "DRIVE50DE35KHOAHOC-Q39",
+   "passage": "HAI GENE KIỂM SOÁT CHIỀU CAO CỦA LÚA: GENE TĂNG TỐC VÀ GENE PHANH Các nhà nghiên cứu Nhật Bản đã phát hiện hai gene cùng kiểm soát chiều cao cây lúa: một gene đẩy nhanh tốc độ lớn của thân và gene còn lại hoạt động như chiếc “phanh” để kìm hãm. Cơ chế này giúp lúa nước sâu vươn thân nhanh khi bị ngập, mở ra hướng tạo giống lúa chịu lũ. Để mô phỏng, giả sử hai gene nằm trên hai cặp nhiễm sắc thể khác nhau, phân li độc lập. Alen A (tăng tốc) trội hoàn toàn so với a; alen B (phanh) trội hoàn toàn so với b. Cây có thể vươn thân vượt nước (chịu lũ) khi có ít nhất một alen A và có kiểu gene bb (mất phanh).\nChiều cao cây lúa ảnh hưởng đến khả năng chống đổ và khả năng sống sót khi ngập nước. Một số gene điều khiển chiều cao theo cách trái ngược nhau: gene tăng tốc làm thân vươn dài nhanh khi cây bị ngập để thò lá lên khỏi mặt nước, còn gene phanh hạn chế sự vươn dài để cây không cạn kiệt năng lượng. Cây sống sót qua lũ khi có sự cân bằng thích hợp giữa hai gene này.\nCác giống lúa chịu lũ thường mang allele giúp cây tiết kiệm năng lượng dự trữ khi bị ngập, rồi phục hồi nhanh khi nước rút. Để xác định vai trò của từng gene, các nhà nghiên cứu lai các dòng lúa có kiểu gene khác nhau, theo dõi chiều cao và tỉ lệ sống sau một thời gian ngập. Phân tích di truyền cho thấy tính trạng này có thể do một hoặc vài gene quy định, và kết quả phân li ở thế hệ con cho biết quy luật di truyền. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nViệc phân tích kết quả lai cần chú ý nhiều khía cạnh. Nếu hai gene nằm trên các nhiễm sắc thể khác nhau thì chúng phân li độc lập theo quy luật Mendel. Nếu tính trạng chịu tác động của cả hai gene thì tỉ lệ kiểu hình ở đời con khác với tỉ lệ 3:1 quen thuộc. Biết tỉ lệ này, ta có thể tính xác suất để một cây ở đời con mang tổ hợp allele mong muốn, từ đó quyết định cần gieo bao nhiêu hạt.\nQuy ước kiểu gene – kiểu hình ở Bảng 2 do người biên soạn đặt ra để luyện tập. Không xét đột biến và hoán vị gene.\n[Bảng 2. Quy ước kiểu hình (mô phỏng): Có alen A và bb — Vươn thân nhanh, chịu lũ; Có alen A và có alen B — Vươn thân chậm, không chịu lũ; aa (bất kì B hoặc b) — Không vươn thân, không chịu lũ.] Nguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” https://tiasang.com.vn/cac-gene-kiem-soat-chieu-cao-cua-thuc-vat-co-the-tao-ra-lua-chiu-lu-4972675.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,19"
+    },
+    {
+     "label": "B",
+     "text": "0,44"
+    },
+    {
+     "label": "C",
+     "text": "0,75"
+    },
+    {
+     "label": "D",
+     "text": "0,56"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Lúa vươn thân: A_bb chịu lũ; A_B_ vươn chậm, không chịu lũ; aa__ không vươn thân. Cho cây chịu lũ X lai với cây Y (vươn chậm), đời con có 3/8 chịu lũ : 3/8 vươn chậm : 2/8 không vươn thân. Kiểu gene của Y là",
+   "code": "DRIVE50DE35KHOAHOC-Q40",
+   "passage": "HAI GENE KIỂM SOÁT CHIỀU CAO CỦA LÚA: GENE TĂNG TỐC VÀ GENE PHANH Các nhà nghiên cứu Nhật Bản đã phát hiện hai gene cùng kiểm soát chiều cao cây lúa: một gene đẩy nhanh tốc độ lớn của thân và gene còn lại hoạt động như chiếc “phanh” để kìm hãm. Cơ chế này giúp lúa nước sâu vươn thân nhanh khi bị ngập, mở ra hướng tạo giống lúa chịu lũ. Để mô phỏng, giả sử hai gene nằm trên hai cặp nhiễm sắc thể khác nhau, phân li độc lập. Alen A (tăng tốc) trội hoàn toàn so với a; alen B (phanh) trội hoàn toàn so với b. Cây có thể vươn thân vượt nước (chịu lũ) khi có ít nhất một alen A và có kiểu gene bb (mất phanh).\nChiều cao cây lúa ảnh hưởng đến khả năng chống đổ và khả năng sống sót khi ngập nước. Một số gene điều khiển chiều cao theo cách trái ngược nhau: gene tăng tốc làm thân vươn dài nhanh khi cây bị ngập để thò lá lên khỏi mặt nước, còn gene phanh hạn chế sự vươn dài để cây không cạn kiệt năng lượng. Cây sống sót qua lũ khi có sự cân bằng thích hợp giữa hai gene này.\nCác giống lúa chịu lũ thường mang allele giúp cây tiết kiệm năng lượng dự trữ khi bị ngập, rồi phục hồi nhanh khi nước rút. Để xác định vai trò của từng gene, các nhà nghiên cứu lai các dòng lúa có kiểu gene khác nhau, theo dõi chiều cao và tỉ lệ sống sau một thời gian ngập. Phân tích di truyền cho thấy tính trạng này có thể do một hoặc vài gene quy định, và kết quả phân li ở thế hệ con cho biết quy luật di truyền. Số liệu dưới đây là mô phỏng nhằm luyện kĩ năng phân tích.\nViệc phân tích kết quả lai cần chú ý nhiều khía cạnh. Nếu hai gene nằm trên các nhiễm sắc thể khác nhau thì chúng phân li độc lập theo quy luật Mendel. Nếu tính trạng chịu tác động của cả hai gene thì tỉ lệ kiểu hình ở đời con khác với tỉ lệ 3:1 quen thuộc. Biết tỉ lệ này, ta có thể tính xác suất để một cây ở đời con mang tổ hợp allele mong muốn, từ đó quyết định cần gieo bao nhiêu hạt.\nQuy ước kiểu gene – kiểu hình ở Bảng 2 do người biên soạn đặt ra để luyện tập. Không xét đột biến và hoán vị gene.\n[Bảng 2. Quy ước kiểu hình (mô phỏng): Có alen A và bb — Vươn thân nhanh, chịu lũ; Có alen A và có alen B — Vươn thân chậm, không chịu lũ; aa (bất kì B hoặc b) — Không vươn thân, không chịu lũ.] Nguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” https://tiasang.com.vn/cac-gene-kiem-soat-chieu-cao-cua-thuc-vat-co-the-tao-ra-lua-chiu-lu-4972675.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "AaBB"
+    },
+    {
+     "label": "B",
+     "text": "AABb"
+    },
+    {
+     "label": "C",
+     "text": "AaBb"
+    },
+    {
+     "label": "D",
+     "text": "AABB"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50-de35-khoa-hoc",
+  "short_code": "DRIVE50DE35KHOAHOC",
+  "title": "Drive TSA Đề 35 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "chế độ C",
+     "282,84 m"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "yếm khí",
+     "CH4",
+     "CO2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "liên kết thuận nghịch",
+     "60 °C",
+     "tái sử dụng"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf",
+    "correct": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "drag",
+    "correct": [
+     "500 tấn",
+     "126 tấn",
+     "205,3 tấn"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "thiên địch",
+     "sinh vật ăn thịt – con mồi",
+     "sinh học"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Phương pháp giải: Phân biệt thành phần vận tốc theo phương quan sát với độ lớn của vectơ vận tốc dòng chảy.\nLời giải: Theo mô hình, độ dịch tần Doppler đã hiệu chỉnh phụ thuộc vào thành phần vận tốc theo phương quan sát của radar. Một trạm không nhất thiết xác định được đầy đủ vectơ vận tốc dòng chảy. Khi độ dịch tần bằng không, dòng chảy vẫn có thể chuyển động theo phương vuông góc với phương quan sát. Radar đo biển có thể được lắp đặt trên bờ và quan trắc từ xa. Chọn C.",
+  "2": "Phương pháp giải: Đổi tần số từ megahertz sang hertz rồi áp dụng công thức liên hệ giữa tốc độ truyền sóng, tần số và bước sóng.\nLời giải: Tần số phát của trạm X tại vùng A: f=15×10^6 Hz Bước sóng tương ứng: λ = 3×10^8/(15×10^6) = 20 m Giá trị 15 m là bước sóng của trạm Y tại vùng A. Hai phương án còn lại xuất hiện khi sử dụng sai hệ số hoặc tần số. Chọn A.",
+  "3": "Phương pháp giải: Tính bước sóng của từng trạm, suy ra hai thành phần vận tốc từ độ dịch tần Doppler rồi tổng hợp hai thành phần vuông góc.\nLời giải: Bước sóng tại hai trạm khi khảo sát vùng B: λx = 3×10^8/(20×10^6) = 15 m λy = 3×10^8/(15×10^6) = 20 m Hai thành phần vận tốc: vx = 0,12×15/2 = 0,90 m/s vy = 0,12×20/2 = 1,20 m/s Độ lớn vận tốc tổng hợp:\nvB =√0,90² +1,20² =1,50 m/s Hai giá trị 0,90 m/s và 1,20 m/s chỉ là các thành phần vận tốc. Giá trị 2,10 m/s xuất hiện khi cộng trực tiếp hai thành phần vuông góc. Chọn D.",
+  "4": "Phương pháp giải: Xác định các thành phần vận tốc thông qua độ dịch tần và bước sóng, chú ý dấu của độ dịch tần. Tổng hợp các thành phần vận tốc để kiểm tra điều kiện cảnh báo.\nLời giải: a) Đúng. Tại vùng A, hai bước sóng tương ứng là 20 m và 15 m. vx,A = 0,08×20/2 = 0,80 m/s vy,A = 0,08×15/2 = 0,60 m/s vA =√0,80² +0,60² =1,00 m/s b) Sai. Độ dịch tần trạm X tại vùng C mang dấu âm, cho thấy thành phần vận tốc tương ứng hướng ra xa trạm X. c) Đúng. Bước sóng của cả hai trạm tại vùng C bằng 12 m. vx,C = −0,15×12/2 = −0,90 m/s Tại vùng B, vx,B =0,90 m/s. Hai thành phần có độ lớn bằng nhau nhưng ngược dấu. d) Sai. Thành phần vận tốc theo phương Y tại vùng C bằng:\nvy,C = 0,10×12/2 = 0,60 m/s\nvC =√(−0,90)2 +0,602 ≈1,08 m/s\nVận tốc tại vùng C nhỏ hơn ngưỡng cảnh báo 1,20 m/s.",
+  "5": "Phương pháp giải: Xác định đầy đủ hai vectơ vận tốc, tính hiệu các thành phần tương ứng rồi tổng hợp theo định lí Pythagore. Nhân độ lớn vectơ vận tốc tương đối với thời gian khảo sát.\nLời giải: Vectơ vận tốc tại vùng B và vùng C có các thành phần: vB = (0,90; 1,20) m/s; vC = (−0,90; 0,60) m/s Hiệu hai vectơ vận tốc: vB − vC = (1,80; 0,60) m/s Độ lớn hiệu hai vectơ vận tốc:\nvrel =√1,80² +0,60² =√3,60 m/s Thời gian khảo sát: t=20×60=1200 s Độ lớn hiệu hai vectơ độ dịch chuyển: d=1200√3,60≈2276,84 m≈2,28 km Giá trị gần 0,50 km xuất hiện khi lấy hiệu độ lớn của hai vectơ thay vì tính độ lớn của hiệu hai vectơ. Không thể bỏ qua dấu âm của thành phần vận tốc theo phương X tại vùng C.\nChọn B.",
+  "6": "Phương pháp giải: Dựa vào hiện tượng chồng chất sóng và nguyên lí bảo toàn năng lượng để phân tích cơ chế định hướng tín hiệu.\nLời giải: Điều chỉnh quan hệ pha giữa các phần tử anten có thể làm sóng tăng cường theo một hướng và suy giảm theo hướng khác. Kĩ thuật này làm thay đổi sự phân bố năng lượng trong không gian chứ không tạo thêm năng lượng. Việc thu hẹp búp sóng không làm tăng tốc độ truyền sóng điện từ và không bảo đảm loại bỏ hoàn toàn nhiễu. Chọn B.",
+  "7": "Phương pháp giải: Tính công suất điện từ sau tổn thất truyền qua môi trường rồi chia cho diện tích mặt cầu thuộc búp sóng.\nLời giải: Diện tích mặt cầu thuộc búp sóng tại khoảng cách khảo sát: A = 0,20×200² = 8000 m² Mật độ công suất: S = 0,60×12/8000 = 9,00×10^-4 W/m² Giá trị 1,50×10^-3 W/m² xuất hiện khi bỏ qua tổn thất truyền qua môi trường. Các giá trị còn lại không phù hợp với diện tích búp sóng và công suất phát. Chọn D.",
+  "8": "Phương pháp giải: Tính mật độ công suất, công suất tín hiệu thu và tỉ số tín hiệu trên nhiễu của từng chế độ, sau đó lập tỉ số.\nLời giải: Mật độ công suất của chế độ A: 0,80×20 −4 SA = 2 =5×10 W/m² 0,80×200 Mật độ công suất của chế độ C: 0,50×8 SC = =10^-3 W/m² 0,10×2002 Công suất tín hiệu thu tương ứng: Pr,A =5×10^-4 ×0,00²=1 μW Pr,C =10^-3 ×0,00²=2 μW Tỉ số tín hiệu trên nhiễu: 1 γA = =50 0,02 2 γC = =100 0,02 Do đó: γC 100 = =2 γA 50 Không thể so sánh chất lượng tín hiệu chỉ dựa trên công suất phát hoặc hệ số truyền qua môi trường. Chọn A.",
+  "9": "Phương pháp giải: Thiết lập điều kiện tỉ số tín hiệu trên nhiễu không nhỏ hơn ngưỡng quy định, suy ra khoảng cách cực đại của mỗi chế độ.\nLời giải: Tỉ số tín hiệu trên nhiễu phụ thuộc vào khoảng cách theo biểu thức: γ = a·P·Ae/(Ω·d²·Pn) Điều kiện kết nối đạt yêu cầu: γ≥50 Khoảng cách cực đại:\naPAe dmax =√ 50ΩPn\nĐổi đơn vị công suất nhiễu: Pn =0,02×10^-6 =2×10^-8 W Áp dụng cho từng chế độ: dmax,A =200 m dmax,B =√72000≈268,33 m dmax,C =√80000≈282,84 m Chế độ C cho phép khoảng cách kết nối lớn nhất mặc dù có công suất phát nhỏ nhất.",
+  "10": "Phương pháp giải: Suy ra công suất phát tối thiểu từ điều kiện tín hiệu trên nhiễu tại khoảng cách mới. So sánh công suất tối thiểu của ba chế độ rồi tính hiệu năng lượng phát ra trong cùng thời gian.\nLời giải: Điều kiện kết nối đạt yêu cầu: a·P·Ae/(Ω·d²·Pn) ≥ 50 Công suất phát tối thiểu: Pmin = 50·Ω·d²·Pn/(a·Ae) Với d=250 m và Pn =2×10^-8 W, ta có: 50·d²·Pn/Ae = 50×250²×2×10^-8/0,00² = 31,25 W Công suất phát tối thiểu của từng chế độ: Pmin,A = 31,25×0,80/0,80 = 31,25 W Pmin,B = 31,25×0,20/0,60 ≈ 10,42 W Pmin,C = 31,25×0,10/0,50 = 6,25 W Chế độ C có công suất phát tối thiểu nhỏ nhất. Năng lượng phát ra tiết kiệm được so với chế độ A: ΔE=(31,25−6,25)×120=3000 J=3,00 kJ\nPhải sử dụng các công suất đã điều chỉnh tại khoảng cách mới, không sử dụng trực tiếp công suất phát ban đầu trong bảng. Giá trị 3,75 kJ là toàn bộ năng lượng phát ra của chế độ A sau khi điều chỉnh, chưa trừ năng lượng phát ra của chế độ C. Chọn C.",
+  "11": "Phương pháp giải: Phân biệt điều kiện phân giải góc với điều kiện phát hiện nguồn dựa trên tỉ số tín hiệu trên nhiễu.\nLời giải: Giới hạn phân giải góc được xác định bởi θmin ≈λ/D. Khả năng phát hiện nguồn yếu phụ thuộc vào tỉ số q = F/σ. Tăng thời gian quan sát giúp giảm nhiễu trong mô hình nhưng không làm thay đổi bước sóng hoặc đường cơ sở cực đại. Vì vậy, phân giải được hai nguồn chưa bảo đảm phát hiện được cả hai nguồn. Chọn D.",
+  "12": "Phương pháp giải: Tính bước sóng điện từ từ tần số quan sát, đổi đường cơ sở sang mét rồi xác định giới hạn phân giải góc.\nLời giải: Bước sóng quan sát của cấu hình B: λB = 3×10^8/(1,5×10^9) = 0,20 m\nĐường cơ sở cực đại: DB = 4×10³ m Giới hạn phân giải góc: θmin,B = 0,20/4000 = 5×10^-5 rad = 50 μrad Giá trị 30 μrad ứng với cấu hình C, còn 150 μrad ứng với cấu hình A. Giá trị 75 μrad xuất hiện nếu sử dụng bước sóng của cấu hình A kết hợp với đường cơ sở của cấu hình B. Chọn B.",
+  "13": "Phương pháp giải: Kiểm tra điều kiện phân giải góc của từng cấu hình để loại phương án không phù hợp. Từ mật độ thông lượng của nguồn yếu hơn, suy ra mức nhiễu tối đa cho phép, tính số cặp anten và thời gian tích lũy tối thiểu rồi so sánh.\nLời giải: Bước 1. Tính bước sóng của ba cấu hình: λA =0,30 m; λB =0,20 m; λC =0,15 m Bước 2. Tính giới hạn phân giải góc: θmin,A = 0,30/2000 = 150 μrad θmin,B = 0,20/4000 = 50 μrad θmin,C = 0,15/5000 = 30 μrad\nHai nguồn cách nhau 60 μrad nên chỉ cấu hình B và cấu hình C có khả năng phân giải. Bước 3. Để phát hiện đồng thời hai nguồn, cần bảo đảm điều kiện tín hiệu trên nhiễu đối với nguồn yếu hơn có mật độ thông lượng 30 mJy. σmax = 30/5 = 6 mJy Bước 4. Tính số cặp anten của hai cấu hình: 9×8 KB = =36 2 16×15 KC = =120 2 Bước 5. Từ điều kiện nhiễu: 120 ≤6 √K(t/t0 ) Suy ra: t K ≥400 t0 Thời gian tích lũy tối thiểu: 400 100 tmin,B = ×1= min 36 9 400 10 tmin,C = ×1= min 120 3 Bước 6. Thời gian tiết kiệm khi lựa chọn cấu hình C: 100 10 70 Δt= − = min≈7,78 min 9 3 9 Giá trị 2,80 min xuất hiện nếu chỉ xét nguồn mạnh. Hai giá trị 11,11 min và 3,33 min là thời gian tích lũy tối thiểu riêng của từng cấu hình, không phải thời gian tiết kiệm. Chọn A.",
+  "14": "Phương pháp giải: Xác định số cặp anten, mức nhiễu tổng hợp và tỉ số tín hiệu trên nhiễu của từng nguồn tại mỗi cấu hình. Kiểm tra đồng thời điều kiện phân giải góc và điều kiện phát hiện tín hiệu; phân tích ảnh hưởng riêng của việc thay đổi thời gian tích lũy.\nLời giải: Bước 1. Giới hạn phân giải góc của ba cấu hình lần lượt là 150 μrad, 50 μrad và 30 μrad. Với khoảng cách góc giữa hai nguồn bằng 60 μrad, chỉ cấu hình B và C đáp ứng điều kiện phân giải.\nBước 2. Tính số cặp anten: 5×4 KA = =10 2 9×8 KB = =36 2 16×15 KC = =120 2 Bước 3. Tính mức nhiễu tổng hợp tại thời gian tích lũy ban đầu: 120 σA = =12 mJy √10×10 120 σB = =10 mJy √36×4 120 σC = =4 mJy √120×7,5 Bước 4. Tính tỉ số tín hiệu trên nhiễu đối với nguồn mạnh: 50 qA,m = ≈4,17 12 50 qB,m = =5 10 50 qC,m = =12,5 4 Bước 5. Tính tỉ số tín hiệu trên nhiễu đối với nguồn yếu: 30 qA,y ==2,5 12 30 qB,y = =3 10 30 qC,y = =7,5 4 a) Đúng. Cấu hình A không đạt điều kiện phân giải và tỉ số tín hiệu trên nhiễu đối với nguồn mạnh chỉ gần bằng 4,17, nhỏ hơn ngưỡng 5. b) Sai. Cấu hình B phân giải được hai nguồn và phát hiện được nguồn mạnh, nhưng không phát hiện được nguồn yếu vì qB,y =3<5.\nc) Đúng. Tỉ số giữa hai giá trị tín hiệu trên nhiễu đối với nguồn yếu là: qC,y 7,5 = =2,50 qB,y 3\nd) Sai. Để cấu hình A đủ khả năng phát hiện nguồn yếu, thời gian tích lũy cần thỏa mãn: t 10 ≥400 t0 t≥40 min\nTuy nhiên, tăng thời gian tích lũy không làm thay đổi giới hạn phân giải góc 150 μrad. Vì vậy, cấu hình A vẫn không phân giải được hai nguồn cách nhau 60 μrad.",
+  "15": "Phương pháp giải: Kiểm tra điều kiện phân giải góc của cấu hình được giữ nguyên đường cơ sở và tần số. Từ tổng thời gian cho phép, xác định thời gian tích lũy tối đa cho mỗi trường, suy ra số cặp anten tối thiểu và giải bất phương trình theo số anten nguyên. Sau khi xác định số anten tối thiểu, tính lại thời gian tích lũy thực sự cần thiết và cộng toàn bộ thời gian chuẩn bị.\nLời giải: Bước 1. Kiểm tra điều kiện phân giải góc của cấu hình B sau khi thiết kế lại: λ = 3×10^8/(1,5×10^9) = 0,20 m θmin = 0,20/4000 = 50 μrad Do 50 μrad<60 μrad nên điều kiện phân giải hai nguồn được đáp ứng. Bước 2. Tổng thời gian chuẩn bị cho tất cả các trường quan sát: Tcb =4×1=4 min Thời gian tích lũy tối đa dành cho mỗi trường: 20−4 tmax = =4 min 4\nBước 3. Điều kiện phát hiện nguồn yếu: F q= ≥5 σ Suy ra mức nhiễu tối đa cho phép: 30 σ≤ =6 mJy 5 Bước 4. Từ mô hình giảm nhiễu theo số cặp anten và thời gian tích lũy: 120 ≤6 √K(t/t0 ) t K ≥400 t0 Để thời gian tích lũy không vượt quá 4 min, số cặp anten phải thỏa mãn: 400 K≥ =100 4 Bước 5. Suy ra điều kiện đối với số anten: N(N−1) ≥100 2 N2 −N−200≥0 Vì số anten là số nguyên dương: 1+√801 N≥ ≈14,65 2 Do đó, số anten tối thiểu là N=15. Kiểm tra hai giá trị nguyên liên tiếp: 14×13 K14 = =91<100 2 15×14 K15 = =105≥100 2 Bước 6. Với số anten tối thiểu vừa xác định, thời gian tích lũy ngắn nhất cho mỗi trường bằng: 400 80 tmin = ×1= min 105 21 Bước 7. Tính tổng thời gian thực hiện tất cả các trường, bao gồm thời gian chuẩn bị: 80 404 T=4 (+1) = min≈19,24 min 21 21 Tổng thời gian nhỏ hơn giới hạn 20 min nên phương án sử dụng 15 anten đáp ứng đầy đủ yêu cầu. Phương án 14 anten vượt quá thời gian cho phép. Phương án 16 anten khả thi nhưng không sử dụng số anten tối thiểu.\nGiá trị 15,24 min chỉ tính tổng thời gian tích lũy tín hiệu, chưa tính thời gian chuẩn bị của các trường quan sát. Chọn C.",
+  "16": "Phương pháp giải: Đối chiếu cơ chế đầu tư và thanh toán của ESCO, không nhầm mô hình này với việc bán thiết bị hoặc trợ cấp nhiên liệu.\nLời giải: Theo bài viết, EGreen đầu tư và lắp đặt máy phát, sau đó cung cấp điện cho trang trại theo hợp đồng 3–5 năm. Trang trại trả tiền điện định kỳ nên không cần tự thu xếp toàn bộ vốn đầu tư ban đầu. Chọn D.",
+  "17": "Phương pháp giải: Lấy thể tích biogas nhân với phần trăm methane theo thể tích.\nLời giải: V(CH4 ) = 210×58/100= 121,8 m³ /ngày. Không lấy 58% của khối lượng chất thải; dữ liệu phần trăm trong bảng là phần trăm thể tích khí. Chọn B.",
+  "18": "Phương pháp giải: Tính thể tích methane trước, sau đó nhân với nhiệt trị và hiệu suất chuyển đổi thành điện.\nLời giải: V(CH4 ) = 180×0,60= 108 m³ /ngày. E= 108×9,94×0,3²= 343,5264 kWh/ngày ≈ 343,5 kWh/ngày. Chỉ phần methane được tính theo nhiệt trị đã cho; hiệu suất 32% phải được nhân vào năng lượng hóa học. Chọn A.",
+  "19": "Phương pháp giải: Tính phần thể tích methane từ tỉ lệ phần trăm; với H2S, dùng (nồng độ trước lọc − nồng độ sau lọc)/nồng độ trước lọc.\nLời giải: a) Đúng. 180×0,60= 108 m³ CH4 /ngày. b) Đúng. (2000−20)/2000×100%= 99%. c) Sai. R mới có tỉ lệ methane thấp nhất, bằng 58%; S đạt 64%. d) Đúng. Với cùng thể tích biogas, phần methane của S là 64%, lớn hơn 60% của P.",
+  "20": "Phương pháp giải: Liên hệ điều kiện tạo biogas với phản ứng phân hủy hữu cơ và phản ứng cháy hoàn toàn của methane.\nLời giải: {1} là yếm khí, vì quá trình tạo biogas diễn ra khi thiếu oxygen. {2} là CH4 , thành phần cháy được chủ yếu của biogas. {3} là CO2 , sản phẩm của phản ứng cháy hoàn toàn methane cùng với H2 O.",
+  "21": "Phương pháp giải: Phân biệt điều kiện hấp thụ, điều kiện giải phóng và khoảng thời gian gắn với số liệu 20 kg CO2 .\nLời giải: Bài viết nêu COF-999 hấp thụ CO2 ở nhiệt độ phòng nhờ các nhóm amin, sau đó được gia nhiệt đến khoảng 60 °C để giải phóng khí. Mốc 20 kg ứng với một năm và vật liệu có thể được tái sử dụng; đây không phải lượng hấp thụ trong một chu kỳ. Chọn C.",
+  "22": "Phương pháp giải: Nhân khối lượng vật liệu với dung lượng hấp phụ mỗi chu kỳ và số chu kỳ; sau đó đổi gam thành kilogam.\nLời giải: m(CO2 ) = 250×0,90×100= 22 500 g = 22,5 kg/năm. Không nhân thêm hệ số 1000; kết quả phép nhân ban đầu có đơn vị gam CO2 . Chọn A.",
+  "23": "Phương pháp giải: Tính lượng hấp phụ riêng trong năm bằng dung lượng mỗi chu kỳ nhân số chu kỳ, rồi lấy tỉ số R/S.\nLời giải: Mẫu R: 0,75×120 = 90 g CO2 /(g vật liệu·năm). Mẫu S: 0,65×100 = 65 g CO2 /(g vật liệu·năm). Tỉ số = 90/65=1,3846... ≈ 1,38. Chọn D.",
+  "24": "Phương pháp giải: Tính lượng hấp phụ năm từ khối lượng, dung lượng mỗi chu kỳ và số chu kỳ; đồng thời đối chiếu vai trò của bước gia nhiệt.\nLời giải: a) Đúng. 200×1,00×100= 20 000 g = 20 kg/năm. b) Đúng. Với mẫu R, 0,75×120 = 90 g CO2 /(g vật liệu·năm).\nc) Sai. Khi khối lượng vật liệu tăng gấp đôi và các thông số khác giữ nguyên, lượng CO2 hấp phụ cũng tăng gấp đôi, từ 26 kg lên 52 kg/năm. d) Đúng. Bước gia nhiệt khoảng 60 °C giải phóng CO2 đã giữ và cho phép vật liệu được tái sử dụng.",
+  "25": "Phương pháp giải: Xác định vai trò của nhóm amin, nhiệt độ giải hấp và khả năng tái sinh vật liệu.\nLời giải: {1} là liên kết thuận nghịch giữa nhóm amin và CO2 . {2} là 60 °C, nhiệt độ được nêu trong bài để giải phóng CO2 . {3} là tái sử dụng, vì sau khi giải phóng CO2 , vật liệu có thể tiếp tục tham gia chu trình mới.",
+  "26": "Phương pháp giải: Phân biệt hiệu suất danh nghĩa của thiết bị với hiệu quả thực tế khi vận hành trong điều kiện cụ thể.\nLời giải: Bài viết cho rằng không thể bê nguyên si công nghệ từ nước ngoài; cần nghiên cứu, nội địa hóa và điều chỉnh theo hạ tầng, điều kiện khai thác và năng lực vận hành trong nước. Giá thiết bị hoặc hiệu suất công bố riêng lẻ không đủ để bảo đảm hiệu quả thực tế. Chọn B.",
+  "27": "Phương pháp giải: Tính điện năng mỗi ngày của từng nhà máy bằng khối lượng bã mía nhân suất điện, sau đó lấy hiệu.\nLời giải: Nhà máy P: 800×110=88 000 kWh/ngày. Nhà máy R: 900×300=270 000 kWh/ngày. Độ chênh lệch = 270 000−88 000=182 000 kWh/ngày.\nChọn C.",
+  "28": "Phương pháp giải: Từ sản lượng điện suy ra lượng bã mía ẩm; tiếp tục hiệu chỉnh độ ẩm, xác định cellulose trong chất khô và dùng tỉ lệ mol của phương trình cháy.\nLời giải: a) Đúng. m(bã mía) = 90 000/300=300 tấn. b) Sai. Nhà máy R có độ ẩm 50%, nên chất khô = 300×(1−0,50)= 150 tấn, không phải 180 tấn. c) Đúng. m(cellulose) = 150×0,38=57 tấn. d) Đúng. Một mol mắt xích cellulose tạo 6 mol CO2 ; m(CO2 ) = 57×(6×44)/162= 92,888... tấn ≈ 92,9 tấn.",
+  "29": "Phương pháp giải: Tính lượng bã mía từ suất điện; chuyển khối lượng ẩm thành chất khô, lấy phần cellulose rồi quy đổi theo tỉ lệ 6 mol CO2 trên 1 mol mắt xích cellulose.\nLời giải: {1}: m(bã mía ẩm) = 60 000/120=500 tấn. Chất khô = 500×(1−0,40)= 300 tấn. {2}: m(cellulose) = 300×0,4²= 126 tấn. Theo phương trình, 162 g cellulose tạo 6×44 = 264 g CO2 . {3}: m(CO2 ) = 126×264/162= 205,333... tấn ≈ 205,3 tấn.",
+  "30": "Phương pháp giải: Từ sản lượng điện và suất điện suy ra lượng bã mía cần dùng; loại phần nước, xác định khối lượng cellulose rồi dùng tỉ lệ mol trong phương trình cháy.\nLời giải: Khối lượng bã mía cần dùng: m = 105 000/350=300 tấn.\n300 tấn nhỏ hơn 600 tấn bã mía sẵn có trong ngày, nên lượng nhiên liệu này đáp ứng mục tiêu điện. Khối lượng chất khô: 300×(1−0,35)= 195 tấn. Khối lượng cellulose: 195×0,45= 87,75 tấn = 87,75 × 106 g. n(C6 H10 O5 ) = 87,75 × 106/162 = 541 666,67 mol. Theo phương trình, n(CO2 ) = 6×541 666,67=3,25 × 106 mol. m(CO2 ) = 3,25 × 106 × 44=143 × 106 g = 143,0 tấn. Không dùng trực tiếp 300 tấn bã mía làm khối lượng cellulose: phải trừ độ ẩm rồi mới lấy 45% cellulose trong chất khô. Chọn D.",
+  "31": "Phương pháp giải: Nhớ khái niệm thiên địch trong kiểm soát sinh học.\nLời giải: Thiên địch ăn hoặc kí sinh sinh vật gây hại, kiểm soát số lượng chúng. Đây là cơ sở của biện pháp đấu tranh sinh học. Chọn A.",
+  "32": "Phương pháp giải: Tỉ lệ bị tiêu diệt = (số rệp đầu − số rệp sau)/số rệp đầu.\nLời giải: (400−160)/400= 0,6= 60%. 40% là tỉ lệ rệp còn lại. Chọn B.",
+  "33": "Phương pháp giải: Xác định quan hệ sinh thái và loại biện pháp phòng trừ.\nLời giải: {1}: chúng kiểm soát sâu hại. {2}: kiến vàng ăn rệp. {3}: dùng sinh vật để kiểm soát sinh vật gây hại.",
+  "34": "Phương pháp giải: Tính tỉ số và phần trăm chênh lệch.\nLời giải: a) Đúng. 300/40=7,5. b) Đúng. 23/12≈1,92, cao hơn khoảng 92%. c) Đúng. (400−380)/400=5%. d) Sai. Chỉ 5% bị tiêu diệt.",
+  "35": "Phương pháp giải: Phân biệt tương quan với nhân quả: cần thí nghiệm thao tác một yếu tố.\nLời giải: Bảng chỉ cho thấy hai vườn khác nhau về nhiều yếu tố (giun đất, nước ngấm, thực vật...).\nĐể quy cho thiên địch phải thay đổi riêng yếu tố đó và giữ nguyên các yếu tố khác. Số rệp ban đầu bằng nhau không loại trừ các khác biệt khác. Chọn A.",
+  "36": "Phương pháp giải: Đọc quy ước ở Bảng 2.\nLời giải: AAbb có alen A (tăng tốc) và không có alen B (phanh). Vì vậy thân vươn nhanh theo quy ước. Chọn B.",
+  "37": "Phương pháp giải: Tách riêng từng cặp gene rồi nhân vì phân li độc lập.\nLời giải: P(có alen A) = 3/4; P(bb) = 1/4. Chịu lũ: 3/4×1/4=3/16. Chọn A.",
+  "38": "Phương pháp giải: Kiểu hình chịu lũ gồm các kiểu gene AAbb và Aabb.\nLời giải: a) Đúng. 3/16. b) Đúng. AAbb và Aabb. c) Sai. AAbb = 1/4×1/4=1/16. d) Đúng. (1/16)/(3/16)=1/3.",
+  "39": "Phương pháp giải: P(ít nhất một) = 1 − P(không có cây nào).\nLời giải: Xác suất một cây không chịu lũ: 13/16=0,8125. P(không có cây nào) = 0,81254 ≈0,436. P(ít nhất một) = 1−0,436≈0,56. Chọn D.",
+  "40": "Phương pháp giải: Tách từng cặp gene: tỉ lệ aa = 2/8=1/4 và tỉ lệ bb trong nhóm A_ cho biết kiểu gene bố mẹ.\nLời giải: aa = 2/8=1/4 ⇒ cả hai cây đều Aa. A_ = 3/4 ⇒ chịu lũ A_bb : vươn chậm A_B_ = 3/8 : 3/8=1 : 1. bb : B_ = 1 : 1 ⇒ phép lai bb × Bb. X (chịu lũ) có bb nên X = Aabb và Y có Bb. Y vươn chậm (A_B_) ⇒ Y = AaBb. Chọn C."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 35 (ILP), phần Tư duy Khoa học ghép Lý+Hóa+Sinh",
+  "nguon_mon": {
+   "vat_ly": "Câu 1–15 (Vật lý Câu 01–15 nguồn)",
+   "hoa_hoc": "Câu 16–30 (Hóa học Câu 01–15 nguồn)",
+   "sinh_hoc": "Câu 31–40 (Sinh học Câu 01–10 nguồn)"
+  },
+  "file_goc": [
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/vat-ly/de.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/hoa-hoc/de.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": [
+   "8fa53f1ded5e238f9c77be6682df62d4",
+   "436f0f38793de3049d5f89059916901d",
+   "d4f8f3a2b4199ca5cfc651e89ce958e5"
+  ],
+  "file_dap_an": [
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/vat-ly/loi-giai.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/hoa-hoc/loi-giai.pdf",
+   "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-35/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": [
+   "410064c769adaba289baa0add6958db8",
+   "e50d1d5cc18d8ab24d096f9ad71726cf",
+   "af2f0f9dcafb899225bf0be3ce7cea85"
+  ],
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "chua_phan_bien_doc_lap": true,
+  "dap_an_loi_giai": "Đáp án + lời giải từ loi-giai.pdf từng môn, đã kiểm nhất quán đáp án–phương án/bank–kết luận lời giải; chưa phản biện độc lập",
+  "ghi_chu": [
+   "Đánh số lại 1–40: Lý 1–15, Hóa 16–30, Sinh 31–40; ngữ liệu chung lặp vào passage từng câu thuộc cụm.",
+   "Bảng/Hình mô tả chữ đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); Hình 1–3 Hóa là biểu đồ cột trùng số liệu cột tương ứng của bảng, đã đọc render trang gốc.",
+   "Số liệu bảng/mô hình trong ngữ liệu do người biên soạn giả định (nguồn ghi rõ), không phải kết quả bài báo Tia Sáng dẫn kèm.",
+   "Không tách Toán Đề 35 (trùng Thực chiến Đề 05 theo quy ước); Khoa học đã dedupe kỹ vs pool live gồm thuc-chien-de05-khoa-hoc."
+  ],
+  "dedupe": "Đối chiếu body_ratio (stem+options) ≥ 0,6 vs pool live assets/data/tsa/ section=sci (1511 câu, gồm thuc-chien-de05-khoa-hoc) bằng helpers doi-chieu-trung.py: 0/40 câu trùng."
+ }
+}

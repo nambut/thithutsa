@@ -1,0 +1,1365 @@
+{
+ "id": "drive50-de28-khoa-hoc",
+ "examId": "drive50de28khoahoc",
+ "code": "DRIVE50DE28KHOAHOC",
+ "name": "Drive TSA Đề 28 (ILP) — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 25,
+  "drag": 7,
+  "tf": 8
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây là chính xác về việc xác định độ dẫn nhiệt của vật liệu?",
+   "code": "DRIVE50DE28KHOAHOC-Q01",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Vật lí — Ngữ liệu 01):\nĐỘ DẪN NHIỆT CỦA VẬT LIỆU VÀ ĐIỆN TRỞ NHIỆT TIẾP XÚC\nĐộ dẫn nhiệt là một thông số quan trọng khi đánh giá khả năng truyền nhiệt của vật liệu. Việc xác định chính xác đại lượng này có ý nghĩa đối với quá trình thiết kế thiết bị công nghiệp, linh kiện điện tử và các hệ thống sử dụng năng lượng. Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3 đã triển khai thiết bị đo độ dẫn nhiệt sử dụng kỹ thuật nguồn phẳng quá độ cải tiến, gọi tắt là MTPS. Kỹ thuật này cho phép khảo sát đặc tính nhiệt của nhiều loại vật liệu thông qua đáp ứng nhiệt tại vùng tiếp xúc giữa cảm biến và mẫu.\nĐể tìm hiểu ảnh hưởng của điều kiện tiếp xúc đến kết quả xác định độ dẫn nhiệt, nhóm học sinh xây dựng một thí nghiệm bổ sung dựa trên quá trình dẫn nhiệt ổn định qua tấm vật liệu phẳng. Tấm vật liệu có chiều dày d, diện tích truyền nhiệt S và hệ số dẫn nhiệt k.\nNếu bỏ qua ảnh hưởng của vùng tiếp xúc, công suất truyền nhiệt qua tấm vật liệu được xác định bởi: P = kSΔT/d.\nTrong thực tế, sự tiếp xúc không hoàn hảo giữa mẫu và các bộ phận của thiết bị có thể gây ra độ chênh lệch nhiệt độ bổ sung. Gọi r0 là tổng điện trở nhiệt tiếp xúc tính trên một đơn vị diện tích của hai mặt ngoài. Khi đó, điện trở nhiệt trên một đơn vị diện tích của toàn bộ hệ thống là: r = r0 + d/k. Công suất truyền nhiệt qua hệ thống được xác định bằng: P = SΔT/r.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Thí nghiệm dẫn nhiệt ổn định, mô hình điện trở nhiệt tiếp xúc và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Thí nghiệm này không phải quy trình đo MTPS thực tế.\n[Bảng 1: Số liệu giả định của thí nghiệm dẫn nhiệt ổn định. Điện trở nhiệt tiếp xúc của thiết bị không đổi giữa các phép đo. Cột: Phép đo | Vật liệu | d (mm) | S (m2) | P (W) | ΔT (K). Hàng: 1 | A | 20 | 0,10 | 40 | 24; 2 | A | 40 | 0,10 | 40 | 44; 3 | B | 30 | 0,10 | 40 | 16; 4 | C | 10 | 0,10 | 20 | 12.]\nKhi ghép nhiều lớp vật liệu có cùng diện tích theo phương truyền nhiệt, điện trở nhiệt của các lớp được cộng lại. Trong mô hình đang xét, bỏ qua điện trở nhiệt tại các mặt tiếp xúc bên trong giữa những lớp vật liệu; chỉ tính điện trở nhiệt tiếp xúc tại hai mặt ngoài của toàn bộ hệ thống: r_tổng = r0 + Σ(d_i/k_i).\nNhờ thực hiện nhiều phép đo với các mẫu cùng vật liệu nhưng khác chiều dày, nhóm nghiên cứu có thể tách ảnh hưởng của điện trở nhiệt tiếp xúc khỏi đặc tính dẫn nhiệt thực sự của vật liệu. Giả sử các hệ số dẫn nhiệt không thay đổi trong khoảng nhiệt độ khảo sát và không có thất thoát nhiệt qua các mặt bên.\nNguồn tham khảo: Tia Sáng: “Xác định hệ số truyền nhiệt của vật liệu bằng kỹ thuật MTPS” (4/12/2019). https://tiasang.com.vn/xac-dinh-he-so-truyen-nhiet-cua-vat-lieu-bang-ky-thuat-mtps-5023711.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai mẫu có cùng công suất truyền nhiệt chắc chắn được chế tạo từ cùng một vật liệu."
+    },
+    {
+     "label": "B",
+     "text": "Điện trở nhiệt tiếp xúc là một đặc tính nội tại của vật liệu và luôn tỉ lệ thuận với chiều dày mẫu."
+    },
+    {
+     "label": "C",
+     "text": "Có thể sử dụng nhiều mẫu cùng vật liệu nhưng khác chiều dày để tách ảnh hưởng của điện trở nhiệt tiếp xúc."
+    },
+    {
+     "label": "D",
+     "text": "Vật liệu có hệ số dẫn nhiệt lớn hơn luôn truyền công suất nhiệt nhỏ hơn nếu các điều kiện khác không đổi."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng dữ liệu của phép đo 1 và phép đo 2, xác định hệ số dẫn nhiệt thực sự của vật liệu A.",
+   "code": "DRIVE50DE28KHOAHOC-Q02",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Vật lí — Ngữ liệu 01):\nĐỘ DẪN NHIỆT CỦA VẬT LIỆU VÀ ĐIỆN TRỞ NHIỆT TIẾP XÚC\nĐộ dẫn nhiệt là một thông số quan trọng khi đánh giá khả năng truyền nhiệt của vật liệu. Việc xác định chính xác đại lượng này có ý nghĩa đối với quá trình thiết kế thiết bị công nghiệp, linh kiện điện tử và các hệ thống sử dụng năng lượng. Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3 đã triển khai thiết bị đo độ dẫn nhiệt sử dụng kỹ thuật nguồn phẳng quá độ cải tiến, gọi tắt là MTPS. Kỹ thuật này cho phép khảo sát đặc tính nhiệt của nhiều loại vật liệu thông qua đáp ứng nhiệt tại vùng tiếp xúc giữa cảm biến và mẫu.\nĐể tìm hiểu ảnh hưởng của điều kiện tiếp xúc đến kết quả xác định độ dẫn nhiệt, nhóm học sinh xây dựng một thí nghiệm bổ sung dựa trên quá trình dẫn nhiệt ổn định qua tấm vật liệu phẳng. Tấm vật liệu có chiều dày d, diện tích truyền nhiệt S và hệ số dẫn nhiệt k.\nNếu bỏ qua ảnh hưởng của vùng tiếp xúc, công suất truyền nhiệt qua tấm vật liệu được xác định bởi: P = kSΔT/d.\nTrong thực tế, sự tiếp xúc không hoàn hảo giữa mẫu và các bộ phận của thiết bị có thể gây ra độ chênh lệch nhiệt độ bổ sung. Gọi r0 là tổng điện trở nhiệt tiếp xúc tính trên một đơn vị diện tích của hai mặt ngoài. Khi đó, điện trở nhiệt trên một đơn vị diện tích của toàn bộ hệ thống là: r = r0 + d/k. Công suất truyền nhiệt qua hệ thống được xác định bằng: P = SΔT/r.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Thí nghiệm dẫn nhiệt ổn định, mô hình điện trở nhiệt tiếp xúc và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Thí nghiệm này không phải quy trình đo MTPS thực tế.\n[Bảng 1: Số liệu giả định của thí nghiệm dẫn nhiệt ổn định. Điện trở nhiệt tiếp xúc của thiết bị không đổi giữa các phép đo. Cột: Phép đo | Vật liệu | d (mm) | S (m2) | P (W) | ΔT (K). Hàng: 1 | A | 20 | 0,10 | 40 | 24; 2 | A | 40 | 0,10 | 40 | 44; 3 | B | 30 | 0,10 | 40 | 16; 4 | C | 10 | 0,10 | 20 | 12.]\nKhi ghép nhiều lớp vật liệu có cùng diện tích theo phương truyền nhiệt, điện trở nhiệt của các lớp được cộng lại. Trong mô hình đang xét, bỏ qua điện trở nhiệt tại các mặt tiếp xúc bên trong giữa những lớp vật liệu; chỉ tính điện trở nhiệt tiếp xúc tại hai mặt ngoài của toàn bộ hệ thống: r_tổng = r0 + Σ(d_i/k_i).\nNhờ thực hiện nhiều phép đo với các mẫu cùng vật liệu nhưng khác chiều dày, nhóm nghiên cứu có thể tách ảnh hưởng của điện trở nhiệt tiếp xúc khỏi đặc tính dẫn nhiệt thực sự của vật liệu. Giả sử các hệ số dẫn nhiệt không thay đổi trong khoảng nhiệt độ khảo sát và không có thất thoát nhiệt qua các mặt bên.\nNguồn tham khảo: Tia Sáng: “Xác định hệ số truyền nhiệt của vật liệu bằng kỹ thuật MTPS” (4/12/2019). https://tiasang.com.vn/xac-dinh-he-so-truyen-nhiet-cua-vat-lieu-bang-ky-thuat-mtps-5023711.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,40 W/(m⋅K)."
+    },
+    {
+     "label": "B",
+     "text": "0,33 W/(m⋅K)."
+    },
+    {
+     "label": "C",
+     "text": "0,20 W/(m⋅K)."
+    },
+    {
+     "label": "D",
+     "text": "0,80 W/(m⋅K)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "drag",
+   "text": "Sử dụng các kết quả trong Bảng 1 để xác định hệ số dẫn nhiệt của vật liệu B và vật liệu C. Kéo thả các phương án thích hợp vào chỗ trống.\nSau khi hiệu chỉnh điện trở nhiệt tiếp xúc của thiết bị, hệ số dẫn nhiệt của vật liệu B bằng [[1]], còn hệ số dẫn nhiệt của vật liệu C bằng [[2]].",
+   "code": "DRIVE50DE28KHOAHOC-Q03",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Vật lí — Ngữ liệu 01):\nĐỘ DẪN NHIỆT CỦA VẬT LIỆU VÀ ĐIỆN TRỞ NHIỆT TIẾP XÚC\nĐộ dẫn nhiệt là một thông số quan trọng khi đánh giá khả năng truyền nhiệt của vật liệu. Việc xác định chính xác đại lượng này có ý nghĩa đối với quá trình thiết kế thiết bị công nghiệp, linh kiện điện tử và các hệ thống sử dụng năng lượng. Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3 đã triển khai thiết bị đo độ dẫn nhiệt sử dụng kỹ thuật nguồn phẳng quá độ cải tiến, gọi tắt là MTPS. Kỹ thuật này cho phép khảo sát đặc tính nhiệt của nhiều loại vật liệu thông qua đáp ứng nhiệt tại vùng tiếp xúc giữa cảm biến và mẫu.\nĐể tìm hiểu ảnh hưởng của điều kiện tiếp xúc đến kết quả xác định độ dẫn nhiệt, nhóm học sinh xây dựng một thí nghiệm bổ sung dựa trên quá trình dẫn nhiệt ổn định qua tấm vật liệu phẳng. Tấm vật liệu có chiều dày d, diện tích truyền nhiệt S và hệ số dẫn nhiệt k.\nNếu bỏ qua ảnh hưởng của vùng tiếp xúc, công suất truyền nhiệt qua tấm vật liệu được xác định bởi: P = kSΔT/d.\nTrong thực tế, sự tiếp xúc không hoàn hảo giữa mẫu và các bộ phận của thiết bị có thể gây ra độ chênh lệch nhiệt độ bổ sung. Gọi r0 là tổng điện trở nhiệt tiếp xúc tính trên một đơn vị diện tích của hai mặt ngoài. Khi đó, điện trở nhiệt trên một đơn vị diện tích của toàn bộ hệ thống là: r = r0 + d/k. Công suất truyền nhiệt qua hệ thống được xác định bằng: P = SΔT/r.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Thí nghiệm dẫn nhiệt ổn định, mô hình điện trở nhiệt tiếp xúc và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Thí nghiệm này không phải quy trình đo MTPS thực tế.\n[Bảng 1: Số liệu giả định của thí nghiệm dẫn nhiệt ổn định. Điện trở nhiệt tiếp xúc của thiết bị không đổi giữa các phép đo. Cột: Phép đo | Vật liệu | d (mm) | S (m2) | P (W) | ΔT (K). Hàng: 1 | A | 20 | 0,10 | 40 | 24; 2 | A | 40 | 0,10 | 40 | 44; 3 | B | 30 | 0,10 | 40 | 16; 4 | C | 10 | 0,10 | 20 | 12.]\nKhi ghép nhiều lớp vật liệu có cùng diện tích theo phương truyền nhiệt, điện trở nhiệt của các lớp được cộng lại. Trong mô hình đang xét, bỏ qua điện trở nhiệt tại các mặt tiếp xúc bên trong giữa những lớp vật liệu; chỉ tính điện trở nhiệt tiếp xúc tại hai mặt ngoài của toàn bộ hệ thống: r_tổng = r0 + Σ(d_i/k_i).\nNhờ thực hiện nhiều phép đo với các mẫu cùng vật liệu nhưng khác chiều dày, nhóm nghiên cứu có thể tách ảnh hưởng của điện trở nhiệt tiếp xúc khỏi đặc tính dẫn nhiệt thực sự của vật liệu. Giả sử các hệ số dẫn nhiệt không thay đổi trong khoảng nhiệt độ khảo sát và không có thất thoát nhiệt qua các mặt bên.\nNguồn tham khảo: Tia Sáng: “Xác định hệ số truyền nhiệt của vật liệu bằng kỹ thuật MTPS” (4/12/2019). https://tiasang.com.vn/xac-dinh-he-so-truyen-nhiet-cua-vat-lieu-bang-ky-thuat-mtps-5023711.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,00 W/(m⋅K)",
+    "0,20 W/(m⋅K)",
+    "0,75 W/(m⋅K)",
+    "0,40 W/(m⋅K)"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào các thông số trong Bảng 1 và mô hình dẫn nhiệt của ngữ liệu, xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q04",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Vật lí — Ngữ liệu 01):\nĐỘ DẪN NHIỆT CỦA VẬT LIỆU VÀ ĐIỆN TRỞ NHIỆT TIẾP XÚC\nĐộ dẫn nhiệt là một thông số quan trọng khi đánh giá khả năng truyền nhiệt của vật liệu. Việc xác định chính xác đại lượng này có ý nghĩa đối với quá trình thiết kế thiết bị công nghiệp, linh kiện điện tử và các hệ thống sử dụng năng lượng. Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3 đã triển khai thiết bị đo độ dẫn nhiệt sử dụng kỹ thuật nguồn phẳng quá độ cải tiến, gọi tắt là MTPS. Kỹ thuật này cho phép khảo sát đặc tính nhiệt của nhiều loại vật liệu thông qua đáp ứng nhiệt tại vùng tiếp xúc giữa cảm biến và mẫu.\nĐể tìm hiểu ảnh hưởng của điều kiện tiếp xúc đến kết quả xác định độ dẫn nhiệt, nhóm học sinh xây dựng một thí nghiệm bổ sung dựa trên quá trình dẫn nhiệt ổn định qua tấm vật liệu phẳng. Tấm vật liệu có chiều dày d, diện tích truyền nhiệt S và hệ số dẫn nhiệt k.\nNếu bỏ qua ảnh hưởng của vùng tiếp xúc, công suất truyền nhiệt qua tấm vật liệu được xác định bởi: P = kSΔT/d.\nTrong thực tế, sự tiếp xúc không hoàn hảo giữa mẫu và các bộ phận của thiết bị có thể gây ra độ chênh lệch nhiệt độ bổ sung. Gọi r0 là tổng điện trở nhiệt tiếp xúc tính trên một đơn vị diện tích của hai mặt ngoài. Khi đó, điện trở nhiệt trên một đơn vị diện tích của toàn bộ hệ thống là: r = r0 + d/k. Công suất truyền nhiệt qua hệ thống được xác định bằng: P = SΔT/r.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Thí nghiệm dẫn nhiệt ổn định, mô hình điện trở nhiệt tiếp xúc và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Thí nghiệm này không phải quy trình đo MTPS thực tế.\n[Bảng 1: Số liệu giả định của thí nghiệm dẫn nhiệt ổn định. Điện trở nhiệt tiếp xúc của thiết bị không đổi giữa các phép đo. Cột: Phép đo | Vật liệu | d (mm) | S (m2) | P (W) | ΔT (K). Hàng: 1 | A | 20 | 0,10 | 40 | 24; 2 | A | 40 | 0,10 | 40 | 44; 3 | B | 30 | 0,10 | 40 | 16; 4 | C | 10 | 0,10 | 20 | 12.]\nKhi ghép nhiều lớp vật liệu có cùng diện tích theo phương truyền nhiệt, điện trở nhiệt của các lớp được cộng lại. Trong mô hình đang xét, bỏ qua điện trở nhiệt tại các mặt tiếp xúc bên trong giữa những lớp vật liệu; chỉ tính điện trở nhiệt tiếp xúc tại hai mặt ngoài của toàn bộ hệ thống: r_tổng = r0 + Σ(d_i/k_i).\nNhờ thực hiện nhiều phép đo với các mẫu cùng vật liệu nhưng khác chiều dày, nhóm nghiên cứu có thể tách ảnh hưởng của điện trở nhiệt tiếp xúc khỏi đặc tính dẫn nhiệt thực sự của vật liệu. Giả sử các hệ số dẫn nhiệt không thay đổi trong khoảng nhiệt độ khảo sát và không có thất thoát nhiệt qua các mặt bên.\nNguồn tham khảo: Tia Sáng: “Xác định hệ số truyền nhiệt của vật liệu bằng kỹ thuật MTPS” (4/12/2019). https://tiasang.com.vn/xac-dinh-he-so-truyen-nhiet-cua-vat-lieu-bang-ky-thuat-mtps-5023711.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Với các mẫu có cùng chiều dày, diện tích và độ chênh lệch nhiệt độ, vật liệu B truyền công suất nhiệt lớn hơn vật liệu A.",
+    "Điện trở nhiệt tổng cộng của phép đo 2 bằng đúng hai lần điện trở nhiệt tổng cộng của phép đo 1.",
+    "Nếu bỏ qua điện trở nhiệt tiếp xúc khi xử lí phép đo 3 thì hệ số dẫn nhiệt tính được của vật liệu B thấp hơn giá trị thực đúng 25%.",
+    "Nếu tăng chiều dày mẫu C trong phép đo 4 lên gấp hai lần, đồng thời giữ nguyên diện tích và độ chênh lệch nhiệt độ, công suất truyền nhiệt giảm còn đúng một nửa."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu ghép một tấm vật liệu B có chiều dày như phép đo 3 với một tấm vật liệu C có chiều dày như phép đo 4. Hai tấm có cùng diện tích và được đặt nối tiếp theo phương truyền nhiệt. Giữ độ chênh lệch nhiệt độ giữa hai mặt ngoài của thiết bị bằng độ chênh lệch nhiệt độ trong phép đo 2. Điện trở nhiệt tiếp xúc được tính theo mô hình trong ngữ liệu. Công suất truyền nhiệt qua hệ thống và độ chênh lệch nhiệt độ giữa hai mặt của riêng lớp vật liệu C lần lượt bằng bao nhiêu? Làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE28KHOAHOC-Q05",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Vật lí — Ngữ liệu 01):\nĐỘ DẪN NHIỆT CỦA VẬT LIỆU VÀ ĐIỆN TRỞ NHIỆT TIẾP XÚC\nĐộ dẫn nhiệt là một thông số quan trọng khi đánh giá khả năng truyền nhiệt của vật liệu. Việc xác định chính xác đại lượng này có ý nghĩa đối với quá trình thiết kế thiết bị công nghiệp, linh kiện điện tử và các hệ thống sử dụng năng lượng. Trung tâm Kỹ thuật Tiêu chuẩn Đo lường Chất lượng 3 đã triển khai thiết bị đo độ dẫn nhiệt sử dụng kỹ thuật nguồn phẳng quá độ cải tiến, gọi tắt là MTPS. Kỹ thuật này cho phép khảo sát đặc tính nhiệt của nhiều loại vật liệu thông qua đáp ứng nhiệt tại vùng tiếp xúc giữa cảm biến và mẫu.\nĐể tìm hiểu ảnh hưởng của điều kiện tiếp xúc đến kết quả xác định độ dẫn nhiệt, nhóm học sinh xây dựng một thí nghiệm bổ sung dựa trên quá trình dẫn nhiệt ổn định qua tấm vật liệu phẳng. Tấm vật liệu có chiều dày d, diện tích truyền nhiệt S và hệ số dẫn nhiệt k.\nNếu bỏ qua ảnh hưởng của vùng tiếp xúc, công suất truyền nhiệt qua tấm vật liệu được xác định bởi: P = kSΔT/d.\nTrong thực tế, sự tiếp xúc không hoàn hảo giữa mẫu và các bộ phận của thiết bị có thể gây ra độ chênh lệch nhiệt độ bổ sung. Gọi r0 là tổng điện trở nhiệt tiếp xúc tính trên một đơn vị diện tích của hai mặt ngoài. Khi đó, điện trở nhiệt trên một đơn vị diện tích của toàn bộ hệ thống là: r = r0 + d/k. Công suất truyền nhiệt qua hệ thống được xác định bằng: P = SΔT/r.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Thí nghiệm dẫn nhiệt ổn định, mô hình điện trở nhiệt tiếp xúc và toàn bộ số liệu trong bảng do người biên soạn xây dựng. Thí nghiệm này không phải quy trình đo MTPS thực tế.\n[Bảng 1: Số liệu giả định của thí nghiệm dẫn nhiệt ổn định. Điện trở nhiệt tiếp xúc của thiết bị không đổi giữa các phép đo. Cột: Phép đo | Vật liệu | d (mm) | S (m2) | P (W) | ΔT (K). Hàng: 1 | A | 20 | 0,10 | 40 | 24; 2 | A | 40 | 0,10 | 40 | 44; 3 | B | 30 | 0,10 | 40 | 16; 4 | C | 10 | 0,10 | 20 | 12.]\nKhi ghép nhiều lớp vật liệu có cùng diện tích theo phương truyền nhiệt, điện trở nhiệt của các lớp được cộng lại. Trong mô hình đang xét, bỏ qua điện trở nhiệt tại các mặt tiếp xúc bên trong giữa những lớp vật liệu; chỉ tính điện trở nhiệt tiếp xúc tại hai mặt ngoài của toàn bộ hệ thống: r_tổng = r0 + Σ(d_i/k_i).\nNhờ thực hiện nhiều phép đo với các mẫu cùng vật liệu nhưng khác chiều dày, nhóm nghiên cứu có thể tách ảnh hưởng của điện trở nhiệt tiếp xúc khỏi đặc tính dẫn nhiệt thực sự của vật liệu. Giả sử các hệ số dẫn nhiệt không thay đổi trong khoảng nhiệt độ khảo sát và không có thất thoát nhiệt qua các mặt bên.\nNguồn tham khảo: Tia Sáng: “Xác định hệ số truyền nhiệt của vật liệu bằng kỹ thuật MTPS” (4/12/2019). https://tiasang.com.vn/xac-dinh-he-so-truyen-nhiet-cua-vat-lieu-bang-ky-thuat-mtps-5023711.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "44,00 W và 22,00 K."
+    },
+    {
+     "label": "B",
+     "text": "55,00 W và 27,50 K."
+    },
+    {
+     "label": "C",
+     "text": "48,89 W và 19,56 K."
+    },
+    {
+     "label": "D",
+     "text": "48,89 W và 24,44 K."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây về việc sử dụng dây dẫn siêu dẫn là chính xác?",
+   "code": "DRIVE50DE28KHOAHOC-Q06",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Vật lí — Ngữ liệu 02):\nVẬT LIỆU SIÊU DẪN VÀ CHI PHÍ NĂNG LƯỢNG DUY TRÌ NHIỆT ĐỘ THẤP\nNăm 1911, trong quá trình nghiên cứu tính chất của kim loại ở nhiệt độ rất thấp, nhà vật lí Heike Kamerlingh Onnes phát hiện điện trở của thủy ngân giảm đột ngột về không khi mẫu được làm lạnh đến một nhiệt độ xác định. Hiện tượng này được gọi là siêu dẫn. Khám phá của Onnes mở ra hướng nghiên cứu mới về vật liệu và tạo tiền đề cho nhiều ứng dụng như nam châm siêu dẫn, thiết bị cộng hưởng từ và truyền tải điện năng.\nMột vật liệu chỉ duy trì được trạng thái siêu dẫn trong những điều kiện nhất định về nhiệt độ, dòng điện và từ trường. Trong bài toán đơn giản dưới đây, bỏ qua ảnh hưởng của từ trường ngoài. Gọi Tc là nhiệt độ tới hạn và Ic là dòng điện tới hạn của dây dẫn ở nhiệt độ vận hành T.\nNhóm nghiên cứu sử dụng mô hình gần đúng tuyến tính cho dòng điện tới hạn: Ic = I0(1 − T/Tc). Trong đó, I0 là tham số đặc trưng của dây dẫn. Dây được coi là ở trạng thái siêu dẫn nếu đồng thời thỏa mãn T < Tc và I ≤ Ic. Khi ở trạng thái siêu dẫn, điện trở của dây bằng không. Nếu không thỏa mãn điều kiện trên, dây chuyển sang trạng thái dẫn điện thông thường với điện trở Rn.\nMặc dù dây siêu dẫn không gây tổn hao Joule trong trạng thái siêu dẫn, hệ thống vẫn phải tiêu thụ điện năng để duy trì nhiệt độ thấp. Gọi Ph là công suất nhiệt truyền từ môi trường vào vùng lạnh. Công suất nhiệt do hiệu ứng Joule phát sinh trong dây là: PJ = I^2·R. Hệ số làm lạnh K được định nghĩa là tỉ số giữa công suất nhiệt được lấy khỏi vùng lạnh và công suất điện cấp cho máy làm lạnh: K = (Ph + PJ)/P_lạnh.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình dòng điện tới hạn tuyến tính, đặc tính dây dẫn, hệ số làm lạnh và toàn bộ số liệu trong bảng là giả định. Các thông số không đại diện cho một loại vật liệu siêu dẫn thương mại cụ thể.\n[Bảng 2: Thông số giả định của bốn hệ thống dây dẫn siêu dẫn. Điện trở ở trạng thái thông thường của mỗi dây là Rn = 0,05 Ω. Dòng điện khảo sát ban đầu là 40 A. Dây đồng dùng để đối chứng có điện trở Rd = 0,20 Ω và không cần máy làm lạnh. Cột: Dây dẫn | Tc (K) | I0 (A) | T (K) | Ph (W) | K. Hàng: A | 10 | 100 | 4 | 2 | 0,05; B | 20 | 80 | 10 | 6 | 0,10; C | 40 | 100 | 20 | 12 | 0,25; D | 80 | 120 | 60 | 12 | 0,50.]\nTổng công suất điện phụ thêm cần thiết để bù tổn hao trên dây và vận hành máy làm lạnh được xác định bằng P_phụ = PJ + P_lạnh. Trong mỗi cấu hình, giả sử máy làm lạnh đủ khả năng duy trì nhiệt độ đã cho và hệ số làm lạnh không đổi. Do đó, lợi ích năng lượng của hệ thống siêu dẫn phải được đánh giá dựa trên toàn bộ hệ thống chứ không chỉ riêng điện trở của dây.\nNguồn tham khảo: Tia Sáng: “Kamerlingh Onnes: Người khám phá hiện tượng siêu dẫn” (8/10/2021). https://tiasang.com.vn/kamerlingh-onnes-nguoi-kham-pha-hien-tuong-sieu-dan-5029613.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ cần nhiệt độ thấp hơn nhiệt độ tới hạn thì dây luôn ở trạng thái siêu dẫn, bất kể cường độ dòng điện."
+    },
+    {
+     "label": "B",
+     "text": "Dây ở trạng thái siêu dẫn không gây tổn hao Joule nhưng hệ thống vẫn có thể tiêu thụ điện năng để duy trì nhiệt độ thấp."
+    },
+    {
+     "label": "C",
+     "text": "Dây có nhiệt độ tới hạn lớn nhất chắc chắn truyền được dòng điện lớn nhất ở nhiệt độ vận hành đã cho."
+    },
+    {
+     "label": "D",
+     "text": "Mọi hệ thống sử dụng dây siêu dẫn đều tiêu thụ ít điện năng hơn hệ thống sử dụng dây dẫn thông thường."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở nhiệt độ vận hành đã cho trong Bảng 2, dòng điện tới hạn của dây A và dây D lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE28KHOAHOC-Q07",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Vật lí — Ngữ liệu 02):\nVẬT LIỆU SIÊU DẪN VÀ CHI PHÍ NĂNG LƯỢNG DUY TRÌ NHIỆT ĐỘ THẤP\nNăm 1911, trong quá trình nghiên cứu tính chất của kim loại ở nhiệt độ rất thấp, nhà vật lí Heike Kamerlingh Onnes phát hiện điện trở của thủy ngân giảm đột ngột về không khi mẫu được làm lạnh đến một nhiệt độ xác định. Hiện tượng này được gọi là siêu dẫn. Khám phá của Onnes mở ra hướng nghiên cứu mới về vật liệu và tạo tiền đề cho nhiều ứng dụng như nam châm siêu dẫn, thiết bị cộng hưởng từ và truyền tải điện năng.\nMột vật liệu chỉ duy trì được trạng thái siêu dẫn trong những điều kiện nhất định về nhiệt độ, dòng điện và từ trường. Trong bài toán đơn giản dưới đây, bỏ qua ảnh hưởng của từ trường ngoài. Gọi Tc là nhiệt độ tới hạn và Ic là dòng điện tới hạn của dây dẫn ở nhiệt độ vận hành T.\nNhóm nghiên cứu sử dụng mô hình gần đúng tuyến tính cho dòng điện tới hạn: Ic = I0(1 − T/Tc). Trong đó, I0 là tham số đặc trưng của dây dẫn. Dây được coi là ở trạng thái siêu dẫn nếu đồng thời thỏa mãn T < Tc và I ≤ Ic. Khi ở trạng thái siêu dẫn, điện trở của dây bằng không. Nếu không thỏa mãn điều kiện trên, dây chuyển sang trạng thái dẫn điện thông thường với điện trở Rn.\nMặc dù dây siêu dẫn không gây tổn hao Joule trong trạng thái siêu dẫn, hệ thống vẫn phải tiêu thụ điện năng để duy trì nhiệt độ thấp. Gọi Ph là công suất nhiệt truyền từ môi trường vào vùng lạnh. Công suất nhiệt do hiệu ứng Joule phát sinh trong dây là: PJ = I^2·R. Hệ số làm lạnh K được định nghĩa là tỉ số giữa công suất nhiệt được lấy khỏi vùng lạnh và công suất điện cấp cho máy làm lạnh: K = (Ph + PJ)/P_lạnh.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình dòng điện tới hạn tuyến tính, đặc tính dây dẫn, hệ số làm lạnh và toàn bộ số liệu trong bảng là giả định. Các thông số không đại diện cho một loại vật liệu siêu dẫn thương mại cụ thể.\n[Bảng 2: Thông số giả định của bốn hệ thống dây dẫn siêu dẫn. Điện trở ở trạng thái thông thường của mỗi dây là Rn = 0,05 Ω. Dòng điện khảo sát ban đầu là 40 A. Dây đồng dùng để đối chứng có điện trở Rd = 0,20 Ω và không cần máy làm lạnh. Cột: Dây dẫn | Tc (K) | I0 (A) | T (K) | Ph (W) | K. Hàng: A | 10 | 100 | 4 | 2 | 0,05; B | 20 | 80 | 10 | 6 | 0,10; C | 40 | 100 | 20 | 12 | 0,25; D | 80 | 120 | 60 | 12 | 0,50.]\nTổng công suất điện phụ thêm cần thiết để bù tổn hao trên dây và vận hành máy làm lạnh được xác định bằng P_phụ = PJ + P_lạnh. Trong mỗi cấu hình, giả sử máy làm lạnh đủ khả năng duy trì nhiệt độ đã cho và hệ số làm lạnh không đổi. Do đó, lợi ích năng lượng của hệ thống siêu dẫn phải được đánh giá dựa trên toàn bộ hệ thống chứ không chỉ riêng điện trở của dây.\nNguồn tham khảo: Tia Sáng: “Kamerlingh Onnes: Người khám phá hiện tượng siêu dẫn” (8/10/2021). https://tiasang.com.vn/kamerlingh-onnes-nguoi-kham-pha-hien-tuong-sieu-dan-5029613.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "40 A và 90 A."
+    },
+    {
+     "label": "B",
+     "text": "60 A và 90 A."
+    },
+    {
+     "label": "C",
+     "text": "40 A và 30 A."
+    },
+    {
+     "label": "D",
+     "text": "60 A và 30 A."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các hệ thống dây dẫn ở nhiệt độ vận hành và cường độ dòng điện khảo sát ban đầu trong Bảng 2. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q08",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Vật lí — Ngữ liệu 02):\nVẬT LIỆU SIÊU DẪN VÀ CHI PHÍ NĂNG LƯỢNG DUY TRÌ NHIỆT ĐỘ THẤP\nNăm 1911, trong quá trình nghiên cứu tính chất của kim loại ở nhiệt độ rất thấp, nhà vật lí Heike Kamerlingh Onnes phát hiện điện trở của thủy ngân giảm đột ngột về không khi mẫu được làm lạnh đến một nhiệt độ xác định. Hiện tượng này được gọi là siêu dẫn. Khám phá của Onnes mở ra hướng nghiên cứu mới về vật liệu và tạo tiền đề cho nhiều ứng dụng như nam châm siêu dẫn, thiết bị cộng hưởng từ và truyền tải điện năng.\nMột vật liệu chỉ duy trì được trạng thái siêu dẫn trong những điều kiện nhất định về nhiệt độ, dòng điện và từ trường. Trong bài toán đơn giản dưới đây, bỏ qua ảnh hưởng của từ trường ngoài. Gọi Tc là nhiệt độ tới hạn và Ic là dòng điện tới hạn của dây dẫn ở nhiệt độ vận hành T.\nNhóm nghiên cứu sử dụng mô hình gần đúng tuyến tính cho dòng điện tới hạn: Ic = I0(1 − T/Tc). Trong đó, I0 là tham số đặc trưng của dây dẫn. Dây được coi là ở trạng thái siêu dẫn nếu đồng thời thỏa mãn T < Tc và I ≤ Ic. Khi ở trạng thái siêu dẫn, điện trở của dây bằng không. Nếu không thỏa mãn điều kiện trên, dây chuyển sang trạng thái dẫn điện thông thường với điện trở Rn.\nMặc dù dây siêu dẫn không gây tổn hao Joule trong trạng thái siêu dẫn, hệ thống vẫn phải tiêu thụ điện năng để duy trì nhiệt độ thấp. Gọi Ph là công suất nhiệt truyền từ môi trường vào vùng lạnh. Công suất nhiệt do hiệu ứng Joule phát sinh trong dây là: PJ = I^2·R. Hệ số làm lạnh K được định nghĩa là tỉ số giữa công suất nhiệt được lấy khỏi vùng lạnh và công suất điện cấp cho máy làm lạnh: K = (Ph + PJ)/P_lạnh.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình dòng điện tới hạn tuyến tính, đặc tính dây dẫn, hệ số làm lạnh và toàn bộ số liệu trong bảng là giả định. Các thông số không đại diện cho một loại vật liệu siêu dẫn thương mại cụ thể.\n[Bảng 2: Thông số giả định của bốn hệ thống dây dẫn siêu dẫn. Điện trở ở trạng thái thông thường của mỗi dây là Rn = 0,05 Ω. Dòng điện khảo sát ban đầu là 40 A. Dây đồng dùng để đối chứng có điện trở Rd = 0,20 Ω và không cần máy làm lạnh. Cột: Dây dẫn | Tc (K) | I0 (A) | T (K) | Ph (W) | K. Hàng: A | 10 | 100 | 4 | 2 | 0,05; B | 20 | 80 | 10 | 6 | 0,10; C | 40 | 100 | 20 | 12 | 0,25; D | 80 | 120 | 60 | 12 | 0,50.]\nTổng công suất điện phụ thêm cần thiết để bù tổn hao trên dây và vận hành máy làm lạnh được xác định bằng P_phụ = PJ + P_lạnh. Trong mỗi cấu hình, giả sử máy làm lạnh đủ khả năng duy trì nhiệt độ đã cho và hệ số làm lạnh không đổi. Do đó, lợi ích năng lượng của hệ thống siêu dẫn phải được đánh giá dựa trên toàn bộ hệ thống chứ không chỉ riêng điện trở của dây.\nNguồn tham khảo: Tia Sáng: “Kamerlingh Onnes: Người khám phá hiện tượng siêu dẫn” (8/10/2021). https://tiasang.com.vn/kamerlingh-onnes-nguoi-kham-pha-hien-tuong-sieu-dan-5029613.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Dây B chuyển sang trạng thái dẫn điện thông thường vì dòng điện khảo sát bằng dòng điện tới hạn của dây.",
+    "Dây A và dây C đều ở trạng thái siêu dẫn.",
+    "Tổng công suất điện phụ thêm của hệ thống sử dụng dây A bằng 40 W.",
+    "Hệ thống sử dụng dây D tiêu thụ công suất điện phụ thêm bằng 24 W."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "So sánh hệ thống sử dụng dây siêu dẫn C với hệ thống sử dụng dây đồng đối chứng ở cùng cường độ dòng điện khảo sát ban đầu. Kéo thả các phương án thích hợp vào chỗ trống.\nTổng công suất điện phụ thêm của hệ thống sử dụng dây C bằng [[1]]. So với công suất điện tổn hao trên dây đồng đối chứng, công suất điện phụ thêm của hệ thống này giảm [[2]].",
+   "code": "DRIVE50DE28KHOAHOC-Q09",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Vật lí — Ngữ liệu 02):\nVẬT LIỆU SIÊU DẪN VÀ CHI PHÍ NĂNG LƯỢNG DUY TRÌ NHIỆT ĐỘ THẤP\nNăm 1911, trong quá trình nghiên cứu tính chất của kim loại ở nhiệt độ rất thấp, nhà vật lí Heike Kamerlingh Onnes phát hiện điện trở của thủy ngân giảm đột ngột về không khi mẫu được làm lạnh đến một nhiệt độ xác định. Hiện tượng này được gọi là siêu dẫn. Khám phá của Onnes mở ra hướng nghiên cứu mới về vật liệu và tạo tiền đề cho nhiều ứng dụng như nam châm siêu dẫn, thiết bị cộng hưởng từ và truyền tải điện năng.\nMột vật liệu chỉ duy trì được trạng thái siêu dẫn trong những điều kiện nhất định về nhiệt độ, dòng điện và từ trường. Trong bài toán đơn giản dưới đây, bỏ qua ảnh hưởng của từ trường ngoài. Gọi Tc là nhiệt độ tới hạn và Ic là dòng điện tới hạn của dây dẫn ở nhiệt độ vận hành T.\nNhóm nghiên cứu sử dụng mô hình gần đúng tuyến tính cho dòng điện tới hạn: Ic = I0(1 − T/Tc). Trong đó, I0 là tham số đặc trưng của dây dẫn. Dây được coi là ở trạng thái siêu dẫn nếu đồng thời thỏa mãn T < Tc và I ≤ Ic. Khi ở trạng thái siêu dẫn, điện trở của dây bằng không. Nếu không thỏa mãn điều kiện trên, dây chuyển sang trạng thái dẫn điện thông thường với điện trở Rn.\nMặc dù dây siêu dẫn không gây tổn hao Joule trong trạng thái siêu dẫn, hệ thống vẫn phải tiêu thụ điện năng để duy trì nhiệt độ thấp. Gọi Ph là công suất nhiệt truyền từ môi trường vào vùng lạnh. Công suất nhiệt do hiệu ứng Joule phát sinh trong dây là: PJ = I^2·R. Hệ số làm lạnh K được định nghĩa là tỉ số giữa công suất nhiệt được lấy khỏi vùng lạnh và công suất điện cấp cho máy làm lạnh: K = (Ph + PJ)/P_lạnh.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình dòng điện tới hạn tuyến tính, đặc tính dây dẫn, hệ số làm lạnh và toàn bộ số liệu trong bảng là giả định. Các thông số không đại diện cho một loại vật liệu siêu dẫn thương mại cụ thể.\n[Bảng 2: Thông số giả định của bốn hệ thống dây dẫn siêu dẫn. Điện trở ở trạng thái thông thường của mỗi dây là Rn = 0,05 Ω. Dòng điện khảo sát ban đầu là 40 A. Dây đồng dùng để đối chứng có điện trở Rd = 0,20 Ω và không cần máy làm lạnh. Cột: Dây dẫn | Tc (K) | I0 (A) | T (K) | Ph (W) | K. Hàng: A | 10 | 100 | 4 | 2 | 0,05; B | 20 | 80 | 10 | 6 | 0,10; C | 40 | 100 | 20 | 12 | 0,25; D | 80 | 120 | 60 | 12 | 0,50.]\nTổng công suất điện phụ thêm cần thiết để bù tổn hao trên dây và vận hành máy làm lạnh được xác định bằng P_phụ = PJ + P_lạnh. Trong mỗi cấu hình, giả sử máy làm lạnh đủ khả năng duy trì nhiệt độ đã cho và hệ số làm lạnh không đổi. Do đó, lợi ích năng lượng của hệ thống siêu dẫn phải được đánh giá dựa trên toàn bộ hệ thống chứ không chỉ riêng điện trở của dây.\nNguồn tham khảo: Tia Sáng: “Kamerlingh Onnes: Người khám phá hiện tượng siêu dẫn” (8/10/2021). https://tiasang.com.vn/kamerlingh-onnes-nguoi-kham-pha-hien-tuong-sieu-dan-5029613.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "48 W",
+    "85%",
+    "12 W",
+    "15%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu muốn truyền dòng điện có cường độ bằng dòng điện tới hạn của dây C tại nhiệt độ vận hành trong Bảng 2. Trong bốn hệ thống, nhóm chỉ lựa chọn hệ thống có dây ở trạng thái siêu dẫn và có tổng công suất điện phụ thêm nhỏ nhất. Các nhiệt độ vận hành và thông số làm lạnh không thay đổi. Hệ thống tối ưu và phần trăm công suất điện giảm được so với tổn hao trên dây đồng đối chứng lần lượt là gì?",
+   "code": "DRIVE50DE28KHOAHOC-Q10",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Vật lí — Ngữ liệu 02):\nVẬT LIỆU SIÊU DẪN VÀ CHI PHÍ NĂNG LƯỢNG DUY TRÌ NHIỆT ĐỘ THẤP\nNăm 1911, trong quá trình nghiên cứu tính chất của kim loại ở nhiệt độ rất thấp, nhà vật lí Heike Kamerlingh Onnes phát hiện điện trở của thủy ngân giảm đột ngột về không khi mẫu được làm lạnh đến một nhiệt độ xác định. Hiện tượng này được gọi là siêu dẫn. Khám phá của Onnes mở ra hướng nghiên cứu mới về vật liệu và tạo tiền đề cho nhiều ứng dụng như nam châm siêu dẫn, thiết bị cộng hưởng từ và truyền tải điện năng.\nMột vật liệu chỉ duy trì được trạng thái siêu dẫn trong những điều kiện nhất định về nhiệt độ, dòng điện và từ trường. Trong bài toán đơn giản dưới đây, bỏ qua ảnh hưởng của từ trường ngoài. Gọi Tc là nhiệt độ tới hạn và Ic là dòng điện tới hạn của dây dẫn ở nhiệt độ vận hành T.\nNhóm nghiên cứu sử dụng mô hình gần đúng tuyến tính cho dòng điện tới hạn: Ic = I0(1 − T/Tc). Trong đó, I0 là tham số đặc trưng của dây dẫn. Dây được coi là ở trạng thái siêu dẫn nếu đồng thời thỏa mãn T < Tc và I ≤ Ic. Khi ở trạng thái siêu dẫn, điện trở của dây bằng không. Nếu không thỏa mãn điều kiện trên, dây chuyển sang trạng thái dẫn điện thông thường với điện trở Rn.\nMặc dù dây siêu dẫn không gây tổn hao Joule trong trạng thái siêu dẫn, hệ thống vẫn phải tiêu thụ điện năng để duy trì nhiệt độ thấp. Gọi Ph là công suất nhiệt truyền từ môi trường vào vùng lạnh. Công suất nhiệt do hiệu ứng Joule phát sinh trong dây là: PJ = I^2·R. Hệ số làm lạnh K được định nghĩa là tỉ số giữa công suất nhiệt được lấy khỏi vùng lạnh và công suất điện cấp cho máy làm lạnh: K = (Ph + PJ)/P_lạnh.\nNgữ liệu được biên tập từ bài báo Tia Sáng. Mô hình dòng điện tới hạn tuyến tính, đặc tính dây dẫn, hệ số làm lạnh và toàn bộ số liệu trong bảng là giả định. Các thông số không đại diện cho một loại vật liệu siêu dẫn thương mại cụ thể.\n[Bảng 2: Thông số giả định của bốn hệ thống dây dẫn siêu dẫn. Điện trở ở trạng thái thông thường của mỗi dây là Rn = 0,05 Ω. Dòng điện khảo sát ban đầu là 40 A. Dây đồng dùng để đối chứng có điện trở Rd = 0,20 Ω và không cần máy làm lạnh. Cột: Dây dẫn | Tc (K) | I0 (A) | T (K) | Ph (W) | K. Hàng: A | 10 | 100 | 4 | 2 | 0,05; B | 20 | 80 | 10 | 6 | 0,10; C | 40 | 100 | 20 | 12 | 0,25; D | 80 | 120 | 60 | 12 | 0,50.]\nTổng công suất điện phụ thêm cần thiết để bù tổn hao trên dây và vận hành máy làm lạnh được xác định bằng P_phụ = PJ + P_lạnh. Trong mỗi cấu hình, giả sử máy làm lạnh đủ khả năng duy trì nhiệt độ đã cho và hệ số làm lạnh không đổi. Do đó, lợi ích năng lượng của hệ thống siêu dẫn phải được đánh giá dựa trên toàn bộ hệ thống chứ không chỉ riêng điện trở của dây.\nNguồn tham khảo: Tia Sáng: “Kamerlingh Onnes: Người khám phá hiện tượng siêu dẫn” (8/10/2021). https://tiasang.com.vn/kamerlingh-onnes-nguoi-kham-pha-hien-tuong-sieu-dan-5029613.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ thống A; giảm 92%."
+    },
+    {
+     "label": "B",
+     "text": "Hệ thống B; giảm 88%."
+    },
+    {
+     "label": "C",
+     "text": "Hệ thống C; giảm 90,4%."
+    },
+    {
+     "label": "D",
+     "text": "Hệ thống D; giảm 95,2%."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây mô tả chính xác khả năng phát điện của một môđun nhiệt điện?",
+   "code": "DRIVE50DE28KHOAHOC-Q11",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Vật lí — Ngữ liệu 03):\nHIỆU ỨNG SEEBECK VÀ TỐI ƯU HÓA HỆ THỐNG PHÁT ĐIỆN TỪ NHIỆT THẢI\nHiệu ứng nhiệt điện cho phép chuyển đổi trực tiếp một phần năng lượng nhiệt thành điện năng. Trong cuộc trao đổi với Tia Sáng về công trình nghiên cứu được trao Giải thưởng Tạ Quang Bửu năm 2024, TS. Nguyễn Thị Kim Thanh đã đề cập đến vai trò của hiệu ứng Seebeck và tiềm năng cải thiện đặc tính truyền dẫn nhiệt điện thông qua nghiên cứu các linh kiện có kích thước nanômét.\nKhi tồn tại sự chênh lệch nhiệt độ giữa hai đầu của một phần tử nhiệt điện thích hợp, một hiệu điện thế có thể xuất hiện. Đây là cơ sở để chế tạo cảm biến nhiệt độ và các thiết bị phát điện khai thác nhiệt thải. Trong mô hình đơn giản, một môđun nhiệt điện được coi như nguồn điện có suất điện động E và điện trở trong r.\nSuất điện động của môđun được xác định bởi: E = αΔT. Trong đó, α là hệ số Seebeck hiệu dụng của toàn bộ môđun và ΔT là độ chênh lệch nhiệt độ giữa hai mặt nóng và lạnh.\nKhi nối môđun với điện trở tải R, cường độ dòng điện và hiệu điện thế trên tải được xác định bằng: I = E/(R + r); U = IR. Công suất điện hữu ích trên tải là: P = I^2·R. Với độ chênh lệch nhiệt độ được duy trì không đổi, công suất cực đại của nguồn đạt được khi điện trở tải bằng điện trở trong: R = r; Pmax = E^2/(4r).\nNgữ liệu được biên tập từ bài báo Tia Sáng.\n[Bảng 3: Thông số đo giả định của bốn môđun nhiệt điện. Công suất nhiệt đầu vào tại điểm vận hành trong bảng là Ph. Trong các bài toán mô phỏng, độ chênh lệch nhiệt độ tối đa cho phép của mỗi môđun là 100 K; hệ thống điều khiển phụ trợ tiêu thụ 0,25 W; thời gian khảo sát năng lượng là 10 min. Cột: Môđun | ΔT (K) | E (V) | R (Ω) | U (V) | Ph (W). Hàng: A | 100 | 2,0 | 2 | 1,0 | 20; B | 80 | 2,4 | 4 | 1,6 | 30; C | 60 | 1,2 | 1 | 0,4 | 10; D | 100 | 3,0 | 3 | 1,5 | 40.]\nKhi mắc các môđun nối tiếp cùng chiều phát điện, suất điện động tổng cộng bằng tổng suất điện động của các môđun và điện trở trong tổng cộng bằng tổng điện trở trong tương ứng. Giả sử các hệ số Seebeck và điện trở trong không đổi trong phạm vi nhiệt độ khảo sát.\nHiệu suất chuyển đổi tại một điểm vận hành bằng tỉ số giữa công suất điện hữu ích trên tải và công suất nhiệt đầu vào. Công suất cực đại và hiệu suất cực đại không nhất thiết đạt được tại cùng một điều kiện thực tế. Do đó, việc lựa chọn môđun cần xét đồng thời đặc tính nguồn điện, điều kiện nhiệt và đặc điểm của tải.\nNguồn tham khảo: Tia Sáng: “TS. Nguyễn Thị Kim Thanh: 17 năm theo đuổi hiệu ứng Kondo” (11/6/2024). https://tiasang.com.vn/ts-nguyen-thi-kim-thanh-17-nam-theo-duoi-hieu-ung-kondo-4967239.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Một môđun có suất điện động lớn hơn chắc chắn cung cấp công suất lớn hơn cho mọi điện trở tải."
+    },
+    {
+     "label": "B",
+     "text": "Công suất điện hữu ích của môđun phụ thuộc vào cả đặc tính của môđun, độ chênh lệch nhiệt độ và điện trở tải."
+    },
+    {
+     "label": "C",
+     "text": "Môđun nhiệt điện luôn tạo ra điện năng ngay cả khi hai mặt có cùng nhiệt độ."
+    },
+    {
+     "label": "D",
+     "text": "Khi mạch ngoài hở, môđun đạt công suất điện hữu ích cực đại vì hiệu điện thế bằng suất điện động."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Sử dụng dữ liệu của môđun B trong Bảng 3, xác định hệ số Seebeck hiệu dụng và điện trở trong của môđun.",
+   "code": "DRIVE50DE28KHOAHOC-Q12",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Vật lí — Ngữ liệu 03):\nHIỆU ỨNG SEEBECK VÀ TỐI ƯU HÓA HỆ THỐNG PHÁT ĐIỆN TỪ NHIỆT THẢI\nHiệu ứng nhiệt điện cho phép chuyển đổi trực tiếp một phần năng lượng nhiệt thành điện năng. Trong cuộc trao đổi với Tia Sáng về công trình nghiên cứu được trao Giải thưởng Tạ Quang Bửu năm 2024, TS. Nguyễn Thị Kim Thanh đã đề cập đến vai trò của hiệu ứng Seebeck và tiềm năng cải thiện đặc tính truyền dẫn nhiệt điện thông qua nghiên cứu các linh kiện có kích thước nanômét.\nKhi tồn tại sự chênh lệch nhiệt độ giữa hai đầu của một phần tử nhiệt điện thích hợp, một hiệu điện thế có thể xuất hiện. Đây là cơ sở để chế tạo cảm biến nhiệt độ và các thiết bị phát điện khai thác nhiệt thải. Trong mô hình đơn giản, một môđun nhiệt điện được coi như nguồn điện có suất điện động E và điện trở trong r.\nSuất điện động của môđun được xác định bởi: E = αΔT. Trong đó, α là hệ số Seebeck hiệu dụng của toàn bộ môđun và ΔT là độ chênh lệch nhiệt độ giữa hai mặt nóng và lạnh.\nKhi nối môđun với điện trở tải R, cường độ dòng điện và hiệu điện thế trên tải được xác định bằng: I = E/(R + r); U = IR. Công suất điện hữu ích trên tải là: P = I^2·R. Với độ chênh lệch nhiệt độ được duy trì không đổi, công suất cực đại của nguồn đạt được khi điện trở tải bằng điện trở trong: R = r; Pmax = E^2/(4r).\nNgữ liệu được biên tập từ bài báo Tia Sáng.\n[Bảng 3: Thông số đo giả định của bốn môđun nhiệt điện. Công suất nhiệt đầu vào tại điểm vận hành trong bảng là Ph. Trong các bài toán mô phỏng, độ chênh lệch nhiệt độ tối đa cho phép của mỗi môđun là 100 K; hệ thống điều khiển phụ trợ tiêu thụ 0,25 W; thời gian khảo sát năng lượng là 10 min. Cột: Môđun | ΔT (K) | E (V) | R (Ω) | U (V) | Ph (W). Hàng: A | 100 | 2,0 | 2 | 1,0 | 20; B | 80 | 2,4 | 4 | 1,6 | 30; C | 60 | 1,2 | 1 | 0,4 | 10; D | 100 | 3,0 | 3 | 1,5 | 40.]\nKhi mắc các môđun nối tiếp cùng chiều phát điện, suất điện động tổng cộng bằng tổng suất điện động của các môđun và điện trở trong tổng cộng bằng tổng điện trở trong tương ứng. Giả sử các hệ số Seebeck và điện trở trong không đổi trong phạm vi nhiệt độ khảo sát.\nHiệu suất chuyển đổi tại một điểm vận hành bằng tỉ số giữa công suất điện hữu ích trên tải và công suất nhiệt đầu vào. Công suất cực đại và hiệu suất cực đại không nhất thiết đạt được tại cùng một điều kiện thực tế. Do đó, việc lựa chọn môđun cần xét đồng thời đặc tính nguồn điện, điều kiện nhiệt và đặc điểm của tải.\nNguồn tham khảo: Tia Sáng: “TS. Nguyễn Thị Kim Thanh: 17 năm theo đuổi hiệu ứng Kondo” (11/6/2024). https://tiasang.com.vn/ts-nguyen-thi-kim-thanh-17-nam-theo-duoi-hieu-ung-kondo-4967239.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,020 V/K và 2 Ω."
+    },
+    {
+     "label": "B",
+     "text": "0,030 V/K và 4 Ω."
+    },
+    {
+     "label": "C",
+     "text": "0,030 V/K và 2 Ω."
+    },
+    {
+     "label": "D",
+     "text": "0,020 V/K và 6 Ω."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhóm nghiên cứu mắc nối tiếp cùng chiều phát điện hai môđun A và B, đồng thời duy trì độ chênh lệch nhiệt độ của mỗi môđun như Bảng 3. Điện trở tải chung được lựa chọn sao cho hệ thống nối tiếp đạt công suất điện hữu ích cực đại. Khi tính hiệu suất của hệ thống nối tiếp tại điểm vận hành mới, giả sử công suất nhiệt đầu vào của mỗi môđun vẫn bằng giá trị tương ứng trong bảng. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q13",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Vật lí — Ngữ liệu 03):\nHIỆU ỨNG SEEBECK VÀ TỐI ƯU HÓA HỆ THỐNG PHÁT ĐIỆN TỪ NHIỆT THẢI\nHiệu ứng nhiệt điện cho phép chuyển đổi trực tiếp một phần năng lượng nhiệt thành điện năng. Trong cuộc trao đổi với Tia Sáng về công trình nghiên cứu được trao Giải thưởng Tạ Quang Bửu năm 2024, TS. Nguyễn Thị Kim Thanh đã đề cập đến vai trò của hiệu ứng Seebeck và tiềm năng cải thiện đặc tính truyền dẫn nhiệt điện thông qua nghiên cứu các linh kiện có kích thước nanômét.\nKhi tồn tại sự chênh lệch nhiệt độ giữa hai đầu của một phần tử nhiệt điện thích hợp, một hiệu điện thế có thể xuất hiện. Đây là cơ sở để chế tạo cảm biến nhiệt độ và các thiết bị phát điện khai thác nhiệt thải. Trong mô hình đơn giản, một môđun nhiệt điện được coi như nguồn điện có suất điện động E và điện trở trong r.\nSuất điện động của môđun được xác định bởi: E = αΔT. Trong đó, α là hệ số Seebeck hiệu dụng của toàn bộ môđun và ΔT là độ chênh lệch nhiệt độ giữa hai mặt nóng và lạnh.\nKhi nối môđun với điện trở tải R, cường độ dòng điện và hiệu điện thế trên tải được xác định bằng: I = E/(R + r); U = IR. Công suất điện hữu ích trên tải là: P = I^2·R. Với độ chênh lệch nhiệt độ được duy trì không đổi, công suất cực đại của nguồn đạt được khi điện trở tải bằng điện trở trong: R = r; Pmax = E^2/(4r).\nNgữ liệu được biên tập từ bài báo Tia Sáng.\n[Bảng 3: Thông số đo giả định của bốn môđun nhiệt điện. Công suất nhiệt đầu vào tại điểm vận hành trong bảng là Ph. Trong các bài toán mô phỏng, độ chênh lệch nhiệt độ tối đa cho phép của mỗi môđun là 100 K; hệ thống điều khiển phụ trợ tiêu thụ 0,25 W; thời gian khảo sát năng lượng là 10 min. Cột: Môđun | ΔT (K) | E (V) | R (Ω) | U (V) | Ph (W). Hàng: A | 100 | 2,0 | 2 | 1,0 | 20; B | 80 | 2,4 | 4 | 1,6 | 30; C | 60 | 1,2 | 1 | 0,4 | 10; D | 100 | 3,0 | 3 | 1,5 | 40.]\nKhi mắc các môđun nối tiếp cùng chiều phát điện, suất điện động tổng cộng bằng tổng suất điện động của các môđun và điện trở trong tổng cộng bằng tổng điện trở trong tương ứng. Giả sử các hệ số Seebeck và điện trở trong không đổi trong phạm vi nhiệt độ khảo sát.\nHiệu suất chuyển đổi tại một điểm vận hành bằng tỉ số giữa công suất điện hữu ích trên tải và công suất nhiệt đầu vào. Công suất cực đại và hiệu suất cực đại không nhất thiết đạt được tại cùng một điều kiện thực tế. Do đó, việc lựa chọn môđun cần xét đồng thời đặc tính nguồn điện, điều kiện nhiệt và đặc điểm của tải.\nNguồn tham khảo: Tia Sáng: “TS. Nguyễn Thị Kim Thanh: 17 năm theo đuổi hiệu ứng Kondo” (11/6/2024). https://tiasang.com.vn/ts-nguyen-thi-kim-thanh-17-nam-theo-duoi-hieu-ung-kondo-4967239.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Từ các số liệu đo khi mắc tải, suy ra môđun A và môđun B có điện trở trong bằng nhau.",
+    "Khi hệ thống nối tiếp đạt công suất điện hữu ích cực đại, hiệu điện thế trên tải chung bằng 4,4 V.",
+    "Hiệu suất chuyển đổi nhiệt thành điện của hệ thống nối tiếp, chưa tính công suất phụ trợ, bằng 2,42%.",
+    "Công suất điện hữu ích cực đại của hệ thống nối tiếp bằng tổng công suất điện hữu ích cực đại của hai môđun khi mỗi môđun được mắc với tải riêng tối ưu."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhóm nghiên cứu mắc nối tiếp cùng chiều phát điện hai môđun B và C. Trong mô phỏng mới, độ chênh lệch nhiệt độ của cả hai môđun được tăng lên bằng độ chênh lệch nhiệt độ của môđun A trong Bảng 3.\nĐiện trở tải chung được điều chỉnh để hệ thống đạt công suất điện hữu ích cực đại. Một phần công suất điện thu được phải cấp cho hệ thống điều khiển phụ trợ theo thông số trong bảng.\nKéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả.\nĐiện trở tải tối ưu của hệ thống nối tiếp bằng [[1]]. Trong toàn bộ thời gian khảo sát năng lượng ghi trong Bảng 3, điện năng hữu ích còn lại sau khi cấp điện cho hệ thống điều khiển phụ trợ bằng [[2]].",
+   "code": "DRIVE50DE28KHOAHOC-Q14",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Vật lí — Ngữ liệu 03):\nHIỆU ỨNG SEEBECK VÀ TỐI ƯU HÓA HỆ THỐNG PHÁT ĐIỆN TỪ NHIỆT THẢI\nHiệu ứng nhiệt điện cho phép chuyển đổi trực tiếp một phần năng lượng nhiệt thành điện năng. Trong cuộc trao đổi với Tia Sáng về công trình nghiên cứu được trao Giải thưởng Tạ Quang Bửu năm 2024, TS. Nguyễn Thị Kim Thanh đã đề cập đến vai trò của hiệu ứng Seebeck và tiềm năng cải thiện đặc tính truyền dẫn nhiệt điện thông qua nghiên cứu các linh kiện có kích thước nanômét.\nKhi tồn tại sự chênh lệch nhiệt độ giữa hai đầu của một phần tử nhiệt điện thích hợp, một hiệu điện thế có thể xuất hiện. Đây là cơ sở để chế tạo cảm biến nhiệt độ và các thiết bị phát điện khai thác nhiệt thải. Trong mô hình đơn giản, một môđun nhiệt điện được coi như nguồn điện có suất điện động E và điện trở trong r.\nSuất điện động của môđun được xác định bởi: E = αΔT. Trong đó, α là hệ số Seebeck hiệu dụng của toàn bộ môđun và ΔT là độ chênh lệch nhiệt độ giữa hai mặt nóng và lạnh.\nKhi nối môđun với điện trở tải R, cường độ dòng điện và hiệu điện thế trên tải được xác định bằng: I = E/(R + r); U = IR. Công suất điện hữu ích trên tải là: P = I^2·R. Với độ chênh lệch nhiệt độ được duy trì không đổi, công suất cực đại của nguồn đạt được khi điện trở tải bằng điện trở trong: R = r; Pmax = E^2/(4r).\nNgữ liệu được biên tập từ bài báo Tia Sáng.\n[Bảng 3: Thông số đo giả định của bốn môđun nhiệt điện. Công suất nhiệt đầu vào tại điểm vận hành trong bảng là Ph. Trong các bài toán mô phỏng, độ chênh lệch nhiệt độ tối đa cho phép của mỗi môđun là 100 K; hệ thống điều khiển phụ trợ tiêu thụ 0,25 W; thời gian khảo sát năng lượng là 10 min. Cột: Môđun | ΔT (K) | E (V) | R (Ω) | U (V) | Ph (W). Hàng: A | 100 | 2,0 | 2 | 1,0 | 20; B | 80 | 2,4 | 4 | 1,6 | 30; C | 60 | 1,2 | 1 | 0,4 | 10; D | 100 | 3,0 | 3 | 1,5 | 40.]\nKhi mắc các môđun nối tiếp cùng chiều phát điện, suất điện động tổng cộng bằng tổng suất điện động của các môđun và điện trở trong tổng cộng bằng tổng điện trở trong tương ứng. Giả sử các hệ số Seebeck và điện trở trong không đổi trong phạm vi nhiệt độ khảo sát.\nHiệu suất chuyển đổi tại một điểm vận hành bằng tỉ số giữa công suất điện hữu ích trên tải và công suất nhiệt đầu vào. Công suất cực đại và hiệu suất cực đại không nhất thiết đạt được tại cùng một điều kiện thực tế. Do đó, việc lựa chọn môđun cần xét đồng thời đặc tính nguồn điện, điều kiện nhiệt và đặc điểm của tải.\nNguồn tham khảo: Tia Sáng: “TS. Nguyễn Thị Kim Thanh: 17 năm theo đuổi hiệu ứng Kondo” (11/6/2024). https://tiasang.com.vn/ts-nguyen-thi-kim-thanh-17-nam-theo-duoi-hieu-ung-kondo-4967239.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "4 Ω",
+    "787,5 J",
+    "2 Ω",
+    "937,5 J"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống thu hồi nhiệt thải chỉ được phép sử dụng đúng hai môđun khác nhau trong Bảng 3, mắc nối tiếp cùng chiều phát điện. Điện trở tải chung được cố định bằng điện trở tải sử dụng trong phép đo của môđun A. Do giới hạn nguồn nhiệt, tổng độ chênh lệch nhiệt độ đặt lên hai môđun bằng tổng độ chênh lệch nhiệt độ ban đầu của A và B. Nhóm nghiên cứu được phép phân bố lại độ chênh lệch nhiệt độ giữa hai môđun nhưng không được vượt quá giới hạn cho phép của từng môđun trong bảng. Hệ thống nào cho công suất điện hữu ích lớn nhất trên tải và công suất điện thực còn lại sau khi cấp cho hệ thống điều khiển phụ trợ bằng bao nhiêu? Làm tròn công suất cuối cùng đến ba chữ số thập phân.",
+   "code": "DRIVE50DE28KHOAHOC-Q15",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Vật lí — Ngữ liệu 03):\nHIỆU ỨNG SEEBECK VÀ TỐI ƯU HÓA HỆ THỐNG PHÁT ĐIỆN TỪ NHIỆT THẢI\nHiệu ứng nhiệt điện cho phép chuyển đổi trực tiếp một phần năng lượng nhiệt thành điện năng. Trong cuộc trao đổi với Tia Sáng về công trình nghiên cứu được trao Giải thưởng Tạ Quang Bửu năm 2024, TS. Nguyễn Thị Kim Thanh đã đề cập đến vai trò của hiệu ứng Seebeck và tiềm năng cải thiện đặc tính truyền dẫn nhiệt điện thông qua nghiên cứu các linh kiện có kích thước nanômét.\nKhi tồn tại sự chênh lệch nhiệt độ giữa hai đầu của một phần tử nhiệt điện thích hợp, một hiệu điện thế có thể xuất hiện. Đây là cơ sở để chế tạo cảm biến nhiệt độ và các thiết bị phát điện khai thác nhiệt thải. Trong mô hình đơn giản, một môđun nhiệt điện được coi như nguồn điện có suất điện động E và điện trở trong r.\nSuất điện động của môđun được xác định bởi: E = αΔT. Trong đó, α là hệ số Seebeck hiệu dụng của toàn bộ môđun và ΔT là độ chênh lệch nhiệt độ giữa hai mặt nóng và lạnh.\nKhi nối môđun với điện trở tải R, cường độ dòng điện và hiệu điện thế trên tải được xác định bằng: I = E/(R + r); U = IR. Công suất điện hữu ích trên tải là: P = I^2·R. Với độ chênh lệch nhiệt độ được duy trì không đổi, công suất cực đại của nguồn đạt được khi điện trở tải bằng điện trở trong: R = r; Pmax = E^2/(4r).\nNgữ liệu được biên tập từ bài báo Tia Sáng.\n[Bảng 3: Thông số đo giả định của bốn môđun nhiệt điện. Công suất nhiệt đầu vào tại điểm vận hành trong bảng là Ph. Trong các bài toán mô phỏng, độ chênh lệch nhiệt độ tối đa cho phép của mỗi môđun là 100 K; hệ thống điều khiển phụ trợ tiêu thụ 0,25 W; thời gian khảo sát năng lượng là 10 min. Cột: Môđun | ΔT (K) | E (V) | R (Ω) | U (V) | Ph (W). Hàng: A | 100 | 2,0 | 2 | 1,0 | 20; B | 80 | 2,4 | 4 | 1,6 | 30; C | 60 | 1,2 | 1 | 0,4 | 10; D | 100 | 3,0 | 3 | 1,5 | 40.]\nKhi mắc các môđun nối tiếp cùng chiều phát điện, suất điện động tổng cộng bằng tổng suất điện động của các môđun và điện trở trong tổng cộng bằng tổng điện trở trong tương ứng. Giả sử các hệ số Seebeck và điện trở trong không đổi trong phạm vi nhiệt độ khảo sát.\nHiệu suất chuyển đổi tại một điểm vận hành bằng tỉ số giữa công suất điện hữu ích trên tải và công suất nhiệt đầu vào. Công suất cực đại và hiệu suất cực đại không nhất thiết đạt được tại cùng một điều kiện thực tế. Do đó, việc lựa chọn môđun cần xét đồng thời đặc tính nguồn điện, điều kiện nhiệt và đặc điểm của tải.\nNguồn tham khảo: Tia Sáng: “TS. Nguyễn Thị Kim Thanh: 17 năm theo đuổi hiệu ứng Kondo” (11/6/2024). https://tiasang.com.vn/ts-nguyen-thi-kim-thanh-17-nam-theo-duoi-hieu-ung-kondo-4967239.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Môđun A và B; 0,926 W."
+    },
+    {
+     "label": "B",
+     "text": "Môđun A và C; 0,470 W."
+    },
+    {
+     "label": "C",
+     "text": "Môđun B và D; 0,940 W."
+    },
+    {
+     "label": "D",
+     "text": "Môđun C và D; 0,614 W."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo bài viết, kết luận nào sau đây được dữ kiện công bố hỗ trợ đầy đủ nhất về chất kết dính C-Crete?",
+   "code": "DRIVE50DE28KHOAHOC-Q16",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Hóa học — Ngữ liệu 01):\nCHẤT KẾT DÍNH THAY THẾ TRONG BÊ TÔNG\nBê tông là vật liệu được sử dụng rộng rãi trong xây dựng, nhưng chất kết dính truyền thống của nó thường là xi măng Portland. Theo bài viết, ngành công nghiệp xi măng gây ra khoảng 7% lượng khí thải carbon dioxide do con người tạo ra trên toàn cầu. Khi sản xuất xi măng Portland, đá vôi được nung ở nhiệt độ cao; quá trình vừa tiêu thụ nhiều nhiên liệu, vừa giải phóng carbon dioxide từ phản ứng phân hủy carbonate. Bài viết nêu ví dụ một công trình cải tạo tại Seattle đã sử dụng khoảng 60 t bê tông với chất kết dính do C-Crete phát triển, cho thấy vật liệu thay thế đã bước đầu được đưa ra công trường thực tế.\nTheo bài viết, C-Crete phối hợp các khoáng chất sẵn có tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính, không cần công đoạn nung ở nhiệt độ cao như xi măng Portland. Chất kết dính này còn có khả năng hấp thụ carbon dioxide theo thời gian. Các thử nghiệm độc lập cho thấy vật liệu đáp ứng những yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland. Tuy nhiên, công ty chưa công bố công thức phân tử chi tiết vì quy trình còn trong giai đoạn bảo hộ sáng chế. Do đó, không thể suy ra thành phần chính xác của C-Crete chỉ từ các thông tin được công bố; khi đánh giá, cần phân biệt dữ kiện thực nghiệm với mô hình tính toán minh họa.\nTrong sản xuất xi măng truyền thống, phản ứng phân hủy đá vôi có thể biểu diễn giản lược như sau: CaCO3 → CaO + CO2. Trong đó, mỗi mol calcium carbonate phân hủy hoàn toàn tạo một mol carbon dioxide. Phần bảng dưới đây là bộ số liệu mô phỏng cho một bài toán so sánh các cấp phối bê tông; cường độ nén được xem là kết quả thử nghiệm giả định, còn phát thải ròng được tính bằng phát thải khi chế tạo trừ lượng carbon dioxide hấp thụ trong vòng đời. Các giá trị này không phải số liệu công bố của C-Crete. Khi so sánh trên cùng một thể tích bê tông, cần nhân cường độ phát thải ròng trên mỗi tấn chất kết dính với lượng chất kết dính thực tế, rồi đổi kilogram sang tấn.\nPhát thải ròng bằng phát thải chế tạo trừ lượng CO2 hấp thụ trong vòng đời.\n[Bảng 1: Dữ liệu mô phỏng về chất kết dính và phát thải của các mẫu bê tông. Cột: Mẫu | Chất kết dính (kg/m3) | Phát thải chế tạo (kg CO2/t) | CO2 hấp thụ (kg/t) | Cường độ nén (MPa) | Phát thải ròng so với Portland (%). Hàng: P (Portland) | 320 | 850 | 0 | 42 | 100; Q | 320 | 430 | 90 | 41 | 40; R | 300 | 450 | 110 | 40 | 38; S | 340 | 390 | 70 | 43 | 40; T | 310 | 420 | 80 | 42 | 39.]\n[Hình 1: Biểu đồ cột “So sánh phát thải ròng so với portland của các mẫu”, trục tung Phát thải ròng so với Portland (%), trục hoành Mẫu: P (Portland) = 100%; Q = 40%; R = 38%; S = 40%; T = 39%.]\nNguồn tham khảo: Tia Sáng: “Bê tông không chứa xi măng thân thiện với môi trường” (26/10/2023). https://tiasang.com.vn/be-tong-khong-chua-xi-mang-4968054.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Công thức phân tử và tỷ lệ từng khoáng chất đã được công ty công bố công khai."
+    },
+    {
+     "label": "B",
+     "text": "Thử nghiệm độc lập cho thấy vật liệu đáp ứng yêu cầu về độ bền và khả năng chảy tương tự xi măng Portland, dù công thức chi tiết vẫn được giữ kín."
+    },
+    {
+     "label": "C",
+     "text": "Vật liệu bắt buộc phải được nung ở nhiệt độ cao hơn xi măng Portland."
+    },
+    {
+     "label": "D",
+     "text": "Chất kết dính chỉ có thể dùng khi thay đổi toàn bộ quy trình đổ bê tông."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, khi so sánh mẫu R với mẫu Portland P, phát thải CO2 ròng trên cùng một thể tích bê tông giảm bao nhiêu phần trăm?",
+   "code": "DRIVE50DE28KHOAHOC-Q17",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Hóa học — Ngữ liệu 01):\nCHẤT KẾT DÍNH THAY THẾ TRONG BÊ TÔNG\nBê tông là vật liệu được sử dụng rộng rãi trong xây dựng, nhưng chất kết dính truyền thống của nó thường là xi măng Portland. Theo bài viết, ngành công nghiệp xi măng gây ra khoảng 7% lượng khí thải carbon dioxide do con người tạo ra trên toàn cầu. Khi sản xuất xi măng Portland, đá vôi được nung ở nhiệt độ cao; quá trình vừa tiêu thụ nhiều nhiên liệu, vừa giải phóng carbon dioxide từ phản ứng phân hủy carbonate. Bài viết nêu ví dụ một công trình cải tạo tại Seattle đã sử dụng khoảng 60 t bê tông với chất kết dính do C-Crete phát triển, cho thấy vật liệu thay thế đã bước đầu được đưa ra công trường thực tế.\nTheo bài viết, C-Crete phối hợp các khoáng chất sẵn có tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính, không cần công đoạn nung ở nhiệt độ cao như xi măng Portland. Chất kết dính này còn có khả năng hấp thụ carbon dioxide theo thời gian. Các thử nghiệm độc lập cho thấy vật liệu đáp ứng những yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland. Tuy nhiên, công ty chưa công bố công thức phân tử chi tiết vì quy trình còn trong giai đoạn bảo hộ sáng chế. Do đó, không thể suy ra thành phần chính xác của C-Crete chỉ từ các thông tin được công bố; khi đánh giá, cần phân biệt dữ kiện thực nghiệm với mô hình tính toán minh họa.\nTrong sản xuất xi măng truyền thống, phản ứng phân hủy đá vôi có thể biểu diễn giản lược như sau: CaCO3 → CaO + CO2. Trong đó, mỗi mol calcium carbonate phân hủy hoàn toàn tạo một mol carbon dioxide. Phần bảng dưới đây là bộ số liệu mô phỏng cho một bài toán so sánh các cấp phối bê tông; cường độ nén được xem là kết quả thử nghiệm giả định, còn phát thải ròng được tính bằng phát thải khi chế tạo trừ lượng carbon dioxide hấp thụ trong vòng đời. Các giá trị này không phải số liệu công bố của C-Crete. Khi so sánh trên cùng một thể tích bê tông, cần nhân cường độ phát thải ròng trên mỗi tấn chất kết dính với lượng chất kết dính thực tế, rồi đổi kilogram sang tấn.\nPhát thải ròng bằng phát thải chế tạo trừ lượng CO2 hấp thụ trong vòng đời.\n[Bảng 1: Dữ liệu mô phỏng về chất kết dính và phát thải của các mẫu bê tông. Cột: Mẫu | Chất kết dính (kg/m3) | Phát thải chế tạo (kg CO2/t) | CO2 hấp thụ (kg/t) | Cường độ nén (MPa) | Phát thải ròng so với Portland (%). Hàng: P (Portland) | 320 | 850 | 0 | 42 | 100; Q | 320 | 430 | 90 | 41 | 40; R | 300 | 450 | 110 | 40 | 38; S | 340 | 390 | 70 | 43 | 40; T | 310 | 420 | 80 | 42 | 39.]\n[Hình 1: Biểu đồ cột “So sánh phát thải ròng so với portland của các mẫu”, trục tung Phát thải ròng so với Portland (%), trục hoành Mẫu: P (Portland) = 100%; Q = 40%; R = 38%; S = 40%; T = 39%.]\nNguồn tham khảo: Tia Sáng: “Bê tông không chứa xi măng thân thiện với môi trường” (26/10/2023). https://tiasang.com.vn/be-tong-khong-chua-xi-mang-4968054.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "57,5%"
+    },
+    {
+     "label": "B",
+     "text": "60,0%"
+    },
+    {
+     "label": "C",
+     "text": "62,5%"
+    },
+    {
+     "label": "D",
+     "text": "65,0%"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào thông tin về C-Crete trong ngữ liệu, hãy xác định tính đúng hoặc sai của từng nhận định sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q18",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Hóa học — Ngữ liệu 01):\nCHẤT KẾT DÍNH THAY THẾ TRONG BÊ TÔNG\nBê tông là vật liệu được sử dụng rộng rãi trong xây dựng, nhưng chất kết dính truyền thống của nó thường là xi măng Portland. Theo bài viết, ngành công nghiệp xi măng gây ra khoảng 7% lượng khí thải carbon dioxide do con người tạo ra trên toàn cầu. Khi sản xuất xi măng Portland, đá vôi được nung ở nhiệt độ cao; quá trình vừa tiêu thụ nhiều nhiên liệu, vừa giải phóng carbon dioxide từ phản ứng phân hủy carbonate. Bài viết nêu ví dụ một công trình cải tạo tại Seattle đã sử dụng khoảng 60 t bê tông với chất kết dính do C-Crete phát triển, cho thấy vật liệu thay thế đã bước đầu được đưa ra công trường thực tế.\nTheo bài viết, C-Crete phối hợp các khoáng chất sẵn có tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính, không cần công đoạn nung ở nhiệt độ cao như xi măng Portland. Chất kết dính này còn có khả năng hấp thụ carbon dioxide theo thời gian. Các thử nghiệm độc lập cho thấy vật liệu đáp ứng những yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland. Tuy nhiên, công ty chưa công bố công thức phân tử chi tiết vì quy trình còn trong giai đoạn bảo hộ sáng chế. Do đó, không thể suy ra thành phần chính xác của C-Crete chỉ từ các thông tin được công bố; khi đánh giá, cần phân biệt dữ kiện thực nghiệm với mô hình tính toán minh họa.\nTrong sản xuất xi măng truyền thống, phản ứng phân hủy đá vôi có thể biểu diễn giản lược như sau: CaCO3 → CaO + CO2. Trong đó, mỗi mol calcium carbonate phân hủy hoàn toàn tạo một mol carbon dioxide. Phần bảng dưới đây là bộ số liệu mô phỏng cho một bài toán so sánh các cấp phối bê tông; cường độ nén được xem là kết quả thử nghiệm giả định, còn phát thải ròng được tính bằng phát thải khi chế tạo trừ lượng carbon dioxide hấp thụ trong vòng đời. Các giá trị này không phải số liệu công bố của C-Crete. Khi so sánh trên cùng một thể tích bê tông, cần nhân cường độ phát thải ròng trên mỗi tấn chất kết dính với lượng chất kết dính thực tế, rồi đổi kilogram sang tấn.\nPhát thải ròng bằng phát thải chế tạo trừ lượng CO2 hấp thụ trong vòng đời.\n[Bảng 1: Dữ liệu mô phỏng về chất kết dính và phát thải của các mẫu bê tông. Cột: Mẫu | Chất kết dính (kg/m3) | Phát thải chế tạo (kg CO2/t) | CO2 hấp thụ (kg/t) | Cường độ nén (MPa) | Phát thải ròng so với Portland (%). Hàng: P (Portland) | 320 | 850 | 0 | 42 | 100; Q | 320 | 430 | 90 | 41 | 40; R | 300 | 450 | 110 | 40 | 38; S | 340 | 390 | 70 | 43 | 40; T | 310 | 420 | 80 | 42 | 39.]\n[Hình 1: Biểu đồ cột “So sánh phát thải ròng so với portland của các mẫu”, trục tung Phát thải ròng so với Portland (%), trục hoành Mẫu: P (Portland) = 100%; Q = 40%; R = 38%; S = 40%; T = 39%.]\nNguồn tham khảo: Tia Sáng: “Bê tông không chứa xi măng thân thiện với môi trường” (26/10/2023). https://tiasang.com.vn/be-tong-khong-chua-xi-mang-4968054.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "C-Crete kết hợp khoáng chất có sẵn tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính.",
+    "Bài viết đã công bố đầy đủ công thức phân tử và tỷ lệ các chất trong chất kết dính C-Crete.",
+    "Thử nghiệm độc lập cho thấy vật liệu đáp ứng các yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland.",
+    "Khả năng hấp thụ CO2 theo thời gian chứng minh rằng mọi công đoạn sản xuất C-Crete đều tuyệt đối không phát thải."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành mô tả về chất kết dính C-Crete.\nC-Crete phối hợp [[1]] với [[2]] để tạo chất kết dính mà không cần nung ở nhiệt độ cao như xi măng Portland; vật liệu còn có khả năng [[3]] theo thời gian.",
+   "code": "DRIVE50DE28KHOAHOC-Q19",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Hóa học — Ngữ liệu 01):\nCHẤT KẾT DÍNH THAY THẾ TRONG BÊ TÔNG\nBê tông là vật liệu được sử dụng rộng rãi trong xây dựng, nhưng chất kết dính truyền thống của nó thường là xi măng Portland. Theo bài viết, ngành công nghiệp xi măng gây ra khoảng 7% lượng khí thải carbon dioxide do con người tạo ra trên toàn cầu. Khi sản xuất xi măng Portland, đá vôi được nung ở nhiệt độ cao; quá trình vừa tiêu thụ nhiều nhiên liệu, vừa giải phóng carbon dioxide từ phản ứng phân hủy carbonate. Bài viết nêu ví dụ một công trình cải tạo tại Seattle đã sử dụng khoảng 60 t bê tông với chất kết dính do C-Crete phát triển, cho thấy vật liệu thay thế đã bước đầu được đưa ra công trường thực tế.\nTheo bài viết, C-Crete phối hợp các khoáng chất sẵn có tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính, không cần công đoạn nung ở nhiệt độ cao như xi măng Portland. Chất kết dính này còn có khả năng hấp thụ carbon dioxide theo thời gian. Các thử nghiệm độc lập cho thấy vật liệu đáp ứng những yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland. Tuy nhiên, công ty chưa công bố công thức phân tử chi tiết vì quy trình còn trong giai đoạn bảo hộ sáng chế. Do đó, không thể suy ra thành phần chính xác của C-Crete chỉ từ các thông tin được công bố; khi đánh giá, cần phân biệt dữ kiện thực nghiệm với mô hình tính toán minh họa.\nTrong sản xuất xi măng truyền thống, phản ứng phân hủy đá vôi có thể biểu diễn giản lược như sau: CaCO3 → CaO + CO2. Trong đó, mỗi mol calcium carbonate phân hủy hoàn toàn tạo một mol carbon dioxide. Phần bảng dưới đây là bộ số liệu mô phỏng cho một bài toán so sánh các cấp phối bê tông; cường độ nén được xem là kết quả thử nghiệm giả định, còn phát thải ròng được tính bằng phát thải khi chế tạo trừ lượng carbon dioxide hấp thụ trong vòng đời. Các giá trị này không phải số liệu công bố của C-Crete. Khi so sánh trên cùng một thể tích bê tông, cần nhân cường độ phát thải ròng trên mỗi tấn chất kết dính với lượng chất kết dính thực tế, rồi đổi kilogram sang tấn.\nPhát thải ròng bằng phát thải chế tạo trừ lượng CO2 hấp thụ trong vòng đời.\n[Bảng 1: Dữ liệu mô phỏng về chất kết dính và phát thải của các mẫu bê tông. Cột: Mẫu | Chất kết dính (kg/m3) | Phát thải chế tạo (kg CO2/t) | CO2 hấp thụ (kg/t) | Cường độ nén (MPa) | Phát thải ròng so với Portland (%). Hàng: P (Portland) | 320 | 850 | 0 | 42 | 100; Q | 320 | 430 | 90 | 41 | 40; R | 300 | 450 | 110 | 40 | 38; S | 340 | 390 | 70 | 43 | 40; T | 310 | 420 | 80 | 42 | 39.]\n[Hình 1: Biểu đồ cột “So sánh phát thải ròng so với portland của các mẫu”, trục tung Phát thải ròng so với Portland (%), trục hoành Mẫu: P (Portland) = 100%; Q = 40%; R = 38%; S = 40%; T = 39%.]\nNguồn tham khảo: Tia Sáng: “Bê tông không chứa xi măng thân thiện với môi trường” (26/10/2023). https://tiasang.com.vn/be-tong-khong-chua-xi-mang-4968054.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "nguyên liệu khoáng tại địa phương",
+    "phụ phẩm công nghiệp",
+    "hấp thụ CO2",
+    "nung đá vôi ở nhiệt độ cao",
+    "dùng nhiên liệu hóa thạch"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một kỹ sư chỉ lựa chọn các mẫu có cường độ nén từ 41 MPa trở lên. Trong số các mẫu đạt điều kiện, mẫu nào có phát thải CO2 ròng thấp nhất trên mỗi m3 bê tông?",
+   "code": "DRIVE50DE28KHOAHOC-Q20",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Hóa học — Ngữ liệu 01):\nCHẤT KẾT DÍNH THAY THẾ TRONG BÊ TÔNG\nBê tông là vật liệu được sử dụng rộng rãi trong xây dựng, nhưng chất kết dính truyền thống của nó thường là xi măng Portland. Theo bài viết, ngành công nghiệp xi măng gây ra khoảng 7% lượng khí thải carbon dioxide do con người tạo ra trên toàn cầu. Khi sản xuất xi măng Portland, đá vôi được nung ở nhiệt độ cao; quá trình vừa tiêu thụ nhiều nhiên liệu, vừa giải phóng carbon dioxide từ phản ứng phân hủy carbonate. Bài viết nêu ví dụ một công trình cải tạo tại Seattle đã sử dụng khoảng 60 t bê tông với chất kết dính do C-Crete phát triển, cho thấy vật liệu thay thế đã bước đầu được đưa ra công trường thực tế.\nTheo bài viết, C-Crete phối hợp các khoáng chất sẵn có tại địa phương với phụ phẩm công nghiệp để tạo chất kết dính, không cần công đoạn nung ở nhiệt độ cao như xi măng Portland. Chất kết dính này còn có khả năng hấp thụ carbon dioxide theo thời gian. Các thử nghiệm độc lập cho thấy vật liệu đáp ứng những yêu cầu hiệu suất như độ bền và khả năng chảy của xi măng Portland. Tuy nhiên, công ty chưa công bố công thức phân tử chi tiết vì quy trình còn trong giai đoạn bảo hộ sáng chế. Do đó, không thể suy ra thành phần chính xác của C-Crete chỉ từ các thông tin được công bố; khi đánh giá, cần phân biệt dữ kiện thực nghiệm với mô hình tính toán minh họa.\nTrong sản xuất xi măng truyền thống, phản ứng phân hủy đá vôi có thể biểu diễn giản lược như sau: CaCO3 → CaO + CO2. Trong đó, mỗi mol calcium carbonate phân hủy hoàn toàn tạo một mol carbon dioxide. Phần bảng dưới đây là bộ số liệu mô phỏng cho một bài toán so sánh các cấp phối bê tông; cường độ nén được xem là kết quả thử nghiệm giả định, còn phát thải ròng được tính bằng phát thải khi chế tạo trừ lượng carbon dioxide hấp thụ trong vòng đời. Các giá trị này không phải số liệu công bố của C-Crete. Khi so sánh trên cùng một thể tích bê tông, cần nhân cường độ phát thải ròng trên mỗi tấn chất kết dính với lượng chất kết dính thực tế, rồi đổi kilogram sang tấn.\nPhát thải ròng bằng phát thải chế tạo trừ lượng CO2 hấp thụ trong vòng đời.\n[Bảng 1: Dữ liệu mô phỏng về chất kết dính và phát thải của các mẫu bê tông. Cột: Mẫu | Chất kết dính (kg/m3) | Phát thải chế tạo (kg CO2/t) | CO2 hấp thụ (kg/t) | Cường độ nén (MPa) | Phát thải ròng so với Portland (%). Hàng: P (Portland) | 320 | 850 | 0 | 42 | 100; Q | 320 | 430 | 90 | 41 | 40; R | 300 | 450 | 110 | 40 | 38; S | 340 | 390 | 70 | 43 | 40; T | 310 | 420 | 80 | 42 | 39.]\n[Hình 1: Biểu đồ cột “So sánh phát thải ròng so với portland của các mẫu”, trục tung Phát thải ròng so với Portland (%), trục hoành Mẫu: P (Portland) = 100%; Q = 40%; R = 38%; S = 40%; T = 39%.]\nNguồn tham khảo: Tia Sáng: “Bê tông không chứa xi măng thân thiện với môi trường” (26/10/2023). https://tiasang.com.vn/be-tong-khong-chua-xi-mang-4968054.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu S"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu T"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách mô tả nào phân biệt chính xác hai chế độ xử lý nhiệt dùng để thu thủy tinh và gốm thủy tinh?",
+   "code": "DRIVE50DE28KHOAHOC-Q21",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Hóa học — Ngữ liệu 02):\nTÁI CHẾ TRO XỈ THÀNH THỦY TINH VÀ GỐM THỦY TINH\nTro, xỉ phát sinh từ các nhà máy nhiệt điện thường gây áp lực lớn lên môi trường nếu không được tái sử dụng. Bài viết của Tia Sáng giới thiệu một giải pháp của nhóm nghiên cứu thuộc Viện Kỹ thuật hóa học, Đại học Bách khoa Hà Nội: dùng tro xỉ làm nguyên liệu chính để chế tạo vật liệu thủy tinh hoặc gốm thủy tinh, thay vì chỉ chấp nhận tro xỉ đã được tuyển lọc rất sạch carbon. Điểm đáng chú ý là carbon chưa cháy hết trong tro xỉ có thể được tận dụng như một nguồn năng lượng trong quá trình nung.\nPhối liệu có thể bổ sung đá vôi và cát tùy theo thành phần tro xỉ cũng như tính chất sản phẩm mong muốn. Theo quy trình được mô tả, đá vôi chiếm 10%–20% khối lượng phối liệu khô, cát có thể từ 0% đến 20%; nước được bổ sung bằng 5% khối lượng nguyên liệu khô. Hỗn hợp được nung ở khoảng 1500 °C đến khi đạt trạng thái thủy tinh đồng nhất, sau đó làm nguội đến khoảng 1050 °C và tạo hình. Nếu mục tiêu là thủy tinh, vật liệu được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm để hạn chế nứt. Nếu muốn tạo gốm thủy tinh, vật liệu được xử lý theo chế độ ủ kết tinh, gia nhiệt vượt nhiệt độ tới hạn để thúc đẩy hình thành pha tinh thể rồi làm nguội nhanh về nhiệt độ phòng.\nVề mặt hóa học, đá vôi có thể phân hủy khi nung: CaCO3 → CaO + CO2. Oxit calcium tạo thành có thể kết hợp với silica trong một mô hình silicate đơn giản: CaO + SiO2 → CaSiO3. Thành phần thực tế của tro xỉ phức tạp hơn nhiều, nên phương trình thứ hai chỉ minh họa một hướng tạo pha silicate, không mô tả toàn bộ sản phẩm. Bảng số liệu dưới đây là dữ liệu mô phỏng cho năm mẻ phối liệu. Phần trăm đá vôi và cát được tính trên tổng khối lượng chất rắn khô; tro xỉ là phần còn lại. Khi tính lượng nước, lấy bằng 5% khối lượng phối liệu khô. Giả sử calcium carbonate tinh khiết và phân hủy hoàn toàn trong các câu hỏi định lượng.\nPhần trăm CaCO3 và SiO2 được tính trên phối liệu khô; tro xỉ chiếm phần khối lượng còn lại. Khi tính toán, giả sử CaCO3 tinh khiết và phân hủy hoàn toàn.\n[Bảng 2: Dữ liệu mô phỏng về thành phần năm mẻ phối liệu tro xỉ. Cột: Mẻ | Tro xỉ (kg) | CaCO3 trong phối liệu khô (%) | SiO2 bổ sung (%) | Carbon trong tro xỉ (%) | Nước so với phối liệu khô (%) | Tỷ số carbon so với ngưỡng 4% cũ (lần). Hàng: P | 760 | 15 | 10 | 8,5 | 5 | 2,13; Q | 700 | 20 | 0 | 9 | 5 | 2,25; R | 680 | 10 | 20 | 8,2 | 5 | 2,05; S | 720 | 12 | 15 | 8,8 | 5 | 2,2; T | 750 | 18 | 5 | 8,1 | 5 | 2,03.]\n[Hình 2: Biểu đồ cột “So sánh CaCO3 trong phối liệu khô của các mẻ”, trục tung CaCO3 trong phối liệu khô (%), trục hoành Mẻ: P = 15%; Q = 20%; R = 10%; S = 12%; T = 18%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp sản xuất vật liệu thuỷ tinh từ tro xỉ” (27/3/2020). https://tiasang.com.vn/phuong-phap-san-xuat-vat-lieu-thuy-tinh-tu-tro-xi-5024691.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thủy tinh được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm; gốm thủy tinh được ủ kết tinh để thúc đẩy tạo pha tinh thể."
+    },
+    {
+     "label": "B",
+     "text": "Thủy tinh được ủ kết tinh rồi làm nguội nhanh; gốm thủy tinh chỉ được ủ khử ứng suất ở khoảng 500–600 °C."
+    },
+    {
+     "label": "C",
+     "text": "Cả thủy tinh và gốm thủy tinh đều phải được làm nguội nhanh từ nhiệt độ nóng chảy về nhiệt độ phòng."
+    },
+    {
+     "label": "D",
+     "text": "Thủy tinh được tạo bằng cách nung dưới 500 °C, còn gốm thủy tinh được tạo bằng cách không qua giai đoạn nung."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ P, tro xỉ có khối lượng 760 kg và hàm lượng carbon là 8,5%. Nếu lấy ngưỡng 4% của phương pháp cũ làm mức so sánh trên cùng khối lượng tro xỉ, lượng carbon của mẻ P vượt mức tương ứng bao nhiêu kilogram?",
+   "code": "DRIVE50DE28KHOAHOC-Q22",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Hóa học — Ngữ liệu 02):\nTÁI CHẾ TRO XỈ THÀNH THỦY TINH VÀ GỐM THỦY TINH\nTro, xỉ phát sinh từ các nhà máy nhiệt điện thường gây áp lực lớn lên môi trường nếu không được tái sử dụng. Bài viết của Tia Sáng giới thiệu một giải pháp của nhóm nghiên cứu thuộc Viện Kỹ thuật hóa học, Đại học Bách khoa Hà Nội: dùng tro xỉ làm nguyên liệu chính để chế tạo vật liệu thủy tinh hoặc gốm thủy tinh, thay vì chỉ chấp nhận tro xỉ đã được tuyển lọc rất sạch carbon. Điểm đáng chú ý là carbon chưa cháy hết trong tro xỉ có thể được tận dụng như một nguồn năng lượng trong quá trình nung.\nPhối liệu có thể bổ sung đá vôi và cát tùy theo thành phần tro xỉ cũng như tính chất sản phẩm mong muốn. Theo quy trình được mô tả, đá vôi chiếm 10%–20% khối lượng phối liệu khô, cát có thể từ 0% đến 20%; nước được bổ sung bằng 5% khối lượng nguyên liệu khô. Hỗn hợp được nung ở khoảng 1500 °C đến khi đạt trạng thái thủy tinh đồng nhất, sau đó làm nguội đến khoảng 1050 °C và tạo hình. Nếu mục tiêu là thủy tinh, vật liệu được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm để hạn chế nứt. Nếu muốn tạo gốm thủy tinh, vật liệu được xử lý theo chế độ ủ kết tinh, gia nhiệt vượt nhiệt độ tới hạn để thúc đẩy hình thành pha tinh thể rồi làm nguội nhanh về nhiệt độ phòng.\nVề mặt hóa học, đá vôi có thể phân hủy khi nung: CaCO3 → CaO + CO2. Oxit calcium tạo thành có thể kết hợp với silica trong một mô hình silicate đơn giản: CaO + SiO2 → CaSiO3. Thành phần thực tế của tro xỉ phức tạp hơn nhiều, nên phương trình thứ hai chỉ minh họa một hướng tạo pha silicate, không mô tả toàn bộ sản phẩm. Bảng số liệu dưới đây là dữ liệu mô phỏng cho năm mẻ phối liệu. Phần trăm đá vôi và cát được tính trên tổng khối lượng chất rắn khô; tro xỉ là phần còn lại. Khi tính lượng nước, lấy bằng 5% khối lượng phối liệu khô. Giả sử calcium carbonate tinh khiết và phân hủy hoàn toàn trong các câu hỏi định lượng.\nPhần trăm CaCO3 và SiO2 được tính trên phối liệu khô; tro xỉ chiếm phần khối lượng còn lại. Khi tính toán, giả sử CaCO3 tinh khiết và phân hủy hoàn toàn.\n[Bảng 2: Dữ liệu mô phỏng về thành phần năm mẻ phối liệu tro xỉ. Cột: Mẻ | Tro xỉ (kg) | CaCO3 trong phối liệu khô (%) | SiO2 bổ sung (%) | Carbon trong tro xỉ (%) | Nước so với phối liệu khô (%) | Tỷ số carbon so với ngưỡng 4% cũ (lần). Hàng: P | 760 | 15 | 10 | 8,5 | 5 | 2,13; Q | 700 | 20 | 0 | 9 | 5 | 2,25; R | 680 | 10 | 20 | 8,2 | 5 | 2,05; S | 720 | 12 | 15 | 8,8 | 5 | 2,2; T | 750 | 18 | 5 | 8,1 | 5 | 2,03.]\n[Hình 2: Biểu đồ cột “So sánh CaCO3 trong phối liệu khô của các mẻ”, trục tung CaCO3 trong phối liệu khô (%), trục hoành Mẻ: P = 15%; Q = 20%; R = 10%; S = 12%; T = 18%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp sản xuất vật liệu thuỷ tinh từ tro xỉ” (27/3/2020). https://tiasang.com.vn/phuong-phap-san-xuat-vat-lieu-thuy-tinh-tu-tro-xi-5024691.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "30,4 kg"
+    },
+    {
+     "label": "B",
+     "text": "34,2 kg"
+    },
+    {
+     "label": "C",
+     "text": "64,6 kg"
+    },
+    {
+     "label": "D",
+     "text": "95,0 kg"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ Q, tro xỉ có khối lượng 700 kg, chiếm phần còn lại sau khi phối liệu khô được bổ sung 20% CaCO3 và không bổ sung cát. Giả sử CaCO3 phân hủy hoàn toàn, khối lượng CO2 tối đa thoát ra là bao nhiêu? Cho M(CaCO3)=100 g/mol, M(CO2)=44 g/mol.",
+   "code": "DRIVE50DE28KHOAHOC-Q23",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Hóa học — Ngữ liệu 02):\nTÁI CHẾ TRO XỈ THÀNH THỦY TINH VÀ GỐM THỦY TINH\nTro, xỉ phát sinh từ các nhà máy nhiệt điện thường gây áp lực lớn lên môi trường nếu không được tái sử dụng. Bài viết của Tia Sáng giới thiệu một giải pháp của nhóm nghiên cứu thuộc Viện Kỹ thuật hóa học, Đại học Bách khoa Hà Nội: dùng tro xỉ làm nguyên liệu chính để chế tạo vật liệu thủy tinh hoặc gốm thủy tinh, thay vì chỉ chấp nhận tro xỉ đã được tuyển lọc rất sạch carbon. Điểm đáng chú ý là carbon chưa cháy hết trong tro xỉ có thể được tận dụng như một nguồn năng lượng trong quá trình nung.\nPhối liệu có thể bổ sung đá vôi và cát tùy theo thành phần tro xỉ cũng như tính chất sản phẩm mong muốn. Theo quy trình được mô tả, đá vôi chiếm 10%–20% khối lượng phối liệu khô, cát có thể từ 0% đến 20%; nước được bổ sung bằng 5% khối lượng nguyên liệu khô. Hỗn hợp được nung ở khoảng 1500 °C đến khi đạt trạng thái thủy tinh đồng nhất, sau đó làm nguội đến khoảng 1050 °C và tạo hình. Nếu mục tiêu là thủy tinh, vật liệu được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm để hạn chế nứt. Nếu muốn tạo gốm thủy tinh, vật liệu được xử lý theo chế độ ủ kết tinh, gia nhiệt vượt nhiệt độ tới hạn để thúc đẩy hình thành pha tinh thể rồi làm nguội nhanh về nhiệt độ phòng.\nVề mặt hóa học, đá vôi có thể phân hủy khi nung: CaCO3 → CaO + CO2. Oxit calcium tạo thành có thể kết hợp với silica trong một mô hình silicate đơn giản: CaO + SiO2 → CaSiO3. Thành phần thực tế của tro xỉ phức tạp hơn nhiều, nên phương trình thứ hai chỉ minh họa một hướng tạo pha silicate, không mô tả toàn bộ sản phẩm. Bảng số liệu dưới đây là dữ liệu mô phỏng cho năm mẻ phối liệu. Phần trăm đá vôi và cát được tính trên tổng khối lượng chất rắn khô; tro xỉ là phần còn lại. Khi tính lượng nước, lấy bằng 5% khối lượng phối liệu khô. Giả sử calcium carbonate tinh khiết và phân hủy hoàn toàn trong các câu hỏi định lượng.\nPhần trăm CaCO3 và SiO2 được tính trên phối liệu khô; tro xỉ chiếm phần khối lượng còn lại. Khi tính toán, giả sử CaCO3 tinh khiết và phân hủy hoàn toàn.\n[Bảng 2: Dữ liệu mô phỏng về thành phần năm mẻ phối liệu tro xỉ. Cột: Mẻ | Tro xỉ (kg) | CaCO3 trong phối liệu khô (%) | SiO2 bổ sung (%) | Carbon trong tro xỉ (%) | Nước so với phối liệu khô (%) | Tỷ số carbon so với ngưỡng 4% cũ (lần). Hàng: P | 760 | 15 | 10 | 8,5 | 5 | 2,13; Q | 700 | 20 | 0 | 9 | 5 | 2,25; R | 680 | 10 | 20 | 8,2 | 5 | 2,05; S | 720 | 12 | 15 | 8,8 | 5 | 2,2; T | 750 | 18 | 5 | 8,1 | 5 | 2,03.]\n[Hình 2: Biểu đồ cột “So sánh CaCO3 trong phối liệu khô của các mẻ”, trục tung CaCO3 trong phối liệu khô (%), trục hoành Mẻ: P = 15%; Q = 20%; R = 10%; S = 12%; T = 18%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp sản xuất vật liệu thuỷ tinh từ tro xỉ” (27/3/2020). https://tiasang.com.vn/phuong-phap-san-xuat-vat-lieu-thuy-tinh-tu-tro-xi-5024691.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "70 kg"
+    },
+    {
+     "label": "B",
+     "text": "74,8 kg"
+    },
+    {
+     "label": "C",
+     "text": "77 kg"
+    },
+    {
+     "label": "D",
+     "text": "80 kg"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các nhiệt độ thích hợp vào chỗ trống để hoàn thành trình tự tạo thủy tinh theo quy trình trong ngữ liệu.\nHỗn hợp được nung đến [[1]] để đạt trạng thái thủy tinh đồng nhất, làm nguội đến [[2]] rồi tạo hình; sau đó vật liệu được ủ khử ứng suất ở khoảng [[3]].",
+   "code": "DRIVE50DE28KHOAHOC-Q24",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Hóa học — Ngữ liệu 02):\nTÁI CHẾ TRO XỈ THÀNH THỦY TINH VÀ GỐM THỦY TINH\nTro, xỉ phát sinh từ các nhà máy nhiệt điện thường gây áp lực lớn lên môi trường nếu không được tái sử dụng. Bài viết của Tia Sáng giới thiệu một giải pháp của nhóm nghiên cứu thuộc Viện Kỹ thuật hóa học, Đại học Bách khoa Hà Nội: dùng tro xỉ làm nguyên liệu chính để chế tạo vật liệu thủy tinh hoặc gốm thủy tinh, thay vì chỉ chấp nhận tro xỉ đã được tuyển lọc rất sạch carbon. Điểm đáng chú ý là carbon chưa cháy hết trong tro xỉ có thể được tận dụng như một nguồn năng lượng trong quá trình nung.\nPhối liệu có thể bổ sung đá vôi và cát tùy theo thành phần tro xỉ cũng như tính chất sản phẩm mong muốn. Theo quy trình được mô tả, đá vôi chiếm 10%–20% khối lượng phối liệu khô, cát có thể từ 0% đến 20%; nước được bổ sung bằng 5% khối lượng nguyên liệu khô. Hỗn hợp được nung ở khoảng 1500 °C đến khi đạt trạng thái thủy tinh đồng nhất, sau đó làm nguội đến khoảng 1050 °C và tạo hình. Nếu mục tiêu là thủy tinh, vật liệu được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm để hạn chế nứt. Nếu muốn tạo gốm thủy tinh, vật liệu được xử lý theo chế độ ủ kết tinh, gia nhiệt vượt nhiệt độ tới hạn để thúc đẩy hình thành pha tinh thể rồi làm nguội nhanh về nhiệt độ phòng.\nVề mặt hóa học, đá vôi có thể phân hủy khi nung: CaCO3 → CaO + CO2. Oxit calcium tạo thành có thể kết hợp với silica trong một mô hình silicate đơn giản: CaO + SiO2 → CaSiO3. Thành phần thực tế của tro xỉ phức tạp hơn nhiều, nên phương trình thứ hai chỉ minh họa một hướng tạo pha silicate, không mô tả toàn bộ sản phẩm. Bảng số liệu dưới đây là dữ liệu mô phỏng cho năm mẻ phối liệu. Phần trăm đá vôi và cát được tính trên tổng khối lượng chất rắn khô; tro xỉ là phần còn lại. Khi tính lượng nước, lấy bằng 5% khối lượng phối liệu khô. Giả sử calcium carbonate tinh khiết và phân hủy hoàn toàn trong các câu hỏi định lượng.\nPhần trăm CaCO3 và SiO2 được tính trên phối liệu khô; tro xỉ chiếm phần khối lượng còn lại. Khi tính toán, giả sử CaCO3 tinh khiết và phân hủy hoàn toàn.\n[Bảng 2: Dữ liệu mô phỏng về thành phần năm mẻ phối liệu tro xỉ. Cột: Mẻ | Tro xỉ (kg) | CaCO3 trong phối liệu khô (%) | SiO2 bổ sung (%) | Carbon trong tro xỉ (%) | Nước so với phối liệu khô (%) | Tỷ số carbon so với ngưỡng 4% cũ (lần). Hàng: P | 760 | 15 | 10 | 8,5 | 5 | 2,13; Q | 700 | 20 | 0 | 9 | 5 | 2,25; R | 680 | 10 | 20 | 8,2 | 5 | 2,05; S | 720 | 12 | 15 | 8,8 | 5 | 2,2; T | 750 | 18 | 5 | 8,1 | 5 | 2,03.]\n[Hình 2: Biểu đồ cột “So sánh CaCO3 trong phối liệu khô của các mẻ”, trục tung CaCO3 trong phối liệu khô (%), trục hoành Mẻ: P = 15%; Q = 20%; R = 10%; S = 12%; T = 18%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp sản xuất vật liệu thuỷ tinh từ tro xỉ” (27/3/2020). https://tiasang.com.vn/phuong-phap-san-xuat-vat-lieu-thuy-tinh-tu-tro-xi-5024691.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1500 °C",
+    "1050 °C",
+    "500–600 °C",
+    "900 °C",
+    "200 °C"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "tf",
+   "text": "Với hai mẻ P và Q, giả sử toàn bộ calcium carbonate phân hủy hoàn toàn theo phương trình trong ngữ liệu. Hãy xác định tính đúng hoặc sai của từng nhận định sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q25",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Hóa học — Ngữ liệu 02):\nTÁI CHẾ TRO XỈ THÀNH THỦY TINH VÀ GỐM THỦY TINH\nTro, xỉ phát sinh từ các nhà máy nhiệt điện thường gây áp lực lớn lên môi trường nếu không được tái sử dụng. Bài viết của Tia Sáng giới thiệu một giải pháp của nhóm nghiên cứu thuộc Viện Kỹ thuật hóa học, Đại học Bách khoa Hà Nội: dùng tro xỉ làm nguyên liệu chính để chế tạo vật liệu thủy tinh hoặc gốm thủy tinh, thay vì chỉ chấp nhận tro xỉ đã được tuyển lọc rất sạch carbon. Điểm đáng chú ý là carbon chưa cháy hết trong tro xỉ có thể được tận dụng như một nguồn năng lượng trong quá trình nung.\nPhối liệu có thể bổ sung đá vôi và cát tùy theo thành phần tro xỉ cũng như tính chất sản phẩm mong muốn. Theo quy trình được mô tả, đá vôi chiếm 10%–20% khối lượng phối liệu khô, cát có thể từ 0% đến 20%; nước được bổ sung bằng 5% khối lượng nguyên liệu khô. Hỗn hợp được nung ở khoảng 1500 °C đến khi đạt trạng thái thủy tinh đồng nhất, sau đó làm nguội đến khoảng 1050 °C và tạo hình. Nếu mục tiêu là thủy tinh, vật liệu được ủ khử ứng suất ở khoảng 500–600 °C rồi làm nguội chậm để hạn chế nứt. Nếu muốn tạo gốm thủy tinh, vật liệu được xử lý theo chế độ ủ kết tinh, gia nhiệt vượt nhiệt độ tới hạn để thúc đẩy hình thành pha tinh thể rồi làm nguội nhanh về nhiệt độ phòng.\nVề mặt hóa học, đá vôi có thể phân hủy khi nung: CaCO3 → CaO + CO2. Oxit calcium tạo thành có thể kết hợp với silica trong một mô hình silicate đơn giản: CaO + SiO2 → CaSiO3. Thành phần thực tế của tro xỉ phức tạp hơn nhiều, nên phương trình thứ hai chỉ minh họa một hướng tạo pha silicate, không mô tả toàn bộ sản phẩm. Bảng số liệu dưới đây là dữ liệu mô phỏng cho năm mẻ phối liệu. Phần trăm đá vôi và cát được tính trên tổng khối lượng chất rắn khô; tro xỉ là phần còn lại. Khi tính lượng nước, lấy bằng 5% khối lượng phối liệu khô. Giả sử calcium carbonate tinh khiết và phân hủy hoàn toàn trong các câu hỏi định lượng.\nPhần trăm CaCO3 và SiO2 được tính trên phối liệu khô; tro xỉ chiếm phần khối lượng còn lại. Khi tính toán, giả sử CaCO3 tinh khiết và phân hủy hoàn toàn.\n[Bảng 2: Dữ liệu mô phỏng về thành phần năm mẻ phối liệu tro xỉ. Cột: Mẻ | Tro xỉ (kg) | CaCO3 trong phối liệu khô (%) | SiO2 bổ sung (%) | Carbon trong tro xỉ (%) | Nước so với phối liệu khô (%) | Tỷ số carbon so với ngưỡng 4% cũ (lần). Hàng: P | 760 | 15 | 10 | 8,5 | 5 | 2,13; Q | 700 | 20 | 0 | 9 | 5 | 2,25; R | 680 | 10 | 20 | 8,2 | 5 | 2,05; S | 720 | 12 | 15 | 8,8 | 5 | 2,2; T | 750 | 18 | 5 | 8,1 | 5 | 2,03.]\n[Hình 2: Biểu đồ cột “So sánh CaCO3 trong phối liệu khô của các mẻ”, trục tung CaCO3 trong phối liệu khô (%), trục hoành Mẻ: P = 15%; Q = 20%; R = 10%; S = 12%; T = 18%.]\nNguồn tham khảo: Tia Sáng: “Phương pháp sản xuất vật liệu thuỷ tinh từ tro xỉ” (27/3/2020). https://tiasang.com.vn/phuong-phap-san-xuat-vat-lieu-thuy-tinh-tu-tro-xi-5024691.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng phối liệu khô của mẻ P xấp xỉ 1013,333 kg.",
+    "Khối lượng calcium carbonate trong mẻ P là 152 kg.",
+    "Mẻ P giải phóng 77 kg carbon dioxide.",
+    "Mẻ Q giải phóng 77 kg carbon dioxide, nhiều hơn mẻ P 10,12 kg."
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào mô tả đúng cả thứ tự xử lý tre lẫn cấu trúc ba lớp của vật liệu trong suốt được giới thiệu?",
+   "code": "DRIVE50DE28KHOAHOC-Q26",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Hóa học — Ngữ liệu 03):\nTRE TRONG SUỐT VÀ CÁC LỚP VẬT LIỆU SILICATE\nMột hướng thay thế kính silicate truyền thống trong xây dựng là biến đổi tre thành vật liệu trong suốt. Bài viết của Tia Sáng cho biết nhóm nghiên cứu tại Đại học Lâm nghiệp và Công nghệ Trung Nam (Trung Quốc) đã xử lý tre để tạo vật liệu có khả năng truyền sáng, chống cháy, chống nước và ngăn khói. Kính silicate thông thường có độ trong suốt cao nhưng tương đối giòn, nặng và phát sinh khí carbon dioxide trong quá trình sản xuất; vật liệu từ tre được kỳ vọng khắc phục một phần các hạn chế đó.\nQuy trình được bài viết mô tả bắt đầu bằng việc loại bỏ lignin khỏi tre. Sau đó, tre được ngâm trong dung dịch natri silicate vô cơ; hợp chất này làm thay đổi đặc tính khúc xạ ánh sáng của các sợi tre. Những xử lý bổ sung tạo tính kỵ nước hoặc chống thấm. Cấu trúc cuối cùng được mô tả gồm ba lớp: lớp silane ở phía trên, lớp silicon dioxide ở giữa và lớp sodium silicate ở phía dưới. Vật liệu không chỉ có tiềm năng làm vật liệu xây dựng mà còn có thể làm chất nền cho pin mặt trời perovskite; bài viết nêu hiệu suất chuyển đổi của pin đạt 15,29% trong nghiên cứu được giới thiệu.\nBài báo không công bố chi tiết một phản ứng hóa học dùng acid để tạo lớp silica. Để rèn luyện tính toán hóa học, phần câu hỏi dưới đây sử dụng một mô hình phản ứng minh họa, không khẳng định đây là quy trình thực nghiệm của nhóm nghiên cứu: Na2SiO3 + 2HCl → SiO2 + 2NaCl + H2O. Theo mô hình này, sodium silicate và hydrochloric acid phản ứng theo tỷ lệ mol 1:2; hiệu suất chuyển thành silicon dioxide được cho riêng trong bảng. Giả sử phần sodium silicate có trong dung dịch là chất phản ứng duy nhất, acid được dùng vừa đủ và các chất tạo thành được tách hoàn toàn. Bảng số liệu là dữ liệu mô phỏng cho năm mẫu, không phải số liệu thực nghiệm của bài báo; các tỷ lệ phần trăm được tính theo khối lượng.\nPhản ứng Na2SiO3 với HCl là mô hình tính toán minh họa, không được bài báo xác nhận là quy trình thực nghiệm tạo vật liệu tre trong suốt.\n[Bảng 3: Dữ liệu mô phỏng về xử lý tre và hiệu suất tạo lớp silica. Cột: Mẫu | Tre khô (kg) | Lignin ban đầu (%) | Hiệu suất loại lignin (%) | Dung dịch Na2SiO3 (kg) | Na2SiO3 trong dung dịch (%) | Hiệu suất tạo SiO2 (%) | Hiệu suất pin perovskite (%). Hàng: P | 100 | 24 | 90 | 80 | 15 | 80 | 14,8; Q | 120 | 25 | 92 | 90 | 20 | 85 | 15,29; R | 110 | 22 | 95 | 88 | 18 | 90 | 15,1; S | 100 | 26 | 90 | 75 | 16 | 88 | 14,6; T | 125 | 24 | 94 | 100 | 18 | 92 | 15.]\n[Hình 3: Biểu đồ cột “So sánh hiệu suất tạo SiO2 của các mẫu”, trục tung Hiệu suất tạo SiO2 (%), trục hoành Mẫu: P = 80%; Q = 85%; R = 90%; S = 88%; T = 92%.]\nNguồn tham khảo: Tia Sáng: “Tre trong suốt có khả năng thay thế kính thủy tinh” (23/5/2024). https://tiasang.com.vn/tre-trong-suot-co-kha-nang-thay-the-kinh-thuy-tinh-5036296.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giữ nguyên lignin, phủ lớp sodium silicate lên trên, còn silane nằm sát lõi tre."
+    },
+    {
+     "label": "B",
+     "text": "Ngâm tre trong sodium silicate trước khi loại bỏ lignin; lớp SiO2 nằm ngoài cùng."
+    },
+    {
+     "label": "C",
+     "text": "Sau xử lý, vật liệu chỉ gồm một lớp SiO2 tinh khiết, không còn silane hay sodium silicate."
+    },
+    {
+     "label": "D",
+     "text": "Loại bỏ lignin rồi ngâm tre trong sodium silicate; vật liệu cuối có silane ở trên, SiO2 ở giữa và sodium silicate ở dưới."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, với mẫu Q, khối lượng lignin còn lại sau xử lý là bao nhiêu?",
+   "code": "DRIVE50DE28KHOAHOC-Q27",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Hóa học — Ngữ liệu 03):\nTRE TRONG SUỐT VÀ CÁC LỚP VẬT LIỆU SILICATE\nMột hướng thay thế kính silicate truyền thống trong xây dựng là biến đổi tre thành vật liệu trong suốt. Bài viết của Tia Sáng cho biết nhóm nghiên cứu tại Đại học Lâm nghiệp và Công nghệ Trung Nam (Trung Quốc) đã xử lý tre để tạo vật liệu có khả năng truyền sáng, chống cháy, chống nước và ngăn khói. Kính silicate thông thường có độ trong suốt cao nhưng tương đối giòn, nặng và phát sinh khí carbon dioxide trong quá trình sản xuất; vật liệu từ tre được kỳ vọng khắc phục một phần các hạn chế đó.\nQuy trình được bài viết mô tả bắt đầu bằng việc loại bỏ lignin khỏi tre. Sau đó, tre được ngâm trong dung dịch natri silicate vô cơ; hợp chất này làm thay đổi đặc tính khúc xạ ánh sáng của các sợi tre. Những xử lý bổ sung tạo tính kỵ nước hoặc chống thấm. Cấu trúc cuối cùng được mô tả gồm ba lớp: lớp silane ở phía trên, lớp silicon dioxide ở giữa và lớp sodium silicate ở phía dưới. Vật liệu không chỉ có tiềm năng làm vật liệu xây dựng mà còn có thể làm chất nền cho pin mặt trời perovskite; bài viết nêu hiệu suất chuyển đổi của pin đạt 15,29% trong nghiên cứu được giới thiệu.\nBài báo không công bố chi tiết một phản ứng hóa học dùng acid để tạo lớp silica. Để rèn luyện tính toán hóa học, phần câu hỏi dưới đây sử dụng một mô hình phản ứng minh họa, không khẳng định đây là quy trình thực nghiệm của nhóm nghiên cứu: Na2SiO3 + 2HCl → SiO2 + 2NaCl + H2O. Theo mô hình này, sodium silicate và hydrochloric acid phản ứng theo tỷ lệ mol 1:2; hiệu suất chuyển thành silicon dioxide được cho riêng trong bảng. Giả sử phần sodium silicate có trong dung dịch là chất phản ứng duy nhất, acid được dùng vừa đủ và các chất tạo thành được tách hoàn toàn. Bảng số liệu là dữ liệu mô phỏng cho năm mẫu, không phải số liệu thực nghiệm của bài báo; các tỷ lệ phần trăm được tính theo khối lượng.\nPhản ứng Na2SiO3 với HCl là mô hình tính toán minh họa, không được bài báo xác nhận là quy trình thực nghiệm tạo vật liệu tre trong suốt.\n[Bảng 3: Dữ liệu mô phỏng về xử lý tre và hiệu suất tạo lớp silica. Cột: Mẫu | Tre khô (kg) | Lignin ban đầu (%) | Hiệu suất loại lignin (%) | Dung dịch Na2SiO3 (kg) | Na2SiO3 trong dung dịch (%) | Hiệu suất tạo SiO2 (%) | Hiệu suất pin perovskite (%). Hàng: P | 100 | 24 | 90 | 80 | 15 | 80 | 14,8; Q | 120 | 25 | 92 | 90 | 20 | 85 | 15,29; R | 110 | 22 | 95 | 88 | 18 | 90 | 15,1; S | 100 | 26 | 90 | 75 | 16 | 88 | 14,6; T | 125 | 24 | 94 | 100 | 18 | 92 | 15.]\n[Hình 3: Biểu đồ cột “So sánh hiệu suất tạo SiO2 của các mẫu”, trục tung Hiệu suất tạo SiO2 (%), trục hoành Mẫu: P = 80%; Q = 85%; R = 90%; S = 88%; T = 92%.]\nNguồn tham khảo: Tia Sáng: “Tre trong suốt có khả năng thay thế kính thủy tinh” (23/5/2024). https://tiasang.com.vn/tre-trong-suot-co-kha-nang-thay-the-kinh-thuy-tinh-5036296.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,4 kg"
+    },
+    {
+     "label": "B",
+     "text": "3,6 kg"
+    },
+    {
+     "label": "C",
+     "text": "7,5 kg"
+    },
+    {
+     "label": "D",
+     "text": "27,6 kg"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Dùng phản ứng mô hình trong ngữ liệu, mẫu nào tạo được khối lượng SiO2 lớn nhất tính trên mỗi kilogram tre khô? Cho M(Na2SiO3)=122 g/mol và M(SiO2)=60 g/mol.",
+   "code": "DRIVE50DE28KHOAHOC-Q28",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Hóa học — Ngữ liệu 03):\nTRE TRONG SUỐT VÀ CÁC LỚP VẬT LIỆU SILICATE\nMột hướng thay thế kính silicate truyền thống trong xây dựng là biến đổi tre thành vật liệu trong suốt. Bài viết của Tia Sáng cho biết nhóm nghiên cứu tại Đại học Lâm nghiệp và Công nghệ Trung Nam (Trung Quốc) đã xử lý tre để tạo vật liệu có khả năng truyền sáng, chống cháy, chống nước và ngăn khói. Kính silicate thông thường có độ trong suốt cao nhưng tương đối giòn, nặng và phát sinh khí carbon dioxide trong quá trình sản xuất; vật liệu từ tre được kỳ vọng khắc phục một phần các hạn chế đó.\nQuy trình được bài viết mô tả bắt đầu bằng việc loại bỏ lignin khỏi tre. Sau đó, tre được ngâm trong dung dịch natri silicate vô cơ; hợp chất này làm thay đổi đặc tính khúc xạ ánh sáng của các sợi tre. Những xử lý bổ sung tạo tính kỵ nước hoặc chống thấm. Cấu trúc cuối cùng được mô tả gồm ba lớp: lớp silane ở phía trên, lớp silicon dioxide ở giữa và lớp sodium silicate ở phía dưới. Vật liệu không chỉ có tiềm năng làm vật liệu xây dựng mà còn có thể làm chất nền cho pin mặt trời perovskite; bài viết nêu hiệu suất chuyển đổi của pin đạt 15,29% trong nghiên cứu được giới thiệu.\nBài báo không công bố chi tiết một phản ứng hóa học dùng acid để tạo lớp silica. Để rèn luyện tính toán hóa học, phần câu hỏi dưới đây sử dụng một mô hình phản ứng minh họa, không khẳng định đây là quy trình thực nghiệm của nhóm nghiên cứu: Na2SiO3 + 2HCl → SiO2 + 2NaCl + H2O. Theo mô hình này, sodium silicate và hydrochloric acid phản ứng theo tỷ lệ mol 1:2; hiệu suất chuyển thành silicon dioxide được cho riêng trong bảng. Giả sử phần sodium silicate có trong dung dịch là chất phản ứng duy nhất, acid được dùng vừa đủ và các chất tạo thành được tách hoàn toàn. Bảng số liệu là dữ liệu mô phỏng cho năm mẫu, không phải số liệu thực nghiệm của bài báo; các tỷ lệ phần trăm được tính theo khối lượng.\nPhản ứng Na2SiO3 với HCl là mô hình tính toán minh họa, không được bài báo xác nhận là quy trình thực nghiệm tạo vật liệu tre trong suốt.\n[Bảng 3: Dữ liệu mô phỏng về xử lý tre và hiệu suất tạo lớp silica. Cột: Mẫu | Tre khô (kg) | Lignin ban đầu (%) | Hiệu suất loại lignin (%) | Dung dịch Na2SiO3 (kg) | Na2SiO3 trong dung dịch (%) | Hiệu suất tạo SiO2 (%) | Hiệu suất pin perovskite (%). Hàng: P | 100 | 24 | 90 | 80 | 15 | 80 | 14,8; Q | 120 | 25 | 92 | 90 | 20 | 85 | 15,29; R | 110 | 22 | 95 | 88 | 18 | 90 | 15,1; S | 100 | 26 | 90 | 75 | 16 | 88 | 14,6; T | 125 | 24 | 94 | 100 | 18 | 92 | 15.]\n[Hình 3: Biểu đồ cột “So sánh hiệu suất tạo SiO2 của các mẫu”, trục tung Hiệu suất tạo SiO2 (%), trục hoành Mẫu: P = 80%; Q = 85%; R = 90%; S = 88%; T = 92%.]\nNguồn tham khảo: Tia Sáng: “Tre trong suốt có khả năng thay thế kính thủy tinh” (23/5/2024). https://tiasang.com.vn/tre-trong-suot-co-kha-nang-thay-the-kinh-thuy-tinh-5036296.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu R"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu T"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét mẫu Q và mô hình phản ứng trong ngữ liệu. Giả sử hiệu suất chuyển hóa sodium silicate là 85%, acid được dùng vừa đủ. Cho M(HCl)=36,5 g/mol, M(NaCl)=58,5 g/mol. Hãy xác định tính đúng hoặc sai của từng nhận định.",
+   "code": "DRIVE50DE28KHOAHOC-Q29",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Hóa học — Ngữ liệu 03):\nTRE TRONG SUỐT VÀ CÁC LỚP VẬT LIỆU SILICATE\nMột hướng thay thế kính silicate truyền thống trong xây dựng là biến đổi tre thành vật liệu trong suốt. Bài viết của Tia Sáng cho biết nhóm nghiên cứu tại Đại học Lâm nghiệp và Công nghệ Trung Nam (Trung Quốc) đã xử lý tre để tạo vật liệu có khả năng truyền sáng, chống cháy, chống nước và ngăn khói. Kính silicate thông thường có độ trong suốt cao nhưng tương đối giòn, nặng và phát sinh khí carbon dioxide trong quá trình sản xuất; vật liệu từ tre được kỳ vọng khắc phục một phần các hạn chế đó.\nQuy trình được bài viết mô tả bắt đầu bằng việc loại bỏ lignin khỏi tre. Sau đó, tre được ngâm trong dung dịch natri silicate vô cơ; hợp chất này làm thay đổi đặc tính khúc xạ ánh sáng của các sợi tre. Những xử lý bổ sung tạo tính kỵ nước hoặc chống thấm. Cấu trúc cuối cùng được mô tả gồm ba lớp: lớp silane ở phía trên, lớp silicon dioxide ở giữa và lớp sodium silicate ở phía dưới. Vật liệu không chỉ có tiềm năng làm vật liệu xây dựng mà còn có thể làm chất nền cho pin mặt trời perovskite; bài viết nêu hiệu suất chuyển đổi của pin đạt 15,29% trong nghiên cứu được giới thiệu.\nBài báo không công bố chi tiết một phản ứng hóa học dùng acid để tạo lớp silica. Để rèn luyện tính toán hóa học, phần câu hỏi dưới đây sử dụng một mô hình phản ứng minh họa, không khẳng định đây là quy trình thực nghiệm của nhóm nghiên cứu: Na2SiO3 + 2HCl → SiO2 + 2NaCl + H2O. Theo mô hình này, sodium silicate và hydrochloric acid phản ứng theo tỷ lệ mol 1:2; hiệu suất chuyển thành silicon dioxide được cho riêng trong bảng. Giả sử phần sodium silicate có trong dung dịch là chất phản ứng duy nhất, acid được dùng vừa đủ và các chất tạo thành được tách hoàn toàn. Bảng số liệu là dữ liệu mô phỏng cho năm mẫu, không phải số liệu thực nghiệm của bài báo; các tỷ lệ phần trăm được tính theo khối lượng.\nPhản ứng Na2SiO3 với HCl là mô hình tính toán minh họa, không được bài báo xác nhận là quy trình thực nghiệm tạo vật liệu tre trong suốt.\n[Bảng 3: Dữ liệu mô phỏng về xử lý tre và hiệu suất tạo lớp silica. Cột: Mẫu | Tre khô (kg) | Lignin ban đầu (%) | Hiệu suất loại lignin (%) | Dung dịch Na2SiO3 (kg) | Na2SiO3 trong dung dịch (%) | Hiệu suất tạo SiO2 (%) | Hiệu suất pin perovskite (%). Hàng: P | 100 | 24 | 90 | 80 | 15 | 80 | 14,8; Q | 120 | 25 | 92 | 90 | 20 | 85 | 15,29; R | 110 | 22 | 95 | 88 | 18 | 90 | 15,1; S | 100 | 26 | 90 | 75 | 16 | 88 | 14,6; T | 125 | 24 | 94 | 100 | 18 | 92 | 15.]\n[Hình 3: Biểu đồ cột “So sánh hiệu suất tạo SiO2 của các mẫu”, trục tung Hiệu suất tạo SiO2 (%), trục hoành Mẫu: P = 80%; Q = 85%; R = 90%; S = 88%; T = 92%.]\nNguồn tham khảo: Tia Sáng: “Tre trong suốt có khả năng thay thế kính thủy tinh” (23/5/2024). https://tiasang.com.vn/tre-trong-suot-co-kha-nang-thay-the-kinh-thuy-tinh-5036296.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng lignin ban đầu trong mẫu Q là 30 kg.",
+    "Sau khi loại bỏ lignin với hiệu suất 92%, lượng lignin còn lại là 2,4 kg.",
+    "Khối lượng HCl vừa đủ để phản ứng với lượng sodium silicate đã chuyển hóa xấp xỉ 9,15 kg.",
+    "Khối lượng SiO2 tạo thành lớn hơn 7,60 kg."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Với mẫu T, dùng phản ứng mô hình trong ngữ liệu và giả sử hiệu suất chuyển hóa là 92%, acid được dùng vừa đủ. Cho M(HCl) = 36,5 g/mol, M(NaCl) = 58,5 g/mol. Kéo thả kết quả thích hợp vào các chỗ trống.\nLượng HCl vừa đủ cần dùng là [[1]]; khối lượng SiO2 tạo thành là [[2]]; khối lượng NaCl thu được là [[3]].",
+   "code": "DRIVE50DE28KHOAHOC-Q30",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 11 đến câu 15 (Hóa học — Ngữ liệu 03):\nTRE TRONG SUỐT VÀ CÁC LỚP VẬT LIỆU SILICATE\nMột hướng thay thế kính silicate truyền thống trong xây dựng là biến đổi tre thành vật liệu trong suốt. Bài viết của Tia Sáng cho biết nhóm nghiên cứu tại Đại học Lâm nghiệp và Công nghệ Trung Nam (Trung Quốc) đã xử lý tre để tạo vật liệu có khả năng truyền sáng, chống cháy, chống nước và ngăn khói. Kính silicate thông thường có độ trong suốt cao nhưng tương đối giòn, nặng và phát sinh khí carbon dioxide trong quá trình sản xuất; vật liệu từ tre được kỳ vọng khắc phục một phần các hạn chế đó.\nQuy trình được bài viết mô tả bắt đầu bằng việc loại bỏ lignin khỏi tre. Sau đó, tre được ngâm trong dung dịch natri silicate vô cơ; hợp chất này làm thay đổi đặc tính khúc xạ ánh sáng của các sợi tre. Những xử lý bổ sung tạo tính kỵ nước hoặc chống thấm. Cấu trúc cuối cùng được mô tả gồm ba lớp: lớp silane ở phía trên, lớp silicon dioxide ở giữa và lớp sodium silicate ở phía dưới. Vật liệu không chỉ có tiềm năng làm vật liệu xây dựng mà còn có thể làm chất nền cho pin mặt trời perovskite; bài viết nêu hiệu suất chuyển đổi của pin đạt 15,29% trong nghiên cứu được giới thiệu.\nBài báo không công bố chi tiết một phản ứng hóa học dùng acid để tạo lớp silica. Để rèn luyện tính toán hóa học, phần câu hỏi dưới đây sử dụng một mô hình phản ứng minh họa, không khẳng định đây là quy trình thực nghiệm của nhóm nghiên cứu: Na2SiO3 + 2HCl → SiO2 + 2NaCl + H2O. Theo mô hình này, sodium silicate và hydrochloric acid phản ứng theo tỷ lệ mol 1:2; hiệu suất chuyển thành silicon dioxide được cho riêng trong bảng. Giả sử phần sodium silicate có trong dung dịch là chất phản ứng duy nhất, acid được dùng vừa đủ và các chất tạo thành được tách hoàn toàn. Bảng số liệu là dữ liệu mô phỏng cho năm mẫu, không phải số liệu thực nghiệm của bài báo; các tỷ lệ phần trăm được tính theo khối lượng.\nPhản ứng Na2SiO3 với HCl là mô hình tính toán minh họa, không được bài báo xác nhận là quy trình thực nghiệm tạo vật liệu tre trong suốt.\n[Bảng 3: Dữ liệu mô phỏng về xử lý tre và hiệu suất tạo lớp silica. Cột: Mẫu | Tre khô (kg) | Lignin ban đầu (%) | Hiệu suất loại lignin (%) | Dung dịch Na2SiO3 (kg) | Na2SiO3 trong dung dịch (%) | Hiệu suất tạo SiO2 (%) | Hiệu suất pin perovskite (%). Hàng: P | 100 | 24 | 90 | 80 | 15 | 80 | 14,8; Q | 120 | 25 | 92 | 90 | 20 | 85 | 15,29; R | 110 | 22 | 95 | 88 | 18 | 90 | 15,1; S | 100 | 26 | 90 | 75 | 16 | 88 | 14,6; T | 125 | 24 | 94 | 100 | 18 | 92 | 15.]\n[Hình 3: Biểu đồ cột “So sánh hiệu suất tạo SiO2 của các mẫu”, trục tung Hiệu suất tạo SiO2 (%), trục hoành Mẫu: P = 80%; Q = 85%; R = 90%; S = 88%; T = 92%.]\nNguồn tham khảo: Tia Sáng: “Tre trong suốt có khả năng thay thế kính thủy tinh” (23/5/2024). https://tiasang.com.vn/tre-trong-suot-co-kha-nang-thay-the-kinh-thuy-tinh-5036296.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "9,91 kg HCl",
+    "8,14 kg SiO2",
+    "15,88 kg NaCl",
+    "10,79 kg HCl",
+    "8,50 kg SiO2",
+    "16,42 kg NaCl"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Enzyme protease trực tiếp xúc tác quá trình thủy phân loại liên kết nào sau đây trong phân tử protein?",
+   "code": "DRIVE50DE28KHOAHOC-Q31",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Sinh học — Ngữ liệu 01):\nENZYME PROTEASE VÀ KHẢ NĂNG TẬN DỤNG PHỤ PHẨM CÁ TRA TRONG SẢN XUẤT NÔNG NGHIỆP\nTrong quá trình chế biến thủy sản, một lượng lớn phụ phẩm như đầu, xương và các phần thịt còn sót lại có thể trở thành nguồn nguyên liệu giàu protein. Nếu không được xử lí thích hợp, các phụ phẩm này có thể gây ô nhiễm môi trường. Enzyme protease có khả năng xúc tác quá trình thủy phân liên kết peptide trong protein, tạo thành những peptide ngắn hơn và amino acid. Việc sử dụng enzyme để xử lí phụ phẩm thủy sản là một hướng ứng dụng công nghệ sinh học nhằm tận dụng nguồn chất hữu cơ có giá trị.\nTheo bài viết “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” đăng trên Tia Sáng ngày 06/09/2020, nhóm nghiên cứu thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm TP.HCM, đã phát triển quy trình sản xuất protease từ vi khuẩn Bacillus subtilis. Vi khuẩn được nuôi cấy trên môi trường chứa cám gạo và đậu nành, với thời gian ủ thích hợp là 60 giờ và pH khoảng 8,4. Enzyme thu được tiếp tục trải qua các công đoạn tinh sạch, sấy và bảo quản lạnh.\nNhóm nghiên cứu sử dụng chế phẩm enzyme để xử lí phụ phẩm cá đã nghiền nhỏ trong 24 giờ. Dịch thủy phân thu được có thể được sử dụng làm nguyên liệu sản xuất phân bón hữu cơ hoặc thức ăn chăn nuôi. Các thử nghiệm bổ sung dịch cá trên cây cà chua, dưa leo và cải ngọt ghi nhận năng suất cao hơn trên 20% so với nhóm đối chứng sử dụng phân hữu cơ không bổ sung dịch cá. Tuy nhiên, hiệu quả ứng dụng còn phụ thuộc vào thành phần nguyên liệu, hoạt tính enzyme và điều kiện xử lí.\nILP xây dựng mô hình giả định gồm bốn quy trình thủy phân protein P, Q, R và S. Mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, trong đó nước chiếm 60% khối lượng và protein chiếm 50% khối lượng chất khô. Một phần protein được thủy phân thành các sản phẩm hòa tan, trong đó một phần tiếp tục được thủy phân hoàn toàn thành amino acid tự do. Tỉ lệ thu hồi được áp dụng đồng đều cho các sản phẩm protein đã thủy phân. Để đơn giản hóa mô hình, các khối lượng sản phẩm được biểu diễn theo khối lượng protein ban đầu tương đương, không tính lượng nước tham gia phản ứng thủy phân. Protein có hàm lượng nitrogen trung bình bằng 16% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Các thông số của bốn quy trình thủy phân phụ phẩm cá giả định. Cột: Quy trình | Tỉ lệ protein được thủy phân (%) | Tỉ lệ protein đã thủy phân chuyển thành amino acid tự do (%) | Hiệu suất thu hồi sản phẩm hòa tan (%) | Thời gian thủy phân (giờ) | Chi phí/mẻ (đơn vị). Hàng: P | 60 | 80 | 90 | 20 | 100; Q | 80 | 50 | 90 | 24 | 120; R | 85 | 75 | 90 | 24 | 150; S | 90 | 85 | 95 | 30 | 220.]\n[Hình 1: Biểu đồ cột ghép “So sánh khả năng thủy phân protein và tạo amino acid tự do”, trục tung Tỉ lệ (%), trục hoành Quy trình thủy phân; cột đỏ = Tỉ lệ protein được thủy phân, cột xanh = Tỉ lệ chuyển thành amino acid tự do. P: 60% và 80%; Q: 80% và 50%; R: 85% và 75%; S: 90% và 85%.]\nNguồn tham khảo: Tia Sáng: “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Liên kết glycosidic giữa các đơn phân glucose."
+    },
+    {
+     "label": "B",
+     "text": "Liên kết peptide giữa các gốc amino acid."
+    },
+    {
+     "label": "C",
+     "text": "Liên kết phosphodiester giữa các nucleotide."
+    },
+    {
+     "label": "D",
+     "text": "Liên kết hydrogen giữa hai mạch DNA."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn xác định ảnh hưởng riêng của pH đến hoạt tính protease thu được từ Bacillus subtilis. Phương án thiết kế thí nghiệm nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE28KHOAHOC-Q32",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Sinh học — Ngữ liệu 01):\nENZYME PROTEASE VÀ KHẢ NĂNG TẬN DỤNG PHỤ PHẨM CÁ TRA TRONG SẢN XUẤT NÔNG NGHIỆP\nTrong quá trình chế biến thủy sản, một lượng lớn phụ phẩm như đầu, xương và các phần thịt còn sót lại có thể trở thành nguồn nguyên liệu giàu protein. Nếu không được xử lí thích hợp, các phụ phẩm này có thể gây ô nhiễm môi trường. Enzyme protease có khả năng xúc tác quá trình thủy phân liên kết peptide trong protein, tạo thành những peptide ngắn hơn và amino acid. Việc sử dụng enzyme để xử lí phụ phẩm thủy sản là một hướng ứng dụng công nghệ sinh học nhằm tận dụng nguồn chất hữu cơ có giá trị.\nTheo bài viết “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” đăng trên Tia Sáng ngày 06/09/2020, nhóm nghiên cứu thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm TP.HCM, đã phát triển quy trình sản xuất protease từ vi khuẩn Bacillus subtilis. Vi khuẩn được nuôi cấy trên môi trường chứa cám gạo và đậu nành, với thời gian ủ thích hợp là 60 giờ và pH khoảng 8,4. Enzyme thu được tiếp tục trải qua các công đoạn tinh sạch, sấy và bảo quản lạnh.\nNhóm nghiên cứu sử dụng chế phẩm enzyme để xử lí phụ phẩm cá đã nghiền nhỏ trong 24 giờ. Dịch thủy phân thu được có thể được sử dụng làm nguyên liệu sản xuất phân bón hữu cơ hoặc thức ăn chăn nuôi. Các thử nghiệm bổ sung dịch cá trên cây cà chua, dưa leo và cải ngọt ghi nhận năng suất cao hơn trên 20% so với nhóm đối chứng sử dụng phân hữu cơ không bổ sung dịch cá. Tuy nhiên, hiệu quả ứng dụng còn phụ thuộc vào thành phần nguyên liệu, hoạt tính enzyme và điều kiện xử lí.\nILP xây dựng mô hình giả định gồm bốn quy trình thủy phân protein P, Q, R và S. Mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, trong đó nước chiếm 60% khối lượng và protein chiếm 50% khối lượng chất khô. Một phần protein được thủy phân thành các sản phẩm hòa tan, trong đó một phần tiếp tục được thủy phân hoàn toàn thành amino acid tự do. Tỉ lệ thu hồi được áp dụng đồng đều cho các sản phẩm protein đã thủy phân. Để đơn giản hóa mô hình, các khối lượng sản phẩm được biểu diễn theo khối lượng protein ban đầu tương đương, không tính lượng nước tham gia phản ứng thủy phân. Protein có hàm lượng nitrogen trung bình bằng 16% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Các thông số của bốn quy trình thủy phân phụ phẩm cá giả định. Cột: Quy trình | Tỉ lệ protein được thủy phân (%) | Tỉ lệ protein đã thủy phân chuyển thành amino acid tự do (%) | Hiệu suất thu hồi sản phẩm hòa tan (%) | Thời gian thủy phân (giờ) | Chi phí/mẻ (đơn vị). Hàng: P | 60 | 80 | 90 | 20 | 100; Q | 80 | 50 | 90 | 24 | 120; R | 85 | 75 | 90 | 24 | 150; S | 90 | 85 | 95 | 30 | 220.]\n[Hình 1: Biểu đồ cột ghép “So sánh khả năng thủy phân protein và tạo amino acid tự do”, trục tung Tỉ lệ (%), trục hoành Quy trình thủy phân; cột đỏ = Tỉ lệ protein được thủy phân, cột xanh = Tỉ lệ chuyển thành amino acid tự do. P: 60% và 80%; Q: 80% và 50%; R: 85% và 75%; S: 90% và 85%.]\nNguồn tham khảo: Tia Sáng: “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thay đổi đồng thời pH, nhiệt độ và nồng độ protein của các mẫu phản ứng."
+    },
+    {
+     "label": "B",
+     "text": "Nuôi các chủng vi khuẩn khác nhau trong những môi trường có pH khác nhau rồi chỉ so sánh tổng khối lượng vi khuẩn."
+    },
+    {
+     "label": "C",
+     "text": "Sử dụng duy nhất một giá trị pH và đo hoạt tính enzyme tại nhiều thời điểm khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Sử dụng cùng một chế phẩm protease với lượng enzyme, nồng độ cơ chất, nhiệt độ và thời gian phản ứng giống nhau; chỉ thay đổi pH giữa các nhóm và đo tốc độ thủy phân protein."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu và Bảng 1, hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q33",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Sinh học — Ngữ liệu 01):\nENZYME PROTEASE VÀ KHẢ NĂNG TẬN DỤNG PHỤ PHẨM CÁ TRA TRONG SẢN XUẤT NÔNG NGHIỆP\nTrong quá trình chế biến thủy sản, một lượng lớn phụ phẩm như đầu, xương và các phần thịt còn sót lại có thể trở thành nguồn nguyên liệu giàu protein. Nếu không được xử lí thích hợp, các phụ phẩm này có thể gây ô nhiễm môi trường. Enzyme protease có khả năng xúc tác quá trình thủy phân liên kết peptide trong protein, tạo thành những peptide ngắn hơn và amino acid. Việc sử dụng enzyme để xử lí phụ phẩm thủy sản là một hướng ứng dụng công nghệ sinh học nhằm tận dụng nguồn chất hữu cơ có giá trị.\nTheo bài viết “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” đăng trên Tia Sáng ngày 06/09/2020, nhóm nghiên cứu thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm TP.HCM, đã phát triển quy trình sản xuất protease từ vi khuẩn Bacillus subtilis. Vi khuẩn được nuôi cấy trên môi trường chứa cám gạo và đậu nành, với thời gian ủ thích hợp là 60 giờ và pH khoảng 8,4. Enzyme thu được tiếp tục trải qua các công đoạn tinh sạch, sấy và bảo quản lạnh.\nNhóm nghiên cứu sử dụng chế phẩm enzyme để xử lí phụ phẩm cá đã nghiền nhỏ trong 24 giờ. Dịch thủy phân thu được có thể được sử dụng làm nguyên liệu sản xuất phân bón hữu cơ hoặc thức ăn chăn nuôi. Các thử nghiệm bổ sung dịch cá trên cây cà chua, dưa leo và cải ngọt ghi nhận năng suất cao hơn trên 20% so với nhóm đối chứng sử dụng phân hữu cơ không bổ sung dịch cá. Tuy nhiên, hiệu quả ứng dụng còn phụ thuộc vào thành phần nguyên liệu, hoạt tính enzyme và điều kiện xử lí.\nILP xây dựng mô hình giả định gồm bốn quy trình thủy phân protein P, Q, R và S. Mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, trong đó nước chiếm 60% khối lượng và protein chiếm 50% khối lượng chất khô. Một phần protein được thủy phân thành các sản phẩm hòa tan, trong đó một phần tiếp tục được thủy phân hoàn toàn thành amino acid tự do. Tỉ lệ thu hồi được áp dụng đồng đều cho các sản phẩm protein đã thủy phân. Để đơn giản hóa mô hình, các khối lượng sản phẩm được biểu diễn theo khối lượng protein ban đầu tương đương, không tính lượng nước tham gia phản ứng thủy phân. Protein có hàm lượng nitrogen trung bình bằng 16% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Các thông số của bốn quy trình thủy phân phụ phẩm cá giả định. Cột: Quy trình | Tỉ lệ protein được thủy phân (%) | Tỉ lệ protein đã thủy phân chuyển thành amino acid tự do (%) | Hiệu suất thu hồi sản phẩm hòa tan (%) | Thời gian thủy phân (giờ) | Chi phí/mẻ (đơn vị). Hàng: P | 60 | 80 | 90 | 20 | 100; Q | 80 | 50 | 90 | 24 | 120; R | 85 | 75 | 90 | 24 | 150; S | 90 | 85 | 95 | 30 | 220.]\n[Hình 1: Biểu đồ cột ghép “So sánh khả năng thủy phân protein và tạo amino acid tự do”, trục tung Tỉ lệ (%), trục hoành Quy trình thủy phân; cột đỏ = Tỉ lệ protein được thủy phân, cột xanh = Tỉ lệ chuyển thành amino acid tự do. P: 60% và 80%; Q: 80% và 50%; R: 85% và 75%; S: 90% và 85%.]\nNguồn tham khảo: Tia Sáng: “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Quá trình thủy phân protein làm phân cắt các liên kết peptide nhưng không làm mất các nguyên tử nitrogen vốn có trong protein nếu không xảy ra tổn thất vật chất.",
+    "Trong mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, khối lượng protein ban đầu bằng 250 kg.",
+    "Quy trình Q có tỉ lệ thủy phân protein cao hơn P nhưng khối lượng amino acid tự do tương đương được tạo thành trước công đoạn thu hồi lại thấp hơn P.",
+    "Năng suất cây trồng tăng trên 20% trong nghiên cứu được Tia Sáng giới thiệu chứng minh rằng mọi loại cây trồng đều có mức tăng năng suất như nhau khi bổ sung dịch cá."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở áp dụng quy trình R để xử lí một mẻ phụ phẩm cá. Theo mô hình giả định, tổng khối lượng nitrogen có nguồn gốc từ protein trong phần sản phẩm hòa tan thực sự thu hồi được bằng bao nhiêu? Không chỉ giới hạn ở phần amino acid tự do.",
+   "code": "DRIVE50DE28KHOAHOC-Q34",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Sinh học — Ngữ liệu 01):\nENZYME PROTEASE VÀ KHẢ NĂNG TẬN DỤNG PHỤ PHẨM CÁ TRA TRONG SẢN XUẤT NÔNG NGHIỆP\nTrong quá trình chế biến thủy sản, một lượng lớn phụ phẩm như đầu, xương và các phần thịt còn sót lại có thể trở thành nguồn nguyên liệu giàu protein. Nếu không được xử lí thích hợp, các phụ phẩm này có thể gây ô nhiễm môi trường. Enzyme protease có khả năng xúc tác quá trình thủy phân liên kết peptide trong protein, tạo thành những peptide ngắn hơn và amino acid. Việc sử dụng enzyme để xử lí phụ phẩm thủy sản là một hướng ứng dụng công nghệ sinh học nhằm tận dụng nguồn chất hữu cơ có giá trị.\nTheo bài viết “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” đăng trên Tia Sáng ngày 06/09/2020, nhóm nghiên cứu thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm TP.HCM, đã phát triển quy trình sản xuất protease từ vi khuẩn Bacillus subtilis. Vi khuẩn được nuôi cấy trên môi trường chứa cám gạo và đậu nành, với thời gian ủ thích hợp là 60 giờ và pH khoảng 8,4. Enzyme thu được tiếp tục trải qua các công đoạn tinh sạch, sấy và bảo quản lạnh.\nNhóm nghiên cứu sử dụng chế phẩm enzyme để xử lí phụ phẩm cá đã nghiền nhỏ trong 24 giờ. Dịch thủy phân thu được có thể được sử dụng làm nguyên liệu sản xuất phân bón hữu cơ hoặc thức ăn chăn nuôi. Các thử nghiệm bổ sung dịch cá trên cây cà chua, dưa leo và cải ngọt ghi nhận năng suất cao hơn trên 20% so với nhóm đối chứng sử dụng phân hữu cơ không bổ sung dịch cá. Tuy nhiên, hiệu quả ứng dụng còn phụ thuộc vào thành phần nguyên liệu, hoạt tính enzyme và điều kiện xử lí.\nILP xây dựng mô hình giả định gồm bốn quy trình thủy phân protein P, Q, R và S. Mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, trong đó nước chiếm 60% khối lượng và protein chiếm 50% khối lượng chất khô. Một phần protein được thủy phân thành các sản phẩm hòa tan, trong đó một phần tiếp tục được thủy phân hoàn toàn thành amino acid tự do. Tỉ lệ thu hồi được áp dụng đồng đều cho các sản phẩm protein đã thủy phân. Để đơn giản hóa mô hình, các khối lượng sản phẩm được biểu diễn theo khối lượng protein ban đầu tương đương, không tính lượng nước tham gia phản ứng thủy phân. Protein có hàm lượng nitrogen trung bình bằng 16% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Các thông số của bốn quy trình thủy phân phụ phẩm cá giả định. Cột: Quy trình | Tỉ lệ protein được thủy phân (%) | Tỉ lệ protein đã thủy phân chuyển thành amino acid tự do (%) | Hiệu suất thu hồi sản phẩm hòa tan (%) | Thời gian thủy phân (giờ) | Chi phí/mẻ (đơn vị). Hàng: P | 60 | 80 | 90 | 20 | 100; Q | 80 | 50 | 90 | 24 | 120; R | 85 | 75 | 90 | 24 | 150; S | 90 | 85 | 95 | 30 | 220.]\n[Hình 1: Biểu đồ cột ghép “So sánh khả năng thủy phân protein và tạo amino acid tự do”, trục tung Tỉ lệ (%), trục hoành Quy trình thủy phân; cột đỏ = Tỉ lệ protein được thủy phân, cột xanh = Tỉ lệ chuyển thành amino acid tự do. P: 60% và 80%; Q: 80% và 50%; R: 85% và 75%; S: 90% và 85%.]\nNguồn tham khảo: Tia Sáng: “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,24 kg N."
+    },
+    {
+     "label": "B",
+     "text": "13,60 kg N."
+    },
+    {
+     "label": "C",
+     "text": "9,18 kg N."
+    },
+    {
+     "label": "D",
+     "text": "16,00 kg N."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở xử lí hai mẻ phụ phẩm cá liên tiếp bằng quy trình R. Mẻ thứ nhất có thành phần nguyên liệu và các thông số đúng như ngữ liệu. Mẻ thứ hai vẫn sử dụng 500 kg phụ phẩm tươi nhưng hàm lượng nước tăng từ 60% lên 70%, trong khi protein vẫn chiếm 50% khối lượng chất khô. Đồng thời, tỉ lệ thủy phân protein giảm 10% so với giá trị danh định của R và tỉ lệ chuyển thành amino acid tự do giảm thêm 5 điểm phần trăm. Hiệu suất thu hồi không thay đổi. So với trường hợp cả hai mẻ đều có điều kiện danh định, tổng khối lượng amino acid tự do tương đương thu hồi từ hai mẻ giảm bao nhiêu phần trăm? Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE28KHOAHOC-Q35",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 01 đến câu 05 (Sinh học — Ngữ liệu 01):\nENZYME PROTEASE VÀ KHẢ NĂNG TẬN DỤNG PHỤ PHẨM CÁ TRA TRONG SẢN XUẤT NÔNG NGHIỆP\nTrong quá trình chế biến thủy sản, một lượng lớn phụ phẩm như đầu, xương và các phần thịt còn sót lại có thể trở thành nguồn nguyên liệu giàu protein. Nếu không được xử lí thích hợp, các phụ phẩm này có thể gây ô nhiễm môi trường. Enzyme protease có khả năng xúc tác quá trình thủy phân liên kết peptide trong protein, tạo thành những peptide ngắn hơn và amino acid. Việc sử dụng enzyme để xử lí phụ phẩm thủy sản là một hướng ứng dụng công nghệ sinh học nhằm tận dụng nguồn chất hữu cơ có giá trị.\nTheo bài viết “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” đăng trên Tia Sáng ngày 06/09/2020, nhóm nghiên cứu thuộc Viện Nghiên cứu Công nghệ sinh học và Môi trường, Trường Đại học Nông Lâm TP.HCM, đã phát triển quy trình sản xuất protease từ vi khuẩn Bacillus subtilis. Vi khuẩn được nuôi cấy trên môi trường chứa cám gạo và đậu nành, với thời gian ủ thích hợp là 60 giờ và pH khoảng 8,4. Enzyme thu được tiếp tục trải qua các công đoạn tinh sạch, sấy và bảo quản lạnh.\nNhóm nghiên cứu sử dụng chế phẩm enzyme để xử lí phụ phẩm cá đã nghiền nhỏ trong 24 giờ. Dịch thủy phân thu được có thể được sử dụng làm nguyên liệu sản xuất phân bón hữu cơ hoặc thức ăn chăn nuôi. Các thử nghiệm bổ sung dịch cá trên cây cà chua, dưa leo và cải ngọt ghi nhận năng suất cao hơn trên 20% so với nhóm đối chứng sử dụng phân hữu cơ không bổ sung dịch cá. Tuy nhiên, hiệu quả ứng dụng còn phụ thuộc vào thành phần nguyên liệu, hoạt tính enzyme và điều kiện xử lí.\nILP xây dựng mô hình giả định gồm bốn quy trình thủy phân protein P, Q, R và S. Mỗi mẻ sử dụng 500 kg phụ phẩm cá tươi, trong đó nước chiếm 60% khối lượng và protein chiếm 50% khối lượng chất khô. Một phần protein được thủy phân thành các sản phẩm hòa tan, trong đó một phần tiếp tục được thủy phân hoàn toàn thành amino acid tự do. Tỉ lệ thu hồi được áp dụng đồng đều cho các sản phẩm protein đã thủy phân. Để đơn giản hóa mô hình, các khối lượng sản phẩm được biểu diễn theo khối lượng protein ban đầu tương đương, không tính lượng nước tham gia phản ứng thủy phân. Protein có hàm lượng nitrogen trung bình bằng 16% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Các thông số của bốn quy trình thủy phân phụ phẩm cá giả định. Cột: Quy trình | Tỉ lệ protein được thủy phân (%) | Tỉ lệ protein đã thủy phân chuyển thành amino acid tự do (%) | Hiệu suất thu hồi sản phẩm hòa tan (%) | Thời gian thủy phân (giờ) | Chi phí/mẻ (đơn vị). Hàng: P | 60 | 80 | 90 | 20 | 100; Q | 80 | 50 | 90 | 24 | 120; R | 85 | 75 | 90 | 24 | 150; S | 90 | 85 | 95 | 30 | 220.]\n[Hình 1: Biểu đồ cột ghép “So sánh khả năng thủy phân protein và tạo amino acid tự do”, trục tung Tỉ lệ (%), trục hoành Quy trình thủy phân; cột đỏ = Tỉ lệ protein được thủy phân, cột xanh = Tỉ lệ chuyển thành amino acid tự do. P: 60% và 80%; Q: 80% và 50%; R: 85% và 75%; S: 90% và 85%.]\nNguồn tham khảo: Tia Sáng: “Thủy phân phụ phẩm cá tra làm phân bón hữu cơ” (06/09/2020). https://tiasang.com.vn/thuy-phan-phu-pham-ca-tra-lam-phan-bon-huu-co-5026233.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "37,00%."
+    },
+    {
+     "label": "B",
+     "text": "33,50%."
+    },
+    {
+     "label": "C",
+     "text": "18,50%."
+    },
+    {
+     "label": "D",
+     "text": "16,50%."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong quá trình khuếch đại DNA bằng phản ứng PCR, enzyme nào sau đây trực tiếp xúc tác sự tổng hợp mạch DNA mới dựa trên mạch khuôn?",
+   "code": "DRIVE50DE28KHOAHOC-Q36",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Sinh học — Ngữ liệu 02):\nDNA MÔI TRƯỜNG VÀ ỨNG DỤNG PHÁT HIỆN LOÀI RÙA HOÀN KIẾM TRONG BẢO TỒN ĐA DẠNG SINH HỌC\nTrong quá trình sống, sinh vật có thể giải phóng vật liệu di truyền vào môi trường thông qua tế bào bong ra, chất bài tiết và các sản phẩm sinh học khác. Những đoạn DNA tồn tại trong các mẫu nước, đất hoặc không khí được gọi chung là DNA môi trường, kí hiệu eDNA. Bằng cách thu thập và phân tích eDNA, các nhà khoa học có thể tìm kiếm dấu hiệu di truyền của một loài mà không nhất thiết phải trực tiếp quan sát hoặc bắt giữ cá thể. Phương pháp này đặc biệt có giá trị trong nghiên cứu những loài động vật có số lượng rất ít và khó phát hiện.\nTheo bài viết “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” đăng trên Tia Sáng ngày 14/02/2025, các nhà khoa học Việt Nam và Mỹ đã phát triển công cụ xét nghiệm eDNA di động nhằm hỗ trợ tìm kiếm rùa mai mềm Swinhoe (Rafetus swinhoei), còn được gọi là rùa Hoàn Kiếm. Công trình có sự tham gia của các tổ chức bảo tồn động vật hoang dã và những cơ sở nghiên cứu tại Việt Nam. Các đợt khảo sát tại hồ Đồng Mô được thực hiện trong giai đoạn cuối năm 2019 đến đầu năm 2020 và đầu năm 2021.\nCông cụ sử dụng phản ứng chuỗi polymerase định lượng (qPCR), cho phép phân tích DNA mục tiêu tại thực địa. Nghiên cứu được công bố trên tạp chí Environmental DNA, cho thấy tiềm năng phát hiện loài cực hiếm trong thủy vực có diện tích lớn. Tuy nhiên, eDNA có thể bị phân hủy hoặc phát tán trong nước. Vì vậy, kết quả âm tính không đủ để khẳng định một loài hoàn toàn vắng mặt, còn kết quả dương tính cần được kiểm chứng để loại trừ nhiễm mẫu và đánh giá khả năng DNA bắt nguồn từ cá thể còn sống.\nILP xây dựng mô hình giả định gồm bốn quy trình xét nghiệm eDNA P, Q, R và S. Mỗi mẫu nước có thể tích 2 L. Trong điều kiện khảo sát danh định, nước chứa trung bình 500 bản sao DNA mục tiêu/L, mỗi bản sao tương ứng với một đoạn DNA mạch kép có khả năng được khuếch đại. Quá trình lọc và tách chiết chỉ thu hồi một phần DNA ban đầu; tiếp đó, một phần DNA thu hồi được đưa vào phản ứng PCR. Trong mô hình, mỗi chu kì PCR làm số bản sao DNA tăng theo hệ số 1 + E, trong đó E là hiệu suất khuếch đại được biểu diễn dưới dạng số thập phân. Hiệu suất 100% tương ứng với việc số bản sao tăng gấp hai lần sau mỗi chu kì. Giả sử hệ số khuếch đại không thay đổi và phản ứng chưa đạt trạng thái bão hòa. Tất cả số liệu, biểu đồ, hiệu suất, chi phí và ngưỡng phát hiện dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc thông số của bộ xét nghiệm thực tế.\n[Bảng 2: Các thông số của bốn quy trình xét nghiệm eDNA giả định. Cột: Quy trình | Hiệu suất lọc và tách chiết DNA (%) | Tỉ lệ DNA thu hồi được đưa vào PCR (%) | Hiệu suất khuếch đại mỗi chu kì (%) | Tỉ lệ phản ứng dương tính giả trong mẫu không có DNA mục tiêu (%) | Chi phí/mẫu (đơn vị). Hàng: P | 40 | 20 | 100 | 1 | 5; Q | 80 | 25 | 100 | 8 | 7; R | 75 | 40 | 90 | 2 | 9; S | 90 | 50 | 100 | 1 | 15.]\n[Hình 2: Biểu đồ cột ghép “So sánh hiệu suất thu hồi DNA và tỉ lệ đưa DNA vào phản ứng PCR”, trục tung Tỉ lệ (%), trục hoành Quy trình xét nghiệm; cột đỏ = Hiệu suất lọc và tách chiết, cột xanh = Tỉ lệ đưa vào PCR. P: 40% và 20%; Q: 80% và 25%; R: 75% và 40%; S: 90% và 50%.]\nNguồn tham khảo: Tia Sáng: “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” (14/02/2025). https://tiasang.com.vn/xet-nghiem-edna-di-dong-giup-tim-kiem-loai-rua-hiem-nhat-the-gioi-5037887.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Protease."
+    },
+    {
+     "label": "B",
+     "text": "Lipase."
+    },
+    {
+     "label": "C",
+     "text": "RNA polymerase."
+    },
+    {
+     "label": "D",
+     "text": "DNA polymerase."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi tiến hành xét nghiệm eDNA, nhóm nghiên cứu sử dụng một mẫu đối chứng âm không chứa DNA mục tiêu nhưng được đưa qua đầy đủ các công đoạn lọc, tách chiết và khuếch đại cùng với các mẫu nước khảo sát. Nếu mẫu đối chứng âm cho kết quả dương tính, nhận định nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE28KHOAHOC-Q37",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Sinh học — Ngữ liệu 02):\nDNA MÔI TRƯỜNG VÀ ỨNG DỤNG PHÁT HIỆN LOÀI RÙA HOÀN KIẾM TRONG BẢO TỒN ĐA DẠNG SINH HỌC\nTrong quá trình sống, sinh vật có thể giải phóng vật liệu di truyền vào môi trường thông qua tế bào bong ra, chất bài tiết và các sản phẩm sinh học khác. Những đoạn DNA tồn tại trong các mẫu nước, đất hoặc không khí được gọi chung là DNA môi trường, kí hiệu eDNA. Bằng cách thu thập và phân tích eDNA, các nhà khoa học có thể tìm kiếm dấu hiệu di truyền của một loài mà không nhất thiết phải trực tiếp quan sát hoặc bắt giữ cá thể. Phương pháp này đặc biệt có giá trị trong nghiên cứu những loài động vật có số lượng rất ít và khó phát hiện.\nTheo bài viết “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” đăng trên Tia Sáng ngày 14/02/2025, các nhà khoa học Việt Nam và Mỹ đã phát triển công cụ xét nghiệm eDNA di động nhằm hỗ trợ tìm kiếm rùa mai mềm Swinhoe (Rafetus swinhoei), còn được gọi là rùa Hoàn Kiếm. Công trình có sự tham gia của các tổ chức bảo tồn động vật hoang dã và những cơ sở nghiên cứu tại Việt Nam. Các đợt khảo sát tại hồ Đồng Mô được thực hiện trong giai đoạn cuối năm 2019 đến đầu năm 2020 và đầu năm 2021.\nCông cụ sử dụng phản ứng chuỗi polymerase định lượng (qPCR), cho phép phân tích DNA mục tiêu tại thực địa. Nghiên cứu được công bố trên tạp chí Environmental DNA, cho thấy tiềm năng phát hiện loài cực hiếm trong thủy vực có diện tích lớn. Tuy nhiên, eDNA có thể bị phân hủy hoặc phát tán trong nước. Vì vậy, kết quả âm tính không đủ để khẳng định một loài hoàn toàn vắng mặt, còn kết quả dương tính cần được kiểm chứng để loại trừ nhiễm mẫu và đánh giá khả năng DNA bắt nguồn từ cá thể còn sống.\nILP xây dựng mô hình giả định gồm bốn quy trình xét nghiệm eDNA P, Q, R và S. Mỗi mẫu nước có thể tích 2 L. Trong điều kiện khảo sát danh định, nước chứa trung bình 500 bản sao DNA mục tiêu/L, mỗi bản sao tương ứng với một đoạn DNA mạch kép có khả năng được khuếch đại. Quá trình lọc và tách chiết chỉ thu hồi một phần DNA ban đầu; tiếp đó, một phần DNA thu hồi được đưa vào phản ứng PCR. Trong mô hình, mỗi chu kì PCR làm số bản sao DNA tăng theo hệ số 1 + E, trong đó E là hiệu suất khuếch đại được biểu diễn dưới dạng số thập phân. Hiệu suất 100% tương ứng với việc số bản sao tăng gấp hai lần sau mỗi chu kì. Giả sử hệ số khuếch đại không thay đổi và phản ứng chưa đạt trạng thái bão hòa. Tất cả số liệu, biểu đồ, hiệu suất, chi phí và ngưỡng phát hiện dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc thông số của bộ xét nghiệm thực tế.\n[Bảng 2: Các thông số của bốn quy trình xét nghiệm eDNA giả định. Cột: Quy trình | Hiệu suất lọc và tách chiết DNA (%) | Tỉ lệ DNA thu hồi được đưa vào PCR (%) | Hiệu suất khuếch đại mỗi chu kì (%) | Tỉ lệ phản ứng dương tính giả trong mẫu không có DNA mục tiêu (%) | Chi phí/mẫu (đơn vị). Hàng: P | 40 | 20 | 100 | 1 | 5; Q | 80 | 25 | 100 | 8 | 7; R | 75 | 40 | 90 | 2 | 9; S | 90 | 50 | 100 | 1 | 15.]\n[Hình 2: Biểu đồ cột ghép “So sánh hiệu suất thu hồi DNA và tỉ lệ đưa DNA vào phản ứng PCR”, trục tung Tỉ lệ (%), trục hoành Quy trình xét nghiệm; cột đỏ = Hiệu suất lọc và tách chiết, cột xanh = Tỉ lệ đưa vào PCR. P: 40% và 20%; Q: 80% và 25%; R: 75% và 40%; S: 90% và 50%.]\nNguồn tham khảo: Tia Sáng: “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” (14/02/2025). https://tiasang.com.vn/xet-nghiem-edna-di-dong-giup-tim-kiem-loai-rua-hiem-nhat-the-gioi-5037887.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có thể khẳng định loài mục tiêu đang sinh sống tại tất cả các thủy vực được khảo sát."
+    },
+    {
+     "label": "B",
+     "text": "Cần xem xét khả năng nhiễm DNA hoặc khuếch đại không đặc hiệu và kiểm tra lại quy trình trước khi diễn giải kết quả của các mẫu khảo sát."
+    },
+    {
+     "label": "C",
+     "text": "Kết quả chứng minh DNA mục tiêu có thể tự hình thành từ nước mà không cần vật liệu di truyền ban đầu."
+    },
+    {
+     "label": "D",
+     "text": "Có thể loại bỏ toàn bộ mẫu âm tính và sử dụng ngay các mẫu dương tính để xác định chính xác số cá thể trong thủy vực."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một phòng thí nghiệm sử dụng quy trình R để phân tích một mẫu nước trong điều kiện danh định của ngữ liệu. Giả sử mỗi đoạn DNA mục tiêu có chiều dài 200 cặp nucleotide và chứa tổng cộng 40% nucleotide loại G và C. Sau năm chu kì PCR, toàn bộ các bản sao DNA đều là DNA mạch kép hoàn chỉnh, có thành phần nucleotide giống DNA ban đầu. Cho 1,9^5 = 24,76099. Kéo các thẻ giá trị số thích hợp vào ba chỗ trống. Mỗi thẻ chỉ được sử dụng tối đa một lần và có một thẻ nhiễu. Các số lượng được tính theo giá trị kì vọng; làm tròn kết quả cuối cùng đến số nguyên gần nhất.\n(1) Số bản sao DNA mục tiêu ban đầu được đưa vào phản ứng PCR là [[1]] bản sao.\n(2) Tổng số bản sao DNA mục tiêu sau năm chu kì PCR là [[2]] bản sao.\n(3) Tổng số nucleotide loại G và C có trong toàn bộ các bản sao DNA mục tiêu sau năm chu kì PCR là [[3]] nucleotide.",
+   "code": "DRIVE50DE28KHOAHOC-Q38",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Sinh học — Ngữ liệu 02):\nDNA MÔI TRƯỜNG VÀ ỨNG DỤNG PHÁT HIỆN LOÀI RÙA HOÀN KIẾM TRONG BẢO TỒN ĐA DẠNG SINH HỌC\nTrong quá trình sống, sinh vật có thể giải phóng vật liệu di truyền vào môi trường thông qua tế bào bong ra, chất bài tiết và các sản phẩm sinh học khác. Những đoạn DNA tồn tại trong các mẫu nước, đất hoặc không khí được gọi chung là DNA môi trường, kí hiệu eDNA. Bằng cách thu thập và phân tích eDNA, các nhà khoa học có thể tìm kiếm dấu hiệu di truyền của một loài mà không nhất thiết phải trực tiếp quan sát hoặc bắt giữ cá thể. Phương pháp này đặc biệt có giá trị trong nghiên cứu những loài động vật có số lượng rất ít và khó phát hiện.\nTheo bài viết “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” đăng trên Tia Sáng ngày 14/02/2025, các nhà khoa học Việt Nam và Mỹ đã phát triển công cụ xét nghiệm eDNA di động nhằm hỗ trợ tìm kiếm rùa mai mềm Swinhoe (Rafetus swinhoei), còn được gọi là rùa Hoàn Kiếm. Công trình có sự tham gia của các tổ chức bảo tồn động vật hoang dã và những cơ sở nghiên cứu tại Việt Nam. Các đợt khảo sát tại hồ Đồng Mô được thực hiện trong giai đoạn cuối năm 2019 đến đầu năm 2020 và đầu năm 2021.\nCông cụ sử dụng phản ứng chuỗi polymerase định lượng (qPCR), cho phép phân tích DNA mục tiêu tại thực địa. Nghiên cứu được công bố trên tạp chí Environmental DNA, cho thấy tiềm năng phát hiện loài cực hiếm trong thủy vực có diện tích lớn. Tuy nhiên, eDNA có thể bị phân hủy hoặc phát tán trong nước. Vì vậy, kết quả âm tính không đủ để khẳng định một loài hoàn toàn vắng mặt, còn kết quả dương tính cần được kiểm chứng để loại trừ nhiễm mẫu và đánh giá khả năng DNA bắt nguồn từ cá thể còn sống.\nILP xây dựng mô hình giả định gồm bốn quy trình xét nghiệm eDNA P, Q, R và S. Mỗi mẫu nước có thể tích 2 L. Trong điều kiện khảo sát danh định, nước chứa trung bình 500 bản sao DNA mục tiêu/L, mỗi bản sao tương ứng với một đoạn DNA mạch kép có khả năng được khuếch đại. Quá trình lọc và tách chiết chỉ thu hồi một phần DNA ban đầu; tiếp đó, một phần DNA thu hồi được đưa vào phản ứng PCR. Trong mô hình, mỗi chu kì PCR làm số bản sao DNA tăng theo hệ số 1 + E, trong đó E là hiệu suất khuếch đại được biểu diễn dưới dạng số thập phân. Hiệu suất 100% tương ứng với việc số bản sao tăng gấp hai lần sau mỗi chu kì. Giả sử hệ số khuếch đại không thay đổi và phản ứng chưa đạt trạng thái bão hòa. Tất cả số liệu, biểu đồ, hiệu suất, chi phí và ngưỡng phát hiện dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc thông số của bộ xét nghiệm thực tế.\n[Bảng 2: Các thông số của bốn quy trình xét nghiệm eDNA giả định. Cột: Quy trình | Hiệu suất lọc và tách chiết DNA (%) | Tỉ lệ DNA thu hồi được đưa vào PCR (%) | Hiệu suất khuếch đại mỗi chu kì (%) | Tỉ lệ phản ứng dương tính giả trong mẫu không có DNA mục tiêu (%) | Chi phí/mẫu (đơn vị). Hàng: P | 40 | 20 | 100 | 1 | 5; Q | 80 | 25 | 100 | 8 | 7; R | 75 | 40 | 90 | 2 | 9; S | 90 | 50 | 100 | 1 | 15.]\n[Hình 2: Biểu đồ cột ghép “So sánh hiệu suất thu hồi DNA và tỉ lệ đưa DNA vào phản ứng PCR”, trục tung Tỉ lệ (%), trục hoành Quy trình xét nghiệm; cột đỏ = Hiệu suất lọc và tách chiết, cột xanh = Tỉ lệ đưa vào PCR. P: 40% và 20%; Q: 80% và 25%; R: 75% và 40%; S: 90% và 50%.]\nNguồn tham khảo: Tia Sáng: “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” (14/02/2025). https://tiasang.com.vn/xet-nghiem-edna-di-dong-giup-tim-kiem-loai-rua-hiem-nhat-the-gioi-5037887.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "A. 7428",
+    "B. 1188528",
+    "C. 300",
+    "D. 594264"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm nghiên cứu sử dụng quy trình R để phân tích hai mẫu nước, mỗi mẫu có thể tích 2 L và ban đầu đều chứa 500 bản sao DNA mục tiêu/L. Mẫu thứ nhất được xử lí ngay sau khi lấy. Mẫu thứ hai được lưu giữ trong sáu giờ trước khi xử lí; cứ sau ba giờ, số bản sao DNA có khả năng khuếch đại còn lại bằng 50% số bản sao ở đầu khoảng thời gian đó. Mỗi bản sao DNA mục tiêu có chiều dài 200 cặp nucleotide, trong đó adenine chiếm 30% tổng số nucleotide trên cả hai mạch. Một phản ứng được coi là vượt ngưỡng phát hiện khi tổng số bản sao DNA đạt ít nhất 10^6. Giả sử các thông số của quy trình R không thay đổi, số bản sao khuếch đại tuân theo mô hình trong ngữ liệu. Cho 1,9^12 ≈ 2213,31; 1,9^13 ≈ 4205,30; 1,9^14 ≈ 7990,07; 1,9^15 ≈ 15181,13. Hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE28KHOAHOC-Q39",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Sinh học — Ngữ liệu 02):\nDNA MÔI TRƯỜNG VÀ ỨNG DỤNG PHÁT HIỆN LOÀI RÙA HOÀN KIẾM TRONG BẢO TỒN ĐA DẠNG SINH HỌC\nTrong quá trình sống, sinh vật có thể giải phóng vật liệu di truyền vào môi trường thông qua tế bào bong ra, chất bài tiết và các sản phẩm sinh học khác. Những đoạn DNA tồn tại trong các mẫu nước, đất hoặc không khí được gọi chung là DNA môi trường, kí hiệu eDNA. Bằng cách thu thập và phân tích eDNA, các nhà khoa học có thể tìm kiếm dấu hiệu di truyền của một loài mà không nhất thiết phải trực tiếp quan sát hoặc bắt giữ cá thể. Phương pháp này đặc biệt có giá trị trong nghiên cứu những loài động vật có số lượng rất ít và khó phát hiện.\nTheo bài viết “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” đăng trên Tia Sáng ngày 14/02/2025, các nhà khoa học Việt Nam và Mỹ đã phát triển công cụ xét nghiệm eDNA di động nhằm hỗ trợ tìm kiếm rùa mai mềm Swinhoe (Rafetus swinhoei), còn được gọi là rùa Hoàn Kiếm. Công trình có sự tham gia của các tổ chức bảo tồn động vật hoang dã và những cơ sở nghiên cứu tại Việt Nam. Các đợt khảo sát tại hồ Đồng Mô được thực hiện trong giai đoạn cuối năm 2019 đến đầu năm 2020 và đầu năm 2021.\nCông cụ sử dụng phản ứng chuỗi polymerase định lượng (qPCR), cho phép phân tích DNA mục tiêu tại thực địa. Nghiên cứu được công bố trên tạp chí Environmental DNA, cho thấy tiềm năng phát hiện loài cực hiếm trong thủy vực có diện tích lớn. Tuy nhiên, eDNA có thể bị phân hủy hoặc phát tán trong nước. Vì vậy, kết quả âm tính không đủ để khẳng định một loài hoàn toàn vắng mặt, còn kết quả dương tính cần được kiểm chứng để loại trừ nhiễm mẫu và đánh giá khả năng DNA bắt nguồn từ cá thể còn sống.\nILP xây dựng mô hình giả định gồm bốn quy trình xét nghiệm eDNA P, Q, R và S. Mỗi mẫu nước có thể tích 2 L. Trong điều kiện khảo sát danh định, nước chứa trung bình 500 bản sao DNA mục tiêu/L, mỗi bản sao tương ứng với một đoạn DNA mạch kép có khả năng được khuếch đại. Quá trình lọc và tách chiết chỉ thu hồi một phần DNA ban đầu; tiếp đó, một phần DNA thu hồi được đưa vào phản ứng PCR. Trong mô hình, mỗi chu kì PCR làm số bản sao DNA tăng theo hệ số 1 + E, trong đó E là hiệu suất khuếch đại được biểu diễn dưới dạng số thập phân. Hiệu suất 100% tương ứng với việc số bản sao tăng gấp hai lần sau mỗi chu kì. Giả sử hệ số khuếch đại không thay đổi và phản ứng chưa đạt trạng thái bão hòa. Tất cả số liệu, biểu đồ, hiệu suất, chi phí và ngưỡng phát hiện dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc thông số của bộ xét nghiệm thực tế.\n[Bảng 2: Các thông số của bốn quy trình xét nghiệm eDNA giả định. Cột: Quy trình | Hiệu suất lọc và tách chiết DNA (%) | Tỉ lệ DNA thu hồi được đưa vào PCR (%) | Hiệu suất khuếch đại mỗi chu kì (%) | Tỉ lệ phản ứng dương tính giả trong mẫu không có DNA mục tiêu (%) | Chi phí/mẫu (đơn vị). Hàng: P | 40 | 20 | 100 | 1 | 5; Q | 80 | 25 | 100 | 8 | 7; R | 75 | 40 | 90 | 2 | 9; S | 90 | 50 | 100 | 1 | 15.]\n[Hình 2: Biểu đồ cột ghép “So sánh hiệu suất thu hồi DNA và tỉ lệ đưa DNA vào phản ứng PCR”, trục tung Tỉ lệ (%), trục hoành Quy trình xét nghiệm; cột đỏ = Hiệu suất lọc và tách chiết, cột xanh = Tỉ lệ đưa vào PCR. P: 40% và 20%; Q: 80% và 25%; R: 75% và 40%; S: 90% và 50%.]\nNguồn tham khảo: Tia Sáng: “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” (14/02/2025). https://tiasang.com.vn/xet-nghiem-edna-di-dong-giup-tim-kiem-loai-rua-hiem-nhat-the-gioi-5037887.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Sau sáu giờ lưu giữ, số bản sao DNA có khả năng khuếch đại trong toàn bộ mẫu thứ hai bằng 250 bản sao và số bản sao được đưa vào PCR bằng 75 bản sao.",
+    "Sau 14 chu kì PCR, cả hai mẫu đều đạt ngưỡng phát hiện vì cùng được xét nghiệm bằng quy trình R.",
+    "Mẫu thứ nhất cần ít nhất 13 chu kì PCR để đạt ngưỡng phát hiện, còn mẫu thứ hai cần ít nhất 15 chu kì.",
+    "Nếu tiếp tục khuếch đại mẫu thứ hai trong đủ 15 chu kì, tổng số nucleotide loại adenine trong phần DNA mới được tạo thành xấp xỉ 68,31 triệu nucleotide."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một chương trình bảo tồn cần lựa chọn một trong bốn quy trình P, Q, R và S tại Bảng 2 để khảo sát 40 mẫu nước. Mỗi mẫu có thể tích 2 L. Đối với mẫu có DNA mục tiêu, nồng độ DNA ban đầu có thể thấp hơn giá trị danh định tối đa 50%; trong quá trình vận chuyển, 20% số bản sao DNA mục tiêu ban đầu có thể bị phân hủy. Hai biến động có thể đồng thời đạt mức bất lợi nhất. Ngoài ra, hiệu suất lọc và tách chiết có thể thấp hơn giá trị danh định tối đa 5 điểm phần trăm. Các thông số còn lại được coi là chính xác. Mỗi phản ứng PCR được thực hiện đúng 15 chu kì. Một quy trình được lựa chọn phải đồng thời bảo đảm: (1) số bản sao DNA mục tiêu sau khuếch đại trong mỗi mẫu có DNA mục tiêu không thấp hơn 10^6 ngay cả trong trường hợp bất lợi nhất; (2) số phản ứng dương tính giả kì vọng khi xét nghiệm 40 mẫu hoàn toàn không chứa DNA mục tiêu không vượt quá một phản ứng; (3) tổng chi phí xét nghiệm 40 mẫu không vượt quá 400 đơn vị. Cho 2^15 = 32768 và 1,9^15 ≈ 15181,13. Sau khi xác định quy trình duy nhất đáp ứng đầy đủ ba điều kiện, hãy tính số bản sao DNA mục tiêu nhỏ nhất sau khuếch đại và số nucleotide loại G và C tương ứng với phần DNA được tổng hợp thêm, biết mỗi bản sao DNA mạch kép có 200 cặp nucleotide và tổng số nucleotide loại G và C chiếm 40%. Làm tròn số bản sao đến số nguyên gần nhất và số nucleotide đến hàng nghìn gần nhất, không làm tròn kết quả trung gian.",
+   "code": "DRIVE50DE28KHOAHOC-Q40",
+   "passage": "Đọc văn bản sau và trả lời các câu hỏi từ câu 06 đến câu 10 (Sinh học — Ngữ liệu 02):\nDNA MÔI TRƯỜNG VÀ ỨNG DỤNG PHÁT HIỆN LOÀI RÙA HOÀN KIẾM TRONG BẢO TỒN ĐA DẠNG SINH HỌC\nTrong quá trình sống, sinh vật có thể giải phóng vật liệu di truyền vào môi trường thông qua tế bào bong ra, chất bài tiết và các sản phẩm sinh học khác. Những đoạn DNA tồn tại trong các mẫu nước, đất hoặc không khí được gọi chung là DNA môi trường, kí hiệu eDNA. Bằng cách thu thập và phân tích eDNA, các nhà khoa học có thể tìm kiếm dấu hiệu di truyền của một loài mà không nhất thiết phải trực tiếp quan sát hoặc bắt giữ cá thể. Phương pháp này đặc biệt có giá trị trong nghiên cứu những loài động vật có số lượng rất ít và khó phát hiện.\nTheo bài viết “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” đăng trên Tia Sáng ngày 14/02/2025, các nhà khoa học Việt Nam và Mỹ đã phát triển công cụ xét nghiệm eDNA di động nhằm hỗ trợ tìm kiếm rùa mai mềm Swinhoe (Rafetus swinhoei), còn được gọi là rùa Hoàn Kiếm. Công trình có sự tham gia của các tổ chức bảo tồn động vật hoang dã và những cơ sở nghiên cứu tại Việt Nam. Các đợt khảo sát tại hồ Đồng Mô được thực hiện trong giai đoạn cuối năm 2019 đến đầu năm 2020 và đầu năm 2021.\nCông cụ sử dụng phản ứng chuỗi polymerase định lượng (qPCR), cho phép phân tích DNA mục tiêu tại thực địa. Nghiên cứu được công bố trên tạp chí Environmental DNA, cho thấy tiềm năng phát hiện loài cực hiếm trong thủy vực có diện tích lớn. Tuy nhiên, eDNA có thể bị phân hủy hoặc phát tán trong nước. Vì vậy, kết quả âm tính không đủ để khẳng định một loài hoàn toàn vắng mặt, còn kết quả dương tính cần được kiểm chứng để loại trừ nhiễm mẫu và đánh giá khả năng DNA bắt nguồn từ cá thể còn sống.\nILP xây dựng mô hình giả định gồm bốn quy trình xét nghiệm eDNA P, Q, R và S. Mỗi mẫu nước có thể tích 2 L. Trong điều kiện khảo sát danh định, nước chứa trung bình 500 bản sao DNA mục tiêu/L, mỗi bản sao tương ứng với một đoạn DNA mạch kép có khả năng được khuếch đại. Quá trình lọc và tách chiết chỉ thu hồi một phần DNA ban đầu; tiếp đó, một phần DNA thu hồi được đưa vào phản ứng PCR. Trong mô hình, mỗi chu kì PCR làm số bản sao DNA tăng theo hệ số 1 + E, trong đó E là hiệu suất khuếch đại được biểu diễn dưới dạng số thập phân. Hiệu suất 100% tương ứng với việc số bản sao tăng gấp hai lần sau mỗi chu kì. Giả sử hệ số khuếch đại không thay đổi và phản ứng chưa đạt trạng thái bão hòa. Tất cả số liệu, biểu đồ, hiệu suất, chi phí và ngưỡng phát hiện dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc thông số của bộ xét nghiệm thực tế.\n[Bảng 2: Các thông số của bốn quy trình xét nghiệm eDNA giả định. Cột: Quy trình | Hiệu suất lọc và tách chiết DNA (%) | Tỉ lệ DNA thu hồi được đưa vào PCR (%) | Hiệu suất khuếch đại mỗi chu kì (%) | Tỉ lệ phản ứng dương tính giả trong mẫu không có DNA mục tiêu (%) | Chi phí/mẫu (đơn vị). Hàng: P | 40 | 20 | 100 | 1 | 5; Q | 80 | 25 | 100 | 8 | 7; R | 75 | 40 | 90 | 2 | 9; S | 90 | 50 | 100 | 1 | 15.]\n[Hình 2: Biểu đồ cột ghép “So sánh hiệu suất thu hồi DNA và tỉ lệ đưa DNA vào phản ứng PCR”, trục tung Tỉ lệ (%), trục hoành Quy trình xét nghiệm; cột đỏ = Hiệu suất lọc và tách chiết, cột xanh = Tỉ lệ đưa vào PCR. P: 40% và 20%; Q: 80% và 25%; R: 75% và 40%; S: 90% và 50%.]\nNguồn tham khảo: Tia Sáng: “Xét nghiệm eDNA di động giúp tìm kiếm loài rùa hiếm nhất thế giới” (14/02/2025). https://tiasang.com.vn/xet-nghiem-edna-di-dong-giup-tim-kiem-loai-rua-hiem-nhat-the-gioi-5037887.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quy trình R; 1700287 bản sao; 272028000 nucleotide."
+    },
+    {
+     "label": "B",
+     "text": "Quy trình P; 917504 bản sao; 146796000 nucleotide."
+    },
+    {
+     "label": "C",
+     "text": "Quy trình Q; 2457600 bản sao; 393204000 nucleotide."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình S; 5570560 bản sao; 891262000 nucleotide."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de28khoahoc",
+  "short_code": "DRIVE50DE28KHOAHOC",
+  "title": "Drive TSA Đề 28 (ILP) — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "drag",
+    "correct": [
+     "1,00 W/(m⋅K)",
+     "0,20 W/(m⋅K)"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "48 W",
+     "85%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "4 Ω",
+     "787,5 J"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "nguyên liệu khoáng tại địa phương",
+     "phụ phẩm công nghiệp",
+     "hấp thụ CO2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": [
+     "1500 °C",
+     "1050 °C",
+     "500–600 °C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "9,91 kg HCl",
+     "8,14 kg SiO2",
+     "15,88 kg NaCl"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "C. 300",
+     "A. 7428",
+     "B. 1188528"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Điện trở nhiệt tổng cộng gồm điện trở nhiệt tiếp xúc (không đổi) và điện trở nhiệt của mẫu (thay đổi theo chiều dày); dùng nhiều mẫu cùng vật liệu khác chiều dày tách được hai thành phần. Công suất còn phụ thuộc chiều dày, diện tích, ΔT nên không nhận dạng vật liệu chỉ bằng công suất. Chọn C.",
+  "2": "r1 = SΔT/P = 0,10×24/40 = 0,06 m2·K/W; r2 = 0,10×44/40 = 0,11 m2·K/W. r2 − r1 = (d2 − d1)/kA nên kA = (0,04 − 0,02)/(0,11 − 0,06) = 0,40 W/(m⋅K). Chọn A.",
+  "3": "kA = 0,40 W/(m⋅K); r0 = 0,06 − 0,02/0,40 = 0,01 m2·K/W. Phép đo 3: r3 = 0,04, kB = 0,03/(0,04 − 0,01) = 1,00 W/(m⋅K). Phép đo 4: r4 = 0,06, kC = 0,01/(0,06 − 0,01) = 0,20 W/(m⋅K). Đáp án: (1) 1,00 W/(m⋅K); (2) 0,20 W/(m⋅K).",
+  "4": "a) Đúng: kB = 1,00 > kA = 0,40 W/(m⋅K) nên cùng điều kiện B truyền công suất lớn hơn. b) Sai: r1 = 0,06, r2 = 0,11 m2·K/W, tỉ số 11/6 ≠ 2. c) Đúng: bỏ qua tiếp xúc, kB biểu kiến = 40×0,03/(0,10×16) = 0,75, thấp hơn giá trị thực 1,00 đúng 25%. d) Sai: d gấp đôi thì r = 0,01 + 0,02/0,20 = 0,11, P = 0,10×12/0,11 ≈ 10,91 W, không phải một nửa của 20 W. Đáp án: Đúng | Sai | Đúng | Sai.",
+  "5": "kB = 1,00, kC = 0,20 W/(m⋅K), r0 = 0,01; rB = 0,03/1,00 = 0,03; rC = 0,01/0,20 = 0,05 m2·K/W. r_tổng = 0,09; P = 0,10×44/0,09 ≈ 48,89 W; ΔTC = (44/0,09)×0,05 ≈ 24,44 K. Chọn D.",
+  "6": "Siêu dẫn cần đồng thời T < Tc và I ≤ Ic; khi siêu dẫn PJ = 0 nhưng nhiệt từ môi trường vẫn truyền vào vùng lạnh nên máy làm lạnh vẫn tiêu thụ điện. Chọn B.",
+  "7": "IcA = 100(1 − 4/10) = 60 A; IcD = 120(1 − 60/80) = 30 A. Chọn D.",
+  "8": "IcB = 80(1 − 10/20) = 40 A, I = 40 A ≤ Ic nên B vẫn siêu dẫn: a) Sai. IcA = 60 A, IcC = 50 A đều > 40 A: b) Đúng. A siêu dẫn: P_phụ = 2/0,05 = 40 W: c) Đúng. D có Ic = 30 A < 40 A nên dẫn thường: PJ = 40^2×0,05 = 80 W, P_lạnh = (12 + 80)/0,50 = 184 W, P_phụ = 264 W ≠ 24 W: d) Sai. Đáp án: Sai | Đúng | Đúng | Sai.",
+  "9": "IcC = 50 A > 40 A nên C siêu dẫn, PJ = 0, P_phụ,C = 12/0,25 = 48 W. Dây đồng: 40^2×0,20 = 320 W. Mức giảm (320 − 48)/320 = 85%. Đáp án: (1) 48 W; (2) 85%.",
+  "10": "Dòng mục tiêu I = IcC = 50 A. Ic: A 60, B 40, C 50, D 30 A; chỉ A, C siêu dẫn. P_phụ,A = 2/0,05 = 40 W < P_phụ,C = 48 W. Dây đồng ở 50 A tổn hao 50^2×0,20 = 500 W; giảm (500 − 40)/500 = 92%. Chọn A.",
+  "11": "E = αΔT và P = E^2R/(R + r)^2: công suất phụ thuộc đặc tính môđun, ΔT và tải R; ΔT = 0 thì E = 0; mạch hở I = 0 nên P = 0. Chọn B.",
+  "12": "αB = EB/ΔTB = 2,4/80 = 0,030 V/K; IB = UB/RB = 1,6/4 = 0,4 A; rB = (2,4 − 1,6)/0,4 = 2 Ω. Chọn C.",
+  "13": "rA = (2 − 1)/0,5 = 2 Ω, rB = 2 Ω: a) Đúng. Nối tiếp: E = 4,4 V, r = 4 Ω, R tối ưu 4 Ω, I = 0,55 A, U tải = 2,2 V ≠ 4,4 V: b) Sai. Pmax = 0,55^2×4 = 1,21 W; hiệu suất 1,21/(20 + 30) = 2,42%: c) Đúng. Riêng lẻ: Pmax,A = 0,50 W, Pmax,B = 0,72 W, tổng 1,22 W > 1,21 W: d) Sai. Đáp án: Đúng | Sai | Đúng | Sai.",
+  "14": "αB = 0,03, αC = 0,02 V/K; rB = rC = 2 Ω. ΔT mới 100 K: EB' = 3 V, EC' = 2 V, E tổng 5 V, r tổng 4 Ω nên R tối ưu = 4 Ω. Pmax = 5^2/(4×4) = 1,5625 W; trừ phụ trợ 0,25 W còn 1,3125 W; trong 600 s được 787,5 J. Đáp án: (1) 4 Ω; (2) 787,5 J.",
+  "15": "α: A 0,02; B 0,03; C 0,02; D 0,03 V/K. r: A, B, C = 2 Ω; D = 3 Ω. R tải cố định 2 Ω, ΔT tổng 180 K, mỗi môđun 80–100 K. Cặp B+D: E = 0,03×180 = 5,4 V, P = 5,4^2×2/(2 + 5)^2 = 58,32/49 ≈ 1,190 W, lớn nhất (A+B và B+C ≈ 1,176 W; A+D, C+D ≈ 0,864 W; A+C = 0,72 W). Trừ phụ trợ 0,25 W: ≈ 0,940 W. Chọn C.",
+  "16": "Thử nghiệm độc lập cho thấy độ bền, khả năng chảy đạt yêu cầu tương tự Portland, nhưng công thức chi tiết vẫn giữ kín vì bảo hộ sáng chế. Chọn B.",
+  "17": "P: 320×850/1000 = 272 kg CO2/m3. R: 300×(450 − 110)/1000 = 102 kg CO2/m3. Giảm (272 − 102)/272×100 = 62,5%. Chọn C.",
+  "18": "a) Đúng: khoáng địa phương + phụ phẩm công nghiệp. b) Sai: công thức chưa công bố. c) Đúng: thử nghiệm độc lập đạt độ bền, khả năng chảy. d) Sai: hấp thụ CO2 không chứng minh mọi công đoạn không phát thải. Đáp án: Đúng | Sai | Đúng | Sai.",
+  "19": "C-Crete phối hợp nguyên liệu khoáng tại địa phương với phụ phẩm công nghiệp, không cần nung nhiệt độ cao, còn hấp thụ CO2 theo thời gian. Đáp án: (1) nguyên liệu khoáng tại địa phương; (2) phụ phẩm công nghiệp; (3) hấp thụ CO2.",
+  "20": "R bị loại (40 MPa < 41). Phát thải ròng/m3: Q = 320(430 − 90)/1000 = 108,8; S = 340(390 − 70)/1000 = 108,8; T = 310(420 − 80)/1000 = 105,4 kg CO2/m3, thấp nhất; P = 272. Chọn D (Mẫu T).",
+  "21": "Thủy tinh: ủ khử ứng suất 500–600 °C, nguội chậm; gốm thủy tinh: ủ kết tinh thúc đẩy pha tinh thể. Chọn A.",
+  "22": "Carbon thực: 760×8,5% = 64,6 kg; ở ngưỡng 4%: 760×4% = 30,4 kg; vượt 34,2 kg. Chọn B.",
+  "23": "Tro xỉ chiếm 80% phối liệu khô: phối liệu = 700/0,80 = 875 kg; CaCO3 = 175 kg = 1,75 kmol; CO2 = 1,75×44 = 77 kg. Chọn C.",
+  "24": "Trình tự: nung 1500 °C đồng nhất, nguội đến 1050 °C tạo hình, ủ khử ứng suất 500–600 °C. Đáp án: (1) 1500 °C; (2) 1050 °C; (3) 500–600 °C.",
+  "25": "a) Đúng: P tro xỉ 75% nên phối liệu = 760/0,75 ≈ 1013,333 kg. b) Đúng: CaCO3 = 15% × 1013,333 = 152 kg. c) Sai: CO2 của P = 152×44/100 = 66,88 kg ≠ 77 kg. d) Đúng: Q tạo 77 kg CO2, hơn P 10,12 kg. Đáp án: Đúng | Đúng | Sai | Đúng.",
+  "26": "Loại bỏ lignin trước, rồi ngâm sodium silicate; cấu trúc: silane trên, SiO2 giữa, sodium silicate dưới. Chọn D.",
+  "27": "Lignin ban đầu Q: 120×25% = 30 kg; còn lại sau loại 92%: 30×8% = 2,4 kg. Chọn A.",
+  "28": "SiO2 trên mỗi kg tre khô: P 0,0472; Q 0,0627; R 0,0637; T 0,0652 kg/kg (T: Na2SiO3 = 18 kg, phản ứng 92% tạo 8,144 kg SiO2, chia 125 kg tre). Lớn nhất là T. Chọn D.",
+  "29": "a) Đúng: 120×25% = 30 kg. b) Đúng: còn 30×8% = 2,4 kg. c) Đúng: Na2SiO3 = 18 kg = 147,54 mol, phản ứng 85% = 125,41 mol, HCl = 2×125,41×36,5 ≈ 9,15 kg. d) Sai: SiO2 = 125,41×60 ≈ 7,52 kg < 7,60 kg. Đáp án: Đúng | Đúng | Đúng | Sai.",
+  "30": "T: Na2SiO3 = 100×18% = 18 kg = 147,54 mol; phản ứng 92% = 135,74 mol. HCl = 2×135,74×36,5 ≈ 9,91 kg; SiO2 = 135,74×60 ≈ 8,14 kg; NaCl = 2×135,74×58,5 ≈ 15,88 kg. Đáp án: (1) 9,91 kg HCl; (2) 8,14 kg SiO2; (3) 15,88 kg NaCl.",
+  "31": "Protease xúc tác thủy phân liên kết peptide giữa các gốc amino acid. Chọn B.",
+  "32": "Chỉ thay đổi pH, giữ nguyên lượng enzyme, nồng độ cơ chất, nhiệt độ, thời gian; đo tốc độ thủy phân protein. Chọn D.",
+  "33": "a) Đúng: thủy phân cắt liên kết peptide, không mất nguyên tử nitrogen nếu không tổn thất. b) Sai: protein ban đầu = 500×0,40×0,50 = 100 kg ≠ 250 kg. c) Đúng: amino acid tự do trước thu hồi P = 100×0,60×0,80 = 48 kg > Q = 100×0,80×0,50 = 40 kg. d) Sai: kết quả trên vài loài cây không chứng minh mọi loài tăng như nhau. Đáp án: Đúng | Sai | Đúng | Sai.",
+  "34": "Protein ban đầu 100 kg; hòa tan 100×0,85 = 85 kg; thu hồi 85×0,90 = 76,5 kg; nitrogen = 76,5×16% = 12,24 kg N. Chọn A.",
+  "35": "Mẻ danh định: amino acid thu hồi 100×0,85×0,75×0,90 = 57,375 kg; hai mẻ danh định 114,75 kg. Mẻ hai: protein 500×0,30×0,50 = 75 kg; tỉ lệ thủy phân 85%×0,90 = 76,5%; chuyển amino acid 70%; thu hồi 75×0,765×0,70×0,90 = 36,14625 kg. Tổng thực 93,52125 kg; giảm 21,22875/114,75 = 18,50%. Chọn C.",
+  "36": "DNA polymerase xúc tác tổng hợp mạch DNA mới trên mạch khuôn trong PCR. Chọn D.",
+  "37": "Đối chứng âm dương tính gợi ý nhiễm DNA hoặc khuếch đại không đặc hiệu; cần kiểm tra lại quy trình trước khi diễn giải. Chọn B.",
+  "38": "Mẫu 2 L × 500 = 1000 bản sao; thu hồi 75% = 750; đưa vào PCR 40% = 300 bản sao (C). Sau 5 chu kì hệ số 1,9: 300×1,9^5 = 7428,297 ≈ 7428 (A). Mỗi bản sao 400 nucleotide, G+C = 160; tổng 7428,297×160 ≈ 1188528 (B). Đáp án: (1) C. 300; (2) A. 7428; (3) B. 1188528.",
+  "39": "a) Đúng: mẫu hai sau 6 giờ còn 1000×0,5^2 = 250 bản sao; vào PCR 250×0,75×0,40 = 75. b) Sai: sau 14 chu kì mẫu một 300×1,9^14 ≈ 2397021 ≥ 10^6, mẫu hai 75×1,9^14 ≈ 599255 < 10^6. c) Đúng: mẫu một cần 13 chu kì (12 chu kì ≈ 663993 < 10^6), mẫu hai cần 15. d) Sai: adenine mỗi bản sao 400×30% = 120; DNA mới (75×1,9^15 − 75)×120 ≈ 136,62 triệu ≠ 68,31 triệu. Đáp án: Đúng | Sai | Đúng | Sai.",
+  "40": "Trường hợp bất lợi nhất: bản sao khả dụng 1000×0,50×0,80 = 400. P: vào PCR 400×0,35×0,20 = 28, sau 15 chu kì 28×2^15 = 917504 < 10^6 (loại điều kiện 1). Q: dương tính giả kì vọng 40×8% = 3,2 > 1 (loại điều kiện 2). S: chi phí 40×15 = 600 > 400 (loại điều kiện 3). R: vào PCR 400×0,70×0,40 = 112; sau khuếch đại 112×1,9^15 ≈ 1700287 bản sao; dương tính giả 0,8; chi phí 360 — đạt cả ba. G+C phần tổng hợp thêm: (1700286,56 − 112)×160 ≈ 272028000 nucleotide. Chọn A."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề số 28 (ILPer TSA / ILP), phần Tư duy Khoa học: ghép Vật lí (Câu 01–15 nguồn) + Hóa học (Câu 01–15 nguồn) + Sinh học (Câu 01–10 nguồn), đánh số lại 1–40. Toán Đề 28 trùng nên bỏ theo QUY-UOC.md.",
+  "khoang_tung_mon": {
+   "vat-ly": "1–15 (15 câu, nguồn Câu 01–15)",
+   "hoa-hoc": "16–30 (15 câu, nguồn Câu 01–15)",
+   "sinh-hoc": "31–40 (10 câu, nguồn Câu 01–10)"
+  },
+  "file_goc": {
+   "vat-ly/de.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/vat-ly/de.pdf",
+    "md5": "b1f3b60d12d67270907d79135c381902"
+   },
+   "vat-ly/loi-giai.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/vat-ly/loi-giai.pdf",
+    "md5": "2c52e620d164511e216efb295159e248"
+   },
+   "hoa-hoc/de.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/hoa-hoc/de.pdf",
+    "md5": "5f2f4ad932a23176c152c0c7e3a3de8e"
+   },
+   "hoa-hoc/loi-giai.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/hoa-hoc/loi-giai.pdf",
+    "md5": "83a3aad88b3c5c8057f89353d6de3bd6"
+   },
+   "sinh-hoc/de.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/sinh-hoc/de.pdf",
+    "md5": "8e2117617b54f2845ddf20b7d9e7fb41"
+   },
+   "sinh-hoc/loi-giai.pdf": {
+    "path": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-28/sinh-hoc/loi-giai.pdf",
+    "md5": "e8e4856afdbd587cfce47e102adeab03"
+   }
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán: đáp án nằm trong phương án/ngân hàng thẻ, kết luận lời giải khớp đáp án, tính lại các câu định lượng; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); 5 biểu đồ cột (Hóa Hình 1–3, Sinh Hình 1–2) đã render trang gốc kiểm chứng, số liệu trùng cột bảng tương ứng.",
+   "Ngữ liệu lặp vào passage của từng câu thuộc nhóm (Lý 3 nhóm ×5, Hóa 3 nhóm ×5, Sinh 2 nhóm ×5).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions theo đáp án/lời giải nguồn sau kiểm nhất quán, không câu nào sai/thiếu nên không có null.",
+   "Dedupe vs toàn bộ pool Khoa học live (1511 câu: kh-* 840 + thuc-chien sci 400 + tsa-* sci 271) bằng body_ratio>=0,6 theo phương pháp doi-chieu-trung.py: 0/40 câu trùng, meta.trung_lap rỗng.",
+   "Số mũ trong đề in (1,9^5, 10^6, 2^15...) ghi dạng ^ trong text vì pdftotext mất chỉ số trên."
+  ]
+ }
+}
