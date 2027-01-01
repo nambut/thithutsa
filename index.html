@@ -2508,51 +2508,34 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       return { html: mathRadHtml(inner), next: end };
     }
     /* Chuyển phân số a/b thành phân số xếp chồng (.thpt-frac) theo
-       WHITELIST hẹp: tử = số / nhóm (…) / chữ / căn, có thể kèm mũ–chỉ
-       số (x^(√2+1), (2x)^√2…); mẫu = nhóm (…) / số / căn / 1 chữ cái kèm
-       script ^/_ hoặc mũ Unicode tùy chọn (2/x, 1/x², (sin x)/x) — mẫu
-       là chữ CHỈ đổi khi tử không phải chữ trần, nên đơn vị (m/s, km/h)
-       và a/b vẫn giữ nguyên. KHÔNG chuyển dấu / trong ngày tháng
-       (18/01/2026 — chuỗi / liên tiếp bị chặn), văn xuôi (và/hoặc), hay
-       mẫu là hàm (…/ln(2x) — mẫu là nhiều chữ liền nhau nên bị chặn).
-       Đoạn khớp được thay bằng token \u0001tử\u0002mẫu\u0003 tự chứa
-       (an toàn qua các lần gọi fmtMath đệ quy) để vòng lặp chính dựng
-       HTML. Chỉ đổi cách hiển thị; dữ liệu thô/đáp án/chấm điểm không
-       đi qua đây. */
+       WHITELIST hẹp. Tử = tích các thừa số viết liền nhau (số / chữ /
+       nhóm (…) / căn / hàm sin-cos-ln… kèm đối số), mỗi thừa số có thể
+       kèm mũ–chỉ số ^/_ hoặc Unicode (x³/(x²−1), 2x/(x²+1), 3π/2,
+       f(x)/g(x), cos 3x/(cos x), a√b/c); mẫu = nhóm (…) kèm mũ tùy
+       chọn (…/(x+1)² giữ ngoặc), số, căn, 1 chữ cái kèm số/mũ
+       (2/x, 1/x², p₁/T₁), chữ viết hoa ngắn (…/COP), hàm (1/sin x,
+       T/ln2) hay f(x). Ngoặc bao trọn tử/mẫu được bỏ khi xếp chồng.
+       KHÔNG chuyển: ngày tháng (31/12/2026, 12/2026, 2026/2027 — chuỗi
+       / liên tiếp và chốt năm chặn), văn xuôi (Đúng/Sai, và/hoặc,
+       điểm/câu, thi/2026, glucose/100), đơn vị (m/s, km/h, m³/h,
+       cm³/s, 9,8m/s², kg/m³, g/L), a/b và AB/ab (chữ trần/chữ trần),
+       dấu / có khoảng trắng hai bên (Đúng / Sai, 0,5 / 0,5), mẫu là
+       hệ số kèm chữ (1/2O2 hoá học, p₀/3p₀ — giữ nguyên tránh sai
+       nhóm). Đoạn khớp được thay bằng token \u0001tử\u0002mẫu\u0003 tự
+       chứa (an toàn qua các lần gọi fmtMath đệ quy) để vòng lặp chính
+       dựng HTML. Chỉ đổi cách hiển thị; dữ liệu thô/đáp án/chấm điểm
+       không đi qua đây. */
     function mathFracSplit(s) {
-      function atomEnd(p) {
-        var c = s.charAt(p);
-        if (c === "(") return mathReadGroup(s, p, "(", ")").next;
-        if (c === "√") return mathRadicalRawEnd(s, p);
-        if (/[0-9]/.test(c)) return mathNumberEnd(s, p);
-        if (/[A-Za-z\u03B1-\u03C9\u0391-\u03A9]/.test(c)) {
-          var e = p;
-          while (e < s.length && /[A-Za-z\u03B1-\u03C9\u0391-\u03A9]/.test(s.charAt(e))) e++;
-          return e;
-        }
-        return -1;
-      }
-      function numEnd(p) {
-        var e = atomEnd(p);
-        if (e < 0) return -1;
-        while (s.charAt(e) === "^" || s.charAt(e) === "_") {
-          var q = e + 1, c = s.charAt(q), nq = -1;
-          if (c === "(" || c === "{") nq = mathReadGroup(s, q, c, c === "{" ? "}" : ")").next;
-          else if (c === "√") nq = mathRadicalRawEnd(s, q);
-          else {
-            var m = s.slice(q).match(/^[+\-]?[0-9A-Za-z\u03B1-\u03C9\u0391-\u03A9]+/);
-            if (m) nq = q + m[0].length;
-          }
-          if (nq < 0) break;
-          e = nq;
-        }
-        return e;
-      }
-      // Mẫu số là đúng 1 chữ cái: quét tiếp script ^/_ (kiểu numEnd) và
-      // mũ/chỉ số Unicode (x², x₁) nếu có. Chữ cái thứ hai liền sau sẽ bị
-      // chốt "next" ở vòng chính chặn lại (mẫu nhiều chữ = tên hàm/đơn vị).
-      function denLetterEnd(p) {
-        var e = p + 1;
+      var SUP_SUB = /[\u00B9\u00B2\u00B3\u2070-\u207F\u2080-\u208F\u1D2C-\u1D6A\u02E0-\u02E4]/;
+      var LETTER = /[A-Za-z\u0370-\u03FF]/;
+      var FUNCS = { sin: 1, cos: 1, tan: 1, cot: 1, sec: 1, csc: 1, ln: 1, log: 1, exp: 1,
+        arcsin: 1, arccos: 1, arctan: 1, sinh: 1, cosh: 1, tanh: 1, lim: 1, max: 1, min: 1 };
+      var UNITS = { m: 1, cm: 1, mm: 1, km: 1, dm: 1, kg: 1, g: 1, mg: 1, "μg": 1, ml: 1, l: 1, L: 1,
+        s: 1, h: 1, N: 1, J: 1, W: 1, Pa: 1, rad: 1, mol: 1, ha: 1 };
+      // Mũ/chỉ số sau một thừa số: script ^/_ ({…}/(…)/token/căn) và
+      // dãy mũ/chỉ số Unicode (x³, x₁, 10⁻¹³, 5ˣ) viết liền nhau.
+      function scriptEnd(p) {
+        var e = p;
         for (;;) {
           var c = s.charAt(e);
           if (c === "^" || c === "_") {
@@ -2560,14 +2543,58 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
             if (qc === "(" || qc === "{") nq = mathReadGroup(s, q, qc, qc === "{" ? "}" : ")").next;
             else if (qc === "√") nq = mathRadicalRawEnd(s, q);
             else {
-              var m = s.slice(q).match(/^[+\-]?[0-9A-Za-z\u03B1-\u03C9\u0391-\u03A9]+/);
+              var m = s.slice(q).match(/^[+\-]?[0-9A-Za-z\u0370-\u03FF]+/);
               if (m) nq = q + m[0].length;
             }
             if (nq < 0) break;
             e = nq;
-          } else if (/[\u00B9\u00B2\u00B3\u2070-\u207B\u207F\u2080-\u208B]/.test(c)) {
-            e++;
-          } else break;
+          } else if (SUP_SUB.test(c)) e++;
+          else break;
+        }
+        return e;
+      }
+      function wordEnd(p) {
+        var e = p;
+        while (e < s.length && LETTER.test(s.charAt(e))) e++;
+        return e;
+      }
+      // Một thừa số: nhóm (…) / căn / số (chỉ khi allowNum — hệ số đứng
+      // đầu tích) / chữ kèm số thứ tự (C0, V1, CO2) / hàm kèm đối số
+      // (sin x, cos 3x, ln2, cos^2 2x — hàm không đối số như max/3600
+      // không phải thừa số). Kèm mũ/chỉ số ở cuối nếu có.
+      function factorEnd(p, allowNum) {
+        var c = s.charAt(p), e = -1;
+        if (c === "(") e = mathReadGroup(s, p, "(", ")").next;
+        else if (c === "√") e = mathRadicalRawEnd(s, p);
+        else if (/[0-9]/.test(c)) {
+          if (!allowNum) return -1;
+          e = mathNumberEnd(s, p);
+          if (s.charAt(e) === "°") e++;
+        } else if (LETTER.test(c)) {
+          var we = wordEnd(p), w = s.slice(p, we);
+          if (FUNCS[w]) {
+            var ap = scriptEnd(we);
+            if (s.charAt(ap) === " ") ap++;
+            var ae = productEnd(ap);
+            if (ae <= ap) return -1;
+            return scriptEnd(ae);
+          }
+          e = we;
+          while (/[0-9]/.test(s.charAt(e))) e++;
+        }
+        if (e < 0) return -1;
+        return scriptEnd(e);
+      }
+      // Tích viết liền: 2x, 3π, mv², a(n+1), 2025(x−1), f(x), a√b, √5a…
+      function productEnd(p) {
+        var e = factorEnd(p, true);
+        if (e < 0) return -1;
+        for (var n = 0; n < 5; n++) {
+          var c = s.charAt(e);
+          if (c !== "(" && c !== "√" && !LETTER.test(c)) break;
+          var ne = factorEnd(e, false);
+          if (ne < 0) break;
+          e = ne;
         }
         return e;
       }
@@ -2575,39 +2602,90 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
       while (i < s.length) {
         var done = false;
         var prev = i > 0 ? s.charAt(i - 1) : "";
-        var prevBlocked = /[0-9A-Za-z\/]/.test(prev)
-          || prev === "^" || prev === "_"
-          || ((prev === "+" || prev === "-") && i > 1 && (s.charAt(i - 2) === "^" || s.charAt(i - 2) === "_"));
+        // Không bắt đầu giữa chừng một token/chữ: sau chữ–số–dấu /–mũ
+        // Unicode–chữ tiếng Việt có dấu (đồng/m², điểm/câu), sau ^/_
+        // (đang trong script), hay ở đuôi số khoa học (8,20.10¹⁰/(…)).
+        var prevBlocked = /[0-9A-Za-z\/\u00C0-\u024F\u1E00-\u1EFF]/.test(prev)
+          || SUP_SUB.test(prev) || prev === "^" || prev === "_"
+          || ((prev === "+" || prev === "-") && i > 1 && (s.charAt(i - 2) === "^" || s.charAt(i - 2) === "_"))
+          || (prev === "." && /[0-9]/.test(s.charAt(i - 2)));
         // Hệ số đứng ngay trước căn: 4√6/3 = (4√6)/3 — cho phép.
         if (prevBlocked && /[0-9]/.test(prev) && s.charAt(i) === "√") prevBlocked = false;
         if (!prevBlocked) {
-          var e1 = numEnd(i);
+          var e1 = productEnd(i);
           if (e1 > i && s.charAt(e1) === "/") {
-            var d0 = e1 + 1, denRaw = null, e2 = -1, dc = s.charAt(d0);
+            var numRaw = s.slice(i, e1);
+            var bareWord = /^[A-Za-z\u0370-\u03FF]+$/.test(numRaw);
+            var d0 = e1 + 1, denRaw = null, e2 = -1, denKind = "", dc = s.charAt(d0);
             if (dc === "(") {
               var gd = mathReadGroup(s, d0, "(", ")");
-              denRaw = gd.content; e2 = gd.next;
+              var ge = scriptEnd(gd.next);
+              if (ge > gd.next) { denRaw = s.slice(d0, ge); e2 = ge; } // (x+1)² giữ ngoặc
+              else { denRaw = gd.content; e2 = gd.next; }
+              denKind = "group";
             } else if (dc === "√") {
-              e2 = mathRadicalRawEnd(s, d0);
-              if (e2 > 0) denRaw = s.slice(d0, e2);
+              var re = mathRadicalRawEnd(s, d0);
+              if (re > 0) { e2 = scriptEnd(re); denRaw = s.slice(d0, e2); denKind = "rad"; }
             } else if (/[0-9]/.test(dc)) {
-              e2 = mathNumberEnd(s, d0);
-              denRaw = s.slice(d0, e2);
-            } else if (/[A-Za-z\u03B1-\u03C9\u0391-\u03A9]/.test(dc)) {
-              // Mẫu là chữ: chỉ đổi khi tử KHÔNG phải chữ trần (toàn chữ
-              // cái, không script) — tử là số / nhóm (…) / căn / chữ kèm
-              // script thì đổi (2/x, (sin x)/x); tử là chữ trần thì giữ
-              // nguyên để đơn vị m/s, km/h và a/b không thành phân số.
-              if (!/^[A-Za-z\u03B1-\u03C9\u0391-\u03A9]+$/.test(s.slice(i, e1))) {
-                e2 = denLetterEnd(d0);
-                if (e2 > d0) denRaw = s.slice(d0, e2);
+              e2 = scriptEnd(mathNumberEnd(s, d0));
+              denRaw = s.slice(d0, e2); denKind = "num";
+            } else if (LETTER.test(dc)) {
+              var we2 = wordEnd(d0), w2 = s.slice(d0, we2);
+              if (FUNCS[w2]) {
+                var fe = factorEnd(d0, false);
+                if (fe > d0) { e2 = fe; denRaw = s.slice(d0, e2); denKind = "func"; }
+              } else if (w2.length === 1 || /^[A-Z]{2,4}$/.test(w2)
+                || (/[\u0370-\u03FF]/.test(w2) && w2.length <= 3)) {
+                var de = we2;
+                while (/[0-9]/.test(s.charAt(de))) de++;
+                if (w2.length === 1 && s.charAt(de) === "(") de = mathReadGroup(s, de, "(", ")").next; // f(x)
+                e2 = scriptEnd(de);
+                denRaw = s.slice(d0, e2); denKind = "word";
               }
+              // Mẫu là chữ thường nhiều ký tự (ngày, câu, bank…) bị chặn:
+              // đó là văn xuôi/đơn vị, không phải biểu thức.
             }
-            if (denRaw != null && e2 > d0) {
+            if (denRaw && e2 > d0) {
               var next = e2 < s.length ? s.charAt(e2) : "";
-              if (!/[0-9A-Za-z\/]/.test(next)) {
-                out += "\u0001" + s.slice(i, e1) + "\u0002" + denRaw + "\u0003";
-                i = e2; done = true;
+              var ok = !/[0-9A-Za-z\/\u00C0-\u024F\u1E00-\u1EFF]/.test(next)
+                && !SUP_SUB.test(next) && next !== "^" && next !== "_";
+              if (ok && bareWord) {
+                // Chữ trần / chữ trần giữ nguyên: a/b, m/s, km/h, AB/CD,
+                // AB/ab. Chỉ đổi khi mẫu là số/nhóm/căn/hàm hoặc chữ kèm
+                // số–mũ (a/x², V1/T1 — tử V1 không còn là chữ trần).
+                if (denKind === "word" && (/^[A-Za-z\u0370-\u03FF]$/.test(denRaw) || /^[A-Z]{2,4}$/.test(denRaw))) ok = false;
+                // Đơn vị/đơn vị kèm mũ: kg/m³, kg/m3, N/m^2, μg/m³ giữ.
+                if (denKind === "word" && UNITS[numRaw]
+                  && UNITS[denRaw.replace(/(?:\^.*|[\u00B9\u00B2\u00B3\u2070-\u207F\u2080-\u208F0-9]+)$/, "")]) ok = false;
+                // Từ thường dài / mẫu chữ là văn xuôi, đường dẫn, đơn vị
+                // viết chữ: crops/CD10, con/m², watt/m2, kcal/m² giữ.
+                if (denKind === "word" && /^[a-z]{3,}$/.test(numRaw)) ok = false;
+                // Từ thường / số nhiều chữ số là văn xuôi: thi/2026,
+                // glucose/100, gam/100 (abc/3, pi/2 vẫn đổi).
+                if (denKind === "num" && /^[a-z]{3,}$/.test(numRaw) && /^[0-9]{2,}/.test(denRaw)) ok = false;
+                // Đơn vị / số lớn: kg/1000, mg/100 giữ (m/2 vẫn đổi).
+                if (denKind === "num" && UNITS[numRaw] && /^[0-9]{3,}/.test(denRaw)) ok = false;
+              }
+              // Nồng độ hoá học: mg O2/L, CO2/L giữ nguyên.
+              if (ok && denKind === "word" && /^(O2|CO2|H2O|NO2|SO2|NH3|CH4)$/.test(numRaw) && UNITS[denRaw]) ok = false;
+              // Mẫu là s/h (kèm mũ) mà tử chứa chữ là đơn vị: m³/h,
+              // cm³/s, 9,8m/s² giữ; 1/s, (x+1)/s vẫn đổi.
+              if (ok && denKind === "word" && /^[sh](?:[\u00B9\u00B2\u00B3\u2070-\u207F]|\^[0-9]+)?$/.test(denRaw)
+                && /[A-Za-z\u0370-\u03FF]/.test(numRaw) && numRaw.indexOf("(") < 0) ok = false;
+              // Ngày tháng: 2026/2027, thi/2026, 12/2026 giữ nguyên.
+              if (ok && denKind === "num" && /^(19|20)\d\d$/.test(denRaw)
+                && (/^(19|20)\d\d$/.test(numRaw) || /^[A-Za-z\u0370-\u03FF]+[0-9]*$/.test(numRaw)
+                  || (/^\d{1,2}$/.test(numRaw) && +numRaw <= 31))) ok = false;
+              if (ok) {
+                // Ngoặc bao trọn tử được bỏ: (2x+1)/(x−3) → tử 2x+1
+                // (tử (x+1)² có mũ ở ngoài ngoặc thì giữ nguyên).
+                var numOut = numRaw;
+                if (numRaw.charAt(0) === "(" && mathReadGroup(numRaw, 0, "(", ")").next === numRaw.length)
+                  numOut = numRaw.slice(1, -1);
+                if (numOut) {
+                  out += "\u0001" + numOut + "\u0002" + denRaw + "\u0003";
+                  i = e2; done = true;
+                }
               }
             }
           }
