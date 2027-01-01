@@ -3031,10 +3031,39 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           out += mathRadHtml(fmtMath(gSqrt.content));
           i = gSqrt.next; continue;
         }
-        // vec a → a có mũi tên vectơ ở trên
-        if (wordAt("vec") && chAt(i + 3) === " " && /[A-Za-z]/.test(chAt(i + 4)) && !/[A-Za-z]/.test(chAt(i + 5))) {
-          out += mathVecHtml("<i>" + esc(chAt(i + 4)) + "</i>");
-          i += 5; continue;
+        /* Vectơ viết bằng chữ + ký hiệu ("vectơ IA", "vectơ a", "vectơ 0",
+           "vector OJ", "véc tơ d", "vec i"): bỏ chữ, vẽ mũi tên CSS
+           (.math-vec) trên ký hiệu. Chỉ chuyển khi ký hiệu toán rõ: hai
+           chữ hoa điểm kèm '/′/chỉ số (IA, AA′, A₁C, D_1M), một chữ
+           thường/hoa/Hy Lạp kèm chỉ số (a, B, F1, u4, F_1, ū), hoặc số
+           0. Văn xuôi giữ nguyên chữ: "vectơ pháp tuyến/chỉ phương/đơn
+           vị/cảm ứng/vận tốc…", "một vectơ", "vector virus/AAV/truyền
+           bệnh", "vectơ 1–5" (nhãn hình), "vectơ (1; 1)", và ký hiệu đã
+           có mũi tên sẵn (vectơ AB⃗, vectơ u→, vectơ $\overrightarrow{AB}$). */
+        var vecWord = s.slice(i).match(/^(?:vectơ|véctơ|vecto|vector|véc\s?tơ|vec\s?tơ|vec)\s+/i);
+        if (vecWord && !/[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]/.test(i > 0 ? s.charAt(i - 1) : "")) {
+          var vSym = s.slice(i + vecWord[0].length).match(/^(?:0(?![0-9A-Za-z\u00C0-\u024F\u1E00-\u1EFF]|[.,][0-9])|[A-Z](?:['′]|_[A-Za-z0-9]+|[₀-₉]+)?[A-Z](?:['′]|_[A-Za-z0-9]+|[₀-₉]+)?|[A-Za-z\u0370-\u03FFāēīōū](?:['′]|_[A-Za-z0-9]+|[₀-₉]+|[0-9]+)?)(?![A-Za-z0-9\u00C0-\u024F\u1E00-\u1EFF\u20D7→])/);
+          if (vSym) {
+            var vInner = vSym[0].replace(/[āēīōū]/g, function (c) {
+              return { "ā": "a", "ē": "e", "ī": "i", "ō": "o", "ū": "u" }[c];
+            });
+            var vSub = vInner.match(/^([A-Za-z\u0370-\u03FF])(?:([0-9]+)|_([A-Za-z0-9]+))$/);
+            // D_1M là hai điểm D₁→M, không phải D chỉ số "1M".
+            if (/^[A-Z](?:['′]|_[A-Za-z0-9]+|[₀-₉]+)?[A-Z](?:['′]|_[A-Za-z0-9]+|[₀-₉]+)?$/.test(vInner)) {
+              out += mathVecHtml(esc(vInner).replace(/_([0-9]+)/g, "<sub>$1</sub>"));
+            } else if (vSub) {
+              // F1/u4/F_1: số là chỉ số dưới, mũi tên chỉ trên chữ
+              // (như \vec{F_1}); chữ thường in nghiêng như "vec a" cũ.
+              var vBase = /^[a-z\u03B1-\u03C9]$/.test(vSub[1]) ? "<i>" + esc(vSub[1]) + "</i>" : esc(vSub[1]);
+              out += mathVecHtml(vBase) + "<sub>" + esc(vSub[2] || vSub[3]) + "</sub>";
+            } else if (/^[a-z\u03B1-\u03C9]$/.test(vInner)) {
+              out += mathVecHtml("<i>" + esc(vInner) + "</i>");
+            } else {
+              // IA/AA′/A₁C/D_1M: mũi tên phủ cả ký hiệu, _1 thành chỉ số.
+              out += mathVecHtml(esc(vInner).replace(/_([0-9]+)/g, "<sub>$1</sub>"));
+            }
+            i += vecWord[0].length + vSym[0].length; continue;
+          }
         }
         // Tích phân: int_0^1 / ∫_a^b → ∫ kèm cận dưới–trên
         if ((wordAt("int") && (chAt(i + 3) === "_" || chAt(i + 3) === "^")) || s.charAt(i) === "∫") {
