@@ -1,0 +1,1360 @@
+{
+ "id": "drive50-de12-khoa-hoc",
+ "examId": "drive50de12khoahoc",
+ "code": "DRIVE50DE12KHOAHOC",
+ "name": "Drive TSA ĐỀ 12 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 31,
+  "input": 0,
+  "tf": 6,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, bộ chuyển đổi quang điện nhiệt TPV thực hiện chức năng trực tiếp nào sau đây?",
+   "code": "DRIVE50DE12KHOAHOC-Q01",
+   "passage": "PIN NHIỆT VÀ CÔNG NGHỆ CHUYỂN ĐỔI BỨC XẠ NHIỆT THÀNH ĐIỆN NĂNG\n\nSản lượng điện từ các nguồn năng lượng tái tạo thường biến động theo điều kiện thời tiết, trong khi nhu cầu tiêu thụ điện thay đổi theo thời gian. Một giải pháp được nghiên cứu là lưu trữ điện năng dưới dạng nhiệt năng rồi chuyển đổi trở lại thành điện năng khi cần thiết. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển bộ chuyển đổi quang điện nhiệt, viết tắt là TPV, đạt hiệu suất 41,1% với nguồn phát bức xạ bằng vonfram ở nhiệt độ 2400 °C trong điều kiện phòng thí nghiệm. Chi phí lưu trữ của hệ thống được ước tính khoảng 10 USD/kWh.\n\nTrong giai đoạn nạp, điện năng được chuyển hóa thành nhiệt năng và tích trữ trong vật liệu chịu nhiệt. Khi cần thu hồi điện năng, bức xạ phát ra từ nguồn nhiệt được đưa đến các tế bào quang điện nhiệt. Những photon có năng lượng phù hợp có thể tạo ra các hạt tải điện, từ đó hình thành dòng điện trong mạch ngoài.\n\nXét bốn hệ thống pin nhiệt giả định P, Q, R và S. Mỗi hệ thống tiếp nhận 1000 kWh điện năng trong một chu trình. Hiệu suất nạp nhiệt, hệ số giữ nhiệt và hiệu suất chuyển đổi TPV lần lượt được kí hiệu là η₁, r và η₂.\n\nĐiện năng thu hồi được xác định bằng E = E₀ × η₁ × r × η₂, trong đó các hệ số được biểu diễn dưới dạng số thập phân. Các hệ thống không sử dụng nguồn năng lượng bổ sung trong quá trình phát điện. Toàn bộ thông số vận hành, chi phí, bảng và biểu đồ dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số của bốn hệ thống lưu trữ điện năng bằng pin nhiệt trong mô hình giả định — cột: Hệ thống | Hiệu suất nạp nhiệt η₁ (%) | Hệ số giữ nhiệt r (%) | Hiệu suất TPV η₂ (%) | Công suất phát (kW) | Chi phí mỗi chu trình (USD). Hàng P: 95 | 80 | 35 | 60 | 40. Hàng Q: 90 | 90 | 40 | 80 | 55. Hàng R: 95 | 90 | 42 | 100 | 75. Hàng S: 90 | 85 | 38 | 70 | 45.]\n\n[Hình 1. Biểu đồ cột ghép so sánh năng lượng nhiệt còn lại trước khi phát điện và điện năng thu hồi (kWh) của bốn hệ thống trong mô hình giả định: P — nhiệt còn lại 760, điện thu hồi 266; Q — 810 và 324; R — 855 và 359,1; S — 765 và 290,7.]\n\nNguồn tham khảo: Tia Sáng: \"Hệ thống lưu trữ điện năng bằng pin nhiệt\" (21/04/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống, thông số vận hành, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của MIT. https://tiasang.com.vn/he-thong-luu-tru-dien-nang-bang-pin-nhiet-4970266.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chuyển bức xạ nhiệt thành điện năng."
+    },
+    {
+     "label": "B",
+     "text": "Chuyển điện năng thành hóa năng."
+    },
+    {
+     "label": "C",
+     "text": "Chuyển cơ năng thành nhiệt năng."
+    },
+    {
+     "label": "D",
+     "text": "Chuyển nhiệt năng thành động năng của turbine."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi hoàn thành một chu trình, hiệu suất chuyển đổi điện năng đầu vào thành điện năng thu hồi của hệ thống Q bằng bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q02",
+   "passage": "PIN NHIỆT VÀ CÔNG NGHỆ CHUYỂN ĐỔI BỨC XẠ NHIỆT THÀNH ĐIỆN NĂNG\n\nSản lượng điện từ các nguồn năng lượng tái tạo thường biến động theo điều kiện thời tiết, trong khi nhu cầu tiêu thụ điện thay đổi theo thời gian. Một giải pháp được nghiên cứu là lưu trữ điện năng dưới dạng nhiệt năng rồi chuyển đổi trở lại thành điện năng khi cần thiết. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển bộ chuyển đổi quang điện nhiệt, viết tắt là TPV, đạt hiệu suất 41,1% với nguồn phát bức xạ bằng vonfram ở nhiệt độ 2400 °C trong điều kiện phòng thí nghiệm. Chi phí lưu trữ của hệ thống được ước tính khoảng 10 USD/kWh.\n\nTrong giai đoạn nạp, điện năng được chuyển hóa thành nhiệt năng và tích trữ trong vật liệu chịu nhiệt. Khi cần thu hồi điện năng, bức xạ phát ra từ nguồn nhiệt được đưa đến các tế bào quang điện nhiệt. Những photon có năng lượng phù hợp có thể tạo ra các hạt tải điện, từ đó hình thành dòng điện trong mạch ngoài.\n\nXét bốn hệ thống pin nhiệt giả định P, Q, R và S. Mỗi hệ thống tiếp nhận 1000 kWh điện năng trong một chu trình. Hiệu suất nạp nhiệt, hệ số giữ nhiệt và hiệu suất chuyển đổi TPV lần lượt được kí hiệu là η₁, r và η₂.\n\nĐiện năng thu hồi được xác định bằng E = E₀ × η₁ × r × η₂, trong đó các hệ số được biểu diễn dưới dạng số thập phân. Các hệ thống không sử dụng nguồn năng lượng bổ sung trong quá trình phát điện. Toàn bộ thông số vận hành, chi phí, bảng và biểu đồ dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số của bốn hệ thống lưu trữ điện năng bằng pin nhiệt trong mô hình giả định — cột: Hệ thống | Hiệu suất nạp nhiệt η₁ (%) | Hệ số giữ nhiệt r (%) | Hiệu suất TPV η₂ (%) | Công suất phát (kW) | Chi phí mỗi chu trình (USD). Hàng P: 95 | 80 | 35 | 60 | 40. Hàng Q: 90 | 90 | 40 | 80 | 55. Hàng R: 95 | 90 | 42 | 100 | 75. Hàng S: 90 | 85 | 38 | 70 | 45.]\n\n[Hình 1. Biểu đồ cột ghép so sánh năng lượng nhiệt còn lại trước khi phát điện và điện năng thu hồi (kWh) của bốn hệ thống trong mô hình giả định: P — nhiệt còn lại 760, điện thu hồi 266; Q — 810 và 324; R — 855 và 359,1; S — 765 và 290,7.]\n\nNguồn tham khảo: Tia Sáng: \"Hệ thống lưu trữ điện năng bằng pin nhiệt\" (21/04/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống, thông số vận hành, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của MIT. https://tiasang.com.vn/he-thong-luu-tru-dien-nang-bang-pin-nhiet-4970266.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "40,0%."
+    },
+    {
+     "label": "B",
+     "text": "36,0%."
+    },
+    {
+     "label": "C",
+     "text": "32,4%."
+    },
+    {
+     "label": "D",
+     "text": "81,0%."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai. Công suất phát điện của mỗi hệ thống được coi là không đổi trong quá trình thu hồi điện năng.",
+   "code": "DRIVE50DE12KHOAHOC-Q03",
+   "passage": "PIN NHIỆT VÀ CÔNG NGHỆ CHUYỂN ĐỔI BỨC XẠ NHIỆT THÀNH ĐIỆN NĂNG\n\nSản lượng điện từ các nguồn năng lượng tái tạo thường biến động theo điều kiện thời tiết, trong khi nhu cầu tiêu thụ điện thay đổi theo thời gian. Một giải pháp được nghiên cứu là lưu trữ điện năng dưới dạng nhiệt năng rồi chuyển đổi trở lại thành điện năng khi cần thiết. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển bộ chuyển đổi quang điện nhiệt, viết tắt là TPV, đạt hiệu suất 41,1% với nguồn phát bức xạ bằng vonfram ở nhiệt độ 2400 °C trong điều kiện phòng thí nghiệm. Chi phí lưu trữ của hệ thống được ước tính khoảng 10 USD/kWh.\n\nTrong giai đoạn nạp, điện năng được chuyển hóa thành nhiệt năng và tích trữ trong vật liệu chịu nhiệt. Khi cần thu hồi điện năng, bức xạ phát ra từ nguồn nhiệt được đưa đến các tế bào quang điện nhiệt. Những photon có năng lượng phù hợp có thể tạo ra các hạt tải điện, từ đó hình thành dòng điện trong mạch ngoài.\n\nXét bốn hệ thống pin nhiệt giả định P, Q, R và S. Mỗi hệ thống tiếp nhận 1000 kWh điện năng trong một chu trình. Hiệu suất nạp nhiệt, hệ số giữ nhiệt và hiệu suất chuyển đổi TPV lần lượt được kí hiệu là η₁, r và η₂.\n\nĐiện năng thu hồi được xác định bằng E = E₀ × η₁ × r × η₂, trong đó các hệ số được biểu diễn dưới dạng số thập phân. Các hệ thống không sử dụng nguồn năng lượng bổ sung trong quá trình phát điện. Toàn bộ thông số vận hành, chi phí, bảng và biểu đồ dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số của bốn hệ thống lưu trữ điện năng bằng pin nhiệt trong mô hình giả định — cột: Hệ thống | Hiệu suất nạp nhiệt η₁ (%) | Hệ số giữ nhiệt r (%) | Hiệu suất TPV η₂ (%) | Công suất phát (kW) | Chi phí mỗi chu trình (USD). Hàng P: 95 | 80 | 35 | 60 | 40. Hàng Q: 90 | 90 | 40 | 80 | 55. Hàng R: 95 | 90 | 42 | 100 | 75. Hàng S: 90 | 85 | 38 | 70 | 45.]\n\n[Hình 1. Biểu đồ cột ghép so sánh năng lượng nhiệt còn lại trước khi phát điện và điện năng thu hồi (kWh) của bốn hệ thống trong mô hình giả định: P — nhiệt còn lại 760, điện thu hồi 266; Q — 810 và 324; R — 855 và 359,1; S — 765 và 290,7.]\n\nNguồn tham khảo: Tia Sáng: \"Hệ thống lưu trữ điện năng bằng pin nhiệt\" (21/04/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống, thông số vận hành, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của MIT. https://tiasang.com.vn/he-thong-luu-tru-dien-nang-bang-pin-nhiet-4970266.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hệ thống R có hiệu suất chuyển đổi điện năng toàn chu trình cao nhất trong bốn hệ thống khảo sát.",
+    "Hệ thống P bị thất thoát đúng 240 kWh năng lượng trong toàn bộ chu trình nạp và phát điện.",
+    "Hệ thống Q có thể phát điện liên tục trong 4,05 giờ ở công suất 80 kW.",
+    "Vì hệ thống R có công suất phát lớn nhất nên thời gian phát điện của R cũng dài nhất trong bốn hệ thống."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn cải tiến hệ thống S nhưng chỉ được thay đổi một trong ba thông số η₁, r hoặc η₂. Mục tiêu là tăng điện năng thu hồi ít nhất 20 kWh trong mỗi chu trình. Các thông số còn lại được giữ nguyên. Phương án cải tiến nào đạt được mục tiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q04",
+   "passage": "PIN NHIỆT VÀ CÔNG NGHỆ CHUYỂN ĐỔI BỨC XẠ NHIỆT THÀNH ĐIỆN NĂNG\n\nSản lượng điện từ các nguồn năng lượng tái tạo thường biến động theo điều kiện thời tiết, trong khi nhu cầu tiêu thụ điện thay đổi theo thời gian. Một giải pháp được nghiên cứu là lưu trữ điện năng dưới dạng nhiệt năng rồi chuyển đổi trở lại thành điện năng khi cần thiết. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển bộ chuyển đổi quang điện nhiệt, viết tắt là TPV, đạt hiệu suất 41,1% với nguồn phát bức xạ bằng vonfram ở nhiệt độ 2400 °C trong điều kiện phòng thí nghiệm. Chi phí lưu trữ của hệ thống được ước tính khoảng 10 USD/kWh.\n\nTrong giai đoạn nạp, điện năng được chuyển hóa thành nhiệt năng và tích trữ trong vật liệu chịu nhiệt. Khi cần thu hồi điện năng, bức xạ phát ra từ nguồn nhiệt được đưa đến các tế bào quang điện nhiệt. Những photon có năng lượng phù hợp có thể tạo ra các hạt tải điện, từ đó hình thành dòng điện trong mạch ngoài.\n\nXét bốn hệ thống pin nhiệt giả định P, Q, R và S. Mỗi hệ thống tiếp nhận 1000 kWh điện năng trong một chu trình. Hiệu suất nạp nhiệt, hệ số giữ nhiệt và hiệu suất chuyển đổi TPV lần lượt được kí hiệu là η₁, r và η₂.\n\nĐiện năng thu hồi được xác định bằng E = E₀ × η₁ × r × η₂, trong đó các hệ số được biểu diễn dưới dạng số thập phân. Các hệ thống không sử dụng nguồn năng lượng bổ sung trong quá trình phát điện. Toàn bộ thông số vận hành, chi phí, bảng và biểu đồ dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số của bốn hệ thống lưu trữ điện năng bằng pin nhiệt trong mô hình giả định — cột: Hệ thống | Hiệu suất nạp nhiệt η₁ (%) | Hệ số giữ nhiệt r (%) | Hiệu suất TPV η₂ (%) | Công suất phát (kW) | Chi phí mỗi chu trình (USD). Hàng P: 95 | 80 | 35 | 60 | 40. Hàng Q: 90 | 90 | 40 | 80 | 55. Hàng R: 95 | 90 | 42 | 100 | 75. Hàng S: 90 | 85 | 38 | 70 | 45.]\n\n[Hình 1. Biểu đồ cột ghép so sánh năng lượng nhiệt còn lại trước khi phát điện và điện năng thu hồi (kWh) của bốn hệ thống trong mô hình giả định: P — nhiệt còn lại 760, điện thu hồi 266; Q — 810 và 324; R — 855 và 359,1; S — 765 và 290,7.]\n\nNguồn tham khảo: Tia Sáng: \"Hệ thống lưu trữ điện năng bằng pin nhiệt\" (21/04/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống, thông số vận hành, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của MIT. https://tiasang.com.vn/he-thong-luu-tru-dien-nang-bang-pin-nhiet-4970266.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng hiệu suất nạp nhiệt từ 90% lên 95%."
+    },
+    {
+     "label": "B",
+     "text": "Tăng hiệu suất TPV từ 38% lên 41%."
+    },
+    {
+     "label": "C",
+     "text": "Tăng hệ số giữ nhiệt từ 85% lên 90%."
+    },
+    {
+     "label": "D",
+     "text": "Tăng hiệu suất TPV từ 38% lên 40%."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn hệ thống pin nhiệt ở Bảng 1. Trong quá trình vận hành, hiệu suất nạp nhiệt có thể thấp hơn giá trị ghi nhận tối đa 2 điểm phần trăm, hệ số giữ nhiệt có thể thấp hơn tối đa 3 điểm phần trăm và hiệu suất TPV có thể thấp hơn tối đa 1 điểm phần trăm. Công suất phát và chi phí được coi là chính xác. Hệ thống được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: điện năng thu hồi không nhỏ hơn 290 kWh; công suất phát không nhỏ hơn 75 kW; thời gian phát điện liên tục ở công suất quy định không nhỏ hơn 3,7 giờ; chi phí mỗi chu trình không vượt quá 65 USD. Hệ thống nào đáp ứng đồng thời tất cả các yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q05",
+   "passage": "PIN NHIỆT VÀ CÔNG NGHỆ CHUYỂN ĐỔI BỨC XẠ NHIỆT THÀNH ĐIỆN NĂNG\n\nSản lượng điện từ các nguồn năng lượng tái tạo thường biến động theo điều kiện thời tiết, trong khi nhu cầu tiêu thụ điện thay đổi theo thời gian. Một giải pháp được nghiên cứu là lưu trữ điện năng dưới dạng nhiệt năng rồi chuyển đổi trở lại thành điện năng khi cần thiết. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển bộ chuyển đổi quang điện nhiệt, viết tắt là TPV, đạt hiệu suất 41,1% với nguồn phát bức xạ bằng vonfram ở nhiệt độ 2400 °C trong điều kiện phòng thí nghiệm. Chi phí lưu trữ của hệ thống được ước tính khoảng 10 USD/kWh.\n\nTrong giai đoạn nạp, điện năng được chuyển hóa thành nhiệt năng và tích trữ trong vật liệu chịu nhiệt. Khi cần thu hồi điện năng, bức xạ phát ra từ nguồn nhiệt được đưa đến các tế bào quang điện nhiệt. Những photon có năng lượng phù hợp có thể tạo ra các hạt tải điện, từ đó hình thành dòng điện trong mạch ngoài.\n\nXét bốn hệ thống pin nhiệt giả định P, Q, R và S. Mỗi hệ thống tiếp nhận 1000 kWh điện năng trong một chu trình. Hiệu suất nạp nhiệt, hệ số giữ nhiệt và hiệu suất chuyển đổi TPV lần lượt được kí hiệu là η₁, r và η₂.\n\nĐiện năng thu hồi được xác định bằng E = E₀ × η₁ × r × η₂, trong đó các hệ số được biểu diễn dưới dạng số thập phân. Các hệ thống không sử dụng nguồn năng lượng bổ sung trong quá trình phát điện. Toàn bộ thông số vận hành, chi phí, bảng và biểu đồ dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số của bốn hệ thống lưu trữ điện năng bằng pin nhiệt trong mô hình giả định — cột: Hệ thống | Hiệu suất nạp nhiệt η₁ (%) | Hệ số giữ nhiệt r (%) | Hiệu suất TPV η₂ (%) | Công suất phát (kW) | Chi phí mỗi chu trình (USD). Hàng P: 95 | 80 | 35 | 60 | 40. Hàng Q: 90 | 90 | 40 | 80 | 55. Hàng R: 95 | 90 | 42 | 100 | 75. Hàng S: 90 | 85 | 38 | 70 | 45.]\n\n[Hình 1. Biểu đồ cột ghép so sánh năng lượng nhiệt còn lại trước khi phát điện và điện năng thu hồi (kWh) của bốn hệ thống trong mô hình giả định: P — nhiệt còn lại 760, điện thu hồi 266; Q — 810 và 324; R — 855 và 359,1; S — 765 và 290,7.]\n\nNguồn tham khảo: Tia Sáng: \"Hệ thống lưu trữ điện năng bằng pin nhiệt\" (21/04/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống, thông số vận hành, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của MIT. https://tiasang.com.vn/he-thong-luu-tru-dien-nang-bang-pin-nhiet-4970266.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ thống R."
+    },
+    {
+     "label": "B",
+     "text": "Hệ thống S."
+    },
+    {
+     "label": "C",
+     "text": "Hệ thống P."
+    },
+    {
+     "label": "D",
+     "text": "Hệ thống Q."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nguồn năng lượng ban đầu được máy phát điện đồng vị phóng xạ của Voyager 1 khai thác là gì?",
+   "code": "DRIVE50DE12KHOAHOC-Q06",
+   "passage": "VOYAGER 1 VÀ BÀI TOÁN DUY TRÌ LIÊN LẠC TRONG KHÔNG GIAN LIÊN SAO\n\nVoyager 1 là tàu thăm dò không gian được phóng vào năm 1977. Sau nhiều thập kỷ hoạt động, con tàu đã tiến vào không gian liên sao, cách Trái Đất rất xa. Theo bài viết được giới thiệu trên Tia Sáng, ngày 18/11/2026, Voyager 1 đạt khoảng cách tương ứng với một ngày ánh sáng, xấp xỉ 25,9 tỷ km tính từ Trái Đất. Khoảng cách này khiến việc truyền tín hiệu và duy trì nguồn điện trở thành những thách thức quan trọng đối với hoạt động của tàu.\n\nVoyager 1 sử dụng máy phát điện nhiệt điện đồng vị phóng xạ. Năng lượng giải phóng từ quá trình phân rã phóng xạ được chuyển thành nhiệt năng, sau đó một phần nhiệt năng được chuyển hóa thành điện năng. Công suất điện của hệ thống suy giảm theo thời gian, với mức giảm được bài báo đề cập khoảng 4 W mỗi năm.\n\nSóng vô tuyến truyền trong chân không với tốc độ ánh sáng, lấy gần đúng c = 3,0 × 10⁸ m/s. Thời gian truyền tín hiệu một chiều được tính bằng t = d/c, trong đó d là khoảng cách giữa nguồn phát và nơi thu tín hiệu.\n\nXét một tàu thăm dò giả định có công suất điện khả dụng bằng 240 W vào đầu năm 2027 và giảm đều 4 W mỗi năm. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Phần công suất còn lại được sử dụng cho thiết bị khoa học, truyền thông và dự phòng. Mô hình này không xét sự thay đổi hiệu suất của các thiết bị. Toàn bộ số liệu công suất và cấu hình vận hành dưới đây là giả định của ILP, không phải thông số thực tế của Voyager 1.\n\n[Bảng 2. Công suất điện khả dụng và công suất dành cho các chức năng bổ sung của tàu thăm dò giả định — cột: Năm | Số năm kể từ đầu năm 2027 | Công suất khả dụng (W) | Công suất thiết yếu (W) | Công suất còn lại (W). Hàng 2027: 0 | 240 | 140 | 100. Hàng 2029: 2 | 232 | 140 | 92. Hàng 2031: 4 | 224 | 140 | 84. Hàng 2033: 6 | 216 | 140 | 76. Hàng 2035: 8 | 208 | 140 | 68.]\n\n[Hình 2. Đồ thị đường thẳng sự suy giảm công suất điện khả dụng (W) của tàu thăm dò theo năm trong mô hình giả định: 2027 — 240; 2029 — 232; 2031 — 224; 2033 — 216; 2035 — 208.]\n\nNguồn tham khảo: Tia Sáng: \"Voyager 1: 'Vạn lý độc hành' trong không gian liên sao\" (03/12/2026). Ngữ liệu được biên soạn lại từ thông tin nguồn; công suất ban đầu, mức tiêu thụ của các thiết bị, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/voyager-1-van-ly-doc-hanh-trong-khong-gian-lien-sao-5151467.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Năng lượng bức xạ từ Mặt Trời."
+    },
+    {
+     "label": "B",
+     "text": "Năng lượng giải phóng từ phân rã hạt nhân."
+    },
+    {
+     "label": "C",
+     "text": "Hóa năng tích trữ trong nhiên liệu."
+    },
+    {
+     "label": "D",
+     "text": "Động năng của tàu thăm dò."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Giả sử tàu thăm dò cách Trái Đất đúng một ngày ánh sáng. Một tín hiệu điều khiển được gửi từ Trái Đất đến tàu và tàu phản hồi ngay khi nhận được tín hiệu. Bỏ qua sự thay đổi khoảng cách trong thời gian truyền. Khoảng thời gian từ lúc gửi tín hiệu đến lúc nhận phản hồi bằng bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q07",
+   "passage": "VOYAGER 1 VÀ BÀI TOÁN DUY TRÌ LIÊN LẠC TRONG KHÔNG GIAN LIÊN SAO\n\nVoyager 1 là tàu thăm dò không gian được phóng vào năm 1977. Sau nhiều thập kỷ hoạt động, con tàu đã tiến vào không gian liên sao, cách Trái Đất rất xa. Theo bài viết được giới thiệu trên Tia Sáng, ngày 18/11/2026, Voyager 1 đạt khoảng cách tương ứng với một ngày ánh sáng, xấp xỉ 25,9 tỷ km tính từ Trái Đất. Khoảng cách này khiến việc truyền tín hiệu và duy trì nguồn điện trở thành những thách thức quan trọng đối với hoạt động của tàu.\n\nVoyager 1 sử dụng máy phát điện nhiệt điện đồng vị phóng xạ. Năng lượng giải phóng từ quá trình phân rã phóng xạ được chuyển thành nhiệt năng, sau đó một phần nhiệt năng được chuyển hóa thành điện năng. Công suất điện của hệ thống suy giảm theo thời gian, với mức giảm được bài báo đề cập khoảng 4 W mỗi năm.\n\nSóng vô tuyến truyền trong chân không với tốc độ ánh sáng, lấy gần đúng c = 3,0 × 10⁸ m/s. Thời gian truyền tín hiệu một chiều được tính bằng t = d/c, trong đó d là khoảng cách giữa nguồn phát và nơi thu tín hiệu.\n\nXét một tàu thăm dò giả định có công suất điện khả dụng bằng 240 W vào đầu năm 2027 và giảm đều 4 W mỗi năm. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Phần công suất còn lại được sử dụng cho thiết bị khoa học, truyền thông và dự phòng. Mô hình này không xét sự thay đổi hiệu suất của các thiết bị. Toàn bộ số liệu công suất và cấu hình vận hành dưới đây là giả định của ILP, không phải thông số thực tế của Voyager 1.\n\n[Bảng 2. Công suất điện khả dụng và công suất dành cho các chức năng bổ sung của tàu thăm dò giả định — cột: Năm | Số năm kể từ đầu năm 2027 | Công suất khả dụng (W) | Công suất thiết yếu (W) | Công suất còn lại (W). Hàng 2027: 0 | 240 | 140 | 100. Hàng 2029: 2 | 232 | 140 | 92. Hàng 2031: 4 | 224 | 140 | 84. Hàng 2033: 6 | 216 | 140 | 76. Hàng 2035: 8 | 208 | 140 | 68.]\n\n[Hình 2. Đồ thị đường thẳng sự suy giảm công suất điện khả dụng (W) của tàu thăm dò theo năm trong mô hình giả định: 2027 — 240; 2029 — 232; 2031 — 224; 2033 — 216; 2035 — 208.]\n\nNguồn tham khảo: Tia Sáng: \"Voyager 1: 'Vạn lý độc hành' trong không gian liên sao\" (03/12/2026). Ngữ liệu được biên soạn lại từ thông tin nguồn; công suất ban đầu, mức tiêu thụ của các thiết bị, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/voyager-1-van-ly-doc-hanh-trong-khong-gian-lien-sao-5151467.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12 giờ."
+    },
+    {
+     "label": "B",
+     "text": "24 giờ."
+    },
+    {
+     "label": "C",
+     "text": "36 giờ."
+    },
+    {
+     "label": "D",
+     "text": "48 giờ."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét một đồng vị phóng xạ giả định có chu kỳ bán rã T. Ban đầu mẫu chứa N₀ hạt nhân chưa phân rã. Sau thời gian t, số hạt nhân chưa phân rã được tính bằng N = N₀ × 2⁻ᵗ⁄ᵀ. Giả sử mỗi lần phân rã giải phóng cùng một lượng năng lượng và hiệu suất chuyển đổi nhiệt thành điện không đổi, khi đó công suất điện tỉ lệ thuận với số hạt nhân chưa phân rã. Hãy kéo các thẻ thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Số hạt nhân chưa phân rã sau thời gian bằng một chu kỳ bán rã: [[1]]\n(2) Công suất điện còn lại sau thời gian bằng hai chu kỳ bán rã: [[2]]\n(3) Công suất điện còn lại sau thời gian bằng ba chu kỳ bán rã: [[3]]",
+   "code": "DRIVE50DE12KHOAHOC-Q08",
+   "passage": "VOYAGER 1 VÀ BÀI TOÁN DUY TRÌ LIÊN LẠC TRONG KHÔNG GIAN LIÊN SAO\n\nVoyager 1 là tàu thăm dò không gian được phóng vào năm 1977. Sau nhiều thập kỷ hoạt động, con tàu đã tiến vào không gian liên sao, cách Trái Đất rất xa. Theo bài viết được giới thiệu trên Tia Sáng, ngày 18/11/2026, Voyager 1 đạt khoảng cách tương ứng với một ngày ánh sáng, xấp xỉ 25,9 tỷ km tính từ Trái Đất. Khoảng cách này khiến việc truyền tín hiệu và duy trì nguồn điện trở thành những thách thức quan trọng đối với hoạt động của tàu.\n\nVoyager 1 sử dụng máy phát điện nhiệt điện đồng vị phóng xạ. Năng lượng giải phóng từ quá trình phân rã phóng xạ được chuyển thành nhiệt năng, sau đó một phần nhiệt năng được chuyển hóa thành điện năng. Công suất điện của hệ thống suy giảm theo thời gian, với mức giảm được bài báo đề cập khoảng 4 W mỗi năm.\n\nSóng vô tuyến truyền trong chân không với tốc độ ánh sáng, lấy gần đúng c = 3,0 × 10⁸ m/s. Thời gian truyền tín hiệu một chiều được tính bằng t = d/c, trong đó d là khoảng cách giữa nguồn phát và nơi thu tín hiệu.\n\nXét một tàu thăm dò giả định có công suất điện khả dụng bằng 240 W vào đầu năm 2027 và giảm đều 4 W mỗi năm. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Phần công suất còn lại được sử dụng cho thiết bị khoa học, truyền thông và dự phòng. Mô hình này không xét sự thay đổi hiệu suất của các thiết bị. Toàn bộ số liệu công suất và cấu hình vận hành dưới đây là giả định của ILP, không phải thông số thực tế của Voyager 1.\n\n[Bảng 2. Công suất điện khả dụng và công suất dành cho các chức năng bổ sung của tàu thăm dò giả định — cột: Năm | Số năm kể từ đầu năm 2027 | Công suất khả dụng (W) | Công suất thiết yếu (W) | Công suất còn lại (W). Hàng 2027: 0 | 240 | 140 | 100. Hàng 2029: 2 | 232 | 140 | 92. Hàng 2031: 4 | 224 | 140 | 84. Hàng 2033: 6 | 216 | 140 | 76. Hàng 2035: 8 | 208 | 140 | 68.]\n\n[Hình 2. Đồ thị đường thẳng sự suy giảm công suất điện khả dụng (W) của tàu thăm dò theo năm trong mô hình giả định: 2027 — 240; 2029 — 232; 2031 — 224; 2033 — 216; 2035 — 208.]\n\nNguồn tham khảo: Tia Sáng: \"Voyager 1: 'Vạn lý độc hành' trong không gian liên sao\" (03/12/2026). Ngữ liệu được biên soạn lại từ thông tin nguồn; công suất ban đầu, mức tiêu thụ của các thiết bị, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/voyager-1-van-ly-doc-hanh-trong-khong-gian-lien-sao-5151467.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "25% giá trị ban đầu.",
+    "50% giá trị ban đầu.",
+    "75% giá trị ban đầu.",
+    "12,5% giá trị ban đầu."
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Một tàu thăm dò cách Trái Đất 25,92 tỷ km. Tàu bắt đầu truyền dữ liệu ngay khi nhận được lệnh từ Trái Đất. Gói dữ liệu có dung lượng 1,44 Mbit, với 1 Mbit = 10⁶ bit. Tốc độ truyền dữ liệu không đổi bằng 160 bit/s. Bỏ qua thời gian xử lý lệnh và sự thay đổi khoảng cách. Tổng thời gian từ lúc Trái Đất gửi lệnh đến lúc nhận đầy đủ gói dữ liệu gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE12KHOAHOC-Q09",
+   "passage": "VOYAGER 1 VÀ BÀI TOÁN DUY TRÌ LIÊN LẠC TRONG KHÔNG GIAN LIÊN SAO\n\nVoyager 1 là tàu thăm dò không gian được phóng vào năm 1977. Sau nhiều thập kỷ hoạt động, con tàu đã tiến vào không gian liên sao, cách Trái Đất rất xa. Theo bài viết được giới thiệu trên Tia Sáng, ngày 18/11/2026, Voyager 1 đạt khoảng cách tương ứng với một ngày ánh sáng, xấp xỉ 25,9 tỷ km tính từ Trái Đất. Khoảng cách này khiến việc truyền tín hiệu và duy trì nguồn điện trở thành những thách thức quan trọng đối với hoạt động của tàu.\n\nVoyager 1 sử dụng máy phát điện nhiệt điện đồng vị phóng xạ. Năng lượng giải phóng từ quá trình phân rã phóng xạ được chuyển thành nhiệt năng, sau đó một phần nhiệt năng được chuyển hóa thành điện năng. Công suất điện của hệ thống suy giảm theo thời gian, với mức giảm được bài báo đề cập khoảng 4 W mỗi năm.\n\nSóng vô tuyến truyền trong chân không với tốc độ ánh sáng, lấy gần đúng c = 3,0 × 10⁸ m/s. Thời gian truyền tín hiệu một chiều được tính bằng t = d/c, trong đó d là khoảng cách giữa nguồn phát và nơi thu tín hiệu.\n\nXét một tàu thăm dò giả định có công suất điện khả dụng bằng 240 W vào đầu năm 2027 và giảm đều 4 W mỗi năm. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Phần công suất còn lại được sử dụng cho thiết bị khoa học, truyền thông và dự phòng. Mô hình này không xét sự thay đổi hiệu suất của các thiết bị. Toàn bộ số liệu công suất và cấu hình vận hành dưới đây là giả định của ILP, không phải thông số thực tế của Voyager 1.\n\n[Bảng 2. Công suất điện khả dụng và công suất dành cho các chức năng bổ sung của tàu thăm dò giả định — cột: Năm | Số năm kể từ đầu năm 2027 | Công suất khả dụng (W) | Công suất thiết yếu (W) | Công suất còn lại (W). Hàng 2027: 0 | 240 | 140 | 100. Hàng 2029: 2 | 232 | 140 | 92. Hàng 2031: 4 | 224 | 140 | 84. Hàng 2033: 6 | 216 | 140 | 76. Hàng 2035: 8 | 208 | 140 | 68.]\n\n[Hình 2. Đồ thị đường thẳng sự suy giảm công suất điện khả dụng (W) của tàu thăm dò theo năm trong mô hình giả định: 2027 — 240; 2029 — 232; 2031 — 224; 2033 — 216; 2035 — 208.]\n\nNguồn tham khảo: Tia Sáng: \"Voyager 1: 'Vạn lý độc hành' trong không gian liên sao\" (03/12/2026). Ngữ liệu được biên soạn lại từ thông tin nguồn; công suất ban đầu, mức tiêu thụ của các thiết bị, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/voyager-1-van-ly-doc-hanh-trong-khong-gian-lien-sao-5151467.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "50,5 giờ."
+    },
+    {
+     "label": "B",
+     "text": "26,5 giờ."
+    },
+    {
+     "label": "C",
+     "text": "48,0 giờ."
+    },
+    {
+     "label": "D",
+     "text": "53,0 giờ."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Vào đầu năm 2033, tàu thăm dò giả định phải lựa chọn một trong bốn cấu hình hoạt động. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Thiết bị khoa học và máy phát sóng hoạt động đồng thời trong đúng 2 giờ mỗi ngày, với công suất của từng thiết bị không đổi. Công suất điện khả dụng thực tế của tàu có thể thấp hơn giá trị trong Bảng 2 tối đa 4 W. Tàu phải duy trì công suất dự phòng ít nhất 10 W tại mọi thời điểm, truyền được ít nhất 1,0 Mbit dữ liệu mỗi ngày và cung cấp ít nhất 50 Wh điện năng mỗi ngày cho thiết bị khoa học. Giả sử tốc độ truyền dữ liệu bằng 5 lần công suất máy phát sóng, tính bằng bit/s khi công suất tính bằng W. Bốn cấu hình dưới đây ghi lần lượt công suất máy phát sóng và công suất thiết bị khoa học. Cấu hình nào đáp ứng đồng thời tất cả các yêu cầu trong trường hợp bất lợi nhất?",
+   "code": "DRIVE50DE12KHOAHOC-Q10",
+   "passage": "VOYAGER 1 VÀ BÀI TOÁN DUY TRÌ LIÊN LẠC TRONG KHÔNG GIAN LIÊN SAO\n\nVoyager 1 là tàu thăm dò không gian được phóng vào năm 1977. Sau nhiều thập kỷ hoạt động, con tàu đã tiến vào không gian liên sao, cách Trái Đất rất xa. Theo bài viết được giới thiệu trên Tia Sáng, ngày 18/11/2026, Voyager 1 đạt khoảng cách tương ứng với một ngày ánh sáng, xấp xỉ 25,9 tỷ km tính từ Trái Đất. Khoảng cách này khiến việc truyền tín hiệu và duy trì nguồn điện trở thành những thách thức quan trọng đối với hoạt động của tàu.\n\nVoyager 1 sử dụng máy phát điện nhiệt điện đồng vị phóng xạ. Năng lượng giải phóng từ quá trình phân rã phóng xạ được chuyển thành nhiệt năng, sau đó một phần nhiệt năng được chuyển hóa thành điện năng. Công suất điện của hệ thống suy giảm theo thời gian, với mức giảm được bài báo đề cập khoảng 4 W mỗi năm.\n\nSóng vô tuyến truyền trong chân không với tốc độ ánh sáng, lấy gần đúng c = 3,0 × 10⁸ m/s. Thời gian truyền tín hiệu một chiều được tính bằng t = d/c, trong đó d là khoảng cách giữa nguồn phát và nơi thu tín hiệu.\n\nXét một tàu thăm dò giả định có công suất điện khả dụng bằng 240 W vào đầu năm 2027 và giảm đều 4 W mỗi năm. Các thiết bị thiết yếu tiêu thụ liên tục 140 W. Phần công suất còn lại được sử dụng cho thiết bị khoa học, truyền thông và dự phòng. Mô hình này không xét sự thay đổi hiệu suất của các thiết bị. Toàn bộ số liệu công suất và cấu hình vận hành dưới đây là giả định của ILP, không phải thông số thực tế của Voyager 1.\n\n[Bảng 2. Công suất điện khả dụng và công suất dành cho các chức năng bổ sung của tàu thăm dò giả định — cột: Năm | Số năm kể từ đầu năm 2027 | Công suất khả dụng (W) | Công suất thiết yếu (W) | Công suất còn lại (W). Hàng 2027: 0 | 240 | 140 | 100. Hàng 2029: 2 | 232 | 140 | 92. Hàng 2031: 4 | 224 | 140 | 84. Hàng 2033: 6 | 216 | 140 | 76. Hàng 2035: 8 | 208 | 140 | 68.]\n\n[Hình 2. Đồ thị đường thẳng sự suy giảm công suất điện khả dụng (W) của tàu thăm dò theo năm trong mô hình giả định: 2027 — 240; 2029 — 232; 2031 — 224; 2033 — 216; 2035 — 208.]\n\nNguồn tham khảo: Tia Sáng: \"Voyager 1: 'Vạn lý độc hành' trong không gian liên sao\" (03/12/2026). Ngữ liệu được biên soạn lại từ thông tin nguồn; công suất ban đầu, mức tiêu thụ của các thiết bị, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/voyager-1-van-ly-doc-hanh-trong-khong-gian-lien-sao-5151467.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Máy phát sóng 25 W, thiết bị khoa học 30 W."
+    },
+    {
+     "label": "B",
+     "text": "Máy phát sóng 30 W, thiết bị khoa học 40 W."
+    },
+    {
+     "label": "C",
+     "text": "Máy phát sóng 30 W, thiết bị khoa học 30 W."
+    },
+    {
+     "label": "D",
+     "text": "Máy phát sóng 35 W, thiết bị khoa học 20 W."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, yếu tố vật lí nào trực tiếp giải thích khả năng ánh sáng tạo ra lực tác dụng lên một hạt điện môi?",
+   "code": "DRIVE50DE12KHOAHOC-Q11",
+   "passage": "NHÍP QUANG HỌC VÀ KHẢ NĂNG ĐIỀU KHIỂN CÁC HẠT VẬT CHẤT KÍCH THƯỚC MICROMET\n\nViệc giữ và di chuyển những hạt vật chất có kích thước rất nhỏ là một yêu cầu quan trọng trong nhiều nghiên cứu vật lí, hóa học và sinh học. Nhíp quang học là công cụ cho phép thực hiện nhiệm vụ này mà không cần tiếp xúc cơ học trực tiếp với đối tượng. Theo bài viết được giới thiệu trên Tia Sáng, nhà vật lí Arthur Ashkin, người được trao giải Nobel Vật lý năm 2018, đã có những đóng góp quan trọng đối với sự phát triển của nhíp quang học. Một chùm laser hội tụ có công suất chỉ vài mW có thể giữ các hạt điện môi kích thước micromet trong những điều kiện thích hợp.\n\nÁnh sáng mang năng lượng và động lượng. Khi ánh sáng tương tác với một hạt vật chất, sự thay đổi động lượng của ánh sáng có thể tạo ra lực tác dụng lên hạt. Trong nhíp quang học, sự phân bố cường độ ánh sáng và đặc điểm quang học của hạt có vai trò quan trọng đối với khả năng hình thành vùng bẫy ổn định.\n\nXét một mô hình đơn giản trong đó hạt điện môi bị giữ gần vị trí cân bằng của bẫy quang học. Khi hạt lệch khỏi vị trí cân bằng một đoạn nhỏ x, độ lớn lực kéo về được xác định bằng F = kx, với k là độ cứng của bẫy.\n\nTrong mô hình, x tính bằng µm, k tính bằng pN/µm và F tính bằng pN; 1 µm = 10⁻⁶ m, 1 pN = 10⁻¹² N. Khi lực ngoài không đổi tác dụng lên hạt, vị trí cân bằng mới được xác định từ sự cân bằng giữa lực ngoài và lực kéo về. Các thông số khảo sát dưới đây là giả định của ILP.\n\n[Bảng 3. Độ cứng của bẫy quang học và mức tăng nhiệt độ của môi trường tại các công suất laser giả định — cột: Công suất laser (mW) | Độ cứng của bẫy k (pN/µm) | Mức tăng nhiệt độ (°C). Hàng 2: 4 | 0,3. Hàng 4: 8 | 0,6. Hàng 6: 12 | 0,9. Hàng 8: 16 | 1,2. Hàng 10: 20 | 1,5.]\n\n[Hình 3. Đồ thị sự phụ thuộc của độ cứng bẫy quang học k (pN/µm) vào công suất laser (mW) trong mô hình giả định, đường thẳng qua các điểm: (2; 4), (4; 8), (6; 12), (8; 16), (10; 20).]\n\nNguồn tham khảo: Tia Sáng: \"Nhíp quang học: 'Con ngựa thồ' của nhiều lĩnh vực thực nghiệm\" (14/11/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; mô hình lực kéo về, độ cứng của bẫy, mức tăng nhiệt độ, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/khoa-hoc-cong-nghe/nhip-quang-hoc-con-ngua-tho-cua-nhieu-linh-vuc-thuc-nghiem-13976/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ánh sáng có khối lượng nghỉ khác không."
+    },
+    {
+     "label": "B",
+     "text": "Ánh sáng làm mất trọng lượng của hạt."
+    },
+    {
+     "label": "C",
+     "text": "Ánh sáng mang động lượng."
+    },
+    {
+     "label": "D",
+     "text": "Ánh sáng triệt tiêu quán tính của hạt."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi công suất laser bằng 6 mW, một hạt điện môi lệch khỏi vị trí cân bằng 0,25 µm. Theo mô hình đã cho, độ lớn lực kéo về tác dụng lên hạt bằng bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q12",
+   "passage": "NHÍP QUANG HỌC VÀ KHẢ NĂNG ĐIỀU KHIỂN CÁC HẠT VẬT CHẤT KÍCH THƯỚC MICROMET\n\nViệc giữ và di chuyển những hạt vật chất có kích thước rất nhỏ là một yêu cầu quan trọng trong nhiều nghiên cứu vật lí, hóa học và sinh học. Nhíp quang học là công cụ cho phép thực hiện nhiệm vụ này mà không cần tiếp xúc cơ học trực tiếp với đối tượng. Theo bài viết được giới thiệu trên Tia Sáng, nhà vật lí Arthur Ashkin, người được trao giải Nobel Vật lý năm 2018, đã có những đóng góp quan trọng đối với sự phát triển của nhíp quang học. Một chùm laser hội tụ có công suất chỉ vài mW có thể giữ các hạt điện môi kích thước micromet trong những điều kiện thích hợp.\n\nÁnh sáng mang năng lượng và động lượng. Khi ánh sáng tương tác với một hạt vật chất, sự thay đổi động lượng của ánh sáng có thể tạo ra lực tác dụng lên hạt. Trong nhíp quang học, sự phân bố cường độ ánh sáng và đặc điểm quang học của hạt có vai trò quan trọng đối với khả năng hình thành vùng bẫy ổn định.\n\nXét một mô hình đơn giản trong đó hạt điện môi bị giữ gần vị trí cân bằng của bẫy quang học. Khi hạt lệch khỏi vị trí cân bằng một đoạn nhỏ x, độ lớn lực kéo về được xác định bằng F = kx, với k là độ cứng của bẫy.\n\nTrong mô hình, x tính bằng µm, k tính bằng pN/µm và F tính bằng pN; 1 µm = 10⁻⁶ m, 1 pN = 10⁻¹² N. Khi lực ngoài không đổi tác dụng lên hạt, vị trí cân bằng mới được xác định từ sự cân bằng giữa lực ngoài và lực kéo về. Các thông số khảo sát dưới đây là giả định của ILP.\n\n[Bảng 3. Độ cứng của bẫy quang học và mức tăng nhiệt độ của môi trường tại các công suất laser giả định — cột: Công suất laser (mW) | Độ cứng của bẫy k (pN/µm) | Mức tăng nhiệt độ (°C). Hàng 2: 4 | 0,3. Hàng 4: 8 | 0,6. Hàng 6: 12 | 0,9. Hàng 8: 16 | 1,2. Hàng 10: 20 | 1,5.]\n\n[Hình 3. Đồ thị sự phụ thuộc của độ cứng bẫy quang học k (pN/µm) vào công suất laser (mW) trong mô hình giả định, đường thẳng qua các điểm: (2; 4), (4; 8), (6; 12), (8; 16), (10; 20).]\n\nNguồn tham khảo: Tia Sáng: \"Nhíp quang học: 'Con ngựa thồ' của nhiều lĩnh vực thực nghiệm\" (14/11/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; mô hình lực kéo về, độ cứng của bẫy, mức tăng nhiệt độ, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/khoa-hoc-cong-nghe/nhip-quang-hoc-con-ngua-tho-cua-nhieu-linh-vuc-thuc-nghiem-13976/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "48 pN."
+    },
+    {
+     "label": "B",
+     "text": "3 pN."
+    },
+    {
+     "label": "C",
+     "text": "1,5 pN."
+    },
+    {
+     "label": "D",
+     "text": "12 pN."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét một nhíp quang học hoạt động ở công suất laser 6 mW. Theo Bảng 3, độ cứng của bẫy tại công suất này là 12 pN/µm. Một hạt điện môi được giữ ở vị trí cách vị trí cân bằng 0,25 µm. Giả sử lực kéo về tuân theo F = kx và thế năng của bẫy được xác định bằng U = 0,5kx². Laser có bước sóng giả định 800 nm; cho h = 6,63 × 10⁻³⁴ J.s, c = 3,0 × 10⁸ m/s và 1 pN.µm = 10⁻¹⁸ J. Xét năng lượng photon theo công thức E = hc/λ. Hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE12KHOAHOC-Q13",
+   "passage": "NHÍP QUANG HỌC VÀ KHẢ NĂNG ĐIỀU KHIỂN CÁC HẠT VẬT CHẤT KÍCH THƯỚC MICROMET\n\nViệc giữ và di chuyển những hạt vật chất có kích thước rất nhỏ là một yêu cầu quan trọng trong nhiều nghiên cứu vật lí, hóa học và sinh học. Nhíp quang học là công cụ cho phép thực hiện nhiệm vụ này mà không cần tiếp xúc cơ học trực tiếp với đối tượng. Theo bài viết được giới thiệu trên Tia Sáng, nhà vật lí Arthur Ashkin, người được trao giải Nobel Vật lý năm 2018, đã có những đóng góp quan trọng đối với sự phát triển của nhíp quang học. Một chùm laser hội tụ có công suất chỉ vài mW có thể giữ các hạt điện môi kích thước micromet trong những điều kiện thích hợp.\n\nÁnh sáng mang năng lượng và động lượng. Khi ánh sáng tương tác với một hạt vật chất, sự thay đổi động lượng của ánh sáng có thể tạo ra lực tác dụng lên hạt. Trong nhíp quang học, sự phân bố cường độ ánh sáng và đặc điểm quang học của hạt có vai trò quan trọng đối với khả năng hình thành vùng bẫy ổn định.\n\nXét một mô hình đơn giản trong đó hạt điện môi bị giữ gần vị trí cân bằng của bẫy quang học. Khi hạt lệch khỏi vị trí cân bằng một đoạn nhỏ x, độ lớn lực kéo về được xác định bằng F = kx, với k là độ cứng của bẫy.\n\nTrong mô hình, x tính bằng µm, k tính bằng pN/µm và F tính bằng pN; 1 µm = 10⁻⁶ m, 1 pN = 10⁻¹² N. Khi lực ngoài không đổi tác dụng lên hạt, vị trí cân bằng mới được xác định từ sự cân bằng giữa lực ngoài và lực kéo về. Các thông số khảo sát dưới đây là giả định của ILP.\n\n[Bảng 3. Độ cứng của bẫy quang học và mức tăng nhiệt độ của môi trường tại các công suất laser giả định — cột: Công suất laser (mW) | Độ cứng của bẫy k (pN/µm) | Mức tăng nhiệt độ (°C). Hàng 2: 4 | 0,3. Hàng 4: 8 | 0,6. Hàng 6: 12 | 0,9. Hàng 8: 16 | 1,2. Hàng 10: 20 | 1,5.]\n\n[Hình 3. Đồ thị sự phụ thuộc của độ cứng bẫy quang học k (pN/µm) vào công suất laser (mW) trong mô hình giả định, đường thẳng qua các điểm: (2; 4), (4; 8), (6; 12), (8; 16), (10; 20).]\n\nNguồn tham khảo: Tia Sáng: \"Nhíp quang học: 'Con ngựa thồ' của nhiều lĩnh vực thực nghiệm\" (14/11/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; mô hình lực kéo về, độ cứng của bẫy, mức tăng nhiệt độ, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/khoa-hoc-cong-nghe/nhip-quang-hoc-con-ngua-tho-cua-nhieu-linh-vuc-thuc-nghiem-13976/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Độ lớn lực kéo về tác dụng lên hạt là 3,0 pN.",
+    "Thế năng của hạt trong bẫy là 3,75 × 10⁻¹⁹ J.",
+    "Năng lượng của một photon laser xấp xỉ 2,49 × 10⁻¹⁹ J.",
+    "Thế năng của hạt bằng khoảng 0,15 lần năng lượng một photon laser."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hạt điện môi trong nhíp quang học được giữ bởi bẫy có độ cứng xác định theo Bảng 3. Tại công suất laser 8 mW, độ cứng của bẫy là 16 pN/µm. Hạt được dịch chuyển rất chậm từ vị trí cách vị trí cân bằng 0,10 µm đến vị trí cách vị trí cân bằng 0,30 µm. Bỏ qua lực cản và coi độ cứng không đổi trong quá trình dịch chuyển. Công ngoài cần thực hiện bằng độ tăng thế năng của bẫy: ΔU = 0,5k(x₂² − x₁²). Giả sử bước sóng laser là 800 nm, cho h = 6,63 × 10⁻³⁴ J.s, c = 3,0 × 10⁸ m/s và 1 pN.µm = 10⁻¹⁸ J. Tỉ số giữa công ngoài cần thực hiện và năng lượng của một photon laser gần nhất với giá trị nào? Lưu ý tỉ số này chỉ biểu thị sự tương đương về năng lượng, không phải số photon thực tế bị hấp thụ.",
+   "code": "DRIVE50DE12KHOAHOC-Q14",
+   "passage": "NHÍP QUANG HỌC VÀ KHẢ NĂNG ĐIỀU KHIỂN CÁC HẠT VẬT CHẤT KÍCH THƯỚC MICROMET\n\nViệc giữ và di chuyển những hạt vật chất có kích thước rất nhỏ là một yêu cầu quan trọng trong nhiều nghiên cứu vật lí, hóa học và sinh học. Nhíp quang học là công cụ cho phép thực hiện nhiệm vụ này mà không cần tiếp xúc cơ học trực tiếp với đối tượng. Theo bài viết được giới thiệu trên Tia Sáng, nhà vật lí Arthur Ashkin, người được trao giải Nobel Vật lý năm 2018, đã có những đóng góp quan trọng đối với sự phát triển của nhíp quang học. Một chùm laser hội tụ có công suất chỉ vài mW có thể giữ các hạt điện môi kích thước micromet trong những điều kiện thích hợp.\n\nÁnh sáng mang năng lượng và động lượng. Khi ánh sáng tương tác với một hạt vật chất, sự thay đổi động lượng của ánh sáng có thể tạo ra lực tác dụng lên hạt. Trong nhíp quang học, sự phân bố cường độ ánh sáng và đặc điểm quang học của hạt có vai trò quan trọng đối với khả năng hình thành vùng bẫy ổn định.\n\nXét một mô hình đơn giản trong đó hạt điện môi bị giữ gần vị trí cân bằng của bẫy quang học. Khi hạt lệch khỏi vị trí cân bằng một đoạn nhỏ x, độ lớn lực kéo về được xác định bằng F = kx, với k là độ cứng của bẫy.\n\nTrong mô hình, x tính bằng µm, k tính bằng pN/µm và F tính bằng pN; 1 µm = 10⁻⁶ m, 1 pN = 10⁻¹² N. Khi lực ngoài không đổi tác dụng lên hạt, vị trí cân bằng mới được xác định từ sự cân bằng giữa lực ngoài và lực kéo về. Các thông số khảo sát dưới đây là giả định của ILP.\n\n[Bảng 3. Độ cứng của bẫy quang học và mức tăng nhiệt độ của môi trường tại các công suất laser giả định — cột: Công suất laser (mW) | Độ cứng của bẫy k (pN/µm) | Mức tăng nhiệt độ (°C). Hàng 2: 4 | 0,3. Hàng 4: 8 | 0,6. Hàng 6: 12 | 0,9. Hàng 8: 16 | 1,2. Hàng 10: 20 | 1,5.]\n\n[Hình 3. Đồ thị sự phụ thuộc của độ cứng bẫy quang học k (pN/µm) vào công suất laser (mW) trong mô hình giả định, đường thẳng qua các điểm: (2; 4), (4; 8), (6; 12), (8; 16), (10; 20).]\n\nNguồn tham khảo: Tia Sáng: \"Nhíp quang học: 'Con ngựa thồ' của nhiều lĩnh vực thực nghiệm\" (14/11/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; mô hình lực kéo về, độ cứng của bẫy, mức tăng nhiệt độ, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/khoa-hoc-cong-nghe/nhip-quang-hoc-con-ngua-tho-cua-nhieu-linh-vuc-thuc-nghiem-13976/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,29."
+    },
+    {
+     "label": "B",
+     "text": "2,57."
+    },
+    {
+     "label": "C",
+     "text": "5,15."
+    },
+    {
+     "label": "D",
+     "text": "0,257."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống nhíp quang học cần giữ ổn định một hạt điện môi trong môi trường nhạy cảm với nhiệt độ. Chỉ được lựa chọn các mức công suất laser 4 mW, 6 mW, 8 mW và 10 mW trong Bảng 3. Lực ngoài tác dụng lên hạt có thể đạt tối đa 2,7 pN. Độ cứng thực tế của bẫy có thể thấp hơn giá trị trong bảng tối đa 10%; mức tăng nhiệt độ thực tế có thể cao hơn giá trị trong bảng tối đa 0,2 °C. Các sai số được xét độc lập. Hệ thống phải bảo đảm trong mọi trường hợp sai số cho phép: độ lệch cân bằng của hạt không vượt quá 0,25 µm; mức tăng nhiệt độ không vượt quá 1,2 °C; điện năng laser sử dụng trong 10 phút hoạt động liên tục không vượt quá 4 J. Ngoài ra, để bảo đảm tín hiệu đo, laser phải phát ra ít nhất 1,4 × 10¹⁹ photon trong 10 phút. Giả sử bước sóng laser là 800 nm, cho h = 6,63 × 10⁻³⁴ J.s, c = 3,0 × 10⁸ m/s; năng lượng một photon là E = hc/λ. Công suất laser được coi là không đổi và toàn bộ photon phát ra được tính theo năng lượng phát tại nguồn. Mức công suất nào đáp ứng đồng thời tất cả các yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q15",
+   "passage": "NHÍP QUANG HỌC VÀ KHẢ NĂNG ĐIỀU KHIỂN CÁC HẠT VẬT CHẤT KÍCH THƯỚC MICROMET\n\nViệc giữ và di chuyển những hạt vật chất có kích thước rất nhỏ là một yêu cầu quan trọng trong nhiều nghiên cứu vật lí, hóa học và sinh học. Nhíp quang học là công cụ cho phép thực hiện nhiệm vụ này mà không cần tiếp xúc cơ học trực tiếp với đối tượng. Theo bài viết được giới thiệu trên Tia Sáng, nhà vật lí Arthur Ashkin, người được trao giải Nobel Vật lý năm 2018, đã có những đóng góp quan trọng đối với sự phát triển của nhíp quang học. Một chùm laser hội tụ có công suất chỉ vài mW có thể giữ các hạt điện môi kích thước micromet trong những điều kiện thích hợp.\n\nÁnh sáng mang năng lượng và động lượng. Khi ánh sáng tương tác với một hạt vật chất, sự thay đổi động lượng của ánh sáng có thể tạo ra lực tác dụng lên hạt. Trong nhíp quang học, sự phân bố cường độ ánh sáng và đặc điểm quang học của hạt có vai trò quan trọng đối với khả năng hình thành vùng bẫy ổn định.\n\nXét một mô hình đơn giản trong đó hạt điện môi bị giữ gần vị trí cân bằng của bẫy quang học. Khi hạt lệch khỏi vị trí cân bằng một đoạn nhỏ x, độ lớn lực kéo về được xác định bằng F = kx, với k là độ cứng của bẫy.\n\nTrong mô hình, x tính bằng µm, k tính bằng pN/µm và F tính bằng pN; 1 µm = 10⁻⁶ m, 1 pN = 10⁻¹² N. Khi lực ngoài không đổi tác dụng lên hạt, vị trí cân bằng mới được xác định từ sự cân bằng giữa lực ngoài và lực kéo về. Các thông số khảo sát dưới đây là giả định của ILP.\n\n[Bảng 3. Độ cứng của bẫy quang học và mức tăng nhiệt độ của môi trường tại các công suất laser giả định — cột: Công suất laser (mW) | Độ cứng của bẫy k (pN/µm) | Mức tăng nhiệt độ (°C). Hàng 2: 4 | 0,3. Hàng 4: 8 | 0,6. Hàng 6: 12 | 0,9. Hàng 8: 16 | 1,2. Hàng 10: 20 | 1,5.]\n\n[Hình 3. Đồ thị sự phụ thuộc của độ cứng bẫy quang học k (pN/µm) vào công suất laser (mW) trong mô hình giả định, đường thẳng qua các điểm: (2; 4), (4; 8), (6; 12), (8; 16), (10; 20).]\n\nNguồn tham khảo: Tia Sáng: \"Nhíp quang học: 'Con ngựa thồ' của nhiều lĩnh vực thực nghiệm\" (14/11/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; mô hình lực kéo về, độ cứng của bẫy, mức tăng nhiệt độ, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/khoa-hoc-cong-nghe/nhip-quang-hoc-con-ngua-tho-cua-nhieu-linh-vuc-thuc-nghiem-13976/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4 mW."
+    },
+    {
+     "label": "B",
+     "text": "6 mW."
+    },
+    {
+     "label": "C",
+     "text": "8 mW."
+    },
+    {
+     "label": "D",
+     "text": "10 mW."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, hai sản phẩm chứa carbon được tạo thành từ CO2 trong thiết bị nghiên cứu là những chất nào?",
+   "code": "DRIVE50DE12KHOAHOC-Q16",
+   "passage": "THU HỒI VÀ CHUYỂN HÓA CARBON DIOXIDE BẰNG QUÁ TRÌNH ĐIỆN HÓA\n\nCarbon dioxide (CO2) là một trong những khí nhà kính phát sinh từ hoạt động sản xuất công nghiệp và sử dụng nhiên liệu hóa thạch. Bên cạnh việc giảm phát thải, các nhà khoa học đang nghiên cứu những phương pháp chuyển hóa CO2 thành các hợp chất có giá trị kinh tế. Theo bài báo được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Đại học Trung Florida đã phát triển thiết bị có khả năng thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Nghiên cứu được công bố trên Journal of the American Chemical Society và mới được thực hiện ở quy mô phòng thí nghiệm.\n\nTrong mô hình điện hóa đơn giản sử dụng môi trường acid, CO2 có thể nhận electron theo hai bán phản ứng: CO2 + 2H+ + 2e− → CO + H2O và CO2 + 2H+ + 2e− → HCOOH. Cả hai quá trình đều làm giảm số oxi hóa của carbon.\n\nXét bốn chế độ vận hành giả định P, Q, R và S. Mỗi chế độ được cung cấp 100 mol CO2 trong một chu kỳ. Độ chuyển hóa X là phần trăm số mol CO2 đã phản ứng; độ chọn lọc S₁ là phần trăm lượng CO2 đã phản ứng được chuyển thành HCOOH. Phần CO2 phản ứng còn lại chỉ tạo thành CO.\n\nĐiện năng tiêu thụ riêng được xác định bằng tổng điện năng tiêu thụ chia cho tổng số mol sản phẩm chứa carbon thu được. Giả sử toàn bộ sản phẩm được thu hồi và không xảy ra phản ứng phụ. Toàn bộ thông số vận hành, chi phí và số liệu dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số chuyển hóa CO2 của bốn chế độ điện hóa giả định — cột: Chế độ | Độ chuyển hóa X (%) | Độ chọn lọc HCOOH S₁ (%) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng P: 60 | 40 | 18 | 4. Hàng Q: 75 | 60 | 24 | 6. Hàng R: 90 | 70 | 36 | 9. Hàng S: 80 | 50 | 25 | 7.]\n\n[Hình 1. Biểu đồ cột ghép so sánh lượng CO và HCOOH tạo thành (mol) trong mô hình giả định: P — CO 36, HCOOH 24; Q — CO 30, HCOOH 45; R — CO 27, HCOOH 63; S — CO 40, HCOOH 40.]\n\nNguồn tham khảo: Tia Sáng: \"Thiết bị mới thu hồi và chuyển hóa carbon dioxide thành sản phẩm hữu ích\" (10/09/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ vận hành, bảng, biểu đồ và chi phí thuộc mô hình giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/doi-moi-sang-tao/thiet-bi-moi-thu-hoi-va-chuyen-hoa-co2-thanh-san-pham-huu-ich/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "CH4 và CH3OH."
+    },
+    {
+     "label": "B",
+     "text": "CO và HCOOH."
+    },
+    {
+     "label": "C",
+     "text": "C2H4 và C2H6."
+    },
+    {
+     "label": "D",
+     "text": "CO và CH3COOH."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Số oxi hóa của carbon trong quá trình chuyển hóa CO2 thành HCOOH thay đổi như thế nào?",
+   "code": "DRIVE50DE12KHOAHOC-Q17",
+   "passage": "THU HỒI VÀ CHUYỂN HÓA CARBON DIOXIDE BẰNG QUÁ TRÌNH ĐIỆN HÓA\n\nCarbon dioxide (CO2) là một trong những khí nhà kính phát sinh từ hoạt động sản xuất công nghiệp và sử dụng nhiên liệu hóa thạch. Bên cạnh việc giảm phát thải, các nhà khoa học đang nghiên cứu những phương pháp chuyển hóa CO2 thành các hợp chất có giá trị kinh tế. Theo bài báo được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Đại học Trung Florida đã phát triển thiết bị có khả năng thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Nghiên cứu được công bố trên Journal of the American Chemical Society và mới được thực hiện ở quy mô phòng thí nghiệm.\n\nTrong mô hình điện hóa đơn giản sử dụng môi trường acid, CO2 có thể nhận electron theo hai bán phản ứng: CO2 + 2H+ + 2e− → CO + H2O và CO2 + 2H+ + 2e− → HCOOH. Cả hai quá trình đều làm giảm số oxi hóa của carbon.\n\nXét bốn chế độ vận hành giả định P, Q, R và S. Mỗi chế độ được cung cấp 100 mol CO2 trong một chu kỳ. Độ chuyển hóa X là phần trăm số mol CO2 đã phản ứng; độ chọn lọc S₁ là phần trăm lượng CO2 đã phản ứng được chuyển thành HCOOH. Phần CO2 phản ứng còn lại chỉ tạo thành CO.\n\nĐiện năng tiêu thụ riêng được xác định bằng tổng điện năng tiêu thụ chia cho tổng số mol sản phẩm chứa carbon thu được. Giả sử toàn bộ sản phẩm được thu hồi và không xảy ra phản ứng phụ. Toàn bộ thông số vận hành, chi phí và số liệu dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số chuyển hóa CO2 của bốn chế độ điện hóa giả định — cột: Chế độ | Độ chuyển hóa X (%) | Độ chọn lọc HCOOH S₁ (%) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng P: 60 | 40 | 18 | 4. Hàng Q: 75 | 60 | 24 | 6. Hàng R: 90 | 70 | 36 | 9. Hàng S: 80 | 50 | 25 | 7.]\n\n[Hình 1. Biểu đồ cột ghép so sánh lượng CO và HCOOH tạo thành (mol) trong mô hình giả định: P — CO 36, HCOOH 24; Q — CO 30, HCOOH 45; R — CO 27, HCOOH 63; S — CO 40, HCOOH 40.]\n\nNguồn tham khảo: Tia Sáng: \"Thiết bị mới thu hồi và chuyển hóa carbon dioxide thành sản phẩm hữu ích\" (10/09/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ vận hành, bảng, biểu đồ và chi phí thuộc mô hình giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/doi-moi-sang-tao/thiet-bi-moi-thu-hoi-va-chuyen-hoa-co2-thanh-san-pham-huu-ich/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Từ +4 xuống 0."
+    },
+    {
+     "label": "B",
+     "text": "Từ +2 lên +4."
+    },
+    {
+     "label": "C",
+     "text": "Từ +4 xuống +3."
+    },
+    {
+     "label": "D",
+     "text": "Từ +4 xuống +2."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE12KHOAHOC-Q18",
+   "passage": "THU HỒI VÀ CHUYỂN HÓA CARBON DIOXIDE BẰNG QUÁ TRÌNH ĐIỆN HÓA\n\nCarbon dioxide (CO2) là một trong những khí nhà kính phát sinh từ hoạt động sản xuất công nghiệp và sử dụng nhiên liệu hóa thạch. Bên cạnh việc giảm phát thải, các nhà khoa học đang nghiên cứu những phương pháp chuyển hóa CO2 thành các hợp chất có giá trị kinh tế. Theo bài báo được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Đại học Trung Florida đã phát triển thiết bị có khả năng thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Nghiên cứu được công bố trên Journal of the American Chemical Society và mới được thực hiện ở quy mô phòng thí nghiệm.\n\nTrong mô hình điện hóa đơn giản sử dụng môi trường acid, CO2 có thể nhận electron theo hai bán phản ứng: CO2 + 2H+ + 2e− → CO + H2O và CO2 + 2H+ + 2e− → HCOOH. Cả hai quá trình đều làm giảm số oxi hóa của carbon.\n\nXét bốn chế độ vận hành giả định P, Q, R và S. Mỗi chế độ được cung cấp 100 mol CO2 trong một chu kỳ. Độ chuyển hóa X là phần trăm số mol CO2 đã phản ứng; độ chọn lọc S₁ là phần trăm lượng CO2 đã phản ứng được chuyển thành HCOOH. Phần CO2 phản ứng còn lại chỉ tạo thành CO.\n\nĐiện năng tiêu thụ riêng được xác định bằng tổng điện năng tiêu thụ chia cho tổng số mol sản phẩm chứa carbon thu được. Giả sử toàn bộ sản phẩm được thu hồi và không xảy ra phản ứng phụ. Toàn bộ thông số vận hành, chi phí và số liệu dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số chuyển hóa CO2 của bốn chế độ điện hóa giả định — cột: Chế độ | Độ chuyển hóa X (%) | Độ chọn lọc HCOOH S₁ (%) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng P: 60 | 40 | 18 | 4. Hàng Q: 75 | 60 | 24 | 6. Hàng R: 90 | 70 | 36 | 9. Hàng S: 80 | 50 | 25 | 7.]\n\n[Hình 1. Biểu đồ cột ghép so sánh lượng CO và HCOOH tạo thành (mol) trong mô hình giả định: P — CO 36, HCOOH 24; Q — CO 30, HCOOH 45; R — CO 27, HCOOH 63; S — CO 40, HCOOH 40.]\n\nNguồn tham khảo: Tia Sáng: \"Thiết bị mới thu hồi và chuyển hóa carbon dioxide thành sản phẩm hữu ích\" (10/09/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ vận hành, bảng, biểu đồ và chi phí thuộc mô hình giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/doi-moi-sang-tao/thiet-bi-moi-thu-hoi-va-chuyen-hoa-co2-thanh-san-pham-huu-ich/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong chế độ Q, có 45 mol HCOOH và 30 mol CO được tạo thành.",
+    "Chế độ R có độ chọn lọc HCOOH bằng 70% nên chuyển được 70 mol CO2 ban đầu thành HCOOH.",
+    "Để tạo thành toàn bộ lượng CO và HCOOH trong chế độ P, các quá trình khử CO2 cần nhận tổng cộng 120 mol electron.",
+    "Chế độ R có độ chuyển hóa CO2 cao nhất nên điện năng tiêu thụ riêng cũng nhỏ nhất trong bốn chế độ."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống gồm hai giai đoạn chuyển hóa CO2 liên tiếp. Giai đoạn thứ nhất vận hành theo chế độ P. Toàn bộ CO2 chưa phản ứng được chuyển sang giai đoạn thứ hai, vận hành theo chế độ Q. Giả sử độ chuyển hóa và độ chọn lọc tại mỗi giai đoạn không thay đổi khi lượng CO2 cấp vào thay đổi. Các sản phẩm được tách khỏi CO2 sau mỗi giai đoạn. Nếu ban đầu hệ thống được cung cấp 100 mol CO2 thì tổng khối lượng HCOOH thu được qua hai giai đoạn bằng bao nhiêu? Cho H = 1; C = 12; O = 16.",
+   "code": "DRIVE50DE12KHOAHOC-Q19",
+   "passage": "THU HỒI VÀ CHUYỂN HÓA CARBON DIOXIDE BẰNG QUÁ TRÌNH ĐIỆN HÓA\n\nCarbon dioxide (CO2) là một trong những khí nhà kính phát sinh từ hoạt động sản xuất công nghiệp và sử dụng nhiên liệu hóa thạch. Bên cạnh việc giảm phát thải, các nhà khoa học đang nghiên cứu những phương pháp chuyển hóa CO2 thành các hợp chất có giá trị kinh tế. Theo bài báo được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Đại học Trung Florida đã phát triển thiết bị có khả năng thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Nghiên cứu được công bố trên Journal of the American Chemical Society và mới được thực hiện ở quy mô phòng thí nghiệm.\n\nTrong mô hình điện hóa đơn giản sử dụng môi trường acid, CO2 có thể nhận electron theo hai bán phản ứng: CO2 + 2H+ + 2e− → CO + H2O và CO2 + 2H+ + 2e− → HCOOH. Cả hai quá trình đều làm giảm số oxi hóa của carbon.\n\nXét bốn chế độ vận hành giả định P, Q, R và S. Mỗi chế độ được cung cấp 100 mol CO2 trong một chu kỳ. Độ chuyển hóa X là phần trăm số mol CO2 đã phản ứng; độ chọn lọc S₁ là phần trăm lượng CO2 đã phản ứng được chuyển thành HCOOH. Phần CO2 phản ứng còn lại chỉ tạo thành CO.\n\nĐiện năng tiêu thụ riêng được xác định bằng tổng điện năng tiêu thụ chia cho tổng số mol sản phẩm chứa carbon thu được. Giả sử toàn bộ sản phẩm được thu hồi và không xảy ra phản ứng phụ. Toàn bộ thông số vận hành, chi phí và số liệu dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số chuyển hóa CO2 của bốn chế độ điện hóa giả định — cột: Chế độ | Độ chuyển hóa X (%) | Độ chọn lọc HCOOH S₁ (%) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng P: 60 | 40 | 18 | 4. Hàng Q: 75 | 60 | 24 | 6. Hàng R: 90 | 70 | 36 | 9. Hàng S: 80 | 50 | 25 | 7.]\n\n[Hình 1. Biểu đồ cột ghép so sánh lượng CO và HCOOH tạo thành (mol) trong mô hình giả định: P — CO 36, HCOOH 24; Q — CO 30, HCOOH 45; R — CO 27, HCOOH 63; S — CO 40, HCOOH 40.]\n\nNguồn tham khảo: Tia Sáng: \"Thiết bị mới thu hồi và chuyển hóa carbon dioxide thành sản phẩm hữu ích\" (10/09/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ vận hành, bảng, biểu đồ và chi phí thuộc mô hình giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/doi-moi-sang-tao/thiet-bi-moi-thu-hoi-va-chuyen-hoa-co2-thanh-san-pham-huu-ich/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1932 g."
+    },
+    {
+     "label": "B",
+     "text": "3174 g."
+    },
+    {
+     "label": "C",
+     "text": "2760 g."
+    },
+    {
+     "label": "D",
+     "text": "1104 g."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn chế độ vận hành ở Bảng 1. Độ chuyển hóa CO2 thực tế có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm; độ chọn lọc HCOOH có thể sai lệch tối đa 2 điểm phần trăm theo cả hai chiều; điện năng tiêu thụ có thể cao hơn giá trị trong bảng tối đa 5%. Các sai số được xét độc lập; lượng CO2 cấp vào và chi phí được coi là chính xác. Chế độ được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: lượng HCOOH thu được không nhỏ hơn 40 mol; lượng CO thu được không nhỏ hơn 25 mol; điện năng tiêu thụ riêng không vượt quá 0,35 kWh/mol sản phẩm; chi phí không vượt quá 7 đơn vị. Chế độ nào đáp ứng đồng thời cả bốn yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q20",
+   "passage": "THU HỒI VÀ CHUYỂN HÓA CARBON DIOXIDE BẰNG QUÁ TRÌNH ĐIỆN HÓA\n\nCarbon dioxide (CO2) là một trong những khí nhà kính phát sinh từ hoạt động sản xuất công nghiệp và sử dụng nhiên liệu hóa thạch. Bên cạnh việc giảm phát thải, các nhà khoa học đang nghiên cứu những phương pháp chuyển hóa CO2 thành các hợp chất có giá trị kinh tế. Theo bài báo được giới thiệu trên Tia Sáng, nhóm nghiên cứu tại Đại học Trung Florida đã phát triển thiết bị có khả năng thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Nghiên cứu được công bố trên Journal of the American Chemical Society và mới được thực hiện ở quy mô phòng thí nghiệm.\n\nTrong mô hình điện hóa đơn giản sử dụng môi trường acid, CO2 có thể nhận electron theo hai bán phản ứng: CO2 + 2H+ + 2e− → CO + H2O và CO2 + 2H+ + 2e− → HCOOH. Cả hai quá trình đều làm giảm số oxi hóa của carbon.\n\nXét bốn chế độ vận hành giả định P, Q, R và S. Mỗi chế độ được cung cấp 100 mol CO2 trong một chu kỳ. Độ chuyển hóa X là phần trăm số mol CO2 đã phản ứng; độ chọn lọc S₁ là phần trăm lượng CO2 đã phản ứng được chuyển thành HCOOH. Phần CO2 phản ứng còn lại chỉ tạo thành CO.\n\nĐiện năng tiêu thụ riêng được xác định bằng tổng điện năng tiêu thụ chia cho tổng số mol sản phẩm chứa carbon thu được. Giả sử toàn bộ sản phẩm được thu hồi và không xảy ra phản ứng phụ. Toàn bộ thông số vận hành, chi phí và số liệu dưới đây là giả định của ILP.\n\n[Bảng 1. Thông số chuyển hóa CO2 của bốn chế độ điện hóa giả định — cột: Chế độ | Độ chuyển hóa X (%) | Độ chọn lọc HCOOH S₁ (%) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng P: 60 | 40 | 18 | 4. Hàng Q: 75 | 60 | 24 | 6. Hàng R: 90 | 70 | 36 | 9. Hàng S: 80 | 50 | 25 | 7.]\n\n[Hình 1. Biểu đồ cột ghép so sánh lượng CO và HCOOH tạo thành (mol) trong mô hình giả định: P — CO 36, HCOOH 24; Q — CO 30, HCOOH 45; R — CO 27, HCOOH 63; S — CO 40, HCOOH 40.]\n\nNguồn tham khảo: Tia Sáng: \"Thiết bị mới thu hồi và chuyển hóa carbon dioxide thành sản phẩm hữu ích\" (10/09/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ vận hành, bảng, biểu đồ và chi phí thuộc mô hình giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/doi-moi-sang-tao/thiet-bi-moi-thu-hoi-va-chuyen-hoa-co2-thanh-san-pham-huu-ich/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ P."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ R."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ Q."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ S."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, chất nào được sử dụng trực tiếp làm monomer để tổng hợp polyethylene?",
+   "code": "DRIVE50DE12KHOAHOC-Q21",
+   "passage": "XÚC TÁC ĐỒNG VÀ QUÁ TRÌNH CHUYỂN HÓA CO2 THÀNH NGUYÊN LIỆU SẢN XUẤT NHỰA\n\nPolyethylene là một trong những polymer được sử dụng phổ biến trong sản xuất bao bì và nhiều vật dụng hằng ngày. Nguyên liệu để tổng hợp polyethylene là ethylene (C2H4), vốn thường được sản xuất từ các nguồn hydrocarbon hóa thạch. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu thuộc Đại học Toronto, Đại học California tại Berkeley và Canadian Light Source đã nghiên cứu phương pháp chuyển hóa CO2 thành ethylene bằng chất xúc tác đồng. Việc điều chỉnh các điều kiện phản ứng nhằm tăng khả năng tạo ethylene, đồng thời hạn chế sự hình thành methane và carbon monoxide.\n\nTrong mô hình điện hóa sử dụng môi trường acid, các bán phản ứng tạo sản phẩm được biểu diễn như sau: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O; CO2 + 8H+ + 8e− → CH4 + 2H2O; CO2 + 2H+ + 2e− → CO + H2O.\n\nCác sản phẩm khác nhau cần lượng electron khác nhau để hình thành. Vì vậy, việc đánh giá hiệu quả chuyển hóa cần xét đồng thời lượng CO2 phản ứng, sự phân bố sản phẩm và điện lượng sử dụng. Ethylene thu được có thể tiếp tục tham gia phản ứng trùng hợp tạo polyethylene.\n\nXét bốn chế độ xúc tác giả định K1, K2, K3 và K4, mỗi chế độ được cấp 100 mol CO2. Giả sử CO2 chỉ chuyển hóa thành ba sản phẩm trong các bán phản ứng trên. Độ chọn lọc carbon của ethylene là tỉ lệ phần trăm số mol nguyên tử carbon trong C2H4 so với tổng số mol nguyên tử carbon trong các sản phẩm. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Lượng sản phẩm tạo thành và chi phí của bốn chế độ xúc tác đồng giả định — cột: Chế độ | C2H4 tạo thành (mol) | CH4 tạo thành (mol) | CO tạo thành (mol) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng K1: 20 | 15 | 20 | 45 | 4. Hàng K2: 30 | 10 | 15 | 55 | 6. Hàng K3: 40 | 5 | 10 | 75 | 9. Hàng K4: 32 | 12 | 14 | 65 | 7.]\n\n[Hình 2. Biểu đồ cột ghép sự phân bố sản phẩm chuyển hóa CO2 (mol) trong mô hình giả định: K1 — C2H4 20, CH4 15, CO 20; K2 — 30, 10, 15; K3 — 40, 5, 10; K4 — 32, 12, 14.]\n\nNguồn tham khảo: Tia Sáng: \"Tìm ra cách 'tái chế' khí carbon dioxide thành nhựa\" (22/01/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ xúc tác, bảng, biểu đồ và thông số tính toán thuộc mô hình giả định của ILP. https://tiasang.com.vn/tim-ra-cach-tai-che-khi-carbon-dioxide-thanh-nhua-5015974.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Carbon dioxide."
+    },
+    {
+     "label": "B",
+     "text": "Methane."
+    },
+    {
+     "label": "C",
+     "text": "Carbon monoxide."
+    },
+    {
+     "label": "D",
+     "text": "Ethylene."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 2 và các bán phản ứng trong ngữ liệu, độ chuyển hóa CO2 của chế độ K2 bằng bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q22",
+   "passage": "XÚC TÁC ĐỒNG VÀ QUÁ TRÌNH CHUYỂN HÓA CO2 THÀNH NGUYÊN LIỆU SẢN XUẤT NHỰA\n\nPolyethylene là một trong những polymer được sử dụng phổ biến trong sản xuất bao bì và nhiều vật dụng hằng ngày. Nguyên liệu để tổng hợp polyethylene là ethylene (C2H4), vốn thường được sản xuất từ các nguồn hydrocarbon hóa thạch. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu thuộc Đại học Toronto, Đại học California tại Berkeley và Canadian Light Source đã nghiên cứu phương pháp chuyển hóa CO2 thành ethylene bằng chất xúc tác đồng. Việc điều chỉnh các điều kiện phản ứng nhằm tăng khả năng tạo ethylene, đồng thời hạn chế sự hình thành methane và carbon monoxide.\n\nTrong mô hình điện hóa sử dụng môi trường acid, các bán phản ứng tạo sản phẩm được biểu diễn như sau: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O; CO2 + 8H+ + 8e− → CH4 + 2H2O; CO2 + 2H+ + 2e− → CO + H2O.\n\nCác sản phẩm khác nhau cần lượng electron khác nhau để hình thành. Vì vậy, việc đánh giá hiệu quả chuyển hóa cần xét đồng thời lượng CO2 phản ứng, sự phân bố sản phẩm và điện lượng sử dụng. Ethylene thu được có thể tiếp tục tham gia phản ứng trùng hợp tạo polyethylene.\n\nXét bốn chế độ xúc tác giả định K1, K2, K3 và K4, mỗi chế độ được cấp 100 mol CO2. Giả sử CO2 chỉ chuyển hóa thành ba sản phẩm trong các bán phản ứng trên. Độ chọn lọc carbon của ethylene là tỉ lệ phần trăm số mol nguyên tử carbon trong C2H4 so với tổng số mol nguyên tử carbon trong các sản phẩm. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Lượng sản phẩm tạo thành và chi phí của bốn chế độ xúc tác đồng giả định — cột: Chế độ | C2H4 tạo thành (mol) | CH4 tạo thành (mol) | CO tạo thành (mol) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng K1: 20 | 15 | 20 | 45 | 4. Hàng K2: 30 | 10 | 15 | 55 | 6. Hàng K3: 40 | 5 | 10 | 75 | 9. Hàng K4: 32 | 12 | 14 | 65 | 7.]\n\n[Hình 2. Biểu đồ cột ghép sự phân bố sản phẩm chuyển hóa CO2 (mol) trong mô hình giả định: K1 — C2H4 20, CH4 15, CO 20; K2 — 30, 10, 15; K3 — 40, 5, 10; K4 — 32, 12, 14.]\n\nNguồn tham khảo: Tia Sáng: \"Tìm ra cách 'tái chế' khí carbon dioxide thành nhựa\" (22/01/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ xúc tác, bảng, biểu đồ và thông số tính toán thuộc mô hình giả định của ILP. https://tiasang.com.vn/tim-ra-cach-tai-che-khi-carbon-dioxide-thanh-nhua-5015974.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "55%."
+    },
+    {
+     "label": "B",
+     "text": "85%."
+    },
+    {
+     "label": "C",
+     "text": "70%."
+    },
+    {
+     "label": "D",
+     "text": "60%."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa trên các bán phản ứng điện hóa trong ngữ liệu, hãy kéo các thẻ thích hợp vào ba chỗ trống để xác định số mol electron cần thiết khi tạo thành một mol sản phẩm tương ứng từ CO2. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Lượng electron cần thiết để tạo thành 1 mol C2H4: [[1]]\n(2) Lượng electron cần thiết để tạo thành 1 mol CH4: [[2]]\n(3) Lượng electron cần thiết để tạo thành 1 mol CO: [[3]]",
+   "code": "DRIVE50DE12KHOAHOC-Q23",
+   "passage": "XÚC TÁC ĐỒNG VÀ QUÁ TRÌNH CHUYỂN HÓA CO2 THÀNH NGUYÊN LIỆU SẢN XUẤT NHỰA\n\nPolyethylene là một trong những polymer được sử dụng phổ biến trong sản xuất bao bì và nhiều vật dụng hằng ngày. Nguyên liệu để tổng hợp polyethylene là ethylene (C2H4), vốn thường được sản xuất từ các nguồn hydrocarbon hóa thạch. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu thuộc Đại học Toronto, Đại học California tại Berkeley và Canadian Light Source đã nghiên cứu phương pháp chuyển hóa CO2 thành ethylene bằng chất xúc tác đồng. Việc điều chỉnh các điều kiện phản ứng nhằm tăng khả năng tạo ethylene, đồng thời hạn chế sự hình thành methane và carbon monoxide.\n\nTrong mô hình điện hóa sử dụng môi trường acid, các bán phản ứng tạo sản phẩm được biểu diễn như sau: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O; CO2 + 8H+ + 8e− → CH4 + 2H2O; CO2 + 2H+ + 2e− → CO + H2O.\n\nCác sản phẩm khác nhau cần lượng electron khác nhau để hình thành. Vì vậy, việc đánh giá hiệu quả chuyển hóa cần xét đồng thời lượng CO2 phản ứng, sự phân bố sản phẩm và điện lượng sử dụng. Ethylene thu được có thể tiếp tục tham gia phản ứng trùng hợp tạo polyethylene.\n\nXét bốn chế độ xúc tác giả định K1, K2, K3 và K4, mỗi chế độ được cấp 100 mol CO2. Giả sử CO2 chỉ chuyển hóa thành ba sản phẩm trong các bán phản ứng trên. Độ chọn lọc carbon của ethylene là tỉ lệ phần trăm số mol nguyên tử carbon trong C2H4 so với tổng số mol nguyên tử carbon trong các sản phẩm. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Lượng sản phẩm tạo thành và chi phí của bốn chế độ xúc tác đồng giả định — cột: Chế độ | C2H4 tạo thành (mol) | CH4 tạo thành (mol) | CO tạo thành (mol) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng K1: 20 | 15 | 20 | 45 | 4. Hàng K2: 30 | 10 | 15 | 55 | 6. Hàng K3: 40 | 5 | 10 | 75 | 9. Hàng K4: 32 | 12 | 14 | 65 | 7.]\n\n[Hình 2. Biểu đồ cột ghép sự phân bố sản phẩm chuyển hóa CO2 (mol) trong mô hình giả định: K1 — C2H4 20, CH4 15, CO 20; K2 — 30, 10, 15; K3 — 40, 5, 10; K4 — 32, 12, 14.]\n\nNguồn tham khảo: Tia Sáng: \"Tìm ra cách 'tái chế' khí carbon dioxide thành nhựa\" (22/01/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ xúc tác, bảng, biểu đồ và thông số tính toán thuộc mô hình giả định của ILP. https://tiasang.com.vn/tim-ra-cach-tai-che-khi-carbon-dioxide-thanh-nhua-5015974.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "8 mol electron.",
+    "12 mol electron.",
+    "6 mol electron.",
+    "2 mol electron."
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Toàn bộ ethylene thu được từ chế độ K3 được đưa vào quá trình trùng hợp để sản xuất polyethylene. Hiệu suất chuyển hóa ethylene thành polymer bằng 85%. Giả sử phản ứng không tạo sản phẩm phụ và bỏ qua ảnh hưởng của các nhóm cuối mạch polymer. Khối lượng polyethylene thực tế thu được bằng bao nhiêu? Cho C = 12; H = 1.",
+   "code": "DRIVE50DE12KHOAHOC-Q24",
+   "passage": "XÚC TÁC ĐỒNG VÀ QUÁ TRÌNH CHUYỂN HÓA CO2 THÀNH NGUYÊN LIỆU SẢN XUẤT NHỰA\n\nPolyethylene là một trong những polymer được sử dụng phổ biến trong sản xuất bao bì và nhiều vật dụng hằng ngày. Nguyên liệu để tổng hợp polyethylene là ethylene (C2H4), vốn thường được sản xuất từ các nguồn hydrocarbon hóa thạch. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu thuộc Đại học Toronto, Đại học California tại Berkeley và Canadian Light Source đã nghiên cứu phương pháp chuyển hóa CO2 thành ethylene bằng chất xúc tác đồng. Việc điều chỉnh các điều kiện phản ứng nhằm tăng khả năng tạo ethylene, đồng thời hạn chế sự hình thành methane và carbon monoxide.\n\nTrong mô hình điện hóa sử dụng môi trường acid, các bán phản ứng tạo sản phẩm được biểu diễn như sau: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O; CO2 + 8H+ + 8e− → CH4 + 2H2O; CO2 + 2H+ + 2e− → CO + H2O.\n\nCác sản phẩm khác nhau cần lượng electron khác nhau để hình thành. Vì vậy, việc đánh giá hiệu quả chuyển hóa cần xét đồng thời lượng CO2 phản ứng, sự phân bố sản phẩm và điện lượng sử dụng. Ethylene thu được có thể tiếp tục tham gia phản ứng trùng hợp tạo polyethylene.\n\nXét bốn chế độ xúc tác giả định K1, K2, K3 và K4, mỗi chế độ được cấp 100 mol CO2. Giả sử CO2 chỉ chuyển hóa thành ba sản phẩm trong các bán phản ứng trên. Độ chọn lọc carbon của ethylene là tỉ lệ phần trăm số mol nguyên tử carbon trong C2H4 so với tổng số mol nguyên tử carbon trong các sản phẩm. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Lượng sản phẩm tạo thành và chi phí của bốn chế độ xúc tác đồng giả định — cột: Chế độ | C2H4 tạo thành (mol) | CH4 tạo thành (mol) | CO tạo thành (mol) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng K1: 20 | 15 | 20 | 45 | 4. Hàng K2: 30 | 10 | 15 | 55 | 6. Hàng K3: 40 | 5 | 10 | 75 | 9. Hàng K4: 32 | 12 | 14 | 65 | 7.]\n\n[Hình 2. Biểu đồ cột ghép sự phân bố sản phẩm chuyển hóa CO2 (mol) trong mô hình giả định: K1 — C2H4 20, CH4 15, CO 20; K2 — 30, 10, 15; K3 — 40, 5, 10; K4 — 32, 12, 14.]\n\nNguồn tham khảo: Tia Sáng: \"Tìm ra cách 'tái chế' khí carbon dioxide thành nhựa\" (22/01/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ xúc tác, bảng, biểu đồ và thông số tính toán thuộc mô hình giả định của ILP. https://tiasang.com.vn/tim-ra-cach-tai-che-khi-carbon-dioxide-thanh-nhua-5015974.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1120 g."
+    },
+    {
+     "label": "B",
+     "text": "476 g."
+    },
+    {
+     "label": "C",
+     "text": "952 g."
+    },
+    {
+     "label": "D",
+     "text": "1317,65 g."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy cần lựa chọn một trong bốn chế độ xúc tác ở Bảng 2. Lượng ethylene thực tế có thể thấp hơn giá trị trong bảng tối đa 2 mol; lượng methane và carbon monoxide có thể cao hơn giá trị danh định tối đa 1 mol đối với mỗi chất. Điện năng tiêu thụ có thể cao hơn tối đa 5%. Các sai số được xét độc lập; lượng CO2 ban đầu và chi phí được coi là chính xác. Chế độ được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: lượng ethylene không nhỏ hơn 28 mol; độ chọn lọc carbon của ethylene không nhỏ hơn 65%; tổng lượng electron cần thiết cho ba bán phản ứng tạo sản phẩm không vượt quá 550 mol tại mọi mức sai số cho phép; điện năng tiêu thụ không vượt quá 60 kWh; chi phí không vượt quá 7 đơn vị. Lượng ethylene không vượt quá giá trị danh định, còn lượng methane và CO không thấp hơn giá trị danh định. Chế độ nào đáp ứng đồng thời cả năm yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q25",
+   "passage": "XÚC TÁC ĐỒNG VÀ QUÁ TRÌNH CHUYỂN HÓA CO2 THÀNH NGUYÊN LIỆU SẢN XUẤT NHỰA\n\nPolyethylene là một trong những polymer được sử dụng phổ biến trong sản xuất bao bì và nhiều vật dụng hằng ngày. Nguyên liệu để tổng hợp polyethylene là ethylene (C2H4), vốn thường được sản xuất từ các nguồn hydrocarbon hóa thạch. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu thuộc Đại học Toronto, Đại học California tại Berkeley và Canadian Light Source đã nghiên cứu phương pháp chuyển hóa CO2 thành ethylene bằng chất xúc tác đồng. Việc điều chỉnh các điều kiện phản ứng nhằm tăng khả năng tạo ethylene, đồng thời hạn chế sự hình thành methane và carbon monoxide.\n\nTrong mô hình điện hóa sử dụng môi trường acid, các bán phản ứng tạo sản phẩm được biểu diễn như sau: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O; CO2 + 8H+ + 8e− → CH4 + 2H2O; CO2 + 2H+ + 2e− → CO + H2O.\n\nCác sản phẩm khác nhau cần lượng electron khác nhau để hình thành. Vì vậy, việc đánh giá hiệu quả chuyển hóa cần xét đồng thời lượng CO2 phản ứng, sự phân bố sản phẩm và điện lượng sử dụng. Ethylene thu được có thể tiếp tục tham gia phản ứng trùng hợp tạo polyethylene.\n\nXét bốn chế độ xúc tác giả định K1, K2, K3 và K4, mỗi chế độ được cấp 100 mol CO2. Giả sử CO2 chỉ chuyển hóa thành ba sản phẩm trong các bán phản ứng trên. Độ chọn lọc carbon của ethylene là tỉ lệ phần trăm số mol nguyên tử carbon trong C2H4 so với tổng số mol nguyên tử carbon trong các sản phẩm. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Lượng sản phẩm tạo thành và chi phí của bốn chế độ xúc tác đồng giả định — cột: Chế độ | C2H4 tạo thành (mol) | CH4 tạo thành (mol) | CO tạo thành (mol) | Điện năng tiêu thụ (kWh) | Chi phí (đơn vị). Hàng K1: 20 | 15 | 20 | 45 | 4. Hàng K2: 30 | 10 | 15 | 55 | 6. Hàng K3: 40 | 5 | 10 | 75 | 9. Hàng K4: 32 | 12 | 14 | 65 | 7.]\n\n[Hình 2. Biểu đồ cột ghép sự phân bố sản phẩm chuyển hóa CO2 (mol) trong mô hình giả định: K1 — C2H4 20, CH4 15, CO 20; K2 — 30, 10, 15; K3 — 40, 5, 10; K4 — 32, 12, 14.]\n\nNguồn tham khảo: Tia Sáng: \"Tìm ra cách 'tái chế' khí carbon dioxide thành nhựa\" (22/01/2018). Ngữ liệu được biên soạn lại từ thông tin nguồn; các bán phản ứng, chế độ xúc tác, bảng, biểu đồ và thông số tính toán thuộc mô hình giả định của ILP. https://tiasang.com.vn/tim-ra-cach-tai-che-khi-carbon-dioxide-thanh-nhua-5015974.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ K2."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ K3."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ K4."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ K1."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo phương trình phản ứng carbonate hóa trong ngữ liệu, chất rắn nào được tạo thành khi calcium hydroxide phản ứng với carbon dioxide?",
+   "code": "DRIVE50DE12KHOAHOC-Q26",
+   "passage": "PHẢN ỨNG CARBONATE HÓA TRONG VẬT LIỆU XÂY DỰNG GỐC SINH HỌC\n\nViệc phát triển vật liệu xây dựng từ nguồn nguyên liệu tái tạo và phụ phẩm nông nghiệp đang được quan tâm nhằm giảm sự phụ thuộc vào tài nguyên truyền thống. Theo bài viết được giới thiệu trên Tia Sáng, một ví dụ về vật liệu xây dựng gốc sinh học là hỗn hợp lõi cây gai dầu kết hợp với chất kết dính chứa vôi. Những vật liệu này có khả năng cách âm và cách nhiệt tốt, nhưng khả năng chịu lực có thể thấp hơn một số vật liệu xây dựng thông thường. Một khảo sát với 123 chuyên gia được đề cập trong bài viết cho thấy thiếu quy định là rào cản lớn đối với việc phát triển vật liệu xây dựng gốc sinh học tại Việt Nam.\n\nTrong chất kết dính chứa vôi tôi, calcium hydroxide có thể phản ứng với CO2 trong không khí tạo thành calcium carbonate và nước theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Quá trình này được gọi là carbonate hóa, có thể góp phần làm thay đổi cấu trúc và tính chất cơ học của vật liệu.\n\nXét bốn mẫu vật liệu giả định A, B, C và D, mỗi mẫu có khối lượng khô ban đầu bằng 100 kg. Các mẫu chứa lượng Ca(OH)2 khác nhau và được khảo sát trong cùng thời gian 28 ngày.\n\nĐộ carbonate hóa là phần trăm lượng Ca(OH)2 ban đầu đã phản ứng với CO2. Giả sử nước tạo thành thoát hoàn toàn khỏi vật liệu và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 3. Đặc điểm hóa học và tính chất của bốn mẫu vật liệu gốc sinh học giả định — cột: Mẫu | Khối lượng Ca(OH)2 ban đầu (kg) | Độ carbonate hóa (%) | Cường độ chịu nén (MPa) | Hệ số dẫn nhiệt (W/(m·K)) | Chi phí (đơn vị). Hàng A: 20 | 60 | 1,4 | 0,080 | 4. Hàng B: 30 | 80 | 2,1 | 0,095 | 6. Hàng C: 40 | 90 | 3,2 | 0,135 | 9. Hàng D: 35 | 70 | 2,5 | 0,110 | 7.]\n\n[Hình 3. Biểu đồ cột ghép so sánh lượng calcium hydroxide ban đầu và lượng đã carbonate hóa (kg) trong mô hình giả định: A — ban đầu 20, đã carbonate hóa 12; B — 30 và 24; C — 40 và 36; D — 35 và 24,5.]\n\nNguồn tham khảo: Tia Sáng: \"Vật liệu xây dựng gốc sinh học tuần hoàn: 'Xanh hóa' vật liệu xây dựng?\" (24/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu vật liệu, độ carbonate hóa, tính chất cơ học, thông số dẫn nhiệt, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/vat-lieu-xay-dung-goc-sinh-hoc-tuan-hoan-xanh-hoa-vat-lieu-xay-dung-5038244.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Calcium oxide."
+    },
+    {
+     "label": "B",
+     "text": "Calcium carbonate."
+    },
+    {
+     "label": "C",
+     "text": "Calcium chloride."
+    },
+    {
+     "label": "D",
+     "text": "Calcium sulfate."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 28 ngày, khối lượng Ca(OH)2 chưa phản ứng trong mẫu C bằng bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q27",
+   "passage": "PHẢN ỨNG CARBONATE HÓA TRONG VẬT LIỆU XÂY DỰNG GỐC SINH HỌC\n\nViệc phát triển vật liệu xây dựng từ nguồn nguyên liệu tái tạo và phụ phẩm nông nghiệp đang được quan tâm nhằm giảm sự phụ thuộc vào tài nguyên truyền thống. Theo bài viết được giới thiệu trên Tia Sáng, một ví dụ về vật liệu xây dựng gốc sinh học là hỗn hợp lõi cây gai dầu kết hợp với chất kết dính chứa vôi. Những vật liệu này có khả năng cách âm và cách nhiệt tốt, nhưng khả năng chịu lực có thể thấp hơn một số vật liệu xây dựng thông thường. Một khảo sát với 123 chuyên gia được đề cập trong bài viết cho thấy thiếu quy định là rào cản lớn đối với việc phát triển vật liệu xây dựng gốc sinh học tại Việt Nam.\n\nTrong chất kết dính chứa vôi tôi, calcium hydroxide có thể phản ứng với CO2 trong không khí tạo thành calcium carbonate và nước theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Quá trình này được gọi là carbonate hóa, có thể góp phần làm thay đổi cấu trúc và tính chất cơ học của vật liệu.\n\nXét bốn mẫu vật liệu giả định A, B, C và D, mỗi mẫu có khối lượng khô ban đầu bằng 100 kg. Các mẫu chứa lượng Ca(OH)2 khác nhau và được khảo sát trong cùng thời gian 28 ngày.\n\nĐộ carbonate hóa là phần trăm lượng Ca(OH)2 ban đầu đã phản ứng với CO2. Giả sử nước tạo thành thoát hoàn toàn khỏi vật liệu và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 3. Đặc điểm hóa học và tính chất của bốn mẫu vật liệu gốc sinh học giả định — cột: Mẫu | Khối lượng Ca(OH)2 ban đầu (kg) | Độ carbonate hóa (%) | Cường độ chịu nén (MPa) | Hệ số dẫn nhiệt (W/(m·K)) | Chi phí (đơn vị). Hàng A: 20 | 60 | 1,4 | 0,080 | 4. Hàng B: 30 | 80 | 2,1 | 0,095 | 6. Hàng C: 40 | 90 | 3,2 | 0,135 | 9. Hàng D: 35 | 70 | 2,5 | 0,110 | 7.]\n\n[Hình 3. Biểu đồ cột ghép so sánh lượng calcium hydroxide ban đầu và lượng đã carbonate hóa (kg) trong mô hình giả định: A — ban đầu 20, đã carbonate hóa 12; B — 30 và 24; C — 40 và 36; D — 35 và 24,5.]\n\nNguồn tham khảo: Tia Sáng: \"Vật liệu xây dựng gốc sinh học tuần hoàn: 'Xanh hóa' vật liệu xây dựng?\" (24/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu vật liệu, độ carbonate hóa, tính chất cơ học, thông số dẫn nhiệt, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/vat-lieu-xay-dung-goc-sinh-hoc-tuan-hoan-xanh-hoa-vat-lieu-xay-dung-5038244.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "36 kg."
+    },
+    {
+     "label": "B",
+     "text": "10 kg."
+    },
+    {
+     "label": "C",
+     "text": "4 kg."
+    },
+    {
+     "label": "D",
+     "text": "18 kg."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét mẫu vật liệu B có khối lượng khô ban đầu 100 kg, trong đó có 30 kg Ca(OH)2. Sau 28 ngày, 80% lượng Ca(OH)2 ban đầu đã tham gia phản ứng carbonate hóa theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Giả sử toàn bộ nước tạo thành thoát khỏi vật liệu, CO2 được lấy từ không khí và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Các số liệu về mẫu vật liệu được giữ nguyên như Bảng 3 và Hình 3.",
+   "code": "DRIVE50DE12KHOAHOC-Q28",
+   "passage": "PHẢN ỨNG CARBONATE HÓA TRONG VẬT LIỆU XÂY DỰNG GỐC SINH HỌC\n\nViệc phát triển vật liệu xây dựng từ nguồn nguyên liệu tái tạo và phụ phẩm nông nghiệp đang được quan tâm nhằm giảm sự phụ thuộc vào tài nguyên truyền thống. Theo bài viết được giới thiệu trên Tia Sáng, một ví dụ về vật liệu xây dựng gốc sinh học là hỗn hợp lõi cây gai dầu kết hợp với chất kết dính chứa vôi. Những vật liệu này có khả năng cách âm và cách nhiệt tốt, nhưng khả năng chịu lực có thể thấp hơn một số vật liệu xây dựng thông thường. Một khảo sát với 123 chuyên gia được đề cập trong bài viết cho thấy thiếu quy định là rào cản lớn đối với việc phát triển vật liệu xây dựng gốc sinh học tại Việt Nam.\n\nTrong chất kết dính chứa vôi tôi, calcium hydroxide có thể phản ứng với CO2 trong không khí tạo thành calcium carbonate và nước theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Quá trình này được gọi là carbonate hóa, có thể góp phần làm thay đổi cấu trúc và tính chất cơ học của vật liệu.\n\nXét bốn mẫu vật liệu giả định A, B, C và D, mỗi mẫu có khối lượng khô ban đầu bằng 100 kg. Các mẫu chứa lượng Ca(OH)2 khác nhau và được khảo sát trong cùng thời gian 28 ngày.\n\nĐộ carbonate hóa là phần trăm lượng Ca(OH)2 ban đầu đã phản ứng với CO2. Giả sử nước tạo thành thoát hoàn toàn khỏi vật liệu và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 3. Đặc điểm hóa học và tính chất của bốn mẫu vật liệu gốc sinh học giả định — cột: Mẫu | Khối lượng Ca(OH)2 ban đầu (kg) | Độ carbonate hóa (%) | Cường độ chịu nén (MPa) | Hệ số dẫn nhiệt (W/(m·K)) | Chi phí (đơn vị). Hàng A: 20 | 60 | 1,4 | 0,080 | 4. Hàng B: 30 | 80 | 2,1 | 0,095 | 6. Hàng C: 40 | 90 | 3,2 | 0,135 | 9. Hàng D: 35 | 70 | 2,5 | 0,110 | 7.]\n\n[Hình 3. Biểu đồ cột ghép so sánh lượng calcium hydroxide ban đầu và lượng đã carbonate hóa (kg) trong mô hình giả định: A — ban đầu 20, đã carbonate hóa 12; B — 30 và 24; C — 40 và 36; D — 35 và 24,5.]\n\nNguồn tham khảo: Tia Sáng: \"Vật liệu xây dựng gốc sinh học tuần hoàn: 'Xanh hóa' vật liệu xây dựng?\" (24/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu vật liệu, độ carbonate hóa, tính chất cơ học, thông số dẫn nhiệt, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/vat-lieu-xay-dung-goc-sinh-hoc-tuan-hoan-xanh-hoa-vat-lieu-xay-dung-5038244.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng Ca(OH)2 đã phản ứng là 24 kg, tương ứng khoảng 0,324 kmol.",
+    "Khối lượng CO2 được cố định là khoảng 14,27 kg.",
+    "Khối lượng CaCO3 được tạo thành là khoảng 32,43 kg.",
+    "Khối lượng khô cuối kỳ của mẫu B là khoảng 114,27 kg."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Mẫu B có khối lượng khô ban đầu 100 kg, chứa 30 kg Ca(OH)2. Sau 28 ngày, 80% Ca(OH)2 đã phản ứng carbonate hóa theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Nước tạo thành thoát hoàn toàn khỏi vật liệu; CO2 được hấp thụ từ không khí; các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Hãy xác định phần trăm khối lượng CaCO3 trong vật liệu khô cuối kỳ. Kết quả làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE12KHOAHOC-Q29",
+   "passage": "PHẢN ỨNG CARBONATE HÓA TRONG VẬT LIỆU XÂY DỰNG GỐC SINH HỌC\n\nViệc phát triển vật liệu xây dựng từ nguồn nguyên liệu tái tạo và phụ phẩm nông nghiệp đang được quan tâm nhằm giảm sự phụ thuộc vào tài nguyên truyền thống. Theo bài viết được giới thiệu trên Tia Sáng, một ví dụ về vật liệu xây dựng gốc sinh học là hỗn hợp lõi cây gai dầu kết hợp với chất kết dính chứa vôi. Những vật liệu này có khả năng cách âm và cách nhiệt tốt, nhưng khả năng chịu lực có thể thấp hơn một số vật liệu xây dựng thông thường. Một khảo sát với 123 chuyên gia được đề cập trong bài viết cho thấy thiếu quy định là rào cản lớn đối với việc phát triển vật liệu xây dựng gốc sinh học tại Việt Nam.\n\nTrong chất kết dính chứa vôi tôi, calcium hydroxide có thể phản ứng với CO2 trong không khí tạo thành calcium carbonate và nước theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Quá trình này được gọi là carbonate hóa, có thể góp phần làm thay đổi cấu trúc và tính chất cơ học của vật liệu.\n\nXét bốn mẫu vật liệu giả định A, B, C và D, mỗi mẫu có khối lượng khô ban đầu bằng 100 kg. Các mẫu chứa lượng Ca(OH)2 khác nhau và được khảo sát trong cùng thời gian 28 ngày.\n\nĐộ carbonate hóa là phần trăm lượng Ca(OH)2 ban đầu đã phản ứng với CO2. Giả sử nước tạo thành thoát hoàn toàn khỏi vật liệu và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 3. Đặc điểm hóa học và tính chất của bốn mẫu vật liệu gốc sinh học giả định — cột: Mẫu | Khối lượng Ca(OH)2 ban đầu (kg) | Độ carbonate hóa (%) | Cường độ chịu nén (MPa) | Hệ số dẫn nhiệt (W/(m·K)) | Chi phí (đơn vị). Hàng A: 20 | 60 | 1,4 | 0,080 | 4. Hàng B: 30 | 80 | 2,1 | 0,095 | 6. Hàng C: 40 | 90 | 3,2 | 0,135 | 9. Hàng D: 35 | 70 | 2,5 | 0,110 | 7.]\n\n[Hình 3. Biểu đồ cột ghép so sánh lượng calcium hydroxide ban đầu và lượng đã carbonate hóa (kg) trong mô hình giả định: A — ban đầu 20, đã carbonate hóa 12; B — 30 và 24; C — 40 và 36; D — 35 và 24,5.]\n\nNguồn tham khảo: Tia Sáng: \"Vật liệu xây dựng gốc sinh học tuần hoàn: 'Xanh hóa' vật liệu xây dựng?\" (24/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu vật liệu, độ carbonate hóa, tính chất cơ học, thông số dẫn nhiệt, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/vat-lieu-xay-dung-goc-sinh-hoc-tuan-hoan-xanh-hoa-vat-lieu-xay-dung-5038244.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "32,43%."
+    },
+    {
+     "label": "B",
+     "text": "29,91%."
+    },
+    {
+     "label": "C",
+     "text": "14,27%."
+    },
+    {
+     "label": "D",
+     "text": "24,00%."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn mẫu vật liệu A, B, C và D. Độ carbonate hóa thực tế có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm; cường độ chịu nén có thể thấp hơn tối đa 0,2 MPa; hệ số dẫn nhiệt có thể cao hơn tối đa 0,005 W/(m·K). Các sai số độc lập; khối lượng Ca(OH)2 ban đầu và chi phí được coi là chính xác. Theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O, lượng CO2 cố định được tính từ lượng Ca(OH)2 thực sự phản ứng, với M(Ca(OH)2) = 74 kg/kmol và M(CO2) = 44 kg/kmol. Trong trường hợp bất lợi nhất, mẫu vật liệu phải đồng thời bảo đảm: lượng CO2 cố định không nhỏ hơn 13,5 kg; cường độ chịu nén không nhỏ hơn 1,9 MPa; hệ số dẫn nhiệt không vượt quá 0,105 W/(m·K); chi phí không vượt quá 8 đơn vị. Đây là các ngưỡng giả định của ILP, không phải tiêu chuẩn xây dựng thực tế. Mẫu nào đáp ứng đầy đủ cả bốn yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q30",
+   "passage": "PHẢN ỨNG CARBONATE HÓA TRONG VẬT LIỆU XÂY DỰNG GỐC SINH HỌC\n\nViệc phát triển vật liệu xây dựng từ nguồn nguyên liệu tái tạo và phụ phẩm nông nghiệp đang được quan tâm nhằm giảm sự phụ thuộc vào tài nguyên truyền thống. Theo bài viết được giới thiệu trên Tia Sáng, một ví dụ về vật liệu xây dựng gốc sinh học là hỗn hợp lõi cây gai dầu kết hợp với chất kết dính chứa vôi. Những vật liệu này có khả năng cách âm và cách nhiệt tốt, nhưng khả năng chịu lực có thể thấp hơn một số vật liệu xây dựng thông thường. Một khảo sát với 123 chuyên gia được đề cập trong bài viết cho thấy thiếu quy định là rào cản lớn đối với việc phát triển vật liệu xây dựng gốc sinh học tại Việt Nam.\n\nTrong chất kết dính chứa vôi tôi, calcium hydroxide có thể phản ứng với CO2 trong không khí tạo thành calcium carbonate và nước theo phương trình Ca(OH)2 + CO2 → CaCO3 + H2O. Quá trình này được gọi là carbonate hóa, có thể góp phần làm thay đổi cấu trúc và tính chất cơ học của vật liệu.\n\nXét bốn mẫu vật liệu giả định A, B, C và D, mỗi mẫu có khối lượng khô ban đầu bằng 100 kg. Các mẫu chứa lượng Ca(OH)2 khác nhau và được khảo sát trong cùng thời gian 28 ngày.\n\nĐộ carbonate hóa là phần trăm lượng Ca(OH)2 ban đầu đã phản ứng với CO2. Giả sử nước tạo thành thoát hoàn toàn khỏi vật liệu và các thành phần khác không thay đổi khối lượng. Cho Ca = 40; C = 12; O = 16; H = 1. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 3. Đặc điểm hóa học và tính chất của bốn mẫu vật liệu gốc sinh học giả định — cột: Mẫu | Khối lượng Ca(OH)2 ban đầu (kg) | Độ carbonate hóa (%) | Cường độ chịu nén (MPa) | Hệ số dẫn nhiệt (W/(m·K)) | Chi phí (đơn vị). Hàng A: 20 | 60 | 1,4 | 0,080 | 4. Hàng B: 30 | 80 | 2,1 | 0,095 | 6. Hàng C: 40 | 90 | 3,2 | 0,135 | 9. Hàng D: 35 | 70 | 2,5 | 0,110 | 7.]\n\n[Hình 3. Biểu đồ cột ghép so sánh lượng calcium hydroxide ban đầu và lượng đã carbonate hóa (kg) trong mô hình giả định: A — ban đầu 20, đã carbonate hóa 12; B — 30 và 24; C — 40 và 36; D — 35 và 24,5.]\n\nNguồn tham khảo: Tia Sáng: \"Vật liệu xây dựng gốc sinh học tuần hoàn: 'Xanh hóa' vật liệu xây dựng?\" (24/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu vật liệu, độ carbonate hóa, tính chất cơ học, thông số dẫn nhiệt, bảng và biểu đồ là giả định của ILP. https://tiasang.com.vn/vat-lieu-xay-dung-goc-sinh-hoc-tuan-hoan-xanh-hoa-vat-lieu-xay-dung-5038244.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu C."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu D."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi GABA được giải phóng tại một synapse ức chế và tác động lên thụ thể phù hợp, hoạt động của neuron sau synapse thường thay đổi theo hướng nào?",
+   "code": "DRIVE50DE12KHOAHOC-Q31",
+   "passage": "KÍCH THÍCH NÃO BỘ BẰNG SÓNG SIÊU ÂM VÀ SỰ THAY ĐỔI CHẤT DẪN TRUYỀN THẦN KINH\n\nNão bộ là cơ quan điều khiển nhiều hoạt động sinh lí và hành vi của cơ thể. Các tế bào thần kinh truyền thông tin thông qua tín hiệu điện và các chất dẫn truyền thần kinh được giải phóng tại khe synapse. Một trong những chất dẫn truyền thần kinh quan trọng là gamma-aminobutyric acid, viết tắt là GABA. Đây là chất dẫn truyền thần kinh có tác dụng ức chế chủ yếu trong hệ thần kinh trung ương, góp phần điều hòa mức độ hoạt động của mạng lưới neuron.\n\nTheo bài viết trên Tia Sáng ngày 25/09/2023, các nhà nghiên cứu thuộc Đại học Plymouth đã khảo sát khả năng sử dụng sóng siêu âm xuyên sọ để tác động đến hoạt động của não. Nghiên cứu được công bố trên Nature Communications với sự tham gia của 24 tình nguyện viên khỏe mạnh. Kết quả cho thấy kích thích siêu âm có thể làm thay đổi nồng độ GABA tại vỏ não đai sau và ảnh hưởng này có thể được ghi nhận tới một giờ sau kích thích. Trái lại, nồng độ GABA tại vỏ não đai trước không ghi nhận sự thay đổi tương ứng.\n\nHai vùng vỏ não đai sau và vỏ não đai trước đều thuộc hệ thống não có liên quan đến nhiều quá trình xử lí thông tin và điều hòa hoạt động thần kinh. Việc một vùng có đáp ứng trong khi vùng khác không có đáp ứng tương ứng cho thấy tác động của kích thích siêu âm có thể phụ thuộc vào vị trí được tác động. Không thể từ kết quả này suy ra mọi vùng não đều phản ứng giống nhau.\n\nNghiên cứu mở ra hướng khảo sát khả năng điều chỉnh hoạt động thần kinh bằng phương pháp không xâm lấn. Tuy nhiên, kết quả trên nhóm tình nguyện viên khỏe mạnh chưa đủ để khẳng định hiệu quả điều trị hoặc mức độ an toàn lâu dài ở bệnh nhân. Cần có thêm nghiên cứu về cường độ, thời gian kích thích, tính ổn định của đáp ứng và các tác dụng không mong muốn trước khi ứng dụng lâm sàng.\n\nĐể minh họa cách đánh giá các thông số kích thích, ILP xây dựng bốn giao thức P, Q, R và S. Các số liệu về mức thay đổi GABA, thời gian kích thích trong bảng và biểu đồ đều là giả định, không phải kết quả định lượng của nghiên cứu Đại học Plymouth. Mức thay đổi được biểu diễn theo phần trăm so với nồng độ ban đầu.\n\n[Bảng 1. Các thông số của bốn giao thức siêu âm giả định — cột: Giao thức | Mức thay đổi GABA ở vỏ não đai sau ngay sau kích thích (%) | Mức thay đổi còn lại sau 1 giờ (%) | Mức thay đổi ở vỏ não đai trước (%) | Thời gian kích thích (phút). Hàng P: 18 | 6 | 1 | 6. Hàng Q: 22 | 4 | 1 | 6. Hàng R: 17 | 7 | 3 | 5. Hàng S: 14 | 8 | 0 | 9.]\n\n[Hình 1. Biểu đồ cột ghép so sánh mức thay đổi GABA (%) ở vỏ não đai sau ngay sau kích thích và sau một giờ: P — 18 và 6; Q — 22 và 4; R — 17 và 7; S — 14 và 8.]\n\nNguồn tham khảo: Tia Sáng: \"Thay đổi chức năng của não bằng công nghệ sóng siêu âm\" (25/09/2023). Bảng, biểu đồ và bốn giao thức P–S là số liệu giả định của ILP. https://tiasang.com.vn/thay-doi-chuc-nang-cua-nao-bang-cong-nghe-song-sieu-am-4971563.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giảm khả năng phát sinh xung thần kinh."
+    },
+    {
+     "label": "B",
+     "text": "Tăng khả năng phân chia tế bào."
+    },
+    {
+     "label": "C",
+     "text": "Tăng khả năng phát sinh xung thần kinh trong mọi trường hợp."
+    },
+    {
+     "label": "D",
+     "text": "Ngừng hoàn toàn quá trình tổng hợp protein."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn xác định liệu sự thay đổi nồng độ GABA có thực sự liên quan đến kích thích siêu âm hay chỉ là biến động tự nhiên theo thời gian. Phương án khảo sát nào phù hợp nhất?",
+   "code": "DRIVE50DE12KHOAHOC-Q32",
+   "passage": "KÍCH THÍCH NÃO BỘ BẰNG SÓNG SIÊU ÂM VÀ SỰ THAY ĐỔI CHẤT DẪN TRUYỀN THẦN KINH\n\nNão bộ là cơ quan điều khiển nhiều hoạt động sinh lí và hành vi của cơ thể. Các tế bào thần kinh truyền thông tin thông qua tín hiệu điện và các chất dẫn truyền thần kinh được giải phóng tại khe synapse. Một trong những chất dẫn truyền thần kinh quan trọng là gamma-aminobutyric acid, viết tắt là GABA. Đây là chất dẫn truyền thần kinh có tác dụng ức chế chủ yếu trong hệ thần kinh trung ương, góp phần điều hòa mức độ hoạt động của mạng lưới neuron.\n\nTheo bài viết trên Tia Sáng ngày 25/09/2023, các nhà nghiên cứu thuộc Đại học Plymouth đã khảo sát khả năng sử dụng sóng siêu âm xuyên sọ để tác động đến hoạt động của não. Nghiên cứu được công bố trên Nature Communications với sự tham gia của 24 tình nguyện viên khỏe mạnh. Kết quả cho thấy kích thích siêu âm có thể làm thay đổi nồng độ GABA tại vỏ não đai sau và ảnh hưởng này có thể được ghi nhận tới một giờ sau kích thích. Trái lại, nồng độ GABA tại vỏ não đai trước không ghi nhận sự thay đổi tương ứng.\n\nHai vùng vỏ não đai sau và vỏ não đai trước đều thuộc hệ thống não có liên quan đến nhiều quá trình xử lí thông tin và điều hòa hoạt động thần kinh. Việc một vùng có đáp ứng trong khi vùng khác không có đáp ứng tương ứng cho thấy tác động của kích thích siêu âm có thể phụ thuộc vào vị trí được tác động. Không thể từ kết quả này suy ra mọi vùng não đều phản ứng giống nhau.\n\nNghiên cứu mở ra hướng khảo sát khả năng điều chỉnh hoạt động thần kinh bằng phương pháp không xâm lấn. Tuy nhiên, kết quả trên nhóm tình nguyện viên khỏe mạnh chưa đủ để khẳng định hiệu quả điều trị hoặc mức độ an toàn lâu dài ở bệnh nhân. Cần có thêm nghiên cứu về cường độ, thời gian kích thích, tính ổn định của đáp ứng và các tác dụng không mong muốn trước khi ứng dụng lâm sàng.\n\nĐể minh họa cách đánh giá các thông số kích thích, ILP xây dựng bốn giao thức P, Q, R và S. Các số liệu về mức thay đổi GABA, thời gian kích thích trong bảng và biểu đồ đều là giả định, không phải kết quả định lượng của nghiên cứu Đại học Plymouth. Mức thay đổi được biểu diễn theo phần trăm so với nồng độ ban đầu.\n\n[Bảng 1. Các thông số của bốn giao thức siêu âm giả định — cột: Giao thức | Mức thay đổi GABA ở vỏ não đai sau ngay sau kích thích (%) | Mức thay đổi còn lại sau 1 giờ (%) | Mức thay đổi ở vỏ não đai trước (%) | Thời gian kích thích (phút). Hàng P: 18 | 6 | 1 | 6. Hàng Q: 22 | 4 | 1 | 6. Hàng R: 17 | 7 | 3 | 5. Hàng S: 14 | 8 | 0 | 9.]\n\n[Hình 1. Biểu đồ cột ghép so sánh mức thay đổi GABA (%) ở vỏ não đai sau ngay sau kích thích và sau một giờ: P — 18 và 6; Q — 22 và 4; R — 17 và 7; S — 14 và 8.]\n\nNguồn tham khảo: Tia Sáng: \"Thay đổi chức năng của não bằng công nghệ sóng siêu âm\" (25/09/2023). Bảng, biểu đồ và bốn giao thức P–S là số liệu giả định của ILP. https://tiasang.com.vn/thay-doi-chuc-nang-cua-nao-bang-cong-nghe-song-sieu-am-4971563.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ đo nồng độ GABA sau khi kích thích siêu âm."
+    },
+    {
+     "label": "B",
+     "text": "So sánh hai nhóm có độ tuổi và tình trạng sức khỏe khác nhau."
+    },
+    {
+     "label": "C",
+     "text": "So sánh nhóm được kích thích siêu âm với nhóm được thực hiện quy trình giả kích thích, đồng thời đo GABA trước và sau khảo sát ở cả hai nhóm."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ tăng số lần đo GABA của nhóm được kích thích siêu âm mà không sử dụng nhóm đối chứng."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE12KHOAHOC-Q33",
+   "passage": "KÍCH THÍCH NÃO BỘ BẰNG SÓNG SIÊU ÂM VÀ SỰ THAY ĐỔI CHẤT DẪN TRUYỀN THẦN KINH\n\nNão bộ là cơ quan điều khiển nhiều hoạt động sinh lí và hành vi của cơ thể. Các tế bào thần kinh truyền thông tin thông qua tín hiệu điện và các chất dẫn truyền thần kinh được giải phóng tại khe synapse. Một trong những chất dẫn truyền thần kinh quan trọng là gamma-aminobutyric acid, viết tắt là GABA. Đây là chất dẫn truyền thần kinh có tác dụng ức chế chủ yếu trong hệ thần kinh trung ương, góp phần điều hòa mức độ hoạt động của mạng lưới neuron.\n\nTheo bài viết trên Tia Sáng ngày 25/09/2023, các nhà nghiên cứu thuộc Đại học Plymouth đã khảo sát khả năng sử dụng sóng siêu âm xuyên sọ để tác động đến hoạt động của não. Nghiên cứu được công bố trên Nature Communications với sự tham gia của 24 tình nguyện viên khỏe mạnh. Kết quả cho thấy kích thích siêu âm có thể làm thay đổi nồng độ GABA tại vỏ não đai sau và ảnh hưởng này có thể được ghi nhận tới một giờ sau kích thích. Trái lại, nồng độ GABA tại vỏ não đai trước không ghi nhận sự thay đổi tương ứng.\n\nHai vùng vỏ não đai sau và vỏ não đai trước đều thuộc hệ thống não có liên quan đến nhiều quá trình xử lí thông tin và điều hòa hoạt động thần kinh. Việc một vùng có đáp ứng trong khi vùng khác không có đáp ứng tương ứng cho thấy tác động của kích thích siêu âm có thể phụ thuộc vào vị trí được tác động. Không thể từ kết quả này suy ra mọi vùng não đều phản ứng giống nhau.\n\nNghiên cứu mở ra hướng khảo sát khả năng điều chỉnh hoạt động thần kinh bằng phương pháp không xâm lấn. Tuy nhiên, kết quả trên nhóm tình nguyện viên khỏe mạnh chưa đủ để khẳng định hiệu quả điều trị hoặc mức độ an toàn lâu dài ở bệnh nhân. Cần có thêm nghiên cứu về cường độ, thời gian kích thích, tính ổn định của đáp ứng và các tác dụng không mong muốn trước khi ứng dụng lâm sàng.\n\nĐể minh họa cách đánh giá các thông số kích thích, ILP xây dựng bốn giao thức P, Q, R và S. Các số liệu về mức thay đổi GABA, thời gian kích thích trong bảng và biểu đồ đều là giả định, không phải kết quả định lượng của nghiên cứu Đại học Plymouth. Mức thay đổi được biểu diễn theo phần trăm so với nồng độ ban đầu.\n\n[Bảng 1. Các thông số của bốn giao thức siêu âm giả định — cột: Giao thức | Mức thay đổi GABA ở vỏ não đai sau ngay sau kích thích (%) | Mức thay đổi còn lại sau 1 giờ (%) | Mức thay đổi ở vỏ não đai trước (%) | Thời gian kích thích (phút). Hàng P: 18 | 6 | 1 | 6. Hàng Q: 22 | 4 | 1 | 6. Hàng R: 17 | 7 | 3 | 5. Hàng S: 14 | 8 | 0 | 9.]\n\n[Hình 1. Biểu đồ cột ghép so sánh mức thay đổi GABA (%) ở vỏ não đai sau ngay sau kích thích và sau một giờ: P — 18 và 6; Q — 22 và 4; R — 17 và 7; S — 14 và 8.]\n\nNguồn tham khảo: Tia Sáng: \"Thay đổi chức năng của não bằng công nghệ sóng siêu âm\" (25/09/2023). Bảng, biểu đồ và bốn giao thức P–S là số liệu giả định của ILP. https://tiasang.com.vn/thay-doi-chuc-nang-cua-nao-bang-cong-nghe-song-sieu-am-4971563.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Giao thức Q tạo ra mức thay đổi GABA ngay sau kích thích lớn nhất nhưng mức thay đổi còn lại sau một giờ nhỏ nhất.",
+    "Mức thay đổi GABA ở vỏ não đai sau của giao thức P giảm 12 điểm phần trăm sau một giờ.",
+    "Giao thức S không làm thay đổi GABA ở vỏ não đai trước nên cũng không có tác động tại vỏ não đai sau.",
+    "Chỉ cần xác định được giao thức làm thay đổi GABA mạnh nhất là có thể khẳng định giao thức đó có hiệu quả điều trị bệnh thần kinh tốt nhất."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh nhận định giao thức Q duy trì tác động tốt hơn giao thức S vì mức thay đổi GABA ngay sau kích thích của Q lớn hơn. Nếu đánh giá khả năng duy trì bằng tỉ lệ mức thay đổi còn lại sau một giờ so với ngay sau kích thích, nhận xét nào đúng?",
+   "code": "DRIVE50DE12KHOAHOC-Q34",
+   "passage": "KÍCH THÍCH NÃO BỘ BẰNG SÓNG SIÊU ÂM VÀ SỰ THAY ĐỔI CHẤT DẪN TRUYỀN THẦN KINH\n\nNão bộ là cơ quan điều khiển nhiều hoạt động sinh lí và hành vi của cơ thể. Các tế bào thần kinh truyền thông tin thông qua tín hiệu điện và các chất dẫn truyền thần kinh được giải phóng tại khe synapse. Một trong những chất dẫn truyền thần kinh quan trọng là gamma-aminobutyric acid, viết tắt là GABA. Đây là chất dẫn truyền thần kinh có tác dụng ức chế chủ yếu trong hệ thần kinh trung ương, góp phần điều hòa mức độ hoạt động của mạng lưới neuron.\n\nTheo bài viết trên Tia Sáng ngày 25/09/2023, các nhà nghiên cứu thuộc Đại học Plymouth đã khảo sát khả năng sử dụng sóng siêu âm xuyên sọ để tác động đến hoạt động của não. Nghiên cứu được công bố trên Nature Communications với sự tham gia của 24 tình nguyện viên khỏe mạnh. Kết quả cho thấy kích thích siêu âm có thể làm thay đổi nồng độ GABA tại vỏ não đai sau và ảnh hưởng này có thể được ghi nhận tới một giờ sau kích thích. Trái lại, nồng độ GABA tại vỏ não đai trước không ghi nhận sự thay đổi tương ứng.\n\nHai vùng vỏ não đai sau và vỏ não đai trước đều thuộc hệ thống não có liên quan đến nhiều quá trình xử lí thông tin và điều hòa hoạt động thần kinh. Việc một vùng có đáp ứng trong khi vùng khác không có đáp ứng tương ứng cho thấy tác động của kích thích siêu âm có thể phụ thuộc vào vị trí được tác động. Không thể từ kết quả này suy ra mọi vùng não đều phản ứng giống nhau.\n\nNghiên cứu mở ra hướng khảo sát khả năng điều chỉnh hoạt động thần kinh bằng phương pháp không xâm lấn. Tuy nhiên, kết quả trên nhóm tình nguyện viên khỏe mạnh chưa đủ để khẳng định hiệu quả điều trị hoặc mức độ an toàn lâu dài ở bệnh nhân. Cần có thêm nghiên cứu về cường độ, thời gian kích thích, tính ổn định của đáp ứng và các tác dụng không mong muốn trước khi ứng dụng lâm sàng.\n\nĐể minh họa cách đánh giá các thông số kích thích, ILP xây dựng bốn giao thức P, Q, R và S. Các số liệu về mức thay đổi GABA, thời gian kích thích trong bảng và biểu đồ đều là giả định, không phải kết quả định lượng của nghiên cứu Đại học Plymouth. Mức thay đổi được biểu diễn theo phần trăm so với nồng độ ban đầu.\n\n[Bảng 1. Các thông số của bốn giao thức siêu âm giả định — cột: Giao thức | Mức thay đổi GABA ở vỏ não đai sau ngay sau kích thích (%) | Mức thay đổi còn lại sau 1 giờ (%) | Mức thay đổi ở vỏ não đai trước (%) | Thời gian kích thích (phút). Hàng P: 18 | 6 | 1 | 6. Hàng Q: 22 | 4 | 1 | 6. Hàng R: 17 | 7 | 3 | 5. Hàng S: 14 | 8 | 0 | 9.]\n\n[Hình 1. Biểu đồ cột ghép so sánh mức thay đổi GABA (%) ở vỏ não đai sau ngay sau kích thích và sau một giờ: P — 18 và 6; Q — 22 và 4; R — 17 và 7; S — 14 và 8.]\n\nNguồn tham khảo: Tia Sáng: \"Thay đổi chức năng của não bằng công nghệ sóng siêu âm\" (25/09/2023). Bảng, biểu đồ và bốn giao thức P–S là số liệu giả định của ILP. https://tiasang.com.vn/thay-doi-chuc-nang-cua-nao-bang-cong-nghe-song-sieu-am-4971563.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Q duy trì khoảng 57,1%, còn S duy trì khoảng 18,2%."
+    },
+    {
+     "label": "B",
+     "text": "Q duy trì khoảng 18,2%, còn S duy trì khoảng 57,1%."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai giao thức đều duy trì 50% mức thay đổi ban đầu."
+    },
+    {
+     "label": "D",
+     "text": "Q và S có khả năng duy trì tác động như nhau."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu xây dựng chỉ số hiệu quả duy trì E bằng mức thay đổi GABA còn lại sau một giờ tại vỏ não đai sau chia cho thời gian kích thích. Chỉ xét những giao thức có mức thay đổi GABA tại vỏ não đai trước không vượt quá 2%. Giao thức nào có chỉ số E cao nhất?",
+   "code": "DRIVE50DE12KHOAHOC-Q35",
+   "passage": "KÍCH THÍCH NÃO BỘ BẰNG SÓNG SIÊU ÂM VÀ SỰ THAY ĐỔI CHẤT DẪN TRUYỀN THẦN KINH\n\nNão bộ là cơ quan điều khiển nhiều hoạt động sinh lí và hành vi của cơ thể. Các tế bào thần kinh truyền thông tin thông qua tín hiệu điện và các chất dẫn truyền thần kinh được giải phóng tại khe synapse. Một trong những chất dẫn truyền thần kinh quan trọng là gamma-aminobutyric acid, viết tắt là GABA. Đây là chất dẫn truyền thần kinh có tác dụng ức chế chủ yếu trong hệ thần kinh trung ương, góp phần điều hòa mức độ hoạt động của mạng lưới neuron.\n\nTheo bài viết trên Tia Sáng ngày 25/09/2023, các nhà nghiên cứu thuộc Đại học Plymouth đã khảo sát khả năng sử dụng sóng siêu âm xuyên sọ để tác động đến hoạt động của não. Nghiên cứu được công bố trên Nature Communications với sự tham gia của 24 tình nguyện viên khỏe mạnh. Kết quả cho thấy kích thích siêu âm có thể làm thay đổi nồng độ GABA tại vỏ não đai sau và ảnh hưởng này có thể được ghi nhận tới một giờ sau kích thích. Trái lại, nồng độ GABA tại vỏ não đai trước không ghi nhận sự thay đổi tương ứng.\n\nHai vùng vỏ não đai sau và vỏ não đai trước đều thuộc hệ thống não có liên quan đến nhiều quá trình xử lí thông tin và điều hòa hoạt động thần kinh. Việc một vùng có đáp ứng trong khi vùng khác không có đáp ứng tương ứng cho thấy tác động của kích thích siêu âm có thể phụ thuộc vào vị trí được tác động. Không thể từ kết quả này suy ra mọi vùng não đều phản ứng giống nhau.\n\nNghiên cứu mở ra hướng khảo sát khả năng điều chỉnh hoạt động thần kinh bằng phương pháp không xâm lấn. Tuy nhiên, kết quả trên nhóm tình nguyện viên khỏe mạnh chưa đủ để khẳng định hiệu quả điều trị hoặc mức độ an toàn lâu dài ở bệnh nhân. Cần có thêm nghiên cứu về cường độ, thời gian kích thích, tính ổn định của đáp ứng và các tác dụng không mong muốn trước khi ứng dụng lâm sàng.\n\nĐể minh họa cách đánh giá các thông số kích thích, ILP xây dựng bốn giao thức P, Q, R và S. Các số liệu về mức thay đổi GABA, thời gian kích thích trong bảng và biểu đồ đều là giả định, không phải kết quả định lượng của nghiên cứu Đại học Plymouth. Mức thay đổi được biểu diễn theo phần trăm so với nồng độ ban đầu.\n\n[Bảng 1. Các thông số của bốn giao thức siêu âm giả định — cột: Giao thức | Mức thay đổi GABA ở vỏ não đai sau ngay sau kích thích (%) | Mức thay đổi còn lại sau 1 giờ (%) | Mức thay đổi ở vỏ não đai trước (%) | Thời gian kích thích (phút). Hàng P: 18 | 6 | 1 | 6. Hàng Q: 22 | 4 | 1 | 6. Hàng R: 17 | 7 | 3 | 5. Hàng S: 14 | 8 | 0 | 9.]\n\n[Hình 1. Biểu đồ cột ghép so sánh mức thay đổi GABA (%) ở vỏ não đai sau ngay sau kích thích và sau một giờ: P — 18 và 6; Q — 22 và 4; R — 17 và 7; S — 14 và 8.]\n\nNguồn tham khảo: Tia Sáng: \"Thay đổi chức năng của não bằng công nghệ sóng siêu âm\" (25/09/2023). Bảng, biểu đồ và bốn giao thức P–S là số liệu giả định của ILP. https://tiasang.com.vn/thay-doi-chuc-nang-cua-nao-bang-cong-nghe-song-sieu-am-4971563.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giao thức Q."
+    },
+    {
+     "label": "B",
+     "text": "Giao thức S."
+    },
+    {
+     "label": "C",
+     "text": "Giao thức R."
+    },
+    {
+     "label": "D",
+     "text": "Giao thức P."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong tự nhiên, khả năng bước vào trạng thái đình dục có thể mang lại lợi ích nào sau đây cho côn trùng?",
+   "code": "DRIVE50DE12KHOAHOC-Q36",
+   "passage": "TRẠNG THÁI ĐÌNH DỤC VÀ TỐC ĐỘ LÃO HÓA Ở CÔN TRÙNG\n\nLão hóa sinh học là quá trình tích lũy những biến đổi liên quan đến tuổi tác, có thể dẫn đến sự suy giảm chức năng của tế bào và cơ thể. Tốc độ lão hóa không nhất thiết giống nhau giữa các loài hoặc giữa những cá thể trải qua các điều kiện phát triển khác nhau. Một số loài côn trùng có khả năng bước vào trạng thái đình dục, trong đó quá trình phát triển tạm thời bị đình chỉ hoặc chậm lại nhằm thích nghi với những điều kiện môi trường bất lợi.\n\nTheo nghiên cứu của Đại học Leicester được công bố trên PNAS và giới thiệu trên Tia Sáng, ở loài ong ký sinh Nasonia vitripennis, tín hiệu từ ong mẹ có thể khiến ấu trùng bước vào trạng thái đình dục. Những cá thể trải qua trạng thái này được ghi nhận có tốc độ lão hóa phân tử chậm hơn khoảng 29% và tuổi thọ ở giai đoạn trưởng thành dài thêm khoảng một phần ba.\n\nXét bốn nhóm côn trùng giả định G0, G1, G2 và G3 có thời gian đình dục ở giai đoạn ấu trùng khác nhau. Mỗi nhóm ban đầu gồm 300 ấu trùng. Nhóm G0 không trải qua đình dục và được sử dụng làm đối chứng.\n\nTốc độ lão hóa phân tử tương đối của G0 được quy ước bằng 100 đơn vị. Tuổi thọ trưởng thành trung bình được tính từ khi cá thể hoàn thành quá trình phát triển thành con trưởng thành đến khi chết, không bao gồm thời gian đình dục. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Thời gian đình dục, tốc độ lão hóa và tuổi thọ của bốn nhóm côn trùng giả định — cột: Nhóm | Thời gian đình dục (ngày) | Tốc độ lão hóa phân tử (đơn vị) | Tuổi thọ trưởng thành trung bình (ngày) | Tỉ lệ ấu trùng phát triển thành con trưởng thành (%) | Chi phí nghiên cứu (đơn vị). Hàng G0: 0 | 100 | 30 | 95 | 2. Hàng G1: 10 | 85 | 34 | 92 | 3. Hàng G2: 20 | 71 | 40 | 88 | 5. Hàng G3: 30 | 60 | 44 | 75 | 7.]\n\n[Hình 2. Đồ thị mối liên hệ giữa thời gian đình dục (ngày) và tuổi thọ trưởng thành trung bình (ngày) trong mô hình giả định, các điểm: (0; 30) G0, (10; 34) G1, (20; 40) G2, (30; 44) G3.]\n\nNguồn tham khảo: Tia Sáng: \"Tò vò có thể giữ bí mật về việc làm chậm quá trình lão hóa\" (04/08/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các nhóm côn trùng G0–G3, thời gian đình dục, tốc độ lão hóa, tuổi thọ, tỉ lệ phát triển thành công, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Leicester. https://tiasang.com.vn/to-vo-co-the-giu-bi-mat-ve-viec-lam-cham-qua-trinh-lao-hoa-4966294.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giúp côn trùng sinh sản liên tục trong mọi điều kiện môi trường."
+    },
+    {
+     "label": "B",
+     "text": "Loại bỏ hoàn toàn quá trình lão hóa của cơ thể."
+    },
+    {
+     "label": "C",
+     "text": "Làm cho cơ thể không còn phụ thuộc vào nguồn dinh dưỡng."
+    },
+    {
+     "label": "D",
+     "text": "Giúp côn trùng vượt qua giai đoạn môi trường bất lợi bằng cách tạm thời làm chậm hoặc đình chỉ quá trình phát triển."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 2 và Hình 2, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE12KHOAHOC-Q37",
+   "passage": "TRẠNG THÁI ĐÌNH DỤC VÀ TỐC ĐỘ LÃO HÓA Ở CÔN TRÙNG\n\nLão hóa sinh học là quá trình tích lũy những biến đổi liên quan đến tuổi tác, có thể dẫn đến sự suy giảm chức năng của tế bào và cơ thể. Tốc độ lão hóa không nhất thiết giống nhau giữa các loài hoặc giữa những cá thể trải qua các điều kiện phát triển khác nhau. Một số loài côn trùng có khả năng bước vào trạng thái đình dục, trong đó quá trình phát triển tạm thời bị đình chỉ hoặc chậm lại nhằm thích nghi với những điều kiện môi trường bất lợi.\n\nTheo nghiên cứu của Đại học Leicester được công bố trên PNAS và giới thiệu trên Tia Sáng, ở loài ong ký sinh Nasonia vitripennis, tín hiệu từ ong mẹ có thể khiến ấu trùng bước vào trạng thái đình dục. Những cá thể trải qua trạng thái này được ghi nhận có tốc độ lão hóa phân tử chậm hơn khoảng 29% và tuổi thọ ở giai đoạn trưởng thành dài thêm khoảng một phần ba.\n\nXét bốn nhóm côn trùng giả định G0, G1, G2 và G3 có thời gian đình dục ở giai đoạn ấu trùng khác nhau. Mỗi nhóm ban đầu gồm 300 ấu trùng. Nhóm G0 không trải qua đình dục và được sử dụng làm đối chứng.\n\nTốc độ lão hóa phân tử tương đối của G0 được quy ước bằng 100 đơn vị. Tuổi thọ trưởng thành trung bình được tính từ khi cá thể hoàn thành quá trình phát triển thành con trưởng thành đến khi chết, không bao gồm thời gian đình dục. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Thời gian đình dục, tốc độ lão hóa và tuổi thọ của bốn nhóm côn trùng giả định — cột: Nhóm | Thời gian đình dục (ngày) | Tốc độ lão hóa phân tử (đơn vị) | Tuổi thọ trưởng thành trung bình (ngày) | Tỉ lệ ấu trùng phát triển thành con trưởng thành (%) | Chi phí nghiên cứu (đơn vị). Hàng G0: 0 | 100 | 30 | 95 | 2. Hàng G1: 10 | 85 | 34 | 92 | 3. Hàng G2: 20 | 71 | 40 | 88 | 5. Hàng G3: 30 | 60 | 44 | 75 | 7.]\n\n[Hình 2. Đồ thị mối liên hệ giữa thời gian đình dục (ngày) và tuổi thọ trưởng thành trung bình (ngày) trong mô hình giả định, các điểm: (0; 30) G0, (10; 34) G1, (20; 40) G2, (30; 44) G3.]\n\nNguồn tham khảo: Tia Sáng: \"Tò vò có thể giữ bí mật về việc làm chậm quá trình lão hóa\" (04/08/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các nhóm côn trùng G0–G3, thời gian đình dục, tốc độ lão hóa, tuổi thọ, tỉ lệ phát triển thành công, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Leicester. https://tiasang.com.vn/to-vo-co-the-giu-bi-mat-ve-viec-lam-cham-qua-trinh-lao-hoa-4966294.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong mô hình giả định, thời gian đình dục càng dài thì tốc độ lão hóa phân tử càng thấp.",
+    "Tuổi thọ trưởng thành trung bình của G2 tăng khoảng một phần ba so với G0.",
+    "G3 có tuổi thọ trưởng thành trung bình cao nhất nên cũng có số cá thể phát triển thành con trưởng thành lớn nhất.",
+    "Tuổi thọ trưởng thành trung bình của G3 bằng 74 ngày vì cần cộng thêm 30 ngày đình dục."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một nhóm nghiên cứu muốn so sánh tổng thời gian sống trưởng thành dự kiến của G2 và G3. Chỉ số này bằng số cá thể phát triển thành con trưởng thành nhân với tuổi thọ trưởng thành trung bình. Mỗi nhóm ban đầu có 300 ấu trùng. Kéo các thẻ số thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu.\n(1) Tổng thời gian sống trưởng thành dự kiến của G2 là [[1]] cá thể·ngày.\n(2) Tổng thời gian sống trưởng thành dự kiến của G3 là [[2]] cá thể·ngày.\n(3) Tổng thời gian sống trưởng thành của G2 lớn hơn G3 là [[3]] cá thể·ngày.",
+   "code": "DRIVE50DE12KHOAHOC-Q38",
+   "passage": "TRẠNG THÁI ĐÌNH DỤC VÀ TỐC ĐỘ LÃO HÓA Ở CÔN TRÙNG\n\nLão hóa sinh học là quá trình tích lũy những biến đổi liên quan đến tuổi tác, có thể dẫn đến sự suy giảm chức năng của tế bào và cơ thể. Tốc độ lão hóa không nhất thiết giống nhau giữa các loài hoặc giữa những cá thể trải qua các điều kiện phát triển khác nhau. Một số loài côn trùng có khả năng bước vào trạng thái đình dục, trong đó quá trình phát triển tạm thời bị đình chỉ hoặc chậm lại nhằm thích nghi với những điều kiện môi trường bất lợi.\n\nTheo nghiên cứu của Đại học Leicester được công bố trên PNAS và giới thiệu trên Tia Sáng, ở loài ong ký sinh Nasonia vitripennis, tín hiệu từ ong mẹ có thể khiến ấu trùng bước vào trạng thái đình dục. Những cá thể trải qua trạng thái này được ghi nhận có tốc độ lão hóa phân tử chậm hơn khoảng 29% và tuổi thọ ở giai đoạn trưởng thành dài thêm khoảng một phần ba.\n\nXét bốn nhóm côn trùng giả định G0, G1, G2 và G3 có thời gian đình dục ở giai đoạn ấu trùng khác nhau. Mỗi nhóm ban đầu gồm 300 ấu trùng. Nhóm G0 không trải qua đình dục và được sử dụng làm đối chứng.\n\nTốc độ lão hóa phân tử tương đối của G0 được quy ước bằng 100 đơn vị. Tuổi thọ trưởng thành trung bình được tính từ khi cá thể hoàn thành quá trình phát triển thành con trưởng thành đến khi chết, không bao gồm thời gian đình dục. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Thời gian đình dục, tốc độ lão hóa và tuổi thọ của bốn nhóm côn trùng giả định — cột: Nhóm | Thời gian đình dục (ngày) | Tốc độ lão hóa phân tử (đơn vị) | Tuổi thọ trưởng thành trung bình (ngày) | Tỉ lệ ấu trùng phát triển thành con trưởng thành (%) | Chi phí nghiên cứu (đơn vị). Hàng G0: 0 | 100 | 30 | 95 | 2. Hàng G1: 10 | 85 | 34 | 92 | 3. Hàng G2: 20 | 71 | 40 | 88 | 5. Hàng G3: 30 | 60 | 44 | 75 | 7.]\n\n[Hình 2. Đồ thị mối liên hệ giữa thời gian đình dục (ngày) và tuổi thọ trưởng thành trung bình (ngày) trong mô hình giả định, các điểm: (0; 30) G0, (10; 34) G1, (20; 40) G2, (30; 44) G3.]\n\nNguồn tham khảo: Tia Sáng: \"Tò vò có thể giữ bí mật về việc làm chậm quá trình lão hóa\" (04/08/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các nhóm côn trùng G0–G3, thời gian đình dục, tốc độ lão hóa, tuổi thọ, tỉ lệ phát triển thành công, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Leicester. https://tiasang.com.vn/to-vo-co-the-giu-bi-mat-ve-viec-lam-cham-qua-trinh-lao-hoa-4966294.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "9900",
+    "660",
+    "10560",
+    "13200"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một khảo sát bổ sung, nhóm G0 và G2 đều bắt đầu với 300 ấu trùng. Giả sử mỗi cá thể trưởng thành sinh ra trung bình một cá thể con mỗi ngày trong toàn bộ thời gian sống trưởng thành. Các thông số khác giữ nguyên như Bảng 2. Tổng số cá thể con được tạo ra ở G2 nhiều hơn G0 bao nhiêu?",
+   "code": "DRIVE50DE12KHOAHOC-Q39",
+   "passage": "TRẠNG THÁI ĐÌNH DỤC VÀ TỐC ĐỘ LÃO HÓA Ở CÔN TRÙNG\n\nLão hóa sinh học là quá trình tích lũy những biến đổi liên quan đến tuổi tác, có thể dẫn đến sự suy giảm chức năng của tế bào và cơ thể. Tốc độ lão hóa không nhất thiết giống nhau giữa các loài hoặc giữa những cá thể trải qua các điều kiện phát triển khác nhau. Một số loài côn trùng có khả năng bước vào trạng thái đình dục, trong đó quá trình phát triển tạm thời bị đình chỉ hoặc chậm lại nhằm thích nghi với những điều kiện môi trường bất lợi.\n\nTheo nghiên cứu của Đại học Leicester được công bố trên PNAS và giới thiệu trên Tia Sáng, ở loài ong ký sinh Nasonia vitripennis, tín hiệu từ ong mẹ có thể khiến ấu trùng bước vào trạng thái đình dục. Những cá thể trải qua trạng thái này được ghi nhận có tốc độ lão hóa phân tử chậm hơn khoảng 29% và tuổi thọ ở giai đoạn trưởng thành dài thêm khoảng một phần ba.\n\nXét bốn nhóm côn trùng giả định G0, G1, G2 và G3 có thời gian đình dục ở giai đoạn ấu trùng khác nhau. Mỗi nhóm ban đầu gồm 300 ấu trùng. Nhóm G0 không trải qua đình dục và được sử dụng làm đối chứng.\n\nTốc độ lão hóa phân tử tương đối của G0 được quy ước bằng 100 đơn vị. Tuổi thọ trưởng thành trung bình được tính từ khi cá thể hoàn thành quá trình phát triển thành con trưởng thành đến khi chết, không bao gồm thời gian đình dục. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Thời gian đình dục, tốc độ lão hóa và tuổi thọ của bốn nhóm côn trùng giả định — cột: Nhóm | Thời gian đình dục (ngày) | Tốc độ lão hóa phân tử (đơn vị) | Tuổi thọ trưởng thành trung bình (ngày) | Tỉ lệ ấu trùng phát triển thành con trưởng thành (%) | Chi phí nghiên cứu (đơn vị). Hàng G0: 0 | 100 | 30 | 95 | 2. Hàng G1: 10 | 85 | 34 | 92 | 3. Hàng G2: 20 | 71 | 40 | 88 | 5. Hàng G3: 30 | 60 | 44 | 75 | 7.]\n\n[Hình 2. Đồ thị mối liên hệ giữa thời gian đình dục (ngày) và tuổi thọ trưởng thành trung bình (ngày) trong mô hình giả định, các điểm: (0; 30) G0, (10; 34) G1, (20; 40) G2, (30; 44) G3.]\n\nNguồn tham khảo: Tia Sáng: \"Tò vò có thể giữ bí mật về việc làm chậm quá trình lão hóa\" (04/08/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các nhóm côn trùng G0–G3, thời gian đình dục, tốc độ lão hóa, tuổi thọ, tỉ lệ phát triển thành công, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Leicester. https://tiasang.com.vn/to-vo-co-the-giu-bi-mat-ve-viec-lam-cham-qua-trinh-lao-hoa-4966294.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2010 cá thể."
+    },
+    {
+     "label": "B",
+     "text": "3000 cá thể."
+    },
+    {
+     "label": "C",
+     "text": "660 cá thể."
+    },
+    {
+     "label": "D",
+     "text": "2640 cá thể."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một chương trình nghiên cứu cần lựa chọn một trong bốn nhóm G0, G1, G2 và G3. Nhóm được chọn phải đồng thời đáp ứng ba điều kiện: (1) tốc độ lão hóa phân tử giảm ít nhất 10% so với G0; (2) tổng thời gian sống trưởng thành dự kiến không nhỏ hơn 9800 cá thể·ngày; (3) chi phí nghiên cứu không vượt quá 6 đơn vị. Biết mỗi nhóm ban đầu gồm 300 ấu trùng và tổng thời gian sống trưởng thành bằng số cá thể trưởng thành nhân với tuổi thọ trung bình. Nhóm nào đáp ứng đầy đủ cả ba yêu cầu?",
+   "code": "DRIVE50DE12KHOAHOC-Q40",
+   "passage": "TRẠNG THÁI ĐÌNH DỤC VÀ TỐC ĐỘ LÃO HÓA Ở CÔN TRÙNG\n\nLão hóa sinh học là quá trình tích lũy những biến đổi liên quan đến tuổi tác, có thể dẫn đến sự suy giảm chức năng của tế bào và cơ thể. Tốc độ lão hóa không nhất thiết giống nhau giữa các loài hoặc giữa những cá thể trải qua các điều kiện phát triển khác nhau. Một số loài côn trùng có khả năng bước vào trạng thái đình dục, trong đó quá trình phát triển tạm thời bị đình chỉ hoặc chậm lại nhằm thích nghi với những điều kiện môi trường bất lợi.\n\nTheo nghiên cứu của Đại học Leicester được công bố trên PNAS và giới thiệu trên Tia Sáng, ở loài ong ký sinh Nasonia vitripennis, tín hiệu từ ong mẹ có thể khiến ấu trùng bước vào trạng thái đình dục. Những cá thể trải qua trạng thái này được ghi nhận có tốc độ lão hóa phân tử chậm hơn khoảng 29% và tuổi thọ ở giai đoạn trưởng thành dài thêm khoảng một phần ba.\n\nXét bốn nhóm côn trùng giả định G0, G1, G2 và G3 có thời gian đình dục ở giai đoạn ấu trùng khác nhau. Mỗi nhóm ban đầu gồm 300 ấu trùng. Nhóm G0 không trải qua đình dục và được sử dụng làm đối chứng.\n\nTốc độ lão hóa phân tử tương đối của G0 được quy ước bằng 100 đơn vị. Tuổi thọ trưởng thành trung bình được tính từ khi cá thể hoàn thành quá trình phát triển thành con trưởng thành đến khi chết, không bao gồm thời gian đình dục. Toàn bộ số liệu dưới đây là giả định của ILP.\n\n[Bảng 2. Thời gian đình dục, tốc độ lão hóa và tuổi thọ của bốn nhóm côn trùng giả định — cột: Nhóm | Thời gian đình dục (ngày) | Tốc độ lão hóa phân tử (đơn vị) | Tuổi thọ trưởng thành trung bình (ngày) | Tỉ lệ ấu trùng phát triển thành con trưởng thành (%) | Chi phí nghiên cứu (đơn vị). Hàng G0: 0 | 100 | 30 | 95 | 2. Hàng G1: 10 | 85 | 34 | 92 | 3. Hàng G2: 20 | 71 | 40 | 88 | 5. Hàng G3: 30 | 60 | 44 | 75 | 7.]\n\n[Hình 2. Đồ thị mối liên hệ giữa thời gian đình dục (ngày) và tuổi thọ trưởng thành trung bình (ngày) trong mô hình giả định, các điểm: (0; 30) G0, (10; 34) G1, (20; 40) G2, (30; 44) G3.]\n\nNguồn tham khảo: Tia Sáng: \"Tò vò có thể giữ bí mật về việc làm chậm quá trình lão hóa\" (04/08/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các nhóm côn trùng G0–G3, thời gian đình dục, tốc độ lão hóa, tuổi thọ, tỉ lệ phát triển thành công, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Leicester. https://tiasang.com.vn/to-vo-co-the-giu-bi-mat-ve-viec-lam-cham-qua-trinh-lao-hoa-4966294.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "G1."
+    },
+    {
+     "label": "B",
+     "text": "G2."
+    },
+    {
+     "label": "C",
+     "text": "G3."
+    },
+    {
+     "label": "D",
+     "text": "G0."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de12khoahoc",
+  "short_code": "DRIVE50DE12KHOAHOC",
+  "title": "Drive TSA ĐỀ 12 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "50% giá trị ban đầu.",
+     "25% giá trị ban đầu.",
+     "12,5% giá trị ban đầu."
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "12 mol electron.",
+     "8 mol electron.",
+     "2 mol electron."
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "10560",
+     "9900",
+     "660"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Bộ chuyển đổi TPV tiếp nhận bức xạ phát ra từ nguồn nhiệt và chuyển hóa một phần năng lượng bức xạ thành điện năng. Các phương án B, C, D không mô tả đúng chức năng chuyển đổi trực tiếp của bộ TPV. Chọn A.",
+  "2": "Hiệu suất toàn chu trình của Q bằng 0,90 × 0,90 × 0,40 = 0,324 = 32,4%. A chỉ xét hiệu suất TPV, B bỏ qua một hệ số, D chỉ xét nạp và giữ nhiệt. Chọn C.",
+  "3": "Điện năng thu hồi của P, Q, R, S lần lượt 266; 324; 359,1; 290,7 kWh, cùng đầu vào nên R hiệu suất cao nhất: a Đúng. b Sai: năng lượng không thu hồi dạng điện của P là 1000 − 266 = 734 kWh; 240 kWh chỉ là chênh lệch đầu vào và nhiệt còn lại trước phát điện. c Đúng: 324/80 = 4,05 giờ. d Sai: R phát 359,1/100 = 3,591 giờ, ngắn hơn P 266/60 ≈ 4,433 giờ.",
+  "4": "Điện thu hồi ban đầu của S: 1000 × 0,90 × 0,85 × 0,38 = 290,7 kWh. A tăng 1000×0,05×0,85×0,38 = 16,15 kWh; B tăng 1000×0,90×0,85×0,03 = 22,95 kWh; C tăng 17,1 kWh; D tăng 15,3 kWh. Chỉ B đạt mức tăng ít nhất 20 kWh. Chọn B.",
+  "5": "E nhỏ nhất = 1000×(η₁−0,02)×(r−0,03)×(η₂−0,01). R: 331,731 kWh, thời gian 3,317 giờ, chi phí 75 USD — không đạt thời gian và chi phí. S: 266,992 kWh, công suất 70 kW — không đạt điện năng và công suất. P: 243,474 kWh, 60 kW — không đạt. Q: 298,584 kWh, thời gian 3,7323 giờ, 80 kW, 55 USD — đạt cả bốn. Chọn D.",
+  "6": "Máy phát điện nhiệt điện đồng vị phóng xạ khai thác năng lượng giải phóng từ phân rã phóng xạ, chuyển thành nhiệt rồi một phần thành điện. Chọn B.",
+  "7": "Một ngày ánh sáng là quãng đường ánh sáng truyền trong 24 giờ; sóng vô tuyến truyền với tốc độ ánh sáng nên tín hiệu đi 24 giờ và phản hồi về 24 giờ, tổng 48 giờ. Chọn D.",
+  "8": "Sau một chu kỳ bán rã N/N₀ = 1/2 = 50%; sau hai chu kỳ P/P₀ = (1/2)² = 25%; sau ba chu kỳ (1/2)³ = 12,5%. Thẻ 75% là nhiễu (tỉ lệ đã phân rã sau hai chu kỳ).",
+  "9": "Thời gian truyền một chiều: 2,592×10¹³/(3,0×10⁸) = 86400 s = 24 giờ. Thời gian phát gói: 1,44×10⁶/160 = 9000 s = 2,5 giờ. Tổng = 24 + 2,5 + 24 = 50,5 giờ. Chọn A.",
+  "10": "Công suất khả dụng nhỏ nhất đầu 2033: 216 − 4 = 212 W; sau thiết yếu 140 W và dự phòng 10 W, tổng cho máy phát + khoa học tối đa 62 W. Dữ liệu/ngày = 36000×P₁ bit; điện khoa học = 2P₂ Wh. A: 0,90 Mbit — thiếu. B: tổng 70 W — vượt 62 W. C: tổng 60 W, 1,08 Mbit, 60 Wh, dự phòng 12 W — đạt. D: điện khoa học 40 Wh — thiếu. Chọn C.",
+  "11": "Ánh sáng mang động lượng; sự thay đổi động lượng khi tương tác với hạt tạo lực lên hạt. Photon có khối lượng nghỉ bằng không. Chọn C.",
+  "12": "Tại 6 mW, k = 12 pN/µm; F = kx = 12 × 0,25 = 3 pN. Chọn B.",
+  "13": "a) F = 12×0,25 = 3,0 pN, Đúng. b) U = 0,5×12×0,25² = 0,375 pN.µm = 3,75×10⁻¹⁹ J, Đúng. c) E = hc/λ = 2,48625×10⁻¹⁹ ≈ 2,49×10⁻¹⁹ J, Đúng. d) U/E ≈ 1,51, không phải 0,15, Sai.",
+  "14": "ΔU = 0,5×16×(0,30²−0,10²) = 0,64 pN.µm = 6,4×10⁻¹⁹ J. E photon = 2,48625×10⁻¹⁹ J. Tỉ số ≈ 2,574 ≈ 2,57. Chọn B.",
+  "15": "E photon = 2,48625×10⁻¹⁹ J, t = 600 s. 4 mW: k min 7,2 pN/µm, lệch 0,375 µm — vượt; số photon ≈ 9,65×10¹⁸ — thiếu. 6 mW: k min 10,8, lệch 0,25 µm; nhiệt tối đa 1,1 °C; điện năng 3,6 J; photon ≈ 1,448×10¹⁹ — đạt tất cả. 8 mW: nhiệt 1,4 °C và điện năng 4,8 J — vượt. 10 mW: nhiệt 1,7 °C, 6,0 J — vượt. Chọn B.",
+  "16": "Thiết bị thu hồi CO2 và chuyển hóa thành carbon monoxide (CO) và formic acid (HCOOH). Chọn B.",
+  "17": "Carbon trong CO2 có số oxi hóa +4, trong HCOOH là +2 (2×(+1) + x + 2×(−2) = 0 → x = +2). Chọn D.",
+  "18": "a) Q chuyển hóa 75 mol CO2, 75×0,60 = 45 mol HCOOH và 30 mol CO, Đúng. b) Sai: độ chọn lọc tính trên CO2 đã phản ứng, HCOOH = 90×0,70 = 63 mol. c) Đúng: mỗi mol CO/HCOOH cần 2 mol electron, P chuyển hóa 60 mol nên cần 120 mol electron. d) Sai: điện năng riêng của R = 36/90 = 0,40 kWh/mol, lớn hơn P 18/60 = 0,30.",
+  "19": "Giai đoạn P: chuyển hóa 60 mol, tạo 60×0,40 = 24 mol HCOOH, còn 40 mol CO2. Giai đoạn Q: chuyển hóa 30 mol, tạo 30×0,60 = 18 mol HCOOH. Tổng 42 mol × 46 g/mol = 1932 g. Chọn A.",
+  "20": "HCOOH min = (X−3)(S₁−2)/100; CO min = (X−3)(98−S₁)/100; điện riêng max = 1,05E/(X−3). P: HCOOH 21,66 mol — thiếu. R: CO 24,36 mol, điện riêng ≈0,4345, chi phí 9 — không đạt. Q: HCOOH 41,76, CO 27,36, điện riêng 0,35, chi phí 6 — đạt cả bốn. S: HCOOH 36,96 — thiếu. Chọn C.",
+  "21": "Nguyên liệu/monomer tổng hợp polyethylene là ethylene (C2H4). Chọn D.",
+  "22": "30 mol C2H4 cần 60 mol CO2; 10 mol CH4 và 15 mol CO cần thêm 25 mol CO2. Tổng 85/100 = 85%. Chọn B.",
+  "23": "Theo bán phản ứng: 2CO2 + 12H+ + 12e− → C2H4 + 4H2O nên 1 mol C2H4 cần 12 mol electron; CO2 + 8H+ + 8e− → CH4 + 2H2O nên 1 mol CH4 cần 8 mol electron; CO2 + 2H+ + 2e− → CO + H2O nên 1 mol CO cần 2 mol electron. Thẻ 6 mol electron là nhiễu.",
+  "24": "K3 tạo 40 mol C2H4, khối lượng 40×28 = 1120 g; trùng hợp bảo toàn khối lượng, hiệu suất 85% nên polyethylene thực tế 1120×0,85 = 952 g. Chọn C.",
+  "25": "Ethylene min = a−2; chọn lọc carbon min = 100×2(a−2)/[2(a−2)+b+1+c+1]; electron max = 12a+8(b+1)+2(c+1); điện max = 1,05E. K2: 28 mol, ≈67,47%, 480 mol e, 57,75 kWh, chi phí 6 — đạt cả năm. K3: điện 78,75 kWh, chi phí 9 — vượt. K4: điện 68,25 kWh — vượt. K1: ethylene 18 mol, chọn lọc ≈49,32% — không đạt. Chọn A.",
+  "26": "Ca(OH)2 + CO2 → CaCO3 + H2O; sản phẩm rắn là calcium carbonate (CaCO3). Chọn B.",
+  "27": "Mẫu C ban đầu 40 kg Ca(OH)2, độ carbonate hóa 90% nên đã phản ứng 36 kg, chưa phản ứng 40 − 36 = 4 kg. Chọn C.",
+  "28": "a) Ca(OH)2 phản ứng 30×80% = 24 kg, n = 24/74 ≈ 0,324 kmol, Đúng. b) m(CO2) = 24×44/74 ≈ 14,27 kg, Đúng. c) m(CaCO3) = 24×100/74 ≈ 32,43 kg, Đúng. d) Nước thoát 24×18/74 ≈ 5,84 kg; khối lượng khô cuối = 100 + 14,27 − 5,84 = 108,43 kg, không phải 114,27 kg, Sai.",
+  "29": "Ca(OH)2 phản ứng 24 kg; CO2 hấp thụ ≈14,2703 kg; CaCO3 ≈32,4324 kg; nước thoát ≈5,8378 kg; khối lượng khô cuối ≈108,4325 kg. Phần trăm CaCO3 = 32,4324/108,4325×100 ≈ 29,91%. Chọn B.",
+  "30": "Bất lợi nhất: A carbonate hóa 57%, CO2 cố định ≈6,78 kg, cường độ 1,2 MPa — không đạt. B: 77%, Ca(OH)2 phản ứng 23,1 kg, CO2 ≈13,74 kg, cường độ 1,9 MPa, dẫn nhiệt 0,100, chi phí 6 — đạt cả bốn. C: dẫn nhiệt 0,140, chi phí 9 — vượt. D: dẫn nhiệt 0,115 — vượt. Chọn B.",
+  "31": "GABA là chất dẫn truyền thần kinh ức chế chủ yếu, làm giảm khả năng phát sinh xung thần kinh ở neuron sau synapse. Chọn A.",
+  "32": "Cần nhóm đối chứng giả kích thích và đo trước–sau ở cả hai nhóm để loại trừ biến động tự nhiên theo thời gian và yếu tố quy trình. Chọn C.",
+  "33": "a) Q ngay sau 22% lớn nhất, còn lại sau 1 giờ 4% nhỏ nhất, Đúng. b) P từ 18% xuống 6%, giảm 12 điểm phần trăm, Đúng. c) Sai: S ở đai trước 0% nhưng đai sau thay đổi 14% ngay sau kích thích. d) Sai: kết quả trên tình nguyện viên khỏe mạnh chưa đủ khẳng định hiệu quả điều trị.",
+  "34": "Tỉ lệ duy trì của Q = 4/22×100% ≈ 18,2%; của S = 8/14×100% ≈ 57,1%. S duy trì tỉ lệ đáp ứng cao hơn dù Q có mức thay đổi ban đầu lớn hơn. Chọn B.",
+  "35": "R bị loại vì thay đổi ở đai trước 3% > 2%. P: E = 6/6 = 1; Q: E = 4/6 ≈ 0,67; S: E = 8/9 ≈ 0,89. P cao nhất. Chọn D.",
+  "36": "Đình dục tạm thời đình chỉ hoặc làm chậm phát triển, giúp côn trùng thích nghi/vượt qua điều kiện môi trường bất lợi. Chọn D.",
+  "37": "a) Tốc độ lão hóa giảm dần 100 → 85 → 71 → 60 khi đình dục dài hơn, Đúng. b) G2 40 ngày so với G0 30 ngày, tăng 10/30 ≈ một phần ba, Đúng. c) Sai: G3 chỉ 75% phát triển thành trưởng thành (225 cá thể), ít hơn G0 (285). d) Sai: tuổi thọ trưởng thành không bao gồm thời gian đình dục, G3 là 44 ngày.",
+  "38": "G2: 300×88% = 264 cá thể trưởng thành, tổng 264×40 = 10560 cá thể·ngày. G3: 300×75% = 225, tổng 225×44 = 9900. Chênh lệch 10560 − 9900 = 660. Thẻ 13200 là nhiễu (300×44, bỏ qua tỉ lệ phát triển).",
+  "39": "G0: 285 cá thể trưởng thành × 30 ngày = 8550 cá thể con. G2: 264 × 40 = 10560. Chênh lệch 2010 cá thể. Chọn A.",
+  "40": "G0: không giảm lão hóa, tổng 8550 — loại. G1: giảm 15%, tổng 9384 < 9800 — loại. G2: giảm 29%, tổng 10560, chi phí 5 — đạt cả ba. G3: giảm 40%, tổng 9900 nhưng chi phí 7 > 6 — loại. Chọn B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ (ILP) — ĐỀ 12, phần Khoa học ghép Vật lý (Câu 1–15 nguồn) + Hóa học (Câu 1–15 nguồn) + Sinh học (Câu 1–10 nguồn), đánh số lại 1–40",
+  "khoang_tung_mon": {
+   "vat_ly": "Câu 1–15",
+   "hoa_hoc": "Câu 16–30",
+   "sinh_hoc": "Câu 31–40"
+  },
+  "file_goc": {
+   "vat_ly": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/vat-ly/de.pdf",
+    "de_md5": "54647c1bd3e2ae6d23ad160a159a2b76",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/vat-ly/loi-giai.pdf",
+    "loi_giai_md5": "0517bd484106b4014bd286de887d13ba"
+   },
+   "hoa_hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/hoa-hoc/de.pdf",
+    "de_md5": "65d585880780af519ca1fbcf3920e4a4",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/hoa-hoc/loi-giai.pdf",
+    "loi_giai_md5": "75abf2df5a0cbc6f11e17d7d97f145e3"
+   },
+   "sinh_hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/sinh-hoc/de.pdf",
+    "de_md5": "a294023d9431e0d9f88df13d3dc0f4a5",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-12/sinh-hoc/loi-giai.pdf",
+    "loi_giai_md5": "c78a05e12852b613cdf08ecebb5e5100"
+   }
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán nội bộ khi tách (đáp án có trong phương án/thẻ, phép tính khớp kết luận), chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Ghép 3 môn: Vật lý 15 câu (3 ngữ liệu × 5) + Hóa học 15 câu (3 ngữ liệu × 5) + Sinh học 10 câu (2 ngữ liệu × 5) = 40 câu, đánh số lại 1–40 theo thứ tự Lý → Hóa → Sinh.",
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage (đọc từ pdftotext + render trang hình kiểm chứng); số liệu hình khớp số liệu bảng ở cả 8 ngữ liệu.",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ loi-giai nguồn sau khi kiểm nhất quán (tính lại các câu số, đối chiếu thẻ drag với thứ tự ngân hàng thẻ in trong đề). Không câu nào phải để null.",
+   "Dedupe: đối chiếu body_ratio ≥ 0,6 với pool Khoa học live 1511 câu (kh-* + section=sci) trong assets/data/tsa/ theo logic doi-chieu-trung.py; kết quả ở meta.trung_lap (0 câu trùng)."
+  ]
+ }
+}

@@ -1,0 +1,1357 @@
+{
+ "id": "drive50-de11-khoa-hoc",
+ "examId": "drive50de11khoahoc",
+ "code": "DRIVE50DE11KHOAHOC",
+ "name": "Drive TSA ĐỀ 11 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 31,
+  "tf": 6,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, đặc điểm cấu tạo nào giúp thiết bị điện gió của Aeromine hạn chế những bất tiện liên quan đến các bộ phận quay bên ngoài?",
+   "code": "DRIVE50DE11KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 (Vật lý) — THIẾT BỊ ĐIỆN GIÓ TRÊN MÁI NHÀ VÀ HIỆU QUẢ KHAI THÁC NĂNG LƯỢNG\nViệc tận dụng không gian trên mái các tòa nhà để sản xuất điện từ năng lượng tái tạo đang mở ra nhiều hướng phát triển mới. Theo bài báo được giới thiệu trên Tia Sáng, Aeromine, một công ty phát triển công nghệ có nguồn gốc từ Đại học Houston, đã giới thiệu thiết bị điện gió đặt trên mái nhà với chiều cao khoảng 3–4 m và công suất định mức 5000 W. Thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và những bất tiện thường gặp ở turbine gió truyền thống. Tùy theo điều kiện bố trí, một mái nhà có thể lắp đặt từ 20 đến 40 thiết bị.\nKhi dòng không khí chuyển động, nó mang động năng. Công suất động năng của dòng không khí đi qua một tiết diện S vuông góc với hướng gió được xác định bằng biểu thức P₀ = 0,5ρSv³, trong đó ρ là khối lượng riêng của không khí và v là tốc độ gió. Công suất điện đầu ra phụ thuộc vào khả năng chuyển đổi năng lượng và giới hạn công suất của máy phát.\nXét một thiết bị điện gió giả định có diện tích đón gió hiệu dụng bằng 20 m², công suất định mức bằng 5 kW và hoạt động trong không khí có khối lượng riêng 1,2 kg/m³. Công suất điện đầu ra tại các tốc độ gió khảo sát được trình bày trong Bảng 1.\nHiệu suất chuyển đổi được tính bằng η = 100 × P/P₀, trong đó P và P₀ phải được biểu diễn bằng cùng đơn vị. Khi nhiều thiết bị hoạt động độc lập, tổng công suất điện bằng tổng công suất của từng thiết bị. Mọi số liệu trong bảng, biểu đồ và các điều kiện vận hành dưới đây đều là giả định của ILP, không phải kết quả thử nghiệm của Aeromine.\n[Bảng 1. Công suất điện đầu ra của một thiết bị điện gió tại các tốc độ gió trong mô hình giả định — Tốc độ gió (m/s) | Công suất động năng của dòng không khí (W) | Công suất điện đầu ra (W): 4 | 768 | 240; 6 | 2592 | 900; 8 | 6144 | 2400; 10 | 12000 | 4200; 12 | 20736 | 5000.]\n[Hình 1. Đặc tuyến công suất điện của thiết bị điện gió trong mô hình giả định: đồ thị cột công suất điện đầu ra (W) theo tốc độ gió (m/s), các cột lần lượt 4 m/s: 240 W; 6 m/s: 900 W; 8 m/s: 2400 W; 10 m/s: 4200 W; 12 m/s: 5000 W (đạt công suất định mức).]\nNguồn tham khảo: Tia Sáng: \"Phát triển thiết bị điện gió mini có hiệu suất cao và không gây tiếng ồn\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; diện tích đón gió hiệu dụng, bảng, biểu đồ và các thông số vận hành là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Không có bộ phận chuyển động bên ngoài."
+    },
+    {
+     "label": "B",
+     "text": "Sử dụng cánh quạt dài hơn turbine thông thường."
+    },
+    {
+     "label": "C",
+     "text": "Được lắp đặt hoàn toàn bên dưới mái nhà."
+    },
+    {
+     "label": "D",
+     "text": "Có máy phát điện hoạt động không cần gió."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 1, nếu một thiết bị hoạt động liên tục trong 3 giờ tại tốc độ gió không đổi bằng 8 m/s thì điện năng tạo thành bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 (Vật lý) — THIẾT BỊ ĐIỆN GIÓ TRÊN MÁI NHÀ VÀ HIỆU QUẢ KHAI THÁC NĂNG LƯỢNG\nViệc tận dụng không gian trên mái các tòa nhà để sản xuất điện từ năng lượng tái tạo đang mở ra nhiều hướng phát triển mới. Theo bài báo được giới thiệu trên Tia Sáng, Aeromine, một công ty phát triển công nghệ có nguồn gốc từ Đại học Houston, đã giới thiệu thiết bị điện gió đặt trên mái nhà với chiều cao khoảng 3–4 m và công suất định mức 5000 W. Thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và những bất tiện thường gặp ở turbine gió truyền thống. Tùy theo điều kiện bố trí, một mái nhà có thể lắp đặt từ 20 đến 40 thiết bị.\nKhi dòng không khí chuyển động, nó mang động năng. Công suất động năng của dòng không khí đi qua một tiết diện S vuông góc với hướng gió được xác định bằng biểu thức P₀ = 0,5ρSv³, trong đó ρ là khối lượng riêng của không khí và v là tốc độ gió. Công suất điện đầu ra phụ thuộc vào khả năng chuyển đổi năng lượng và giới hạn công suất của máy phát.\nXét một thiết bị điện gió giả định có diện tích đón gió hiệu dụng bằng 20 m², công suất định mức bằng 5 kW và hoạt động trong không khí có khối lượng riêng 1,2 kg/m³. Công suất điện đầu ra tại các tốc độ gió khảo sát được trình bày trong Bảng 1.\nHiệu suất chuyển đổi được tính bằng η = 100 × P/P₀, trong đó P và P₀ phải được biểu diễn bằng cùng đơn vị. Khi nhiều thiết bị hoạt động độc lập, tổng công suất điện bằng tổng công suất của từng thiết bị. Mọi số liệu trong bảng, biểu đồ và các điều kiện vận hành dưới đây đều là giả định của ILP, không phải kết quả thử nghiệm của Aeromine.\n[Bảng 1. Công suất điện đầu ra của một thiết bị điện gió tại các tốc độ gió trong mô hình giả định — Tốc độ gió (m/s) | Công suất động năng của dòng không khí (W) | Công suất điện đầu ra (W): 4 | 768 | 240; 6 | 2592 | 900; 8 | 6144 | 2400; 10 | 12000 | 4200; 12 | 20736 | 5000.]\n[Hình 1. Đặc tuyến công suất điện của thiết bị điện gió trong mô hình giả định: đồ thị cột công suất điện đầu ra (W) theo tốc độ gió (m/s), các cột lần lượt 4 m/s: 240 W; 6 m/s: 900 W; 8 m/s: 2400 W; 10 m/s: 4200 W; 12 m/s: 5000 W (đạt công suất định mức).]\nNguồn tham khảo: Tia Sáng: \"Phát triển thiết bị điện gió mini có hiệu suất cao và không gây tiếng ồn\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; diện tích đón gió hiệu dụng, bảng, biểu đồ và các thông số vận hành là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,4 kWh."
+    },
+    {
+     "label": "B",
+     "text": "12,6 kWh."
+    },
+    {
+     "label": "C",
+     "text": "7,2 kWh."
+    },
+    {
+     "label": "D",
+     "text": "18,432 kWh."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai. Coi diện tích đón gió và khối lượng riêng của không khí không đổi.",
+   "code": "DRIVE50DE11KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 (Vật lý) — THIẾT BỊ ĐIỆN GIÓ TRÊN MÁI NHÀ VÀ HIỆU QUẢ KHAI THÁC NĂNG LƯỢNG\nViệc tận dụng không gian trên mái các tòa nhà để sản xuất điện từ năng lượng tái tạo đang mở ra nhiều hướng phát triển mới. Theo bài báo được giới thiệu trên Tia Sáng, Aeromine, một công ty phát triển công nghệ có nguồn gốc từ Đại học Houston, đã giới thiệu thiết bị điện gió đặt trên mái nhà với chiều cao khoảng 3–4 m và công suất định mức 5000 W. Thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và những bất tiện thường gặp ở turbine gió truyền thống. Tùy theo điều kiện bố trí, một mái nhà có thể lắp đặt từ 20 đến 40 thiết bị.\nKhi dòng không khí chuyển động, nó mang động năng. Công suất động năng của dòng không khí đi qua một tiết diện S vuông góc với hướng gió được xác định bằng biểu thức P₀ = 0,5ρSv³, trong đó ρ là khối lượng riêng của không khí và v là tốc độ gió. Công suất điện đầu ra phụ thuộc vào khả năng chuyển đổi năng lượng và giới hạn công suất của máy phát.\nXét một thiết bị điện gió giả định có diện tích đón gió hiệu dụng bằng 20 m², công suất định mức bằng 5 kW và hoạt động trong không khí có khối lượng riêng 1,2 kg/m³. Công suất điện đầu ra tại các tốc độ gió khảo sát được trình bày trong Bảng 1.\nHiệu suất chuyển đổi được tính bằng η = 100 × P/P₀, trong đó P và P₀ phải được biểu diễn bằng cùng đơn vị. Khi nhiều thiết bị hoạt động độc lập, tổng công suất điện bằng tổng công suất của từng thiết bị. Mọi số liệu trong bảng, biểu đồ và các điều kiện vận hành dưới đây đều là giả định của ILP, không phải kết quả thử nghiệm của Aeromine.\n[Bảng 1. Công suất điện đầu ra của một thiết bị điện gió tại các tốc độ gió trong mô hình giả định — Tốc độ gió (m/s) | Công suất động năng của dòng không khí (W) | Công suất điện đầu ra (W): 4 | 768 | 240; 6 | 2592 | 900; 8 | 6144 | 2400; 10 | 12000 | 4200; 12 | 20736 | 5000.]\n[Hình 1. Đặc tuyến công suất điện của thiết bị điện gió trong mô hình giả định: đồ thị cột công suất điện đầu ra (W) theo tốc độ gió (m/s), các cột lần lượt 4 m/s: 240 W; 6 m/s: 900 W; 8 m/s: 2400 W; 10 m/s: 4200 W; 12 m/s: 5000 W (đạt công suất định mức).]\nNguồn tham khảo: Tia Sáng: \"Phát triển thiết bị điện gió mini có hiệu suất cao và không gây tiếng ồn\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; diện tích đón gió hiệu dụng, bảng, biểu đồ và các thông số vận hành là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khi tốc độ gió tăng từ 4 m/s lên 8 m/s, công suất động năng của dòng không khí tăng gấp 8 lần.",
+    "Hiệu suất chuyển đổi năng lượng của thiết bị tại tốc độ gió 8 m/s bằng 40%.",
+    "Trong các tốc độ gió được khảo sát, hiệu suất chuyển đổi năng lượng lớn nhất của thiết bị đạt được tại tốc độ 8 m/s.",
+    "Khi tốc độ gió tăng từ 6 m/s lên 12 m/s, công suất điện đầu ra tăng gấp 8 lần do công suất động năng của dòng không khí tỉ lệ thuận với lập phương tốc độ gió."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm học sinh muốn kiểm tra giả thuyết rằng hiệu suất chuyển đổi năng lượng của thiết bị phụ thuộc vào tốc độ gió, thay vì chỉ phụ thuộc vào công suất động năng của dòng không khí. Phương án khảo sát nào phù hợp nhất để kiểm tra sự phụ thuộc của hiệu suất vào tốc độ gió?",
+   "code": "DRIVE50DE11KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 (Vật lý) — THIẾT BỊ ĐIỆN GIÓ TRÊN MÁI NHÀ VÀ HIỆU QUẢ KHAI THÁC NĂNG LƯỢNG\nViệc tận dụng không gian trên mái các tòa nhà để sản xuất điện từ năng lượng tái tạo đang mở ra nhiều hướng phát triển mới. Theo bài báo được giới thiệu trên Tia Sáng, Aeromine, một công ty phát triển công nghệ có nguồn gốc từ Đại học Houston, đã giới thiệu thiết bị điện gió đặt trên mái nhà với chiều cao khoảng 3–4 m và công suất định mức 5000 W. Thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và những bất tiện thường gặp ở turbine gió truyền thống. Tùy theo điều kiện bố trí, một mái nhà có thể lắp đặt từ 20 đến 40 thiết bị.\nKhi dòng không khí chuyển động, nó mang động năng. Công suất động năng của dòng không khí đi qua một tiết diện S vuông góc với hướng gió được xác định bằng biểu thức P₀ = 0,5ρSv³, trong đó ρ là khối lượng riêng của không khí và v là tốc độ gió. Công suất điện đầu ra phụ thuộc vào khả năng chuyển đổi năng lượng và giới hạn công suất của máy phát.\nXét một thiết bị điện gió giả định có diện tích đón gió hiệu dụng bằng 20 m², công suất định mức bằng 5 kW và hoạt động trong không khí có khối lượng riêng 1,2 kg/m³. Công suất điện đầu ra tại các tốc độ gió khảo sát được trình bày trong Bảng 1.\nHiệu suất chuyển đổi được tính bằng η = 100 × P/P₀, trong đó P và P₀ phải được biểu diễn bằng cùng đơn vị. Khi nhiều thiết bị hoạt động độc lập, tổng công suất điện bằng tổng công suất của từng thiết bị. Mọi số liệu trong bảng, biểu đồ và các điều kiện vận hành dưới đây đều là giả định của ILP, không phải kết quả thử nghiệm của Aeromine.\n[Bảng 1. Công suất điện đầu ra của một thiết bị điện gió tại các tốc độ gió trong mô hình giả định — Tốc độ gió (m/s) | Công suất động năng của dòng không khí (W) | Công suất điện đầu ra (W): 4 | 768 | 240; 6 | 2592 | 900; 8 | 6144 | 2400; 10 | 12000 | 4200; 12 | 20736 | 5000.]\n[Hình 1. Đặc tuyến công suất điện của thiết bị điện gió trong mô hình giả định: đồ thị cột công suất điện đầu ra (W) theo tốc độ gió (m/s), các cột lần lượt 4 m/s: 240 W; 6 m/s: 900 W; 8 m/s: 2400 W; 10 m/s: 4200 W; 12 m/s: 5000 W (đạt công suất định mức).]\nNguồn tham khảo: Tia Sáng: \"Phát triển thiết bị điện gió mini có hiệu suất cao và không gây tiếng ồn\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; diện tích đón gió hiệu dụng, bảng, biểu đồ và các thông số vận hành là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thay đổi diện tích đón gió, giữ nguyên tốc độ gió và đo công suất điện."
+    },
+    {
+     "label": "B",
+     "text": "Thay đổi tốc độ gió, giữ nguyên thiết bị và xác định tỉ số P/P₀."
+    },
+    {
+     "label": "C",
+     "text": "Thay đổi tốc độ gió, thay đổi thiết bị và so sánh công suất điện."
+    },
+    {
+     "label": "D",
+     "text": "Giữ nguyên tốc độ gió, thay đổi tải điện và đo điện năng đầu ra."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Một tòa nhà cần lắp đặt các thiết bị điện gió giống nhau theo mô hình trong ngữ liệu. Trong mỗi ngày, tốc độ gió bằng 4 m/s trong 6 giờ, bằng 6 m/s trong 8 giờ, bằng 8 m/s trong 6 giờ và bằng 10 m/s trong 4 giờ. Công suất điện thực tế của mỗi thiết bị có thể thấp hơn giá trị trong Bảng 1 tối đa 10%. Hệ thống truyền tải và tích trữ chỉ chuyển được 90% điện năng tạo thành đến các thiết bị tiêu thụ. Tòa nhà phải nhận được ít nhất 1000 kWh điện năng hữu ích mỗi ngày, kể cả trong trường hợp sai số bất lợi nhất. Mỗi thiết bị chiếm 12 m² diện tích bố trí trên mái và có chi phí 2500 USD. Tổng diện tích bố trí không vượt quá 384 m², ngân sách không vượt quá 80000 USD và số thiết bị lắp đặt phải là số nguyên từ 20 đến 40. Phương án nào đáp ứng đầy đủ các yêu cầu với chi phí thấp nhất?",
+   "code": "DRIVE50DE11KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 (Vật lý) — THIẾT BỊ ĐIỆN GIÓ TRÊN MÁI NHÀ VÀ HIỆU QUẢ KHAI THÁC NĂNG LƯỢNG\nViệc tận dụng không gian trên mái các tòa nhà để sản xuất điện từ năng lượng tái tạo đang mở ra nhiều hướng phát triển mới. Theo bài báo được giới thiệu trên Tia Sáng, Aeromine, một công ty phát triển công nghệ có nguồn gốc từ Đại học Houston, đã giới thiệu thiết bị điện gió đặt trên mái nhà với chiều cao khoảng 3–4 m và công suất định mức 5000 W. Thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và những bất tiện thường gặp ở turbine gió truyền thống. Tùy theo điều kiện bố trí, một mái nhà có thể lắp đặt từ 20 đến 40 thiết bị.\nKhi dòng không khí chuyển động, nó mang động năng. Công suất động năng của dòng không khí đi qua một tiết diện S vuông góc với hướng gió được xác định bằng biểu thức P₀ = 0,5ρSv³, trong đó ρ là khối lượng riêng của không khí và v là tốc độ gió. Công suất điện đầu ra phụ thuộc vào khả năng chuyển đổi năng lượng và giới hạn công suất của máy phát.\nXét một thiết bị điện gió giả định có diện tích đón gió hiệu dụng bằng 20 m², công suất định mức bằng 5 kW và hoạt động trong không khí có khối lượng riêng 1,2 kg/m³. Công suất điện đầu ra tại các tốc độ gió khảo sát được trình bày trong Bảng 1.\nHiệu suất chuyển đổi được tính bằng η = 100 × P/P₀, trong đó P và P₀ phải được biểu diễn bằng cùng đơn vị. Khi nhiều thiết bị hoạt động độc lập, tổng công suất điện bằng tổng công suất của từng thiết bị. Mọi số liệu trong bảng, biểu đồ và các điều kiện vận hành dưới đây đều là giả định của ILP, không phải kết quả thử nghiệm của Aeromine.\n[Bảng 1. Công suất điện đầu ra của một thiết bị điện gió tại các tốc độ gió trong mô hình giả định — Tốc độ gió (m/s) | Công suất động năng của dòng không khí (W) | Công suất điện đầu ra (W): 4 | 768 | 240; 6 | 2592 | 900; 8 | 6144 | 2400; 10 | 12000 | 4200; 12 | 20736 | 5000.]\n[Hình 1. Đặc tuyến công suất điện của thiết bị điện gió trong mô hình giả định: đồ thị cột công suất điện đầu ra (W) theo tốc độ gió (m/s), các cột lần lượt 4 m/s: 240 W; 6 m/s: 900 W; 8 m/s: 2400 W; 10 m/s: 4200 W; 12 m/s: 5000 W (đạt công suất định mức).]\nNguồn tham khảo: Tia Sáng: \"Phát triển thiết bị điện gió mini có hiệu suất cao và không gây tiếng ồn\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; diện tích đón gió hiệu dụng, bảng, biểu đồ và các thông số vận hành là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lắp đặt 30 thiết bị."
+    },
+    {
+     "label": "B",
+     "text": "Lắp đặt 31 thiết bị."
+    },
+    {
+     "label": "C",
+     "text": "Lắp đặt 33 thiết bị."
+    },
+    {
+     "label": "D",
+     "text": "Lắp đặt 32 thiết bị."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, bộ phận nào trực tiếp sử dụng điện năng dư thừa trong giai đoạn nạp của hệ thống lưu trữ năng lượng khí nén?",
+   "code": "DRIVE50DE11KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 (Vật lý) — LƯU TRỮ NĂNG LƯỢNG BẰNG KHÍ NÉN VÀ BÀI TOÁN CÂN BẰNG LƯỚI ĐIỆN\nCác nguồn điện gió và điện mặt trời có công suất phát thay đổi theo điều kiện thời tiết. Khi sản lượng điện vượt nhu cầu tiêu thụ, phần điện dư có thể được sử dụng để vận hành những hệ thống lưu trữ năng lượng. Một công nghệ đang được phát triển ở quy mô lớn là lưu trữ năng lượng bằng khí nén. Theo bài viết được giới thiệu trên Tia Sáng, nhà máy lưu trữ năng lượng khí nén tại Hoài An, Trung Quốc, có công suất 600 MW và hiệu suất được công bố khoảng 71%.\nTrong giai đoạn nạp, điện năng được sử dụng để vận hành máy nén, đưa không khí vào không gian lưu trữ thích hợp. Khi cần phát điện, khí nén được giải phóng và giãn nở, làm quay hệ thống turbine kết nối với máy phát. Quá trình nén và giãn nở có thể kèm theo sự trao đổi nhiệt, vì vậy việc quản lí nhiệt năng có vai trò quan trọng đối với hiệu suất toàn hệ thống.\nHiệu suất của một chu trình nạp – phát được xác định bằng η = 100 × E₂/E₁, trong đó E₁ là điện năng cấp vào trong giai đoạn nạp và E₂ là điện năng thu được trong giai đoạn phát. Phần chênh lệch giữa hai đại lượng thể hiện năng lượng không thu hồi được dưới dạng điện năng.\nXét bốn chế độ vận hành giả định P, Q, R và S. Trong mỗi chu trình, nhà máy bắt đầu ở cùng trạng thái năng lượng. Công suất nạp và công suất phát được coi là không đổi trong từng giai đoạn. Thời gian phát điện được xác định từ điện năng thu hồi và công suất phát. Các thông số trong Bảng 2 và Hình 2 là giả định của ILP, không phải dữ liệu vận hành của nhà máy tại Hoài An.\n[Bảng 2. Các chế độ vận hành của hệ thống lưu trữ năng lượng khí nén trong mô hình giả định — Chế độ | Công suất nạp (MW) | Thời gian nạp (giờ) | Hiệu suất chu trình (%) | Công suất phát (MW): P | 400 | 8 | 75 | 480; Q | 500 | 8 | 72 | 600; R | 600 | 7 | 70 | 600; S | 450 | 9 | 74 | 540.]\n[Hình 2. So sánh điện năng nạp và điện năng thu hồi trong một chu trình giả định: biểu đồ cột ghép theo chế độ (MWh), điện năng nạp / điện năng thu hồi lần lượt P: 3200 / 2400; Q: 4000 / 2880; R: 4200 / 2940; S: 4050 / 2997.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án lưu trữ năng lượng khí nén tại Hoài An; các chế độ vận hành, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Máy phát điện."
+    },
+    {
+     "label": "B",
+     "text": "Bộ biến đổi quang điện."
+    },
+    {
+     "label": "C",
+     "text": "Turbine phát điện."
+    },
+    {
+     "label": "D",
+     "text": "Máy nén không khí."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu hệ thống hoạt động theo chế độ P và hoàn thành một chu trình nạp – phát, lượng năng lượng không thu hồi được dưới dạng điện năng bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 (Vật lý) — LƯU TRỮ NĂNG LƯỢNG BẰNG KHÍ NÉN VÀ BÀI TOÁN CÂN BẰNG LƯỚI ĐIỆN\nCác nguồn điện gió và điện mặt trời có công suất phát thay đổi theo điều kiện thời tiết. Khi sản lượng điện vượt nhu cầu tiêu thụ, phần điện dư có thể được sử dụng để vận hành những hệ thống lưu trữ năng lượng. Một công nghệ đang được phát triển ở quy mô lớn là lưu trữ năng lượng bằng khí nén. Theo bài viết được giới thiệu trên Tia Sáng, nhà máy lưu trữ năng lượng khí nén tại Hoài An, Trung Quốc, có công suất 600 MW và hiệu suất được công bố khoảng 71%.\nTrong giai đoạn nạp, điện năng được sử dụng để vận hành máy nén, đưa không khí vào không gian lưu trữ thích hợp. Khi cần phát điện, khí nén được giải phóng và giãn nở, làm quay hệ thống turbine kết nối với máy phát. Quá trình nén và giãn nở có thể kèm theo sự trao đổi nhiệt, vì vậy việc quản lí nhiệt năng có vai trò quan trọng đối với hiệu suất toàn hệ thống.\nHiệu suất của một chu trình nạp – phát được xác định bằng η = 100 × E₂/E₁, trong đó E₁ là điện năng cấp vào trong giai đoạn nạp và E₂ là điện năng thu được trong giai đoạn phát. Phần chênh lệch giữa hai đại lượng thể hiện năng lượng không thu hồi được dưới dạng điện năng.\nXét bốn chế độ vận hành giả định P, Q, R và S. Trong mỗi chu trình, nhà máy bắt đầu ở cùng trạng thái năng lượng. Công suất nạp và công suất phát được coi là không đổi trong từng giai đoạn. Thời gian phát điện được xác định từ điện năng thu hồi và công suất phát. Các thông số trong Bảng 2 và Hình 2 là giả định của ILP, không phải dữ liệu vận hành của nhà máy tại Hoài An.\n[Bảng 2. Các chế độ vận hành của hệ thống lưu trữ năng lượng khí nén trong mô hình giả định — Chế độ | Công suất nạp (MW) | Thời gian nạp (giờ) | Hiệu suất chu trình (%) | Công suất phát (MW): P | 400 | 8 | 75 | 480; Q | 500 | 8 | 72 | 600; R | 600 | 7 | 70 | 600; S | 450 | 9 | 74 | 540.]\n[Hình 2. So sánh điện năng nạp và điện năng thu hồi trong một chu trình giả định: biểu đồ cột ghép theo chế độ (MWh), điện năng nạp / điện năng thu hồi lần lượt P: 3200 / 2400; Q: 4000 / 2880; R: 4200 / 2940; S: 4050 / 2997.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án lưu trữ năng lượng khí nén tại Hoài An; các chế độ vận hành, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2400 MWh."
+    },
+    {
+     "label": "B",
+     "text": "800 MWh."
+    },
+    {
+     "label": "C",
+     "text": "3200 MWh."
+    },
+    {
+     "label": "D",
+     "text": "600 MWh."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "drag",
+   "text": "Trong một hệ thống lưu trữ năng lượng khí nén, gọi Pₙ là công suất nạp tính bằng MW, tₙ là thời gian nạp tính bằng giờ, η là hiệu suất chu trình biểu diễn dưới dạng số thập phân và Pₚ là công suất phát tính bằng MW. Các công suất được coi là không đổi trong từng giai đoạn. Hãy kéo các thẻ công thức thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Điện năng cấp vào trong giai đoạn nạp, tính bằng MWh: [[1]]\n(2) Điện năng thu hồi sau một chu trình, tính bằng MWh: [[2]]\n(3) Thời gian phát điện ở công suất Pₚ, tính bằng giờ: [[3]]",
+   "code": "DRIVE50DE11KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 (Vật lý) — LƯU TRỮ NĂNG LƯỢNG BẰNG KHÍ NÉN VÀ BÀI TOÁN CÂN BẰNG LƯỚI ĐIỆN\nCác nguồn điện gió và điện mặt trời có công suất phát thay đổi theo điều kiện thời tiết. Khi sản lượng điện vượt nhu cầu tiêu thụ, phần điện dư có thể được sử dụng để vận hành những hệ thống lưu trữ năng lượng. Một công nghệ đang được phát triển ở quy mô lớn là lưu trữ năng lượng bằng khí nén. Theo bài viết được giới thiệu trên Tia Sáng, nhà máy lưu trữ năng lượng khí nén tại Hoài An, Trung Quốc, có công suất 600 MW và hiệu suất được công bố khoảng 71%.\nTrong giai đoạn nạp, điện năng được sử dụng để vận hành máy nén, đưa không khí vào không gian lưu trữ thích hợp. Khi cần phát điện, khí nén được giải phóng và giãn nở, làm quay hệ thống turbine kết nối với máy phát. Quá trình nén và giãn nở có thể kèm theo sự trao đổi nhiệt, vì vậy việc quản lí nhiệt năng có vai trò quan trọng đối với hiệu suất toàn hệ thống.\nHiệu suất của một chu trình nạp – phát được xác định bằng η = 100 × E₂/E₁, trong đó E₁ là điện năng cấp vào trong giai đoạn nạp và E₂ là điện năng thu được trong giai đoạn phát. Phần chênh lệch giữa hai đại lượng thể hiện năng lượng không thu hồi được dưới dạng điện năng.\nXét bốn chế độ vận hành giả định P, Q, R và S. Trong mỗi chu trình, nhà máy bắt đầu ở cùng trạng thái năng lượng. Công suất nạp và công suất phát được coi là không đổi trong từng giai đoạn. Thời gian phát điện được xác định từ điện năng thu hồi và công suất phát. Các thông số trong Bảng 2 và Hình 2 là giả định của ILP, không phải dữ liệu vận hành của nhà máy tại Hoài An.\n[Bảng 2. Các chế độ vận hành của hệ thống lưu trữ năng lượng khí nén trong mô hình giả định — Chế độ | Công suất nạp (MW) | Thời gian nạp (giờ) | Hiệu suất chu trình (%) | Công suất phát (MW): P | 400 | 8 | 75 | 480; Q | 500 | 8 | 72 | 600; R | 600 | 7 | 70 | 600; S | 450 | 9 | 74 | 540.]\n[Hình 2. So sánh điện năng nạp và điện năng thu hồi trong một chu trình giả định: biểu đồ cột ghép theo chế độ (MWh), điện năng nạp / điện năng thu hồi lần lượt P: 3200 / 2400; Q: 4000 / 2880; R: 4200 / 2940; S: 4050 / 2997.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án lưu trữ năng lượng khí nén tại Hoài An; các chế độ vận hành, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "ηPₙtₙ",
+    "Pₙtₙ",
+    "Pₙtₙ/(ηPₚ)",
+    "ηPₙtₙ/Pₚ"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy vận hành theo chế độ Q. Trong giai đoạn nạp, máy nén tiếp nhận điện năng từ lưới với giá 35 USD/MWh. Trong giai đoạn phát, toàn bộ điện năng thu hồi được bán với giá 80 USD/MWh. Chi phí vận hành bổ sung cho một chu trình bằng 20000 USD. Bỏ qua mọi khoản thu và chi khác. Chênh lệch giữa tổng doanh thu bán điện và tổng chi phí của một chu trình bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 (Vật lý) — LƯU TRỮ NĂNG LƯỢNG BẰNG KHÍ NÉN VÀ BÀI TOÁN CÂN BẰNG LƯỚI ĐIỆN\nCác nguồn điện gió và điện mặt trời có công suất phát thay đổi theo điều kiện thời tiết. Khi sản lượng điện vượt nhu cầu tiêu thụ, phần điện dư có thể được sử dụng để vận hành những hệ thống lưu trữ năng lượng. Một công nghệ đang được phát triển ở quy mô lớn là lưu trữ năng lượng bằng khí nén. Theo bài viết được giới thiệu trên Tia Sáng, nhà máy lưu trữ năng lượng khí nén tại Hoài An, Trung Quốc, có công suất 600 MW và hiệu suất được công bố khoảng 71%.\nTrong giai đoạn nạp, điện năng được sử dụng để vận hành máy nén, đưa không khí vào không gian lưu trữ thích hợp. Khi cần phát điện, khí nén được giải phóng và giãn nở, làm quay hệ thống turbine kết nối với máy phát. Quá trình nén và giãn nở có thể kèm theo sự trao đổi nhiệt, vì vậy việc quản lí nhiệt năng có vai trò quan trọng đối với hiệu suất toàn hệ thống.\nHiệu suất của một chu trình nạp – phát được xác định bằng η = 100 × E₂/E₁, trong đó E₁ là điện năng cấp vào trong giai đoạn nạp và E₂ là điện năng thu được trong giai đoạn phát. Phần chênh lệch giữa hai đại lượng thể hiện năng lượng không thu hồi được dưới dạng điện năng.\nXét bốn chế độ vận hành giả định P, Q, R và S. Trong mỗi chu trình, nhà máy bắt đầu ở cùng trạng thái năng lượng. Công suất nạp và công suất phát được coi là không đổi trong từng giai đoạn. Thời gian phát điện được xác định từ điện năng thu hồi và công suất phát. Các thông số trong Bảng 2 và Hình 2 là giả định của ILP, không phải dữ liệu vận hành của nhà máy tại Hoài An.\n[Bảng 2. Các chế độ vận hành của hệ thống lưu trữ năng lượng khí nén trong mô hình giả định — Chế độ | Công suất nạp (MW) | Thời gian nạp (giờ) | Hiệu suất chu trình (%) | Công suất phát (MW): P | 400 | 8 | 75 | 480; Q | 500 | 8 | 72 | 600; R | 600 | 7 | 70 | 600; S | 450 | 9 | 74 | 540.]\n[Hình 2. So sánh điện năng nạp và điện năng thu hồi trong một chu trình giả định: biểu đồ cột ghép theo chế độ (MWh), điện năng nạp / điện năng thu hồi lần lượt P: 3200 / 2400; Q: 4000 / 2880; R: 4200 / 2940; S: 4050 / 2997.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án lưu trữ năng lượng khí nén tại Hoài An; các chế độ vận hành, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "90400 USD."
+    },
+    {
+     "label": "B",
+     "text": "50400 USD."
+    },
+    {
+     "label": "C",
+     "text": "70400 USD."
+    },
+    {
+     "label": "D",
+     "text": "110400 USD."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Để hỗ trợ lưới điện trong giờ cao điểm, một nhà máy lưu trữ khí nén phải lựa chọn một trong bốn chế độ ở Bảng 2. Do biến động điều kiện vận hành, hiệu suất chu trình thực tế có thể thấp hơn giá trị danh định tối đa 2 điểm phần trăm. Công suất nạp, thời gian nạp và công suất phát được coi là chính xác. Chế độ được lựa chọn phải bảo đảm đồng thời các yêu cầu: thời gian nạp không vượt quá 8 giờ; điện năng cấp vào không vượt quá 4100 MWh; công suất phát không nhỏ hơn 550 MW; nhà máy phải phát điện liên tục ở công suất quy định trong ít nhất 4,6 giờ, kể cả khi hiệu suất chu trình đạt giá trị thấp nhất. Phương án nào đáp ứng đầy đủ các yêu cầu?",
+   "code": "DRIVE50DE11KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 (Vật lý) — LƯU TRỮ NĂNG LƯỢNG BẰNG KHÍ NÉN VÀ BÀI TOÁN CÂN BẰNG LƯỚI ĐIỆN\nCác nguồn điện gió và điện mặt trời có công suất phát thay đổi theo điều kiện thời tiết. Khi sản lượng điện vượt nhu cầu tiêu thụ, phần điện dư có thể được sử dụng để vận hành những hệ thống lưu trữ năng lượng. Một công nghệ đang được phát triển ở quy mô lớn là lưu trữ năng lượng bằng khí nén. Theo bài viết được giới thiệu trên Tia Sáng, nhà máy lưu trữ năng lượng khí nén tại Hoài An, Trung Quốc, có công suất 600 MW và hiệu suất được công bố khoảng 71%.\nTrong giai đoạn nạp, điện năng được sử dụng để vận hành máy nén, đưa không khí vào không gian lưu trữ thích hợp. Khi cần phát điện, khí nén được giải phóng và giãn nở, làm quay hệ thống turbine kết nối với máy phát. Quá trình nén và giãn nở có thể kèm theo sự trao đổi nhiệt, vì vậy việc quản lí nhiệt năng có vai trò quan trọng đối với hiệu suất toàn hệ thống.\nHiệu suất của một chu trình nạp – phát được xác định bằng η = 100 × E₂/E₁, trong đó E₁ là điện năng cấp vào trong giai đoạn nạp và E₂ là điện năng thu được trong giai đoạn phát. Phần chênh lệch giữa hai đại lượng thể hiện năng lượng không thu hồi được dưới dạng điện năng.\nXét bốn chế độ vận hành giả định P, Q, R và S. Trong mỗi chu trình, nhà máy bắt đầu ở cùng trạng thái năng lượng. Công suất nạp và công suất phát được coi là không đổi trong từng giai đoạn. Thời gian phát điện được xác định từ điện năng thu hồi và công suất phát. Các thông số trong Bảng 2 và Hình 2 là giả định của ILP, không phải dữ liệu vận hành của nhà máy tại Hoài An.\n[Bảng 2. Các chế độ vận hành của hệ thống lưu trữ năng lượng khí nén trong mô hình giả định — Chế độ | Công suất nạp (MW) | Thời gian nạp (giờ) | Hiệu suất chu trình (%) | Công suất phát (MW): P | 400 | 8 | 75 | 480; Q | 500 | 8 | 72 | 600; R | 600 | 7 | 70 | 600; S | 450 | 9 | 74 | 540.]\n[Hình 2. So sánh điện năng nạp và điện năng thu hồi trong một chu trình giả định: biểu đồ cột ghép theo chế độ (MWh), điện năng nạp / điện năng thu hồi lần lượt P: 3200 / 2400; Q: 4000 / 2880; R: 4200 / 2940; S: 4050 / 2997.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án lưu trữ năng lượng khí nén tại Hoài An; các chế độ vận hành, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ Q."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ R."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ S."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ P."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, công suất mục tiêu 65 MW của dự án MeyGen vào năm 2031 lớn hơn công suất đang vận hành 6 MW một lượng bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN THỦY TRIỀU VÀ HIỆU QUẢ KHAI THÁC ĐỘNG NĂNG CỦA DÒNG NƯỚC BIỂN\nSự thay đổi vị trí tương đối giữa Trái Đất, Mặt Trăng và Mặt Trời làm xuất hiện những biến động có tính chu kỳ của mực nước biển và các dòng chảy thủy triều. Khác với nhiều nguồn năng lượng tái tạo phụ thuộc mạnh vào thời tiết, đặc điểm tuần hoàn của thủy triều cho phép dự báo trước nhiều giai đoạn có khả năng phát điện. Theo bài viết được giới thiệu trên Tia Sáng, dự án điện thủy triều MeyGen tại Scotland có công suất đang vận hành bằng 6 MW và đặt mục tiêu đạt 65 MW vào năm 2031.\nCác turbine thủy triều khai thác động năng của dòng nước biển để làm quay máy phát điện. Công suất động năng của dòng nước đi qua diện tích quét S của turbine được xác định bằng P₀ = 0,5ρSv³. Trong biểu thức này, ρ là khối lượng riêng của nước biển và v là độ lớn vận tốc dòng chảy. Công suất điện đầu ra bằng một phần công suất động năng của dòng nước và không vượt quá công suất định mức của turbine.\nXét một turbine thủy triều giả định có diện tích quét bằng 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Hệ thống có thể khai thác dòng nước chuyển động theo cả hai chiều. Tại các thời điểm nước chảy theo chiều ngược lại, công suất phát điện được xác định theo độ lớn vận tốc dòng chảy.\nCác turbine được giả thiết hoạt động độc lập, không gây ảnh hưởng đến dòng nước của nhau. Tổng công suất điện của hệ thống bằng tổng công suất đầu ra của các turbine đang hoạt động. Bảng 3 và Hình 3 trình bày số liệu giả định của ILP, không phải đặc tuyến công suất thực tế của các turbine tại dự án MeyGen.\n[Bảng 3. Công suất điện đầu ra của một turbine thủy triều tại các tốc độ dòng nước trong mô hình giả định — Tốc độ dòng nước (m/s) | Công suất động năng của dòng nước (kW) | Công suất điện đầu ra (kW): 0,0 | 0 | 0; 1,0 | 102,5 | 0; 2,0 | 820 | 320; 3,0 | 2767,5 | 1100; 4,0 | 6560 | 1500.]\n[Hình 3. Đặc tuyến công suất của turbine thủy triều trong mô hình giả định: đồ thị cột công suất điện đầu ra (kW) theo tốc độ dòng nước (m/s), các cột lần lượt 0 m/s: 0 kW; 1 m/s: 0 kW; 2 m/s: 320 kW; 3 m/s: 1100 kW; 4 m/s: 1500 kW.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án điện thủy triều MeyGen tại Scotland; các thông số turbine, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "71 MW."
+    },
+    {
+     "label": "B",
+     "text": "65 MW."
+    },
+    {
+     "label": "C",
+     "text": "59 MW."
+    },
+    {
+     "label": "D",
+     "text": "10,83 MW."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi tốc độ dòng nước bằng 3 m/s, hiệu suất chuyển đổi động năng của dòng nước thành điện năng của turbine trong mô hình gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE11KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN THỦY TRIỀU VÀ HIỆU QUẢ KHAI THÁC ĐỘNG NĂNG CỦA DÒNG NƯỚC BIỂN\nSự thay đổi vị trí tương đối giữa Trái Đất, Mặt Trăng và Mặt Trời làm xuất hiện những biến động có tính chu kỳ của mực nước biển và các dòng chảy thủy triều. Khác với nhiều nguồn năng lượng tái tạo phụ thuộc mạnh vào thời tiết, đặc điểm tuần hoàn của thủy triều cho phép dự báo trước nhiều giai đoạn có khả năng phát điện. Theo bài viết được giới thiệu trên Tia Sáng, dự án điện thủy triều MeyGen tại Scotland có công suất đang vận hành bằng 6 MW và đặt mục tiêu đạt 65 MW vào năm 2031.\nCác turbine thủy triều khai thác động năng của dòng nước biển để làm quay máy phát điện. Công suất động năng của dòng nước đi qua diện tích quét S của turbine được xác định bằng P₀ = 0,5ρSv³. Trong biểu thức này, ρ là khối lượng riêng của nước biển và v là độ lớn vận tốc dòng chảy. Công suất điện đầu ra bằng một phần công suất động năng của dòng nước và không vượt quá công suất định mức của turbine.\nXét một turbine thủy triều giả định có diện tích quét bằng 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Hệ thống có thể khai thác dòng nước chuyển động theo cả hai chiều. Tại các thời điểm nước chảy theo chiều ngược lại, công suất phát điện được xác định theo độ lớn vận tốc dòng chảy.\nCác turbine được giả thiết hoạt động độc lập, không gây ảnh hưởng đến dòng nước của nhau. Tổng công suất điện của hệ thống bằng tổng công suất đầu ra của các turbine đang hoạt động. Bảng 3 và Hình 3 trình bày số liệu giả định của ILP, không phải đặc tuyến công suất thực tế của các turbine tại dự án MeyGen.\n[Bảng 3. Công suất điện đầu ra của một turbine thủy triều tại các tốc độ dòng nước trong mô hình giả định — Tốc độ dòng nước (m/s) | Công suất động năng của dòng nước (kW) | Công suất điện đầu ra (kW): 0,0 | 0 | 0; 1,0 | 102,5 | 0; 2,0 | 820 | 320; 3,0 | 2767,5 | 1100; 4,0 | 6560 | 1500.]\n[Hình 3. Đặc tuyến công suất của turbine thủy triều trong mô hình giả định: đồ thị cột công suất điện đầu ra (kW) theo tốc độ dòng nước (m/s), các cột lần lượt 0 m/s: 0 kW; 1 m/s: 0 kW; 2 m/s: 320 kW; 3 m/s: 1100 kW; 4 m/s: 1500 kW.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án điện thủy triều MeyGen tại Scotland; các thông số turbine, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "25,16%."
+    },
+    {
+     "label": "B",
+     "text": "59,75%."
+    },
+    {
+     "label": "C",
+     "text": "22,87%."
+    },
+    {
+     "label": "D",
+     "text": "39,75%."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét một turbine thủy triều giả định có diện tích quét 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Trong một khoảng khảo sát, dòng nước có vận tốc 2 m/s trong 3 giờ và 4 m/s trong 2 giờ. Theo Bảng 3, tại vận tốc 2 m/s, công suất động năng của dòng nước là 820 kW và công suất điện đầu ra là 320 kW; tại vận tốc 4 m/s, hai giá trị tương ứng là 6560 kW và 1500 kW. Giả sử công suất không đổi trong từng khoảng thời gian, toàn bộ năng lượng động năng được tính theo công suất dòng nước đi qua diện tích quét và hiệu suất chuyển đổi bằng tỉ số công suất điện đầu ra trên công suất động năng. Hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE11KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN THỦY TRIỀU VÀ HIỆU QUẢ KHAI THÁC ĐỘNG NĂNG CỦA DÒNG NƯỚC BIỂN\nSự thay đổi vị trí tương đối giữa Trái Đất, Mặt Trăng và Mặt Trời làm xuất hiện những biến động có tính chu kỳ của mực nước biển và các dòng chảy thủy triều. Khác với nhiều nguồn năng lượng tái tạo phụ thuộc mạnh vào thời tiết, đặc điểm tuần hoàn của thủy triều cho phép dự báo trước nhiều giai đoạn có khả năng phát điện. Theo bài viết được giới thiệu trên Tia Sáng, dự án điện thủy triều MeyGen tại Scotland có công suất đang vận hành bằng 6 MW và đặt mục tiêu đạt 65 MW vào năm 2031.\nCác turbine thủy triều khai thác động năng của dòng nước biển để làm quay máy phát điện. Công suất động năng của dòng nước đi qua diện tích quét S của turbine được xác định bằng P₀ = 0,5ρSv³. Trong biểu thức này, ρ là khối lượng riêng của nước biển và v là độ lớn vận tốc dòng chảy. Công suất điện đầu ra bằng một phần công suất động năng của dòng nước và không vượt quá công suất định mức của turbine.\nXét một turbine thủy triều giả định có diện tích quét bằng 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Hệ thống có thể khai thác dòng nước chuyển động theo cả hai chiều. Tại các thời điểm nước chảy theo chiều ngược lại, công suất phát điện được xác định theo độ lớn vận tốc dòng chảy.\nCác turbine được giả thiết hoạt động độc lập, không gây ảnh hưởng đến dòng nước của nhau. Tổng công suất điện của hệ thống bằng tổng công suất đầu ra của các turbine đang hoạt động. Bảng 3 và Hình 3 trình bày số liệu giả định của ILP, không phải đặc tuyến công suất thực tế của các turbine tại dự án MeyGen.\n[Bảng 3. Công suất điện đầu ra của một turbine thủy triều tại các tốc độ dòng nước trong mô hình giả định — Tốc độ dòng nước (m/s) | Công suất động năng của dòng nước (kW) | Công suất điện đầu ra (kW): 0,0 | 0 | 0; 1,0 | 102,5 | 0; 2,0 | 820 | 320; 3,0 | 2767,5 | 1100; 4,0 | 6560 | 1500.]\n[Hình 3. Đặc tuyến công suất của turbine thủy triều trong mô hình giả định: đồ thị cột công suất điện đầu ra (kW) theo tốc độ dòng nước (m/s), các cột lần lượt 0 m/s: 0 kW; 1 m/s: 0 kW; 2 m/s: 320 kW; 3 m/s: 1100 kW; 4 m/s: 1500 kW.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án điện thủy triều MeyGen tại Scotland; các thông số turbine, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hiệu suất chuyển đổi tại vận tốc 2 m/s xấp xỉ 39,0%.",
+    "Hiệu suất chuyển đổi tại vận tốc 4 m/s xấp xỉ 22,9%.",
+    "Tổng năng lượng động năng của dòng nước đi qua turbine trong hai khoảng thời gian là 15,58 MWh.",
+    "Hiệu suất chuyển đổi điện tổng cộng trong hai khoảng thời gian xấp xỉ 30,0%."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một chu kỳ khảo sát kéo dài 12 giờ, tốc độ dòng nước lần lượt bằng 0 m/s trong 2 giờ, 1 m/s trong 2 giờ, 2 m/s trong 3 giờ, 3 m/s trong 3 giờ và 4 m/s trong 2 giờ. Công suất điện đầu ra của turbine tại từng vận tốc được lấy theo Bảng 3 và coi không đổi trong từng khoảng thời gian. Hệ số sử dụng công suất định mức trong chu kỳ được xác định bằng tỉ số giữa điện năng thực tế tạo thành và điện năng có thể tạo thành nếu turbine hoạt động liên tục ở công suất định mức 1500 kW trong toàn bộ 12 giờ. Hệ số sử dụng công suất định mức của turbine gần nhất với giá trị nào?",
+   "code": "DRIVE50DE11KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN THỦY TRIỀU VÀ HIỆU QUẢ KHAI THÁC ĐỘNG NĂNG CỦA DÒNG NƯỚC BIỂN\nSự thay đổi vị trí tương đối giữa Trái Đất, Mặt Trăng và Mặt Trời làm xuất hiện những biến động có tính chu kỳ của mực nước biển và các dòng chảy thủy triều. Khác với nhiều nguồn năng lượng tái tạo phụ thuộc mạnh vào thời tiết, đặc điểm tuần hoàn của thủy triều cho phép dự báo trước nhiều giai đoạn có khả năng phát điện. Theo bài viết được giới thiệu trên Tia Sáng, dự án điện thủy triều MeyGen tại Scotland có công suất đang vận hành bằng 6 MW và đặt mục tiêu đạt 65 MW vào năm 2031.\nCác turbine thủy triều khai thác động năng của dòng nước biển để làm quay máy phát điện. Công suất động năng của dòng nước đi qua diện tích quét S của turbine được xác định bằng P₀ = 0,5ρSv³. Trong biểu thức này, ρ là khối lượng riêng của nước biển và v là độ lớn vận tốc dòng chảy. Công suất điện đầu ra bằng một phần công suất động năng của dòng nước và không vượt quá công suất định mức của turbine.\nXét một turbine thủy triều giả định có diện tích quét bằng 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Hệ thống có thể khai thác dòng nước chuyển động theo cả hai chiều. Tại các thời điểm nước chảy theo chiều ngược lại, công suất phát điện được xác định theo độ lớn vận tốc dòng chảy.\nCác turbine được giả thiết hoạt động độc lập, không gây ảnh hưởng đến dòng nước của nhau. Tổng công suất điện của hệ thống bằng tổng công suất đầu ra của các turbine đang hoạt động. Bảng 3 và Hình 3 trình bày số liệu giả định của ILP, không phải đặc tuyến công suất thực tế của các turbine tại dự án MeyGen.\n[Bảng 3. Công suất điện đầu ra của một turbine thủy triều tại các tốc độ dòng nước trong mô hình giả định — Tốc độ dòng nước (m/s) | Công suất động năng của dòng nước (kW) | Công suất điện đầu ra (kW): 0,0 | 0 | 0; 1,0 | 102,5 | 0; 2,0 | 820 | 320; 3,0 | 2767,5 | 1100; 4,0 | 6560 | 1500.]\n[Hình 3. Đặc tuyến công suất của turbine thủy triều trong mô hình giả định: đồ thị cột công suất điện đầu ra (kW) theo tốc độ dòng nước (m/s), các cột lần lượt 0 m/s: 0 kW; 1 m/s: 0 kW; 2 m/s: 320 kW; 3 m/s: 1100 kW; 4 m/s: 1500 kW.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án điện thủy triều MeyGen tại Scotland; các thông số turbine, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "40,33%."
+    },
+    {
+     "label": "B",
+     "text": "44,00%."
+    },
+    {
+     "label": "C",
+     "text": "50,40%."
+    },
+    {
+     "label": "D",
+     "text": "60,50%."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một khu vực ven biển dự kiến xây dựng hệ thống gồm các turbine thủy triều giống nhau. Trong mỗi chu kỳ 12 giờ, tốc độ dòng nước bằng 1 m/s trong 4 giờ, 2 m/s trong 3 giờ, 3 m/s trong 3 giờ và 4 m/s trong 2 giờ. Công suất điện của mỗi turbine tại từng vận tốc được lấy theo Bảng 3. Giả sử công suất thực tế của mỗi turbine có thể thấp hơn giá trị bảng tối đa 5% trong toàn bộ chu kỳ; đường dây truyền tải đưa được 90% điện năng tạo thành đến lưới điện. Hệ thống phải bảo đảm điện năng hữu ích đưa lên lưới không nhỏ hơn 240 MWh trong mỗi chu kỳ, kể cả khi một turbine ngừng hoạt động hoàn toàn và các turbine còn lại đều làm việc ở mức công suất thấp nhất cho phép. Công suất định mức mỗi turbine là 1,5 MW; tổng công suất định mức lắp đặt không vượt quá 60 MW. Mỗi turbine cần 250 m² diện tích bố trí, tổng diện tích không vượt quá 10 000 m²; chi phí đầu tư mỗi turbine là 2 triệu USD, tổng ngân sách không vượt quá 80 triệu USD. Trong các phương án dưới đây, số turbine nào đáp ứng đồng thời tất cả điều kiện?",
+   "code": "DRIVE50DE11KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN THỦY TRIỀU VÀ HIỆU QUẢ KHAI THÁC ĐỘNG NĂNG CỦA DÒNG NƯỚC BIỂN\nSự thay đổi vị trí tương đối giữa Trái Đất, Mặt Trăng và Mặt Trời làm xuất hiện những biến động có tính chu kỳ của mực nước biển và các dòng chảy thủy triều. Khác với nhiều nguồn năng lượng tái tạo phụ thuộc mạnh vào thời tiết, đặc điểm tuần hoàn của thủy triều cho phép dự báo trước nhiều giai đoạn có khả năng phát điện. Theo bài viết được giới thiệu trên Tia Sáng, dự án điện thủy triều MeyGen tại Scotland có công suất đang vận hành bằng 6 MW và đặt mục tiêu đạt 65 MW vào năm 2031.\nCác turbine thủy triều khai thác động năng của dòng nước biển để làm quay máy phát điện. Công suất động năng của dòng nước đi qua diện tích quét S của turbine được xác định bằng P₀ = 0,5ρSv³. Trong biểu thức này, ρ là khối lượng riêng của nước biển và v là độ lớn vận tốc dòng chảy. Công suất điện đầu ra bằng một phần công suất động năng của dòng nước và không vượt quá công suất định mức của turbine.\nXét một turbine thủy triều giả định có diện tích quét bằng 200 m², hoạt động trong nước biển có khối lượng riêng 1025 kg/m³. Hệ thống có thể khai thác dòng nước chuyển động theo cả hai chiều. Tại các thời điểm nước chảy theo chiều ngược lại, công suất phát điện được xác định theo độ lớn vận tốc dòng chảy.\nCác turbine được giả thiết hoạt động độc lập, không gây ảnh hưởng đến dòng nước của nhau. Tổng công suất điện của hệ thống bằng tổng công suất đầu ra của các turbine đang hoạt động. Bảng 3 và Hình 3 trình bày số liệu giả định của ILP, không phải đặc tuyến công suất thực tế của các turbine tại dự án MeyGen.\n[Bảng 3. Công suất điện đầu ra của một turbine thủy triều tại các tốc độ dòng nước trong mô hình giả định — Tốc độ dòng nước (m/s) | Công suất động năng của dòng nước (kW) | Công suất điện đầu ra (kW): 0,0 | 0 | 0; 1,0 | 102,5 | 0; 2,0 | 820 | 320; 3,0 | 2767,5 | 1100; 4,0 | 6560 | 1500.]\n[Hình 3. Đặc tuyến công suất của turbine thủy triều trong mô hình giả định: đồ thị cột công suất điện đầu ra (kW) theo tốc độ dòng nước (m/s), các cột lần lượt 0 m/s: 0 kW; 1 m/s: 0 kW; 2 m/s: 320 kW; 3 m/s: 1100 kW; 4 m/s: 1500 kW.]\nNguồn tham khảo: Tia Sáng: \"Bốn đại dự án năng lượng sạch thế hệ mới của thế giới\" (27/08/2026). Ngữ liệu được biên soạn lại từ thông tin về dự án điện thủy triều MeyGen tại Scotland; các thông số turbine, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "38 turbine."
+    },
+    {
+     "label": "B",
+     "text": "39 turbine."
+    },
+    {
+     "label": "C",
+     "text": "40 turbine."
+    },
+    {
+     "label": "D",
+     "text": "41 turbine."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, trong phản ứng giữa lithium kim loại và iodine, lithium mất hoạt tính được chuyển hóa trực tiếp thành tiểu phân nào?",
+   "code": "DRIVE50DE11KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 (Hóa học) — TÁI SINH LITHIUM MẤT HOẠT TÍNH TRONG PIN BẰNG PHẢN ỨNG OXI HÓA – KHỬ\nTrong quá trình nạp và phóng điện của pin sử dụng điện cực kim loại lithium, một phần lithium có thể mất khả năng tham gia các phản ứng điện hóa. Hiện tượng này làm suy giảm dung lượng và tuổi thọ của pin. Theo nghiên cứu được giới thiệu trên Tia Sáng và công bố trên Nature Energy, các nhà khoa học đã sử dụng cặp oxi hóa – khử của iodine để thu hồi lithium mất hoạt tính tại điện cực kim loại lithium. Pin dạng túi được nghiên cứu có thể đạt 1000 chu kỳ với hiệu suất Coulomb lên đến 99,9%.\nMột phần lithium mất hoạt tính tồn tại dưới dạng kim loại không còn kết nối điện với điện cực. Trong mô hình hóa học đơn giản, iodine có thể nhận electron từ lithium theo phương trình 2Li + I2 → 2Li+ + 2I−. Quá trình này chuyển lithium kim loại thành ion, tạo điều kiện để lithium quay trở lại quá trình điện hóa.\nHiệu suất Coulomb được xác định bằng η = 100 × Qp/Qn, trong đó Qp và Qn lần lượt là điện lượng thu được khi phóng và điện lượng cấp vào khi nạp. Đại lượng này không đồng nhất với hiệu suất năng lượng vì chưa xét điện áp trong hai quá trình.\nXét bốn phương án tái sinh lithium giả định P, Q, R và S. Mỗi mẫu ban đầu chứa 140 mg lithium kim loại mất hoạt tính. Hệ thống cung cấp iodine theo lượng quy định, phần iodine không phản ứng có thể được thu hồi. Cho Li = 7; I = 127. Toàn bộ số liệu khảo sát và chi phí dưới đây là giả định của ILP.\n[Bảng 1. Hiệu quả tái sinh lithium và thông số điện hóa của bốn phương án giả định — Phương án | Khối lượng I2 cấp vào (g) | Lithium được tái sinh (%) | Hiệu suất Coulomb (%) | Chi phí (đơn vị): P | 1,5 | 50 | 99,50 | 3; Q | 2,0 | 70 | 99,80 | 5; R | 2,5 | 90 | 99,95 | 8; S | 2,2 | 80 | 99,90 | 6.]\n[Hình 1. So sánh lượng lithium được tái sinh và lượng lithium còn mất hoạt tính trong mô hình giả định: biểu đồ cột ghép (mg) theo phương án, lithium được tái sinh / lithium còn mất hoạt tính lần lượt P: 70 / 70; Q: 98 / 42; R: 126 / 14; S: 112 / 28 (tổng mỗi phương án 140 mg).]\nNguồn tham khảo: Tia Sáng: \"Chiến lược tái sinh lithium 'chết' bên trong các pin\" (26/04/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án, bảng, biểu đồ và thông số tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ion Li+."
+    },
+    {
+     "label": "B",
+     "text": "Ion Li−."
+    },
+    {
+     "label": "C",
+     "text": "Phân tử Li2."
+    },
+    {
+     "label": "D",
+     "text": "Ion I−."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo phương trình phản ứng trong ngữ liệu, khối lượng I2 tối thiểu cần thiết để chuyển hóa hoàn toàn 140 mg lithium kim loại thành Li+ bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 (Hóa học) — TÁI SINH LITHIUM MẤT HOẠT TÍNH TRONG PIN BẰNG PHẢN ỨNG OXI HÓA – KHỬ\nTrong quá trình nạp và phóng điện của pin sử dụng điện cực kim loại lithium, một phần lithium có thể mất khả năng tham gia các phản ứng điện hóa. Hiện tượng này làm suy giảm dung lượng và tuổi thọ của pin. Theo nghiên cứu được giới thiệu trên Tia Sáng và công bố trên Nature Energy, các nhà khoa học đã sử dụng cặp oxi hóa – khử của iodine để thu hồi lithium mất hoạt tính tại điện cực kim loại lithium. Pin dạng túi được nghiên cứu có thể đạt 1000 chu kỳ với hiệu suất Coulomb lên đến 99,9%.\nMột phần lithium mất hoạt tính tồn tại dưới dạng kim loại không còn kết nối điện với điện cực. Trong mô hình hóa học đơn giản, iodine có thể nhận electron từ lithium theo phương trình 2Li + I2 → 2Li+ + 2I−. Quá trình này chuyển lithium kim loại thành ion, tạo điều kiện để lithium quay trở lại quá trình điện hóa.\nHiệu suất Coulomb được xác định bằng η = 100 × Qp/Qn, trong đó Qp và Qn lần lượt là điện lượng thu được khi phóng và điện lượng cấp vào khi nạp. Đại lượng này không đồng nhất với hiệu suất năng lượng vì chưa xét điện áp trong hai quá trình.\nXét bốn phương án tái sinh lithium giả định P, Q, R và S. Mỗi mẫu ban đầu chứa 140 mg lithium kim loại mất hoạt tính. Hệ thống cung cấp iodine theo lượng quy định, phần iodine không phản ứng có thể được thu hồi. Cho Li = 7; I = 127. Toàn bộ số liệu khảo sát và chi phí dưới đây là giả định của ILP.\n[Bảng 1. Hiệu quả tái sinh lithium và thông số điện hóa của bốn phương án giả định — Phương án | Khối lượng I2 cấp vào (g) | Lithium được tái sinh (%) | Hiệu suất Coulomb (%) | Chi phí (đơn vị): P | 1,5 | 50 | 99,50 | 3; Q | 2,0 | 70 | 99,80 | 5; R | 2,5 | 90 | 99,95 | 8; S | 2,2 | 80 | 99,90 | 6.]\n[Hình 1. So sánh lượng lithium được tái sinh và lượng lithium còn mất hoạt tính trong mô hình giả định: biểu đồ cột ghép (mg) theo phương án, lithium được tái sinh / lithium còn mất hoạt tính lần lượt P: 70 / 70; Q: 98 / 42; R: 126 / 14; S: 112 / 28 (tổng mỗi phương án 140 mg).]\nNguồn tham khảo: Tia Sáng: \"Chiến lược tái sinh lithium 'chết' bên trong các pin\" (26/04/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án, bảng, biểu đồ và thông số tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,27 g."
+    },
+    {
+     "label": "B",
+     "text": "5,08 g."
+    },
+    {
+     "label": "C",
+     "text": "2,54 g."
+    },
+    {
+     "label": "D",
+     "text": "0,254 g."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE11KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 (Hóa học) — TÁI SINH LITHIUM MẤT HOẠT TÍNH TRONG PIN BẰNG PHẢN ỨNG OXI HÓA – KHỬ\nTrong quá trình nạp và phóng điện của pin sử dụng điện cực kim loại lithium, một phần lithium có thể mất khả năng tham gia các phản ứng điện hóa. Hiện tượng này làm suy giảm dung lượng và tuổi thọ của pin. Theo nghiên cứu được giới thiệu trên Tia Sáng và công bố trên Nature Energy, các nhà khoa học đã sử dụng cặp oxi hóa – khử của iodine để thu hồi lithium mất hoạt tính tại điện cực kim loại lithium. Pin dạng túi được nghiên cứu có thể đạt 1000 chu kỳ với hiệu suất Coulomb lên đến 99,9%.\nMột phần lithium mất hoạt tính tồn tại dưới dạng kim loại không còn kết nối điện với điện cực. Trong mô hình hóa học đơn giản, iodine có thể nhận electron từ lithium theo phương trình 2Li + I2 → 2Li+ + 2I−. Quá trình này chuyển lithium kim loại thành ion, tạo điều kiện để lithium quay trở lại quá trình điện hóa.\nHiệu suất Coulomb được xác định bằng η = 100 × Qp/Qn, trong đó Qp và Qn lần lượt là điện lượng thu được khi phóng và điện lượng cấp vào khi nạp. Đại lượng này không đồng nhất với hiệu suất năng lượng vì chưa xét điện áp trong hai quá trình.\nXét bốn phương án tái sinh lithium giả định P, Q, R và S. Mỗi mẫu ban đầu chứa 140 mg lithium kim loại mất hoạt tính. Hệ thống cung cấp iodine theo lượng quy định, phần iodine không phản ứng có thể được thu hồi. Cho Li = 7; I = 127. Toàn bộ số liệu khảo sát và chi phí dưới đây là giả định của ILP.\n[Bảng 1. Hiệu quả tái sinh lithium và thông số điện hóa của bốn phương án giả định — Phương án | Khối lượng I2 cấp vào (g) | Lithium được tái sinh (%) | Hiệu suất Coulomb (%) | Chi phí (đơn vị): P | 1,5 | 50 | 99,50 | 3; Q | 2,0 | 70 | 99,80 | 5; R | 2,5 | 90 | 99,95 | 8; S | 2,2 | 80 | 99,90 | 6.]\n[Hình 1. So sánh lượng lithium được tái sinh và lượng lithium còn mất hoạt tính trong mô hình giả định: biểu đồ cột ghép (mg) theo phương án, lithium được tái sinh / lithium còn mất hoạt tính lần lượt P: 70 / 70; Q: 98 / 42; R: 126 / 14; S: 112 / 28 (tổng mỗi phương án 140 mg).]\nNguồn tham khảo: Tia Sáng: \"Chiến lược tái sinh lithium 'chết' bên trong các pin\" (26/04/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án, bảng, biểu đồ và thông số tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong phản ứng tái sinh lithium, I2 đóng vai trò chất oxi hóa.",
+    "Phương án Q tái sinh được 42 mg lithium và còn lại 98 mg lithium mất hoạt tính.",
+    "Nếu điện lượng nạp vào pin theo phương án S bằng 5000 C thì điện lượng thu được khi phóng bằng 4995 C, với hiệu suất Coulomb đúng như Bảng 1.",
+    "Hiệu suất Coulomb bằng 99,95% chứng minh hiệu suất chuyển đổi năng lượng của pin cũng bằng đúng 99,95%."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Phương án S được sử dụng để tái sinh lithium trong một mẫu pin. Giả sử I2 chỉ bị tiêu thụ bởi phản ứng với lithium được tái sinh và toàn bộ I2 dư được thu hồi. Bỏ qua mọi tổn thất khác, khối lượng I2 có thể thu hồi sau phản ứng bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 (Hóa học) — TÁI SINH LITHIUM MẤT HOẠT TÍNH TRONG PIN BẰNG PHẢN ỨNG OXI HÓA – KHỬ\nTrong quá trình nạp và phóng điện của pin sử dụng điện cực kim loại lithium, một phần lithium có thể mất khả năng tham gia các phản ứng điện hóa. Hiện tượng này làm suy giảm dung lượng và tuổi thọ của pin. Theo nghiên cứu được giới thiệu trên Tia Sáng và công bố trên Nature Energy, các nhà khoa học đã sử dụng cặp oxi hóa – khử của iodine để thu hồi lithium mất hoạt tính tại điện cực kim loại lithium. Pin dạng túi được nghiên cứu có thể đạt 1000 chu kỳ với hiệu suất Coulomb lên đến 99,9%.\nMột phần lithium mất hoạt tính tồn tại dưới dạng kim loại không còn kết nối điện với điện cực. Trong mô hình hóa học đơn giản, iodine có thể nhận electron từ lithium theo phương trình 2Li + I2 → 2Li+ + 2I−. Quá trình này chuyển lithium kim loại thành ion, tạo điều kiện để lithium quay trở lại quá trình điện hóa.\nHiệu suất Coulomb được xác định bằng η = 100 × Qp/Qn, trong đó Qp và Qn lần lượt là điện lượng thu được khi phóng và điện lượng cấp vào khi nạp. Đại lượng này không đồng nhất với hiệu suất năng lượng vì chưa xét điện áp trong hai quá trình.\nXét bốn phương án tái sinh lithium giả định P, Q, R và S. Mỗi mẫu ban đầu chứa 140 mg lithium kim loại mất hoạt tính. Hệ thống cung cấp iodine theo lượng quy định, phần iodine không phản ứng có thể được thu hồi. Cho Li = 7; I = 127. Toàn bộ số liệu khảo sát và chi phí dưới đây là giả định của ILP.\n[Bảng 1. Hiệu quả tái sinh lithium và thông số điện hóa của bốn phương án giả định — Phương án | Khối lượng I2 cấp vào (g) | Lithium được tái sinh (%) | Hiệu suất Coulomb (%) | Chi phí (đơn vị): P | 1,5 | 50 | 99,50 | 3; Q | 2,0 | 70 | 99,80 | 5; R | 2,5 | 90 | 99,95 | 8; S | 2,2 | 80 | 99,90 | 6.]\n[Hình 1. So sánh lượng lithium được tái sinh và lượng lithium còn mất hoạt tính trong mô hình giả định: biểu đồ cột ghép (mg) theo phương án, lithium được tái sinh / lithium còn mất hoạt tính lần lượt P: 70 / 70; Q: 98 / 42; R: 126 / 14; S: 112 / 28 (tổng mỗi phương án 140 mg).]\nNguồn tham khảo: Tia Sáng: \"Chiến lược tái sinh lithium 'chết' bên trong các pin\" (26/04/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án, bảng, biểu đồ và thông số tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,168 g."
+    },
+    {
+     "label": "B",
+     "text": "0,336 g."
+    },
+    {
+     "label": "C",
+     "text": "1,016 g."
+    },
+    {
+     "label": "D",
+     "text": "2,032 g."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn phương án tái sinh lithium ở Bảng 1. Trong quá trình vận hành, tỉ lệ lithium được tái sinh có thể thấp hơn giá trị trong bảng tối đa 3 điểm phần trăm; hiệu suất Coulomb có thể thấp hơn tối đa 0,05 điểm phần trăm. Khối lượng I2 cấp vào và chi phí được coi là chính xác. Phương án được lựa chọn phải bảo đảm đồng thời trong mọi trường hợp sai số cho phép: khối lượng lithium còn mất hoạt tính không vượt quá 35 mg; hiệu suất Coulomb không nhỏ hơn 99,85%; lượng I2 cấp vào không vượt quá 2,3 g; chi phí không vượt quá 7 đơn vị. Phương án nào đáp ứng đầy đủ các yêu cầu?",
+   "code": "DRIVE50DE11KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 (Hóa học) — TÁI SINH LITHIUM MẤT HOẠT TÍNH TRONG PIN BẰNG PHẢN ỨNG OXI HÓA – KHỬ\nTrong quá trình nạp và phóng điện của pin sử dụng điện cực kim loại lithium, một phần lithium có thể mất khả năng tham gia các phản ứng điện hóa. Hiện tượng này làm suy giảm dung lượng và tuổi thọ của pin. Theo nghiên cứu được giới thiệu trên Tia Sáng và công bố trên Nature Energy, các nhà khoa học đã sử dụng cặp oxi hóa – khử của iodine để thu hồi lithium mất hoạt tính tại điện cực kim loại lithium. Pin dạng túi được nghiên cứu có thể đạt 1000 chu kỳ với hiệu suất Coulomb lên đến 99,9%.\nMột phần lithium mất hoạt tính tồn tại dưới dạng kim loại không còn kết nối điện với điện cực. Trong mô hình hóa học đơn giản, iodine có thể nhận electron từ lithium theo phương trình 2Li + I2 → 2Li+ + 2I−. Quá trình này chuyển lithium kim loại thành ion, tạo điều kiện để lithium quay trở lại quá trình điện hóa.\nHiệu suất Coulomb được xác định bằng η = 100 × Qp/Qn, trong đó Qp và Qn lần lượt là điện lượng thu được khi phóng và điện lượng cấp vào khi nạp. Đại lượng này không đồng nhất với hiệu suất năng lượng vì chưa xét điện áp trong hai quá trình.\nXét bốn phương án tái sinh lithium giả định P, Q, R và S. Mỗi mẫu ban đầu chứa 140 mg lithium kim loại mất hoạt tính. Hệ thống cung cấp iodine theo lượng quy định, phần iodine không phản ứng có thể được thu hồi. Cho Li = 7; I = 127. Toàn bộ số liệu khảo sát và chi phí dưới đây là giả định của ILP.\n[Bảng 1. Hiệu quả tái sinh lithium và thông số điện hóa của bốn phương án giả định — Phương án | Khối lượng I2 cấp vào (g) | Lithium được tái sinh (%) | Hiệu suất Coulomb (%) | Chi phí (đơn vị): P | 1,5 | 50 | 99,50 | 3; Q | 2,0 | 70 | 99,80 | 5; R | 2,5 | 90 | 99,95 | 8; S | 2,2 | 80 | 99,90 | 6.]\n[Hình 1. So sánh lượng lithium được tái sinh và lượng lithium còn mất hoạt tính trong mô hình giả định: biểu đồ cột ghép (mg) theo phương án, lithium được tái sinh / lithium còn mất hoạt tính lần lượt P: 70 / 70; Q: 98 / 42; R: 126 / 14; S: 112 / 28 (tổng mỗi phương án 140 mg).]\nNguồn tham khảo: Tia Sáng: \"Chiến lược tái sinh lithium 'chết' bên trong các pin\" (26/04/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án, bảng, biểu đồ và thông số tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án R."
+    },
+    {
+     "label": "B",
+     "text": "Phương án S."
+    },
+    {
+     "label": "C",
+     "text": "Phương án P."
+    },
+    {
+     "label": "D",
+     "text": "Phương án Q."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, quá trình thu hồi lithium dưới dạng Li2CO3 từ dung dịch thuộc loại quá trình hóa học nào?",
+   "code": "DRIVE50DE11KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 (Hóa học) — THU HỒI COBALT, NICKEL VÀ LITHIUM TỪ PIN XE ĐIỆN ĐÃ QUA SỬ DỤNG\nSự phát triển của phương tiện giao thông sử dụng động cơ điện làm gia tăng nhu cầu sản xuất và tái chế pin. Theo bài viết được giới thiệu trên Tia Sáng vào năm 2021, số lượng xe điện trên thế giới được dự báo có thể đạt ít nhất 145 triệu chiếc vào năm 2030, so với khoảng 11 triệu chiếc trong năm trước thời điểm bài viết được công bố. Tuy nhiên, nhiều loại pin chưa được thiết kế để thuận tiện cho việc tái chế, khiến quá trình tháo dỡ, phân loại và thu hồi nguyên liệu gặp khó khăn về kỹ thuật và chi phí.\nMột hướng tái chế pin lithium-ion là sử dụng phương pháp thủy luyện. Các hợp chất chứa kim loại được chuyển vào dung dịch thông qua những phản ứng hóa học thích hợp. Sau đó, người ta có thể sử dụng các phương pháp kết tủa, chiết hoặc tinh chế để thu hồi từng thành phần có giá trị.\nTrong mô hình đơn giản, cobalt và nickel tồn tại trong dung dịch dưới dạng Co2+ và Ni2+. Hai ion này có thể tạo kết tủa hydroxide khi phản ứng với OH−. Lithium có thể được thu hồi dưới dạng lithium carbonate theo phản ứng 2Li+ + CO3^2− → Li2CO3↓.\nXét bốn quy trình giả định A, B, C và D, mỗi quy trình xử lý một lô vật liệu chứa 20 kg cobalt, 30 kg nickel và 10 kg lithium, tính theo khối lượng nguyên tố. Hiệu suất thu hồi là tỉ lệ khối lượng nguyên tố thu được so với khối lượng ban đầu. Cho Li = 7; C = 12; O = 16. Toàn bộ số liệu trong bảng và biểu đồ là giả định của ILP.\n[Bảng 2. Hiệu suất thu hồi kim loại và chi phí của bốn quy trình tái chế pin giả định — Quy trình | Hiệu suất thu hồi Co (%) | Hiệu suất thu hồi Ni (%) | Hiệu suất thu hồi Li (%) | Lượng nước sử dụng (L) | Chi phí (đơn vị): A | 90 | 85 | 70 | 800 | 5; B | 95 | 90 | 85 | 1000 | 7; C | 98 | 96 | 95 | 1400 | 10; D | 92 | 94 | 80 | 900 | 6.]\n[Hình 2. So sánh khối lượng cobalt, nickel và lithium thu hồi trong mô hình giả định: biểu đồ cột ghép (kg) theo quy trình, Co / Ni / Li thu hồi lần lượt A: 18 / 25,5 / 7; B: 19 / 27 / 8,5; C: 19,6 / 28,8 / 9,5; D: 18,4 / 28,2 / 8.]\nNguồn tham khảo: Tia Sáng: \"Pin của xe điện sẽ đi về đâu?\" (24/05/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần vật liệu, các quy trình thủy luyện, hiệu suất thu hồi, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phản ứng trùng hợp."
+    },
+    {
+     "label": "B",
+     "text": "Phản ứng oxi hóa kim loại."
+    },
+    {
+     "label": "C",
+     "text": "Phản ứng phân hủy nhiệt."
+    },
+    {
+     "label": "D",
+     "text": "Phản ứng tạo kết tủa."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi sử dụng quy trình D để xử lý một lô vật liệu như ngữ liệu, tổng khối lượng cobalt, nickel và lithium thu hồi được bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 (Hóa học) — THU HỒI COBALT, NICKEL VÀ LITHIUM TỪ PIN XE ĐIỆN ĐÃ QUA SỬ DỤNG\nSự phát triển của phương tiện giao thông sử dụng động cơ điện làm gia tăng nhu cầu sản xuất và tái chế pin. Theo bài viết được giới thiệu trên Tia Sáng vào năm 2021, số lượng xe điện trên thế giới được dự báo có thể đạt ít nhất 145 triệu chiếc vào năm 2030, so với khoảng 11 triệu chiếc trong năm trước thời điểm bài viết được công bố. Tuy nhiên, nhiều loại pin chưa được thiết kế để thuận tiện cho việc tái chế, khiến quá trình tháo dỡ, phân loại và thu hồi nguyên liệu gặp khó khăn về kỹ thuật và chi phí.\nMột hướng tái chế pin lithium-ion là sử dụng phương pháp thủy luyện. Các hợp chất chứa kim loại được chuyển vào dung dịch thông qua những phản ứng hóa học thích hợp. Sau đó, người ta có thể sử dụng các phương pháp kết tủa, chiết hoặc tinh chế để thu hồi từng thành phần có giá trị.\nTrong mô hình đơn giản, cobalt và nickel tồn tại trong dung dịch dưới dạng Co2+ và Ni2+. Hai ion này có thể tạo kết tủa hydroxide khi phản ứng với OH−. Lithium có thể được thu hồi dưới dạng lithium carbonate theo phản ứng 2Li+ + CO3^2− → Li2CO3↓.\nXét bốn quy trình giả định A, B, C và D, mỗi quy trình xử lý một lô vật liệu chứa 20 kg cobalt, 30 kg nickel và 10 kg lithium, tính theo khối lượng nguyên tố. Hiệu suất thu hồi là tỉ lệ khối lượng nguyên tố thu được so với khối lượng ban đầu. Cho Li = 7; C = 12; O = 16. Toàn bộ số liệu trong bảng và biểu đồ là giả định của ILP.\n[Bảng 2. Hiệu suất thu hồi kim loại và chi phí của bốn quy trình tái chế pin giả định — Quy trình | Hiệu suất thu hồi Co (%) | Hiệu suất thu hồi Ni (%) | Hiệu suất thu hồi Li (%) | Lượng nước sử dụng (L) | Chi phí (đơn vị): A | 90 | 85 | 70 | 800 | 5; B | 95 | 90 | 85 | 1000 | 7; C | 98 | 96 | 95 | 1400 | 10; D | 92 | 94 | 80 | 900 | 6.]\n[Hình 2. So sánh khối lượng cobalt, nickel và lithium thu hồi trong mô hình giả định: biểu đồ cột ghép (kg) theo quy trình, Co / Ni / Li thu hồi lần lượt A: 18 / 25,5 / 7; B: 19 / 27 / 8,5; C: 19,6 / 28,8 / 9,5; D: 18,4 / 28,2 / 8.]\nNguồn tham khảo: Tia Sáng: \"Pin của xe điện sẽ đi về đâu?\" (24/05/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần vật liệu, các quy trình thủy luyện, hiệu suất thu hồi, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "46,6 kg."
+    },
+    {
+     "label": "B",
+     "text": "54,6 kg."
+    },
+    {
+     "label": "C",
+     "text": "56,6 kg."
+    },
+    {
+     "label": "D",
+     "text": "5,4 kg."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một dung dịch giả định chứa các ion Co2+, Ni2+ và Li+. Xét các phản ứng tạo hydroxide và carbonate riêng biệt, trong điều kiện thích hợp để sản phẩm tương ứng kết tủa. Hãy kéo các thẻ phương trình ion rút gọn vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Phản ứng thu hồi cobalt dưới dạng hydroxide: [[1]]\n(2) Phản ứng thu hồi nickel dưới dạng hydroxide: [[2]]\n(3) Phản ứng thu hồi lithium dưới dạng carbonate: [[3]]",
+   "code": "DRIVE50DE11KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 (Hóa học) — THU HỒI COBALT, NICKEL VÀ LITHIUM TỪ PIN XE ĐIỆN ĐÃ QUA SỬ DỤNG\nSự phát triển của phương tiện giao thông sử dụng động cơ điện làm gia tăng nhu cầu sản xuất và tái chế pin. Theo bài viết được giới thiệu trên Tia Sáng vào năm 2021, số lượng xe điện trên thế giới được dự báo có thể đạt ít nhất 145 triệu chiếc vào năm 2030, so với khoảng 11 triệu chiếc trong năm trước thời điểm bài viết được công bố. Tuy nhiên, nhiều loại pin chưa được thiết kế để thuận tiện cho việc tái chế, khiến quá trình tháo dỡ, phân loại và thu hồi nguyên liệu gặp khó khăn về kỹ thuật và chi phí.\nMột hướng tái chế pin lithium-ion là sử dụng phương pháp thủy luyện. Các hợp chất chứa kim loại được chuyển vào dung dịch thông qua những phản ứng hóa học thích hợp. Sau đó, người ta có thể sử dụng các phương pháp kết tủa, chiết hoặc tinh chế để thu hồi từng thành phần có giá trị.\nTrong mô hình đơn giản, cobalt và nickel tồn tại trong dung dịch dưới dạng Co2+ và Ni2+. Hai ion này có thể tạo kết tủa hydroxide khi phản ứng với OH−. Lithium có thể được thu hồi dưới dạng lithium carbonate theo phản ứng 2Li+ + CO3^2− → Li2CO3↓.\nXét bốn quy trình giả định A, B, C và D, mỗi quy trình xử lý một lô vật liệu chứa 20 kg cobalt, 30 kg nickel và 10 kg lithium, tính theo khối lượng nguyên tố. Hiệu suất thu hồi là tỉ lệ khối lượng nguyên tố thu được so với khối lượng ban đầu. Cho Li = 7; C = 12; O = 16. Toàn bộ số liệu trong bảng và biểu đồ là giả định của ILP.\n[Bảng 2. Hiệu suất thu hồi kim loại và chi phí của bốn quy trình tái chế pin giả định — Quy trình | Hiệu suất thu hồi Co (%) | Hiệu suất thu hồi Ni (%) | Hiệu suất thu hồi Li (%) | Lượng nước sử dụng (L) | Chi phí (đơn vị): A | 90 | 85 | 70 | 800 | 5; B | 95 | 90 | 85 | 1000 | 7; C | 98 | 96 | 95 | 1400 | 10; D | 92 | 94 | 80 | 900 | 6.]\n[Hình 2. So sánh khối lượng cobalt, nickel và lithium thu hồi trong mô hình giả định: biểu đồ cột ghép (kg) theo quy trình, Co / Ni / Li thu hồi lần lượt A: 18 / 25,5 / 7; B: 19 / 27 / 8,5; C: 19,6 / 28,8 / 9,5; D: 18,4 / 28,2 / 8.]\nNguồn tham khảo: Tia Sáng: \"Pin của xe điện sẽ đi về đâu?\" (24/05/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần vật liệu, các quy trình thủy luyện, hiệu suất thu hồi, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Ni2+ + 2OH− → Ni(OH)2↓",
+    "Co2+ + 2OH− → Co(OH)2↓",
+    "Li+ + OH− → LiOH↓",
+    "2Li+ + CO3^2− → Li2CO3↓"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Toàn bộ lượng lithium thu hồi bằng quy trình B được chuyển thành Li2CO3 tinh khiết với hiệu suất chuyển hóa ở công đoạn này bằng 80%. Khối lượng Li2CO3 thực tế thu được gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE11KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 (Hóa học) — THU HỒI COBALT, NICKEL VÀ LITHIUM TỪ PIN XE ĐIỆN ĐÃ QUA SỬ DỤNG\nSự phát triển của phương tiện giao thông sử dụng động cơ điện làm gia tăng nhu cầu sản xuất và tái chế pin. Theo bài viết được giới thiệu trên Tia Sáng vào năm 2021, số lượng xe điện trên thế giới được dự báo có thể đạt ít nhất 145 triệu chiếc vào năm 2030, so với khoảng 11 triệu chiếc trong năm trước thời điểm bài viết được công bố. Tuy nhiên, nhiều loại pin chưa được thiết kế để thuận tiện cho việc tái chế, khiến quá trình tháo dỡ, phân loại và thu hồi nguyên liệu gặp khó khăn về kỹ thuật và chi phí.\nMột hướng tái chế pin lithium-ion là sử dụng phương pháp thủy luyện. Các hợp chất chứa kim loại được chuyển vào dung dịch thông qua những phản ứng hóa học thích hợp. Sau đó, người ta có thể sử dụng các phương pháp kết tủa, chiết hoặc tinh chế để thu hồi từng thành phần có giá trị.\nTrong mô hình đơn giản, cobalt và nickel tồn tại trong dung dịch dưới dạng Co2+ và Ni2+. Hai ion này có thể tạo kết tủa hydroxide khi phản ứng với OH−. Lithium có thể được thu hồi dưới dạng lithium carbonate theo phản ứng 2Li+ + CO3^2− → Li2CO3↓.\nXét bốn quy trình giả định A, B, C và D, mỗi quy trình xử lý một lô vật liệu chứa 20 kg cobalt, 30 kg nickel và 10 kg lithium, tính theo khối lượng nguyên tố. Hiệu suất thu hồi là tỉ lệ khối lượng nguyên tố thu được so với khối lượng ban đầu. Cho Li = 7; C = 12; O = 16. Toàn bộ số liệu trong bảng và biểu đồ là giả định của ILP.\n[Bảng 2. Hiệu suất thu hồi kim loại và chi phí của bốn quy trình tái chế pin giả định — Quy trình | Hiệu suất thu hồi Co (%) | Hiệu suất thu hồi Ni (%) | Hiệu suất thu hồi Li (%) | Lượng nước sử dụng (L) | Chi phí (đơn vị): A | 90 | 85 | 70 | 800 | 5; B | 95 | 90 | 85 | 1000 | 7; C | 98 | 96 | 95 | 1400 | 10; D | 92 | 94 | 80 | 900 | 6.]\n[Hình 2. So sánh khối lượng cobalt, nickel và lithium thu hồi trong mô hình giả định: biểu đồ cột ghép (kg) theo quy trình, Co / Ni / Li thu hồi lần lượt A: 18 / 25,5 / 7; B: 19 / 27 / 8,5; C: 19,6 / 28,8 / 9,5; D: 18,4 / 28,2 / 8.]\nNguồn tham khảo: Tia Sáng: \"Pin của xe điện sẽ đi về đâu?\" (24/05/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần vật liệu, các quy trình thủy luyện, hiệu suất thu hồi, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "44,93 kg."
+    },
+    {
+     "label": "B",
+     "text": "71,89 kg."
+    },
+    {
+     "label": "C",
+     "text": "35,94 kg."
+    },
+    {
+     "label": "D",
+     "text": "17,97 kg."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà máy cần lựa chọn một trong bốn quy trình tái chế ở Bảng 2. Hiệu suất thu hồi của mỗi nguyên tố có thể thấp hơn giá trị danh định tối đa 2 điểm phần trăm. Lượng nước sử dụng thực tế có thể cao hơn giá trị trong bảng tối đa 10%. Các sai số được xét độc lập; khối lượng nguyên tố ban đầu và chi phí được coi là chính xác. Quy trình phải bảo đảm trong mọi trường hợp sai số cho phép: tổng khối lượng cobalt, nickel và lithium thu hồi không nhỏ hơn 53 kg; khối lượng lithium thu hồi không nhỏ hơn 8 kg; lượng nước sử dụng không vượt quá 1150 L; chi phí không vượt quá 8 đơn vị. Quy trình nào đáp ứng đồng thời cả bốn yêu cầu?",
+   "code": "DRIVE50DE11KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 (Hóa học) — THU HỒI COBALT, NICKEL VÀ LITHIUM TỪ PIN XE ĐIỆN ĐÃ QUA SỬ DỤNG\nSự phát triển của phương tiện giao thông sử dụng động cơ điện làm gia tăng nhu cầu sản xuất và tái chế pin. Theo bài viết được giới thiệu trên Tia Sáng vào năm 2021, số lượng xe điện trên thế giới được dự báo có thể đạt ít nhất 145 triệu chiếc vào năm 2030, so với khoảng 11 triệu chiếc trong năm trước thời điểm bài viết được công bố. Tuy nhiên, nhiều loại pin chưa được thiết kế để thuận tiện cho việc tái chế, khiến quá trình tháo dỡ, phân loại và thu hồi nguyên liệu gặp khó khăn về kỹ thuật và chi phí.\nMột hướng tái chế pin lithium-ion là sử dụng phương pháp thủy luyện. Các hợp chất chứa kim loại được chuyển vào dung dịch thông qua những phản ứng hóa học thích hợp. Sau đó, người ta có thể sử dụng các phương pháp kết tủa, chiết hoặc tinh chế để thu hồi từng thành phần có giá trị.\nTrong mô hình đơn giản, cobalt và nickel tồn tại trong dung dịch dưới dạng Co2+ và Ni2+. Hai ion này có thể tạo kết tủa hydroxide khi phản ứng với OH−. Lithium có thể được thu hồi dưới dạng lithium carbonate theo phản ứng 2Li+ + CO3^2− → Li2CO3↓.\nXét bốn quy trình giả định A, B, C và D, mỗi quy trình xử lý một lô vật liệu chứa 20 kg cobalt, 30 kg nickel và 10 kg lithium, tính theo khối lượng nguyên tố. Hiệu suất thu hồi là tỉ lệ khối lượng nguyên tố thu được so với khối lượng ban đầu. Cho Li = 7; C = 12; O = 16. Toàn bộ số liệu trong bảng và biểu đồ là giả định của ILP.\n[Bảng 2. Hiệu suất thu hồi kim loại và chi phí của bốn quy trình tái chế pin giả định — Quy trình | Hiệu suất thu hồi Co (%) | Hiệu suất thu hồi Ni (%) | Hiệu suất thu hồi Li (%) | Lượng nước sử dụng (L) | Chi phí (đơn vị): A | 90 | 85 | 70 | 800 | 5; B | 95 | 90 | 85 | 1000 | 7; C | 98 | 96 | 95 | 1400 | 10; D | 92 | 94 | 80 | 900 | 6.]\n[Hình 2. So sánh khối lượng cobalt, nickel và lithium thu hồi trong mô hình giả định: biểu đồ cột ghép (kg) theo quy trình, Co / Ni / Li thu hồi lần lượt A: 18 / 25,5 / 7; B: 19 / 27 / 8,5; C: 19,6 / 28,8 / 9,5; D: 18,4 / 28,2 / 8.]\nNguồn tham khảo: Tia Sáng: \"Pin của xe điện sẽ đi về đâu?\" (24/05/2021). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần vật liệu, các quy trình thủy luyện, hiệu suất thu hồi, bảng và biểu đồ là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quy trình D."
+    },
+    {
+     "label": "B",
+     "text": "Quy trình A."
+    },
+    {
+     "label": "C",
+     "text": "Quy trình C."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình B."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, cơ chế trực tiếp làm giảm nồng độ Pb2+ và Cu2+ trong mô hình xử lý nước là gì?",
+   "code": "DRIVE50DE11KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 (Hóa học) — HẤP PHỤ ION KIM LOẠI NẶNG BẰNG VẬT LIỆU OXIDE SẮT TRONG XỬ LÝ NƯỚC\nSự phát triển của công nghệ xử lý nước đang góp phần giải quyết những thách thức liên quan đến ô nhiễm và khai thác tài nguyên nước. Theo bài viết được giới thiệu trên Tia Sáng, tổ chức StartUs Insights đã phân tích gần 4000 công ty khởi nghiệp hoạt động trong lĩnh vực nước để xác định các xu hướng công nghệ nổi bật. Trong số những giải pháp xử lý nước được đề cập có việc sử dụng các hạt oxide sắt để hấp phụ kim loại nặng.\nHấp phụ là quá trình các tiểu phân tập trung trên bề mặt vật liệu. Các nhóm chức trên bề mặt oxide sắt có thể tương tác với ion kim loại trong dung dịch. Hiệu quả hấp phụ phụ thuộc vào diện tích bề mặt, đặc điểm của ion, độ pH và sự cạnh tranh giữa các chất hòa tan. Quá trình hấp phụ không nhất thiết làm thay đổi số oxi hóa của ion kim loại.\nXét một mô hình xử lý 10 L nước chứa ion Pb2+ và Cu2+ với nồng độ ban đầu lần lượt bằng 20 mg/L và 30 mg/L. Bốn phương án P, Q, R và S sử dụng những lượng vật liệu hấp phụ khác nhau. Thể tích dung dịch được coi là không đổi trong quá trình xử lý.\nDung lượng hấp phụ chung q được xác định bằng tổng khối lượng hai kim loại bị loại khỏi dung dịch chia cho khối lượng vật liệu hấp phụ, tính bằng mg/g. Mô hình giả định sự giảm nồng độ ion chỉ do hấp phụ, không có kết tủa hoặc phản ứng phụ. Toàn bộ số liệu khảo sát dưới đây là giả định của ILP.\n[Bảng 3. Hiệu quả xử lý ion kim loại bằng bốn phương án hấp phụ giả định — Phương án | Khối lượng vật liệu (g) | Nồng độ Pb2+ còn lại (mg/L) | Nồng độ Cu2+ còn lại (mg/L) | Chi phí (đơn vị): P | 10 | 5,0 | 9,0 | 3; Q | 15 | 2,0 | 4,0 | 5; R | 25 | 0,5 | 1,0 | 9; S | 20 | 1,0 | 2,5 | 7.]\n[Hình 3. So sánh hiệu suất loại bỏ Pb2+ và Cu2+ trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất loại bỏ Pb2+ / Cu2+ lần lượt P: 75 / 70; Q: 90 / 86,67; R: 97,5 / 96,67; S: 95 / 91,67.]\nNguồn tham khảo: Tia Sáng: \"8 xu hướng công nghệ quản lý nước trên thế giới\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần nước, các phương án hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chuyển các ion thành kim loại bằng điện phân."
+    },
+    {
+     "label": "B",
+     "text": "Phân hủy các ion bằng phản ứng nhiệt."
+    },
+    {
+     "label": "C",
+     "text": "Giữ các ion trên bề mặt vật liệu hấp phụ."
+    },
+    {
+     "label": "D",
+     "text": "Chuyển các ion thành chất khí dễ bay hơi."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi sử dụng phương án P, khối lượng Cu2+ được loại bỏ khỏi 10 L nước bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 (Hóa học) — HẤP PHỤ ION KIM LOẠI NẶNG BẰNG VẬT LIỆU OXIDE SẮT TRONG XỬ LÝ NƯỚC\nSự phát triển của công nghệ xử lý nước đang góp phần giải quyết những thách thức liên quan đến ô nhiễm và khai thác tài nguyên nước. Theo bài viết được giới thiệu trên Tia Sáng, tổ chức StartUs Insights đã phân tích gần 4000 công ty khởi nghiệp hoạt động trong lĩnh vực nước để xác định các xu hướng công nghệ nổi bật. Trong số những giải pháp xử lý nước được đề cập có việc sử dụng các hạt oxide sắt để hấp phụ kim loại nặng.\nHấp phụ là quá trình các tiểu phân tập trung trên bề mặt vật liệu. Các nhóm chức trên bề mặt oxide sắt có thể tương tác với ion kim loại trong dung dịch. Hiệu quả hấp phụ phụ thuộc vào diện tích bề mặt, đặc điểm của ion, độ pH và sự cạnh tranh giữa các chất hòa tan. Quá trình hấp phụ không nhất thiết làm thay đổi số oxi hóa của ion kim loại.\nXét một mô hình xử lý 10 L nước chứa ion Pb2+ và Cu2+ với nồng độ ban đầu lần lượt bằng 20 mg/L và 30 mg/L. Bốn phương án P, Q, R và S sử dụng những lượng vật liệu hấp phụ khác nhau. Thể tích dung dịch được coi là không đổi trong quá trình xử lý.\nDung lượng hấp phụ chung q được xác định bằng tổng khối lượng hai kim loại bị loại khỏi dung dịch chia cho khối lượng vật liệu hấp phụ, tính bằng mg/g. Mô hình giả định sự giảm nồng độ ion chỉ do hấp phụ, không có kết tủa hoặc phản ứng phụ. Toàn bộ số liệu khảo sát dưới đây là giả định của ILP.\n[Bảng 3. Hiệu quả xử lý ion kim loại bằng bốn phương án hấp phụ giả định — Phương án | Khối lượng vật liệu (g) | Nồng độ Pb2+ còn lại (mg/L) | Nồng độ Cu2+ còn lại (mg/L) | Chi phí (đơn vị): P | 10 | 5,0 | 9,0 | 3; Q | 15 | 2,0 | 4,0 | 5; R | 25 | 0,5 | 1,0 | 9; S | 20 | 1,0 | 2,5 | 7.]\n[Hình 3. So sánh hiệu suất loại bỏ Pb2+ và Cu2+ trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất loại bỏ Pb2+ / Cu2+ lần lượt P: 75 / 70; Q: 90 / 86,67; R: 97,5 / 96,67; S: 95 / 91,67.]\nNguồn tham khảo: Tia Sáng: \"8 xu hướng công nghệ quản lý nước trên thế giới\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần nước, các phương án hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "210 mg."
+    },
+    {
+     "label": "B",
+     "text": "90 mg."
+    },
+    {
+     "label": "C",
+     "text": "300 mg."
+    },
+    {
+     "label": "D",
+     "text": "150 mg."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một hệ thống xử lý 10 L nước chứa Pb2+ và Cu2+ có nồng độ ban đầu lần lượt là 20 mg/L và 30 mg/L. Hệ thống sử dụng vật liệu hấp phụ theo phương án P ở giai đoạn thứ nhất, sau đó tiếp tục xử lý bằng phương án Q ở giai đoạn thứ hai. Mỗi giai đoạn loại bỏ từng ion theo đúng tỉ lệ phần trăm tương ứng trong Hình 3, tính trên lượng ion có mặt ở đầu giai đoạn đó. Theo Bảng 3, phương án P làm nồng độ Pb2+ giảm từ 20 xuống 5 mg/L và Cu2+ giảm từ 30 xuống 9 mg/L; phương án Q làm nồng độ Pb2+ giảm từ 20 xuống 2 mg/L và Cu2+ giảm từ 30 xuống 4 mg/L. Coi thể tích nước không đổi và quá trình chỉ xảy ra hấp phụ, không có phản ứng phụ. Cho nguyên tử khối Pb = 207,2; Cu = 63,5. Khối lượng mol tương ứng là 207,2 g/mol và 63,5 g/mol. Dung lượng hấp phụ chung được tính bằng tổng khối lượng kim loại bị loại bỏ chia cho tổng khối lượng vật liệu sử dụng.",
+   "code": "DRIVE50DE11KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 (Hóa học) — HẤP PHỤ ION KIM LOẠI NẶNG BẰNG VẬT LIỆU OXIDE SẮT TRONG XỬ LÝ NƯỚC\nSự phát triển của công nghệ xử lý nước đang góp phần giải quyết những thách thức liên quan đến ô nhiễm và khai thác tài nguyên nước. Theo bài viết được giới thiệu trên Tia Sáng, tổ chức StartUs Insights đã phân tích gần 4000 công ty khởi nghiệp hoạt động trong lĩnh vực nước để xác định các xu hướng công nghệ nổi bật. Trong số những giải pháp xử lý nước được đề cập có việc sử dụng các hạt oxide sắt để hấp phụ kim loại nặng.\nHấp phụ là quá trình các tiểu phân tập trung trên bề mặt vật liệu. Các nhóm chức trên bề mặt oxide sắt có thể tương tác với ion kim loại trong dung dịch. Hiệu quả hấp phụ phụ thuộc vào diện tích bề mặt, đặc điểm của ion, độ pH và sự cạnh tranh giữa các chất hòa tan. Quá trình hấp phụ không nhất thiết làm thay đổi số oxi hóa của ion kim loại.\nXét một mô hình xử lý 10 L nước chứa ion Pb2+ và Cu2+ với nồng độ ban đầu lần lượt bằng 20 mg/L và 30 mg/L. Bốn phương án P, Q, R và S sử dụng những lượng vật liệu hấp phụ khác nhau. Thể tích dung dịch được coi là không đổi trong quá trình xử lý.\nDung lượng hấp phụ chung q được xác định bằng tổng khối lượng hai kim loại bị loại khỏi dung dịch chia cho khối lượng vật liệu hấp phụ, tính bằng mg/g. Mô hình giả định sự giảm nồng độ ion chỉ do hấp phụ, không có kết tủa hoặc phản ứng phụ. Toàn bộ số liệu khảo sát dưới đây là giả định của ILP.\n[Bảng 3. Hiệu quả xử lý ion kim loại bằng bốn phương án hấp phụ giả định — Phương án | Khối lượng vật liệu (g) | Nồng độ Pb2+ còn lại (mg/L) | Nồng độ Cu2+ còn lại (mg/L) | Chi phí (đơn vị): P | 10 | 5,0 | 9,0 | 3; Q | 15 | 2,0 | 4,0 | 5; R | 25 | 0,5 | 1,0 | 9; S | 20 | 1,0 | 2,5 | 7.]\n[Hình 3. So sánh hiệu suất loại bỏ Pb2+ và Cu2+ trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất loại bỏ Pb2+ / Cu2+ lần lượt P: 75 / 70; Q: 90 / 86,67; R: 97,5 / 96,67; S: 95 / 91,67.]\nNguồn tham khảo: Tia Sáng: \"8 xu hướng công nghệ quản lý nước trên thế giới\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần nước, các phương án hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Sau giai đoạn P, khối lượng Pb2+ còn lại là 50 mg và khối lượng Cu2+ còn lại là 90 mg.",
+    "Sau cả hai giai đoạn, khối lượng Pb2+ và Cu2+ còn lại lần lượt là 5 mg và 12 mg.",
+    "Tổng lượng chất của hai ion còn lại sau hai giai đoạn xấp xỉ 0,213 mmol.",
+    "Dung lượng hấp phụ chung của cả hai giai đoạn là 18,32 mg/g."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống xử lý 10 L nước chứa Pb2+ và Cu2+ có nồng độ ban đầu lần lượt là 20 mg/L và 30 mg/L. Hệ thống lần lượt sử dụng vật liệu hấp phụ theo phương án P rồi phương án Q. Theo Bảng 3, ở giai đoạn P, nồng độ Pb2+ giảm từ 20 xuống 5 mg/L và Cu2+ giảm từ 30 xuống 9 mg/L. Ở giai đoạn Q, tỉ lệ nồng độ còn lại tương ứng là 2/20 đối với Pb2+ và 4/30 đối với Cu2+. Mỗi tỉ lệ được áp dụng trên nồng độ ở đầu giai đoạn tương ứng. Coi thể tích không đổi, không có phản ứng phụ. Cho khối lượng mol của Pb là 207,2 g/mol và Cu là 63,5 g/mol. Tổng số mol ion kim loại đã bị loại khỏi nước sau hai giai đoạn bằng bao nhiêu? Kết quả tính bằng mmol và làm tròn đến ba chữ số thập phân.",
+   "code": "DRIVE50DE11KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 (Hóa học) — HẤP PHỤ ION KIM LOẠI NẶNG BẰNG VẬT LIỆU OXIDE SẮT TRONG XỬ LÝ NƯỚC\nSự phát triển của công nghệ xử lý nước đang góp phần giải quyết những thách thức liên quan đến ô nhiễm và khai thác tài nguyên nước. Theo bài viết được giới thiệu trên Tia Sáng, tổ chức StartUs Insights đã phân tích gần 4000 công ty khởi nghiệp hoạt động trong lĩnh vực nước để xác định các xu hướng công nghệ nổi bật. Trong số những giải pháp xử lý nước được đề cập có việc sử dụng các hạt oxide sắt để hấp phụ kim loại nặng.\nHấp phụ là quá trình các tiểu phân tập trung trên bề mặt vật liệu. Các nhóm chức trên bề mặt oxide sắt có thể tương tác với ion kim loại trong dung dịch. Hiệu quả hấp phụ phụ thuộc vào diện tích bề mặt, đặc điểm của ion, độ pH và sự cạnh tranh giữa các chất hòa tan. Quá trình hấp phụ không nhất thiết làm thay đổi số oxi hóa của ion kim loại.\nXét một mô hình xử lý 10 L nước chứa ion Pb2+ và Cu2+ với nồng độ ban đầu lần lượt bằng 20 mg/L và 30 mg/L. Bốn phương án P, Q, R và S sử dụng những lượng vật liệu hấp phụ khác nhau. Thể tích dung dịch được coi là không đổi trong quá trình xử lý.\nDung lượng hấp phụ chung q được xác định bằng tổng khối lượng hai kim loại bị loại khỏi dung dịch chia cho khối lượng vật liệu hấp phụ, tính bằng mg/g. Mô hình giả định sự giảm nồng độ ion chỉ do hấp phụ, không có kết tủa hoặc phản ứng phụ. Toàn bộ số liệu khảo sát dưới đây là giả định của ILP.\n[Bảng 3. Hiệu quả xử lý ion kim loại bằng bốn phương án hấp phụ giả định — Phương án | Khối lượng vật liệu (g) | Nồng độ Pb2+ còn lại (mg/L) | Nồng độ Cu2+ còn lại (mg/L) | Chi phí (đơn vị): P | 10 | 5,0 | 9,0 | 3; Q | 15 | 2,0 | 4,0 | 5; R | 25 | 0,5 | 1,0 | 9; S | 20 | 1,0 | 2,5 | 7.]\n[Hình 3. So sánh hiệu suất loại bỏ Pb2+ và Cu2+ trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất loại bỏ Pb2+ / Cu2+ lần lượt P: 75 / 70; Q: 90 / 86,67; R: 97,5 / 96,67; S: 95 / 91,67.]\nNguồn tham khảo: Tia Sáng: \"8 xu hướng công nghệ quản lý nước trên thế giới\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần nước, các phương án hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5,690 mmol."
+    },
+    {
+     "label": "B",
+     "text": "4,535 mmol."
+    },
+    {
+     "label": "C",
+     "text": "5,477 mmol."
+    },
+    {
+     "label": "D",
+     "text": "4,724 mmol."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn phương án hấp phụ ở Bảng 3 để xử lý 10 L nước chứa Pb2+ và Cu2+, có nồng độ ban đầu lần lượt là 20 mg/L và 30 mg/L. Nồng độ thực tế của mỗi ion sau xử lý có thể cao hơn giá trị ghi nhận tối đa 0,5 mg/L; khối lượng vật liệu hấp phụ thực tế có thể cao hơn giá trị danh định tối đa 5%. Các sai số độc lập, thể tích nước và chi phí được coi là chính xác. Trong trường hợp bất lợi nhất, dung lượng hấp phụ chung được tính bằng khối lượng kim loại bị loại bỏ nhỏ nhất chia cho khối lượng vật liệu lớn nhất. Mô hình phải đồng thời bảo đảm: Pb2+ còn lại không quá 2,5 mg/L; Cu2+ còn lại không quá 4,5 mg/L; dung lượng hấp phụ chung không nhỏ hơn 26 mg/g; chi phí không vượt quá 8 đơn vị. Các giới hạn này là giả định của ILP, không phải tiêu chuẩn chất lượng nước thực tế. Phương án nào đáp ứng đồng thời cả bốn yêu cầu?",
+   "code": "DRIVE50DE11KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 (Hóa học) — HẤP PHỤ ION KIM LOẠI NẶNG BẰNG VẬT LIỆU OXIDE SẮT TRONG XỬ LÝ NƯỚC\nSự phát triển của công nghệ xử lý nước đang góp phần giải quyết những thách thức liên quan đến ô nhiễm và khai thác tài nguyên nước. Theo bài viết được giới thiệu trên Tia Sáng, tổ chức StartUs Insights đã phân tích gần 4000 công ty khởi nghiệp hoạt động trong lĩnh vực nước để xác định các xu hướng công nghệ nổi bật. Trong số những giải pháp xử lý nước được đề cập có việc sử dụng các hạt oxide sắt để hấp phụ kim loại nặng.\nHấp phụ là quá trình các tiểu phân tập trung trên bề mặt vật liệu. Các nhóm chức trên bề mặt oxide sắt có thể tương tác với ion kim loại trong dung dịch. Hiệu quả hấp phụ phụ thuộc vào diện tích bề mặt, đặc điểm của ion, độ pH và sự cạnh tranh giữa các chất hòa tan. Quá trình hấp phụ không nhất thiết làm thay đổi số oxi hóa của ion kim loại.\nXét một mô hình xử lý 10 L nước chứa ion Pb2+ và Cu2+ với nồng độ ban đầu lần lượt bằng 20 mg/L và 30 mg/L. Bốn phương án P, Q, R và S sử dụng những lượng vật liệu hấp phụ khác nhau. Thể tích dung dịch được coi là không đổi trong quá trình xử lý.\nDung lượng hấp phụ chung q được xác định bằng tổng khối lượng hai kim loại bị loại khỏi dung dịch chia cho khối lượng vật liệu hấp phụ, tính bằng mg/g. Mô hình giả định sự giảm nồng độ ion chỉ do hấp phụ, không có kết tủa hoặc phản ứng phụ. Toàn bộ số liệu khảo sát dưới đây là giả định của ILP.\n[Bảng 3. Hiệu quả xử lý ion kim loại bằng bốn phương án hấp phụ giả định — Phương án | Khối lượng vật liệu (g) | Nồng độ Pb2+ còn lại (mg/L) | Nồng độ Cu2+ còn lại (mg/L) | Chi phí (đơn vị): P | 10 | 5,0 | 9,0 | 3; Q | 15 | 2,0 | 4,0 | 5; R | 25 | 0,5 | 1,0 | 9; S | 20 | 1,0 | 2,5 | 7.]\n[Hình 3. So sánh hiệu suất loại bỏ Pb2+ và Cu2+ trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất loại bỏ Pb2+ / Cu2+ lần lượt P: 75 / 70; Q: 90 / 86,67; R: 97,5 / 96,67; S: 95 / 91,67.]\nNguồn tham khảo: Tia Sáng: \"8 xu hướng công nghệ quản lý nước trên thế giới\" (25/10/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; thành phần nước, các phương án hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thực nghiệm của bài báo. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án P."
+    },
+    {
+     "label": "B",
+     "text": "Phương án R."
+    },
+    {
+     "label": "C",
+     "text": "Phương án Q."
+    },
+    {
+     "label": "D",
+     "text": "Phương án S."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi tiếp nhận mRNA từ vắc-xin, cấu trúc nào trong tế bào trực tiếp tham gia tổng hợp protein kháng nguyên?",
+   "code": "DRIVE50DE11KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 (Sinh học) — VẮC-XIN mRNA THẾ HỆ MỚI VÀ KHẢ NĂNG KÍCH THÍCH ĐÁP ỨNG MIỄN DỊCH CHỐNG HIV\nHIV là virus gây suy giảm miễn dịch ở người, có khả năng biến đổi và né tránh nhiều cơ chế bảo vệ của hệ miễn dịch. Một trong những hướng nghiên cứu vắc-xin hiện nay là sử dụng công nghệ mRNA để đưa thông tin di truyền mã hóa kháng nguyên vào tế bào. Sau khi tiếp nhận mRNA, tế bào sử dụng bộ máy dịch mã để tổng hợp protein kháng nguyên, từ đó kích thích hệ miễn dịch nhận diện và tạo đáp ứng đặc hiệu. Công nghệ này cho phép điều chỉnh cách trình bày kháng nguyên nhằm cải thiện khả năng nhận diện của tế bào miễn dịch.\nTheo bài viết trên Tia Sáng ngày 14/08/2025, một thử nghiệm vắc-xin mRNA phòng HIV được tiến hành trên 108 người trưởng thành khỏe mạnh, trong độ tuổi từ 18 đến 55. Người tham gia được tiêm ba mũi. Nhóm nghiên cứu so sánh hai cách trình bày protein vỏ bọc của HIV: dạng protein được gắn trên màng và dạng protein tự do. Kết quả cho thấy 80% người nhận vắc-xin dạng protein gắn màng tạo được kháng thể có khả năng ngăn protein vỏ bọc, trong khi tỉ lệ này ở nhóm nhận dạng tự do chỉ là 4%. Có bảy người tham gia xuất hiện triệu chứng nổi mề đay.\nViệc gắn protein lên màng có thể giúp kháng nguyên được trình bày theo cấu trúc không gian và cách sắp xếp phù hợp hơn với quá trình nhận diện của tế bào B. Khi được hoạt hóa, tế bào B có thể biệt hóa thành tương bào sản xuất kháng thể và tế bào B nhớ. Tuy nhiên, sự xuất hiện của kháng thể trong thử nghiệm chưa đồng nghĩa với việc người tham gia đã được bảo vệ hoàn toàn khỏi nguy cơ nhiễm HIV.\nĐể khảo sát phương án tổ chức một nghiên cứu tiếp theo, ILP xây dựng mô hình giả định sử dụng hai tỉ lệ đáp ứng kháng thể 80% và 4% làm xác suất đáp ứng dự kiến. Chi phí mỗi người tham gia được quy đổi thành đơn vị giả định. Các số liệu trong bảng và biểu đồ dưới đây không phải dữ liệu phân nhóm thực tế của nghiên cứu được công bố.\n[Bảng 1. Tỉ lệ đáp ứng và chi phí trong mô hình nghiên cứu giả định — Dạng kháng nguyên | Số người mô hình | Số người đáp ứng dự kiến | Tỉ lệ đáp ứng (%) | Chi phí/người (đơn vị): Protein gắn màng | 50 | 40 | 80 | 1,2; Protein tự do | 50 | 2 | 4 | 0,8.]\n[Hình 1. So sánh tỉ lệ đáp ứng kháng thể giữa hai dạng kháng nguyên: biểu đồ cột tỉ lệ đáp ứng (%), protein gắn màng 80%, protein tự do 4%.]\nNguồn tham khảo: Tia Sáng: \"Vắc-xin mRNA phòng HIV tạo phản ứng miễn dịch mạnh ở người\" (14/08/2025). Bảng, biểu đồ và mô hình chi phí là số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ribosome."
+    },
+    {
+     "label": "B",
+     "text": "Lysosome."
+    },
+    {
+     "label": "C",
+     "text": "Màng sinh chất."
+    },
+    {
+     "label": "D",
+     "text": "Trung thể."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh cho rằng protein gắn màng có khả năng kích thích đáp ứng kháng thể tốt hơn protein tự do vì hai dạng này được trình bày khác nhau trước hệ miễn dịch. Kết quả nào trong ngữ liệu hỗ trợ trực tiếp nhất cho nhận định trên?",
+   "code": "DRIVE50DE11KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 (Sinh học) — VẮC-XIN mRNA THẾ HỆ MỚI VÀ KHẢ NĂNG KÍCH THÍCH ĐÁP ỨNG MIỄN DỊCH CHỐNG HIV\nHIV là virus gây suy giảm miễn dịch ở người, có khả năng biến đổi và né tránh nhiều cơ chế bảo vệ của hệ miễn dịch. Một trong những hướng nghiên cứu vắc-xin hiện nay là sử dụng công nghệ mRNA để đưa thông tin di truyền mã hóa kháng nguyên vào tế bào. Sau khi tiếp nhận mRNA, tế bào sử dụng bộ máy dịch mã để tổng hợp protein kháng nguyên, từ đó kích thích hệ miễn dịch nhận diện và tạo đáp ứng đặc hiệu. Công nghệ này cho phép điều chỉnh cách trình bày kháng nguyên nhằm cải thiện khả năng nhận diện của tế bào miễn dịch.\nTheo bài viết trên Tia Sáng ngày 14/08/2025, một thử nghiệm vắc-xin mRNA phòng HIV được tiến hành trên 108 người trưởng thành khỏe mạnh, trong độ tuổi từ 18 đến 55. Người tham gia được tiêm ba mũi. Nhóm nghiên cứu so sánh hai cách trình bày protein vỏ bọc của HIV: dạng protein được gắn trên màng và dạng protein tự do. Kết quả cho thấy 80% người nhận vắc-xin dạng protein gắn màng tạo được kháng thể có khả năng ngăn protein vỏ bọc, trong khi tỉ lệ này ở nhóm nhận dạng tự do chỉ là 4%. Có bảy người tham gia xuất hiện triệu chứng nổi mề đay.\nViệc gắn protein lên màng có thể giúp kháng nguyên được trình bày theo cấu trúc không gian và cách sắp xếp phù hợp hơn với quá trình nhận diện của tế bào B. Khi được hoạt hóa, tế bào B có thể biệt hóa thành tương bào sản xuất kháng thể và tế bào B nhớ. Tuy nhiên, sự xuất hiện của kháng thể trong thử nghiệm chưa đồng nghĩa với việc người tham gia đã được bảo vệ hoàn toàn khỏi nguy cơ nhiễm HIV.\nĐể khảo sát phương án tổ chức một nghiên cứu tiếp theo, ILP xây dựng mô hình giả định sử dụng hai tỉ lệ đáp ứng kháng thể 80% và 4% làm xác suất đáp ứng dự kiến. Chi phí mỗi người tham gia được quy đổi thành đơn vị giả định. Các số liệu trong bảng và biểu đồ dưới đây không phải dữ liệu phân nhóm thực tế của nghiên cứu được công bố.\n[Bảng 1. Tỉ lệ đáp ứng và chi phí trong mô hình nghiên cứu giả định — Dạng kháng nguyên | Số người mô hình | Số người đáp ứng dự kiến | Tỉ lệ đáp ứng (%) | Chi phí/người (đơn vị): Protein gắn màng | 50 | 40 | 80 | 1,2; Protein tự do | 50 | 2 | 4 | 0,8.]\n[Hình 1. So sánh tỉ lệ đáp ứng kháng thể giữa hai dạng kháng nguyên: biểu đồ cột tỉ lệ đáp ứng (%), protein gắn màng 80%, protein tự do 4%.]\nNguồn tham khảo: Tia Sáng: \"Vắc-xin mRNA phòng HIV tạo phản ứng miễn dịch mạnh ở người\" (14/08/2025). Bảng, biểu đồ và mô hình chi phí là số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thử nghiệm được thực hiện trên những người từ 18 đến 55 tuổi."
+    },
+    {
+     "label": "B",
+     "text": "Mỗi người tham gia được tiêm ba mũi vắc-xin."
+    },
+    {
+     "label": "C",
+     "text": "Tỉ lệ đáp ứng kháng thể ở hai nhóm lần lượt là 80% và 4%."
+    },
+    {
+     "label": "D",
+     "text": "Có bảy người tham gia xuất hiện triệu chứng nổi mề đay."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE11KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 (Sinh học) — VẮC-XIN mRNA THẾ HỆ MỚI VÀ KHẢ NĂNG KÍCH THÍCH ĐÁP ỨNG MIỄN DỊCH CHỐNG HIV\nHIV là virus gây suy giảm miễn dịch ở người, có khả năng biến đổi và né tránh nhiều cơ chế bảo vệ của hệ miễn dịch. Một trong những hướng nghiên cứu vắc-xin hiện nay là sử dụng công nghệ mRNA để đưa thông tin di truyền mã hóa kháng nguyên vào tế bào. Sau khi tiếp nhận mRNA, tế bào sử dụng bộ máy dịch mã để tổng hợp protein kháng nguyên, từ đó kích thích hệ miễn dịch nhận diện và tạo đáp ứng đặc hiệu. Công nghệ này cho phép điều chỉnh cách trình bày kháng nguyên nhằm cải thiện khả năng nhận diện của tế bào miễn dịch.\nTheo bài viết trên Tia Sáng ngày 14/08/2025, một thử nghiệm vắc-xin mRNA phòng HIV được tiến hành trên 108 người trưởng thành khỏe mạnh, trong độ tuổi từ 18 đến 55. Người tham gia được tiêm ba mũi. Nhóm nghiên cứu so sánh hai cách trình bày protein vỏ bọc của HIV: dạng protein được gắn trên màng và dạng protein tự do. Kết quả cho thấy 80% người nhận vắc-xin dạng protein gắn màng tạo được kháng thể có khả năng ngăn protein vỏ bọc, trong khi tỉ lệ này ở nhóm nhận dạng tự do chỉ là 4%. Có bảy người tham gia xuất hiện triệu chứng nổi mề đay.\nViệc gắn protein lên màng có thể giúp kháng nguyên được trình bày theo cấu trúc không gian và cách sắp xếp phù hợp hơn với quá trình nhận diện của tế bào B. Khi được hoạt hóa, tế bào B có thể biệt hóa thành tương bào sản xuất kháng thể và tế bào B nhớ. Tuy nhiên, sự xuất hiện của kháng thể trong thử nghiệm chưa đồng nghĩa với việc người tham gia đã được bảo vệ hoàn toàn khỏi nguy cơ nhiễm HIV.\nĐể khảo sát phương án tổ chức một nghiên cứu tiếp theo, ILP xây dựng mô hình giả định sử dụng hai tỉ lệ đáp ứng kháng thể 80% và 4% làm xác suất đáp ứng dự kiến. Chi phí mỗi người tham gia được quy đổi thành đơn vị giả định. Các số liệu trong bảng và biểu đồ dưới đây không phải dữ liệu phân nhóm thực tế của nghiên cứu được công bố.\n[Bảng 1. Tỉ lệ đáp ứng và chi phí trong mô hình nghiên cứu giả định — Dạng kháng nguyên | Số người mô hình | Số người đáp ứng dự kiến | Tỉ lệ đáp ứng (%) | Chi phí/người (đơn vị): Protein gắn màng | 50 | 40 | 80 | 1,2; Protein tự do | 50 | 2 | 4 | 0,8.]\n[Hình 1. So sánh tỉ lệ đáp ứng kháng thể giữa hai dạng kháng nguyên: biểu đồ cột tỉ lệ đáp ứng (%), protein gắn màng 80%, protein tự do 4%.]\nNguồn tham khảo: Tia Sáng: \"Vắc-xin mRNA phòng HIV tạo phản ứng miễn dịch mạnh ở người\" (14/08/2025). Bảng, biểu đồ và mô hình chi phí là số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Vắc-xin mRNA cung cấp thông tin để tế bào tổng hợp protein kháng nguyên thay vì trực tiếp cung cấp kháng thể đặc hiệu.",
+    "Tỉ lệ đáp ứng kháng thể của dạng protein gắn màng cao hơn dạng protein tự do 20 điểm phần trăm.",
+    "Nếu tăng số người trong nhóm sử dụng protein tự do từ 50 lên 100 người và giữ nguyên tỉ lệ đáp ứng, số người đáp ứng dự kiến tăng từ 2 lên 4 người.",
+    "Tỉ lệ đáp ứng kháng thể 80% chứng minh vắc-xin dạng protein gắn màng có hiệu quả phòng nhiễm HIV chính xác bằng 80%."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình ở Bảng 1, giả sử chuyển 25 người từ nhóm sử dụng protein tự do sang nhóm sử dụng protein gắn màng, tổng số người tham gia vẫn giữ nguyên. Nếu tỉ lệ đáp ứng của mỗi dạng không thay đổi, tổng số người đáp ứng kháng thể dự kiến tăng thêm bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 (Sinh học) — VẮC-XIN mRNA THẾ HỆ MỚI VÀ KHẢ NĂNG KÍCH THÍCH ĐÁP ỨNG MIỄN DỊCH CHỐNG HIV\nHIV là virus gây suy giảm miễn dịch ở người, có khả năng biến đổi và né tránh nhiều cơ chế bảo vệ của hệ miễn dịch. Một trong những hướng nghiên cứu vắc-xin hiện nay là sử dụng công nghệ mRNA để đưa thông tin di truyền mã hóa kháng nguyên vào tế bào. Sau khi tiếp nhận mRNA, tế bào sử dụng bộ máy dịch mã để tổng hợp protein kháng nguyên, từ đó kích thích hệ miễn dịch nhận diện và tạo đáp ứng đặc hiệu. Công nghệ này cho phép điều chỉnh cách trình bày kháng nguyên nhằm cải thiện khả năng nhận diện của tế bào miễn dịch.\nTheo bài viết trên Tia Sáng ngày 14/08/2025, một thử nghiệm vắc-xin mRNA phòng HIV được tiến hành trên 108 người trưởng thành khỏe mạnh, trong độ tuổi từ 18 đến 55. Người tham gia được tiêm ba mũi. Nhóm nghiên cứu so sánh hai cách trình bày protein vỏ bọc của HIV: dạng protein được gắn trên màng và dạng protein tự do. Kết quả cho thấy 80% người nhận vắc-xin dạng protein gắn màng tạo được kháng thể có khả năng ngăn protein vỏ bọc, trong khi tỉ lệ này ở nhóm nhận dạng tự do chỉ là 4%. Có bảy người tham gia xuất hiện triệu chứng nổi mề đay.\nViệc gắn protein lên màng có thể giúp kháng nguyên được trình bày theo cấu trúc không gian và cách sắp xếp phù hợp hơn với quá trình nhận diện của tế bào B. Khi được hoạt hóa, tế bào B có thể biệt hóa thành tương bào sản xuất kháng thể và tế bào B nhớ. Tuy nhiên, sự xuất hiện của kháng thể trong thử nghiệm chưa đồng nghĩa với việc người tham gia đã được bảo vệ hoàn toàn khỏi nguy cơ nhiễm HIV.\nĐể khảo sát phương án tổ chức một nghiên cứu tiếp theo, ILP xây dựng mô hình giả định sử dụng hai tỉ lệ đáp ứng kháng thể 80% và 4% làm xác suất đáp ứng dự kiến. Chi phí mỗi người tham gia được quy đổi thành đơn vị giả định. Các số liệu trong bảng và biểu đồ dưới đây không phải dữ liệu phân nhóm thực tế của nghiên cứu được công bố.\n[Bảng 1. Tỉ lệ đáp ứng và chi phí trong mô hình nghiên cứu giả định — Dạng kháng nguyên | Số người mô hình | Số người đáp ứng dự kiến | Tỉ lệ đáp ứng (%) | Chi phí/người (đơn vị): Protein gắn màng | 50 | 40 | 80 | 1,2; Protein tự do | 50 | 2 | 4 | 0,8.]\n[Hình 1. So sánh tỉ lệ đáp ứng kháng thể giữa hai dạng kháng nguyên: biểu đồ cột tỉ lệ đáp ứng (%), protein gắn màng 80%, protein tự do 4%.]\nNguồn tham khảo: Tia Sáng: \"Vắc-xin mRNA phòng HIV tạo phản ứng miễn dịch mạnh ở người\" (14/08/2025). Bảng, biểu đồ và mô hình chi phí là số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20 người."
+    },
+    {
+     "label": "B",
+     "text": "19 người."
+    },
+    {
+     "label": "C",
+     "text": "25 người."
+    },
+    {
+     "label": "D",
+     "text": "21 người."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu có ngân sách 120 đơn vị để tuyển người tham gia khảo sát. Nhóm cần tuyển đúng 50 người sử dụng protein tự do để làm cơ sở so sánh; toàn bộ ngân sách còn lại được sử dụng để tuyển người sử dụng protein gắn màng. Theo chi phí và tỉ lệ đáp ứng trong Bảng 1, số người có đáp ứng kháng thể dự kiến lớn nhất của cả hai nhóm là bao nhiêu? Số người tuyển vào mỗi nhóm phải là số nguyên, nhưng số người đáp ứng dự kiến có thể không nguyên.",
+   "code": "DRIVE50DE11KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 (Sinh học) — VẮC-XIN mRNA THẾ HỆ MỚI VÀ KHẢ NĂNG KÍCH THÍCH ĐÁP ỨNG MIỄN DỊCH CHỐNG HIV\nHIV là virus gây suy giảm miễn dịch ở người, có khả năng biến đổi và né tránh nhiều cơ chế bảo vệ của hệ miễn dịch. Một trong những hướng nghiên cứu vắc-xin hiện nay là sử dụng công nghệ mRNA để đưa thông tin di truyền mã hóa kháng nguyên vào tế bào. Sau khi tiếp nhận mRNA, tế bào sử dụng bộ máy dịch mã để tổng hợp protein kháng nguyên, từ đó kích thích hệ miễn dịch nhận diện và tạo đáp ứng đặc hiệu. Công nghệ này cho phép điều chỉnh cách trình bày kháng nguyên nhằm cải thiện khả năng nhận diện của tế bào miễn dịch.\nTheo bài viết trên Tia Sáng ngày 14/08/2025, một thử nghiệm vắc-xin mRNA phòng HIV được tiến hành trên 108 người trưởng thành khỏe mạnh, trong độ tuổi từ 18 đến 55. Người tham gia được tiêm ba mũi. Nhóm nghiên cứu so sánh hai cách trình bày protein vỏ bọc của HIV: dạng protein được gắn trên màng và dạng protein tự do. Kết quả cho thấy 80% người nhận vắc-xin dạng protein gắn màng tạo được kháng thể có khả năng ngăn protein vỏ bọc, trong khi tỉ lệ này ở nhóm nhận dạng tự do chỉ là 4%. Có bảy người tham gia xuất hiện triệu chứng nổi mề đay.\nViệc gắn protein lên màng có thể giúp kháng nguyên được trình bày theo cấu trúc không gian và cách sắp xếp phù hợp hơn với quá trình nhận diện của tế bào B. Khi được hoạt hóa, tế bào B có thể biệt hóa thành tương bào sản xuất kháng thể và tế bào B nhớ. Tuy nhiên, sự xuất hiện của kháng thể trong thử nghiệm chưa đồng nghĩa với việc người tham gia đã được bảo vệ hoàn toàn khỏi nguy cơ nhiễm HIV.\nĐể khảo sát phương án tổ chức một nghiên cứu tiếp theo, ILP xây dựng mô hình giả định sử dụng hai tỉ lệ đáp ứng kháng thể 80% và 4% làm xác suất đáp ứng dự kiến. Chi phí mỗi người tham gia được quy đổi thành đơn vị giả định. Các số liệu trong bảng và biểu đồ dưới đây không phải dữ liệu phân nhóm thực tế của nghiên cứu được công bố.\n[Bảng 1. Tỉ lệ đáp ứng và chi phí trong mô hình nghiên cứu giả định — Dạng kháng nguyên | Số người mô hình | Số người đáp ứng dự kiến | Tỉ lệ đáp ứng (%) | Chi phí/người (đơn vị): Protein gắn màng | 50 | 40 | 80 | 1,2; Protein tự do | 50 | 2 | 4 | 0,8.]\n[Hình 1. So sánh tỉ lệ đáp ứng kháng thể giữa hai dạng kháng nguyên: biểu đồ cột tỉ lệ đáp ứng (%), protein gắn màng 80%, protein tự do 4%.]\nNguồn tham khảo: Tia Sáng: \"Vắc-xin mRNA phòng HIV tạo phản ứng miễn dịch mạnh ở người\" (14/08/2025). Bảng, biểu đồ và mô hình chi phí là số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "52,8 người."
+    },
+    {
+     "label": "B",
+     "text": "80,0 người."
+    },
+    {
+     "label": "C",
+     "text": "66,0 người."
+    },
+    {
+     "label": "D",
+     "text": "54,8 người."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong liệu pháp quang động được mô tả, năng lượng ánh sáng có vai trò trực tiếp nào sau đây?",
+   "code": "DRIVE50DE11KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 (Sinh học) — LIỆU PHÁP QUANG ĐỘNG VÀ KHẢ NĂNG TIÊU DIỆT VI KHUẨN KHÁNG KHÁNG SINH\nTình trạng vi khuẩn kháng kháng sinh đang gây ra nhiều khó khăn trong việc điều trị các bệnh nhiễm khuẩn. Theo bài viết được giới thiệu trên Tia Sáng, khoảng 1,27 triệu trường hợp tử vong mỗi năm được quy trực tiếp cho tình trạng kháng thuốc của vi khuẩn theo số liệu được bài báo đề cập. Các nhà nghiên cứu tại Đại học Nam Úc đã phát triển công nghệ nano được kích hoạt bằng ánh sáng nhằm tạo ra các dạng oxygen hoạt tính có khả năng tiêu diệt những vi khuẩn như Staphylococcus aureus và Pseudomonas aeruginosa. Tuy nhiên, phương pháp này vẫn cần được nghiên cứu lâm sàng thêm.\nTrong liệu pháp quang động, chất nhạy sáng hấp thụ năng lượng ánh sáng và chuyển sang trạng thái kích thích. Thông qua tương tác với oxygen, quá trình này có thể tạo ra các dạng oxygen hoạt tính. Những tác nhân này có khả năng gây tổn thương màng tế bào, protein và các thành phần sinh học khác của vi khuẩn.\nXét bốn phương án xử lý giả định P, Q, R và S được đánh giá riêng biệt trên hai loại vi khuẩn nói trên. Mỗi mẫu ban đầu chứa 10^6 tế bào vi khuẩn có khả năng sống. Các mẫu được xử lý trong cùng khoảng thời gian.\nHiệu suất tiêu diệt vi khuẩn H được tính bằng 100 × (N₀ − N)/N₀, trong đó N₀ và N lần lượt là số tế bào có khả năng sống trước và sau xử lý. Khả năng ảnh hưởng đến tế bào động vật được đánh giá riêng bằng tỉ lệ tế bào còn sống sau khi tiếp xúc. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 2. Hiệu quả tiêu diệt vi khuẩn và ảnh hưởng đến tế bào động vật trong mô hình giả định — Phương án | Số tế bào S. aureus còn sống (10^3 tế bào) | Số tế bào P. aeruginosa còn sống (10^3 tế bào) | Tỉ lệ tế bào động vật còn sống (%) | Chi phí (đơn vị): P | 400 | 500 | 98 | 3; Q | 80 | 100 | 95 | 5; R | 20 | 40 | 82 | 8; S | 50 | 70 | 90 | 6.]\n[Hình 2. So sánh hiệu suất tiêu diệt hai loại vi khuẩn trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất tiêu diệt S. aureus / P. aeruginosa lần lượt P: 60 / 50; Q: 92 / 90; R: 98 / 96; S: 95 / 93.]\nNguồn tham khảo: Tia Sáng: \"Liệu pháp ánh sáng mới tiêu diệt vi khuẩn kháng kháng sinh\" (27/01/2023). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án xử lý, số lượng vi khuẩn, tỉ lệ sống của tế bào động vật, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thử nghiệm lâm sàng hoặc hướng dẫn điều trị. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cung cấp chất dinh dưỡng cho vi khuẩn."
+    },
+    {
+     "label": "B",
+     "text": "Kích thích chất nhạy sáng, tạo điều kiện hình thành các dạng oxygen hoạt tính."
+    },
+    {
+     "label": "C",
+     "text": "Trực tiếp tổng hợp kháng thể đặc hiệu."
+    },
+    {
+     "label": "D",
+     "text": "Làm tăng khả năng nhân đôi DNA của vi khuẩn."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 2 và Hình 2, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE11KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 (Sinh học) — LIỆU PHÁP QUANG ĐỘNG VÀ KHẢ NĂNG TIÊU DIỆT VI KHUẨN KHÁNG KHÁNG SINH\nTình trạng vi khuẩn kháng kháng sinh đang gây ra nhiều khó khăn trong việc điều trị các bệnh nhiễm khuẩn. Theo bài viết được giới thiệu trên Tia Sáng, khoảng 1,27 triệu trường hợp tử vong mỗi năm được quy trực tiếp cho tình trạng kháng thuốc của vi khuẩn theo số liệu được bài báo đề cập. Các nhà nghiên cứu tại Đại học Nam Úc đã phát triển công nghệ nano được kích hoạt bằng ánh sáng nhằm tạo ra các dạng oxygen hoạt tính có khả năng tiêu diệt những vi khuẩn như Staphylococcus aureus và Pseudomonas aeruginosa. Tuy nhiên, phương pháp này vẫn cần được nghiên cứu lâm sàng thêm.\nTrong liệu pháp quang động, chất nhạy sáng hấp thụ năng lượng ánh sáng và chuyển sang trạng thái kích thích. Thông qua tương tác với oxygen, quá trình này có thể tạo ra các dạng oxygen hoạt tính. Những tác nhân này có khả năng gây tổn thương màng tế bào, protein và các thành phần sinh học khác của vi khuẩn.\nXét bốn phương án xử lý giả định P, Q, R và S được đánh giá riêng biệt trên hai loại vi khuẩn nói trên. Mỗi mẫu ban đầu chứa 10^6 tế bào vi khuẩn có khả năng sống. Các mẫu được xử lý trong cùng khoảng thời gian.\nHiệu suất tiêu diệt vi khuẩn H được tính bằng 100 × (N₀ − N)/N₀, trong đó N₀ và N lần lượt là số tế bào có khả năng sống trước và sau xử lý. Khả năng ảnh hưởng đến tế bào động vật được đánh giá riêng bằng tỉ lệ tế bào còn sống sau khi tiếp xúc. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 2. Hiệu quả tiêu diệt vi khuẩn và ảnh hưởng đến tế bào động vật trong mô hình giả định — Phương án | Số tế bào S. aureus còn sống (10^3 tế bào) | Số tế bào P. aeruginosa còn sống (10^3 tế bào) | Tỉ lệ tế bào động vật còn sống (%) | Chi phí (đơn vị): P | 400 | 500 | 98 | 3; Q | 80 | 100 | 95 | 5; R | 20 | 40 | 82 | 8; S | 50 | 70 | 90 | 6.]\n[Hình 2. So sánh hiệu suất tiêu diệt hai loại vi khuẩn trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất tiêu diệt S. aureus / P. aeruginosa lần lượt P: 60 / 50; Q: 92 / 90; R: 98 / 96; S: 95 / 93.]\nNguồn tham khảo: Tia Sáng: \"Liệu pháp ánh sáng mới tiêu diệt vi khuẩn kháng kháng sinh\" (27/01/2023). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án xử lý, số lượng vi khuẩn, tỉ lệ sống của tế bào động vật, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thử nghiệm lâm sàng hoặc hướng dẫn điều trị. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong cả bốn phương án, hiệu suất tiêu diệt S. aureus đều cao hơn hiệu suất tiêu diệt P. aeruginosa.",
+    "Phương án R có hiệu suất tiêu diệt vi khuẩn cao nhất nên cũng ít ảnh hưởng đến tế bào động vật nhất.",
+    "Khi chuyển từ phương án P sang phương án Q, số tế bào P. aeruginosa còn sống giảm 80% so với phương án P.",
+    "Kết quả trong mô hình giả định đủ để khẳng định phương án có hiệu suất tiêu diệt vi khuẩn cao nhất luôn an toàn khi áp dụng trên người."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một nhóm nghiên cứu sử dụng kết quả của phương án Q trong Bảng 2 để xây dựng chỉ số đánh giá tính chọn lọc. Hiệu suất tiêu diệt chung là phần trăm tổng số tế bào bị tiêu diệt trong hai mẫu vi khuẩn, mỗi mẫu ban đầu chứa 10^6 tế bào. Chỉ số chọn lọc được tính bằng hiệu suất tiêu diệt chung chia cho tỉ lệ tế bào động vật bị chết, với hai đại lượng cùng biểu diễn theo phần trăm. Kéo các thẻ thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu.\n(1) Hiệu suất tiêu diệt chung đối với hai mẫu vi khuẩn là [[1]].\n(2) Tỉ lệ tế bào động vật bị chết là [[2]].\n(3) Chỉ số chọn lọc của phương án Q là [[3]].",
+   "code": "DRIVE50DE11KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 (Sinh học) — LIỆU PHÁP QUANG ĐỘNG VÀ KHẢ NĂNG TIÊU DIỆT VI KHUẨN KHÁNG KHÁNG SINH\nTình trạng vi khuẩn kháng kháng sinh đang gây ra nhiều khó khăn trong việc điều trị các bệnh nhiễm khuẩn. Theo bài viết được giới thiệu trên Tia Sáng, khoảng 1,27 triệu trường hợp tử vong mỗi năm được quy trực tiếp cho tình trạng kháng thuốc của vi khuẩn theo số liệu được bài báo đề cập. Các nhà nghiên cứu tại Đại học Nam Úc đã phát triển công nghệ nano được kích hoạt bằng ánh sáng nhằm tạo ra các dạng oxygen hoạt tính có khả năng tiêu diệt những vi khuẩn như Staphylococcus aureus và Pseudomonas aeruginosa. Tuy nhiên, phương pháp này vẫn cần được nghiên cứu lâm sàng thêm.\nTrong liệu pháp quang động, chất nhạy sáng hấp thụ năng lượng ánh sáng và chuyển sang trạng thái kích thích. Thông qua tương tác với oxygen, quá trình này có thể tạo ra các dạng oxygen hoạt tính. Những tác nhân này có khả năng gây tổn thương màng tế bào, protein và các thành phần sinh học khác của vi khuẩn.\nXét bốn phương án xử lý giả định P, Q, R và S được đánh giá riêng biệt trên hai loại vi khuẩn nói trên. Mỗi mẫu ban đầu chứa 10^6 tế bào vi khuẩn có khả năng sống. Các mẫu được xử lý trong cùng khoảng thời gian.\nHiệu suất tiêu diệt vi khuẩn H được tính bằng 100 × (N₀ − N)/N₀, trong đó N₀ và N lần lượt là số tế bào có khả năng sống trước và sau xử lý. Khả năng ảnh hưởng đến tế bào động vật được đánh giá riêng bằng tỉ lệ tế bào còn sống sau khi tiếp xúc. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 2. Hiệu quả tiêu diệt vi khuẩn và ảnh hưởng đến tế bào động vật trong mô hình giả định — Phương án | Số tế bào S. aureus còn sống (10^3 tế bào) | Số tế bào P. aeruginosa còn sống (10^3 tế bào) | Tỉ lệ tế bào động vật còn sống (%) | Chi phí (đơn vị): P | 400 | 500 | 98 | 3; Q | 80 | 100 | 95 | 5; R | 20 | 40 | 82 | 8; S | 50 | 70 | 90 | 6.]\n[Hình 2. So sánh hiệu suất tiêu diệt hai loại vi khuẩn trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất tiêu diệt S. aureus / P. aeruginosa lần lượt P: 60 / 50; Q: 92 / 90; R: 98 / 96; S: 95 / 93.]\nNguồn tham khảo: Tia Sáng: \"Liệu pháp ánh sáng mới tiêu diệt vi khuẩn kháng kháng sinh\" (27/01/2023). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án xử lý, số lượng vi khuẩn, tỉ lệ sống của tế bào động vật, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thử nghiệm lâm sàng hoặc hướng dẫn điều trị. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "18,2",
+    "91%",
+    "5%",
+    "9%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một mô hình đánh giá bổ sung, một hệ thống có tổng cộng 10^6 tế bào vi khuẩn, trong đó S. aureus chiếm 75% và P. aeruginosa chiếm 25%. Giả sử hiệu suất tiêu diệt của phương án S đối với từng loại vi khuẩn vẫn đúng như Hình 2 và không có sự tương tác giữa hai loại vi khuẩn. Sau xử lý, hiệu suất tiêu diệt chung của hệ thống bằng bao nhiêu?",
+   "code": "DRIVE50DE11KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 (Sinh học) — LIỆU PHÁP QUANG ĐỘNG VÀ KHẢ NĂNG TIÊU DIỆT VI KHUẨN KHÁNG KHÁNG SINH\nTình trạng vi khuẩn kháng kháng sinh đang gây ra nhiều khó khăn trong việc điều trị các bệnh nhiễm khuẩn. Theo bài viết được giới thiệu trên Tia Sáng, khoảng 1,27 triệu trường hợp tử vong mỗi năm được quy trực tiếp cho tình trạng kháng thuốc của vi khuẩn theo số liệu được bài báo đề cập. Các nhà nghiên cứu tại Đại học Nam Úc đã phát triển công nghệ nano được kích hoạt bằng ánh sáng nhằm tạo ra các dạng oxygen hoạt tính có khả năng tiêu diệt những vi khuẩn như Staphylococcus aureus và Pseudomonas aeruginosa. Tuy nhiên, phương pháp này vẫn cần được nghiên cứu lâm sàng thêm.\nTrong liệu pháp quang động, chất nhạy sáng hấp thụ năng lượng ánh sáng và chuyển sang trạng thái kích thích. Thông qua tương tác với oxygen, quá trình này có thể tạo ra các dạng oxygen hoạt tính. Những tác nhân này có khả năng gây tổn thương màng tế bào, protein và các thành phần sinh học khác của vi khuẩn.\nXét bốn phương án xử lý giả định P, Q, R và S được đánh giá riêng biệt trên hai loại vi khuẩn nói trên. Mỗi mẫu ban đầu chứa 10^6 tế bào vi khuẩn có khả năng sống. Các mẫu được xử lý trong cùng khoảng thời gian.\nHiệu suất tiêu diệt vi khuẩn H được tính bằng 100 × (N₀ − N)/N₀, trong đó N₀ và N lần lượt là số tế bào có khả năng sống trước và sau xử lý. Khả năng ảnh hưởng đến tế bào động vật được đánh giá riêng bằng tỉ lệ tế bào còn sống sau khi tiếp xúc. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 2. Hiệu quả tiêu diệt vi khuẩn và ảnh hưởng đến tế bào động vật trong mô hình giả định — Phương án | Số tế bào S. aureus còn sống (10^3 tế bào) | Số tế bào P. aeruginosa còn sống (10^3 tế bào) | Tỉ lệ tế bào động vật còn sống (%) | Chi phí (đơn vị): P | 400 | 500 | 98 | 3; Q | 80 | 100 | 95 | 5; R | 20 | 40 | 82 | 8; S | 50 | 70 | 90 | 6.]\n[Hình 2. So sánh hiệu suất tiêu diệt hai loại vi khuẩn trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất tiêu diệt S. aureus / P. aeruginosa lần lượt P: 60 / 50; Q: 92 / 90; R: 98 / 96; S: 95 / 93.]\nNguồn tham khảo: Tia Sáng: \"Liệu pháp ánh sáng mới tiêu diệt vi khuẩn kháng kháng sinh\" (27/01/2023). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án xử lý, số lượng vi khuẩn, tỉ lệ sống của tế bào động vật, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thử nghiệm lâm sàng hoặc hướng dẫn điều trị. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "94,5%."
+    },
+    {
+     "label": "B",
+     "text": "94,0%."
+    },
+    {
+     "label": "C",
+     "text": "93,5%."
+    },
+    {
+     "label": "D",
+     "text": "95,0%."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một chương trình đánh giá mô hình cần chọn một trong bốn phương án P, Q, R và S ở Bảng 2. Hai mẫu vi khuẩn ban đầu có số lượng tế bào bằng nhau. Phương án được chọn phải đồng thời đáp ứng ba điều kiện: (1) hiệu suất tiêu diệt chung đối với hai mẫu vi khuẩn không thấp hơn 90%; (2) tỉ lệ tế bào động vật bị chết không vượt quá 12%; (3) số tế bào P. aeruginosa còn sống không vượt quá 80000 tế bào. Hiệu suất tiêu diệt chung bằng phần trăm tổng số tế bào của hai mẫu bị tiêu diệt so với tổng số ban đầu. Các ngưỡng trên là giả định của ILP, không phải tiêu chuẩn lâm sàng. Phương án nào đáp ứng đầy đủ cả ba điều kiện?",
+   "code": "DRIVE50DE11KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 (Sinh học) — LIỆU PHÁP QUANG ĐỘNG VÀ KHẢ NĂNG TIÊU DIỆT VI KHUẨN KHÁNG KHÁNG SINH\nTình trạng vi khuẩn kháng kháng sinh đang gây ra nhiều khó khăn trong việc điều trị các bệnh nhiễm khuẩn. Theo bài viết được giới thiệu trên Tia Sáng, khoảng 1,27 triệu trường hợp tử vong mỗi năm được quy trực tiếp cho tình trạng kháng thuốc của vi khuẩn theo số liệu được bài báo đề cập. Các nhà nghiên cứu tại Đại học Nam Úc đã phát triển công nghệ nano được kích hoạt bằng ánh sáng nhằm tạo ra các dạng oxygen hoạt tính có khả năng tiêu diệt những vi khuẩn như Staphylococcus aureus và Pseudomonas aeruginosa. Tuy nhiên, phương pháp này vẫn cần được nghiên cứu lâm sàng thêm.\nTrong liệu pháp quang động, chất nhạy sáng hấp thụ năng lượng ánh sáng và chuyển sang trạng thái kích thích. Thông qua tương tác với oxygen, quá trình này có thể tạo ra các dạng oxygen hoạt tính. Những tác nhân này có khả năng gây tổn thương màng tế bào, protein và các thành phần sinh học khác của vi khuẩn.\nXét bốn phương án xử lý giả định P, Q, R và S được đánh giá riêng biệt trên hai loại vi khuẩn nói trên. Mỗi mẫu ban đầu chứa 10^6 tế bào vi khuẩn có khả năng sống. Các mẫu được xử lý trong cùng khoảng thời gian.\nHiệu suất tiêu diệt vi khuẩn H được tính bằng 100 × (N₀ − N)/N₀, trong đó N₀ và N lần lượt là số tế bào có khả năng sống trước và sau xử lý. Khả năng ảnh hưởng đến tế bào động vật được đánh giá riêng bằng tỉ lệ tế bào còn sống sau khi tiếp xúc. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 2. Hiệu quả tiêu diệt vi khuẩn và ảnh hưởng đến tế bào động vật trong mô hình giả định — Phương án | Số tế bào S. aureus còn sống (10^3 tế bào) | Số tế bào P. aeruginosa còn sống (10^3 tế bào) | Tỉ lệ tế bào động vật còn sống (%) | Chi phí (đơn vị): P | 400 | 500 | 98 | 3; Q | 80 | 100 | 95 | 5; R | 20 | 40 | 82 | 8; S | 50 | 70 | 90 | 6.]\n[Hình 2. So sánh hiệu suất tiêu diệt hai loại vi khuẩn trong mô hình giả định: biểu đồ cột ghép (%) theo phương án, hiệu suất tiêu diệt S. aureus / P. aeruginosa lần lượt P: 60 / 50; Q: 92 / 90; R: 98 / 96; S: 95 / 93.]\nNguồn tham khảo: Tia Sáng: \"Liệu pháp ánh sáng mới tiêu diệt vi khuẩn kháng kháng sinh\" (27/01/2023). Ngữ liệu được biên soạn lại từ thông tin nguồn; các phương án xử lý, số lượng vi khuẩn, tỉ lệ sống của tế bào động vật, bảng, biểu đồ và chi phí là giả định của ILP, không phải kết quả thử nghiệm lâm sàng hoặc hướng dẫn điều trị. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án Q."
+    },
+    {
+     "label": "B",
+     "text": "Phương án R."
+    },
+    {
+     "label": "C",
+     "text": "Phương án S."
+    },
+    {
+     "label": "D",
+     "text": "Phương án P."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de11khoahoc",
+  "short_code": "DRIVE50DE11KHOAHOC",
+  "title": "Drive TSA ĐỀ 11 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "Pₙtₙ",
+     "ηPₙtₙ",
+     "ηPₙtₙ/Pₚ"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "Co2+ + 2OH− → Co(OH)2↓",
+     "Ni2+ + 2OH− → Ni(OH)2↓",
+     "2Li+ + CO3^2− → Li2CO3↓"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "91%",
+     "5%",
+     "18,2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Theo ngữ liệu, thiết bị không có bộ phận chuyển động bên ngoài, giúp hạn chế tiếng ồn và bất tiện của turbine có bộ phận quay lộ ra ngoài. Chọn A.",
+  "2": "Tại 8 m/s công suất điện là 2400 W = 2,4 kW; điện năng trong 3 giờ E = Pt = 2,4 × 3 = 7,2 kWh. Chọn C.",
+  "3": "a) Đúng: P₀ = 0,5ρSv³ nên tỉ số (8/4)³ = 8. b) Sai: η = 100 × 2400/6144 = 39,0625%, không phải 40%. c) Đúng: hiệu suất tại 4, 6, 8, 10, 12 m/s lần lượt ≈31,25%; 34,72%; 39,0625%; 35%; 24,11%, lớn nhất tại 8 m/s. d) Sai: công suất điện chỉ tăng 900 → 5000 W, tỉ số ≈5,56, không phải 8 (hiệu suất thay đổi và có giới hạn định mức). Kết luận: Đúng | Sai | Đúng | Sai.",
+  "4": "Biến độc lập là tốc độ gió, biến phụ thuộc là hiệu suất; giữ nguyên thiết bị/điều kiện, thay đổi tốc độ gió và tính P/P₀ ở mỗi tốc độ. Chọn B.",
+  "5": "Điện năng danh định một thiết bị/ngày: 240×6 + 900×8 + 2400×6 + 4200×4 = 39840 Wh = 39,84 kWh. Bất lợi nhất còn 0,9 và truyền tải 0,9: 39,84 × 0,81 = 32,2704 kWh/thiết bị. Cần n ≥ 1000/32,2704 ≈ 30,99 nên ít nhất 31; 31 thiết bị chiếm 372 m² ≤ 384 m², chi phí 77500 USD ≤ 80000 USD, rẻ nhất đạt yêu cầu (30 thiếu điện, 33 vượt diện tích/ngân sách). Chọn B.",
+  "6": "Trong giai đoạn nạp, điện năng dư vận hành máy nén không khí để tích trữ khí nén. Chọn D.",
+  "7": "Chế độ P: E₁ = 400 × 8 = 3200 MWh; E₂ = 3200 × 0,75 = 2400 MWh; phần không thu hồi = 3200 − 2400 = 800 MWh. Chọn B.",
+  "8": "(1) E₁ = Pₙtₙ (MWh). (2) η = E₂/E₁ nên E₂ = ηPₙtₙ. (3) tₚ = E₂/Pₚ = ηPₙtₙ/Pₚ (giờ). Thẻ Pₙtₙ/(ηPₚ) là thẻ nhiễu. Đáp án: (1) Pₙtₙ; (2) ηPₙtₙ; (3) ηPₙtₙ/Pₚ.",
+  "9": "Chế độ Q: E₁ = 500 × 8 = 4000 MWh, chi phí mua 4000 × 35 = 140000 USD; E₂ = 4000 × 0,72 = 2880 MWh, doanh thu 2880 × 80 = 230400 USD. Chênh lệch = 230400 − (140000 + 20000) = 70400 USD. Chọn C.",
+  "10": "Hiệu suất thấp nhất = danh định − 2 điểm %. P: công suất phát 480 MW < 550 MW, loại. Q: nạp 8 giờ, E₁ = 4000 MWh ≤ 4100, phát 600 MW, t phát nhỏ nhất = 4000×0,70/600 ≈ 4,667 giờ ≥ 4,6, đạt cả bốn. R: E₁ = 4200 MWh > 4100, loại. S: nạp 9 giờ > 8 và phát 540 MW < 550 MW, loại. Chọn A (chế độ Q).",
+  "11": "65 − 6 = 59 MW. Chọn C.",
+  "12": "Tại 3 m/s: η = 100 × 1100/2767,5 ≈ 39,75%. Chọn D.",
+  "13": "a) Đúng: 320/820 × 100% ≈ 39,0%. b) Đúng: 1500/6560 × 100% ≈ 22,9%. c) Đúng: 820×3 + 6560×2 = 15580 kWh = 15,58 MWh. d) Sai: điện năng = 320×3 + 1500×2 = 3960 kWh, hiệu suất chung = 3960/15580 × 100% ≈ 25,42%, không phải 30,0%. Kết luận: Đúng | Đúng | Đúng | Sai.",
+  "14": "Điện năng thực tế = 0 + 0 + 320×3 + 1100×3 + 1500×2 = 7260 kWh; tối đa định mức = 1500 × 12 = 18000 kWh; hệ số = 7260/18000 × 100% ≈ 40,33%. Chọn A.",
+  "15": "Một turbine/chu kỳ: 0×4 + 320×3 + 1100×3 + 1500×2 = 7260 kWh = 7,26 MWh; bất lợi nhất lên lưới 7,26 × 0,95 × 0,90 = 6,2073 MWh. Khi 1 turbine ngừng: 38 turbine còn 37 × 6,2073 = 229,67 MWh và 39 còn 235,88 MWh, đều < 240; 40 còn 39 × 6,2073 = 242,08 MWh ≥ 240, đồng thời công suất lắp đặt 60 MW, diện tích 10000 m², chi phí 80 triệu USD vừa đạt giới hạn; 41 vượt cả ba giới hạn. Chọn C (40 turbine).",
+  "16": "Theo 2Li + I2 → 2Li+ + 2I−, lithium kim loại nhường electron thành ion Li+. Chọn A.",
+  "17": "n(Li) = 0,140/7 = 0,020 mol; n(I2) = 0,010 mol; m(I2) = 0,010 × 254 = 2,54 g. Chọn C.",
+  "18": "a) Đúng: I2 + 2e− → 2I−, I2 là chất oxi hóa. b) Sai: Q tái sinh 140 × 0,70 = 98 mg, còn mất hoạt tính 42 mg (phát biểu đảo hai số). c) Đúng: 5000 × 0,9990 = 4995 C. d) Sai: hiệu suất Coulomb chỉ xét điện lượng, hiệu suất năng lượng còn phụ thuộc điện áp. Kết luận: Đúng | Sai | Đúng | Sai.",
+  "19": "S tái sinh 140 × 0,80 = 112 mg Li = 0,016 mol; I2 tiêu thụ 0,008 mol = 2,032 g; I2 dư thu hồi = 2,2 − 2,032 = 0,168 g. Chọn A.",
+  "20": "Xét bất lợi nhất (tái sinh −3 điểm %, Coulomb −0,05 điểm %): S còn mất hoạt tính tối đa 140 × 0,23 = 32,2 mg ≤ 35 mg, Coulomb nhỏ nhất 99,85%, I2 2,2 g ≤ 2,3 g, chi phí 6 ≤ 7, đạt cả bốn. R vượt I2 (2,5 g) và chi phí (8); P, Q không đạt lượng còn mất hoạt tính và hiệu suất Coulomb. Chọn B (phương án S).",
+  "21": "2Li+ + CO3^2− → Li2CO3↓ là phản ứng tạo kết tủa, số oxi hóa không đổi. Chọn D.",
+  "22": "Quy trình D: Co 20 × 0,92 = 18,4 kg; Ni 30 × 0,94 = 28,2 kg; Li 10 × 0,80 = 8 kg; tổng 54,6 kg. Chọn B.",
+  "23": "(1) Co2+ + 2OH− → Co(OH)2↓. (2) Ni2+ + 2OH− → Ni(OH)2↓. (3) 2Li+ + CO3^2− → Li2CO3↓. Thẻ Li+ + OH− → LiOH↓ là nhiễu vì LiOH tan. Đáp án theo thứ tự ba chỗ trống như trên.",
+  "24": "Li thu hồi quy trình B: 10 × 0,85 = 8,5 kg. M(Li2CO3) = 74 g/mol chứa 14 g Li/mol nên lí thuyết 8,5 × 74/14 ≈ 44,93 kg; hiệu suất 80% cho ≈35,94 kg. Chọn C.",
+  "25": "Bất lợi nhất: hiệu suất mỗi nguyên tố −2 điểm % làm tổng thu hồi giảm 60 × 0,02 = 1,2 kg, Li giảm 0,2 kg, nước ×1,10. B: tổng danh định 19+27+8,5=54,5 kg, trừ 1,2 còn 53,3 kg ≥ 53; Li nhỏ nhất 8,3 kg ≥ 8; nước tối đa 1100 L ≤ 1150; chi phí 7 ≤ 8, đạt cả bốn. D: Li nhỏ nhất 7,8 kg < 8; A: tổng 49,3 kg, Li 6,8 kg; C: nước 1540 L và chi phí 10 vượt giới hạn. Chọn D (quy trình B).",
+  "26": "Theo ngữ liệu, Pb2+ và Cu2+ bị giữ trên bề mặt vật liệu hấp phụ (oxide sắt). Chọn C.",
+  "27": "Cu2+ loại bỏ = (30 − 9) mg/L × 10 L = 210 mg. Chọn A.",
+  "28": "a) Đúng: sau P, Pb2+ còn 200 × 25% = 50 mg, Cu2+ còn 300 × 30% = 90 mg. b) Đúng: giai đoạn Q còn Pb2+ 50 × 10% = 5 mg, Cu2+ 90 × 4/30 = 12 mg. c) Đúng: 5/207,2 + 12/63,5 ≈ 0,0241 + 0,1890 = 0,213 mmol. d) Sai: khối lượng bị loại 500 − 17 = 483 mg, vật liệu 10 + 15 = 25 g, q = 483/25 = 19,32 mg/g, không phải 18,32 mg/g. Kết luận: Đúng | Đúng | Đúng | Sai.",
+  "29": "Còn lại sau P rồi Q: Pb2+ 200 × (5/20) × (2/20) = 5 mg, bị loại 195 mg; Cu2+ 300 × (9/30) × (4/30) = 12 mg, bị loại 288 mg. Số mol bị loại = 195/207,2 + 288/63,5 ≈ 0,941 + 4,535 = 5,477 mmol. Chọn C.",
+  "30": "Bất lợi nhất nồng độ +0,5 mg/L, vật liệu ×1,05. Q: còn lại 2,5 và 4,5 mg/L vừa đạt giới hạn; khối lượng loại nhỏ nhất 10 × [(20−2,5)+(30−4,5)] = 430 mg; vật liệu lớn nhất 15,75 g; q nhỏ nhất ≈27,30 mg/g ≥ 26; chi phí 5 ≤ 8, đạt cả bốn. P vượt nồng độ còn lại; R q ≈18,10 mg/g và chi phí 9; S q ≈21,67 mg/g < 26. Chọn C (phương án Q).",
+  "31": "Ribosome dịch mã mRNA thành chuỗi polypeptide/protein kháng nguyên. Chọn A.",
+  "32": "Bằng chứng trực tiếp là tỉ lệ đáp ứng kháng thể 80% (gắn màng) so với 4% (tự do). Chọn C.",
+  "33": "a) Đúng: mRNA mã hóa kháng nguyên để tế bào tự tổng hợp, không cấp kháng thể. b) Sai: chênh lệch 80 − 4 = 76 điểm phần trăm (20 là tỉ số). c) Đúng: 100 × 4% = 4 người. d) Sai: đáp ứng kháng thể không đồng nghĩa hiệu quả phòng nhiễm 80%. Kết luận: Đúng | Sai | Đúng | Sai.",
+  "34": "25 người chuyển nhóm: đáp ứng dự kiến từ 25 × 4% = 1 lên 25 × 80% = 20, tăng thêm 19 người. Chọn B.",
+  "35": "50 người protein tự do tốn 50 × 0,8 = 40 đơn vị, còn 80; tuyển tối đa phần nguyên của 80/1,2 = 66 người gắn màng. Đáp ứng dự kiến = 66 × 80% + 50 × 4% = 52,8 + 2 = 54,8 người. Chọn D.",
+  "36": "Ánh sáng kích thích chất nhạy sáng, qua tương tác với oxygen tạo các dạng oxygen hoạt tính tiêu diệt vi khuẩn. Chọn B.",
+  "37": "a) Đúng: hiệu suất S. aureus của P, Q, R, S là 60, 92, 98, 95%, đều cao hơn P. aeruginosa tương ứng 50, 90, 96, 93%. b) Sai: R có tế bào động vật còn sống thấp nhất (82%), ảnh hưởng nhiều nhất. c) Đúng: (500 − 100)/500 × 100% = 80%. d) Sai: mô hình giả định không đủ khẳng định an toàn trên người, cần nghiên cứu lâm sàng. Kết luận: Đúng | Sai | Đúng | Sai.",
+  "38": "Q: còn sống (80 + 100) × 10^3 = 180000 trên tổng ban đầu 2 × 10^6 nên hiệu suất chung = (2000000 − 180000)/2000000 × 100% = 91%. Tế bào động vật chết = 100% − 95% = 5%. Chỉ số chọn lọc = 91/5 = 18,2. Thẻ 9% là tỉ lệ vi khuẩn còn sống chung (nhiễu). Đáp án: (1) 91%; (2) 5%; (3) 18,2.",
+  "39": "Phương án S: hiệu suất S. aureus 95%, P. aeruginosa 93%; chung theo tỉ lệ thành phần = 0,75 × 95% + 0,25 × 93% = 94,5%. Chọn A.",
+  "40": "Hiệu suất chung (hai mẫu bằng nhau) P/Q/R/S lần lượt 55/91/97/94%; tế bào động vật chết 2/5/18/10%; P. aeruginosa còn 500000/100000/40000/70000. Chỉ S thỏa cả ba: 94% ≥ 90%, 10% ≤ 12%, 70000 ≤ 80000. Chọn C (phương án S)."
+ },
+ "meta": {
+  "nguon": "Drive TSA ĐỀ 11 (ILP) — phần Khoa học ghép Vật lý + Hóa học + Sinh học, đánh số lại 1–40: Vật lý Câu 1–15 (nguồn Câu 01–15), Hóa học Câu 16–30 (nguồn Câu 01–15), Sinh học Câu 31–40 (nguồn Câu 01–10)",
+  "khoang_cau_theo_mon": {
+   "vat_ly": "1-15",
+   "hoa_hoc": "16-30",
+   "sinh_hoc": "31-40"
+  },
+  "file_goc": {
+   "vat_ly_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/vat-ly/de.pdf",
+   "vat_ly_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/vat-ly/loi-giai.pdf",
+   "hoa_hoc_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/hoa-hoc/de.pdf",
+   "hoa_hoc_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/hoa-hoc/loi-giai.pdf",
+   "sinh_hoc_de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/sinh-hoc/de.pdf",
+   "sinh_hoc_loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-11/sinh-hoc/loi-giai.pdf"
+  },
+  "file_goc_md5": {
+   "vat_ly_de": "eb2057aa58785da45e045a8db0ed236c",
+   "vat_ly_loi_giai": "18d1c7b63b572981afd77b4e6887206a",
+   "hoa_hoc_de": "67887f19ef8598f2018ba902a5455e6f",
+   "hoa_hoc_loi_giai": "db476f5fc3cbc30a52d38cd3e5aac005",
+   "sinh_hoc_de": "1c398dd260b9c8b83fd2121c517b083a",
+   "sinh_hoc_loi_giai": "1b04e9b9e2dd49bf4176b81176e19cfd"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán đáp án–phương án–kết luận lời giải, chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ đáp án/lời giải nguồn, rút gọn giữ nguyên kết luận và số liệu tính toán chính.",
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage (render pdftoppm kiểm tra trang bảng/hình của 3 môn); các biểu đồ đều suy trực tiếp từ bảng tương ứng.",
+   "Câu 8/23/38 dạng kéo thẻ (drag): bank giữ thứ tự thẻ in trong đề, correct là danh sách thẻ theo thứ tự chỗ trống (1)(2)(3); thẻ còn lại là thẻ nhiễu.",
+   "Kí hiệu mũ viết dạng 10^6, 10^3 và CO3^2− để giữ rõ số mũ trong text thuần.",
+   "Không câu nào phải để null: mọi đáp án nguồn đều có trong phương án/thẻ và khớp kết luận lời giải khi kiểm nhất quán."
+  ],
+  "dedupe": "Đối chiếu vs pool Khoa học live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (kh-* + section=sci, 1511 câu) theo logic doi-chieu-trung.py, body_ratio>=0,6: 0/40 câu trùng (0%), dưới ngưỡng 80% nên ghi file; trung_lap rỗng."
+ }
+}

@@ -1,0 +1,1268 @@
+{
+ "id": "drive50-de09-toan",
+ "examId": "drive50de09toan",
+ "code": "DRIVE50DE09TOAN",
+ "name": "Drive TSA Đề 09 — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "input": 10,
+  "drag": 8,
+  "single": 18,
+  "tf": 4
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "input",
+   "text": "Người ta trồng 144 cây trong một khu vườn hình tam giác theo quy luật như sau: Hàng thứ nhất có 1 cây, hàng thứ hai có 3 cây, hàng thứ ba có 5 cây, …. Số hàng cây trong khu vườn là: [[input:ans1]]",
+   "code": "DRIVE50DE09TOAN-Q01",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "drag",
+   "text": "Một công ty vận tải cung cấp dịch vụ tour du lịch tại một số địa điểm trong địa bàn thành phố Hồ Chí Minh. [Bảng: giá vé xe buýt (đồng) giữa các địa điểm I, II, III, IV, V — I–II: 10 000, I–III: 15 000, I–IV: 20 000, I–V: 10 000; II–III: 20 000, II–IV: 25 000, II–V: 15 000; III–IV: 7 000, III–V: 5 000; IV–V: 10 000.] Kéo số ở các ô vuông thả vào vị trí thích hợp:\na) Bắt một chuyến xe đi từ địa điểm I đến một địa điểm bất kì. Khi đó, xác suất người đó phải trả dưới 20 000 đồng tiền vé xe buýt là: [[1]].\nb) Đi từ địa điểm I đến địa điểm III qua 1 trạm trung gian. Khi đó, xác suất người đó trả trên 25 000 đồng tiền vé xe buýt là: [[2]].",
+   "code": "DRIVE50DE09TOAN-Q02",
+   "bank": [
+    "1/2",
+    "1/3",
+    "3/4",
+    "2/3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian Oxyz, cho ba điểm A(0; 0; −1), B(−1; 1; 0), C(1; 0; 1). Biết M là điểm thỏa mãn P = 3MA² + 2MB² − MC² đạt giá trị nhỏ nhất. Khi đó giá trị nhỏ nhất của biểu thức P bằng [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q03",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = {x² + ax + b khi x ≥ 2; x³ − x² − 8x + 10 khi x < 2}. Biết hàm số có đạo hàm tại điểm x = 2. Giá trị của ab bằng:",
+   "code": "DRIVE50DE09TOAN-Q04",
+   "options": [
+    {
+     "label": "A",
+     "text": "2"
+    },
+    {
+     "label": "B",
+     "text": "4"
+    },
+    {
+     "label": "C",
+     "text": "1"
+    },
+    {
+     "label": "D",
+     "text": "−8"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Cho 4 điểm phân biệt A(x_A; y_A; z_A); B(x_B; y_B; z_B); I(x_I; y_I; z_I); M. Biết rằng I là trung điểm của AB. Khẳng định nào sau đây sai?",
+   "code": "DRIVE50DE09TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "IA⃗ + IB⃗ = 0⃗"
+    },
+    {
+     "label": "B",
+     "text": "MA⃗ + MB⃗ = 2MI⃗"
+    },
+    {
+     "label": "C",
+     "text": "{x_A + x_B = 2x_I; y_A + y_B = 2y_I; z_A + z_B = 2z_I}"
+    },
+    {
+     "label": "D",
+     "text": "MA + MB < 2MI"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "input",
+   "text": "Cho tập hợp A = {1; 2; 3; 4; 5}. Gọi S là tập hợp tất cả các số tự nhiên có ít nhất 3 chữ số, các chữ số đôi một khác nhau được lập thành từ các chữ số thuộc tập A. Chọn ngẫu nhiên một số từ tập S, xác suất để số được chọn có tổng các chữ số bằng 10 được viết dưới dạng phân số tối giản a/b (a, b ∈ ℤ). Tổng a + b bằng: [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q06",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) có đồ thị như hình vẽ. [Hình: đồ thị bậc ba cắt trục hoành tại x=−2, x=0, x=1; cực đại khoảng (−1; 1,9), cực tiểu khoảng (0,5; −0,7); khi x→±∞ thì f(x)→±∞.] Đồ thị hàm số y = −1/(f(x)+1) có bao nhiêu đường tiệm cận?",
+   "code": "DRIVE50DE09TOAN-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "drag",
+   "text": "Trong âm học, mức cường độ âm L được cho bởi công thức L = log(I/I₀) (B) (B là đơn vị mức cường độ âm), trong đó I là cường độ âm W/m² và I₀ = 10⁻¹² W/m² là cường độ âm chuẩn. Kéo số ở các ô vuông thả vào vị trí thích hợp:\nMức cường độ âm thấp nhất mà tai người có thể nghe được là [[1]] B.\nKhi mức cường độ âm đạt đến ngưỡng đau (13 B) thì cường độ âm là [[2]] W/m².",
+   "code": "DRIVE50DE09TOAN-Q08",
+   "bank": [
+    "0",
+    "10",
+    "1",
+    "0,138"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "input",
+   "text": "Có bao nhiêu số có 5 chữ số đôi một khác nhau và trong đó có đúng một chữ số lẻ? Đáp án: [[input:ans1]]",
+   "code": "DRIVE50DE09TOAN-Q09",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "input",
+   "text": "Cho lim_{x→−∞} (√(x² + ax + 5) + x) = 5. Khi đó giá trị a là [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q10",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Cho sơ đồ mạch điện có 6 công tắc khác nhau, trong đó mỗi công tắc có hai trạng thái đóng và mở như hình vẽ. [Hình: từ P mạch rẽ hai nhánh song song A–B và C–D tới Q; mỗi nhánh có 3 công tắc mắc nối tiếp.] Một người bật ngẫu nhiên các công tắc. Xác suất để mạch điện thông từ P đến Q là bao nhiêu phần trăm? (Kết quả làm tròn đến chữ số thập phân thứ nhất).",
+   "code": "DRIVE50DE09TOAN-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "23,4%"
+    },
+    {
+     "label": "B",
+     "text": "5,6%"
+    },
+    {
+     "label": "C",
+     "text": "3,1%"
+    },
+    {
+     "label": "D",
+     "text": "21,9%"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian Oxyz, cho đường thẳng d: (x−7)/1 = (y−3)/(−2) = (z−9)/1 và M(3; 1; 1), N(4; 3; 4). Mỗi phát biểu sau là đúng hay sai?",
+   "code": "DRIVE50DE09TOAN-Q12",
+   "statements": [
+    "MN và d là hai đường thẳng song song với nhau.",
+    "Điểm I ∈ d để IM + IN nhỏ nhất có tọa độ I(17/3; 17/3; 23/3)."
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian Oxyz, cho ba điểm A(1; 0; 0), B(3; 1; 2), C(−1; 2; 1) và đường thẳng Δ: (x−2)/(−1) = y/3 = (z+1)/1. Mặt cầu (S) có tâm thuộc đường thẳng Δ, đi qua A và cắt mặt phẳng (ABC) theo một đường tròn có bán kính nhỏ nhất bằng [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q13",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Có 30 tấm thẻ được đánh số từ 1 đến 30. Chọn ngẫu nhiên ra 6 tấm thẻ. Xác suất để trong 6 tấm thẻ được chọn ra có 3 tấm thẻ mang số lẻ, 3 tấm thẻ mang số chẵn trong đó chỉ có đúng một tấm thẻ mang số chia hết cho 4 gần nhất với kết quả nào sau đây?",
+   "code": "DRIVE50DE09TOAN-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "10%"
+    },
+    {
+     "label": "B",
+     "text": "13%"
+    },
+    {
+     "label": "C",
+     "text": "15%"
+    },
+    {
+     "label": "D",
+     "text": "17%"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho khai triển (1 + 2x)ⁿ = a₀ + a₁x + a₂x² + … + aₙxⁿ thỏa mãn a₀ + 8a₁ = 2a₂ + 1. Kéo số ở các ô vuông thả vào vị trí thích hợp:\nGiá trị của n bằng: [[1]].\nHệ số của số hạng chứa x³ là: [[2]].",
+   "code": "DRIVE50DE09TOAN-Q15",
+   "bank": [
+    "5",
+    "4",
+    "32",
+    "80"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "input",
+   "text": "Có [[input:ans1]] tiếp tuyến của đồ thị hàm số y = x³/(x−2) − 27 song song với trục hoành.",
+   "code": "DRIVE50DE09TOAN-Q16",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hai số thực a, b thỏa mãn log₁₀₀a = log₄₀b = log₁₆((a−4b)/12). Giá trị của a/b bằng:",
+   "code": "DRIVE50DE09TOAN-Q17",
+   "options": [
+    {
+     "label": "A",
+     "text": "6"
+    },
+    {
+     "label": "B",
+     "text": "12"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho khối chóp S.ABC có đáy là tam giác đều, SA ⊥ (ABC), SC = a√3 và SC hợp với đáy một góc 30°. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE09TOAN-Q18",
+   "statements": [
+    "Chiều cao của khối chóp bằng a√3/2.",
+    "Độ dài mỗi cạnh của tam giác ABC bằng a/3.",
+    "Thể tích của khối chóp là 9a³/32."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "drag",
+   "text": "Xét các số thực a, b thỏa mãn điều kiện log₅(5ᵃ·125ᵇ) = log₂₅5. Kéo số ở các ô vuông thả vào vị trí thích hợp:\nNếu b = 1/2 thì giá trị của số thực a bằng [[1]].\nMối liên hệ giữa a và b là 2a + 6b = [[2]].\nNếu a là số nguyên âm thuộc [−10; −5] thì có [[3]] giá trị nguyên dương của b.",
+   "code": "DRIVE50DE09TOAN-Q19",
+   "bank": [
+    "6",
+    "-1",
+    "0",
+    "1"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số y = f(x) liên tục trên đoạn [−1; 6] và có đồ thị là đường gấp khúc ABC như hình vẽ: [Hình: A(−1; 1), B(2; 1), C(6; −1); đoạn AB nằm ngang ở y=1, đoạn BC đi xuống cắt trục hoành tại x=4.] Biết F là nguyên hàm của f thỏa mãn F(−1) = −1. Giá trị của F(4) + F(6) bằng [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q20",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "input",
+   "text": "Cho f(x) = 2/(√(x+2) − √x) − 1/(√(x+1) − √x) xác định trên [0; +∞). Điền số thích hợp vào chỗ trống:\nGiá trị của f(0) + f(1) + … + f(2023) bằng: [[input:ans1]]?\nGiá trị của f′(0) + f′(1) + … + f′(2023) bằng: [[input:ans2]]?\n(Phân số điền dưới dạng phân số tối giản a/b)",
+   "code": "DRIVE50DE09TOAN-Q21",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABCD có tọa độ các điểm là: A(−2; 2; 6), B(−3; 1; 8), C(−1; 0; 7), D(1; 2; 3). Gọi H là trung điểm của CD và SH vuông góc với mặt phẳng (ABCD). Biết S(a; b; c) (với a, b, c là các giá trị dương) là điểm thỏa mãn thể tích khối chóp S.ABCD bằng 27/2 (đvtt). Tổng giá trị của a + b − c bằng:",
+   "code": "DRIVE50DE09TOAN-Q22",
+   "options": [
+    {
+     "label": "A",
+     "text": "4"
+    },
+    {
+     "label": "B",
+     "text": "0"
+    },
+    {
+     "label": "C",
+     "text": "-1"
+    },
+    {
+     "label": "D",
+     "text": "-7"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Cho tập hợp E = {1; 2; 3; 4; 5}. Gọi M là tập hợp tất cả các số tự nhiên có ít nhất 3 chữ số, các chữ số đôi một khác nhau thuộc E. Lấy ngẫu nhiên một số thuộc M. Xác suất để tổng các chữ số của số đó bằng 10 bằng:",
+   "code": "DRIVE50DE09TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/25"
+    },
+    {
+     "label": "B",
+     "text": "3/25"
+    },
+    {
+     "label": "C",
+     "text": "1/5"
+    },
+    {
+     "label": "D",
+     "text": "4/25"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hai hàm số y = f(x) và y = g(x) có đồ thị như hình vẽ: [Hình: trục hoành đánh dấu a < b < c < d, b gần gốc tọa độ; đồ thị g(x) đi lên cắt trục hoành tại a, đạt cực đại, đi xuống cắt trục hoành tại b, đạt cực tiểu dưới trục hoành, đi lên cắt trục hoành tại c, đạt cực đại nhỏ rồi đi xuống cắt trục hoành tại d; đồ thị f(x) là đường cong đi xuống cắt trục hoành tại b, đạt cực tiểu thấp hơn g(x) trên (b; c), đi lên cắt trục hoành tại c rồi tăng nhanh. Phần tô màu vàng nằm giữa đồ thị g(x) và trục hoành từ a đến c (phần dưới trục hoành trên (b; c) bị giới hạn thêm bởi đồ thị f(x) ở phía dưới, phần giữa hai đồ thị tô màu xanh); phần tô màu đỏ (hồng) nằm giữa đồ thị g(x) và trục hoành từ c đến d.] Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nDiện tích của phần tô màu vàng là: [[1]]\nDiện tích của phần tô màu đỏ là: [[2]]",
+   "code": "DRIVE50DE09TOAN-Q24",
+   "bank": [
+    "∫_a^c f(x)dx",
+    "∫_c^d g(x)dx",
+    "∫_a^c |f(x)|dx",
+    "∫_c^d |f(x)|dx"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các số tự nhiên từ 1 đến 13, số các số nguyên tố là:",
+   "code": "DRIVE50DE09TOAN-Q25",
+   "options": [
+    {
+     "label": "A",
+     "text": "5"
+    },
+    {
+     "label": "B",
+     "text": "6"
+    },
+    {
+     "label": "C",
+     "text": "7"
+    },
+    {
+     "label": "D",
+     "text": "8"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho ba mặt phẳng: (P): x + y + z − 1 = 0, (Q): 2x + my + 2z + 3 = 0 và (R): −x + 2y + nz = 0. Biết rằng (P) ⊥ (R) và (P) // (Q). Tổng m + 2n bằng:",
+   "code": "DRIVE50DE09TOAN-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "-6"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "0"
+    },
+    {
+     "label": "D",
+     "text": "6"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) liên tục trên [−1; 2] và có đồ thị như hình vẽ: [Hình: đồ thị cắt trục hoành tại x=−1, x=0, x=2; hình phẳng (K) giới hạn bởi đồ thị và trục hoành trên [−1; 0] nằm trên trục hoành; hình phẳng (H) trên [0; 2] nằm dưới trục hoành.] Biết diện tích các hình phẳng (K), (H) lần lượt là 5/12 và 8/3. Giá trị của I = ∫_{−3}^{0} xf′(x+2)dx là:",
+   "code": "DRIVE50DE09TOAN-Q27",
+   "options": [
+    {
+     "label": "A",
+     "text": "I = 9/4"
+    },
+    {
+     "label": "B",
+     "text": "I = 3/4"
+    },
+    {
+     "label": "C",
+     "text": "I = 5/4"
+    },
+    {
+     "label": "D",
+     "text": "I = 7/4"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho hai mặt phẳng (P): x + y + z = 3 và (Q): 2x + y − z = 5. Giao tuyến của (P) và (Q) có phương trình là:",
+   "code": "DRIVE50DE09TOAN-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "x/(−2) = (y−4)/3 = (z+1)/(−1)"
+    },
+    {
+     "label": "B",
+     "text": "(x−1)/3 = (y−5/2)/(−2) = (z+1/2)/1"
+    },
+    {
+     "label": "C",
+     "text": "(x−2)/2 = (y−1)/1 = z/3"
+    },
+    {
+     "label": "D",
+     "text": "(x+2)/(−2) = (y−7)/(−1) = (z+2)/3"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "drag",
+   "text": "Kéo dữ kiện ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nTập xác định của hàm số y = tanx là [[1]]\nTập xác định của hàm số y = cotx là [[2]]\nHàm số [[3]] là hàm số chẵn.\nHàm số [[4]] là hàm số lẻ.",
+   "code": "DRIVE50DE09TOAN-Q29",
+   "bank": [
+    "y = cosx",
+    "ℝ \\ {π/2 + kπ, k ∈ ℤ}",
+    "y = sinx",
+    "y = tanx − cosx",
+    "ℝ \\ {kπ, k ∈ ℤ}"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "input",
+   "text": "Cho đa thức như sau: f(x) = (1 + 3x)ⁿ = a₀ + a₁x + a₂x² + … + aₙxⁿ (n ∈ ℕ*). Biết rằng a₁ + 2a₂ + … + naₙ = 49152n, khi đó hệ số a₃ bằng [[input:ans1]]?",
+   "code": "DRIVE50DE09TOAN-Q30",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị của tham số m để đồ thị hàm số y = x + 1/√(x² − m² − 1) nhận đường thẳng x = 2 là tiệm cận đứng?",
+   "code": "DRIVE50DE09TOAN-Q31",
+   "options": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho lim_{x→1} f(x) = 2, lim_{x→1} g(x) = −3 và lim_{x→0} sinx/x = 1. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE09TOAN-Q32",
+   "statements": [
+    "lim_{x→1} [f(x) + 3g(x)] = −7",
+    "lim_{x→1} sin(1−x)/(x−1) = −1"
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = f(x) liên tục trên ℝ và đồ thị hàm số y = f′(x) cho bởi hình vẽ bên. [Hình: đồ thị f′(x) đi xuống cắt trục hoành tại x=−1, đạt cực tiểu −1, đi lên qua (0; 2), đạt cực đại khoảng 2,3, đi xuống qua (1; 1), chạm trục hoành tại khoảng x=1,5, đi lên qua (2; 2); đường thẳng y=x cắt đồ thị f′(x) tại x=1 và x=2, f′(x) > x ngoài khoảng (1; 2) và f′(x) < x trong khoảng (1; 2).] Đặt g(x) = f(x) − x²/2, ∀x ∈ ℝ. Kéo số ở các ô vuông thả vào vị trí thích hợp:\nHàm số g(x) đạt cực đại tại x bằng [[1]].\nHàm số g(x) đạt cực tiểu tại x bằng [[2]].",
+   "code": "DRIVE50DE09TOAN-Q33",
+   "bank": [
+    "1",
+    "2",
+    "3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp đều S.ABCD có độ dài tất cả các cạnh bằng 3, điểm M thuộc cạnh SC sao cho SM = 2MC. Mặt phẳng (P) chứa AM và song song với BD. Diện tích thiết diện của hình chóp S.ABCD cắt bởi (P) bằng bao nhiêu? (Kết quả làm tròn đến chữ số thập phân thứ hai).",
+   "code": "DRIVE50DE09TOAN-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "6,12"
+    },
+    {
+     "label": "B",
+     "text": "5,84"
+    },
+    {
+     "label": "C",
+     "text": "7,34"
+    },
+    {
+     "label": "D",
+     "text": "8,14"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "drag",
+   "text": "Trong không gian Oxyz, cho mặt cầu (S₁) có tâm I₁(1; 0; 1), bán kính R₁ = 2 và mặt cầu (S₂) có tâm I₂(1; 3; 5), bán kính R₂ = 1. Đường thẳng d thay đổi nhưng luôn tiếp xúc với (S₁), (S₂) lần lượt tại A và B. Kéo số ở các ô vuông thả vào vị trí thích hợp:\nGiá trị nhỏ nhất của đoạn thẳng AB bằng [[1]].\nGiá trị lớn nhất của đoạn thẳng AB bằng [[2]].",
+   "code": "DRIVE50DE09TOAN-Q35",
+   "bank": [
+    "5",
+    "4√6",
+    "4",
+    "2√6"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Cho m, n là các số tự nhiên thỏa mãn 4m³ + m = 12n³ + n. Khẳng định nào sau đây luôn đúng?",
+   "code": "DRIVE50DE09TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "m − n = 2"
+    },
+    {
+     "label": "B",
+     "text": "m − n là lập phương của một số nguyên"
+    },
+    {
+     "label": "C",
+     "text": "ƯCLN(m − n, 4m² + 4mn + 4n³ + 1) = 2"
+    },
+    {
+     "label": "D",
+     "text": "4m² + 4mn + 4n² = 1"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "single",
+   "text": "Một mật mã cửa có 6 chữ số được lập từ các chữ số từ 0 đến 9. Xác suất để mật mã không có chữ số 3 hoặc không có chữ số 5 là? (kết quả làm tròn đến hàng phần mười).",
+   "code": "DRIVE50DE09TOAN-Q37",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,2"
+    },
+    {
+     "label": "B",
+     "text": "0,3"
+    },
+    {
+     "label": "C",
+     "text": "0,5"
+    },
+    {
+     "label": "D",
+     "text": "0,8"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "tf",
+   "text": "Một người nông dân có một khu đất rất rộng dọc theo một con sông. Người đó muốn làm một hàng rào hình chữ E (như hình vẽ) để được một khu đất gồm hai phần đất hình chữ nhật để trồng rau và nuôi gà. [Hình: hình chữ nhật ABCD với AB là cạnh đáy, CD là cạnh trên giáp sông (không làm rào), AD và BC là hai cạnh bên, EF là hàng rào ngăn ở giữa song song với AD, E thuộc CD, F thuộc AB; hàng rào gồm AB, AD, EF, BC.] Biết chi phí nguyên vật liệu của hàng rào AB là 80 nghìn đồng/mét; phần hàng rào còn lại là 40 nghìn đồng/mét và tổng chi phí vật liệu là 20 triệu đồng. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE09TOAN-Q38",
+   "statements": [
+    "Diện tích khu đất lớn nhất khi độ dài hàng rào AD là 125 mét.",
+    "Diện tích khu đất lớn nhất khi chi phí nguyên vật liệu làm hàng rào AB là 10 triệu đồng.",
+    "Diện tích khu đất lớn nhất bằng 5200 m²."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho mặt phẳng (P): x + y − z + 2 = 0, hai điểm A(−1; 0; 0), B(1; 0; 1). Gọi M là điểm di động trên mặt phẳng (P) sao cho các đường thẳng MA, MB cùng tạo với mặt phẳng (P) các góc bằng nhau. Biết độ dài lớn nhất của OM² có dạng (a + 24√b)/c, (a, b, c ∈ ℕ*). Tính tổng a + b + c.",
+   "code": "DRIVE50DE09TOAN-Q39",
+   "options": [
+    {
+     "label": "A",
+     "text": "740"
+    },
+    {
+     "label": "B",
+     "text": "750"
+    },
+    {
+     "label": "C",
+     "text": "760"
+    },
+    {
+     "label": "D",
+     "text": "730"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Cho cấp số cộng (uₙ) có tất cả các số hạng đều dương thỏa mãn điều kiện u₁ + u₂ + … + u₂₀₁₈ = 4(u₁ + u₂ + … + u₁₀₀₉). Giá trị nhỏ nhất của P = log₃²u₂ + log₃²u₅ + log₃²u₁₄ bằng:",
+   "code": "DRIVE50DE09TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "3"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "4"
+    },
+    {
+     "label": "D",
+     "text": "2"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de09toan",
+  "short_code": "DRIVE50DE09TOAN",
+  "title": "Drive TSA Đề 09 — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "fill",
+    "correct": {
+     "ans1": "12"
+    },
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "drag",
+    "correct": [
+     "3/4",
+     "2/3"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": {
+     "ans1": "-9/4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "fill",
+    "correct": {
+     "ans1": "28"
+    },
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "0",
+     "10"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "fill",
+    "correct": {
+     "ans1": "2520"
+    },
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "fill",
+    "correct": {
+     "ans1": "-10"
+    },
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "fill",
+    "correct": {
+     "ans1": "√10/10"
+    },
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "drag",
+    "correct": [
+     "5",
+     "80"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "fill",
+    "correct": {
+     "ans1": "1"
+    },
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "-1",
+     "1",
+     "0"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "fill",
+    "correct": {
+     "ans1": "5"
+    },
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "fill",
+    "correct": {
+     "ans1": "44",
+     "ans2": "-22/45"
+    },
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": null,
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "drag",
+    "correct": [
+     "ℝ \\ {π/2 + kπ, k ∈ ℤ}",
+     "ℝ \\ {kπ, k ∈ ℤ}",
+     "y = cosx",
+     "y = sinx"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "fill",
+    "correct": {
+     "ans1": "1512"
+    },
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "drag",
+    "correct": [
+     "1",
+     "2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "drag",
+    "correct": [
+     "4",
+     "2√6"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Số cây mỗi hàng lập cấp số cộng u₁=1, d=2. Tổng n hàng là n[2+(n−1)·2]/2=n²=144 nên n=12. Đáp án: 12.",
+  "2": "a) Từ I có 4 tuyến, 3 tuyến dưới 20 000 đồng (I–II, I–III, I–V) nên xác suất 3/4. b) Qua II, IV, V tổng tiền lần lượt 30 000, 27 000, 15 000 đồng; 2 trong 3 cách trên 25 000 nên xác suất 2/3.",
+  "3": "Với M(x; y; z), P=4x²+4y²+4z²+6x−4y+8z+5=(2x+3/2)²+(2y−1)²+(2z+2)²−9/4 ≥ −9/4. Đáp án: −9/4.",
+  "4": "Liên tục tại x=2: −2=4+2a+b. Đạo hàm trái tại 2 bằng 0 (giới hạn của x²+x−6), đạo hàm phải bằng 4+a, nên a=−4, b=2, ab=−8. Đáp án: D.",
+  "5": "I là trung điểm AB nên IA⃗+IB⃗=0⃗, MA⃗+MB⃗=2MI⃗ và tọa độ I là trung bình tọa độ A, B. Theo bất đẳng thức tam giác MA+MB ≥ 2MI, nên khẳng định D sai. Đáp án: D.",
+  "6": "|S|=A(5,3)+A(5,4)+A(5,5)=300. Các bộ chữ số có tổng 10 là {1;2;3;4}, {2;3;5}, {1;4;5}, lập được 4!+3!+3!=36 số. Xác suất 36/300=3/25 nên a+b=28. Đáp án: 28.",
+  "7": "Khi x→±∞, f(x)+1→±∞ nên y→0: một tiệm cận ngang y=0. Phương trình f(x)=−1 có đúng một nghiệm (nhánh trái đi lên cắt đường y=−1; cực tiểu lớn hơn −1) nên có một tiệm cận đứng. Tổng cộng 2. Đáp án: C.",
+  "8": "Cường độ thấp nhất I=I₀ cho L=log 1=0 B. Với L=13, I=10¹³·I₀=10¹³·10⁻¹²=10 W/m².",
+  "9": "Có chứa chữ số 0: 4 vị trí cho 0, chọn 1 chữ số lẻ (5 cách), 3 trong 4 chữ số chẵn khác 0 và xếp 4 vị trí còn lại: 4·5·C(4,3)·4!=1920. Không chứa 0: 5·5!=600. Tổng 2520. Đáp án: 2520.",
+  "10": "Nhân liên hợp: √(x²+ax+5)+x=(ax+5)/(√(x²+ax+5)−x). Khi x→−∞, mẫu số ~ −x−x=−2x nên giới hạn bằng −a/2. Vậy −a/2=5, a=−10. Đáp án: −10.",
+  "11": "Có 2⁶=64 trạng thái. Mỗi nhánh 3 công tắc nối tiếp chỉ thông ở 1 trong 8 trạng thái, không thông ở 7 trạng thái; cả hai nhánh không thông: 7·7=49. Xác suất thông = (64−49)/64=15/64≈23,4%. Đáp án: A.",
+  "12": "MN⃗=(1; 2; 3), vectơ chỉ phương của d là (1; −2; 1); tích vô hướng bằng 0 nên MN ⊥ d, không song song: Sai. Mặt phẳng qua MN vuông góc d là x−2y+z−2=0, giao với d tại I(17/3; 17/3; 23/3); với mọi điểm trên d, IM²=EM²+EI² (E là giao điểm) nên IM+IN nhỏ nhất tại I=E: Đúng. Đáp án: Sai–Đúng.",
+  "13": "(ABC): x+2y−2z−1=0. Tâm I(2−t; 3t; −1+t) ∈ Δ; AI²=11t²−4t+2, d(I,(ABC))=|t+1|. Bán kính đường tròn giao r thỏa r²=AI²−d²=10t²−6t+1=10(t−3/10)²+1/10 ≥ 1/10. Vậy r nhỏ nhất bằng √10/10. Đáp án: √10/10.",
+  "14": "Có 15 thẻ lẻ, 7 thẻ chẵn chia hết cho 4, 8 thẻ chẵn không chia hết cho 4. Xác suất = C(15,3)·C(8,2)·C(7,1)/C(30,6)=196/1305≈15%. Đáp án: C.",
+  "15": "a_k=2^k·C(n,k) nên a₀=1, a₁=2n, a₂=2n(n−1). Điều kiện cho 1+16n=4n(n−1)+1, tức n²−5n=0, n=5. Hệ số x³ là 2³·C(5,3)=80.",
+  "16": "y′=(2x³−6x²)/(x−2)²=2x²(x−3)/(x−2)². y′=0 tại x=0 (y=−27, tiếp tuyến y=−27 song song trục hoành) và x=3 (y=0, tiếp tuyến trùng trục hoành, loại). Vậy có 1 tiếp tuyến. Đáp án: 1.",
+  "17": "Đặt giá trị chung là t: a=100^t, b=40^t, a−4b=12·16^t. Chia cho 16^t: (25/4)^t −4·(5/2)^t −12=0; đặt u=(5/2)^t được u²−4u−12=0 nên u=6. Mà a/b=(100/40)^t=(5/2)^t=6. Đáp án: A.",
+  "18": "Góc giữa SC và đáy là góc SCA=30°. SA=SC·sin30°=a√3/2 (Đúng); AC=SC·cos30°=3a/2, không phải a/3 (Sai). S_ABC=(3a/2)²·√3/4=9√3a²/16 nên V=(1/3)·(a√3/2)·9√3a²/16=9a³/32 (Đúng). Đáp án: Đúng–Sai–Đúng.",
+  "19": "log₅(5ᵃ·5³ᵇ)=a+3b và log₂₅5=1/2 nên 2a+6b=1. Với b=1/2 thì a=−1. Với a=−10,…,−5, b=(1−2a)/6 lần lượt 7/2, 19/6, 17/6, 5/2, 13/6, 11/6, không có số nguyên dương nào: 0 giá trị.",
+  "20": "f(x)=1 trên [−1; 2], f(x)=−x/2+2 trên [2; 6]. F(−1)=−1 cho F(x)=x trên [−1; 2]; liên tục tại 2 cho F(x)=−x²/4+2x−1 trên [2; 6]. F(4)=3, F(6)=2, tổng bằng 5. Đáp án: 5.",
+  "21": "Nhân liên hợp: f(x)=√(x+2)+√x−(√(x+1)+√x)=√(x+2)−√(x+1). Tổng f(0)+…+f(2023)=√2025−√1=44. f′(x)=1/(2√(x+2))−1/(2√(x+1)); tổng rút gọn còn (1/2)(1/√2025−1)=−22/45. Đáp án: 44 và −22/45.",
+  "22": "AB⃗=(−1;−1;2), AC⃗=(1;−2;1), [AB⃗,AC⃗]=(3;3;3) nên S_ABC=3√3/2; DC⃗=2AB⃗ nên ABCD là hình thang, S_ABCD=3S_ABC=9√3/2. Từ V=27/2 được SH=3√3. H(0;1;5), SH⃗ song song (1;1;1) và a,b,c dương cho S(3;4;8). a+b−c=−1. Đáp án: C.",
+  "23": "|M|=A(5,3)+A(5,4)+A(5,5)=300. Các bộ chữ số tổng 10: {1;2;3;4}, {2;3;5}, {1;4;5} cho 4!+3!+3!=36 số. Xác suất 36/300=3/25. Đáp án: B.",
+  "24": "Chưa có đáp án: phần đỏ từ c đến d nằm giữa g(x) ≥ 0 và trục hoành nên diện tích là ∫_c^d g(x)dx, có trong ngân hàng. Nhưng phần vàng không bằng bất kỳ ô nào trong ngân hàng: trên (a; b) nó nằm dưới g(x) > 0, trên (b; c) g(x) < 0 nên diện tích phải dùng |g(x)| (và còn bị cắt bởi f(x)), trong khi ngân hàng chỉ có ∫_a^c f(x)dx và ∫_a^c |f(x)|dx. Lời giải nguồn ghi ∫_a^c f(x)dx cho phần vàng, không khớp hình. Để null.",
+  "25": "Các số nguyên tố từ 1 đến 13 là 2, 3, 5, 7, 11, 13: có 6 số. Đáp án: B.",
+  "26": "Vectơ pháp tuyến của (P), (Q), (R) là (1;1;1), (2;m;2), (−1;2;n). (P)⊥(R) cho −1+2+n=0, n=−1. (P)//(Q) cho m=2. Vậy m+2n=0. Đáp án: C.",
+  "27": "Đặt t=x+2: I=∫_{−1}^{2}(t−2)f′(t)dt. Tích phân từng phần: I=[(t−2)f(t)]_{−1}^{2}−∫_{−1}^{2}f(t)dt. f(−1)=f(2)=0 và ∫_{−1}^{2}f=5/12−8/3=−9/4 nên I=9/4. Đáp án: A.",
+  "28": "Vectơ chỉ phương của giao tuyến là [(1;1;1),(2;1;−1)]=(−2;3;−1). Điểm (0;4;−1) thuộc cả hai mặt phẳng nên phương trình là x/(−2)=(y−4)/3=(z+1)/(−1). Đáp án: A.",
+  "29": "tanx xác định khi cosx≠0, tức x≠π/2+kπ; cotx xác định khi sinx≠0, tức x≠kπ. cos(−x)=cosx nên y=cosx là hàm chẵn; sin(−x)=−sinx nên y=sinx là hàm lẻ.",
+  "30": "f′(x)=3n(1+3x)ⁿ⁻¹=a₁+2a₂x+…+naₙxⁿ⁻¹ nên f′(1)=3n·4ⁿ⁻¹=49152n, suy ra 4ⁿ⁻¹=16384=4⁷, n=8. a₃=C(8,3)·3³=1512. Đáp án: 1512.",
+  "31": "Cần x²−m²−1=0 tại x=2, tức m²=3, m=±√3. Khi đó mẫu là √(x²−4), xác định với x>2 và y→+∞ khi x→2⁺, nên x=2 là tiệm cận đứng. Có 2 giá trị. Đáp án: C.",
+  "32": "lim[f(x)+3g(x)]=2+3·(−3)=−7 (Đúng). Đặt t=1−x: sin(1−x)/(x−1)=−sint/t → −1 (Đúng). Đáp án: Đúng–Đúng.",
+  "33": "g′(x)=f′(x)−x. Từ đồ thị, g′>0 trên (−∞;1)∪(2;+∞) và g′<0 trên (1;2), nên g đạt cực đại tại x=1 và cực tiểu tại x=2.",
+  "34": "Gọi O=AC∩BD, I=AM∩SO; qua I kẻ đường song song BD cắt SB, SD tại N, P, thiết diện là ANMP với AM⊥NP. Tam giác SAC vuông cân tại S nên AM=√(3²+2²)=√13. SI/SO=4/5 nên NP=(4/5)BD=12√2/5. Diện tích=(1/2)·NP·AM=6√26/5≈6,12. Đáp án: A.",
+  "35": "I₁I₂=5. I₁A⊥d, I₂B⊥d nên I₁I₂²=R₁²+AB²+R₂²+2·I₁A⃗·BI₂⃗, suy ra AB²=20+4cos(I₁A⃗,I₂B⃗) ∈ [16; 24]. Vậy AB nhỏ nhất bằng 4, lớn nhất bằng 2√6.",
+  "36": "4m³+m=12n³+n ⇔ (m−n)(4m²+4mn+4n²+1)=8n³=(2n)³. Hai thừa số nguyên tố cùng nhau (ước nguyên tố chung p lẻ phải chia hết n rồi m, mâu thuẫn với thừa số thứ hai ≡1 mod p) nên mỗi thừa số là một lập phương; đặc biệt m−n là lập phương của một số nguyên. Đáp án: B.",
+  "37": "Có 10⁶ mật mã; không có chữ số 3: 9⁶, không có chữ số 5: 9⁶, không có cả hai: 8⁶. Xác suất=(2·9⁶−8⁶)/10⁶≈0,8. Đáp án: D.",
+  "38": "Đặt AD=EF=BC=x, AB=a+b; diện tích S=(a+b)x. Chi phí: 3x·40 000+(a+b)·80 000=20 000 000, tức 3x+2(a+b)=500. 6S=3x·2(a+b)≤500²/4 nên S≤31250/3, dấu bằng khi a+b=125, x=250/3. Vậy AD=125 là Sai; chi phí AB=125·80 000=10 triệu đồng là Đúng; diện tích lớn nhất 31250/3≈10416,7 m² ≠ 5200 là Sai. Đáp án: Sai–Đúng–Sai.",
+  "39": "d(A,(P))=1/√3, d(B,(P))=2/√3 nên góc bằng nhau cho MB=2MA, tức M thuộc mặt cầu tâm I(−5/3;0;−1/3), R=2√5/3, giao với (P) là đường tròn tâm E(−17/9;−2/9;−1/9), r=2√42/9. Hình chiếu của O lên (P) là H(−2/3;−2/3;2/3), HE=√186/9, OH²=4/3. OM² lớn nhất =4/3+((√186+2√42)/9)²=(462+24√217)/81 nên a+b+c=462+217+81=760. Đáp án: C.",
+  "40": "S₂₀₁₈=1009(2u₁+2017d), S₁₀₀₉=(1009/2)(2u₁+1008d); điều kiện cho u₁=d/2. Khi đó u₂=3d/2, u₅=9d/2, u₁₄=27d/2. Đặt x=log₃(d/2): P=(1+x)²+(2+x)²+(3+x)²=3x²+12x+14=3(x+2)²+2 ≥ 2. Đáp án: D."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 09 (ILP), phần Tư duy Toán học",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-09/toan/de.pdf",
+  "file_goc_md5": "1f049861dbb56070309f34fda046d01c",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-09/toan/loi-giai.pdf",
+  "file_dap_an_md5": "fda6da5c3b0a8a1d0dbebaa031c638ff",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm tính nhất quán với đề/phương án/ngân hàng kéo thả; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm số liệu đọc từ ảnh trang gốc (Câu 2, 7, 11, 20, 24, 27, 29, 33, 38).",
+   "Chưa phản biện độc lập.",
+   "Câu 24 để null: phần tô vàng không khớp ô nào trong ngân hàng kéo thả (cần |g(x)| trên (a; c), ngân hàng chỉ có ∫_a^c f(x)dx và ∫_a^c |f(x)|dx); lời giải nguồn ghi ∫_a^c f(x)dx, không khớp hình. Phần đỏ ∫_c^d g(x)dx đúng nhưng cả câu để null.",
+   "Câu 6 và Câu 23 là cùng một bài toán xác suất (tổng chữ số bằng 10) lặp lại trong đề gốc, giữ nguyên cả hai.",
+   "Câu 31: lời giải nguồn bỏ dấu căn ở mẫu nhưng kết luận 2 giá trị m vẫn đúng với đề in có căn; lời giải trong file viết theo đề in.",
+   "Câu 36 phương án C in 4n³ (lời giải nguồn dùng 4n²); giữ nguyên văn phương án in, đáp án B không đổi.",
+   "Câu 10: lời giải nguồn có bước trung gian sai dấu (−2a=5) nhưng kết quả a=−10 đúng; lời giải trong file viết lại đúng."
+  ],
+  "trung_lap": [
+   {
+    "cau": "Q1",
+    "trung_voi": "tsa-so13 Q23",
+    "ratio": 0.989,
+    "body_ratio": 0.989
+   },
+   {
+    "cau": "Q6",
+    "trung_voi": "tsa-de4-2024-toan Q25",
+    "ratio": 1.0,
+    "body_ratio": 1.0
+   },
+   {
+    "cau": "Q9",
+    "trung_voi": "tsa-de4-2024-toan Q24",
+    "ratio": 0.958,
+    "body_ratio": 0.958
+   },
+   {
+    "cau": "Q14",
+    "trung_voi": "pimax-208 Q17",
+    "ratio": 0.647,
+    "body_ratio": 0.647
+   },
+   {
+    "cau": "Q17",
+    "trung_voi": "tsa-dot1 Q4",
+    "ratio": 0.621,
+    "body_ratio": 0.621
+   },
+   {
+    "cau": "Q23",
+    "trung_voi": "tsa-de4-2024-toan Q25",
+    "ratio": 0.634,
+    "body_ratio": 0.634
+   },
+   {
+    "cau": "Q31",
+    "trung_voi": "thuc-chien-de09-toan Q23",
+    "ratio": 0.609,
+    "body_ratio": 0.609
+   },
+   {
+    "cau": "Q31",
+    "trung_voi": "thuc-chien-de02-toan Q6",
+    "ratio": 0.677,
+    "body_ratio": 0.677
+   },
+   {
+    "cau": "Q36",
+    "trung_voi": "tsa-toan-so23 Q28",
+    "ratio": 0.605,
+    "body_ratio": 0.605
+   }
+  ],
+  "ghep_loi_giai": "Lời giải viết gọn lại từ loi-giai.pdf, kiểm nhất quán từng câu",
+  "dedupe": "vs pool live math 1448 câu (pimax 440 + tsa math 608 + thuc-chien math 400), body_ratio>=0,6 theo doi-chieu-trung.py: 8/40 câu chạm ngưỡng (20% < 80%)"
+ }
+}

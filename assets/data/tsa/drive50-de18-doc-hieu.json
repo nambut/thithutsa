@@ -1,0 +1,652 @@
+{
+ "id": "drive50-de18-doc-hieu",
+ "examId": "drive50de18dochieu",
+ "code": "DRIVE50DE18DOCHIEU",
+ "name": "Drive TSA Đề 18 — Tư duy Đọc hiểu",
+ "durationMinutes": 30,
+ "typeCounts": {
+  "single": 13,
+  "drag": 1,
+  "tf": 3,
+  "input": 3,
+  "multi": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "read",
+   "type": "single",
+   "text": "Mục đích chính của văn bản trên là gì?",
+   "code": "DRIVE50DE18DOCHIEU-Q01",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giải thích những nguyên nhân khiến vi khuẩn có khả năng kháng lại các loại thuốc điều trị."
+    },
+    {
+     "label": "B",
+     "text": "Làm rõ vai trò và giới hạn của trí tuệ nhân tạo trong nghiên cứu mạng lưới tương tác protein."
+    },
+    {
+     "label": "C",
+     "text": "So sánh đặc điểm cấu tạo của các nhóm protein thuộc những loài vi khuẩn khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Trình bày quy trình sản xuất các loại kháng sinh bằng phương pháp công nghệ sinh học."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [4], một trong những tiêu chí được nhóm nghiên cứu sử dụng khi lựa chọn phức hợp protein là gì?",
+   "code": "DRIVE50DE18DOCHIEU-Q02",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phức hợp phải được tìm thấy trong tất cả các loài vi khuẩn đã biết."
+    },
+    {
+     "label": "B",
+     "text": "Phức hợp phải được tạo thành từ ít nhất ba loại protein khác nhau."
+    },
+    {
+     "label": "C",
+     "text": "Phức hợp phải có khả năng làm gián đoạn hoạt động của tế bào."
+    },
+    {
+     "label": "D",
+     "text": "Phức hợp phải xuất hiện ở ít nhất hai loài vi khuẩn."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "read",
+   "type": "input",
+   "text": "Dựa vào đoạn [5], điền nguyên văn một cụm từ gồm đúng 2 tiếng vào chỗ trống sau: Để đánh giá khả năng dự đoán của AlphaFold2, nhóm nghiên cứu sử dụng những tương\ntác đã được xác nhận bằng [[input:ans1]]",
+   "code": "DRIVE50DE18DOCHIEU-Q03",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "read",
+   "type": "tf",
+   "text": "Dựa vào nội dung văn bản, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE18DOCHIEU-Q04",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "statements": [
+    "Trong mô hình mạng lưới được mô tả tại đoạn [2], mỗi đường nối biểu diễn một tương tác giữa hai protein.",
+    "Mọi tương tác có thể tồn tại về mặt lý thuyết đều thực sự diễn ra trong tế bào vi khuẩn.",
+    "Danh mục do nhóm nghiên cứu xây dựng gồm 1.402 tương tác được phân loại là thiết yếu.",
+    "Việc xác định một tương tác thiết yếu đủ để khẳng định phương pháp làm gián đoạn tương tác ấy có thể được sử dụng an toàn trong điều trị."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "read",
+   "type": "single",
+   "text": "Tình huống giả định nào thể hiện chính xác nhất hiện tượng dương tính giả được giải thích tại đoạn [3]?",
+   "code": "DRIVE50DE18DOCHIEU-Q05",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mô hình dự đoán hai protein có tương tác nhưng thực tế tương tác ấy không tồn tại."
+    },
+    {
+     "label": "B",
+     "text": "Mô hình không phát hiện được một tương tác thực sự tồn tại giữa hai protein."
+    },
+    {
+     "label": "C",
+     "text": "Mô hình xác nhận một tương tác đã được chứng minh bằng phương pháp thực nghiệm."
+    },
+    {
+     "label": "D",
+     "text": "Mô hình không dự đoán tương tác giữa hai protein vốn không tương tác với nhau."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "read",
+   "type": "single",
+   "text": "Một người lấy tỷ lệ 113/140 trong nghiên cứu nhân với 1.402, từ đó kết luận rằng danh mục do AlphaFold2 hỗ trợ xây dựng chắc chắn chứa đúng 1.132 tương tác thực sự tồn tại. Hạn chế quan trọng nhất của kết luận trên là gì?",
+   "code": "DRIVE50DE18DOCHIEU-Q06",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chưa chuyển đổi số lượng tương tác thành số lượng protein tương ứng."
+    },
+    {
+     "label": "B",
+     "text": "Chưa xác định tổng số loài vi khuẩn có mặt trong môi trường tự nhiên."
+    },
+    {
+     "label": "C",
+     "text": "Đã coi tỷ lệ dự đoán đúng trên tập hợp đối chiếu là tỷ lệ đúng chính xác của toàn bộ danh mục."
+    },
+    {
+     "label": "D",
+     "text": "Đã sử dụng phép nhân thay vì phép chia khi xác định số tương tác được dự đoán đúng."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [5], AlphaFold2 đã dự đoán chính xác bao nhiêu tương tác trong tập hợp gồm 140 tương tác được sử dụng để đối chiếu?",
+   "code": "DRIVE50DE18DOCHIEU-Q07",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "81 tương tác."
+    },
+    {
+     "label": "B",
+     "text": "27 tương tác."
+    },
+    {
+     "label": "C",
+     "text": "140 tương tác."
+    },
+    {
+     "label": "D",
+     "text": "113 tương tác."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "read",
+   "type": "drag",
+   "text": "Dựa vào đoạn [6], kéo thả các cụm từ thích hợp vào chỗ trống để xác định nhiệm vụ nghiên cứu tương ứng với từng hoạt động. Mỗi cụm từ chỉ được sử dụng một lần. Có một cụm từ không được sử dụng.\n\n(a) [[1]] Áp dụng các tiêu chí lựa chọn để giảm số trường hợp cần tiếp tục khảo sát.\n(b) [[2]] Sử dụng phương pháp tính toán nhằm xác định khả năng hình thành phức hợp\ngiữa các protein.\n(c) [[3]] So sánh kết quả dự đoán với những bằng chứng được thu thập bằng phương\npháp độc lập.",
+   "code": "DRIVE50DE18DOCHIEU-Q08",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "bank": [
+    "Dự đoán cấu trúc",
+    "Kiểm chứng kết quả",
+    "Sản xuất thuốc",
+    "Thu hẹp không gian tìm kiếm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "read",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu cho rằng việc sử dụng AlphaFold2 để sàng lọc các tương tác protein trước khi tiến hành thí nghiệm sẽ giúp tiết kiệm nguồn lực mà vẫn duy trì được khả năng phát hiện những tương tác quan trọng. Giả định nào quan trọng nhất để lập luận trên có căn cứ?",
+   "code": "DRIVE50DE18DOCHIEU-Q09",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mọi protein được nghiên cứu đều có kích thước và cấu trúc tương đương nhau."
+    },
+    {
+     "label": "B",
+     "text": "Quá trình sàng lọc giữ lại được phần lớn tương tác quan trọng với chi phí hợp lý."
+    },
+    {
+     "label": "C",
+     "text": "Các thí nghiệm kiểm chứng đều được thực hiện bởi cùng một nhóm chuyên gia."
+    },
+    {
+     "label": "D",
+     "text": "Số lượng tương tác được mô hình dự đoán luôn lớn hơn số tương tác đã biết."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "read",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn tìm kiếm mục tiêu tiềm năng để phát triển kháng sinh. Nhóm đặt ra ba yêu cầu: Xác định những tương tác protein có triển vọng bằng phương pháp tính toán.\nKiểm tra sự tồn tại của các tương tác bằng thực nghiệm.\nĐánh giá vai trò của những tương tác đó đối với khả năng sống của vi khuẩn.\nPhương án nghiên cứu nào đáp ứng đầy đủ nhất ba yêu cầu trên?",
+   "code": "DRIVE50DE18DOCHIEU-Q10",
+   "passage": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG NGHIÊN CỨU TƯƠNG TÁC PROTEIN CỦA VI KHUẨN\n[1] Khi tìm hiểu hoạt động của một hệ thống sinh học, việc xác định những thành phần cấu tạo nên hệ thống chưa đủ để giải thích cách hệ thống ấy vận hành. Hai hệ thống có thể chứa những thành phần tương đối giống nhau nhưng tạo ra kết quả khác nhau nếu cách thức liên kết giữa các thành phần không giống nhau. Vì vậy, bên cạnh việc nghiên cứu đặc điểm của từng protein, các nhà khoa học còn quan tâm đến những mối tương tác giữa chúng. Cách tiếp cận này giúp chuyển trọng tâm nghiên cứu từ từng phân tử riêng biệt sang mạng lưới thực hiện các chức năng sinh học.\n[2] Có thể hình dung mạng lưới tương tác protein như một hệ thống gồm các điểm và đường nối. Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein. Việc bổ sung một protein vào hệ thống không chỉ làm tăng số điểm mà còn tạo ra nhiều khả năng hình thành đường nối mới. Tuy nhiên, số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào. Hơn nữa, không phải mọi tương tác thực sự tồn tại đều có vai trò thiết yếu đối với sự sống của vi khuẩn.\n[3] Một trở ngại trong quá trình xây dựng mạng lưới là hiện tượng dương tính giả. Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại. Nếu những kết quả như vậy được đưa vào mạng lưới mà không qua sàng lọc, nhà nghiên cứu có thể xây dựng những cách giải thích không phù hợp với hoạt động của tế bào. Việc mở rộng cơ sở dữ liệu vì thế cần đi cùng những phương pháp đánh giá độ tin cậy của thông tin.\n[4] Nhóm nghiên cứu tại Đại học Tự trị Barcelona đã ứng dụng AlphaFold2 để khảo sát cấu trúc của các phức hợp protein. Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn. Kết hợp tiêu chí này với các bước sàng lọc khác và công cụ trí tuệ nhân tạo, nhóm xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu. Danh mục cung cấp cơ sở để tìm hiểu những mối liên hệ có ý nghĩa đối với hoạt động của vi khuẩn.\n[5] Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm. AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%. Kết quả này cho thấy mô hình có khả năng nhận diện nhiều tương tác đã biết. Tuy nhiên, tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác.\n[6] Xét về phương pháp, quá trình xây dựng mạng lưới có thể được chia thành ba nhiệm vụ: thu hẹp không gian tìm kiếm, dự đoán cấu trúc và kiểm chứng kết quả. Nhiệm vụ thứ nhất giúp loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn. Nhiệm vụ thứ hai sử dụng công cụ tính toán để xác định khả năng kết hợp giữa các protein. Nhiệm vụ thứ ba đối chiếu những dự đoán với bằng chứng độc lập. Ba nhiệm vụ giải quyết những vấn đề khác nhau nhưng cùng hướng tới việc xây dựng một mạng lưới có giá trị khoa học.\n[7] Một hướng ứng dụng của kết quả nghiên cứu là tìm kiếm những mục tiêu mới cho quá trình phát triển kháng sinh. Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng. Tuy nhiên, để chuyển từ một mục tiêu tiềm năng thành phương pháp điều trị, cần thêm bằng chứng về tác động sinh học, tính chọn lọc và mức độ an toàn.\n[8] Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết. Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn. Tuy nhiên, lợi ích này không đồng nghĩa với việc mọi dự đoán đều chính xác. Sự phối hợp giữa phương pháp tính toán và phương pháp thực nghiệm vẫn là cơ sở quan trọng để chuyển những khả năng được dự đoán thành tri thức có căn cứ.\n(Biên soạn theo: Liên Khúc, Tia Sáng, 27/02/2024 - Tạo bản đồ hoàn thiện nhất về tập hợp tương tác của vi khuẩn.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Dự đoán tương tác, xác nhận bằng thực nghiệm và kiểm tra ảnh hưởng khi làm gián đoạn tương tác."
+    },
+    {
+     "label": "B",
+     "text": "Dự đoán tương tác, thống kê số lượng protein và lựa chọn những phức hợp có kích thước lớn."
+    },
+    {
+     "label": "C",
+     "text": "Dự đoán tương tác, xác nhận bằng thực nghiệm và mặc nhiên coi mọi tương tác là thiết yếu."
+    },
+    {
+     "label": "D",
+     "text": "Thống kê protein, khảo sát khả năng sinh trưởng và bỏ qua việc xác nhận tương tác cụ thể."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "read",
+   "type": "single",
+   "text": "Nội dung chính của văn bản trên là gì?",
+   "code": "DRIVE50DE18DOCHIEU-Q11",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Những điều kiện cần xem xét khi thực hiện tự chủ đại học nhằm nâng cao chất lượng và phát triển giáo dục bền vững."
+    },
+    {
+     "label": "B",
+     "text": "Quá trình thay đổi thu nhập của đội ngũ giảng viên tại các trường đại học tham gia chương trình tự chủ."
+    },
+    {
+     "label": "C",
+     "text": "Những phương pháp gia tăng số lượng công bố quốc tế tại các cơ sở nghiên cứu và đào tạo."
+    },
+    {
+     "label": "D",
+     "text": "Sự khác biệt về mức học phí giữa các trường đại học thuộc những hệ thống giáo dục khác nhau."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "read",
+   "type": "input",
+   "text": "Dựa vào đoạn [5], điền nguyên văn một cụm từ gồm đúng 2 tiếng vào chỗ trống sau: Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh\ncó thể chịu ảnh hưởng mạnh của nhu cầu tài chính [[input:ans1]]",
+   "code": "DRIVE50DE18DOCHIEU-Q12",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [3], tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ tại nhóm trường được đề cập đạt bao nhiêu vào năm 2021?",
+   "code": "DRIVE50DE18DOCHIEU-Q13",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "20%."
+    },
+    {
+     "label": "B",
+     "text": "23%."
+    },
+    {
+     "label": "C",
+     "text": "31%."
+    },
+    {
+     "label": "D",
+     "text": "45%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "read",
+   "type": "single",
+   "text": "Cụm từ “Sự gia tăng này” tại đoạn [4] được sử dụng để chỉ nội dung nào?",
+   "code": "DRIVE50DE18DOCHIEU-Q14",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sự gia tăng thu nhập bình quân của đội ngũ giảng viên đại học."
+    },
+    {
+     "label": "B",
+     "text": "Sự gia tăng số lượng công bố khoa học quốc tế của nhóm trường tham gia chương trình."
+    },
+    {
+     "label": "C",
+     "text": "Sự gia tăng tỷ lệ học phí trong ngân sách hoạt động của các trường đại học."
+    },
+    {
+     "label": "D",
+     "text": "Sự gia tăng nhu cầu tuyển sinh tại những ngành có triển vọng phát triển."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [7], trách nhiệm giải trình của một trường đại học đòi hỏi nhà trường thực hiện nhiệm vụ nào?",
+   "code": "DRIVE50DE18DOCHIEU-Q15",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng số lượng giảng viên có trình độ chuyên môn cao trong mọi lĩnh vực đào tạo."
+    },
+    {
+     "label": "B",
+     "text": "Chủ động xây dựng chương trình đào tạo mà không cần xem xét kết quả thực hiện."
+    },
+    {
+     "label": "C",
+     "text": "Phân bổ toàn bộ nguồn lực tài chính theo số lượng sinh viên của từng ngành."
+    },
+    {
+     "label": "D",
+     "text": "Cung cấp căn cứ để các bên liên quan xem xét và đánh giá kết quả hoạt động."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "read",
+   "type": "tf",
+   "text": "Hai trường đại học thực hiện những phương thức phát triển khác nhau: - Trường X: Ưu tiên mở rộng các ngành có nhu cầu tuyển sinh cao để tăng nguồn thu, đồng thời giảm đầu tư cho những lĩnh vực khó tuyển sinh.\n- Trường Y: Phân bổ nguồn lực dựa trên cả nhu cầu tuyển sinh, chất lượng đào tạo và giá trị lâu dài của từng lĩnh vực.\nDựa vào lập luận của văn bản, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE18DOCHIEU-Q16",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "statements": [
+    "Việc một ngành có nhiều người đăng ký học đủ để chứng minh ngành đó cần được ưu tiên nhất xét trên phương diện phát triển xã hội dài hạn.",
+    "Phương thức của trường Y phù hợp với yêu cầu phân biệt nhu cầu thị trường trước mắt và giá trị lâu dài của hoạt động giáo dục.",
+    "Sự phụ thuộc lớn vào nguồn thu học phí có thể ảnh hưởng đến quyết định tuyển sinh của trường X.",
+    "Chỉ cần biết tổng doanh thu của hai trường là có thể xác định trường nào thực hiện tốt hơn sứ mệnh giáo dục."
+   ]
+  },
+  {
+   "n": 17,
+   "section": "read",
+   "type": "input",
+   "text": "Trong quá trình đánh giá mức độ tự chủ của một trường đại học, việc chỉ xem xét quyền hạn được trao mà không kiểm tra khả năng tổ chức thực hiện có thể dẫn đến nhận định phiến diện. Điền cụm từ nguyên văn gồm đúng 4 tiếng tại đoạn [7] để hoàn thiện nhận định sau:\nBên cạnh năng lực chuyên môn và năng lực tổ chức, một trường đại học cần có [[input:ans1]] để\nbảo đảm các quyết định tự chủ có thể được kiểm tra, đánh giá bởi những bên liên quan.",
+   "code": "DRIVE50DE18DOCHIEU-Q17",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "read",
+   "type": "single",
+   "text": "Một trường đại học có quyền tự quyết định mở rộng tuyển sinh ở ngành đang được thị trường quan tâm. Tuy nhiên, trường đồng thời phụ thuộc phần lớn ngân sách\nvào học phí và chưa chứng minh được năng lực giảng dạy tương ứng. Nhận định nào phản ánh đầy đủ nhất những rủi ro tiềm ẩn trong tình huống này?",
+   "code": "DRIVE50DE18DOCHIEU-Q18",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Việc mở rộng tuyển sinh là biểu hiện của tự chủ tài chính, do đó có thể được xem là quyết định phù hợp nếu bảo đảm tăng nguồn thu và duy trì khả năng vận hành."
+    },
+    {
+     "label": "B",
+     "text": "Sự phụ thuộc vào học phí chỉ tạo ra rủi ro khi nhu cầu tuyển sinh giảm, còn khi thị trường có nhu cầu cao thì quyết định mở ngành không ảnh hưởng đến chất lượng đào tạo."
+    },
+    {
+     "label": "C",
+     "text": "Việc chưa chứng minh được năng lực giảng dạy không ảnh hưởng đến tính hợp lý của quyết định, bởi chất lượng đào tạo có thể được cải thiện sau khi nhà trường hoàn thành tuyển sinh."
+    },
+    {
+     "label": "D",
+     "text": "Quyền quyết định mở ngành có thể bị chi phối bởi nhu cầu tài chính trước mắt, trong khi năng lực giảng dạy chưa tương xứng khiến kết quả tuyển sinh không đủ chứng minh quyết định phục vụ tốt mục tiêu giáo dục."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "read",
+   "type": "single",
+   "text": "Một nhà nghiên cứu cho rằng việc số công bố khoa học quốc tế của các trường tham gia chương trình tự chủ tăng gấp 10 lần, đồng thời chiếm 45% tổng số công bố quốc tế của cả nước, đã đủ để chứng minh tự chủ đại học làm tăng toàn diện chất lượng giáo dục. Đánh giá nào sau đây phản biện chính xác nhất lập luận trên?",
+   "code": "DRIVE50DE18DOCHIEU-Q19",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lập luận hợp lý vì số công bố khoa học phản ánh đồng thời chất lượng nghiên cứu, chất lượng giảng dạy và khả năng sáng tạo của sinh viên."
+    },
+    {
+     "label": "B",
+     "text": "Lập luận đã đánh đồng một chỉ báo về hoạt động nghiên cứu với chất lượng toàn diện của cơ sở giáo dục; cần bổ sung những tiêu chí tương ứng với các nhiệm vụ đào tạo và đóng góp xã hội."
+    },
+    {
+     "label": "C",
+     "text": "Lập luận chưa đủ chặt chẽ vì số liệu về công bố quốc tế chỉ có ý nghĩa khi được so sánh với số lượng giảng viên có bằng tiến sĩ, còn các tiêu chí khác không cần thiết."
+    },
+    {
+     "label": "D",
+     "text": "Lập luận sai vì sự gia tăng số công bố quốc tế không thể được xem là một kết quả có liên quan đến quá trình tự chủ đại học."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "read",
+   "type": "tf",
+   "text": "Một cơ sở giáo dục đại học được trao thêm quyền tự chủ, có nguồn thu học phí lớn và ghi nhận sự gia tăng mạnh về công bố quốc tế. Dựa trên những nguyên tắc đánh giá tự chủ và phát triển đại học trong ngữ liệu, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE18DOCHIEU-Q20",
+   "passage": "TỰ CHỦ ĐẠI HỌC VÀ NHỮNG ĐIỀU KIỆN PHÁT TRIỂN CHẤT LƯỢNG GIÁO DỤC\n[1] Khi nghiên cứu quá trình đổi mới giáo dục đại học, cần phân biệt quyền đưa ra quyết định với khả năng thực hiện những quyết định ấy. Một cơ sở giáo dục có thể được trao thêm thẩm quyền nhưng chưa chắc đã có đủ nguồn lực và năng lực tổ chức để sử dụng thẩm quyền một cách hiệu quả. Ngược lại, một cơ sở có đội ngũ chuyên môn tốt vẫn có thể gặp khó khăn nếu không được chủ động lựa chọn phương thức hoạt động phù hợp. Vì vậy, đánh giá tự chủ đại học cần xem xét cả những thay đổi về cơ chế quản lý và kết quả thực tế của quá trình đổi mới.\n[2] Tự chủ có thể tạo điều kiện để các trường xây dựng định hướng phát triển phù hợp với đặc điểm của mình. Tuy nhiên, quyền quyết định không làm mất đi trách nhiệm đối với người học và xã hội. Khi một trường chủ động mở ngành đào tạo, chẳng hạn, nhà trường cần xem xét không chỉ khả năng tuyển sinh mà còn cả năng lực giảng dạy và chất lượng của chương trình. Mức độ thành công của quyết định vì thế cần được đánh giá thông qua những kết quả phù hợp với mục tiêu giáo dục.\n[3] Trong bài viết công bố năm 2023, nhà khoa học Pierre Darriulat dẫn lại kết quả tổng kết chương trình tự chủ tại Việt Nam. Theo báo cáo được đề cập, trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021. Thu nhập bình quân của giảng viên tăng khoảng 20% trong thời kỳ bốn năm tính từ năm 2018. Những thông tin này cung cấp căn cứ để xem xét sự thay đổi về nguồn nhân lực tại các cơ sở giáo dục.\n[4] Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước. Sự gia tăng này phản ánh một phương diện của hoạt động nghiên cứu. Tuy nhiên, số lượng công bố không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên hay những đóng góp lâu dài của nhà trường. Việc đánh giá một cơ sở giáo dục cần sử dụng những tiêu chí tương ứng với các nhiệm vụ khác nhau mà cơ sở ấy đảm nhận.\n[5] Một vấn đề đặt ra là mối quan hệ giữa quyền tự chủ và nguồn kinh phí hoạt động. Bài viết lưu ý rằng tại một số trường, học phí có thể chiếm khoảng 70–80% ngân sách. Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu\nảnh hưởng mạnh của nhu cầu tài chính trước mắt. Điều này đặt ra yêu cầu xem xét phương thức huy động nguồn lực cùng khả năng tiếp cận giáo dục của những nhóm người học có điều kiện kinh tế khác nhau.\n[6] Việc tổ chức một hệ thống đại học còn liên quan đến sự phân bố nguồn lực giữa các lĩnh vực đào tạo. Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn. Ngược lại, một lĩnh vực có ít người đăng ký học vẫn có thể giữ vai trò quan trọng đối với sự phát triển tri thức. Do đó, cần phân biệt nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra.\n[7] Có thể xem xét năng lực tự chủ của một trường đại học thông qua ba phương diện: năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ nhất liên quan đến chất lượng của đội ngũ thực hiện nhiệm vụ đào tạo và nghiên cứu. Phương diện thứ hai phản ánh khả năng xây dựng quy trình, phân bổ nguồn lực và thực hiện các quyết định. Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động.\n[8] Việc tham khảo kinh nghiệm quốc tế cũng cần được đặt trong mối quan hệ với mục tiêu phát triển của từng quốc gia. Một mô hình quản trị hoạt động hiệu quả trong một hệ thống giáo dục chưa chắc tạo ra kết quả tương đương khi được chuyển sang hệ thống khác. Sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể ảnh hưởng đến quá trình thực hiện. Vì vậy, kinh nghiệm bên ngoài nên được sử dụng như một nguồn tham chiếu để xây dựng giải pháp phù hợp, thay vì trở thành khuôn mẫu áp dụng nguyên vẹn.\n[9] Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục. Quyền chủ động về quản lý và tài chính có thể tạo ra những cơ hội phát triển mới, nhưng giá trị của các cơ hội ấy phụ thuộc vào cách nhà trường sử dụng chúng. Một hệ thống đại học phát triển bền vững cần đồng thời quan tâm đến chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn.\n(Biên soạn theo: Pierre Darriulat, Tia Sáng, 23/11/2023 - Đại học tự chủ.)",
+   "statements": [
+    "Nếu số công bố quốc tế tăng mạnh thì có thể suy ra chất lượng giảng dạy và khả năng sáng tạo của sinh viên cũng được cải thiện tương ứng.",
+    "Khi học phí chiếm tỷ trọng lớn trong ngân sách, các quyết định tuyển sinh có thể chịu ảnh hưởng của nhu cầu tài chính trước mắt, tạo ra yêu cầu xem xét cả khả năng tiếp cận giáo dục.",
+    "Một trường có đội ngũ chuyên môn tốt nhưng thiếu quyền chủ động lựa chọn phương thức hoạt động vẫn có thể gặp khó khăn trong việc thực hiện những định hướng phát triển phù hợp.",
+    "Việc áp dụng nguyên vẹn một mô hình quản trị đại học thành công ở nước ngoài sẽ bảo đảm tạo ra kết quả tương đương tại Việt Nam nếu trường được trao đủ thẩm quyền."
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de18dochieu",
+  "short_code": "DRIVE50DE18DOCHIEU",
+  "title": "Drive TSA Đề 18 — Tư duy Đọc hiểu",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": "thực nghiệm",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "Thu hẹp không gian tìm kiếm",
+     "Dự đoán cấu trúc",
+     "Kiểm chứng kết quả"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "trước mắt",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "fill",
+    "correct": "trách nhiệm giải trình",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: B.\nĐoạn [8] xác định: “Giá trị của trí tuệ nhân tạo trong nghiên cứu sinh học vì thế cần được đánh giá thông qua khả năng hỗ trợ hình thành và kiểm tra giả thuyết”.\nB đúng vì bao quát phương pháp nghiên cứu, kết quả dự đoán, giới hạn của mô hình và triển vọng ứng dụng.\nA không phù hợp vì văn bản không tập trung giải thích cơ chế kháng thuốc.\nC thu hẹp nội dung vào đặc điểm cấu tạo protein.\nD sai vì văn bản mới đề cập hướng tìm kiếm mục tiêu phát triển kháng sinh, chưa trình bày quy trình sản xuất thuốc.",
+  "2": "Đáp án: D.\nĐoạn [4] nêu: “Trong quá trình lựa chọn, nhóm xem xét những phức hợp xuất hiện ở ít nhất hai loài vi khuẩn”.\nD đúng với tiêu chí được văn bản xác định.\nA mở rộng tiêu chí từ ít nhất hai loài thành tất cả các loài.\nB không phải yêu cầu được đề cập.\nC không phù hợp vì khả năng làm gián đoạn hoạt động tế bào không phải tiêu chí lựa chọn được trình bày tại đoạn [4].",
+  "3": "Đáp án: thực nghiệm.\nĐoạn [5] nêu: “Để đánh giá khả năng dự đoán của mô hình, các nhà khoa học sử dụng một tập hợp đối chiếu gồm 140 tương tác đã được xác nhận bằng thực nghiệm”.\nCụm từ “thực nghiệm” gồm hai tiếng: thực – nghiệm.\nĐáp án xuất hiện nguyên văn trong ngữ liệu, hoàn chỉnh nội dung câu dẫn và đáp ứng đúng yêu cầu về số tiếng.",
+  "4": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai.\na) Đúng. Đoạn [2] xác định: “Mỗi điểm biểu diễn một protein, còn mỗi đường nối biểu diễn một tương tác giữa hai protein”.\nb) Sai. Đoạn [2] cho biết: “số tương tác có thể tồn tại về mặt lý thuyết thường lớn hơn đáng kể số tương tác thực sự diễn ra trong tế bào”.\nc) Đúng. Đoạn [4] nêu nhóm nghiên cứu “xây dựng được danh mục gồm 1.402 tương tác được phân loại là thiết yếu”.\nd) Sai. Đoạn [7] nhấn mạnh cần thêm bằng chứng về “tác động sinh học, tính chọn lọc và mức độ an toàn” trước khi chuyển một mục tiêu tiềm năng thành phương pháp điều trị.",
+  "5": "Đáp án: A.\nĐoạn [3] giải thích: “Trong trường hợp này, phương pháp khảo sát cho kết quả xác nhận một tương tác mặc dù tương tác ấy không thực sự tồn tại”.\nA đúng vì kết quả dự đoán xác nhận một tương tác không tồn tại trong thực tế.\nB mô tả hiện tượng âm tính giả.\nC thể hiện trường hợp dự đoán dương tính đúng.\nD thể hiện trường hợp dự đoán âm tính đúng.",
+  "6": "Đáp án: C.\nĐoạn [5] khẳng định: “tỷ lệ dự đoán đúng trên tập hợp đối chiếu không thể được sử dụng trực tiếp để xác định chính xác số tương tác đúng trong mọi danh mục khác”.\nC đúng vì tỷ lệ dự đoán đúng trên một tập hợp không mặc nhiên bằng tỷ lệ đúng của toàn bộ danh mục.\nA không giải quyết vấn đề khái quát kết quả đánh giá.\nB không phải thông tin trực tiếp cần thiết để phát hiện sai lầm trong lập luận.\nD sai vì phép nhân có thể được sử dụng để tính giá trị ước lượng khi các giả định phù hợp được đáp ứng; hạn chế chính nằm ở cách diễn giải kết quả như một số lượng chắc chắn.",
+  "7": "Đáp án: D.\nĐoạn [5] nêu: “AlphaFold2 dự đoán chính xác 113 trường hợp, tương ứng với khoảng 81%”.\nD đúng với số lượng tương tác được dự đoán chính xác.\nA nhầm giữa giá trị tỷ lệ phần trăm và số lượng tương tác.\nB là số trường hợp còn lại, được tính bằng 140 – 113.\nC là tổng số tương tác trong tập hợp đối chiếu.",
+  "8": "Đáp án: (a) Thu hẹp không gian tìm kiếm; (b) Dự đoán cấu trúc; (c) Kiểm chứng kết quả.\n(a) Thu hẹp không gian tìm kiếm. Đoạn [6] xác định nhiệm vụ thứ nhất giúp “loại bỏ những trường hợp không đáp ứng tiêu chí lựa chọn”.\n(b) Dự đoán cấu trúc. Đoạn [6] nêu nhiệm vụ thứ hai sử dụng công cụ tính toán để “xác định khả năng kết hợp giữa các protein”.\n(c) Kiểm chứng kết quả. Đoạn [6] xác định nhiệm vụ thứ ba nhằm “đối chiếu những dự đoán với bằng chứng độc lập”.\nCụm từ “Sản xuất thuốc” không được sử dụng vì không thuộc ba nhiệm vụ xây dựng mạng lưới tương tác protein được xác định tại đoạn [6].",
+  "9": "Đáp án: B.\nĐoạn [8] nêu: “Một mô hình có thể giúp nhà nghiên cứu giảm số trường hợp cần khảo sát bằng thực nghiệm, từ đó phân bổ nguồn lực hợp lý hơn”.\nB đúng vì lợi ích của quá trình sàng lọc phụ thuộc vào khả năng giảm chi phí mà không loại bỏ quá nhiều tương tác quan trọng.\nA không phải điều kiện cần đối với hiệu quả sàng lọc.\nC không bảo đảm khả năng giữ lại những tương tác quan trọng.\nD chỉ phản ánh số lượng dự đoán, không xác định chất lượng hoặc hiệu quả sàng lọc.",
+  "10": "Đáp án: A.\nĐoạn [6] nhấn mạnh việc kiểm chứng dự đoán bằng bằng chứng độc lập. Đoạn [7] xác định: “Nếu một tương tác giữ vai trò quan trọng đối với chức năng sống của vi khuẩn, việc làm gián đoạn tương tác ấy có thể ảnh hưởng đến khả năng tồn tại của chúng”.\nA đúng vì đáp ứng đầy đủ các yêu cầu về dự đoán, kiểm chứng và đánh giá vai trò sinh học.\nB chưa kiểm chứng sự tồn tại và chức năng của tương tác.\nC đánh đồng sự tồn tại của tương tác với tính thiết yếu của tương tác.\nD chưa xác định và kiểm chứng được những tương tác protein cụ thể.",
+  "11": "Đáp án: A.\nĐoạn [9] xác định: “Nhìn tổng thể, tự chủ đại học cần được xem xét như một phương thức nâng cao năng lực thực hiện sứ mệnh giáo dục”.\nA đúng vì bao quát các vấn đề về quyền tự chủ, năng lực thực hiện, nguồn lực, trách nhiệm và mục tiêu phát triển giáo dục.\nB chỉ phản ánh một phần kết quả về nguồn nhân lực.\nC thu hẹp nội dung vào hoạt động công bố khoa học.\nD không phù hợp vì văn bản không tập trung so sánh mức học phí giữa các trường.",
+  "12": "Đáp án: trước mắt.\nĐoạn [5] nêu: “Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu ảnh hưởng mạnh của nhu cầu tài chính trước mắt”.\nCụm từ “trước mắt” gồm hai tiếng: trước – mắt.\nĐáp án xuất hiện nguyên văn trong ngữ liệu, hoàn chỉnh nội dung câu dẫn và đáp ứng đúng yêu cầu về số tiếng.",
+  "13": "Đáp án: C.\nĐoạn [3] nêu: “trong nhóm 23 trường tham gia chương trình, tỷ lệ giảng viên và nghiên cứu viên có bằng tiến sĩ đạt 31% vào năm 2021”.\nC đúng với tỷ lệ và thời điểm được yêu cầu.\nA là mức tăng thu nhập bình quân của giảng viên trong thời kỳ được đề cập.\nB nhầm số lượng trường tham gia chương trình với tỷ lệ phần trăm.\nD là tỷ trọng công bố khoa học quốc tế của nhóm trường so với cả nước được nêu tại đoạn [4].",
+  "14": "Đáp án: B.\nCâu đầu tiên của đoạn [4] nêu: “Bài viết cũng đề cập số công bố khoa học quốc tế của nhóm trường tham gia chương trình tăng gấp 10 lần, chiếm 45% tổng số công bố quốc tế của cả nước”.\nB đúng vì cụm từ “Sự gia tăng này” quy chiếu trực tiếp đến sự gia tăng số công bố khoa học quốc tế được trình bày trong câu đứng trước.\nA liên quan đến thông tin về thu nhập tại đoạn [3].\nC thuộc nội dung tài chính tại đoạn [5].\nD liên quan đến vấn đề tuyển sinh và phân bố nguồn lực tại đoạn [6].",
+  "15": "Đáp án: D.\nĐoạn [7] xác định: “Phương diện thứ ba đòi hỏi nhà trường cung cấp căn cứ để những bên có liên quan có thể xem xét và đánh giá kết quả hoạt động”.\nD đúng vì phản ánh trực tiếp yêu cầu của trách nhiệm giải trình.\nA liên quan đến năng lực chuyên môn.\nB không phù hợp vì bỏ qua việc đánh giá kết quả hoạt động.\nC liên quan đến phân bổ nguồn lực nhưng không phải yêu cầu về trách nhiệm giải trình được văn bản xác định.",
+  "16": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai.\na) Sai. Đoạn [6] nêu: “Một ngành có nhu cầu tuyển sinh cao chưa chắc là ngành cần được ưu tiên nhất nếu xét mục tiêu phát triển xã hội trong dài hạn”.\nb) Đúng. Đoạn [6] xác định cần phân biệt “nhu cầu thị trường trước mắt với giá trị lâu dài mà hoạt động đào tạo và nghiên cứu có khả năng tạo ra”. Phương thức của trường Y phù hợp với nguyên tắc này.\nc) Đúng. Đoạn [5] cho biết: “Khi nguồn thu phụ thuộc nhiều vào số lượng người học, những quyết định về tuyển sinh có thể chịu ảnh hưởng mạnh của nhu cầu tài chính trước mắt”.\nd) Sai. Đoạn [9] nhấn mạnh yêu cầu quan tâm đồng thời đến “chất lượng chuyên môn, cơ hội tiếp cận giáo dục và những đóng góp đối với xã hội trong dài hạn”. Doanh thu không phản ánh đầy đủ các phương diện này.",
+  "17": "Đáp án: trách nhiệm giải trình.\nĐoạn [7] xác định ba phương diện của năng lực tự chủ gồm năng lực chuyên môn, năng lực tổ chức và trách nhiệm giải trình. Phương diện thứ ba yêu cầu nhà trường cung cấp căn cứ để các bên liên quan xem xét, đánh giá kết quả hoạt động.",
+  "18": "Đáp án: D.\nĐoạn [5] chỉ ra rằng khi học phí chiếm tỷ trọng lớn trong ngân sách, quyết định tuyển sinh có thể chịu ảnh hưởng mạnh của nhu cầu tài chính trước mắt. Trong khi đó, đoạn [2] yêu cầu quyết định mở ngành phải tính đến năng lực giảng dạy và chất lượng chương trình. Vì vậy, tăng tuyển sinh không đồng nghĩa với thực hiện tốt mục tiêu giáo dục. Phương án D kết hợp đầy đủ hai vấn đề này.",
+  "19": "Đáp án: B.\nĐoạn [4] khẳng định số công bố khoa học phản ánh một phương diện nghiên cứu nhưng không trực tiếp thể hiện đầy đủ chất lượng giảng dạy, khả năng sáng tạo của sinh viên và đóng góp lâu dài. Đoạn [7] và [9] tiếp tục yêu cầu đánh giá năng lực chuyên môn, tổ chức, trách nhiệm giải trình và sứ mệnh giáo dục. Do đó, không thể dùng riêng chỉ số công bố để kết luận về chất lượng toàn diện.",
+  "20": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai.\na) Sai. Đoạn [4] khẳng định số công bố quốc tế không trực tiếp thể hiện đầy đủ chất lượng giảng dạy và khả năng sáng tạo của sinh viên.\nb) Đúng. Đoạn [5] chỉ ra rằng sự phụ thuộc lớn vào học phí có thể khiến quyết định tuyển sinh chịu ảnh hưởng của nhu cầu tài chính trước mắt, đồng thời đặt ra yêu cầu xem xét khả năng tiếp cận giáo dục.\nc) Đúng. Đoạn [1] phân biệt năng lực chuyên môn với quyền chủ động lựa chọn phương thức hoạt động; một cơ sở có đội ngũ tốt vẫn có thể gặp khó khăn nếu thiếu quyền chủ động.\nd) Sai. Đoạn [8] nhấn mạnh sự khác biệt về nguồn lực, nhu cầu nhân lực và điều kiện xã hội có thể làm thay đổi kết quả thực hiện mô hình quản trị. Kinh nghiệm quốc tế chỉ nên là nguồn tham chiếu, không phải khuôn mẫu áp dụng nguyên vẹn."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 18 (ILPer TSA), phần Tư duy Đọc hiểu",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-18/doc-hieu/de.pdf",
+  "file_goc_md5": "7eeba5f208137fbb3a7a89fba4770f6a",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-18/doc-hieu/loi-giai.pdf",
+  "file_dap_an_md5": "f827927ac715f8bbf21262ecb99122e0",
+  "so_cau": 20,
+  "phan": "Tư duy Đọc hiểu (Câu 01–20)",
+  "thoi_gian_phut": 30,
+  "dap_an_loi_giai": "Đáp án + lời giải từ loi-giai.pdf của nguồn, đã kiểm nhất quán với ngữ liệu/phương án; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "2 ngữ liệu: Ứng dụng trí tuệ nhân tạo trong nghiên cứu tương tác protein của vi khuẩn (Q1–10), Tự chủ đại học và những điều kiện phát triển chất lượng giáo dục (Q11–20), lặp vào passage từng câu.",
+   "Chưa phản biện độc lập; đáp án kiểm nhất quán: single có trong A–D, input nguyên văn trong ngữ liệu (Q3 thực nghiệm, Q12 trước mắt, Q17 trách nhiệm giải trình), drag Q8 đủ bank (Sản xuất thuốc không dùng), tf Q4 Đ-S-Đ-S, Q16 S-Đ-Đ-S, Q20 S-Đ-Đ-S khớp lời giải. Không câu null."
+  ],
+  "trung_lap": "Đối chiếu 2026-12-31 vs pool live assets/data/tsa phần Đọc hiểu (520 câu: rs-* + thuc-chien-*-doc-hieu + tsa-de4-2024-doc-hieu + tsa-so12-doc-hieu) bằng logic doi-chieu-trung.py, tiêu chí body_ratio>=0,6: 0/20 câu trùng (body_ratio cao nhất trong top-5 ứng viên overlap mỗi câu <=0,352)."
+ }
+}

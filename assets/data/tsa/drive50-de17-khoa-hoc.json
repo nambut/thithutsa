@@ -1,0 +1,1347 @@
+{
+ "id": "drive50-de17-khoa-hoc",
+ "examId": "drive50de17khoahoc",
+ "code": "DRIVE50DE17KHOAHOC",
+ "name": "Drive TSA Đề 17 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 31,
+  "drag": 4,
+  "tf": 5
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây phản ánh chính xác mối quan hệ giữa độ phân giải không gian và dung lượng dữ liệu ảnh?",
+   "code": "DRIVE50DE17KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 (Vật lí) — VỆ TINH QUAN SÁT TRÁI ĐẤT VÀ HIỆU QUẢ THU NHẬN HÌNH ẢNH Vệ tinh quan sát Trái Đất là một công cụ quan trọng trong nghiên cứu tài nguyên thiên nhiên, giám sát môi trường và quản lí thiên tai. Tại Việt Nam, hệ thống VNREDSat-1 đã được đưa trở lại hoạt động vào tháng 5 năm 2025 sau một thời gian gặp sự cố điều khiển.\nViệc khôi phục hệ thống cho phép tiếp tục thu nhận hình ảnh phục vụ theo dõi rừng, bờ biển và các khu vực đô thị.\nKhi vệ tinh chuyển động trên quỹ đạo, thiết bị quang học ghi nhận hình ảnh của một dải đất bên dưới. Trong mô hình đơn giản, nếu tốc độ di chuyển của vệt quan sát trên mặt đất là 𝑣, chiều rộng dải ảnh là 𝑤 và thời gian chụp liên tục là 𝑡, diện tích toàn bộ dải ảnh thu được là:\nS = vwt\nĐộ phân giải không gian được biểu thị bằng kích thước cạnh 𝑑 của vùng đất tương ứng với một điểm ảnh hình vuông. Giá trị 𝑑 càng nhỏ thì ảnh càng có khả năng thể hiện những chi tiết nhỏ. Tuy nhiên, với cùng diện tích quan sát, việc giảm kích thước điểm ảnh làm tăng số lượng điểm ảnh và dung lượng dữ liệu cần truyền.\n𝑆\n𝑁=\n𝑑2\nTrong công thức trên, diện tích 𝑆 và kích thước điểm ảnh 𝑑 phải được quy đổi về các đơn vị tương thích. Nếu mỗi điểm ảnh được mã hóa bằng 𝑏 bit và dữ liệu được nén với hệ số 𝑘, dung lượng sau nén là 𝐷=𝑁𝑏/𝑘. Thời gian truyền dữ liệu bằng dung lượng sau nén chia cho tốc độ truyền.\nMây che phủ có thể khiến một phần hình ảnh không sử dụng được. Giả sử tỉ lệ diện tích bị mây che là 𝑝, diện tích ảnh hữu ích bằng 𝑆(1−𝑝). Tuy nhiên, vệ tinh vẫn phải lưu trữ và truyền toàn bộ hình ảnh, kể cả phần bị mây che. Nhóm nghiên cứu khảo sát ba chế độ vận hành giả định như sau:\nCác số liệu trong bảng, mô hình thu nhận ảnh và giả định tính toán do người biên soạn xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải thông số vận hành thực tế của VNREDSat-1.\n[Bảng 1. Thông số giả định của ba chế độ thu nhận ảnh vệ tinh — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Tốc độ vệt quan sát v (km/s): 6 | 7,5 | 8. Chiều rộng dải ảnh w (km): 20 | 16 | 12. Thời gian chụp t (s): 40 | 48 | 50. Kích thước điểm ảnh d (m): 4 | 3 | 2. Tỉ lệ mây che p (%): 20 | 25 | 10. Số bit mỗi điểm ảnh b: 8 | 8 | 8. Hệ số nén k: 4 | 4 | 4. Tốc độ truyền (Mbit/s): 120 | 120 | 120.] Trong khảo sát này, quy ước 1 Mbit = 10⁶ bit. Thời gian của một nhiệm vụ bằng tổng thời gian chụp và thời gian truyền toàn bộ dữ liệu sau nén. Hai quá trình được thực hiện lần lượt, không đồng thời. Bỏ qua thời gian chuẩn bị thiết bị và các dữ liệu bổ sung ngoài dữ liệu điểm ảnh.\nNguồn tham khảo: Tia Sáng: “Hệ thống VNREDSat-1 hoạt động trở lại” (8/5/2025).\nhttps://tiasang.com.vn/he-thong-vnredsat-1-hoat-dong-tro-lai-5038298.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Kích thước điểm ảnh càng nhỏ thì diện tích quan sát luôn càng lớn."
+    },
+    {
+     "label": "B",
+     "text": "Với cùng diện tích quan sát và số bit mỗi điểm ảnh, giảm kích thước điểm ảnh làm tăng dung lượng dữ liệu trước nén."
+    },
+    {
+     "label": "C",
+     "text": "Khi mây che phủ một phần dải ảnh, vệ tinh chỉ truyền dữ liệu của phần không bị mây che."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ có độ phân giải không gian tốt nhất luôn có hiệu quả khai thác ảnh cao nhất."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Diện tích ảnh hữu ích thu được trong một nhiệm vụ của chế độ B bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 (Vật lí) — VỆ TINH QUAN SÁT TRÁI ĐẤT VÀ HIỆU QUẢ THU NHẬN HÌNH ẢNH Vệ tinh quan sát Trái Đất là một công cụ quan trọng trong nghiên cứu tài nguyên thiên nhiên, giám sát môi trường và quản lí thiên tai. Tại Việt Nam, hệ thống VNREDSat-1 đã được đưa trở lại hoạt động vào tháng 5 năm 2025 sau một thời gian gặp sự cố điều khiển.\nViệc khôi phục hệ thống cho phép tiếp tục thu nhận hình ảnh phục vụ theo dõi rừng, bờ biển và các khu vực đô thị.\nKhi vệ tinh chuyển động trên quỹ đạo, thiết bị quang học ghi nhận hình ảnh của một dải đất bên dưới. Trong mô hình đơn giản, nếu tốc độ di chuyển của vệt quan sát trên mặt đất là 𝑣, chiều rộng dải ảnh là 𝑤 và thời gian chụp liên tục là 𝑡, diện tích toàn bộ dải ảnh thu được là:\nS = vwt\nĐộ phân giải không gian được biểu thị bằng kích thước cạnh 𝑑 của vùng đất tương ứng với một điểm ảnh hình vuông. Giá trị 𝑑 càng nhỏ thì ảnh càng có khả năng thể hiện những chi tiết nhỏ. Tuy nhiên, với cùng diện tích quan sát, việc giảm kích thước điểm ảnh làm tăng số lượng điểm ảnh và dung lượng dữ liệu cần truyền.\n𝑆\n𝑁=\n𝑑2\nTrong công thức trên, diện tích 𝑆 và kích thước điểm ảnh 𝑑 phải được quy đổi về các đơn vị tương thích. Nếu mỗi điểm ảnh được mã hóa bằng 𝑏 bit và dữ liệu được nén với hệ số 𝑘, dung lượng sau nén là 𝐷=𝑁𝑏/𝑘. Thời gian truyền dữ liệu bằng dung lượng sau nén chia cho tốc độ truyền.\nMây che phủ có thể khiến một phần hình ảnh không sử dụng được. Giả sử tỉ lệ diện tích bị mây che là 𝑝, diện tích ảnh hữu ích bằng 𝑆(1−𝑝). Tuy nhiên, vệ tinh vẫn phải lưu trữ và truyền toàn bộ hình ảnh, kể cả phần bị mây che. Nhóm nghiên cứu khảo sát ba chế độ vận hành giả định như sau:\nCác số liệu trong bảng, mô hình thu nhận ảnh và giả định tính toán do người biên soạn xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải thông số vận hành thực tế của VNREDSat-1.\n[Bảng 1. Thông số giả định của ba chế độ thu nhận ảnh vệ tinh — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Tốc độ vệt quan sát v (km/s): 6 | 7,5 | 8. Chiều rộng dải ảnh w (km): 20 | 16 | 12. Thời gian chụp t (s): 40 | 48 | 50. Kích thước điểm ảnh d (m): 4 | 3 | 2. Tỉ lệ mây che p (%): 20 | 25 | 10. Số bit mỗi điểm ảnh b: 8 | 8 | 8. Hệ số nén k: 4 | 4 | 4. Tốc độ truyền (Mbit/s): 120 | 120 | 120.] Trong khảo sát này, quy ước 1 Mbit = 10⁶ bit. Thời gian của một nhiệm vụ bằng tổng thời gian chụp và thời gian truyền toàn bộ dữ liệu sau nén. Hai quá trình được thực hiện lần lượt, không đồng thời. Bỏ qua thời gian chuẩn bị thiết bị và các dữ liệu bổ sung ngoài dữ liệu điểm ảnh.\nNguồn tham khảo: Tia Sáng: “Hệ thống VNREDSat-1 hoạt động trở lại” (8/5/2025).\nhttps://tiasang.com.vn/he-thong-vnredsat-1-hoat-dong-tro-lai-5038298.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5760 km2"
+    },
+    {
+     "label": "B",
+     "text": "1440 km2"
+    },
+    {
+     "label": "C",
+     "text": "3840 km2"
+    },
+    {
+     "label": "D",
+     "text": "4320 km2"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Thời gian cần thiết để truyền toàn bộ dữ liệu ảnh sau nén của chế độ A là bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 (Vật lí) — VỆ TINH QUAN SÁT TRÁI ĐẤT VÀ HIỆU QUẢ THU NHẬN HÌNH ẢNH Vệ tinh quan sát Trái Đất là một công cụ quan trọng trong nghiên cứu tài nguyên thiên nhiên, giám sát môi trường và quản lí thiên tai. Tại Việt Nam, hệ thống VNREDSat-1 đã được đưa trở lại hoạt động vào tháng 5 năm 2025 sau một thời gian gặp sự cố điều khiển.\nViệc khôi phục hệ thống cho phép tiếp tục thu nhận hình ảnh phục vụ theo dõi rừng, bờ biển và các khu vực đô thị.\nKhi vệ tinh chuyển động trên quỹ đạo, thiết bị quang học ghi nhận hình ảnh của một dải đất bên dưới. Trong mô hình đơn giản, nếu tốc độ di chuyển của vệt quan sát trên mặt đất là 𝑣, chiều rộng dải ảnh là 𝑤 và thời gian chụp liên tục là 𝑡, diện tích toàn bộ dải ảnh thu được là:\nS = vwt\nĐộ phân giải không gian được biểu thị bằng kích thước cạnh 𝑑 của vùng đất tương ứng với một điểm ảnh hình vuông. Giá trị 𝑑 càng nhỏ thì ảnh càng có khả năng thể hiện những chi tiết nhỏ. Tuy nhiên, với cùng diện tích quan sát, việc giảm kích thước điểm ảnh làm tăng số lượng điểm ảnh và dung lượng dữ liệu cần truyền.\n𝑆\n𝑁=\n𝑑2\nTrong công thức trên, diện tích 𝑆 và kích thước điểm ảnh 𝑑 phải được quy đổi về các đơn vị tương thích. Nếu mỗi điểm ảnh được mã hóa bằng 𝑏 bit và dữ liệu được nén với hệ số 𝑘, dung lượng sau nén là 𝐷=𝑁𝑏/𝑘. Thời gian truyền dữ liệu bằng dung lượng sau nén chia cho tốc độ truyền.\nMây che phủ có thể khiến một phần hình ảnh không sử dụng được. Giả sử tỉ lệ diện tích bị mây che là 𝑝, diện tích ảnh hữu ích bằng 𝑆(1−𝑝). Tuy nhiên, vệ tinh vẫn phải lưu trữ và truyền toàn bộ hình ảnh, kể cả phần bị mây che. Nhóm nghiên cứu khảo sát ba chế độ vận hành giả định như sau:\nCác số liệu trong bảng, mô hình thu nhận ảnh và giả định tính toán do người biên soạn xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải thông số vận hành thực tế của VNREDSat-1.\n[Bảng 1. Thông số giả định của ba chế độ thu nhận ảnh vệ tinh — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Tốc độ vệt quan sát v (km/s): 6 | 7,5 | 8. Chiều rộng dải ảnh w (km): 20 | 16 | 12. Thời gian chụp t (s): 40 | 48 | 50. Kích thước điểm ảnh d (m): 4 | 3 | 2. Tỉ lệ mây che p (%): 20 | 25 | 10. Số bit mỗi điểm ảnh b: 8 | 8 | 8. Hệ số nén k: 4 | 4 | 4. Tốc độ truyền (Mbit/s): 120 | 120 | 120.] Trong khảo sát này, quy ước 1 Mbit = 10⁶ bit. Thời gian của một nhiệm vụ bằng tổng thời gian chụp và thời gian truyền toàn bộ dữ liệu sau nén. Hai quá trình được thực hiện lần lượt, không đồng thời. Bỏ qua thời gian chuẩn bị thiết bị và các dữ liệu bổ sung ngoài dữ liệu điểm ảnh.\nNguồn tham khảo: Tia Sáng: “Hệ thống VNREDSat-1 hoạt động trở lại” (8/5/2025).\nhttps://tiasang.com.vn/he-thong-vnredsat-1-hoat-dong-tro-lai-5038298.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5 s"
+    },
+    {
+     "label": "B",
+     "text": "4 s"
+    },
+    {
+     "label": "C",
+     "text": "20 s"
+    },
+    {
+     "label": "D",
+     "text": "25 s"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nDiện tích ảnh hữu ích của chế độ B và chế độ C là [[1]]. Dung lượng dữ liệu sau nén của chế độ B [[2]] dung lượng dữ liệu sau nén của chế độ C.",
+   "code": "DRIVE50DE17KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 (Vật lí) — VỆ TINH QUAN SÁT TRÁI ĐẤT VÀ HIỆU QUẢ THU NHẬN HÌNH ẢNH Vệ tinh quan sát Trái Đất là một công cụ quan trọng trong nghiên cứu tài nguyên thiên nhiên, giám sát môi trường và quản lí thiên tai. Tại Việt Nam, hệ thống VNREDSat-1 đã được đưa trở lại hoạt động vào tháng 5 năm 2025 sau một thời gian gặp sự cố điều khiển.\nViệc khôi phục hệ thống cho phép tiếp tục thu nhận hình ảnh phục vụ theo dõi rừng, bờ biển và các khu vực đô thị.\nKhi vệ tinh chuyển động trên quỹ đạo, thiết bị quang học ghi nhận hình ảnh của một dải đất bên dưới. Trong mô hình đơn giản, nếu tốc độ di chuyển của vệt quan sát trên mặt đất là 𝑣, chiều rộng dải ảnh là 𝑤 và thời gian chụp liên tục là 𝑡, diện tích toàn bộ dải ảnh thu được là:\nS = vwt\nĐộ phân giải không gian được biểu thị bằng kích thước cạnh 𝑑 của vùng đất tương ứng với một điểm ảnh hình vuông. Giá trị 𝑑 càng nhỏ thì ảnh càng có khả năng thể hiện những chi tiết nhỏ. Tuy nhiên, với cùng diện tích quan sát, việc giảm kích thước điểm ảnh làm tăng số lượng điểm ảnh và dung lượng dữ liệu cần truyền.\n𝑆\n𝑁=\n𝑑2\nTrong công thức trên, diện tích 𝑆 và kích thước điểm ảnh 𝑑 phải được quy đổi về các đơn vị tương thích. Nếu mỗi điểm ảnh được mã hóa bằng 𝑏 bit và dữ liệu được nén với hệ số 𝑘, dung lượng sau nén là 𝐷=𝑁𝑏/𝑘. Thời gian truyền dữ liệu bằng dung lượng sau nén chia cho tốc độ truyền.\nMây che phủ có thể khiến một phần hình ảnh không sử dụng được. Giả sử tỉ lệ diện tích bị mây che là 𝑝, diện tích ảnh hữu ích bằng 𝑆(1−𝑝). Tuy nhiên, vệ tinh vẫn phải lưu trữ và truyền toàn bộ hình ảnh, kể cả phần bị mây che. Nhóm nghiên cứu khảo sát ba chế độ vận hành giả định như sau:\nCác số liệu trong bảng, mô hình thu nhận ảnh và giả định tính toán do người biên soạn xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải thông số vận hành thực tế của VNREDSat-1.\n[Bảng 1. Thông số giả định của ba chế độ thu nhận ảnh vệ tinh — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Tốc độ vệt quan sát v (km/s): 6 | 7,5 | 8. Chiều rộng dải ảnh w (km): 20 | 16 | 12. Thời gian chụp t (s): 40 | 48 | 50. Kích thước điểm ảnh d (m): 4 | 3 | 2. Tỉ lệ mây che p (%): 20 | 25 | 10. Số bit mỗi điểm ảnh b: 8 | 8 | 8. Hệ số nén k: 4 | 4 | 4. Tốc độ truyền (Mbit/s): 120 | 120 | 120.] Trong khảo sát này, quy ước 1 Mbit = 10⁶ bit. Thời gian của một nhiệm vụ bằng tổng thời gian chụp và thời gian truyền toàn bộ dữ liệu sau nén. Hai quá trình được thực hiện lần lượt, không đồng thời. Bỏ qua thời gian chuẩn bị thiết bị và các dữ liệu bổ sung ngoài dữ liệu điểm ảnh.\nNguồn tham khảo: Tia Sáng: “Hệ thống VNREDSat-1 hoạt động trở lại” (8/5/2025).\nhttps://tiasang.com.vn/he-thong-vnredsat-1-hoat-dong-tro-lai-5038298.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "bằng nhau",
+    "khác nhau",
+    "nhỏ hơn",
+    "lớn hơn"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu định nghĩa hiệu quả khai thác ảnh là diện tích ảnh hữu ích thu được trên một đơn vị thời gian thực hiện toàn bộ nhiệm vụ.\n𝑆ℎ 𝐻= 𝑡+𝑡𝑡𝑟 Chế độ nào có hiệu quả khai thác ảnh lớn nhất và hiệu quả đó xấp xỉ bằng bao nhiêu? Làm tròn kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE17KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 (Vật lí) — VỆ TINH QUAN SÁT TRÁI ĐẤT VÀ HIỆU QUẢ THU NHẬN HÌNH ẢNH Vệ tinh quan sát Trái Đất là một công cụ quan trọng trong nghiên cứu tài nguyên thiên nhiên, giám sát môi trường và quản lí thiên tai. Tại Việt Nam, hệ thống VNREDSat-1 đã được đưa trở lại hoạt động vào tháng 5 năm 2025 sau một thời gian gặp sự cố điều khiển.\nViệc khôi phục hệ thống cho phép tiếp tục thu nhận hình ảnh phục vụ theo dõi rừng, bờ biển và các khu vực đô thị.\nKhi vệ tinh chuyển động trên quỹ đạo, thiết bị quang học ghi nhận hình ảnh của một dải đất bên dưới. Trong mô hình đơn giản, nếu tốc độ di chuyển của vệt quan sát trên mặt đất là 𝑣, chiều rộng dải ảnh là 𝑤 và thời gian chụp liên tục là 𝑡, diện tích toàn bộ dải ảnh thu được là:\nS = vwt\nĐộ phân giải không gian được biểu thị bằng kích thước cạnh 𝑑 của vùng đất tương ứng với một điểm ảnh hình vuông. Giá trị 𝑑 càng nhỏ thì ảnh càng có khả năng thể hiện những chi tiết nhỏ. Tuy nhiên, với cùng diện tích quan sát, việc giảm kích thước điểm ảnh làm tăng số lượng điểm ảnh và dung lượng dữ liệu cần truyền.\n𝑆\n𝑁=\n𝑑2\nTrong công thức trên, diện tích 𝑆 và kích thước điểm ảnh 𝑑 phải được quy đổi về các đơn vị tương thích. Nếu mỗi điểm ảnh được mã hóa bằng 𝑏 bit và dữ liệu được nén với hệ số 𝑘, dung lượng sau nén là 𝐷=𝑁𝑏/𝑘. Thời gian truyền dữ liệu bằng dung lượng sau nén chia cho tốc độ truyền.\nMây che phủ có thể khiến một phần hình ảnh không sử dụng được. Giả sử tỉ lệ diện tích bị mây che là 𝑝, diện tích ảnh hữu ích bằng 𝑆(1−𝑝). Tuy nhiên, vệ tinh vẫn phải lưu trữ và truyền toàn bộ hình ảnh, kể cả phần bị mây che. Nhóm nghiên cứu khảo sát ba chế độ vận hành giả định như sau:\nCác số liệu trong bảng, mô hình thu nhận ảnh và giả định tính toán do người biên soạn xây dựng phục vụ mục đích kiểm tra tư duy khoa học, không phải thông số vận hành thực tế của VNREDSat-1.\n[Bảng 1. Thông số giả định của ba chế độ thu nhận ảnh vệ tinh — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Tốc độ vệt quan sát v (km/s): 6 | 7,5 | 8. Chiều rộng dải ảnh w (km): 20 | 16 | 12. Thời gian chụp t (s): 40 | 48 | 50. Kích thước điểm ảnh d (m): 4 | 3 | 2. Tỉ lệ mây che p (%): 20 | 25 | 10. Số bit mỗi điểm ảnh b: 8 | 8 | 8. Hệ số nén k: 4 | 4 | 4. Tốc độ truyền (Mbit/s): 120 | 120 | 120.] Trong khảo sát này, quy ước 1 Mbit = 10⁶ bit. Thời gian của một nhiệm vụ bằng tổng thời gian chụp và thời gian truyền toàn bộ dữ liệu sau nén. Hai quá trình được thực hiện lần lượt, không đồng thời. Bỏ qua thời gian chuẩn bị thiết bị và các dữ liệu bổ sung ngoài dữ liệu điểm ảnh.\nNguồn tham khảo: Tia Sáng: “Hệ thống VNREDSat-1 hoạt động trở lại” (8/5/2025).\nhttps://tiasang.com.vn/he-thong-vnredsat-1-hoat-dong-tro-lai-5038298.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ B; 90,00 km2 /s."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ C; 61,71 km2 /s."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ A; 85,33 km2 /s."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ A; 96,00 km2 /s."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp với nội dung ngữ liệu về quá trình thu giữ rác vũ trụ?",
+   "code": "DRIVE50DE17KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 (Vật lí) — THU GOM RÁC VŨ TRỤ VÀ ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG Sự phát triển của công nghệ hàng không vũ trụ kéo theo sự gia tăng số lượng vật thể nhân tạo chuyển động quanh Trái Đất. Những vệ tinh ngừng hoạt động, bộ phận của thiết bị phóng và các mảnh vỡ phát sinh từ va chạm có thể tiếp tục tồn tại trên quỹ đạo trong thời gian dài. Chúng tạo ra nguy cơ va chạm đối với các hệ thống không gian đang hoạt động.\nCơ quan Vũ trụ châu Âu từng triển khai kế hoạch phối hợp với công ty ClearSpace để nghiên cứu phương pháp thu gom vật thể không còn sử dụng. Một giải pháp được đề xuất là đưa tàu thu gom đến gần mục tiêu, nhận diện chuyển động của vật thể rồi sử dụng cơ cấu gắp để giữ chặt. Thách thức quan trọng là kiểm soát chuyển động tương đối giữa tàu thu gom và vật thể cần thu giữ.\nMặc dù hai vật thể đều có thể chuyển động rất nhanh quanh Trái Đất, tốc độ tương đối giữa chúng vẫn có thể nhỏ nếu chuyển động gần cùng hướng và cùng tốc độ. Trong khoảng thời gian ngắn diễn ra quá trình thu giữ, có thể sử dụng một hệ quy chiếu quán tính gần đúng chuyển động cùng tàu trước lần thu giữ đầu tiên.\nXét mô hình va chạm mềm một chiều, trong đó tàu khối lượng 𝑀 và vật thể khối lượng 𝑚 dính vào nhau sau khi tiếp xúc. Bỏ qua xung lượng của ngoại lực trong thời gian va chạm.\nVận tốc chung 𝑉 sau thu giữ được xác định theo định luật bảo toàn động lượng:\n𝑀𝑉0 +𝑚𝑢=(𝑀+𝑚)𝑉\nTrong đó, 𝑉0 và 𝑢 lần lượt là vận tốc của tàu và vật thể trước va chạm trong cùng hệ quy chiếu. Động năng của hệ trước và sau va chạm có thể khác nhau. Phần động năng giảm chuyển thành nội năng, năng lượng biến dạng và các dạng năng lượng khác.\n𝑀𝑉02 𝑚𝑢2 (𝑀+𝑚)𝑉 2\n𝛥𝐾=     +   −\n2    2     2\nNhóm nghiên cứu mô phỏng ba mục tiêu rác vũ trụ. Trong mỗi thử nghiệm riêng lẻ, tàu có cùng khối lượng ban đầu và đứng yên trong hệ quy chiếu đã chọn. Các vận tốc có dấu thể hiện chiều chuyển động.\nSố liệu khối lượng, vận tốc và mô hình va chạm trong ngữ liệu do người biên soạn giả định. Đây không phải dữ liệu thực nghiệm hoặc thông số kĩ thuật của nhiệm vụ ClearSpace.\n[Bảng 2. Dữ liệu giả định về các mục tiêu rác vũ trụ trong mô hình thu giữ một chiều — cột: Mục tiêu | Khối lượng tàu ban đầu M (kg) | Khối lượng vật thể m (kg) | Vận tốc tàu ban đầu V0 (m/s) | Vận tốc vật thể u (m/s). P: 300 | 100 | 0 | +0,8. Q: 300 | 150 | 0 | −0,6. R: 300 | 200 | 0 | +0,4.] Nếu thực hiện nhiều lần thu giữ liên tiếp, vật thể đã thu giữ vẫn gắn với tàu. Khối lượng và vận tốc của hệ sau lần thu giữ trước được sử dụng làm điều kiện ban đầu của lần thu giữ sau. Mọi vận tốc trong bảng đều được đo trong cùng một hệ quy chiếu, không phải vận tốc tương đối so với tàu tại từng thời điểm.\nNguồn tham khảo: Tia Sáng: “Châu Âu khởi động kế hoạch dọn rác trong vũ trụ” (2/12/2020).\nhttps://tiasang.com.vn/chau-au-khoi-dong-ke-hoach-don-rac-trong-vu-tru-5027046.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai vật thể chuyển động nhanh quanh Trái Đất chắc chắn có tốc độ tương đối lớn."
+    },
+    {
+     "label": "B",
+     "text": "Sau khi thu giữ vật thể, động năng của hệ luôn được bảo toàn vì không có xung lượng ngoại lực đáng kể."
+    },
+    {
+     "label": "C",
+     "text": "Hai vật thể có thể có tốc độ tương đối nhỏ mặc dù cả hai đang chuyển động nhanh quanh Trái Đất."
+    },
+    {
+     "label": "D",
+     "text": "Vật thể có khối lượng lớn nhất luôn làm hệ mất nhiều động năng nhất khi được thu giữ."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thử nghiệm thu giữ riêng lẻ mục tiêu Q, vận tốc chung của hệ ngay sau va chạm bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 (Vật lí) — THU GOM RÁC VŨ TRỤ VÀ ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG Sự phát triển của công nghệ hàng không vũ trụ kéo theo sự gia tăng số lượng vật thể nhân tạo chuyển động quanh Trái Đất. Những vệ tinh ngừng hoạt động, bộ phận của thiết bị phóng và các mảnh vỡ phát sinh từ va chạm có thể tiếp tục tồn tại trên quỹ đạo trong thời gian dài. Chúng tạo ra nguy cơ va chạm đối với các hệ thống không gian đang hoạt động.\nCơ quan Vũ trụ châu Âu từng triển khai kế hoạch phối hợp với công ty ClearSpace để nghiên cứu phương pháp thu gom vật thể không còn sử dụng. Một giải pháp được đề xuất là đưa tàu thu gom đến gần mục tiêu, nhận diện chuyển động của vật thể rồi sử dụng cơ cấu gắp để giữ chặt. Thách thức quan trọng là kiểm soát chuyển động tương đối giữa tàu thu gom và vật thể cần thu giữ.\nMặc dù hai vật thể đều có thể chuyển động rất nhanh quanh Trái Đất, tốc độ tương đối giữa chúng vẫn có thể nhỏ nếu chuyển động gần cùng hướng và cùng tốc độ. Trong khoảng thời gian ngắn diễn ra quá trình thu giữ, có thể sử dụng một hệ quy chiếu quán tính gần đúng chuyển động cùng tàu trước lần thu giữ đầu tiên.\nXét mô hình va chạm mềm một chiều, trong đó tàu khối lượng 𝑀 và vật thể khối lượng 𝑚 dính vào nhau sau khi tiếp xúc. Bỏ qua xung lượng của ngoại lực trong thời gian va chạm.\nVận tốc chung 𝑉 sau thu giữ được xác định theo định luật bảo toàn động lượng:\n𝑀𝑉0 +𝑚𝑢=(𝑀+𝑚)𝑉\nTrong đó, 𝑉0 và 𝑢 lần lượt là vận tốc của tàu và vật thể trước va chạm trong cùng hệ quy chiếu. Động năng của hệ trước và sau va chạm có thể khác nhau. Phần động năng giảm chuyển thành nội năng, năng lượng biến dạng và các dạng năng lượng khác.\n𝑀𝑉02 𝑚𝑢2 (𝑀+𝑚)𝑉 2\n𝛥𝐾=     +   −\n2    2     2\nNhóm nghiên cứu mô phỏng ba mục tiêu rác vũ trụ. Trong mỗi thử nghiệm riêng lẻ, tàu có cùng khối lượng ban đầu và đứng yên trong hệ quy chiếu đã chọn. Các vận tốc có dấu thể hiện chiều chuyển động.\nSố liệu khối lượng, vận tốc và mô hình va chạm trong ngữ liệu do người biên soạn giả định. Đây không phải dữ liệu thực nghiệm hoặc thông số kĩ thuật của nhiệm vụ ClearSpace.\n[Bảng 2. Dữ liệu giả định về các mục tiêu rác vũ trụ trong mô hình thu giữ một chiều — cột: Mục tiêu | Khối lượng tàu ban đầu M (kg) | Khối lượng vật thể m (kg) | Vận tốc tàu ban đầu V0 (m/s) | Vận tốc vật thể u (m/s). P: 300 | 100 | 0 | +0,8. Q: 300 | 150 | 0 | −0,6. R: 300 | 200 | 0 | +0,4.] Nếu thực hiện nhiều lần thu giữ liên tiếp, vật thể đã thu giữ vẫn gắn với tàu. Khối lượng và vận tốc của hệ sau lần thu giữ trước được sử dụng làm điều kiện ban đầu của lần thu giữ sau. Mọi vận tốc trong bảng đều được đo trong cùng một hệ quy chiếu, không phải vận tốc tương đối so với tàu tại từng thời điểm.\nNguồn tham khảo: Tia Sáng: “Châu Âu khởi động kế hoạch dọn rác trong vũ trụ” (2/12/2020).\nhttps://tiasang.com.vn/chau-au-khoi-dong-ke-hoach-don-rac-trong-vu-tru-5027046.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "−0,2 m/s"
+    },
+    {
+     "label": "B",
+     "text": "+0,2 m/s"
+    },
+    {
+     "label": "C",
+     "text": "−0,3 m/s"
+    },
+    {
+     "label": "D",
+     "text": "−0,6 m/s"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thử nghiệm thu giữ riêng lẻ mục tiêu P, phần động năng của hệ chuyển hóa thành các dạng năng lượng khác trong quá trình va chạm bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 (Vật lí) — THU GOM RÁC VŨ TRỤ VÀ ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG Sự phát triển của công nghệ hàng không vũ trụ kéo theo sự gia tăng số lượng vật thể nhân tạo chuyển động quanh Trái Đất. Những vệ tinh ngừng hoạt động, bộ phận của thiết bị phóng và các mảnh vỡ phát sinh từ va chạm có thể tiếp tục tồn tại trên quỹ đạo trong thời gian dài. Chúng tạo ra nguy cơ va chạm đối với các hệ thống không gian đang hoạt động.\nCơ quan Vũ trụ châu Âu từng triển khai kế hoạch phối hợp với công ty ClearSpace để nghiên cứu phương pháp thu gom vật thể không còn sử dụng. Một giải pháp được đề xuất là đưa tàu thu gom đến gần mục tiêu, nhận diện chuyển động của vật thể rồi sử dụng cơ cấu gắp để giữ chặt. Thách thức quan trọng là kiểm soát chuyển động tương đối giữa tàu thu gom và vật thể cần thu giữ.\nMặc dù hai vật thể đều có thể chuyển động rất nhanh quanh Trái Đất, tốc độ tương đối giữa chúng vẫn có thể nhỏ nếu chuyển động gần cùng hướng và cùng tốc độ. Trong khoảng thời gian ngắn diễn ra quá trình thu giữ, có thể sử dụng một hệ quy chiếu quán tính gần đúng chuyển động cùng tàu trước lần thu giữ đầu tiên.\nXét mô hình va chạm mềm một chiều, trong đó tàu khối lượng 𝑀 và vật thể khối lượng 𝑚 dính vào nhau sau khi tiếp xúc. Bỏ qua xung lượng của ngoại lực trong thời gian va chạm.\nVận tốc chung 𝑉 sau thu giữ được xác định theo định luật bảo toàn động lượng:\n𝑀𝑉0 +𝑚𝑢=(𝑀+𝑚)𝑉\nTrong đó, 𝑉0 và 𝑢 lần lượt là vận tốc của tàu và vật thể trước va chạm trong cùng hệ quy chiếu. Động năng của hệ trước và sau va chạm có thể khác nhau. Phần động năng giảm chuyển thành nội năng, năng lượng biến dạng và các dạng năng lượng khác.\n𝑀𝑉02 𝑚𝑢2 (𝑀+𝑚)𝑉 2\n𝛥𝐾=     +   −\n2    2     2\nNhóm nghiên cứu mô phỏng ba mục tiêu rác vũ trụ. Trong mỗi thử nghiệm riêng lẻ, tàu có cùng khối lượng ban đầu và đứng yên trong hệ quy chiếu đã chọn. Các vận tốc có dấu thể hiện chiều chuyển động.\nSố liệu khối lượng, vận tốc và mô hình va chạm trong ngữ liệu do người biên soạn giả định. Đây không phải dữ liệu thực nghiệm hoặc thông số kĩ thuật của nhiệm vụ ClearSpace.\n[Bảng 2. Dữ liệu giả định về các mục tiêu rác vũ trụ trong mô hình thu giữ một chiều — cột: Mục tiêu | Khối lượng tàu ban đầu M (kg) | Khối lượng vật thể m (kg) | Vận tốc tàu ban đầu V0 (m/s) | Vận tốc vật thể u (m/s). P: 300 | 100 | 0 | +0,8. Q: 300 | 150 | 0 | −0,6. R: 300 | 200 | 0 | +0,4.] Nếu thực hiện nhiều lần thu giữ liên tiếp, vật thể đã thu giữ vẫn gắn với tàu. Khối lượng và vận tốc của hệ sau lần thu giữ trước được sử dụng làm điều kiện ban đầu của lần thu giữ sau. Mọi vận tốc trong bảng đều được đo trong cùng một hệ quy chiếu, không phải vận tốc tương đối so với tàu tại từng thời điểm.\nNguồn tham khảo: Tia Sáng: “Châu Âu khởi động kế hoạch dọn rác trong vũ trụ” (2/12/2020).\nhttps://tiasang.com.vn/chau-au-khoi-dong-ke-hoach-don-rac-trong-vu-tru-5027046.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "32 J"
+    },
+    {
+     "label": "B",
+     "text": "8 J"
+    },
+    {
+     "label": "C",
+     "text": "40 J"
+    },
+    {
+     "label": "D",
+     "text": "24 J"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các thử nghiệm thu giữ riêng lẻ từng mục tiêu P, Q và R trong Bảng 2. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE17KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 (Vật lí) — THU GOM RÁC VŨ TRỤ VÀ ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG Sự phát triển của công nghệ hàng không vũ trụ kéo theo sự gia tăng số lượng vật thể nhân tạo chuyển động quanh Trái Đất. Những vệ tinh ngừng hoạt động, bộ phận của thiết bị phóng và các mảnh vỡ phát sinh từ va chạm có thể tiếp tục tồn tại trên quỹ đạo trong thời gian dài. Chúng tạo ra nguy cơ va chạm đối với các hệ thống không gian đang hoạt động.\nCơ quan Vũ trụ châu Âu từng triển khai kế hoạch phối hợp với công ty ClearSpace để nghiên cứu phương pháp thu gom vật thể không còn sử dụng. Một giải pháp được đề xuất là đưa tàu thu gom đến gần mục tiêu, nhận diện chuyển động của vật thể rồi sử dụng cơ cấu gắp để giữ chặt. Thách thức quan trọng là kiểm soát chuyển động tương đối giữa tàu thu gom và vật thể cần thu giữ.\nMặc dù hai vật thể đều có thể chuyển động rất nhanh quanh Trái Đất, tốc độ tương đối giữa chúng vẫn có thể nhỏ nếu chuyển động gần cùng hướng và cùng tốc độ. Trong khoảng thời gian ngắn diễn ra quá trình thu giữ, có thể sử dụng một hệ quy chiếu quán tính gần đúng chuyển động cùng tàu trước lần thu giữ đầu tiên.\nXét mô hình va chạm mềm một chiều, trong đó tàu khối lượng 𝑀 và vật thể khối lượng 𝑚 dính vào nhau sau khi tiếp xúc. Bỏ qua xung lượng của ngoại lực trong thời gian va chạm.\nVận tốc chung 𝑉 sau thu giữ được xác định theo định luật bảo toàn động lượng:\n𝑀𝑉0 +𝑚𝑢=(𝑀+𝑚)𝑉\nTrong đó, 𝑉0 và 𝑢 lần lượt là vận tốc của tàu và vật thể trước va chạm trong cùng hệ quy chiếu. Động năng của hệ trước và sau va chạm có thể khác nhau. Phần động năng giảm chuyển thành nội năng, năng lượng biến dạng và các dạng năng lượng khác.\n𝑀𝑉02 𝑚𝑢2 (𝑀+𝑚)𝑉 2\n𝛥𝐾=     +   −\n2    2     2\nNhóm nghiên cứu mô phỏng ba mục tiêu rác vũ trụ. Trong mỗi thử nghiệm riêng lẻ, tàu có cùng khối lượng ban đầu và đứng yên trong hệ quy chiếu đã chọn. Các vận tốc có dấu thể hiện chiều chuyển động.\nSố liệu khối lượng, vận tốc và mô hình va chạm trong ngữ liệu do người biên soạn giả định. Đây không phải dữ liệu thực nghiệm hoặc thông số kĩ thuật của nhiệm vụ ClearSpace.\n[Bảng 2. Dữ liệu giả định về các mục tiêu rác vũ trụ trong mô hình thu giữ một chiều — cột: Mục tiêu | Khối lượng tàu ban đầu M (kg) | Khối lượng vật thể m (kg) | Vận tốc tàu ban đầu V0 (m/s) | Vận tốc vật thể u (m/s). P: 300 | 100 | 0 | +0,8. Q: 300 | 150 | 0 | −0,6. R: 300 | 200 | 0 | +0,4.] Nếu thực hiện nhiều lần thu giữ liên tiếp, vật thể đã thu giữ vẫn gắn với tàu. Khối lượng và vận tốc của hệ sau lần thu giữ trước được sử dụng làm điều kiện ban đầu của lần thu giữ sau. Mọi vận tốc trong bảng đều được đo trong cùng một hệ quy chiếu, không phải vận tốc tương đối so với tàu tại từng thời điểm.\nNguồn tham khảo: Tia Sáng: “Châu Âu khởi động kế hoạch dọn rác trong vũ trụ” (2/12/2020).\nhttps://tiasang.com.vn/chau-au-khoi-dong-ke-hoach-don-rac-trong-vu-tru-5027046.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Sau khi thu giữ P hoặc Q, hệ có cùng tốc độ nhưng chuyển động theo hai chiều ngược nhau.",
+    "b) Động năng ban đầu của mục tiêu Q lớn hơn động năng ban đầu của mục tiêu P.",
+    "c) Động lượng ban đầu của mục tiêu P bằng động lượng ban đầu của mục tiêu R.",
+    "d) Phần động năng giảm khi thu giữ riêng lẻ R bằng 16 J."
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Tàu lần lượt thu giữ mục tiêu P rồi mục tiêu R mà không thực hiện bất kì thao tác thay đổi vận tốc nào giữa hai lần thu giữ. Vận tốc ban đầu của các mục tiêu vẫn có giá trị như trong bảng, xét trong hệ quy chiếu ban đầu.\nVận tốc cuối cùng của hệ và tổng phần động năng giảm trong hai lần thu giữ lần lượt xấp xỉ bằng bao nhiêu? Làm tròn mỗi kết quả đến hai chữ số thập phân.",
+   "code": "DRIVE50DE17KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 (Vật lí) — THU GOM RÁC VŨ TRỤ VÀ ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG Sự phát triển của công nghệ hàng không vũ trụ kéo theo sự gia tăng số lượng vật thể nhân tạo chuyển động quanh Trái Đất. Những vệ tinh ngừng hoạt động, bộ phận của thiết bị phóng và các mảnh vỡ phát sinh từ va chạm có thể tiếp tục tồn tại trên quỹ đạo trong thời gian dài. Chúng tạo ra nguy cơ va chạm đối với các hệ thống không gian đang hoạt động.\nCơ quan Vũ trụ châu Âu từng triển khai kế hoạch phối hợp với công ty ClearSpace để nghiên cứu phương pháp thu gom vật thể không còn sử dụng. Một giải pháp được đề xuất là đưa tàu thu gom đến gần mục tiêu, nhận diện chuyển động của vật thể rồi sử dụng cơ cấu gắp để giữ chặt. Thách thức quan trọng là kiểm soát chuyển động tương đối giữa tàu thu gom và vật thể cần thu giữ.\nMặc dù hai vật thể đều có thể chuyển động rất nhanh quanh Trái Đất, tốc độ tương đối giữa chúng vẫn có thể nhỏ nếu chuyển động gần cùng hướng và cùng tốc độ. Trong khoảng thời gian ngắn diễn ra quá trình thu giữ, có thể sử dụng một hệ quy chiếu quán tính gần đúng chuyển động cùng tàu trước lần thu giữ đầu tiên.\nXét mô hình va chạm mềm một chiều, trong đó tàu khối lượng 𝑀 và vật thể khối lượng 𝑚 dính vào nhau sau khi tiếp xúc. Bỏ qua xung lượng của ngoại lực trong thời gian va chạm.\nVận tốc chung 𝑉 sau thu giữ được xác định theo định luật bảo toàn động lượng:\n𝑀𝑉0 +𝑚𝑢=(𝑀+𝑚)𝑉\nTrong đó, 𝑉0 và 𝑢 lần lượt là vận tốc của tàu và vật thể trước va chạm trong cùng hệ quy chiếu. Động năng của hệ trước và sau va chạm có thể khác nhau. Phần động năng giảm chuyển thành nội năng, năng lượng biến dạng và các dạng năng lượng khác.\n𝑀𝑉02 𝑚𝑢2 (𝑀+𝑚)𝑉 2\n𝛥𝐾=     +   −\n2    2     2\nNhóm nghiên cứu mô phỏng ba mục tiêu rác vũ trụ. Trong mỗi thử nghiệm riêng lẻ, tàu có cùng khối lượng ban đầu và đứng yên trong hệ quy chiếu đã chọn. Các vận tốc có dấu thể hiện chiều chuyển động.\nSố liệu khối lượng, vận tốc và mô hình va chạm trong ngữ liệu do người biên soạn giả định. Đây không phải dữ liệu thực nghiệm hoặc thông số kĩ thuật của nhiệm vụ ClearSpace.\n[Bảng 2. Dữ liệu giả định về các mục tiêu rác vũ trụ trong mô hình thu giữ một chiều — cột: Mục tiêu | Khối lượng tàu ban đầu M (kg) | Khối lượng vật thể m (kg) | Vận tốc tàu ban đầu V0 (m/s) | Vận tốc vật thể u (m/s). P: 300 | 100 | 0 | +0,8. Q: 300 | 150 | 0 | −0,6. R: 300 | 200 | 0 | +0,4.] Nếu thực hiện nhiều lần thu giữ liên tiếp, vật thể đã thu giữ vẫn gắn với tàu. Khối lượng và vận tốc của hệ sau lần thu giữ trước được sử dụng làm điều kiện ban đầu của lần thu giữ sau. Mọi vận tốc trong bảng đều được đo trong cùng một hệ quy chiếu, không phải vận tốc tương đối so với tàu tại từng thời điểm.\nNguồn tham khảo: Tia Sáng: “Châu Âu khởi động kế hoạch dọn rác trong vũ trụ” (2/12/2020).\nhttps://tiasang.com.vn/chau-au-khoi-dong-ke-hoach-don-rac-trong-vu-tru-5027046.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,36 m/s và 33,60 J."
+    },
+    {
+     "label": "B",
+     "text": "0,27 m/s và 26,67 J."
+    },
+    {
+     "label": "C",
+     "text": "0,27 m/s và 33,60 J."
+    },
+    {
+     "label": "D",
+     "text": "0,20 m/s và 36,00 J."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình trong ngữ liệu, phát biểu nào sau đây là đúng?",
+   "code": "DRIVE50DE17KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 (Vật lí) — HẠ CÁNH CHÍNH XÁC TRÊN MẶT TRĂNG VÀ KIỂM SOÁT CHUYỂN ĐỘNG Hạ cánh chính xác trên Mặt Trăng là một thách thức lớn đối với các nhiệm vụ thăm dò không gian. Khác với Trái Đất, Mặt Trăng không có khí quyển đủ dày để sử dụng dù làm phương tiện giảm tốc hiệu quả. Tàu đổ bộ phải sử dụng động cơ phản lực kết hợp với hệ thống đo độ cao, xác định vận tốc và nhận diện địa hình.\nTàu thăm dò SLIM của Nhật Bản đã chứng minh khả năng tiếp cận khu vực hạ cánh được xác định trước với độ chính xác cao. Tuy nhiên, sự cố liên quan đến lực đẩy trong quá trình tiếp đất cho thấy vị trí hạ cánh và trạng thái chuyển động cuối cùng của tàu là những yếu tố cần được kiểm soát đồng thời.\nXét một mô hình hạ cánh gồm hai giai đoạn. Trong giai đoạn đầu, tàu đang chuyển động xuống dưới với tốc độ 𝑣0 . Động cơ tạo lực đẩy thẳng đứng hướng lên có độ lớn 𝐹1 không đổi. Coi khối lượng tàu 𝑚 và gia tốc trọng trường 𝑔 không đổi trong toàn bộ quá trình. Độ lớn gia tốc hướng lên trong giai đoạn này được xác định bởi:\n𝐹1\n𝑎=      −𝑔\n𝑚\nNếu động cơ hoạt động trong thời gian 𝑡1 và tàu vẫn chuyển động xuống dưới khi kết thúc giai đoạn đầu thì tốc độ thẳng đứng còn lại 𝑣1 và quãng đường đi xuống 𝑠1 được tính theo:\n𝑣1 =𝑣0 −𝑎𝑡1\n𝑎𝑡21\n𝑠1 =𝑣0 𝑡1 −\n2\nTrong giai đoạn thứ hai, hệ thống điều chỉnh lực đẩy bằng trọng lượng của tàu để duy trì tốc độ thẳng đứng 𝑣1 cho đến khi tiếp đất. Đồng thời, trong cả hai giai đoạn, tàu có tốc độ ngang không đổi 𝑢 do không chịu lực theo phương ngang. Tàu bắt đầu ngay phía trên tâm khu vực dự kiến hạ cánh, vì vậy độ lệch ngang lúc tiếp đất bằng tích của tốc độ ngang và tổng thời gian chuyển động.\nCác số liệu, giới hạn hạ cánh, hệ số xung lực nhiên liệu và mô hình chuyển động hai giai đoạn do người biên soạn giả định, không phải thông số kĩ thuật của tàu SLIM. Điều kiện khối lượng không đổi là phép gần đúng phục vụ tính toán.\n[Bảng 3. Thông số giả định của ba chế độ hạ cánh và điều kiện lựa chọn — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Khối lượng tàu m (kg): 500 | 500 | 500. Gia tốc trọng trường g (m/s²): 1,6 | 1,6 | 1,6. Độ cao ban đầu h (m): 100 | 100 | 100. Tốc độ thẳng đứng ban đầu v0 (m/s): 20 | 20 | 20. Lực đẩy giai đoạn đầu F1 (N): 2400 | 2800 | 3200. Thời gian giai đoạn đầu t1 (s): 5 | 4 | 3,5. Tốc độ ngang u (m/s): 2 | 1,5 | 1. Hệ số xung lực nhiên liệu k (N·s/kg): 2000 | 2000 | 2000. Độ lệch ngang tối đa cho phép (m): 26 | 26 | 26. Tốc độ tiếp đất thẳng đứng tối đa (m/s): 4 | 4 | 4. Tốc độ chuyển tiếp khảo sát bổ sung (m/s): 5 | – | –.] Trong mô hình này, khối lượng nhiên liệu tiêu thụ 𝑚𝑓 được xác định từ tổng xung lực do động cơ cung cấp trong hai giai đoạn:\n𝐹1 𝑡1 +𝐹2 𝑡2\n𝑚𝑓 =\n𝑘\nTrong đó, 𝐹2 là lực đẩy và 𝑡2 là thời gian của giai đoạn thứ hai. Bỏ qua lực cản, thời gian chuyển đổi chế độ động cơ và sự thay đổi khối lượng do tiêu thụ nhiên liệu. Mục tiêu của khảo sát là tìm chế độ tiêu thụ ít nhiên liệu nhất nhưng vẫn thỏa mãn đồng thời các giới hạn hạ cánh trong bảng.\nNguồn tham khảo: Tia Sáng: “Tàu thăm dò Mặt trăng của Nhật Bản hạ cánh chính xác nhất trong lịch sử” (1/2/2024).\nhttps://tiasang.com.vn/tau-tham-do-mat-trang-cua-nhat-ban-ha-canh-chinh-xac-nhat- trong-lich-su-5035592.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khi lực đẩy của động cơ bằng trọng lượng tàu thì tàu lập tức đứng yên."
+    },
+    {
+     "label": "B",
+     "text": "Khi gia tốc của tàu hướng lên trên thì tàu chắc chắn đang chuyển động lên trên."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ có lực đẩy giai đoạn đầu lớn nhất chắc chắn tiêu thụ ít nhiên liệu nhất."
+    },
+    {
+     "label": "D",
+     "text": "Tàu có thể tiếp tục chuyển động xuống dưới mặc dù hợp lực tác dụng lên tàu hướng lên trên."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau về giai đoạn thứ hai của quá trình hạ cánh.\nĐể duy trì tốc độ thẳng đứng không đổi trong giai đoạn thứ hai, động cơ phải tạo ra lực đẩy có độ lớn [[1]]. Khi đó, độ lớn gia tốc của tàu là [[2]].",
+   "code": "DRIVE50DE17KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 (Vật lí) — HẠ CÁNH CHÍNH XÁC TRÊN MẶT TRĂNG VÀ KIỂM SOÁT CHUYỂN ĐỘNG Hạ cánh chính xác trên Mặt Trăng là một thách thức lớn đối với các nhiệm vụ thăm dò không gian. Khác với Trái Đất, Mặt Trăng không có khí quyển đủ dày để sử dụng dù làm phương tiện giảm tốc hiệu quả. Tàu đổ bộ phải sử dụng động cơ phản lực kết hợp với hệ thống đo độ cao, xác định vận tốc và nhận diện địa hình.\nTàu thăm dò SLIM của Nhật Bản đã chứng minh khả năng tiếp cận khu vực hạ cánh được xác định trước với độ chính xác cao. Tuy nhiên, sự cố liên quan đến lực đẩy trong quá trình tiếp đất cho thấy vị trí hạ cánh và trạng thái chuyển động cuối cùng của tàu là những yếu tố cần được kiểm soát đồng thời.\nXét một mô hình hạ cánh gồm hai giai đoạn. Trong giai đoạn đầu, tàu đang chuyển động xuống dưới với tốc độ 𝑣0 . Động cơ tạo lực đẩy thẳng đứng hướng lên có độ lớn 𝐹1 không đổi. Coi khối lượng tàu 𝑚 và gia tốc trọng trường 𝑔 không đổi trong toàn bộ quá trình. Độ lớn gia tốc hướng lên trong giai đoạn này được xác định bởi:\n𝐹1\n𝑎=      −𝑔\n𝑚\nNếu động cơ hoạt động trong thời gian 𝑡1 và tàu vẫn chuyển động xuống dưới khi kết thúc giai đoạn đầu thì tốc độ thẳng đứng còn lại 𝑣1 và quãng đường đi xuống 𝑠1 được tính theo:\n𝑣1 =𝑣0 −𝑎𝑡1\n𝑎𝑡21\n𝑠1 =𝑣0 𝑡1 −\n2\nTrong giai đoạn thứ hai, hệ thống điều chỉnh lực đẩy bằng trọng lượng của tàu để duy trì tốc độ thẳng đứng 𝑣1 cho đến khi tiếp đất. Đồng thời, trong cả hai giai đoạn, tàu có tốc độ ngang không đổi 𝑢 do không chịu lực theo phương ngang. Tàu bắt đầu ngay phía trên tâm khu vực dự kiến hạ cánh, vì vậy độ lệch ngang lúc tiếp đất bằng tích của tốc độ ngang và tổng thời gian chuyển động.\nCác số liệu, giới hạn hạ cánh, hệ số xung lực nhiên liệu và mô hình chuyển động hai giai đoạn do người biên soạn giả định, không phải thông số kĩ thuật của tàu SLIM. Điều kiện khối lượng không đổi là phép gần đúng phục vụ tính toán.\n[Bảng 3. Thông số giả định của ba chế độ hạ cánh và điều kiện lựa chọn — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Khối lượng tàu m (kg): 500 | 500 | 500. Gia tốc trọng trường g (m/s²): 1,6 | 1,6 | 1,6. Độ cao ban đầu h (m): 100 | 100 | 100. Tốc độ thẳng đứng ban đầu v0 (m/s): 20 | 20 | 20. Lực đẩy giai đoạn đầu F1 (N): 2400 | 2800 | 3200. Thời gian giai đoạn đầu t1 (s): 5 | 4 | 3,5. Tốc độ ngang u (m/s): 2 | 1,5 | 1. Hệ số xung lực nhiên liệu k (N·s/kg): 2000 | 2000 | 2000. Độ lệch ngang tối đa cho phép (m): 26 | 26 | 26. Tốc độ tiếp đất thẳng đứng tối đa (m/s): 4 | 4 | 4. Tốc độ chuyển tiếp khảo sát bổ sung (m/s): 5 | – | –.] Trong mô hình này, khối lượng nhiên liệu tiêu thụ 𝑚𝑓 được xác định từ tổng xung lực do động cơ cung cấp trong hai giai đoạn:\n𝐹1 𝑡1 +𝐹2 𝑡2\n𝑚𝑓 =\n𝑘\nTrong đó, 𝐹2 là lực đẩy và 𝑡2 là thời gian của giai đoạn thứ hai. Bỏ qua lực cản, thời gian chuyển đổi chế độ động cơ và sự thay đổi khối lượng do tiêu thụ nhiên liệu. Mục tiêu của khảo sát là tìm chế độ tiêu thụ ít nhiên liệu nhất nhưng vẫn thỏa mãn đồng thời các giới hạn hạ cánh trong bảng.\nNguồn tham khảo: Tia Sáng: “Tàu thăm dò Mặt trăng của Nhật Bản hạ cánh chính xác nhất trong lịch sử” (1/2/2024).\nhttps://tiasang.com.vn/tau-tham-do-mat-trang-cua-nhat-ban-ha-canh-chinh-xac-nhat- trong-lich-su-5035592.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "800 N",
+    "2400 N",
+    "0 m/s²",
+    "1,6 m/s²"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Tàu thực hiện hạ cánh theo chế độ B. Giả sử tại thời điểm bắt đầu, hình chiếu của tàu trên bề mặt Mặt Trăng trùng với tâm khu vực dự kiến hạ cánh.\nKhi tiếp đất, tàu lệch khỏi tâm khu vực dự kiến một khoảng bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 (Vật lí) — HẠ CÁNH CHÍNH XÁC TRÊN MẶT TRĂNG VÀ KIỂM SOÁT CHUYỂN ĐỘNG Hạ cánh chính xác trên Mặt Trăng là một thách thức lớn đối với các nhiệm vụ thăm dò không gian. Khác với Trái Đất, Mặt Trăng không có khí quyển đủ dày để sử dụng dù làm phương tiện giảm tốc hiệu quả. Tàu đổ bộ phải sử dụng động cơ phản lực kết hợp với hệ thống đo độ cao, xác định vận tốc và nhận diện địa hình.\nTàu thăm dò SLIM của Nhật Bản đã chứng minh khả năng tiếp cận khu vực hạ cánh được xác định trước với độ chính xác cao. Tuy nhiên, sự cố liên quan đến lực đẩy trong quá trình tiếp đất cho thấy vị trí hạ cánh và trạng thái chuyển động cuối cùng của tàu là những yếu tố cần được kiểm soát đồng thời.\nXét một mô hình hạ cánh gồm hai giai đoạn. Trong giai đoạn đầu, tàu đang chuyển động xuống dưới với tốc độ 𝑣0 . Động cơ tạo lực đẩy thẳng đứng hướng lên có độ lớn 𝐹1 không đổi. Coi khối lượng tàu 𝑚 và gia tốc trọng trường 𝑔 không đổi trong toàn bộ quá trình. Độ lớn gia tốc hướng lên trong giai đoạn này được xác định bởi:\n𝐹1\n𝑎=      −𝑔\n𝑚\nNếu động cơ hoạt động trong thời gian 𝑡1 và tàu vẫn chuyển động xuống dưới khi kết thúc giai đoạn đầu thì tốc độ thẳng đứng còn lại 𝑣1 và quãng đường đi xuống 𝑠1 được tính theo:\n𝑣1 =𝑣0 −𝑎𝑡1\n𝑎𝑡21\n𝑠1 =𝑣0 𝑡1 −\n2\nTrong giai đoạn thứ hai, hệ thống điều chỉnh lực đẩy bằng trọng lượng của tàu để duy trì tốc độ thẳng đứng 𝑣1 cho đến khi tiếp đất. Đồng thời, trong cả hai giai đoạn, tàu có tốc độ ngang không đổi 𝑢 do không chịu lực theo phương ngang. Tàu bắt đầu ngay phía trên tâm khu vực dự kiến hạ cánh, vì vậy độ lệch ngang lúc tiếp đất bằng tích của tốc độ ngang và tổng thời gian chuyển động.\nCác số liệu, giới hạn hạ cánh, hệ số xung lực nhiên liệu và mô hình chuyển động hai giai đoạn do người biên soạn giả định, không phải thông số kĩ thuật của tàu SLIM. Điều kiện khối lượng không đổi là phép gần đúng phục vụ tính toán.\n[Bảng 3. Thông số giả định của ba chế độ hạ cánh và điều kiện lựa chọn — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Khối lượng tàu m (kg): 500 | 500 | 500. Gia tốc trọng trường g (m/s²): 1,6 | 1,6 | 1,6. Độ cao ban đầu h (m): 100 | 100 | 100. Tốc độ thẳng đứng ban đầu v0 (m/s): 20 | 20 | 20. Lực đẩy giai đoạn đầu F1 (N): 2400 | 2800 | 3200. Thời gian giai đoạn đầu t1 (s): 5 | 4 | 3,5. Tốc độ ngang u (m/s): 2 | 1,5 | 1. Hệ số xung lực nhiên liệu k (N·s/kg): 2000 | 2000 | 2000. Độ lệch ngang tối đa cho phép (m): 26 | 26 | 26. Tốc độ tiếp đất thẳng đứng tối đa (m/s): 4 | 4 | 4. Tốc độ chuyển tiếp khảo sát bổ sung (m/s): 5 | – | –.] Trong mô hình này, khối lượng nhiên liệu tiêu thụ 𝑚𝑓 được xác định từ tổng xung lực do động cơ cung cấp trong hai giai đoạn:\n𝐹1 𝑡1 +𝐹2 𝑡2\n𝑚𝑓 =\n𝑘\nTrong đó, 𝐹2 là lực đẩy và 𝑡2 là thời gian của giai đoạn thứ hai. Bỏ qua lực cản, thời gian chuyển đổi chế độ động cơ và sự thay đổi khối lượng do tiêu thụ nhiên liệu. Mục tiêu của khảo sát là tìm chế độ tiêu thụ ít nhiên liệu nhất nhưng vẫn thỏa mãn đồng thời các giới hạn hạ cánh trong bảng.\nNguồn tham khảo: Tia Sáng: “Tàu thăm dò Mặt trăng của Nhật Bản hạ cánh chính xác nhất trong lịch sử” (1/2/2024).\nhttps://tiasang.com.vn/tau-tham-do-mat-trang-cua-nhat-ban-ha-canh-chinh-xac-nhat- trong-lich-su-5035592.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "25,5 m"
+    },
+    {
+     "label": "B",
+     "text": "19,5 m"
+    },
+    {
+     "label": "C",
+     "text": "37,5 m"
+    },
+    {
+     "label": "D",
+     "text": "6 m"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một khảo sát bổ sung, nhóm nghiên cứu sử dụng chế độ A nhưng điều chỉnh thời điểm kết thúc giai đoạn đầu sao cho tốc độ thẳng đứng tại thời điểm chuyển sang giai đoạn thứ hai bằng tốc độ chuyển tiếp khảo sát bổ sung trong Bảng 3. Các thông số còn lại không đổi.\nKhối lượng nhiên liệu tiêu thụ trong toàn bộ quá trình hạ cánh của khảo sát bổ sung bằng bao nhiêu? Làm tròn kết quả đến ba chữ số thập phân.",
+   "code": "DRIVE50DE17KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 (Vật lí) — HẠ CÁNH CHÍNH XÁC TRÊN MẶT TRĂNG VÀ KIỂM SOÁT CHUYỂN ĐỘNG Hạ cánh chính xác trên Mặt Trăng là một thách thức lớn đối với các nhiệm vụ thăm dò không gian. Khác với Trái Đất, Mặt Trăng không có khí quyển đủ dày để sử dụng dù làm phương tiện giảm tốc hiệu quả. Tàu đổ bộ phải sử dụng động cơ phản lực kết hợp với hệ thống đo độ cao, xác định vận tốc và nhận diện địa hình.\nTàu thăm dò SLIM của Nhật Bản đã chứng minh khả năng tiếp cận khu vực hạ cánh được xác định trước với độ chính xác cao. Tuy nhiên, sự cố liên quan đến lực đẩy trong quá trình tiếp đất cho thấy vị trí hạ cánh và trạng thái chuyển động cuối cùng của tàu là những yếu tố cần được kiểm soát đồng thời.\nXét một mô hình hạ cánh gồm hai giai đoạn. Trong giai đoạn đầu, tàu đang chuyển động xuống dưới với tốc độ 𝑣0 . Động cơ tạo lực đẩy thẳng đứng hướng lên có độ lớn 𝐹1 không đổi. Coi khối lượng tàu 𝑚 và gia tốc trọng trường 𝑔 không đổi trong toàn bộ quá trình. Độ lớn gia tốc hướng lên trong giai đoạn này được xác định bởi:\n𝐹1\n𝑎=      −𝑔\n𝑚\nNếu động cơ hoạt động trong thời gian 𝑡1 và tàu vẫn chuyển động xuống dưới khi kết thúc giai đoạn đầu thì tốc độ thẳng đứng còn lại 𝑣1 và quãng đường đi xuống 𝑠1 được tính theo:\n𝑣1 =𝑣0 −𝑎𝑡1\n𝑎𝑡21\n𝑠1 =𝑣0 𝑡1 −\n2\nTrong giai đoạn thứ hai, hệ thống điều chỉnh lực đẩy bằng trọng lượng của tàu để duy trì tốc độ thẳng đứng 𝑣1 cho đến khi tiếp đất. Đồng thời, trong cả hai giai đoạn, tàu có tốc độ ngang không đổi 𝑢 do không chịu lực theo phương ngang. Tàu bắt đầu ngay phía trên tâm khu vực dự kiến hạ cánh, vì vậy độ lệch ngang lúc tiếp đất bằng tích của tốc độ ngang và tổng thời gian chuyển động.\nCác số liệu, giới hạn hạ cánh, hệ số xung lực nhiên liệu và mô hình chuyển động hai giai đoạn do người biên soạn giả định, không phải thông số kĩ thuật của tàu SLIM. Điều kiện khối lượng không đổi là phép gần đúng phục vụ tính toán.\n[Bảng 3. Thông số giả định của ba chế độ hạ cánh và điều kiện lựa chọn — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Khối lượng tàu m (kg): 500 | 500 | 500. Gia tốc trọng trường g (m/s²): 1,6 | 1,6 | 1,6. Độ cao ban đầu h (m): 100 | 100 | 100. Tốc độ thẳng đứng ban đầu v0 (m/s): 20 | 20 | 20. Lực đẩy giai đoạn đầu F1 (N): 2400 | 2800 | 3200. Thời gian giai đoạn đầu t1 (s): 5 | 4 | 3,5. Tốc độ ngang u (m/s): 2 | 1,5 | 1. Hệ số xung lực nhiên liệu k (N·s/kg): 2000 | 2000 | 2000. Độ lệch ngang tối đa cho phép (m): 26 | 26 | 26. Tốc độ tiếp đất thẳng đứng tối đa (m/s): 4 | 4 | 4. Tốc độ chuyển tiếp khảo sát bổ sung (m/s): 5 | – | –.] Trong mô hình này, khối lượng nhiên liệu tiêu thụ 𝑚𝑓 được xác định từ tổng xung lực do động cơ cung cấp trong hai giai đoạn:\n𝐹1 𝑡1 +𝐹2 𝑡2\n𝑚𝑓 =\n𝑘\nTrong đó, 𝐹2 là lực đẩy và 𝑡2 là thời gian của giai đoạn thứ hai. Bỏ qua lực cản, thời gian chuyển đổi chế độ động cơ và sự thay đổi khối lượng do tiêu thụ nhiên liệu. Mục tiêu của khảo sát là tìm chế độ tiêu thụ ít nhiên liệu nhất nhưng vẫn thỏa mãn đồng thời các giới hạn hạ cánh trong bảng.\nNguồn tham khảo: Tia Sáng: “Tàu thăm dò Mặt trăng của Nhật Bản hạ cánh chính xác nhất trong lịch sử” (1/2/2024).\nhttps://tiasang.com.vn/tau-tham-do-mat-trang-cua-nhat-ban-ha-canh-chinh-xac-nhat- trong-lich-su-5035592.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5,625 kg"
+    },
+    {
+     "label": "B",
+     "text": "8,938 kg"
+    },
+    {
+     "label": "C",
+     "text": "10,000 kg"
+    },
+    {
+     "label": "D",
+     "text": "3,313 kg"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu cần lựa chọn một trong ba chế độ hạ cánh ban đầu của Bảng 3 sao cho đồng thời thỏa mãn giới hạn độ lệch ngang và giới hạn tốc độ tiếp đất thẳng đứng.\nTrong các chế độ thỏa mãn cả hai điều kiện, chế độ nào tiêu thụ ít nhiên liệu nhất? Khối lượng nhiên liệu tương ứng bằng bao nhiêu? Làm tròn kết quả đến ba chữ số thập phân.",
+   "code": "DRIVE50DE17KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 (Vật lí) — HẠ CÁNH CHÍNH XÁC TRÊN MẶT TRĂNG VÀ KIỂM SOÁT CHUYỂN ĐỘNG Hạ cánh chính xác trên Mặt Trăng là một thách thức lớn đối với các nhiệm vụ thăm dò không gian. Khác với Trái Đất, Mặt Trăng không có khí quyển đủ dày để sử dụng dù làm phương tiện giảm tốc hiệu quả. Tàu đổ bộ phải sử dụng động cơ phản lực kết hợp với hệ thống đo độ cao, xác định vận tốc và nhận diện địa hình.\nTàu thăm dò SLIM của Nhật Bản đã chứng minh khả năng tiếp cận khu vực hạ cánh được xác định trước với độ chính xác cao. Tuy nhiên, sự cố liên quan đến lực đẩy trong quá trình tiếp đất cho thấy vị trí hạ cánh và trạng thái chuyển động cuối cùng của tàu là những yếu tố cần được kiểm soát đồng thời.\nXét một mô hình hạ cánh gồm hai giai đoạn. Trong giai đoạn đầu, tàu đang chuyển động xuống dưới với tốc độ 𝑣0 . Động cơ tạo lực đẩy thẳng đứng hướng lên có độ lớn 𝐹1 không đổi. Coi khối lượng tàu 𝑚 và gia tốc trọng trường 𝑔 không đổi trong toàn bộ quá trình. Độ lớn gia tốc hướng lên trong giai đoạn này được xác định bởi:\n𝐹1\n𝑎=      −𝑔\n𝑚\nNếu động cơ hoạt động trong thời gian 𝑡1 và tàu vẫn chuyển động xuống dưới khi kết thúc giai đoạn đầu thì tốc độ thẳng đứng còn lại 𝑣1 và quãng đường đi xuống 𝑠1 được tính theo:\n𝑣1 =𝑣0 −𝑎𝑡1\n𝑎𝑡21\n𝑠1 =𝑣0 𝑡1 −\n2\nTrong giai đoạn thứ hai, hệ thống điều chỉnh lực đẩy bằng trọng lượng của tàu để duy trì tốc độ thẳng đứng 𝑣1 cho đến khi tiếp đất. Đồng thời, trong cả hai giai đoạn, tàu có tốc độ ngang không đổi 𝑢 do không chịu lực theo phương ngang. Tàu bắt đầu ngay phía trên tâm khu vực dự kiến hạ cánh, vì vậy độ lệch ngang lúc tiếp đất bằng tích của tốc độ ngang và tổng thời gian chuyển động.\nCác số liệu, giới hạn hạ cánh, hệ số xung lực nhiên liệu và mô hình chuyển động hai giai đoạn do người biên soạn giả định, không phải thông số kĩ thuật của tàu SLIM. Điều kiện khối lượng không đổi là phép gần đúng phục vụ tính toán.\n[Bảng 3. Thông số giả định của ba chế độ hạ cánh và điều kiện lựa chọn — cột: Thông số | Chế độ A | Chế độ B | Chế độ C. Khối lượng tàu m (kg): 500 | 500 | 500. Gia tốc trọng trường g (m/s²): 1,6 | 1,6 | 1,6. Độ cao ban đầu h (m): 100 | 100 | 100. Tốc độ thẳng đứng ban đầu v0 (m/s): 20 | 20 | 20. Lực đẩy giai đoạn đầu F1 (N): 2400 | 2800 | 3200. Thời gian giai đoạn đầu t1 (s): 5 | 4 | 3,5. Tốc độ ngang u (m/s): 2 | 1,5 | 1. Hệ số xung lực nhiên liệu k (N·s/kg): 2000 | 2000 | 2000. Độ lệch ngang tối đa cho phép (m): 26 | 26 | 26. Tốc độ tiếp đất thẳng đứng tối đa (m/s): 4 | 4 | 4. Tốc độ chuyển tiếp khảo sát bổ sung (m/s): 5 | – | –.] Trong mô hình này, khối lượng nhiên liệu tiêu thụ 𝑚𝑓 được xác định từ tổng xung lực do động cơ cung cấp trong hai giai đoạn:\n𝐹1 𝑡1 +𝐹2 𝑡2\n𝑚𝑓 =\n𝑘\nTrong đó, 𝐹2 là lực đẩy và 𝑡2 là thời gian của giai đoạn thứ hai. Bỏ qua lực cản, thời gian chuyển đổi chế độ động cơ và sự thay đổi khối lượng do tiêu thụ nhiên liệu. Mục tiêu của khảo sát là tìm chế độ tiêu thụ ít nhiên liệu nhất nhưng vẫn thỏa mãn đồng thời các giới hạn hạ cánh trong bảng.\nNguồn tham khảo: Tia Sáng: “Tàu thăm dò Mặt trăng của Nhật Bản hạ cánh chính xác nhất trong lịch sử” (1/2/2024).\nhttps://tiasang.com.vn/tau-tham-do-mat-trang-cua-nhat-ban-ha-canh-chinh-xac-nhat- trong-lich-su-5035592.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ A; 10,000 kg."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ C; 13,025 kg."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ B; 10,800 kg."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ B; 5,600 kg."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hợp chất có nhóm hydroxyl –OH liên kết trực tiếp với nguyên tử carbon của vòng benzene. Hợp chất này có nhóm chức đặc trưng của loại hợp chất nào sau đây?",
+   "code": "DRIVE50DE17KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 (Hóa học) — SẢN XUẤT BỘT GIÀU HỢP CHẤT PHENOLIC TỪ VỎ CHÔM CHÔM BẰNG PHƯƠNG PHÁP SẤY BỌT XỐP Vỏ chôm chôm là phụ phẩm nông nghiệp chứa nhiều hợp chất phenolic có hoạt tính sinh học, chẳng hạn geraniin, acid ellagic, quercetin, rutin và corilagin. Các hợp chất này có tiềm năng ứng dụng nhờ khả năng chống oxi hóa và kháng khuẩn. Tuy nhiên, dịch chiết dạng lỏng thường khó bảo quản lâu dài do các thành phần hữu cơ có thể bị biến đổi dưới tác động của oxygen, nhiệt độ và ánh sáng.\nTheo nghiên cứu của Đại học Nông Lâm Thành phố Hồ Chí Minh và Đại học Cần Thơ, phối hợp với các nhà khoa học Bỉ, được công bố trên LWT và giới thiệu trên Tia Sáng, phương pháp sấy bọt xốp có thể được sử dụng để chuyển dịch chiết vỏ chôm chôm thành dạng bột. Dịch chiết được phối trộn với chất tạo bọt như albumin trứng, protein đậu nành hoặc whey và chất ổn định bọt như methylcellulose, xanthan gum hoặc alginate. Sau đó, hỗn hợp được sấy ở nhiệt độ 40–90 °C trong khoảng 2–3 giờ rồi nghiền thành bột.\nCông thức sử dụng albumin 10% kết hợp methylcellulose 0,5% cho kết quả nổi bật về hàm lượng phenolic và hoạt tính chống oxi hóa. Sản phẩm bột có thể được bảo quản ít nhất năm tháng theo điều kiện nghiên cứu.\nXét bốn công thức giả định P, Q, R và S, mỗi công thức sử dụng 2 kg dịch chiết chứa 100 g hợp chất phenolic quy đổi. Hệ số duy trì hoạt tính chống oxi hóa r biểu thị phần hoạt tính còn lại sau năm tháng so với ngay sau sấy. Giả sử hoạt tính chống oxi hóa ban đầu của bột tỉ lệ thuận với khối lượng phenolic thu hồi, với cùng hệ số tỉ lệ cho mọi công thức. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 1. Thông số sản xuất bột phenolic của bốn công thức sấy bọt xốp giả định — cột: Công thức | Albumin (% khối lượng dịch chiết) | Methylcellulose (% khối lượng dịch chiết) | Khối lượng bột thu được (g) | Hiệu suất thu hồi phenolic (%) | Hệ số duy trì hoạt tính r | Thời gian sấy (giờ) | Chi phí (đơn vị). P: 8 | 0,4 | 500 | 80 | 0,85 | 2,5 | 4. Q: 10 | 0,5 | 550 | 95 | 0,95 | 2,5 | 6. R: 12 | 0,6 | 600 | 90 | 0,88 | 2,0 | 7. S: 6 | 0,3 | 450 | 65 | 0,80 | 3,0 | 3.] [Hình 1. Biểu đồ cột so sánh lượng phenolic thu hồi ngay sau sấy (cột đỏ) và lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại sau năm tháng (cột xanh), trục tung khối lượng phenolic tương đương hoạt tính (g) 0–100: P: 80 g và 68 g; Q: 95 g và 90,25 g; R: 90 g và 79,2 g; S: 65 g và 52 g.] Nguồn tham khảo: Tia Sáng: \"Sản xuất bột từ dịch chiết vỏ chôm chôm bằng phương pháp sấy bọt xốp\" (24/04/2024). Các công thức P–S, khối lượng dịch chiết, lượng phenolic quy đổi, hiệu suất thu hồi, hệ số duy trì hoạt tính, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả thực nghiệm được công bố trên LWT.\nhttps://tiasang.com.vn/san-xuat-bot-tu-dich-chiet-vo-chom-chom-bang-phuong-phap-say- bot-xop-4967355.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Aldehyde."
+    },
+    {
+     "label": "B",
+     "text": "Phenol."
+    },
+    {
+     "label": "C",
+     "text": "Ester."
+    },
+    {
+     "label": "D",
+     "text": "Carboxylic acid."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi thực hiện công thức Q, khối lượng albumin và methylcellulose cần bổ sung vào 2 kg dịch chiết lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 (Hóa học) — SẢN XUẤT BỘT GIÀU HỢP CHẤT PHENOLIC TỪ VỎ CHÔM CHÔM BẰNG PHƯƠNG PHÁP SẤY BỌT XỐP Vỏ chôm chôm là phụ phẩm nông nghiệp chứa nhiều hợp chất phenolic có hoạt tính sinh học, chẳng hạn geraniin, acid ellagic, quercetin, rutin và corilagin. Các hợp chất này có tiềm năng ứng dụng nhờ khả năng chống oxi hóa và kháng khuẩn. Tuy nhiên, dịch chiết dạng lỏng thường khó bảo quản lâu dài do các thành phần hữu cơ có thể bị biến đổi dưới tác động của oxygen, nhiệt độ và ánh sáng.\nTheo nghiên cứu của Đại học Nông Lâm Thành phố Hồ Chí Minh và Đại học Cần Thơ, phối hợp với các nhà khoa học Bỉ, được công bố trên LWT và giới thiệu trên Tia Sáng, phương pháp sấy bọt xốp có thể được sử dụng để chuyển dịch chiết vỏ chôm chôm thành dạng bột. Dịch chiết được phối trộn với chất tạo bọt như albumin trứng, protein đậu nành hoặc whey và chất ổn định bọt như methylcellulose, xanthan gum hoặc alginate. Sau đó, hỗn hợp được sấy ở nhiệt độ 40–90 °C trong khoảng 2–3 giờ rồi nghiền thành bột.\nCông thức sử dụng albumin 10% kết hợp methylcellulose 0,5% cho kết quả nổi bật về hàm lượng phenolic và hoạt tính chống oxi hóa. Sản phẩm bột có thể được bảo quản ít nhất năm tháng theo điều kiện nghiên cứu.\nXét bốn công thức giả định P, Q, R và S, mỗi công thức sử dụng 2 kg dịch chiết chứa 100 g hợp chất phenolic quy đổi. Hệ số duy trì hoạt tính chống oxi hóa r biểu thị phần hoạt tính còn lại sau năm tháng so với ngay sau sấy. Giả sử hoạt tính chống oxi hóa ban đầu của bột tỉ lệ thuận với khối lượng phenolic thu hồi, với cùng hệ số tỉ lệ cho mọi công thức. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 1. Thông số sản xuất bột phenolic của bốn công thức sấy bọt xốp giả định — cột: Công thức | Albumin (% khối lượng dịch chiết) | Methylcellulose (% khối lượng dịch chiết) | Khối lượng bột thu được (g) | Hiệu suất thu hồi phenolic (%) | Hệ số duy trì hoạt tính r | Thời gian sấy (giờ) | Chi phí (đơn vị). P: 8 | 0,4 | 500 | 80 | 0,85 | 2,5 | 4. Q: 10 | 0,5 | 550 | 95 | 0,95 | 2,5 | 6. R: 12 | 0,6 | 600 | 90 | 0,88 | 2,0 | 7. S: 6 | 0,3 | 450 | 65 | 0,80 | 3,0 | 3.] [Hình 1. Biểu đồ cột so sánh lượng phenolic thu hồi ngay sau sấy (cột đỏ) và lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại sau năm tháng (cột xanh), trục tung khối lượng phenolic tương đương hoạt tính (g) 0–100: P: 80 g và 68 g; Q: 95 g và 90,25 g; R: 90 g và 79,2 g; S: 65 g và 52 g.] Nguồn tham khảo: Tia Sáng: \"Sản xuất bột từ dịch chiết vỏ chôm chôm bằng phương pháp sấy bọt xốp\" (24/04/2024). Các công thức P–S, khối lượng dịch chiết, lượng phenolic quy đổi, hiệu suất thu hồi, hệ số duy trì hoạt tính, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả thực nghiệm được công bố trên LWT.\nhttps://tiasang.com.vn/san-xuat-bot-tu-dich-chiet-vo-chom-chom-bang-phuong-phap-say- bot-xop-4967355.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "100 g và 5 g."
+    },
+    {
+     "label": "B",
+     "text": "200 g và 100 g."
+    },
+    {
+     "label": "C",
+     "text": "220 g và 11 g."
+    },
+    {
+     "label": "D",
+     "text": "200 g và 10 g."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE17KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 (Hóa học) — SẢN XUẤT BỘT GIÀU HỢP CHẤT PHENOLIC TỪ VỎ CHÔM CHÔM BẰNG PHƯƠNG PHÁP SẤY BỌT XỐP Vỏ chôm chôm là phụ phẩm nông nghiệp chứa nhiều hợp chất phenolic có hoạt tính sinh học, chẳng hạn geraniin, acid ellagic, quercetin, rutin và corilagin. Các hợp chất này có tiềm năng ứng dụng nhờ khả năng chống oxi hóa và kháng khuẩn. Tuy nhiên, dịch chiết dạng lỏng thường khó bảo quản lâu dài do các thành phần hữu cơ có thể bị biến đổi dưới tác động của oxygen, nhiệt độ và ánh sáng.\nTheo nghiên cứu của Đại học Nông Lâm Thành phố Hồ Chí Minh và Đại học Cần Thơ, phối hợp với các nhà khoa học Bỉ, được công bố trên LWT và giới thiệu trên Tia Sáng, phương pháp sấy bọt xốp có thể được sử dụng để chuyển dịch chiết vỏ chôm chôm thành dạng bột. Dịch chiết được phối trộn với chất tạo bọt như albumin trứng, protein đậu nành hoặc whey và chất ổn định bọt như methylcellulose, xanthan gum hoặc alginate. Sau đó, hỗn hợp được sấy ở nhiệt độ 40–90 °C trong khoảng 2–3 giờ rồi nghiền thành bột.\nCông thức sử dụng albumin 10% kết hợp methylcellulose 0,5% cho kết quả nổi bật về hàm lượng phenolic và hoạt tính chống oxi hóa. Sản phẩm bột có thể được bảo quản ít nhất năm tháng theo điều kiện nghiên cứu.\nXét bốn công thức giả định P, Q, R và S, mỗi công thức sử dụng 2 kg dịch chiết chứa 100 g hợp chất phenolic quy đổi. Hệ số duy trì hoạt tính chống oxi hóa r biểu thị phần hoạt tính còn lại sau năm tháng so với ngay sau sấy. Giả sử hoạt tính chống oxi hóa ban đầu của bột tỉ lệ thuận với khối lượng phenolic thu hồi, với cùng hệ số tỉ lệ cho mọi công thức. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 1. Thông số sản xuất bột phenolic của bốn công thức sấy bọt xốp giả định — cột: Công thức | Albumin (% khối lượng dịch chiết) | Methylcellulose (% khối lượng dịch chiết) | Khối lượng bột thu được (g) | Hiệu suất thu hồi phenolic (%) | Hệ số duy trì hoạt tính r | Thời gian sấy (giờ) | Chi phí (đơn vị). P: 8 | 0,4 | 500 | 80 | 0,85 | 2,5 | 4. Q: 10 | 0,5 | 550 | 95 | 0,95 | 2,5 | 6. R: 12 | 0,6 | 600 | 90 | 0,88 | 2,0 | 7. S: 6 | 0,3 | 450 | 65 | 0,80 | 3,0 | 3.] [Hình 1. Biểu đồ cột so sánh lượng phenolic thu hồi ngay sau sấy (cột đỏ) và lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại sau năm tháng (cột xanh), trục tung khối lượng phenolic tương đương hoạt tính (g) 0–100: P: 80 g và 68 g; Q: 95 g và 90,25 g; R: 90 g và 79,2 g; S: 65 g và 52 g.] Nguồn tham khảo: Tia Sáng: \"Sản xuất bột từ dịch chiết vỏ chôm chôm bằng phương pháp sấy bọt xốp\" (24/04/2024). Các công thức P–S, khối lượng dịch chiết, lượng phenolic quy đổi, hiệu suất thu hồi, hệ số duy trì hoạt tính, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả thực nghiệm được công bố trên LWT.\nhttps://tiasang.com.vn/san-xuat-bot-tu-dich-chiet-vo-chom-chom-bang-phuong-phap-say- bot-xop-4967355.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Phương pháp sấy bọt xốp chủ yếu sử dụng quá trình bay hơi nước để chuyển dịch chiết thành sản phẩm dạng bột.",
+    "b) Hàm lượng phenolic trong bột thu được từ công thức P bằng 80% khối lượng bột.",
+    "c) Ngay sau sấy, hàm lượng phenolic theo khối lượng của bột từ công thức Q cao hơn bột từ công thức R.",
+    "d) Sau năm tháng, lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại của công thức Q bằng 95 g."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Để đánh giá hoạt tính chống oxi hóa bằng phương pháp chuẩn độ giả định, một nhóm nghiên cứu lấy 11 g bột ngay sau sấy từ công thức Q. Giả sử bột đồng nhất và toàn bộ lượng phenolic được quy đổi thành acid gallic (C7 H6 O5 ) có khối lượng mol bằng 170 g/mol. Trong mô hình chuẩn độ, mỗi mol acid gallic nhường đúng 2 mol electron. Ion Ce4+ nhận electron theo bán phản ứng Ce4+ + e− → Ce3+ . Thể tích dung dịch chứa Ce4+ có nồng độ 0,20 mol/L cần dùng để phản ứng vừa đủ với lượng phenolic trong mẫu gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE17KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 (Hóa học) — SẢN XUẤT BỘT GIÀU HỢP CHẤT PHENOLIC TỪ VỎ CHÔM CHÔM BẰNG PHƯƠNG PHÁP SẤY BỌT XỐP Vỏ chôm chôm là phụ phẩm nông nghiệp chứa nhiều hợp chất phenolic có hoạt tính sinh học, chẳng hạn geraniin, acid ellagic, quercetin, rutin và corilagin. Các hợp chất này có tiềm năng ứng dụng nhờ khả năng chống oxi hóa và kháng khuẩn. Tuy nhiên, dịch chiết dạng lỏng thường khó bảo quản lâu dài do các thành phần hữu cơ có thể bị biến đổi dưới tác động của oxygen, nhiệt độ và ánh sáng.\nTheo nghiên cứu của Đại học Nông Lâm Thành phố Hồ Chí Minh và Đại học Cần Thơ, phối hợp với các nhà khoa học Bỉ, được công bố trên LWT và giới thiệu trên Tia Sáng, phương pháp sấy bọt xốp có thể được sử dụng để chuyển dịch chiết vỏ chôm chôm thành dạng bột. Dịch chiết được phối trộn với chất tạo bọt như albumin trứng, protein đậu nành hoặc whey và chất ổn định bọt như methylcellulose, xanthan gum hoặc alginate. Sau đó, hỗn hợp được sấy ở nhiệt độ 40–90 °C trong khoảng 2–3 giờ rồi nghiền thành bột.\nCông thức sử dụng albumin 10% kết hợp methylcellulose 0,5% cho kết quả nổi bật về hàm lượng phenolic và hoạt tính chống oxi hóa. Sản phẩm bột có thể được bảo quản ít nhất năm tháng theo điều kiện nghiên cứu.\nXét bốn công thức giả định P, Q, R và S, mỗi công thức sử dụng 2 kg dịch chiết chứa 100 g hợp chất phenolic quy đổi. Hệ số duy trì hoạt tính chống oxi hóa r biểu thị phần hoạt tính còn lại sau năm tháng so với ngay sau sấy. Giả sử hoạt tính chống oxi hóa ban đầu của bột tỉ lệ thuận với khối lượng phenolic thu hồi, với cùng hệ số tỉ lệ cho mọi công thức. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 1. Thông số sản xuất bột phenolic của bốn công thức sấy bọt xốp giả định — cột: Công thức | Albumin (% khối lượng dịch chiết) | Methylcellulose (% khối lượng dịch chiết) | Khối lượng bột thu được (g) | Hiệu suất thu hồi phenolic (%) | Hệ số duy trì hoạt tính r | Thời gian sấy (giờ) | Chi phí (đơn vị). P: 8 | 0,4 | 500 | 80 | 0,85 | 2,5 | 4. Q: 10 | 0,5 | 550 | 95 | 0,95 | 2,5 | 6. R: 12 | 0,6 | 600 | 90 | 0,88 | 2,0 | 7. S: 6 | 0,3 | 450 | 65 | 0,80 | 3,0 | 3.] [Hình 1. Biểu đồ cột so sánh lượng phenolic thu hồi ngay sau sấy (cột đỏ) và lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại sau năm tháng (cột xanh), trục tung khối lượng phenolic tương đương hoạt tính (g) 0–100: P: 80 g và 68 g; Q: 95 g và 90,25 g; R: 90 g và 79,2 g; S: 65 g và 52 g.] Nguồn tham khảo: Tia Sáng: \"Sản xuất bột từ dịch chiết vỏ chôm chôm bằng phương pháp sấy bọt xốp\" (24/04/2024). Các công thức P–S, khối lượng dịch chiết, lượng phenolic quy đổi, hiệu suất thu hồi, hệ số duy trì hoạt tính, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả thực nghiệm được công bố trên LWT.\nhttps://tiasang.com.vn/san-xuat-bot-tu-dich-chiet-vo-chom-chom-bang-phuong-phap-say- bot-xop-4967355.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "111,76 mL."
+    },
+    {
+     "label": "B",
+     "text": "55,88 mL."
+    },
+    {
+     "label": "C",
+     "text": "223,53 mL."
+    },
+    {
+     "label": "D",
+     "text": "95,00 mL."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn công thức ở Bảng 1 để sản xuất bột phenolic. Hiệu suất thu hồi phenolic thực tế có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm; hệ số duy trì hoạt tính r có thể thấp hơn tối đa 0,03; khối lượng bột thu được có thể cao hơn tối đa 10 g; thời gian sấy có thể dài hơn tối đa 0,2 giờ. Các sai số được xét độc lập. Lượng phenolic ban đầu và chi phí được coi là chính xác. Công thức được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: (1) thu hồi không ít hơn 75 g phenolic ngay sau sấy; (2) thời gian sấy không vượt quá 3 giờ; (3) chi phí không vượt quá 7 đơn vị; (4) sau năm tháng, lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại không nhỏ hơn 80 g, đồng thời lượng phenolic tương đương hoạt tính trên 100 g bột không nhỏ hơn 15 g.\nCông thức nào đáp ứng đồng thời cả bốn điều kiện?",
+   "code": "DRIVE50DE17KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 (Hóa học) — SẢN XUẤT BỘT GIÀU HỢP CHẤT PHENOLIC TỪ VỎ CHÔM CHÔM BẰNG PHƯƠNG PHÁP SẤY BỌT XỐP Vỏ chôm chôm là phụ phẩm nông nghiệp chứa nhiều hợp chất phenolic có hoạt tính sinh học, chẳng hạn geraniin, acid ellagic, quercetin, rutin và corilagin. Các hợp chất này có tiềm năng ứng dụng nhờ khả năng chống oxi hóa và kháng khuẩn. Tuy nhiên, dịch chiết dạng lỏng thường khó bảo quản lâu dài do các thành phần hữu cơ có thể bị biến đổi dưới tác động của oxygen, nhiệt độ và ánh sáng.\nTheo nghiên cứu của Đại học Nông Lâm Thành phố Hồ Chí Minh và Đại học Cần Thơ, phối hợp với các nhà khoa học Bỉ, được công bố trên LWT và giới thiệu trên Tia Sáng, phương pháp sấy bọt xốp có thể được sử dụng để chuyển dịch chiết vỏ chôm chôm thành dạng bột. Dịch chiết được phối trộn với chất tạo bọt như albumin trứng, protein đậu nành hoặc whey và chất ổn định bọt như methylcellulose, xanthan gum hoặc alginate. Sau đó, hỗn hợp được sấy ở nhiệt độ 40–90 °C trong khoảng 2–3 giờ rồi nghiền thành bột.\nCông thức sử dụng albumin 10% kết hợp methylcellulose 0,5% cho kết quả nổi bật về hàm lượng phenolic và hoạt tính chống oxi hóa. Sản phẩm bột có thể được bảo quản ít nhất năm tháng theo điều kiện nghiên cứu.\nXét bốn công thức giả định P, Q, R và S, mỗi công thức sử dụng 2 kg dịch chiết chứa 100 g hợp chất phenolic quy đổi. Hệ số duy trì hoạt tính chống oxi hóa r biểu thị phần hoạt tính còn lại sau năm tháng so với ngay sau sấy. Giả sử hoạt tính chống oxi hóa ban đầu của bột tỉ lệ thuận với khối lượng phenolic thu hồi, với cùng hệ số tỉ lệ cho mọi công thức. Toàn bộ số liệu dưới đây là giả định của ILP.\n[Bảng 1. Thông số sản xuất bột phenolic của bốn công thức sấy bọt xốp giả định — cột: Công thức | Albumin (% khối lượng dịch chiết) | Methylcellulose (% khối lượng dịch chiết) | Khối lượng bột thu được (g) | Hiệu suất thu hồi phenolic (%) | Hệ số duy trì hoạt tính r | Thời gian sấy (giờ) | Chi phí (đơn vị). P: 8 | 0,4 | 500 | 80 | 0,85 | 2,5 | 4. Q: 10 | 0,5 | 550 | 95 | 0,95 | 2,5 | 6. R: 12 | 0,6 | 600 | 90 | 0,88 | 2,0 | 7. S: 6 | 0,3 | 450 | 65 | 0,80 | 3,0 | 3.] [Hình 1. Biểu đồ cột so sánh lượng phenolic thu hồi ngay sau sấy (cột đỏ) và lượng phenolic tương đương với hoạt tính chống oxi hóa còn lại sau năm tháng (cột xanh), trục tung khối lượng phenolic tương đương hoạt tính (g) 0–100: P: 80 g và 68 g; Q: 95 g và 90,25 g; R: 90 g và 79,2 g; S: 65 g và 52 g.] Nguồn tham khảo: Tia Sáng: \"Sản xuất bột từ dịch chiết vỏ chôm chôm bằng phương pháp sấy bọt xốp\" (24/04/2024). Các công thức P–S, khối lượng dịch chiết, lượng phenolic quy đổi, hiệu suất thu hồi, hệ số duy trì hoạt tính, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả thực nghiệm được công bố trên LWT.\nhttps://tiasang.com.vn/san-xuat-bot-tu-dich-chiet-vo-chom-chom-bang-phuong-phap-say- bot-xop-4967355.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Công thức P."
+    },
+    {
+     "label": "B",
+     "text": "Công thức R."
+    },
+    {
+     "label": "C",
+     "text": "Công thức Q."
+    },
+    {
+     "label": "D",
+     "text": "Công thức S."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong phản ứng phóng điện 4Li +O2 → 2Li2 O, sự thay đổi số oxi hóa của oxygen được biểu diễn như thế nào?",
+   "code": "DRIVE50DE17KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 (Hóa học) — PIN LITHIUM–KHÔNG KHÍ VÀ PHẢN ỨNG ĐIỆN HÓA TẠO LITHIUM OXIDE Pin lithium–không khí là một hướng phát triển thiết bị lưu trữ năng lượng có mật độ năng lượng cao. Khác với nhiều loại pin thông thường, hệ thống này sử dụng oxygen từ môi trường làm chất tham gia phản ứng tại điện cực dương trong quá trình phóng điện.\nTuy nhiên, việc kiểm soát phản ứng phụ, độ bền điện cực và khả năng vận chuyển ion qua chất điện phân là những thách thức quan trọng.\nTheo nghiên cứu của Tiến sĩ Mohammad Asadi thuộc Viện Công nghệ Illinois, được công bố trên Science và giới thiệu trên Tia Sáng, nhóm nghiên cứu đã phát triển chất điện phân rắn kết hợp vật liệu polymer và gốm. Thành phần gốm có khả năng dẫn ion tốt, trong khi polymer góp phần cải thiện độ bền và khả năng tiếp xúc giữa các bề mặt. Chất điện phân rắn cũng mở ra khả năng hạn chế một số rủi ro của chất điện phân lỏng.\nĐiểm nổi bật của nghiên cứu là phản ứng thuận nghịch tạo thành và phân hủy lithium oxide (Li2 O) ở nhiệt độ phòng. Hệ thống có tiềm năng đạt mật độ năng lượng ít nhất 1 kWh/kg, khoảng bốn lần giá trị của pin lithium-ion được đề cập trong bài viết. Trong quá trình phóng điện lí tưởng, phản ứng tổng quát là 4Li +O2 → 2Li2 O. Phản ứng diễn ra theo chiều ngược lại khi sạc.\nXét bốn mẫu pin giả định A, B, C và D. Mỗi mẫu chứa 70 g lithium. Hiệu suất sử dụng lithium biểu thị phần lithium thực sự tham gia phản ứng tạo Li2 O. Điện năng hữu ích được tính bằng W = 𝜂𝑈𝑄, trong đó Q là điện lượng phản ứng, U là điện áp trung bình và η là hệ số thu hồi điện năng. Cho Li = 7; 𝑂 = 16; hằng số Faraday 𝐹 = 96500 C/mol electron; 1 kWh = 3,6 × 106 J. Các số liệu dưới đây là giả định của ILP.\n[Bảng 2. Thông số điện hóa và năng lượng của bốn mẫu pin lithium–không khí giả định — cột: Mẫu pin | Hiệu suất sử dụng lithium (%) | Điện áp trung bình (V) | Hệ số thu hồi điện năng η | Khối lượng pin quy ước (kg) | Chi phí (đơn vị). A: 80 | 2,8 | 0,90 | 0,60 | 4. B: 90 | 3,0 | 0,95 | 0,60 | 6. C: 95 | 3,1 | 0,90 | 0,70 | 7. D: 70 | 2,5 | 0,85 | 0,55 | 3.] [Hình 2. Biểu đồ so sánh lượng lithium bị oxi hóa và oxygen bị khử trong mô hình giả định, suy từ Bảng 2 với 70 g Li (10 mol) mỗi mẫu: lithium phản ứng A 8 mol (56 g), B 9 mol (63 g), C 9,5 mol (66,5 g), D 7 mol (49 g); oxygen bị khử tương ứng A 2 mol (64 g), B 2,25 mol (72 g), C 2,375 mol (76 g), D 1,75 mol (56 g).] Nguồn tham khảo: Tia Sáng: \"Hóa học mới đằng sau các pin có mật độ năng lượng siêu cao\" (28/02/2023). Các mẫu pin A–D, hiệu suất sử dụng lithium, điện áp, hệ số thu hồi điện năng, khối lượng quy ước, chi phí, bảng và biểu đồ là số liệu giả định của ILP, không phải thông số thực nghiệm của nghiên cứu công bố trên Science.\nhttps://tiasang.com.vn/hoa-hoc-moi-dang-sau-cac-pin-co-mat-do-nang-luong-sieu-cao- 4969848.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Từ 0 xuống −2."
+    },
+    {
+     "label": "B",
+     "text": "Từ −2 lên 0."
+    },
+    {
+     "label": "C",
+     "text": "Từ 0 lên +2."
+    },
+    {
+     "label": "D",
+     "text": "Từ −1 xuống −2."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi mẫu pin C phóng điện theo thông số trong Bảng 2, khối lượng Li2 O tạo thành bằng bao nhiêu? Giả sử toàn bộ lithium đã phản ứng đều tạo thành Li2 O.",
+   "code": "DRIVE50DE17KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 (Hóa học) — PIN LITHIUM–KHÔNG KHÍ VÀ PHẢN ỨNG ĐIỆN HÓA TẠO LITHIUM OXIDE Pin lithium–không khí là một hướng phát triển thiết bị lưu trữ năng lượng có mật độ năng lượng cao. Khác với nhiều loại pin thông thường, hệ thống này sử dụng oxygen từ môi trường làm chất tham gia phản ứng tại điện cực dương trong quá trình phóng điện.\nTuy nhiên, việc kiểm soát phản ứng phụ, độ bền điện cực và khả năng vận chuyển ion qua chất điện phân là những thách thức quan trọng.\nTheo nghiên cứu của Tiến sĩ Mohammad Asadi thuộc Viện Công nghệ Illinois, được công bố trên Science và giới thiệu trên Tia Sáng, nhóm nghiên cứu đã phát triển chất điện phân rắn kết hợp vật liệu polymer và gốm. Thành phần gốm có khả năng dẫn ion tốt, trong khi polymer góp phần cải thiện độ bền và khả năng tiếp xúc giữa các bề mặt. Chất điện phân rắn cũng mở ra khả năng hạn chế một số rủi ro của chất điện phân lỏng.\nĐiểm nổi bật của nghiên cứu là phản ứng thuận nghịch tạo thành và phân hủy lithium oxide (Li2 O) ở nhiệt độ phòng. Hệ thống có tiềm năng đạt mật độ năng lượng ít nhất 1 kWh/kg, khoảng bốn lần giá trị của pin lithium-ion được đề cập trong bài viết. Trong quá trình phóng điện lí tưởng, phản ứng tổng quát là 4Li +O2 → 2Li2 O. Phản ứng diễn ra theo chiều ngược lại khi sạc.\nXét bốn mẫu pin giả định A, B, C và D. Mỗi mẫu chứa 70 g lithium. Hiệu suất sử dụng lithium biểu thị phần lithium thực sự tham gia phản ứng tạo Li2 O. Điện năng hữu ích được tính bằng W = 𝜂𝑈𝑄, trong đó Q là điện lượng phản ứng, U là điện áp trung bình và η là hệ số thu hồi điện năng. Cho Li = 7; 𝑂 = 16; hằng số Faraday 𝐹 = 96500 C/mol electron; 1 kWh = 3,6 × 106 J. Các số liệu dưới đây là giả định của ILP.\n[Bảng 2. Thông số điện hóa và năng lượng của bốn mẫu pin lithium–không khí giả định — cột: Mẫu pin | Hiệu suất sử dụng lithium (%) | Điện áp trung bình (V) | Hệ số thu hồi điện năng η | Khối lượng pin quy ước (kg) | Chi phí (đơn vị). A: 80 | 2,8 | 0,90 | 0,60 | 4. B: 90 | 3,0 | 0,95 | 0,60 | 6. C: 95 | 3,1 | 0,90 | 0,70 | 7. D: 70 | 2,5 | 0,85 | 0,55 | 3.] [Hình 2. Biểu đồ so sánh lượng lithium bị oxi hóa và oxygen bị khử trong mô hình giả định, suy từ Bảng 2 với 70 g Li (10 mol) mỗi mẫu: lithium phản ứng A 8 mol (56 g), B 9 mol (63 g), C 9,5 mol (66,5 g), D 7 mol (49 g); oxygen bị khử tương ứng A 2 mol (64 g), B 2,25 mol (72 g), C 2,375 mol (76 g), D 1,75 mol (56 g).] Nguồn tham khảo: Tia Sáng: \"Hóa học mới đằng sau các pin có mật độ năng lượng siêu cao\" (28/02/2023). Các mẫu pin A–D, hiệu suất sử dụng lithium, điện áp, hệ số thu hồi điện năng, khối lượng quy ước, chi phí, bảng và biểu đồ là số liệu giả định của ILP, không phải thông số thực nghiệm của nghiên cứu công bố trên Science.\nhttps://tiasang.com.vn/hoa-hoc-moi-dang-sau-cac-pin-co-mat-do-nang-luong-sieu-cao- 4969848.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "300,0 g."
+    },
+    {
+     "label": "B",
+     "text": "66,5 g."
+    },
+    {
+     "label": "C",
+     "text": "142,5 g."
+    },
+    {
+     "label": "D",
+     "text": "285,0 g."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét quá trình phóng điện của pin lithium–không khí theo mô hình chỉ tạo thành Li2O. Hãy kéo các thẻ thích hợp vào ba chỗ trống để hoàn thiện các quá trình điện hóa và biểu thức tính điện lượng. Gọi n là số mol lithium thực sự phản ứng và F là hằng số Faraday. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Bán phản ứng oxi hóa xảy ra tại điện cực âm khi pin phóng điện: [[1]]\n(2) Bán phản ứng khử oxygen xảy ra tại điện cực dương khi pin phóng điện: [[2]]\n(3) Biểu thức tính điện lượng tương ứng với lượng lithium thực sự bị oxi hóa: [[3]]",
+   "code": "DRIVE50DE17KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 (Hóa học) — PIN LITHIUM–KHÔNG KHÍ VÀ PHẢN ỨNG ĐIỆN HÓA TẠO LITHIUM OXIDE Pin lithium–không khí là một hướng phát triển thiết bị lưu trữ năng lượng có mật độ năng lượng cao. Khác với nhiều loại pin thông thường, hệ thống này sử dụng oxygen từ môi trường làm chất tham gia phản ứng tại điện cực dương trong quá trình phóng điện.\nTuy nhiên, việc kiểm soát phản ứng phụ, độ bền điện cực và khả năng vận chuyển ion qua chất điện phân là những thách thức quan trọng.\nTheo nghiên cứu của Tiến sĩ Mohammad Asadi thuộc Viện Công nghệ Illinois, được công bố trên Science và giới thiệu trên Tia Sáng, nhóm nghiên cứu đã phát triển chất điện phân rắn kết hợp vật liệu polymer và gốm. Thành phần gốm có khả năng dẫn ion tốt, trong khi polymer góp phần cải thiện độ bền và khả năng tiếp xúc giữa các bề mặt. Chất điện phân rắn cũng mở ra khả năng hạn chế một số rủi ro của chất điện phân lỏng.\nĐiểm nổi bật của nghiên cứu là phản ứng thuận nghịch tạo thành và phân hủy lithium oxide (Li2 O) ở nhiệt độ phòng. Hệ thống có tiềm năng đạt mật độ năng lượng ít nhất 1 kWh/kg, khoảng bốn lần giá trị của pin lithium-ion được đề cập trong bài viết. Trong quá trình phóng điện lí tưởng, phản ứng tổng quát là 4Li +O2 → 2Li2 O. Phản ứng diễn ra theo chiều ngược lại khi sạc.\nXét bốn mẫu pin giả định A, B, C và D. Mỗi mẫu chứa 70 g lithium. Hiệu suất sử dụng lithium biểu thị phần lithium thực sự tham gia phản ứng tạo Li2 O. Điện năng hữu ích được tính bằng W = 𝜂𝑈𝑄, trong đó Q là điện lượng phản ứng, U là điện áp trung bình và η là hệ số thu hồi điện năng. Cho Li = 7; 𝑂 = 16; hằng số Faraday 𝐹 = 96500 C/mol electron; 1 kWh = 3,6 × 106 J. Các số liệu dưới đây là giả định của ILP.\n[Bảng 2. Thông số điện hóa và năng lượng của bốn mẫu pin lithium–không khí giả định — cột: Mẫu pin | Hiệu suất sử dụng lithium (%) | Điện áp trung bình (V) | Hệ số thu hồi điện năng η | Khối lượng pin quy ước (kg) | Chi phí (đơn vị). A: 80 | 2,8 | 0,90 | 0,60 | 4. B: 90 | 3,0 | 0,95 | 0,60 | 6. C: 95 | 3,1 | 0,90 | 0,70 | 7. D: 70 | 2,5 | 0,85 | 0,55 | 3.] [Hình 2. Biểu đồ so sánh lượng lithium bị oxi hóa và oxygen bị khử trong mô hình giả định, suy từ Bảng 2 với 70 g Li (10 mol) mỗi mẫu: lithium phản ứng A 8 mol (56 g), B 9 mol (63 g), C 9,5 mol (66,5 g), D 7 mol (49 g); oxygen bị khử tương ứng A 2 mol (64 g), B 2,25 mol (72 g), C 2,375 mol (76 g), D 1,75 mol (56 g).] Nguồn tham khảo: Tia Sáng: \"Hóa học mới đằng sau các pin có mật độ năng lượng siêu cao\" (28/02/2023). Các mẫu pin A–D, hiệu suất sử dụng lithium, điện áp, hệ số thu hồi điện năng, khối lượng quy ước, chi phí, bảng và biểu đồ là số liệu giả định của ILP, không phải thông số thực nghiệm của nghiên cứu công bố trên Science.\nhttps://tiasang.com.vn/hoa-hoc-moi-dang-sau-cac-pin-co-mat-do-nang-luong-sieu-cao- 4969848.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "O2 + 4Li+ + 4e− → 2Li2O",
+    "Q = 2nF",
+    "Li → Li+ + e−",
+    "Q = nF"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi mẫu pin B phóng điện theo thông số trong Bảng 2, toàn bộ Li2 O tạo thành được đưa vào quá trình sạc. Giả sử chỉ 80% lượng Li2 O này bị phân hủy theo phản ứng ngược 2Li2 O → 4Li +O2 . Không xảy ra phản ứng phụ. Tổng khối lượng lithium kim loại có mặt sau khi sạc, bao gồm cả lithium chưa phản ứng trong quá trình phóng điện, bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 (Hóa học) — PIN LITHIUM–KHÔNG KHÍ VÀ PHẢN ỨNG ĐIỆN HÓA TẠO LITHIUM OXIDE Pin lithium–không khí là một hướng phát triển thiết bị lưu trữ năng lượng có mật độ năng lượng cao. Khác với nhiều loại pin thông thường, hệ thống này sử dụng oxygen từ môi trường làm chất tham gia phản ứng tại điện cực dương trong quá trình phóng điện.\nTuy nhiên, việc kiểm soát phản ứng phụ, độ bền điện cực và khả năng vận chuyển ion qua chất điện phân là những thách thức quan trọng.\nTheo nghiên cứu của Tiến sĩ Mohammad Asadi thuộc Viện Công nghệ Illinois, được công bố trên Science và giới thiệu trên Tia Sáng, nhóm nghiên cứu đã phát triển chất điện phân rắn kết hợp vật liệu polymer và gốm. Thành phần gốm có khả năng dẫn ion tốt, trong khi polymer góp phần cải thiện độ bền và khả năng tiếp xúc giữa các bề mặt. Chất điện phân rắn cũng mở ra khả năng hạn chế một số rủi ro của chất điện phân lỏng.\nĐiểm nổi bật của nghiên cứu là phản ứng thuận nghịch tạo thành và phân hủy lithium oxide (Li2 O) ở nhiệt độ phòng. Hệ thống có tiềm năng đạt mật độ năng lượng ít nhất 1 kWh/kg, khoảng bốn lần giá trị của pin lithium-ion được đề cập trong bài viết. Trong quá trình phóng điện lí tưởng, phản ứng tổng quát là 4Li +O2 → 2Li2 O. Phản ứng diễn ra theo chiều ngược lại khi sạc.\nXét bốn mẫu pin giả định A, B, C và D. Mỗi mẫu chứa 70 g lithium. Hiệu suất sử dụng lithium biểu thị phần lithium thực sự tham gia phản ứng tạo Li2 O. Điện năng hữu ích được tính bằng W = 𝜂𝑈𝑄, trong đó Q là điện lượng phản ứng, U là điện áp trung bình và η là hệ số thu hồi điện năng. Cho Li = 7; 𝑂 = 16; hằng số Faraday 𝐹 = 96500 C/mol electron; 1 kWh = 3,6 × 106 J. Các số liệu dưới đây là giả định của ILP.\n[Bảng 2. Thông số điện hóa và năng lượng của bốn mẫu pin lithium–không khí giả định — cột: Mẫu pin | Hiệu suất sử dụng lithium (%) | Điện áp trung bình (V) | Hệ số thu hồi điện năng η | Khối lượng pin quy ước (kg) | Chi phí (đơn vị). A: 80 | 2,8 | 0,90 | 0,60 | 4. B: 90 | 3,0 | 0,95 | 0,60 | 6. C: 95 | 3,1 | 0,90 | 0,70 | 7. D: 70 | 2,5 | 0,85 | 0,55 | 3.] [Hình 2. Biểu đồ so sánh lượng lithium bị oxi hóa và oxygen bị khử trong mô hình giả định, suy từ Bảng 2 với 70 g Li (10 mol) mỗi mẫu: lithium phản ứng A 8 mol (56 g), B 9 mol (63 g), C 9,5 mol (66,5 g), D 7 mol (49 g); oxygen bị khử tương ứng A 2 mol (64 g), B 2,25 mol (72 g), C 2,375 mol (76 g), D 1,75 mol (56 g).] Nguồn tham khảo: Tia Sáng: \"Hóa học mới đằng sau các pin có mật độ năng lượng siêu cao\" (28/02/2023). Các mẫu pin A–D, hiệu suất sử dụng lithium, điện áp, hệ số thu hồi điện năng, khối lượng quy ước, chi phí, bảng và biểu đồ là số liệu giả định của ILP, không phải thông số thực nghiệm của nghiên cứu công bố trên Science.\nhttps://tiasang.com.vn/hoa-hoc-moi-dang-sau-cac-pin-co-mat-do-nang-luong-sieu-cao- 4969848.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "50,4 g."
+    },
+    {
+     "label": "B",
+     "text": "63,0 g."
+    },
+    {
+     "label": "C",
+     "text": "56,0 g."
+    },
+    {
+     "label": "D",
+     "text": "57,4 g."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu cần lựa chọn một trong bốn mẫu pin ở Bảng 2.\nHiệu suất sử dụng lithium thực tế có thể thấp hơn giá trị danh định tối đa 2 điểm phần trăm; điện áp trung bình có thể thấp hơn tối đa 0,1 V; hệ số thu hồi điện năng có thể thấp hơn tối đa 0,02; khối lượng pin quy ước có thể cao hơn tối đa 0,02 kg. Các sai số được xét độc lập; lượng lithium ban đầu và chi phí được coi là chính xác. Mật độ năng lượng hữu ích được xác định bằng điện năng hữu ích tính theo kWh chia cho khối lượng pin quy ước tính theo kilogram. Mẫu pin được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: (1) lượng lithium phản ứng không nhỏ hơn 7,5 mol; (2) khối lượng Li2 O tạo thành không nhỏ hơn 115 g; (3) chi phí không vượt quá 7 đơn vị; (4) điện năng hữu ích không nhỏ hơn 0,60 kWh, đồng thời mật độ năng lượng hữu ích không nhỏ hơn 1,0 kWh/kg. Mẫu pin nào đáp ứng đồng thời cả bốn điều kiện?",
+   "code": "DRIVE50DE17KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 (Hóa học) — PIN LITHIUM–KHÔNG KHÍ VÀ PHẢN ỨNG ĐIỆN HÓA TẠO LITHIUM OXIDE Pin lithium–không khí là một hướng phát triển thiết bị lưu trữ năng lượng có mật độ năng lượng cao. Khác với nhiều loại pin thông thường, hệ thống này sử dụng oxygen từ môi trường làm chất tham gia phản ứng tại điện cực dương trong quá trình phóng điện.\nTuy nhiên, việc kiểm soát phản ứng phụ, độ bền điện cực và khả năng vận chuyển ion qua chất điện phân là những thách thức quan trọng.\nTheo nghiên cứu của Tiến sĩ Mohammad Asadi thuộc Viện Công nghệ Illinois, được công bố trên Science và giới thiệu trên Tia Sáng, nhóm nghiên cứu đã phát triển chất điện phân rắn kết hợp vật liệu polymer và gốm. Thành phần gốm có khả năng dẫn ion tốt, trong khi polymer góp phần cải thiện độ bền và khả năng tiếp xúc giữa các bề mặt. Chất điện phân rắn cũng mở ra khả năng hạn chế một số rủi ro của chất điện phân lỏng.\nĐiểm nổi bật của nghiên cứu là phản ứng thuận nghịch tạo thành và phân hủy lithium oxide (Li2 O) ở nhiệt độ phòng. Hệ thống có tiềm năng đạt mật độ năng lượng ít nhất 1 kWh/kg, khoảng bốn lần giá trị của pin lithium-ion được đề cập trong bài viết. Trong quá trình phóng điện lí tưởng, phản ứng tổng quát là 4Li +O2 → 2Li2 O. Phản ứng diễn ra theo chiều ngược lại khi sạc.\nXét bốn mẫu pin giả định A, B, C và D. Mỗi mẫu chứa 70 g lithium. Hiệu suất sử dụng lithium biểu thị phần lithium thực sự tham gia phản ứng tạo Li2 O. Điện năng hữu ích được tính bằng W = 𝜂𝑈𝑄, trong đó Q là điện lượng phản ứng, U là điện áp trung bình và η là hệ số thu hồi điện năng. Cho Li = 7; 𝑂 = 16; hằng số Faraday 𝐹 = 96500 C/mol electron; 1 kWh = 3,6 × 106 J. Các số liệu dưới đây là giả định của ILP.\n[Bảng 2. Thông số điện hóa và năng lượng của bốn mẫu pin lithium–không khí giả định — cột: Mẫu pin | Hiệu suất sử dụng lithium (%) | Điện áp trung bình (V) | Hệ số thu hồi điện năng η | Khối lượng pin quy ước (kg) | Chi phí (đơn vị). A: 80 | 2,8 | 0,90 | 0,60 | 4. B: 90 | 3,0 | 0,95 | 0,60 | 6. C: 95 | 3,1 | 0,90 | 0,70 | 7. D: 70 | 2,5 | 0,85 | 0,55 | 3.] [Hình 2. Biểu đồ so sánh lượng lithium bị oxi hóa và oxygen bị khử trong mô hình giả định, suy từ Bảng 2 với 70 g Li (10 mol) mỗi mẫu: lithium phản ứng A 8 mol (56 g), B 9 mol (63 g), C 9,5 mol (66,5 g), D 7 mol (49 g); oxygen bị khử tương ứng A 2 mol (64 g), B 2,25 mol (72 g), C 2,375 mol (76 g), D 1,75 mol (56 g).] Nguồn tham khảo: Tia Sáng: \"Hóa học mới đằng sau các pin có mật độ năng lượng siêu cao\" (28/02/2023). Các mẫu pin A–D, hiệu suất sử dụng lithium, điện áp, hệ số thu hồi điện năng, khối lượng quy ước, chi phí, bảng và biểu đồ là số liệu giả định của ILP, không phải thông số thực nghiệm của nghiên cứu công bố trên Science.\nhttps://tiasang.com.vn/hoa-hoc-moi-dang-sau-cac-pin-co-mat-do-nang-luong-sieu-cao- 4969848.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu C."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu A."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu D."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Một mẫu nước chiết từ bùn đỏ có pH bằng 12 tại 25 °C. Coi dung dịch lí tưởng và biết pH + pOH = 14, pOH = −log[OH − ]. Nồng độ ion OH − trong mẫu nước chiết bằng bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 (Hóa học) — TẬN DỤNG BÙN ĐỎ ĐỂ SẢN XUẤT VẬT LIỆU XÂY DỰNG VÀ CỐ ĐỊNH KIM LOẠI KIỀM Bùn đỏ là chất thải phát sinh trong quá trình sản xuất alumin từ quặng bauxite. Thành phần bùn đỏ có thể chứa các oxide kim loại, hợp chất aluminosilicate và lượng kiềm dư đáng kể. Theo thông tin được giới thiệu trên Tia Sáng, bùn đỏ thường có pH khoảng 11–13.\nHai nhà máy alumin Tân Rai và Nhân Cơ có tổng công suất hơn 1,3 triệu tấn alumin mỗi năm, trong khi mỗi nhà máy thải hơn 650 nghìn tấn bùn đỏ mỗi năm.\nNhóm nghiên cứu của Phó Giáo sư, Tiến sĩ Lưu Đức Hải và cộng sự đã phát triển phương pháp tận dụng bùn đỏ kết hợp tro bay và đất sét để sản xuất vật liệu xây dựng. Khi hỗn hợp được nung trong điều kiện thích hợp, các thành phần có thể phản ứng tạo thành khoáng albit (NaAlSi3 O8 ), góp phần cố định sodium trong cấu trúc khoáng. Sản phẩm gạch được ghi nhận có các tính chất cơ lí đáp ứng tiêu chuẩn Việt Nam trong nghiên cứu. Giải pháp đã được cấp bằng giải pháp hữu ích năm 2023.\nTrong mô hình hóa học đơn giản hóa, quá trình hình thành albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Phương trình thể hiện tỉ lệ mol giữa các thành phần oxide, không mô tả toàn bộ cơ chế phản ứng trong quá trình nung thực tế.\nXét bốn phối liệu giả định P, Q, R và S. Mỗi phối liệu chứa 100 kg hỗn hợp nguyên liệu khô. Giả sử Al2 O3 và SiO2 luôn có đủ để phản ứng với lượng Na2 O được cố định. Hiệu suất cố định sodium được biểu diễn theo phần trăm lượng Na2 O quy đổi tham gia phản ứng tạo albit. Cho Na = 23; Al = 27; Si = 28; 𝑂 = 16. Các số liệu dưới đây là giả định của ILP.\n[Bảng 3. Thông số cố định sodium và tính chất vật liệu của bốn phối liệu giả định — cột: Phối liệu | Hàm lượng Na2O quy đổi trong phối liệu (%) | Hiệu suất cố định sodium (%) | Cường độ chịu nén (MPa) | Năng lượng nung (kWh/mẻ) | Chi phí (đơn vị). P: 5 | 80 | 20 | 70 | 4. Q: 6 | 95 | 24 | 80 | 6. R: 7 | 85 | 26 | 85 | 7. S: 4 | 70 | 15 | 60 | 3.] [Hình 3. Biểu đồ so sánh lượng Na2O quy đổi được cố định trong albit và lượng chưa được cố định trong mô hình giả định, mỗi mẻ 100 kg: P cố định 4,0 kg, chưa cố định 1,0 kg; Q cố định 5,7 kg, chưa cố định 0,3 kg; R cố định 5,95 kg, chưa cố định 1,05 kg; S cố định 2,8 kg, chưa cố định 1,2 kg.] Nguồn tham khảo: Tia Sáng: \"Sản xuất vật liệu xây dựng từ bùn đỏ\" (09/03/2025). Phương trình tạo albit là mô hình phản ứng tổng quát được đơn giản hóa; các phối liệu P–S, hàm lượng Na₂O quy đổi, hiệu suất cố định, cường độ chịu nén, năng lượng nung, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả kiểm định vật liệu thực tế.\nhttps://tiasang.com.vn/san-xuat-vat-lieu-xay-dung-tu-bun-do-5038001.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,0 × 10−12 mol/L."
+    },
+    {
+     "label": "B",
+     "text": "1,0 × 10−7 mol/L."
+    },
+    {
+     "label": "C",
+     "text": "1,0 × 10−14 mol/L."
+    },
+    {
+     "label": "D",
+     "text": "1,0 × 10−2 mol/L."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo phương trình tạo albit trong ngữ liệu, để phản ứng hoàn toàn với 3,1 kg Na2 O cần tối thiểu bao nhiêu kilogram SiO2 ? Giả sử Al2 O3 được cung cấp đủ.",
+   "code": "DRIVE50DE17KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 (Hóa học) — TẬN DỤNG BÙN ĐỎ ĐỂ SẢN XUẤT VẬT LIỆU XÂY DỰNG VÀ CỐ ĐỊNH KIM LOẠI KIỀM Bùn đỏ là chất thải phát sinh trong quá trình sản xuất alumin từ quặng bauxite. Thành phần bùn đỏ có thể chứa các oxide kim loại, hợp chất aluminosilicate và lượng kiềm dư đáng kể. Theo thông tin được giới thiệu trên Tia Sáng, bùn đỏ thường có pH khoảng 11–13.\nHai nhà máy alumin Tân Rai và Nhân Cơ có tổng công suất hơn 1,3 triệu tấn alumin mỗi năm, trong khi mỗi nhà máy thải hơn 650 nghìn tấn bùn đỏ mỗi năm.\nNhóm nghiên cứu của Phó Giáo sư, Tiến sĩ Lưu Đức Hải và cộng sự đã phát triển phương pháp tận dụng bùn đỏ kết hợp tro bay và đất sét để sản xuất vật liệu xây dựng. Khi hỗn hợp được nung trong điều kiện thích hợp, các thành phần có thể phản ứng tạo thành khoáng albit (NaAlSi3 O8 ), góp phần cố định sodium trong cấu trúc khoáng. Sản phẩm gạch được ghi nhận có các tính chất cơ lí đáp ứng tiêu chuẩn Việt Nam trong nghiên cứu. Giải pháp đã được cấp bằng giải pháp hữu ích năm 2023.\nTrong mô hình hóa học đơn giản hóa, quá trình hình thành albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Phương trình thể hiện tỉ lệ mol giữa các thành phần oxide, không mô tả toàn bộ cơ chế phản ứng trong quá trình nung thực tế.\nXét bốn phối liệu giả định P, Q, R và S. Mỗi phối liệu chứa 100 kg hỗn hợp nguyên liệu khô. Giả sử Al2 O3 và SiO2 luôn có đủ để phản ứng với lượng Na2 O được cố định. Hiệu suất cố định sodium được biểu diễn theo phần trăm lượng Na2 O quy đổi tham gia phản ứng tạo albit. Cho Na = 23; Al = 27; Si = 28; 𝑂 = 16. Các số liệu dưới đây là giả định của ILP.\n[Bảng 3. Thông số cố định sodium và tính chất vật liệu của bốn phối liệu giả định — cột: Phối liệu | Hàm lượng Na2O quy đổi trong phối liệu (%) | Hiệu suất cố định sodium (%) | Cường độ chịu nén (MPa) | Năng lượng nung (kWh/mẻ) | Chi phí (đơn vị). P: 5 | 80 | 20 | 70 | 4. Q: 6 | 95 | 24 | 80 | 6. R: 7 | 85 | 26 | 85 | 7. S: 4 | 70 | 15 | 60 | 3.] [Hình 3. Biểu đồ so sánh lượng Na2O quy đổi được cố định trong albit và lượng chưa được cố định trong mô hình giả định, mỗi mẻ 100 kg: P cố định 4,0 kg, chưa cố định 1,0 kg; Q cố định 5,7 kg, chưa cố định 0,3 kg; R cố định 5,95 kg, chưa cố định 1,05 kg; S cố định 2,8 kg, chưa cố định 1,2 kg.] Nguồn tham khảo: Tia Sáng: \"Sản xuất vật liệu xây dựng từ bùn đỏ\" (09/03/2025). Phương trình tạo albit là mô hình phản ứng tổng quát được đơn giản hóa; các phối liệu P–S, hàm lượng Na₂O quy đổi, hiệu suất cố định, cường độ chịu nén, năng lượng nung, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả kiểm định vật liệu thực tế.\nhttps://tiasang.com.vn/san-xuat-vat-lieu-xay-dung-tu-bun-do-5038001.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,0 kg."
+    },
+    {
+     "label": "B",
+     "text": "18,0 kg."
+    },
+    {
+     "label": "C",
+     "text": "9,0 kg."
+    },
+    {
+     "label": "D",
+     "text": "36,0 kg."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét một mẻ phối liệu Q có khối lượng 100 kg. Theo Bảng 3, hàm lượng Na2 O quy đổi là 6% và hiệu suất cố định sodium là 95%. Trong mô hình đơn giản hóa, phản ứng tạo albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Cho Na = 23, Al = 27, Si = 28, 𝑂 = 16. Coi hiệu suất cố định sodium là phần Na2 O thực tế tham gia phản ứng; các oxide còn lại đủ để phản ứng hoàn toàn với lượng Na2 O đã cố định. Hãy xác định tính đúng hoặc sai của các phát biểu sau.",
+   "code": "DRIVE50DE17KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 (Hóa học) — TẬN DỤNG BÙN ĐỎ ĐỂ SẢN XUẤT VẬT LIỆU XÂY DỰNG VÀ CỐ ĐỊNH KIM LOẠI KIỀM Bùn đỏ là chất thải phát sinh trong quá trình sản xuất alumin từ quặng bauxite. Thành phần bùn đỏ có thể chứa các oxide kim loại, hợp chất aluminosilicate và lượng kiềm dư đáng kể. Theo thông tin được giới thiệu trên Tia Sáng, bùn đỏ thường có pH khoảng 11–13.\nHai nhà máy alumin Tân Rai và Nhân Cơ có tổng công suất hơn 1,3 triệu tấn alumin mỗi năm, trong khi mỗi nhà máy thải hơn 650 nghìn tấn bùn đỏ mỗi năm.\nNhóm nghiên cứu của Phó Giáo sư, Tiến sĩ Lưu Đức Hải và cộng sự đã phát triển phương pháp tận dụng bùn đỏ kết hợp tro bay và đất sét để sản xuất vật liệu xây dựng. Khi hỗn hợp được nung trong điều kiện thích hợp, các thành phần có thể phản ứng tạo thành khoáng albit (NaAlSi3 O8 ), góp phần cố định sodium trong cấu trúc khoáng. Sản phẩm gạch được ghi nhận có các tính chất cơ lí đáp ứng tiêu chuẩn Việt Nam trong nghiên cứu. Giải pháp đã được cấp bằng giải pháp hữu ích năm 2023.\nTrong mô hình hóa học đơn giản hóa, quá trình hình thành albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Phương trình thể hiện tỉ lệ mol giữa các thành phần oxide, không mô tả toàn bộ cơ chế phản ứng trong quá trình nung thực tế.\nXét bốn phối liệu giả định P, Q, R và S. Mỗi phối liệu chứa 100 kg hỗn hợp nguyên liệu khô. Giả sử Al2 O3 và SiO2 luôn có đủ để phản ứng với lượng Na2 O được cố định. Hiệu suất cố định sodium được biểu diễn theo phần trăm lượng Na2 O quy đổi tham gia phản ứng tạo albit. Cho Na = 23; Al = 27; Si = 28; 𝑂 = 16. Các số liệu dưới đây là giả định của ILP.\n[Bảng 3. Thông số cố định sodium và tính chất vật liệu của bốn phối liệu giả định — cột: Phối liệu | Hàm lượng Na2O quy đổi trong phối liệu (%) | Hiệu suất cố định sodium (%) | Cường độ chịu nén (MPa) | Năng lượng nung (kWh/mẻ) | Chi phí (đơn vị). P: 5 | 80 | 20 | 70 | 4. Q: 6 | 95 | 24 | 80 | 6. R: 7 | 85 | 26 | 85 | 7. S: 4 | 70 | 15 | 60 | 3.] [Hình 3. Biểu đồ so sánh lượng Na2O quy đổi được cố định trong albit và lượng chưa được cố định trong mô hình giả định, mỗi mẻ 100 kg: P cố định 4,0 kg, chưa cố định 1,0 kg; Q cố định 5,7 kg, chưa cố định 0,3 kg; R cố định 5,95 kg, chưa cố định 1,05 kg; S cố định 2,8 kg, chưa cố định 1,2 kg.] Nguồn tham khảo: Tia Sáng: \"Sản xuất vật liệu xây dựng từ bùn đỏ\" (09/03/2025). Phương trình tạo albit là mô hình phản ứng tổng quát được đơn giản hóa; các phối liệu P–S, hàm lượng Na₂O quy đổi, hiệu suất cố định, cường độ chịu nén, năng lượng nung, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả kiểm định vật liệu thực tế.\nhttps://tiasang.com.vn/san-xuat-vat-lieu-xay-dung-tu-bun-do-5038001.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Khối lượng Na2 O ban đầu trong phối liệu Q là 6 kg và khối lượng Na2 O tham gia phản ứng là 5,7 kg.",
+    "b) Số mol Na2 O tham gia phản ứng xấp xỉ 91,94 mol.",
+    "c) Số mol albit tạo thành xấp xỉ 91,94 mol.",
+    "d) Khối lượng SiO2 tiêu thụ trong phản ứng xấp xỉ 33,10 kg."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sử dụng hai mẻ phối liệu Q và một mẻ phối liệu P, mỗi mẻ có 100 kg nguyên liệu khô. Theo Hình 3, lượng Na2 O quy đổi được cố định lần lượt là 5,7 kg ở mỗi mẻ Q và 4 kg ở mẻ P. Trong một mô hình sản xuất giả định, tổng lượng Al2 O3 sẵn có cho cả ba mẻ là 24 kg và tổng lượng SiO2 sẵn có là 90 kg. Các chất phản ứng theo phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Cho M(Na2 O) = 62 kg/kmol, M(Al2 O3 ) = 102 kg/kmol, M(SiO2 ) = 60 kg/kmol, M(NaAlSi3 O8 ) = 262 kg/kmol. Giả sử các oxide phản ứng theo đúng tỉ lệ phương trình, chất giới hạn phản ứng hết và sau nung có 90% khối lượng albit tạo thành được giữ lại trong sản phẩm đạt yêu cầu. Khối lượng albit thu hồi gần nhất là bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 (Hóa học) — TẬN DỤNG BÙN ĐỎ ĐỂ SẢN XUẤT VẬT LIỆU XÂY DỰNG VÀ CỐ ĐỊNH KIM LOẠI KIỀM Bùn đỏ là chất thải phát sinh trong quá trình sản xuất alumin từ quặng bauxite. Thành phần bùn đỏ có thể chứa các oxide kim loại, hợp chất aluminosilicate và lượng kiềm dư đáng kể. Theo thông tin được giới thiệu trên Tia Sáng, bùn đỏ thường có pH khoảng 11–13.\nHai nhà máy alumin Tân Rai và Nhân Cơ có tổng công suất hơn 1,3 triệu tấn alumin mỗi năm, trong khi mỗi nhà máy thải hơn 650 nghìn tấn bùn đỏ mỗi năm.\nNhóm nghiên cứu của Phó Giáo sư, Tiến sĩ Lưu Đức Hải và cộng sự đã phát triển phương pháp tận dụng bùn đỏ kết hợp tro bay và đất sét để sản xuất vật liệu xây dựng. Khi hỗn hợp được nung trong điều kiện thích hợp, các thành phần có thể phản ứng tạo thành khoáng albit (NaAlSi3 O8 ), góp phần cố định sodium trong cấu trúc khoáng. Sản phẩm gạch được ghi nhận có các tính chất cơ lí đáp ứng tiêu chuẩn Việt Nam trong nghiên cứu. Giải pháp đã được cấp bằng giải pháp hữu ích năm 2023.\nTrong mô hình hóa học đơn giản hóa, quá trình hình thành albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Phương trình thể hiện tỉ lệ mol giữa các thành phần oxide, không mô tả toàn bộ cơ chế phản ứng trong quá trình nung thực tế.\nXét bốn phối liệu giả định P, Q, R và S. Mỗi phối liệu chứa 100 kg hỗn hợp nguyên liệu khô. Giả sử Al2 O3 và SiO2 luôn có đủ để phản ứng với lượng Na2 O được cố định. Hiệu suất cố định sodium được biểu diễn theo phần trăm lượng Na2 O quy đổi tham gia phản ứng tạo albit. Cho Na = 23; Al = 27; Si = 28; 𝑂 = 16. Các số liệu dưới đây là giả định của ILP.\n[Bảng 3. Thông số cố định sodium và tính chất vật liệu của bốn phối liệu giả định — cột: Phối liệu | Hàm lượng Na2O quy đổi trong phối liệu (%) | Hiệu suất cố định sodium (%) | Cường độ chịu nén (MPa) | Năng lượng nung (kWh/mẻ) | Chi phí (đơn vị). P: 5 | 80 | 20 | 70 | 4. Q: 6 | 95 | 24 | 80 | 6. R: 7 | 85 | 26 | 85 | 7. S: 4 | 70 | 15 | 60 | 3.] [Hình 3. Biểu đồ so sánh lượng Na2O quy đổi được cố định trong albit và lượng chưa được cố định trong mô hình giả định, mỗi mẻ 100 kg: P cố định 4,0 kg, chưa cố định 1,0 kg; Q cố định 5,7 kg, chưa cố định 0,3 kg; R cố định 5,95 kg, chưa cố định 1,05 kg; S cố định 2,8 kg, chưa cố định 1,2 kg.] Nguồn tham khảo: Tia Sáng: \"Sản xuất vật liệu xây dựng từ bùn đỏ\" (09/03/2025). Phương trình tạo albit là mô hình phản ứng tổng quát được đơn giản hóa; các phối liệu P–S, hàm lượng Na₂O quy đổi, hiệu suất cố định, cường độ chịu nén, năng lượng nung, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả kiểm định vật liệu thực tế.\nhttps://tiasang.com.vn/san-xuat-vat-lieu-xay-dung-tu-bun-do-5038001.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "117,14 kg."
+    },
+    {
+     "label": "B",
+     "text": "123,29 kg."
+    },
+    {
+     "label": "C",
+     "text": "110,96 kg."
+    },
+    {
+     "label": "D",
+     "text": "55,48 kg."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn phối liệu P, Q, R và S ở Bảng 3.\nTrong trường hợp bất lợi, hiệu suất cố định sodium thấp hơn giá trị danh định 3 điểm phần trăm; cường độ chịu nén thấp hơn 1 MPa; năng lượng nung cao hơn 5 kWh/mẻ. Các sai số có thể đồng thời đạt mức bất lợi lớn nhất. Mỗi phối liệu có 100 kg nguyên liệu khô; khối lượng Na2 O ban đầu được xác định từ hàm lượng Na2 O quy đổi trong bảng. Giả sử Al2 O3 và SiO2 luôn đủ để phản ứng với lượng Na2 O thực tế được cố định. Phương trình phản ứng là Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Cho M(Na2 O) = 62 kg/kmol và M(NaAlSi3 O8 ) = 262 kg/kmol. Phối liệu phải đồng thời bảo đảm: (1) cường độ chịu nén không nhỏ hơn 19 MPa; (2) năng lượng nung không vượt quá 85 kWh/mẻ; (3) chi phí không vượt quá 6 đơn vị; (4) khối lượng albit tạo thành không nhỏ hơn 45 kg/mẻ; (5) khối lượng Na2 O chưa được cố định không vượt quá 0,60 kg/mẻ; (6) khối lượng albit tạo thành trên mỗi kWh năng lượng nung không nhỏ hơn 0,50 kg/kWh. Khối lượng albit được tính theo lượng Na2 O thực tế phản ứng và tỉ lệ mol trong phương trình; không làm tròn kết quả trung gian. Phối liệu nào đáp ứng đồng thời cả sáu điều kiện?",
+   "code": "DRIVE50DE17KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 (Hóa học) — TẬN DỤNG BÙN ĐỎ ĐỂ SẢN XUẤT VẬT LIỆU XÂY DỰNG VÀ CỐ ĐỊNH KIM LOẠI KIỀM Bùn đỏ là chất thải phát sinh trong quá trình sản xuất alumin từ quặng bauxite. Thành phần bùn đỏ có thể chứa các oxide kim loại, hợp chất aluminosilicate và lượng kiềm dư đáng kể. Theo thông tin được giới thiệu trên Tia Sáng, bùn đỏ thường có pH khoảng 11–13.\nHai nhà máy alumin Tân Rai và Nhân Cơ có tổng công suất hơn 1,3 triệu tấn alumin mỗi năm, trong khi mỗi nhà máy thải hơn 650 nghìn tấn bùn đỏ mỗi năm.\nNhóm nghiên cứu của Phó Giáo sư, Tiến sĩ Lưu Đức Hải và cộng sự đã phát triển phương pháp tận dụng bùn đỏ kết hợp tro bay và đất sét để sản xuất vật liệu xây dựng. Khi hỗn hợp được nung trong điều kiện thích hợp, các thành phần có thể phản ứng tạo thành khoáng albit (NaAlSi3 O8 ), góp phần cố định sodium trong cấu trúc khoáng. Sản phẩm gạch được ghi nhận có các tính chất cơ lí đáp ứng tiêu chuẩn Việt Nam trong nghiên cứu. Giải pháp đã được cấp bằng giải pháp hữu ích năm 2023.\nTrong mô hình hóa học đơn giản hóa, quá trình hình thành albit được biểu diễn bằng phương trình Na2 O + Al2 O3 + 6SiO2 → 2NaAlSi3 O8 . Phương trình thể hiện tỉ lệ mol giữa các thành phần oxide, không mô tả toàn bộ cơ chế phản ứng trong quá trình nung thực tế.\nXét bốn phối liệu giả định P, Q, R và S. Mỗi phối liệu chứa 100 kg hỗn hợp nguyên liệu khô. Giả sử Al2 O3 và SiO2 luôn có đủ để phản ứng với lượng Na2 O được cố định. Hiệu suất cố định sodium được biểu diễn theo phần trăm lượng Na2 O quy đổi tham gia phản ứng tạo albit. Cho Na = 23; Al = 27; Si = 28; 𝑂 = 16. Các số liệu dưới đây là giả định của ILP.\n[Bảng 3. Thông số cố định sodium và tính chất vật liệu của bốn phối liệu giả định — cột: Phối liệu | Hàm lượng Na2O quy đổi trong phối liệu (%) | Hiệu suất cố định sodium (%) | Cường độ chịu nén (MPa) | Năng lượng nung (kWh/mẻ) | Chi phí (đơn vị). P: 5 | 80 | 20 | 70 | 4. Q: 6 | 95 | 24 | 80 | 6. R: 7 | 85 | 26 | 85 | 7. S: 4 | 70 | 15 | 60 | 3.] [Hình 3. Biểu đồ so sánh lượng Na2O quy đổi được cố định trong albit và lượng chưa được cố định trong mô hình giả định, mỗi mẻ 100 kg: P cố định 4,0 kg, chưa cố định 1,0 kg; Q cố định 5,7 kg, chưa cố định 0,3 kg; R cố định 5,95 kg, chưa cố định 1,05 kg; S cố định 2,8 kg, chưa cố định 1,2 kg.] Nguồn tham khảo: Tia Sáng: \"Sản xuất vật liệu xây dựng từ bùn đỏ\" (09/03/2025). Phương trình tạo albit là mô hình phản ứng tổng quát được đơn giản hóa; các phối liệu P–S, hàm lượng Na₂O quy đổi, hiệu suất cố định, cường độ chịu nén, năng lượng nung, bảng và biểu đồ là số liệu giả định của ILP, không phải kết quả kiểm định vật liệu thực tế.\nhttps://tiasang.com.vn/san-xuat-vat-lieu-xay-dung-tu-bun-do-5038001.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "P."
+    },
+    {
+     "label": "B",
+     "text": "Q."
+    },
+    {
+     "label": "C",
+     "text": "R."
+    },
+    {
+     "label": "D",
+     "text": "S."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong hệ thống thủy canh, nếu hoạt động hấp thụ của hệ rễ được cải thiện, cây có thể nhận được lợi ích trực tiếp nào sau đây?",
+   "code": "DRIVE50DE17KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 (Sinh học) — ĐẤT ĐIỆN SINH HỌC eSOIL VÀ KHẢ NĂNG THÚC ĐẨY SINH TRƯỞNG CỦA CÂY TRỒNG THỦY CANH Trong hệ thống thủy canh, cây hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng thay vì từ đất. Sự phát triển của rễ ảnh hưởng đến khả năng tiếp xúc với dung dịch và hấp thụ chất khoáng. Vì vậy, các phương pháp kích thích hoạt động của rễ đang được nghiên cứu nhằm cải thiện sinh trưởng cây trồng.\nTheo bài “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” đăng trên Tia Sáng ngày 12/01/2024, các nhà khoa học tại Đại học Linköping (Thụy Điển) phát triển eSoil, giá thể dùng trong thủy canh. Vật liệu gồm thành phần hữu cơ và polymer dẫn điện PEDOT, vốn được sử dụng trong cảm biến và màn hình OLED. Trong thí nghiệm 15 ngày trên cây lúa mạch, nhóm truyền điện áp tối thiểu 0,5 V qua eSoil và ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng.\nNhóm nghiên cứu ghi nhận cây xử lý chất dinh dưỡng tốt hơn, đặc biệt là nitrogen, nhưng cơ chế chính xác chưa được làm rõ. Kết quả trên lúa mạch chưa đủ để kết luận các loài cây khác phản ứng tương tự. Vì vậy, cần tiếp tục khảo sát trước khi mở rộng công nghệ, đồng thời phân biệt kết quả quan sát với giả thuyết về cơ chế.\nILP xây dựng mô hình giả định trên cây rau thủy canh trong 15 ngày. Các nhóm có cùng giống, tuổi cây, ánh sáng, nhiệt độ và dung dịch dinh dưỡng; chỉ điện áp qua eSoil thay đổi.\nSinh khối khô và lượng nitrogen hấp thụ tính trung bình trên mỗi cây; tỉ lệ rễ còn sống được đo cuối đợt. Chi phí tính cho mỗi lô 20 cây. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả nghiên cứu của Đại học Linköping.\n[Bảng 1. Kết quả khảo sát các mức điện áp trên cây rau thủy canh sau 15 ngày (số liệu giả định của ILP) — cột: Nhóm | Điện áp (V) | Sinh khối khô (g/cây) | Nitrogen hấp thụ (mg/cây) | Rễ còn sống (%) | Chi phí/20 cây (đơn vị). Đối chứng: 0 | 4,0 | 28 | 100 | 0. P: 0,3 | 4,4 | 30 | 98 | 18. Q: 0,5 | 5,0 | 35 | 96 | 15. R: 0,7 | 5,2 | 36 | 88 | 19. S: 0,9 | 4,8 | 33 | 80 | 25.] [Hình 1. Biểu đồ cột sinh khối khô trung bình của cây rau sau 15 ngày (g/cây): Đối chứng 4,0; P 4,4; Q 5,0; R 5,2; S 4,8.] Nguồn tham khảo: Tia Sáng: “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” (12/01/2024).\nhttps://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng khả năng hấp thụ nước và ion khoáng từ dung dịch dinh dưỡng."
+    },
+    {
+     "label": "B",
+     "text": "Không còn cần ánh sáng để thực hiện quang hợp."
+    },
+    {
+     "label": "C",
+     "text": "Ngừng sử dụng nitrogen trong quá trình tổng hợp protein."
+    },
+    {
+     "label": "D",
+     "text": "Không còn cần thực hiện quá trình hô hấp tế bào."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh cho rằng cứ tăng điện áp qua eSoil thì sinh khối khô của cây sẽ tăng. Kết quả so sánh nào trong Bảng 1 bác bỏ trực tiếp nhận định này?",
+   "code": "DRIVE50DE17KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 (Sinh học) — ĐẤT ĐIỆN SINH HỌC eSOIL VÀ KHẢ NĂNG THÚC ĐẨY SINH TRƯỞNG CỦA CÂY TRỒNG THỦY CANH Trong hệ thống thủy canh, cây hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng thay vì từ đất. Sự phát triển của rễ ảnh hưởng đến khả năng tiếp xúc với dung dịch và hấp thụ chất khoáng. Vì vậy, các phương pháp kích thích hoạt động của rễ đang được nghiên cứu nhằm cải thiện sinh trưởng cây trồng.\nTheo bài “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” đăng trên Tia Sáng ngày 12/01/2024, các nhà khoa học tại Đại học Linköping (Thụy Điển) phát triển eSoil, giá thể dùng trong thủy canh. Vật liệu gồm thành phần hữu cơ và polymer dẫn điện PEDOT, vốn được sử dụng trong cảm biến và màn hình OLED. Trong thí nghiệm 15 ngày trên cây lúa mạch, nhóm truyền điện áp tối thiểu 0,5 V qua eSoil và ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng.\nNhóm nghiên cứu ghi nhận cây xử lý chất dinh dưỡng tốt hơn, đặc biệt là nitrogen, nhưng cơ chế chính xác chưa được làm rõ. Kết quả trên lúa mạch chưa đủ để kết luận các loài cây khác phản ứng tương tự. Vì vậy, cần tiếp tục khảo sát trước khi mở rộng công nghệ, đồng thời phân biệt kết quả quan sát với giả thuyết về cơ chế.\nILP xây dựng mô hình giả định trên cây rau thủy canh trong 15 ngày. Các nhóm có cùng giống, tuổi cây, ánh sáng, nhiệt độ và dung dịch dinh dưỡng; chỉ điện áp qua eSoil thay đổi.\nSinh khối khô và lượng nitrogen hấp thụ tính trung bình trên mỗi cây; tỉ lệ rễ còn sống được đo cuối đợt. Chi phí tính cho mỗi lô 20 cây. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả nghiên cứu của Đại học Linköping.\n[Bảng 1. Kết quả khảo sát các mức điện áp trên cây rau thủy canh sau 15 ngày (số liệu giả định của ILP) — cột: Nhóm | Điện áp (V) | Sinh khối khô (g/cây) | Nitrogen hấp thụ (mg/cây) | Rễ còn sống (%) | Chi phí/20 cây (đơn vị). Đối chứng: 0 | 4,0 | 28 | 100 | 0. P: 0,3 | 4,4 | 30 | 98 | 18. Q: 0,5 | 5,0 | 35 | 96 | 15. R: 0,7 | 5,2 | 36 | 88 | 19. S: 0,9 | 4,8 | 33 | 80 | 25.] [Hình 1. Biểu đồ cột sinh khối khô trung bình của cây rau sau 15 ngày (g/cây): Đối chứng 4,0; P 4,4; Q 5,0; R 5,2; S 4,8.] Nguồn tham khảo: Tia Sáng: “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” (12/01/2024).\nhttps://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhóm P có sinh khối khô cao hơn nhóm đối chứng."
+    },
+    {
+     "label": "B",
+     "text": "Nhóm Q có sinh khối khô cao hơn nhóm P."
+    },
+    {
+     "label": "C",
+     "text": "Nhóm R có sinh khối khô cao hơn nhóm Q."
+    },
+    {
+     "label": "D",
+     "text": "Nhóm S có điện áp cao hơn nhóm R nhưng sinh khối khô lại thấp hơn."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE17KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 (Sinh học) — ĐẤT ĐIỆN SINH HỌC eSOIL VÀ KHẢ NĂNG THÚC ĐẨY SINH TRƯỞNG CỦA CÂY TRỒNG THỦY CANH Trong hệ thống thủy canh, cây hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng thay vì từ đất. Sự phát triển của rễ ảnh hưởng đến khả năng tiếp xúc với dung dịch và hấp thụ chất khoáng. Vì vậy, các phương pháp kích thích hoạt động của rễ đang được nghiên cứu nhằm cải thiện sinh trưởng cây trồng.\nTheo bài “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” đăng trên Tia Sáng ngày 12/01/2024, các nhà khoa học tại Đại học Linköping (Thụy Điển) phát triển eSoil, giá thể dùng trong thủy canh. Vật liệu gồm thành phần hữu cơ và polymer dẫn điện PEDOT, vốn được sử dụng trong cảm biến và màn hình OLED. Trong thí nghiệm 15 ngày trên cây lúa mạch, nhóm truyền điện áp tối thiểu 0,5 V qua eSoil và ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng.\nNhóm nghiên cứu ghi nhận cây xử lý chất dinh dưỡng tốt hơn, đặc biệt là nitrogen, nhưng cơ chế chính xác chưa được làm rõ. Kết quả trên lúa mạch chưa đủ để kết luận các loài cây khác phản ứng tương tự. Vì vậy, cần tiếp tục khảo sát trước khi mở rộng công nghệ, đồng thời phân biệt kết quả quan sát với giả thuyết về cơ chế.\nILP xây dựng mô hình giả định trên cây rau thủy canh trong 15 ngày. Các nhóm có cùng giống, tuổi cây, ánh sáng, nhiệt độ và dung dịch dinh dưỡng; chỉ điện áp qua eSoil thay đổi.\nSinh khối khô và lượng nitrogen hấp thụ tính trung bình trên mỗi cây; tỉ lệ rễ còn sống được đo cuối đợt. Chi phí tính cho mỗi lô 20 cây. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả nghiên cứu của Đại học Linköping.\n[Bảng 1. Kết quả khảo sát các mức điện áp trên cây rau thủy canh sau 15 ngày (số liệu giả định của ILP) — cột: Nhóm | Điện áp (V) | Sinh khối khô (g/cây) | Nitrogen hấp thụ (mg/cây) | Rễ còn sống (%) | Chi phí/20 cây (đơn vị). Đối chứng: 0 | 4,0 | 28 | 100 | 0. P: 0,3 | 4,4 | 30 | 98 | 18. Q: 0,5 | 5,0 | 35 | 96 | 15. R: 0,7 | 5,2 | 36 | 88 | 19. S: 0,9 | 4,8 | 33 | 80 | 25.] [Hình 1. Biểu đồ cột sinh khối khô trung bình của cây rau sau 15 ngày (g/cây): Đối chứng 4,0; P 4,4; Q 5,0; R 5,2; S 4,8.] Nguồn tham khảo: Tia Sáng: “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” (12/01/2024).\nhttps://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Việc giữ nguyên giống cây, ánh sáng và dung dịch dinh dưỡng giúp hạn chế ảnh hưởng của các yếu tố gây nhiễu khi khảo sát điện áp.",
+    "b) Trong mô hình giả định, tất cả các nhóm được kích thích bằng điện đều có tỉ lệ rễ còn sống cao hơn nhóm đối chứng.",
+    "c) Nếu mỗi nhóm P và Q đều có 20 cây, tổng lượng nitrogen hấp thụ của nhóm Q lớn hơn nhóm P là 100 mg.",
+    "d) Kết quả tăng trưởng trên cây lúa mạch đủ để khẳng định mọi loài thực vật đều tăng trưởng nhanh hơn 50% khi sử dụng eSoil."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi tăng điện áp từ mức của nhóm Q lên mức của nhóm R, sinh khối khô trung bình tăng thêm nhưng tỉ lệ rễ còn sống giảm xuống. Nhận xét nào mô tả chính xác sự thay đổi này?",
+   "code": "DRIVE50DE17KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 (Sinh học) — ĐẤT ĐIỆN SINH HỌC eSOIL VÀ KHẢ NĂNG THÚC ĐẨY SINH TRƯỞNG CỦA CÂY TRỒNG THỦY CANH Trong hệ thống thủy canh, cây hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng thay vì từ đất. Sự phát triển của rễ ảnh hưởng đến khả năng tiếp xúc với dung dịch và hấp thụ chất khoáng. Vì vậy, các phương pháp kích thích hoạt động của rễ đang được nghiên cứu nhằm cải thiện sinh trưởng cây trồng.\nTheo bài “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” đăng trên Tia Sáng ngày 12/01/2024, các nhà khoa học tại Đại học Linköping (Thụy Điển) phát triển eSoil, giá thể dùng trong thủy canh. Vật liệu gồm thành phần hữu cơ và polymer dẫn điện PEDOT, vốn được sử dụng trong cảm biến và màn hình OLED. Trong thí nghiệm 15 ngày trên cây lúa mạch, nhóm truyền điện áp tối thiểu 0,5 V qua eSoil và ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng.\nNhóm nghiên cứu ghi nhận cây xử lý chất dinh dưỡng tốt hơn, đặc biệt là nitrogen, nhưng cơ chế chính xác chưa được làm rõ. Kết quả trên lúa mạch chưa đủ để kết luận các loài cây khác phản ứng tương tự. Vì vậy, cần tiếp tục khảo sát trước khi mở rộng công nghệ, đồng thời phân biệt kết quả quan sát với giả thuyết về cơ chế.\nILP xây dựng mô hình giả định trên cây rau thủy canh trong 15 ngày. Các nhóm có cùng giống, tuổi cây, ánh sáng, nhiệt độ và dung dịch dinh dưỡng; chỉ điện áp qua eSoil thay đổi.\nSinh khối khô và lượng nitrogen hấp thụ tính trung bình trên mỗi cây; tỉ lệ rễ còn sống được đo cuối đợt. Chi phí tính cho mỗi lô 20 cây. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả nghiên cứu của Đại học Linköping.\n[Bảng 1. Kết quả khảo sát các mức điện áp trên cây rau thủy canh sau 15 ngày (số liệu giả định của ILP) — cột: Nhóm | Điện áp (V) | Sinh khối khô (g/cây) | Nitrogen hấp thụ (mg/cây) | Rễ còn sống (%) | Chi phí/20 cây (đơn vị). Đối chứng: 0 | 4,0 | 28 | 100 | 0. P: 0,3 | 4,4 | 30 | 98 | 18. Q: 0,5 | 5,0 | 35 | 96 | 15. R: 0,7 | 5,2 | 36 | 88 | 19. S: 0,9 | 4,8 | 33 | 80 | 25.] [Hình 1. Biểu đồ cột sinh khối khô trung bình của cây rau sau 15 ngày (g/cây): Đối chứng 4,0; P 4,4; Q 5,0; R 5,2; S 4,8.] Nguồn tham khảo: Tia Sáng: “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” (12/01/2024).\nhttps://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sinh khối tăng 20%, tỉ lệ rễ còn sống giảm 8 điểm phần trăm."
+    },
+    {
+     "label": "B",
+     "text": "Sinh khối tăng 4%, tỉ lệ rễ còn sống giảm 8 điểm phần trăm."
+    },
+    {
+     "label": "C",
+     "text": "Sinh khối tăng 4%, tỉ lệ rễ còn sống tăng 8 điểm phần trăm."
+    },
+    {
+     "label": "D",
+     "text": "Sinh khối tăng 8%, tỉ lệ rễ còn sống giảm 4 điểm phần trăm."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một trang trại muốn lựa chọn mức điện áp tạo ra lượng sinh khối khô tăng thêm lớn nhất trên mỗi đơn vị chi phí. Trang trại chỉ xét các nhóm có tỉ lệ rễ còn sống ít nhất 90%. Lượng sinh khối tăng thêm được tính so với nhóm đối chứng trên mỗi lô 20 cây. Nhóm nào có hiệu quả chi phí cao nhất?",
+   "code": "DRIVE50DE17KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 (Sinh học) — ĐẤT ĐIỆN SINH HỌC eSOIL VÀ KHẢ NĂNG THÚC ĐẨY SINH TRƯỞNG CỦA CÂY TRỒNG THỦY CANH Trong hệ thống thủy canh, cây hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng thay vì từ đất. Sự phát triển của rễ ảnh hưởng đến khả năng tiếp xúc với dung dịch và hấp thụ chất khoáng. Vì vậy, các phương pháp kích thích hoạt động của rễ đang được nghiên cứu nhằm cải thiện sinh trưởng cây trồng.\nTheo bài “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” đăng trên Tia Sáng ngày 12/01/2024, các nhà khoa học tại Đại học Linköping (Thụy Điển) phát triển eSoil, giá thể dùng trong thủy canh. Vật liệu gồm thành phần hữu cơ và polymer dẫn điện PEDOT, vốn được sử dụng trong cảm biến và màn hình OLED. Trong thí nghiệm 15 ngày trên cây lúa mạch, nhóm truyền điện áp tối thiểu 0,5 V qua eSoil và ghi nhận tốc độ tăng trưởng trung bình cao hơn khoảng 50% so với đối chứng.\nNhóm nghiên cứu ghi nhận cây xử lý chất dinh dưỡng tốt hơn, đặc biệt là nitrogen, nhưng cơ chế chính xác chưa được làm rõ. Kết quả trên lúa mạch chưa đủ để kết luận các loài cây khác phản ứng tương tự. Vì vậy, cần tiếp tục khảo sát trước khi mở rộng công nghệ, đồng thời phân biệt kết quả quan sát với giả thuyết về cơ chế.\nILP xây dựng mô hình giả định trên cây rau thủy canh trong 15 ngày. Các nhóm có cùng giống, tuổi cây, ánh sáng, nhiệt độ và dung dịch dinh dưỡng; chỉ điện áp qua eSoil thay đổi.\nSinh khối khô và lượng nitrogen hấp thụ tính trung bình trên mỗi cây; tỉ lệ rễ còn sống được đo cuối đợt. Chi phí tính cho mỗi lô 20 cây. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả nghiên cứu của Đại học Linköping.\n[Bảng 1. Kết quả khảo sát các mức điện áp trên cây rau thủy canh sau 15 ngày (số liệu giả định của ILP) — cột: Nhóm | Điện áp (V) | Sinh khối khô (g/cây) | Nitrogen hấp thụ (mg/cây) | Rễ còn sống (%) | Chi phí/20 cây (đơn vị). Đối chứng: 0 | 4,0 | 28 | 100 | 0. P: 0,3 | 4,4 | 30 | 98 | 18. Q: 0,5 | 5,0 | 35 | 96 | 15. R: 0,7 | 5,2 | 36 | 88 | 19. S: 0,9 | 4,8 | 33 | 80 | 25.] [Hình 1. Biểu đồ cột sinh khối khô trung bình của cây rau sau 15 ngày (g/cây): Đối chứng 4,0; P 4,4; Q 5,0; R 5,2; S 4,8.] Nguồn tham khảo: Tia Sáng: “Đất điện sinh học thúc đẩy cây trồng thủy canh tăng trưởng nhanh hơn 50%” (12/01/2024).\nhttps://tiasang.com.vn/dat-dien-sinh-hoc-thuc-day-cay-trong-thuy-canh-tang-truong- nhanh-hon-50-5035455.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhóm P."
+    },
+    {
+     "label": "B",
+     "text": "Nhóm R."
+    },
+    {
+     "label": "C",
+     "text": "Nhóm Q."
+    },
+    {
+     "label": "D",
+     "text": "Nhóm S."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Vì sao việc tạo một lớp màng chitosan trên bề mặt quả có thể giúp hạn chế hiện tượng quả bị héo trong quá trình bảo quản?",
+   "code": "DRIVE50DE17KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHITOSAN TỪ VỎ TÔM VÀ KHẢ NĂNG KÉO DÀI THỜI GIAN BẢO QUẢN NÔNG SẢN Vỏ tôm là nguồn phụ phẩm giàu chitin, polymer sinh học góp phần tạo độ cứng cho bộ xương ngoài của động vật giáp xác. Chitin có thể chuyển thành chitosan bằng quá trình tách nhóm acetyl. Chitosan có khả năng ức chế một số vi sinh vật và tạo màng trên bề mặt rau quả, nhờ đó có tiềm năng hỗ trợ bảo quản sau thu hoạch.\nTheo bài “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” đăng trên Tia Sáng ngày 16/01/2024, TS Vũ Thị Quyền và cộng sự tại Đại học Văn Lang nghiên cứu tận dụng vỏ tôm để sản xuất dung dịch chitosan. Quy trình gồm làm sạch, sấy, nghiền vỏ; khử khoáng; xử lí NaOH để loại protein; rửa đến pH 7 rồi sấy thu chitin thô. Chitin tiếp tục được xử lí bằng dung dịch acetic acid để tạo chitosan. Tỉ lệ thu hồi chitosan được bài báo nêu ở mức 26–30%.\nNhóm nghiên cứu thử nghiệm ngâm rau quả trong dung dịch chitosan nồng độ 1–6% trong 3 phút, sau đó để ráo, đóng túi GreenMAP và bảo quản ở 10–12 °C. Nồng độ 6% cho kết quả tốt nhất: sau 30 ngày, nông sản vẫn tươi và giữ màu; độ Brix nhìn chung gần như không đổi. Màng chitosan vừa hạn chế một số vi sinh vật vừa làm giảm thoát hơi nước, nhưng không ngăn hoàn toàn hô hấp của nông sản.\nILP xây dựng mô hình giả định so sánh bốn nồng độ chitosan trên cùng loại quả, cùng khối lượng ban đầu và điều kiện bảo quản. Thời gian bảo quản, hao hụt khối lượng, chỉ số vi sinh vật và thay đổi độ Brix được theo dõi. Chi phí tính cho mỗi 100 kg quả. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của nhóm nghiên cứu.\n[Bảng 2. Kết quả khảo sát các nồng độ chitosan trong bảo quản quả (số liệu giả định của ILP) — cột: Nhóm | Nồng độ chitosan (%) | Thời gian bảo quản (ngày) | Khối lượng hao hụt (%) | Chỉ số vi sinh vật | Thay đổi Brix so với ban đầu (%) | Chi phí/100 kg (đơn vị). Đối chứng: 0 | 10 | 18 | 100 | −12 | 0. P: 2 | 18 | 12 | 60 | −6 | 3. Q: 4 | 24 | 8 | 35 | −2 | 5. R: 6 | 30 | 5 | 20 | +1 | 7. S: 5 | 27 | 6 | 25 | −1 | 6.] [Hình 2. Biểu đồ cột thời gian bảo quản quả ở các nồng độ chitosan khác nhau (ngày): Đối chứng 10; P (2%) 18; Q (4%) 24; R (6%) 30; S (5%) 27.] Nguồn tham khảo: Tia Sáng: “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” (16/01/2024).\nhttps://tiasang.com.vn/che-pham-chitosan-tu-vo-tom-giup-keo-dai-thoi-gian-bao-quan- nong-san-5035482.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vì lớp màng làm quả tiếp tục hấp thụ nước từ đất."
+    },
+    {
+     "label": "B",
+     "text": "Vì lớp màng làm ngừng hoàn toàn mọi hoạt động sống của quả."
+    },
+    {
+     "label": "C",
+     "text": "Vì lớp màng kích thích quả tăng cường thoát hơi nước."
+    },
+    {
+     "label": "D",
+     "text": "Vì lớp màng giúp hạn chế sự mất nước từ quả ra môi trường."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 2 và Hình 2, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE17KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHITOSAN TỪ VỎ TÔM VÀ KHẢ NĂNG KÉO DÀI THỜI GIAN BẢO QUẢN NÔNG SẢN Vỏ tôm là nguồn phụ phẩm giàu chitin, polymer sinh học góp phần tạo độ cứng cho bộ xương ngoài của động vật giáp xác. Chitin có thể chuyển thành chitosan bằng quá trình tách nhóm acetyl. Chitosan có khả năng ức chế một số vi sinh vật và tạo màng trên bề mặt rau quả, nhờ đó có tiềm năng hỗ trợ bảo quản sau thu hoạch.\nTheo bài “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” đăng trên Tia Sáng ngày 16/01/2024, TS Vũ Thị Quyền và cộng sự tại Đại học Văn Lang nghiên cứu tận dụng vỏ tôm để sản xuất dung dịch chitosan. Quy trình gồm làm sạch, sấy, nghiền vỏ; khử khoáng; xử lí NaOH để loại protein; rửa đến pH 7 rồi sấy thu chitin thô. Chitin tiếp tục được xử lí bằng dung dịch acetic acid để tạo chitosan. Tỉ lệ thu hồi chitosan được bài báo nêu ở mức 26–30%.\nNhóm nghiên cứu thử nghiệm ngâm rau quả trong dung dịch chitosan nồng độ 1–6% trong 3 phút, sau đó để ráo, đóng túi GreenMAP và bảo quản ở 10–12 °C. Nồng độ 6% cho kết quả tốt nhất: sau 30 ngày, nông sản vẫn tươi và giữ màu; độ Brix nhìn chung gần như không đổi. Màng chitosan vừa hạn chế một số vi sinh vật vừa làm giảm thoát hơi nước, nhưng không ngăn hoàn toàn hô hấp của nông sản.\nILP xây dựng mô hình giả định so sánh bốn nồng độ chitosan trên cùng loại quả, cùng khối lượng ban đầu và điều kiện bảo quản. Thời gian bảo quản, hao hụt khối lượng, chỉ số vi sinh vật và thay đổi độ Brix được theo dõi. Chi phí tính cho mỗi 100 kg quả. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của nhóm nghiên cứu.\n[Bảng 2. Kết quả khảo sát các nồng độ chitosan trong bảo quản quả (số liệu giả định của ILP) — cột: Nhóm | Nồng độ chitosan (%) | Thời gian bảo quản (ngày) | Khối lượng hao hụt (%) | Chỉ số vi sinh vật | Thay đổi Brix so với ban đầu (%) | Chi phí/100 kg (đơn vị). Đối chứng: 0 | 10 | 18 | 100 | −12 | 0. P: 2 | 18 | 12 | 60 | −6 | 3. Q: 4 | 24 | 8 | 35 | −2 | 5. R: 6 | 30 | 5 | 20 | +1 | 7. S: 5 | 27 | 6 | 25 | −1 | 6.] [Hình 2. Biểu đồ cột thời gian bảo quản quả ở các nồng độ chitosan khác nhau (ngày): Đối chứng 10; P (2%) 18; Q (4%) 24; R (6%) 30; S (5%) 27.] Nguồn tham khảo: Tia Sáng: “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” (16/01/2024).\nhttps://tiasang.com.vn/che-pham-chitosan-tu-vo-tom-giup-keo-dai-thoi-gian-bao-quan- nong-san-5035482.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Trong mô hình giả định, khi nồng độ chitosan tăng từ 2% lên 6%, thời gian bảo quản tăng và chỉ số vi sinh vật giảm.",
+    "b) Nhóm R có chỉ số vi sinh vật bằng 20 nên mức giảm chỉ số vi sinh vật so với đối chứng chỉ bằng 20%.",
+    "c) Với cùng 100 kg quả ban đầu, nhóm Q giữ lại được nhiều hơn nhóm P là 4 kg quả sau hao hụt.",
+    "d) Màng chitosan chỉ có tác dụng bảo quản khi làm ngừng hoàn toàn quá trình hô hấp của quả."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một cơ sở bảo quản chia 400 kg quả thành hai lô bằng nhau. Lô thứ nhất được xử lí theo biện pháp Q, lô thứ hai được xử lí theo biện pháp R. Giả sử tỉ lệ hao hụt của mỗi lô đúng như Bảng 2. Hãy kéo các thẻ số thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu.\n(1) Khối lượng quả còn lại của lô sử dụng biện pháp Q là [[1]].\n(2) Khối lượng quả còn lại của lô sử dụng biện pháp R là [[2]].\n(3) Tổng khối lượng quả bị hao hụt của cả hai lô là [[3]].",
+   "code": "DRIVE50DE17KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHITOSAN TỪ VỎ TÔM VÀ KHẢ NĂNG KÉO DÀI THỜI GIAN BẢO QUẢN NÔNG SẢN Vỏ tôm là nguồn phụ phẩm giàu chitin, polymer sinh học góp phần tạo độ cứng cho bộ xương ngoài của động vật giáp xác. Chitin có thể chuyển thành chitosan bằng quá trình tách nhóm acetyl. Chitosan có khả năng ức chế một số vi sinh vật và tạo màng trên bề mặt rau quả, nhờ đó có tiềm năng hỗ trợ bảo quản sau thu hoạch.\nTheo bài “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” đăng trên Tia Sáng ngày 16/01/2024, TS Vũ Thị Quyền và cộng sự tại Đại học Văn Lang nghiên cứu tận dụng vỏ tôm để sản xuất dung dịch chitosan. Quy trình gồm làm sạch, sấy, nghiền vỏ; khử khoáng; xử lí NaOH để loại protein; rửa đến pH 7 rồi sấy thu chitin thô. Chitin tiếp tục được xử lí bằng dung dịch acetic acid để tạo chitosan. Tỉ lệ thu hồi chitosan được bài báo nêu ở mức 26–30%.\nNhóm nghiên cứu thử nghiệm ngâm rau quả trong dung dịch chitosan nồng độ 1–6% trong 3 phút, sau đó để ráo, đóng túi GreenMAP và bảo quản ở 10–12 °C. Nồng độ 6% cho kết quả tốt nhất: sau 30 ngày, nông sản vẫn tươi và giữ màu; độ Brix nhìn chung gần như không đổi. Màng chitosan vừa hạn chế một số vi sinh vật vừa làm giảm thoát hơi nước, nhưng không ngăn hoàn toàn hô hấp của nông sản.\nILP xây dựng mô hình giả định so sánh bốn nồng độ chitosan trên cùng loại quả, cùng khối lượng ban đầu và điều kiện bảo quản. Thời gian bảo quản, hao hụt khối lượng, chỉ số vi sinh vật và thay đổi độ Brix được theo dõi. Chi phí tính cho mỗi 100 kg quả. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của nhóm nghiên cứu.\n[Bảng 2. Kết quả khảo sát các nồng độ chitosan trong bảo quản quả (số liệu giả định của ILP) — cột: Nhóm | Nồng độ chitosan (%) | Thời gian bảo quản (ngày) | Khối lượng hao hụt (%) | Chỉ số vi sinh vật | Thay đổi Brix so với ban đầu (%) | Chi phí/100 kg (đơn vị). Đối chứng: 0 | 10 | 18 | 100 | −12 | 0. P: 2 | 18 | 12 | 60 | −6 | 3. Q: 4 | 24 | 8 | 35 | −2 | 5. R: 6 | 30 | 5 | 20 | +1 | 7. S: 5 | 27 | 6 | 25 | −1 | 6.] [Hình 2. Biểu đồ cột thời gian bảo quản quả ở các nồng độ chitosan khác nhau (ngày): Đối chứng 10; P (2%) 18; Q (4%) 24; R (6%) 30; S (5%) 27.] Nguồn tham khảo: Tia Sáng: “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” (16/01/2024).\nhttps://tiasang.com.vn/che-pham-chitosan-tu-vo-tom-giup-keo-dai-thoi-gian-bao-quan- nong-san-5035482.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "26 kg",
+    "190 kg",
+    "184 kg",
+    "374 kg"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở có 200 kg quả với độ Brix ban đầu bằng 10 °Bx. Cơ sở muốn so sánh biện pháp P và S. Giả sử toàn bộ số quả được xử lí bằng một trong hai biện pháp và các chỉ tiêu thay đổi đúng như Bảng 2. So với biện pháp P, biện pháp S giúp giữ lại thêm bao nhiêu kilôgam quả và duy trì độ Brix cuối kỳ cao hơn bao nhiêu?",
+   "code": "DRIVE50DE17KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHITOSAN TỪ VỎ TÔM VÀ KHẢ NĂNG KÉO DÀI THỜI GIAN BẢO QUẢN NÔNG SẢN Vỏ tôm là nguồn phụ phẩm giàu chitin, polymer sinh học góp phần tạo độ cứng cho bộ xương ngoài của động vật giáp xác. Chitin có thể chuyển thành chitosan bằng quá trình tách nhóm acetyl. Chitosan có khả năng ức chế một số vi sinh vật và tạo màng trên bề mặt rau quả, nhờ đó có tiềm năng hỗ trợ bảo quản sau thu hoạch.\nTheo bài “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” đăng trên Tia Sáng ngày 16/01/2024, TS Vũ Thị Quyền và cộng sự tại Đại học Văn Lang nghiên cứu tận dụng vỏ tôm để sản xuất dung dịch chitosan. Quy trình gồm làm sạch, sấy, nghiền vỏ; khử khoáng; xử lí NaOH để loại protein; rửa đến pH 7 rồi sấy thu chitin thô. Chitin tiếp tục được xử lí bằng dung dịch acetic acid để tạo chitosan. Tỉ lệ thu hồi chitosan được bài báo nêu ở mức 26–30%.\nNhóm nghiên cứu thử nghiệm ngâm rau quả trong dung dịch chitosan nồng độ 1–6% trong 3 phút, sau đó để ráo, đóng túi GreenMAP và bảo quản ở 10–12 °C. Nồng độ 6% cho kết quả tốt nhất: sau 30 ngày, nông sản vẫn tươi và giữ màu; độ Brix nhìn chung gần như không đổi. Màng chitosan vừa hạn chế một số vi sinh vật vừa làm giảm thoát hơi nước, nhưng không ngăn hoàn toàn hô hấp của nông sản.\nILP xây dựng mô hình giả định so sánh bốn nồng độ chitosan trên cùng loại quả, cùng khối lượng ban đầu và điều kiện bảo quản. Thời gian bảo quản, hao hụt khối lượng, chỉ số vi sinh vật và thay đổi độ Brix được theo dõi. Chi phí tính cho mỗi 100 kg quả. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của nhóm nghiên cứu.\n[Bảng 2. Kết quả khảo sát các nồng độ chitosan trong bảo quản quả (số liệu giả định của ILP) — cột: Nhóm | Nồng độ chitosan (%) | Thời gian bảo quản (ngày) | Khối lượng hao hụt (%) | Chỉ số vi sinh vật | Thay đổi Brix so với ban đầu (%) | Chi phí/100 kg (đơn vị). Đối chứng: 0 | 10 | 18 | 100 | −12 | 0. P: 2 | 18 | 12 | 60 | −6 | 3. Q: 4 | 24 | 8 | 35 | −2 | 5. R: 6 | 30 | 5 | 20 | +1 | 7. S: 5 | 27 | 6 | 25 | −1 | 6.] [Hình 2. Biểu đồ cột thời gian bảo quản quả ở các nồng độ chitosan khác nhau (ngày): Đối chứng 10; P (2%) 18; Q (4%) 24; R (6%) 30; S (5%) 27.] Nguồn tham khảo: Tia Sáng: “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” (16/01/2024).\nhttps://tiasang.com.vn/che-pham-chitosan-tu-vo-tom-giup-keo-dai-thoi-gian-bao-quan- nong-san-5035482.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12 kg quả và 0,5 °Bx."
+    },
+    {
+     "label": "B",
+     "text": "6 kg quả và 0,5 °Bx."
+    },
+    {
+     "label": "C",
+     "text": "12 kg quả và 5 °Bx."
+    },
+    {
+     "label": "D",
+     "text": "24 kg quả và 0,1 °Bx."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn biện pháp bảo quản cho 200 kg quả có độ Brix ban đầu bằng 10 °Bx. Biện pháp được chọn phải đồng thời đáp ứng ba điều kiện: (1) khối lượng quả còn lại không thấp hơn 180 kg; (2) độ Brix cuối kỳ không thấp hơn 9,9 °Bx; (3) tổng chi phí không vượt quá 12 đơn vị. Chi phí trong Bảng 2 tính cho mỗi 100 kg quả và tỉ lệ thuận với khối lượng xử lí. Biện pháp nào đáp ứng đầy đủ cả ba điều kiện?",
+   "code": "DRIVE50DE17KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 (Sinh học) — CHITOSAN TỪ VỎ TÔM VÀ KHẢ NĂNG KÉO DÀI THỜI GIAN BẢO QUẢN NÔNG SẢN Vỏ tôm là nguồn phụ phẩm giàu chitin, polymer sinh học góp phần tạo độ cứng cho bộ xương ngoài của động vật giáp xác. Chitin có thể chuyển thành chitosan bằng quá trình tách nhóm acetyl. Chitosan có khả năng ức chế một số vi sinh vật và tạo màng trên bề mặt rau quả, nhờ đó có tiềm năng hỗ trợ bảo quản sau thu hoạch.\nTheo bài “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” đăng trên Tia Sáng ngày 16/01/2024, TS Vũ Thị Quyền và cộng sự tại Đại học Văn Lang nghiên cứu tận dụng vỏ tôm để sản xuất dung dịch chitosan. Quy trình gồm làm sạch, sấy, nghiền vỏ; khử khoáng; xử lí NaOH để loại protein; rửa đến pH 7 rồi sấy thu chitin thô. Chitin tiếp tục được xử lí bằng dung dịch acetic acid để tạo chitosan. Tỉ lệ thu hồi chitosan được bài báo nêu ở mức 26–30%.\nNhóm nghiên cứu thử nghiệm ngâm rau quả trong dung dịch chitosan nồng độ 1–6% trong 3 phút, sau đó để ráo, đóng túi GreenMAP và bảo quản ở 10–12 °C. Nồng độ 6% cho kết quả tốt nhất: sau 30 ngày, nông sản vẫn tươi và giữ màu; độ Brix nhìn chung gần như không đổi. Màng chitosan vừa hạn chế một số vi sinh vật vừa làm giảm thoát hơi nước, nhưng không ngăn hoàn toàn hô hấp của nông sản.\nILP xây dựng mô hình giả định so sánh bốn nồng độ chitosan trên cùng loại quả, cùng khối lượng ban đầu và điều kiện bảo quản. Thời gian bảo quản, hao hụt khối lượng, chỉ số vi sinh vật và thay đổi độ Brix được theo dõi. Chi phí tính cho mỗi 100 kg quả. Số liệu bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của nhóm nghiên cứu.\n[Bảng 2. Kết quả khảo sát các nồng độ chitosan trong bảo quản quả (số liệu giả định của ILP) — cột: Nhóm | Nồng độ chitosan (%) | Thời gian bảo quản (ngày) | Khối lượng hao hụt (%) | Chỉ số vi sinh vật | Thay đổi Brix so với ban đầu (%) | Chi phí/100 kg (đơn vị). Đối chứng: 0 | 10 | 18 | 100 | −12 | 0. P: 2 | 18 | 12 | 60 | −6 | 3. Q: 4 | 24 | 8 | 35 | −2 | 5. R: 6 | 30 | 5 | 20 | +1 | 7. S: 5 | 27 | 6 | 25 | −1 | 6.] [Hình 2. Biểu đồ cột thời gian bảo quản quả ở các nồng độ chitosan khác nhau (ngày): Đối chứng 10; P (2%) 18; Q (4%) 24; R (6%) 30; S (5%) 27.] Nguồn tham khảo: Tia Sáng: “Chế phẩm chitosan từ vỏ tôm giúp kéo dài thời gian bảo quản nông sản” (16/01/2024).\nhttps://tiasang.com.vn/che-pham-chitosan-tu-vo-tom-giup-keo-dai-thoi-gian-bao-quan- nong-san-5035482.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Biện pháp R."
+    },
+    {
+     "label": "B",
+     "text": "Biện pháp S."
+    },
+    {
+     "label": "C",
+     "text": "Biện pháp P."
+    },
+    {
+     "label": "D",
+     "text": "Biện pháp Q."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de17khoahoc",
+  "short_code": "DRIVE50DE17KHOAHOC",
+  "title": "Drive TSA Đề 17 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "bằng nhau",
+     "nhỏ hơn"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "drag",
+    "correct": [
+     "800 N",
+     "0 m/s²"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "Li → Li+ + e−",
+     "O2 + 4Li+ + 4e− → 2Li2O",
+     "Q = nF"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "184 kg",
+     "190 kg",
+     "26 kg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "N=S/d²: S không đổi, d giảm thì N tăng, dung lượng trước nén tăng nếu b không đổi. A nhầm độ phân giải với diện tích; C trái giả định truyền toàn bộ; D bỏ qua thời gian và mây che. Chọn B.",
+  "2": "S_B=7,5·16·48=5760 km²; hữu ích=5760·0,75=4320 km². Chọn D.",
+  "3": "S_A=4800 km²=4,8·10⁹ m²; N=4,8·10⁹/16=3·10⁸; D=3·10⁸·8/4=600 Mbit; t=600/120=5 s. Chọn A.",
+  "4": "Hữu ích B=5760·0,75=4320 km², C=8·12·50·0,9=4320 km² — bằng nhau. D_B=(5760·10⁶/9)·2=1280 Mbit, D_C=(4800·10⁶/4)·2=2400 Mbit — B nhỏ hơn C.",
+  "5": "A: 3840/(40+5)≈85,33; B: 4320/(48+1280/120)≈73,64; C: 4320/(50+20)≈61,71 km²/s. Lớn nhất là A, 85,33. Chọn C.",
+  "6": "Cùng hướng, tốc độ gần bằng nhau thì tốc độ tương đối nhỏ; va chạm mềm không bảo toàn động năng; độ giảm động năng còn phụ thuộc vận tốc. Chọn C.",
+  "7": "p=150·(−0,6)=−90; V=−90/450=−0,2 m/s. Chọn A.",
+  "8": "V_P=0,2 m/s; K trước=32 J, K sau=8 J, ΔK=24 J. Chọn D.",
+  "9": "a) Đúng V_P=+0,2, V_Q=−0,2. b) Sai K_Q=27 J<K_P=32 J. c) Đúng p_P=p_R=80 kg·m/s. d) Sai ΔK_R=16−6,4=9,6 J. Đ|S|Đ|S.",
+  "10": "p=160, M=600, V≈0,27 m/s; K đầu=48 J, K cuối=64/3 J, ΔK=80/3≈26,67 J. Chọn B.",
+  "11": "Gia tốc hướng lên chỉ làm tốc độ đi xuống giảm dần; tàu vẫn đi xuống đến khi vận tốc bằng 0 hoặc chuyển chế độ. Chọn D.",
+  "12": "F₂=mg=500·1,6=800 N; hợp lực 0 nên gia tốc 0 m/s².",
+  "13": "a=4 m/s², v₁=4 m/s, s₁=48 m, t₂=13 s, lệch=1,5·17=25,5 m. Chọn A.",
+  "14": "a_A=3,2; t₁=(20−5)/3,2=4,6875 s; s₁=58,59375 m; t₂=8,28125 s; m_f=(2400·4,6875+800·8,28125)/2000=8,938 kg. Chọn B.",
+  "15": "A lệch 30 m>26 loại; B v₁=4, lệch 25,5 m, m_f=10,800 kg; C v₁=3,2, lệch≈22,06 m, m_f=13,025 kg. B thỏa mãn và ít nhiên liệu nhất. Chọn C.",
+  "16": "–OH gắn trực tiếp vào vòng benzene là nhóm chức phenol. Chọn B.",
+  "17": "Albumin 10%·2000=200 g; methylcellulose 0,5%·2000=10 g. Chọn D.",
+  "18": "a) Đúng sấy bay hơi nước. b) Sai 80% là hiệu suất thu hồi, 80/500=16% bột. c) Đúng Q 95/550≈17,3%>R 15%. d) Sai 95·0,95=90,25 g. Đ|S|Đ|S.",
+  "19": "11 g bột Q chứa 95·11/550=1,9 g phenolic; n(Ce4+)=2·1,9/170; V=(3,8/170)/0,20≈111,76 mL. Chọn A.",
+  "20": "Bất lợi nhất: P còn 77·0,82=63,14 g<80 loại; Q thu 92 g, còn 84,64 g, 15,11 g/100 g bột, sấy 2,7 h, chi phí 6 thỏa mãn; R còn 73,95 g loại; S thu 62 g, sấy 3,2 h loại. Chọn C (Q).",
+  "21": "O2 số oxi hóa 0, trong Li2O là −2. Chọn A.",
+  "22": "Li phản ứng 66,5 g=9,5 mol; Li2O 4,75 mol·30=142,5 g. Chọn C.",
+  "23": "Oxi hóa Li→Li++e−; khử O2+4Li++4e−→2Li2O; mỗi mol Li nhường 1 mol e nên Q=nF, Q=2nF là thẻ nhiễu.",
+  "24": "Chưa phản ứng 7 g; sạc tái tạo 0,8·63=50,4 g; tổng 57,4 g. Chọn D.",
+  "25": "Bất lợi nhất: A W≈0,497 kWh<0,60 loại; B n=8,8, Li2O=132 g, W≈0,636 kWh, mật độ≈1,03, chi phí 6 thỏa mãn; C mật độ≈0,91<1,0 loại; D n=6,8<7,5 loại. Chọn B.",
+  "26": "pOH=2 nên [OH−]=10−2 mol/L. Chọn D.",
+  "27": "n(Na2O)=0,05 kmol; SiO2 0,3 kmol·60=18,0 kg. Chọn B.",
+  "28": "a) Đúng 6 kg, 5,7 kg. b) Đúng 5700/62≈91,94 mol. c) Sai albit≈183,87 mol. d) Đúng SiO2≈33,10 kg. Đ|Đ|S|Đ.",
+  "29": "Al2O3 0,2353 kmol là chất giới hạn; albit≈123,29 kg, thu hồi 90%≈110,96 kg. Chọn C.",
+  "30": "Bất lợi nhất: P albit≈32,54 kg, chưa cố định 1,15 kg loại; Q albit≈46,65 kg, chưa cố định 0,48 kg, 23 MPa, 85 kWh, chi phí 6, 0,549 kg/kWh thỏa mãn; R chi phí 7, 90 kWh loại; S 14 MPa loại. Chọn B (Q).",
+  "31": "Rễ hấp thụ nước và ion khoáng trực tiếp từ dung dịch dinh dưỡng. Chọn A.",
+  "32": "S 0,9 V>R 0,7 V nhưng sinh khối 4,8<5,2 g/cây. Chọn D.",
+  "33": "a) Đúng giữ yếu tố khác không đổi. b) Sai 98/96/88/80%<100%. c) Đúng (35−30)·20=100 mg. d) Sai chưa đủ kết luận loài khác. Đ|S|Đ|S.",
+  "34": "Sinh khối 5,0→5,2 tăng 4%; rễ sống 96%→88% giảm 8 điểm %. Chọn B.",
+  "35": "Chỉ P,Q đạt rễ sống ≥90%; P tăng 8 g/18 đơn vị, Q tăng 20 g/15 đơn vị, Q hiệu quả nhất. Chọn C.",
+  "36": "Màng hạn chế mất nước/thoát hơi nước, không ngăn hoàn toàn hô hấp. Chọn D.",
+  "37": "a) Đúng 18→30 ngày, chỉ số 60→20. b) Sai 100→20 giảm 80%. c) Đúng Q còn 92, P còn 88 kg. d) Sai màng không ngăn hoàn toàn hô hấp. Đ|S|Đ|S.",
+  "38": "Mỗi lô 200 kg: Q còn 184 kg, R còn 190 kg, hao hụt tổng 26 kg; 374 kg là thẻ nhiễu.",
+  "39": "Còn lại P 176, S 188 kg hơn 12 kg; Brix P 9,4, S 9,9 hơn 0,5 °Bx. Chọn A.",
+  "40": "P còn 176 kg/Brix 9,4 loại; Q Brix 9,8 loại; R chi phí 14 loại; S còn 188 kg, Brix 9,9, chi phí 12 thỏa mãn. Chọn B (S)."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 17 (ILP), phần Khoa học: Vật lí Câu 1–15 nguồn → Câu 1–15; Hóa học Câu 1–15 nguồn → Câu 16–30; Sinh học Câu 1–10 nguồn → Câu 31–40",
+  "nguon_mon": {
+   "vat_ly": "Câu 1–15",
+   "hoa_hoc": "Câu 16–30",
+   "sinh_hoc": "Câu 31–40"
+  },
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-17",
+  "file_md5": {
+   "vat-ly/de.pdf": "90cc0b2f6ae7f8eda1b4ffe6ddb29787",
+   "vat-ly/loi-giai.pdf": "2077749502efedcab7cd6c09bbf1d5a8",
+   "hoa-hoc/de.pdf": "6d388b141afb0cfb4ec89229f5322230",
+   "hoa-hoc/loi-giai.pdf": "de914d6ae714f9639610199c27292c5d",
+   "sinh-hoc/de.pdf": "d28f65cc5e9bfaebae59c6b99f855217",
+   "sinh-hoc/loi-giai.pdf": "44b95ee5f2b9b786becf75e2e1a24aa7"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm tính nhất quán (đáp án nằm trong phương án/thẻ, lời giải khớp kết luận, tính lại các câu số); chưa phản biện độc lập",
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage; số liệu hình suy/khớp từ bảng tương ứng (đã render kiểm Hình 1 Hóa, Hình 1 Sinh).",
+  "dedupe": "vs pool live assets/data/tsa (sci, 1511 câu) bằng logic doi-chieu-trung.py body_ratio>=0,6: 0/40 câu trùng (body_ratio cao nhất 0,346: Q7 vs kh-28 Q35)"
+ }
+}

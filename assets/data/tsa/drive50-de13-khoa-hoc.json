@@ -1,0 +1,1355 @@
+{
+ "id": "drive50-de13-khoa-hoc",
+ "examId": "drive50de13khoahoc",
+ "code": "DRIVE50DE13KHOAHOC",
+ "name": "Drive TSA Đề 13 (ILP) — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 30,
+  "drag": 4,
+  "tf": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào phản ánh chính xác vai trò của công nghệ bản sao số trong giám sát kết cấu cầu?",
+   "code": "DRIVE50DE13KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01\nBẢN SAO SỐ VÀ GIÁM SÁT KHẢ NĂNG CHỊU TẢI CỦA CẦU\nTrong quá trình khai thác, các công trình cầu thường xuyên chịu tác dụng của tải trọng phương tiện, sự thay đổi nhiệt độ và những tác động từ môi trường. Các tác động này có thể làm suy giảm độ cứng của kết cấu theo thời gian. Nhóm nghiên cứu thuộc Trường Đại học Giao thông vận tải và Đại học Middlesex đã phát triển công nghệ bản sao số nhằm hỗ trợ theo dõi trạng thái cơ học của những cây cầu tại Việt Nam.\nBản sao số là mô hình tính toán được cập nhật bằng dữ liệu thu thập từ các cảm biến trên công trình thực. Khi phương tiện đi qua cầu, cảm biến ghi nhận độ võng, biến dạng và dao động của kết cấu. Việc so sánh các đại lượng đo được với kết quả dự báo giúp kỹ sư phát hiện những thay đổi bất thường. Tuy nhiên, sự sai lệch không nhất thiết chứng minh công trình đã hư hỏng, bởi kết quả đo còn chịu ảnh hưởng của điều kiện môi trường và độ chính xác của thiết bị.\nTrong một mô hình đơn giản, bản mặt cầu được xem như một hệ đàn hồi tuyến tính. Khi đặt tải trọng 𝐹 theo phương thẳng đứng, bản mặt cầu xuất hiện độ võng 𝛿. Độ cứng tương đương 𝑘 của kết cấu được xác định theo công thức:\n𝐹\n𝑘=\n𝛿\nTrong giới hạn đàn hồi tuyến tính, năng lượng đàn hồi tích trữ khi tải trọng tăng từ không đến giá trị cuối được xác định bởi:\n1\n𝑊= 𝐹𝛿\n2\nMột nhóm kỹ sư tiến hành thử tải trong cùng điều kiện nhiệt độ và vị trí đặt tải. Các phép đo được thực hiện trước và sau khi gia cường kết cấu. Độ võng tham chiếu được lấy từ mô hình của bản mặt cầu ở trạng thái ban đầu. Trong phạm vi khảo sát, mỗi trạng thái có độ cứng không đổi.\nNgữ liệu được biên tập và bổ sung kiến thức vật lí từ chủ đề bài báo.\nBảng 1. Kết quả thử tải giả định của bản mặt cầu.\nĐộ võng tham chiếu Độ võng trước gia Độ võng sau gia\nTải trọng 𝐹 (kN)\n(mm) cường (mm) cường (mm)\n40 2,00 2,50 2,20\n60 3,00 3,75 3,30\n80 4,00 5,00 4,40\nKết quả thử tải cho phép đánh giá mức suy giảm độ cứng và hiệu quả của biện pháp gia cường. Độ võng giảm sau gia cường là dấu hiệu tích cực, nhưng để kết luận kết cấu đạt yêu cầu khai thác, kỹ sư vẫn phải xem xét thêm khả năng chịu tải, độ bền mỏi và các điều kiện an toàn khác.\nNguồn tham khảo: Tia Sáng: “Công nghệ Digital Twinning: Kéo dài tuổi thọ của những cây cầu” (3/1/2023).\nhttps://tiasang.com.vn/cong-nghe-digital-twinning-keo-dai-tuoi-tho-cua-nhung-cay-cau- 5032878.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Kết quả thử tải giả định của bản mặt cầu: Tải trọng F (kN) | Độ võng tham chiếu (mm) | Độ võng trước gia cường (mm) | Độ võng sau gia cường (mm): 40 | 2,00 | 2,50 | 2,20; 60 | 3,00 | 3,75 | 3,30; 80 | 4,00 | 5,00 | 4,40.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bản sao số có thể thay thế hoàn toàn mọi hoạt động kiểm định thực tế."
+    },
+    {
+     "label": "B",
+     "text": "Bản sao số hỗ trợ phát hiện bất thường thông qua việc đối chiếu dữ liệu đo với mô hình tính toán."
+    },
+    {
+     "label": "C",
+     "text": "Mọi sai lệch giữa độ võng đo được và độ võng dự báo đều chứng minh cầu đã hư hỏng."
+    },
+    {
+     "label": "D",
+     "text": "Sau khi gia cường, nếu độ võng giảm thì kết cấu chắc chắn đạt mọi yêu cầu an toàn."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Độ cứng tương đương của bản mặt cầu trước khi gia cường là bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01\nBẢN SAO SỐ VÀ GIÁM SÁT KHẢ NĂNG CHỊU TẢI CỦA CẦU\nTrong quá trình khai thác, các công trình cầu thường xuyên chịu tác dụng của tải trọng phương tiện, sự thay đổi nhiệt độ và những tác động từ môi trường. Các tác động này có thể làm suy giảm độ cứng của kết cấu theo thời gian. Nhóm nghiên cứu thuộc Trường Đại học Giao thông vận tải và Đại học Middlesex đã phát triển công nghệ bản sao số nhằm hỗ trợ theo dõi trạng thái cơ học của những cây cầu tại Việt Nam.\nBản sao số là mô hình tính toán được cập nhật bằng dữ liệu thu thập từ các cảm biến trên công trình thực. Khi phương tiện đi qua cầu, cảm biến ghi nhận độ võng, biến dạng và dao động của kết cấu. Việc so sánh các đại lượng đo được với kết quả dự báo giúp kỹ sư phát hiện những thay đổi bất thường. Tuy nhiên, sự sai lệch không nhất thiết chứng minh công trình đã hư hỏng, bởi kết quả đo còn chịu ảnh hưởng của điều kiện môi trường và độ chính xác của thiết bị.\nTrong một mô hình đơn giản, bản mặt cầu được xem như một hệ đàn hồi tuyến tính. Khi đặt tải trọng 𝐹 theo phương thẳng đứng, bản mặt cầu xuất hiện độ võng 𝛿. Độ cứng tương đương 𝑘 của kết cấu được xác định theo công thức:\n𝐹\n𝑘=\n𝛿\nTrong giới hạn đàn hồi tuyến tính, năng lượng đàn hồi tích trữ khi tải trọng tăng từ không đến giá trị cuối được xác định bởi:\n1\n𝑊= 𝐹𝛿\n2\nMột nhóm kỹ sư tiến hành thử tải trong cùng điều kiện nhiệt độ và vị trí đặt tải. Các phép đo được thực hiện trước và sau khi gia cường kết cấu. Độ võng tham chiếu được lấy từ mô hình của bản mặt cầu ở trạng thái ban đầu. Trong phạm vi khảo sát, mỗi trạng thái có độ cứng không đổi.\nNgữ liệu được biên tập và bổ sung kiến thức vật lí từ chủ đề bài báo.\nBảng 1. Kết quả thử tải giả định của bản mặt cầu.\nĐộ võng tham chiếu Độ võng trước gia Độ võng sau gia\nTải trọng 𝐹 (kN)\n(mm) cường (mm) cường (mm)\n40 2,00 2,50 2,20\n60 3,00 3,75 3,30\n80 4,00 5,00 4,40\nKết quả thử tải cho phép đánh giá mức suy giảm độ cứng và hiệu quả của biện pháp gia cường. Độ võng giảm sau gia cường là dấu hiệu tích cực, nhưng để kết luận kết cấu đạt yêu cầu khai thác, kỹ sư vẫn phải xem xét thêm khả năng chịu tải, độ bền mỏi và các điều kiện an toàn khác.\nNguồn tham khảo: Tia Sáng: “Công nghệ Digital Twinning: Kéo dài tuổi thọ của những cây cầu” (3/1/2023).\nhttps://tiasang.com.vn/cong-nghe-digital-twinning-keo-dai-tuoi-tho-cua-nhung-cay-cau- 5032878.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Kết quả thử tải giả định của bản mặt cầu: Tải trọng F (kN) | Độ võng tham chiếu (mm) | Độ võng trước gia cường (mm) | Độ võng sau gia cường (mm): 40 | 2,00 | 2,50 | 2,20; 60 | 3,00 | 3,75 | 3,30; 80 | 4,00 | 5,00 | 4,40.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,0 MN/m."
+    },
+    {
+     "label": "B",
+     "text": "20,0 MN/m."
+    },
+    {
+     "label": "C",
+     "text": "25,0 MN/m."
+    },
+    {
+     "label": "D",
+     "text": "16,0 MN/m."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "So với trạng thái tham chiếu, độ cứng của bản mặt cầu trước gia cường đã giảm bao nhiêu phần trăm?",
+   "code": "DRIVE50DE13KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01\nBẢN SAO SỐ VÀ GIÁM SÁT KHẢ NĂNG CHỊU TẢI CỦA CẦU\nTrong quá trình khai thác, các công trình cầu thường xuyên chịu tác dụng của tải trọng phương tiện, sự thay đổi nhiệt độ và những tác động từ môi trường. Các tác động này có thể làm suy giảm độ cứng của kết cấu theo thời gian. Nhóm nghiên cứu thuộc Trường Đại học Giao thông vận tải và Đại học Middlesex đã phát triển công nghệ bản sao số nhằm hỗ trợ theo dõi trạng thái cơ học của những cây cầu tại Việt Nam.\nBản sao số là mô hình tính toán được cập nhật bằng dữ liệu thu thập từ các cảm biến trên công trình thực. Khi phương tiện đi qua cầu, cảm biến ghi nhận độ võng, biến dạng và dao động của kết cấu. Việc so sánh các đại lượng đo được với kết quả dự báo giúp kỹ sư phát hiện những thay đổi bất thường. Tuy nhiên, sự sai lệch không nhất thiết chứng minh công trình đã hư hỏng, bởi kết quả đo còn chịu ảnh hưởng của điều kiện môi trường và độ chính xác của thiết bị.\nTrong một mô hình đơn giản, bản mặt cầu được xem như một hệ đàn hồi tuyến tính. Khi đặt tải trọng 𝐹 theo phương thẳng đứng, bản mặt cầu xuất hiện độ võng 𝛿. Độ cứng tương đương 𝑘 của kết cấu được xác định theo công thức:\n𝐹\n𝑘=\n𝛿\nTrong giới hạn đàn hồi tuyến tính, năng lượng đàn hồi tích trữ khi tải trọng tăng từ không đến giá trị cuối được xác định bởi:\n1\n𝑊= 𝐹𝛿\n2\nMột nhóm kỹ sư tiến hành thử tải trong cùng điều kiện nhiệt độ và vị trí đặt tải. Các phép đo được thực hiện trước và sau khi gia cường kết cấu. Độ võng tham chiếu được lấy từ mô hình của bản mặt cầu ở trạng thái ban đầu. Trong phạm vi khảo sát, mỗi trạng thái có độ cứng không đổi.\nNgữ liệu được biên tập và bổ sung kiến thức vật lí từ chủ đề bài báo.\nBảng 1. Kết quả thử tải giả định của bản mặt cầu.\nĐộ võng tham chiếu Độ võng trước gia Độ võng sau gia\nTải trọng 𝐹 (kN)\n(mm) cường (mm) cường (mm)\n40 2,00 2,50 2,20\n60 3,00 3,75 3,30\n80 4,00 5,00 4,40\nKết quả thử tải cho phép đánh giá mức suy giảm độ cứng và hiệu quả của biện pháp gia cường. Độ võng giảm sau gia cường là dấu hiệu tích cực, nhưng để kết luận kết cấu đạt yêu cầu khai thác, kỹ sư vẫn phải xem xét thêm khả năng chịu tải, độ bền mỏi và các điều kiện an toàn khác.\nNguồn tham khảo: Tia Sáng: “Công nghệ Digital Twinning: Kéo dài tuổi thọ của những cây cầu” (3/1/2023).\nhttps://tiasang.com.vn/cong-nghe-digital-twinning-keo-dai-tuoi-tho-cua-nhung-cay-cau- 5032878.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Kết quả thử tải giả định của bản mặt cầu: Tải trọng F (kN) | Độ võng tham chiếu (mm) | Độ võng trước gia cường (mm) | Độ võng sau gia cường (mm): 40 | 2,00 | 2,50 | 2,20; 60 | 3,00 | 3,75 | 3,30; 80 | 4,00 | 5,00 | 4,40.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "20%."
+    },
+    {
+     "label": "B",
+     "text": "25%."
+    },
+    {
+     "label": "C",
+     "text": "16%."
+    },
+    {
+     "label": "D",
+     "text": "80%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau. Làm tròn độ cứng đến hai chữ số thập phân.\nSau khi gia cường, độ cứng tương đương của bản mặt cầu đạt [[1]]. Ở cùng tải trọng, độ võng sau gia cường vẫn lớn hơn độ võng tham chiếu một lượng bằng [[2]] độ võng tham chiếu.",
+   "code": "DRIVE50DE13KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01\nBẢN SAO SỐ VÀ GIÁM SÁT KHẢ NĂNG CHỊU TẢI CỦA CẦU\nTrong quá trình khai thác, các công trình cầu thường xuyên chịu tác dụng của tải trọng phương tiện, sự thay đổi nhiệt độ và những tác động từ môi trường. Các tác động này có thể làm suy giảm độ cứng của kết cấu theo thời gian. Nhóm nghiên cứu thuộc Trường Đại học Giao thông vận tải và Đại học Middlesex đã phát triển công nghệ bản sao số nhằm hỗ trợ theo dõi trạng thái cơ học của những cây cầu tại Việt Nam.\nBản sao số là mô hình tính toán được cập nhật bằng dữ liệu thu thập từ các cảm biến trên công trình thực. Khi phương tiện đi qua cầu, cảm biến ghi nhận độ võng, biến dạng và dao động của kết cấu. Việc so sánh các đại lượng đo được với kết quả dự báo giúp kỹ sư phát hiện những thay đổi bất thường. Tuy nhiên, sự sai lệch không nhất thiết chứng minh công trình đã hư hỏng, bởi kết quả đo còn chịu ảnh hưởng của điều kiện môi trường và độ chính xác của thiết bị.\nTrong một mô hình đơn giản, bản mặt cầu được xem như một hệ đàn hồi tuyến tính. Khi đặt tải trọng 𝐹 theo phương thẳng đứng, bản mặt cầu xuất hiện độ võng 𝛿. Độ cứng tương đương 𝑘 của kết cấu được xác định theo công thức:\n𝐹\n𝑘=\n𝛿\nTrong giới hạn đàn hồi tuyến tính, năng lượng đàn hồi tích trữ khi tải trọng tăng từ không đến giá trị cuối được xác định bởi:\n1\n𝑊= 𝐹𝛿\n2\nMột nhóm kỹ sư tiến hành thử tải trong cùng điều kiện nhiệt độ và vị trí đặt tải. Các phép đo được thực hiện trước và sau khi gia cường kết cấu. Độ võng tham chiếu được lấy từ mô hình của bản mặt cầu ở trạng thái ban đầu. Trong phạm vi khảo sát, mỗi trạng thái có độ cứng không đổi.\nNgữ liệu được biên tập và bổ sung kiến thức vật lí từ chủ đề bài báo.\nBảng 1. Kết quả thử tải giả định của bản mặt cầu.\nĐộ võng tham chiếu Độ võng trước gia Độ võng sau gia\nTải trọng 𝐹 (kN)\n(mm) cường (mm) cường (mm)\n40 2,00 2,50 2,20\n60 3,00 3,75 3,30\n80 4,00 5,00 4,40\nKết quả thử tải cho phép đánh giá mức suy giảm độ cứng và hiệu quả của biện pháp gia cường. Độ võng giảm sau gia cường là dấu hiệu tích cực, nhưng để kết luận kết cấu đạt yêu cầu khai thác, kỹ sư vẫn phải xem xét thêm khả năng chịu tải, độ bền mỏi và các điều kiện an toàn khác.\nNguồn tham khảo: Tia Sáng: “Công nghệ Digital Twinning: Kéo dài tuổi thọ của những cây cầu” (3/1/2023).\nhttps://tiasang.com.vn/cong-nghe-digital-twinning-keo-dai-tuoi-tho-cua-nhung-cay-cau- 5032878.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Kết quả thử tải giả định của bản mặt cầu: Tải trọng F (kN) | Độ võng tham chiếu (mm) | Độ võng trước gia cường (mm) | Độ võng sau gia cường (mm): 40 | 2,00 | 2,50 | 2,20; 60 | 3,00 | 3,75 | 3,30; 80 | 4,00 | 5,00 | 4,40.]",
+   "bank": [
+    "18,18 MN/m",
+    "17,60 MN/m",
+    "10%",
+    "12%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét khả năng tích trữ năng lượng đàn hồi của bản mặt cầu và hiệu quả của quá trình gia cường. Xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE13KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01\nBẢN SAO SỐ VÀ GIÁM SÁT KHẢ NĂNG CHỊU TẢI CỦA CẦU\nTrong quá trình khai thác, các công trình cầu thường xuyên chịu tác dụng của tải trọng phương tiện, sự thay đổi nhiệt độ và những tác động từ môi trường. Các tác động này có thể làm suy giảm độ cứng của kết cấu theo thời gian. Nhóm nghiên cứu thuộc Trường Đại học Giao thông vận tải và Đại học Middlesex đã phát triển công nghệ bản sao số nhằm hỗ trợ theo dõi trạng thái cơ học của những cây cầu tại Việt Nam.\nBản sao số là mô hình tính toán được cập nhật bằng dữ liệu thu thập từ các cảm biến trên công trình thực. Khi phương tiện đi qua cầu, cảm biến ghi nhận độ võng, biến dạng và dao động của kết cấu. Việc so sánh các đại lượng đo được với kết quả dự báo giúp kỹ sư phát hiện những thay đổi bất thường. Tuy nhiên, sự sai lệch không nhất thiết chứng minh công trình đã hư hỏng, bởi kết quả đo còn chịu ảnh hưởng của điều kiện môi trường và độ chính xác của thiết bị.\nTrong một mô hình đơn giản, bản mặt cầu được xem như một hệ đàn hồi tuyến tính. Khi đặt tải trọng 𝐹 theo phương thẳng đứng, bản mặt cầu xuất hiện độ võng 𝛿. Độ cứng tương đương 𝑘 của kết cấu được xác định theo công thức:\n𝐹\n𝑘=\n𝛿\nTrong giới hạn đàn hồi tuyến tính, năng lượng đàn hồi tích trữ khi tải trọng tăng từ không đến giá trị cuối được xác định bởi:\n1\n𝑊= 𝐹𝛿\n2\nMột nhóm kỹ sư tiến hành thử tải trong cùng điều kiện nhiệt độ và vị trí đặt tải. Các phép đo được thực hiện trước và sau khi gia cường kết cấu. Độ võng tham chiếu được lấy từ mô hình của bản mặt cầu ở trạng thái ban đầu. Trong phạm vi khảo sát, mỗi trạng thái có độ cứng không đổi.\nNgữ liệu được biên tập và bổ sung kiến thức vật lí từ chủ đề bài báo.\nBảng 1. Kết quả thử tải giả định của bản mặt cầu.\nĐộ võng tham chiếu Độ võng trước gia Độ võng sau gia\nTải trọng 𝐹 (kN)\n(mm) cường (mm) cường (mm)\n40 2,00 2,50 2,20\n60 3,00 3,75 3,30\n80 4,00 5,00 4,40\nKết quả thử tải cho phép đánh giá mức suy giảm độ cứng và hiệu quả của biện pháp gia cường. Độ võng giảm sau gia cường là dấu hiệu tích cực, nhưng để kết luận kết cấu đạt yêu cầu khai thác, kỹ sư vẫn phải xem xét thêm khả năng chịu tải, độ bền mỏi và các điều kiện an toàn khác.\nNguồn tham khảo: Tia Sáng: “Công nghệ Digital Twinning: Kéo dài tuổi thọ của những cây cầu” (3/1/2023).\nhttps://tiasang.com.vn/cong-nghe-digital-twinning-keo-dai-tuoi-tho-cua-nhung-cay-cau- 5032878.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Kết quả thử tải giả định của bản mặt cầu: Tải trọng F (kN) | Độ võng tham chiếu (mm) | Độ võng trước gia cường (mm) | Độ võng sau gia cường (mm): 40 | 2,00 | 2,50 | 2,20; 60 | 3,00 | 3,75 | 3,30; 80 | 4,00 | 5,00 | 4,40.]",
+   "statements": [
+    "a) Ở tải trọng 80 kN, năng lượng đàn hồi trước gia cường bằng 200 J.",
+    "b) Ở cùng tải trọng 80 kN, năng lượng đàn hồi sau gia cường giảm 20% so với trước gia cường.",
+    "c) Trước gia cường, khi tải trọng tăng từ 40 kN lên 80 kN, năng lượng đàn hồi của kết cấu tăng gấp bốn lần.",
+    "d) Sau gia cường, độ cứng của kết cấu đã phục hồi hoàn toàn về giá trị tham chiếu."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE13KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02\nCƠ HỌC CHẤT LƯU TRONG HỆ THỐNG PHỤC HỒI DÒNG CHẢY ĐÔ THỊ\nViệc khôi phục các dòng suối trong đô thị có thể cải thiện cảnh quan, tạo không gian sinh hoạt cộng đồng và hỗ trợ phát triển hệ sinh thái. Dự án phục hồi suối Cheonggyecheon tại\nSeoul, Hàn Quốc, là một trường hợp tiêu biểu. Tuy nhiên, việc duy trì dòng chảy nhân tạo cũng đặt ra vấn đề về năng lượng tiêu thụ của hệ thống cấp nước.\nTrong một hệ thống tuần hoàn, nước được thu gom tại khu vực thấp rồi đưa trở lại vị trí cao hơn bằng máy bơm. Động cơ điện truyền năng lượng cho máy bơm, làm tăng cơ năng của nước. Một phần năng lượng đầu vào bị tiêu hao do ma sát, tổn thất trong đường ống và quá trình chuyển đổi năng lượng.\nLưu lượng thể tích 𝑄 biểu thị thể tích nước đi qua một tiết diện trong một đơn vị thời gian. Nếu lưu lượng không đổi trong thời gian 𝑡, thể tích nước được vận chuyển là:\n𝑉=𝑄𝑡\nĐể đánh giá công suất thủy lực, kỹ sư sử dụng cột áp tổng cộng 𝐻. Đại lượng này biểu diễn năng lượng mà máy bơm truyền cho mỗi đơn vị trọng lượng của nước, đã bao gồm yêu cầu nâng nước và bù tổn thất thủy lực trong mô hình.\n𝑃tl =𝜌𝑔𝑄𝐻\nTrong đó, 𝜌 là khối lượng riêng của nước và 𝑔 là gia tốc trọng trường. Hiệu suất tổng hợp 𝜂 của cụm động cơ và máy bơm là tỉ số giữa công suất thủy lực và công suất điện đầu vào.\n𝑃tl\n𝑃điện =\n𝜂\nMột nhóm kỹ sư xây dựng ba chế độ vận hành giả định. Trong mỗi chế độ, lưu lượng, cột áp và hiệu suất được xem là không đổi. Các chế độ có thể được sử dụng nối tiếp nhau và bỏ qua điện năng tiêu thụ khi chuyển chế độ.\nBảng 2. Các chế độ bơm nước giả định. Lấy 𝜌=1000 kg/m3 và 𝑔=10 m/s2 .\nThời gian vận\nLưu lượng 𝑄\nChế độ Cột áp 𝐻 (m) Hiệu suất 𝜂 (%) hành tham (m3 /s)\nchiếu (h)\nA 0,30 8 75 10\nB 0,40 10 80 6\nC 0,25 12 60 8\nĐể lựa chọn chế độ vận hành phù hợp, không thể chỉ dựa vào hiệu suất của máy bơm.\nCần xem xét đồng thời lượng nước được vận chuyển, điện năng tiêu thụ và thời gian hoạt động. Chế độ có hiệu suất cao nhất chưa chắc tiêu thụ ít điện năng nhất trên mỗi đơn vị thể tích nước.\nNguồn tham khảo: Tia Sáng: “Bài học từ dự án phục hồi suối Cheonggyecheon”\n(21/5/2025).\nhttps://tiasang.com.vn/bai-hoc-tu-du-an-phuc-hoi-suoi-cheonggyecheon-4966483.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Các chế độ bơm nước giả định. Lấy ρ = 1000 kg/m3 và g = 10 m/s2: Chế độ | Lưu lượng Q (m3/s) | Cột áp H (m) | Hiệu suất η (%) | Thời gian vận hành tham chiếu (h): A | 0,30 | 8 | 75 | 10; B | 0,40 | 10 | 80 | 6; C | 0,25 | 12 | 60 | 8.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hiệu suất máy bơm càng cao thì điện năng tiêu thụ trong mọi trường hợp càng nhỏ."
+    },
+    {
+     "label": "B",
+     "text": "Toàn bộ điện năng cung cấp cho động cơ đều được chuyển thành cơ năng của nước."
+    },
+    {
+     "label": "C",
+     "text": "Lưu lượng nước chỉ phụ thuộc vào hiệu suất của máy bơm."
+    },
+    {
+     "label": "D",
+     "text": "Cần xét cả cột áp, lưu lượng, hiệu suất và thời gian vận hành để đánh giá điện năng tiêu thụ."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Công suất điện đầu vào của hệ thống khi vận hành ở chế độ A bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02\nCƠ HỌC CHẤT LƯU TRONG HỆ THỐNG PHỤC HỒI DÒNG CHẢY ĐÔ THỊ\nViệc khôi phục các dòng suối trong đô thị có thể cải thiện cảnh quan, tạo không gian sinh hoạt cộng đồng và hỗ trợ phát triển hệ sinh thái. Dự án phục hồi suối Cheonggyecheon tại\nSeoul, Hàn Quốc, là một trường hợp tiêu biểu. Tuy nhiên, việc duy trì dòng chảy nhân tạo cũng đặt ra vấn đề về năng lượng tiêu thụ của hệ thống cấp nước.\nTrong một hệ thống tuần hoàn, nước được thu gom tại khu vực thấp rồi đưa trở lại vị trí cao hơn bằng máy bơm. Động cơ điện truyền năng lượng cho máy bơm, làm tăng cơ năng của nước. Một phần năng lượng đầu vào bị tiêu hao do ma sát, tổn thất trong đường ống và quá trình chuyển đổi năng lượng.\nLưu lượng thể tích 𝑄 biểu thị thể tích nước đi qua một tiết diện trong một đơn vị thời gian. Nếu lưu lượng không đổi trong thời gian 𝑡, thể tích nước được vận chuyển là:\n𝑉=𝑄𝑡\nĐể đánh giá công suất thủy lực, kỹ sư sử dụng cột áp tổng cộng 𝐻. Đại lượng này biểu diễn năng lượng mà máy bơm truyền cho mỗi đơn vị trọng lượng của nước, đã bao gồm yêu cầu nâng nước và bù tổn thất thủy lực trong mô hình.\n𝑃tl =𝜌𝑔𝑄𝐻\nTrong đó, 𝜌 là khối lượng riêng của nước và 𝑔 là gia tốc trọng trường. Hiệu suất tổng hợp 𝜂 của cụm động cơ và máy bơm là tỉ số giữa công suất thủy lực và công suất điện đầu vào.\n𝑃tl\n𝑃điện =\n𝜂\nMột nhóm kỹ sư xây dựng ba chế độ vận hành giả định. Trong mỗi chế độ, lưu lượng, cột áp và hiệu suất được xem là không đổi. Các chế độ có thể được sử dụng nối tiếp nhau và bỏ qua điện năng tiêu thụ khi chuyển chế độ.\nBảng 2. Các chế độ bơm nước giả định. Lấy 𝜌=1000 kg/m3 và 𝑔=10 m/s2 .\nThời gian vận\nLưu lượng 𝑄\nChế độ Cột áp 𝐻 (m) Hiệu suất 𝜂 (%) hành tham (m3 /s)\nchiếu (h)\nA 0,30 8 75 10\nB 0,40 10 80 6\nC 0,25 12 60 8\nĐể lựa chọn chế độ vận hành phù hợp, không thể chỉ dựa vào hiệu suất của máy bơm.\nCần xem xét đồng thời lượng nước được vận chuyển, điện năng tiêu thụ và thời gian hoạt động. Chế độ có hiệu suất cao nhất chưa chắc tiêu thụ ít điện năng nhất trên mỗi đơn vị thể tích nước.\nNguồn tham khảo: Tia Sáng: “Bài học từ dự án phục hồi suối Cheonggyecheon”\n(21/5/2025).\nhttps://tiasang.com.vn/bai-hoc-tu-du-an-phuc-hoi-suoi-cheonggyecheon-4966483.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Các chế độ bơm nước giả định. Lấy ρ = 1000 kg/m3 và g = 10 m/s2: Chế độ | Lưu lượng Q (m3/s) | Cột áp H (m) | Hiệu suất η (%) | Thời gian vận hành tham chiếu (h): A | 0,30 | 8 | 75 | 10; B | 0,40 | 10 | 80 | 6; C | 0,25 | 12 | 60 | 8.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "18 kW."
+    },
+    {
+     "label": "B",
+     "text": "24 kW."
+    },
+    {
+     "label": "C",
+     "text": "32 kW."
+    },
+    {
+     "label": "D",
+     "text": "40 kW."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi chế độ A và chế độ B đều hoạt động trong thời gian vận hành tham chiếu tương ứng ở Bảng 2, chế độ A vận chuyển nhiều hơn chế độ B bao nhiêu phần trăm thể tích nước của chế độ B?",
+   "code": "DRIVE50DE13KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02\nCƠ HỌC CHẤT LƯU TRONG HỆ THỐNG PHỤC HỒI DÒNG CHẢY ĐÔ THỊ\nViệc khôi phục các dòng suối trong đô thị có thể cải thiện cảnh quan, tạo không gian sinh hoạt cộng đồng và hỗ trợ phát triển hệ sinh thái. Dự án phục hồi suối Cheonggyecheon tại\nSeoul, Hàn Quốc, là một trường hợp tiêu biểu. Tuy nhiên, việc duy trì dòng chảy nhân tạo cũng đặt ra vấn đề về năng lượng tiêu thụ của hệ thống cấp nước.\nTrong một hệ thống tuần hoàn, nước được thu gom tại khu vực thấp rồi đưa trở lại vị trí cao hơn bằng máy bơm. Động cơ điện truyền năng lượng cho máy bơm, làm tăng cơ năng của nước. Một phần năng lượng đầu vào bị tiêu hao do ma sát, tổn thất trong đường ống và quá trình chuyển đổi năng lượng.\nLưu lượng thể tích 𝑄 biểu thị thể tích nước đi qua một tiết diện trong một đơn vị thời gian. Nếu lưu lượng không đổi trong thời gian 𝑡, thể tích nước được vận chuyển là:\n𝑉=𝑄𝑡\nĐể đánh giá công suất thủy lực, kỹ sư sử dụng cột áp tổng cộng 𝐻. Đại lượng này biểu diễn năng lượng mà máy bơm truyền cho mỗi đơn vị trọng lượng của nước, đã bao gồm yêu cầu nâng nước và bù tổn thất thủy lực trong mô hình.\n𝑃tl =𝜌𝑔𝑄𝐻\nTrong đó, 𝜌 là khối lượng riêng của nước và 𝑔 là gia tốc trọng trường. Hiệu suất tổng hợp 𝜂 của cụm động cơ và máy bơm là tỉ số giữa công suất thủy lực và công suất điện đầu vào.\n𝑃tl\n𝑃điện =\n𝜂\nMột nhóm kỹ sư xây dựng ba chế độ vận hành giả định. Trong mỗi chế độ, lưu lượng, cột áp và hiệu suất được xem là không đổi. Các chế độ có thể được sử dụng nối tiếp nhau và bỏ qua điện năng tiêu thụ khi chuyển chế độ.\nBảng 2. Các chế độ bơm nước giả định. Lấy 𝜌=1000 kg/m3 và 𝑔=10 m/s2 .\nThời gian vận\nLưu lượng 𝑄\nChế độ Cột áp 𝐻 (m) Hiệu suất 𝜂 (%) hành tham (m3 /s)\nchiếu (h)\nA 0,30 8 75 10\nB 0,40 10 80 6\nC 0,25 12 60 8\nĐể lựa chọn chế độ vận hành phù hợp, không thể chỉ dựa vào hiệu suất của máy bơm.\nCần xem xét đồng thời lượng nước được vận chuyển, điện năng tiêu thụ và thời gian hoạt động. Chế độ có hiệu suất cao nhất chưa chắc tiêu thụ ít điện năng nhất trên mỗi đơn vị thể tích nước.\nNguồn tham khảo: Tia Sáng: “Bài học từ dự án phục hồi suối Cheonggyecheon”\n(21/5/2025).\nhttps://tiasang.com.vn/bai-hoc-tu-du-an-phuc-hoi-suoi-cheonggyecheon-4966483.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Các chế độ bơm nước giả định. Lấy ρ = 1000 kg/m3 và g = 10 m/s2: Chế độ | Lưu lượng Q (m3/s) | Cột áp H (m) | Hiệu suất η (%) | Thời gian vận hành tham chiếu (h): A | 0,30 | 8 | 75 | 10; B | 0,40 | 10 | 80 | 6; C | 0,25 | 12 | 60 | 8.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "20%."
+    },
+    {
+     "label": "B",
+     "text": "25%."
+    },
+    {
+     "label": "C",
+     "text": "33,33%."
+    },
+    {
+     "label": "D",
+     "text": "40%."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả tên chế độ vận hành thích hợp vào các chỗ trống sau. Xét cả ba chế độ trong thời gian vận hành tham chiếu tương ứng ở Bảng 2.\n[[1]] có tổng điện năng tiêu thụ nhỏ nhất trong thời gian vận hành tham chiếu, còn [[2]] có điện năng tiêu thụ trên mỗi đơn vị thể tích nước nhỏ nhất.",
+   "code": "DRIVE50DE13KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02\nCƠ HỌC CHẤT LƯU TRONG HỆ THỐNG PHỤC HỒI DÒNG CHẢY ĐÔ THỊ\nViệc khôi phục các dòng suối trong đô thị có thể cải thiện cảnh quan, tạo không gian sinh hoạt cộng đồng và hỗ trợ phát triển hệ sinh thái. Dự án phục hồi suối Cheonggyecheon tại\nSeoul, Hàn Quốc, là một trường hợp tiêu biểu. Tuy nhiên, việc duy trì dòng chảy nhân tạo cũng đặt ra vấn đề về năng lượng tiêu thụ của hệ thống cấp nước.\nTrong một hệ thống tuần hoàn, nước được thu gom tại khu vực thấp rồi đưa trở lại vị trí cao hơn bằng máy bơm. Động cơ điện truyền năng lượng cho máy bơm, làm tăng cơ năng của nước. Một phần năng lượng đầu vào bị tiêu hao do ma sát, tổn thất trong đường ống và quá trình chuyển đổi năng lượng.\nLưu lượng thể tích 𝑄 biểu thị thể tích nước đi qua một tiết diện trong một đơn vị thời gian. Nếu lưu lượng không đổi trong thời gian 𝑡, thể tích nước được vận chuyển là:\n𝑉=𝑄𝑡\nĐể đánh giá công suất thủy lực, kỹ sư sử dụng cột áp tổng cộng 𝐻. Đại lượng này biểu diễn năng lượng mà máy bơm truyền cho mỗi đơn vị trọng lượng của nước, đã bao gồm yêu cầu nâng nước và bù tổn thất thủy lực trong mô hình.\n𝑃tl =𝜌𝑔𝑄𝐻\nTrong đó, 𝜌 là khối lượng riêng của nước và 𝑔 là gia tốc trọng trường. Hiệu suất tổng hợp 𝜂 của cụm động cơ và máy bơm là tỉ số giữa công suất thủy lực và công suất điện đầu vào.\n𝑃tl\n𝑃điện =\n𝜂\nMột nhóm kỹ sư xây dựng ba chế độ vận hành giả định. Trong mỗi chế độ, lưu lượng, cột áp và hiệu suất được xem là không đổi. Các chế độ có thể được sử dụng nối tiếp nhau và bỏ qua điện năng tiêu thụ khi chuyển chế độ.\nBảng 2. Các chế độ bơm nước giả định. Lấy 𝜌=1000 kg/m3 và 𝑔=10 m/s2 .\nThời gian vận\nLưu lượng 𝑄\nChế độ Cột áp 𝐻 (m) Hiệu suất 𝜂 (%) hành tham (m3 /s)\nchiếu (h)\nA 0,30 8 75 10\nB 0,40 10 80 6\nC 0,25 12 60 8\nĐể lựa chọn chế độ vận hành phù hợp, không thể chỉ dựa vào hiệu suất của máy bơm.\nCần xem xét đồng thời lượng nước được vận chuyển, điện năng tiêu thụ và thời gian hoạt động. Chế độ có hiệu suất cao nhất chưa chắc tiêu thụ ít điện năng nhất trên mỗi đơn vị thể tích nước.\nNguồn tham khảo: Tia Sáng: “Bài học từ dự án phục hồi suối Cheonggyecheon”\n(21/5/2025).\nhttps://tiasang.com.vn/bai-hoc-tu-du-an-phuc-hoi-suoi-cheonggyecheon-4966483.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Các chế độ bơm nước giả định. Lấy ρ = 1000 kg/m3 và g = 10 m/s2: Chế độ | Lưu lượng Q (m3/s) | Cột áp H (m) | Hiệu suất η (%) | Thời gian vận hành tham chiếu (h): A | 0,30 | 8 | 75 | 10; B | 0,40 | 10 | 80 | 6; C | 0,25 | 12 | 60 | 8.]",
+   "bank": [
+    "Chế độ A",
+    "Chế độ B",
+    "Chế độ C"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm kỹ sư dự kiến thay thế chế độ A hoạt động trong thời gian tham chiếu bằng chế độ B hoạt động trong thời gian tham chiếu, sau đó chuyển sang chế độ C để bơm đủ phần nước còn thiếu.\nNếu tổng thể tích nước vận chuyển không thay đổi, phương án kết hợp này làm điện năng tiêu thụ thay đổi như thế nào so với phương án chỉ sử dụng chế độ A?",
+   "code": "DRIVE50DE13KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02\nCƠ HỌC CHẤT LƯU TRONG HỆ THỐNG PHỤC HỒI DÒNG CHẢY ĐÔ THỊ\nViệc khôi phục các dòng suối trong đô thị có thể cải thiện cảnh quan, tạo không gian sinh hoạt cộng đồng và hỗ trợ phát triển hệ sinh thái. Dự án phục hồi suối Cheonggyecheon tại\nSeoul, Hàn Quốc, là một trường hợp tiêu biểu. Tuy nhiên, việc duy trì dòng chảy nhân tạo cũng đặt ra vấn đề về năng lượng tiêu thụ của hệ thống cấp nước.\nTrong một hệ thống tuần hoàn, nước được thu gom tại khu vực thấp rồi đưa trở lại vị trí cao hơn bằng máy bơm. Động cơ điện truyền năng lượng cho máy bơm, làm tăng cơ năng của nước. Một phần năng lượng đầu vào bị tiêu hao do ma sát, tổn thất trong đường ống và quá trình chuyển đổi năng lượng.\nLưu lượng thể tích 𝑄 biểu thị thể tích nước đi qua một tiết diện trong một đơn vị thời gian. Nếu lưu lượng không đổi trong thời gian 𝑡, thể tích nước được vận chuyển là:\n𝑉=𝑄𝑡\nĐể đánh giá công suất thủy lực, kỹ sư sử dụng cột áp tổng cộng 𝐻. Đại lượng này biểu diễn năng lượng mà máy bơm truyền cho mỗi đơn vị trọng lượng của nước, đã bao gồm yêu cầu nâng nước và bù tổn thất thủy lực trong mô hình.\n𝑃tl =𝜌𝑔𝑄𝐻\nTrong đó, 𝜌 là khối lượng riêng của nước và 𝑔 là gia tốc trọng trường. Hiệu suất tổng hợp 𝜂 của cụm động cơ và máy bơm là tỉ số giữa công suất thủy lực và công suất điện đầu vào.\n𝑃tl\n𝑃điện =\n𝜂\nMột nhóm kỹ sư xây dựng ba chế độ vận hành giả định. Trong mỗi chế độ, lưu lượng, cột áp và hiệu suất được xem là không đổi. Các chế độ có thể được sử dụng nối tiếp nhau và bỏ qua điện năng tiêu thụ khi chuyển chế độ.\nBảng 2. Các chế độ bơm nước giả định. Lấy 𝜌=1000 kg/m3 và 𝑔=10 m/s2 .\nThời gian vận\nLưu lượng 𝑄\nChế độ Cột áp 𝐻 (m) Hiệu suất 𝜂 (%) hành tham (m3 /s)\nchiếu (h)\nA 0,30 8 75 10\nB 0,40 10 80 6\nC 0,25 12 60 8\nĐể lựa chọn chế độ vận hành phù hợp, không thể chỉ dựa vào hiệu suất của máy bơm.\nCần xem xét đồng thời lượng nước được vận chuyển, điện năng tiêu thụ và thời gian hoạt động. Chế độ có hiệu suất cao nhất chưa chắc tiêu thụ ít điện năng nhất trên mỗi đơn vị thể tích nước.\nNguồn tham khảo: Tia Sáng: “Bài học từ dự án phục hồi suối Cheonggyecheon”\n(21/5/2025).\nhttps://tiasang.com.vn/bai-hoc-tu-du-an-phuc-hoi-suoi-cheonggyecheon-4966483.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Các chế độ bơm nước giả định. Lấy ρ = 1000 kg/m3 và g = 10 m/s2: Chế độ | Lưu lượng Q (m3/s) | Cột áp H (m) | Hiệu suất η (%) | Thời gian vận hành tham chiếu (h): A | 0,30 | 8 | 75 | 10; B | 0,40 | 10 | 80 | 6; C | 0,25 | 12 | 60 | 8.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng 31,25%."
+    },
+    {
+     "label": "B",
+     "text": "Giảm 6,25%."
+    },
+    {
+     "label": "C",
+     "text": "Tăng 37,50%."
+    },
+    {
+     "label": "D",
+     "text": "Tăng 23,81%."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình được trình bày trong ngữ liệu, phát biểu nào sau đây là chính xác?",
+   "code": "DRIVE50DE13KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03\nĐỘNG LỰC HỌC VÀ THU HỒI NĂNG LƯỢNG TRONG VẬN TẢI ĐƯỜNG SẮT\nCác hệ thống truyền động điện hiện đại đang được nghiên cứu nhằm nâng cao hiệu quả sử dụng năng lượng của tàu cao tốc. Một hướng phát triển là sử dụng động cơ đồng bộ nam châm vĩnh cửu để cải thiện hiệu suất truyền động và giảm khối lượng thiết bị. Ngoài hiệu suất động cơ, điện năng tiêu thụ của đoàn tàu còn phụ thuộc vào khối lượng, lực cản chuyển động và phương thức hãm tàu.\nXét một mô hình đoàn tàu chuyển động trên đường ray nằm ngang. Hành trình gồm ba giai đoạn liên tiếp: tăng tốc đều từ trạng thái đứng yên, chuyển động đều và giảm tốc đều đến khi dừng hẳn. Trong mô hình, lực cản chuyển động 𝐹𝑐 được xem là không đổi đối với mỗi đoàn tàu trong mọi giai đoạn.\nKhi tăng tốc, động cơ tạo lực kéo 𝐹𝑘 cùng chiều chuyển động. Gia tốc của đoàn tàu khối lượng 𝑚 được xác định theo định luật II Newton:\n𝐹𝑘 −𝐹𝑐\n𝑎=\n𝑚\nKhi tàu chuyển động đều, lực kéo cân bằng lực cản. Điện năng lấy từ nguồn trong một giai đoạn kéo tàu bằng công của lực kéo chia cho hiệu suất truyền động 𝜂𝑘 .\n𝐹𝑠\n𝐸cấp =\n𝜂𝑘\nTrong giai đoạn giảm tốc, động cơ làm việc ở chế độ phát điện, tạo lực hãm tái sinh 𝐹ℎ ngược chiều chuyển động. Lực cản thông thường tiếp tục tác dụng lên đoàn tàu. Độ lớn gia tốc hãm và điện năng thu hồi hữu ích lần lượt được tính theo:\n𝐹ℎ +𝐹𝑐\n𝑎ℎ =\n𝑚\n𝐸thu =𝜂ℎ 𝐹ℎ 𝑠ℎ\nỞ đây, 𝜂ℎ là hiệu suất thu hồi năng lượng và 𝑠ℎ là quãng đường hãm. Phần năng lượng tiêu hao bởi lực cản thông thường không được thu hồi. Điện năng tiêu thụ ròng bằng tổng điện năng lấy từ nguồn trong các giai đoạn kéo trừ điện năng thu hồi khi hãm.\nMô hình chuyển động, lực kéo, lực cản, lực hãm, hiệu suất và toàn bộ số liệu trong bảng do người biên soạn giả định. Bỏ qua điện năng của thiết bị phụ trợ và các tổn thất ngoài những đại lượng đã nêu. Mô hình lực cản không đổi chỉ dùng trong phạm vi bài toán, không đại diện đầy đủ cho đặc tính lực cản của tàu cao tốc thực tế.\nBảng 3. Thông số giả định của hai đoàn tàu trong mô hình thử nghiệm.\nThông số Kí hiệu Đoàn tàu X Đoàn tàu Y\nKhối lượng (t) 𝑚 400 360\nLực kéo khi tăng tốc\n𝐹𝑘 240 216\n(kN)\nLực cản chuyển\n𝐹𝑐 40 36\nđộng (kN)\nLực hãm tái sinh\n𝐹ℎ 160 144\n(kN)\nHiệu suất truyền\n𝜂𝑘 80 90\nđộng (%)\nHiệu suất thu hồi\n𝜂ℎ 50 60\n(%)\nTốc độ hành trình\n𝑣0 30 30\ntham chiếu (m/s)\nQuãng đường\nchuyển động đều\n𝑠0 3000 3000\ntrong hành trình\ntham chiếu (m)\nTốc độ hành trình\n𝑣1 24 24\nthay thế (m/s)\nKhi giảm tốc độ hành trình nhưng giữ nguyên tổng chiều dài tuyến đường, quãng đường tăng tốc và hãm sẽ thay đổi, kéo theo sự thay đổi của quãng đường chuyển động đều. Vì vậy, việc lựa chọn tốc độ cần cân nhắc đồng thời thời gian di chuyển và điện năng tiêu thụ ròng.\nNguồn tham khảo: Tia Sáng: “Áp dụng hệ thống lực kéo đồng bộ nam châm vĩnh cửu cho tàu cao tốc” (1/11/2024).\nhttps://tiasang.com.vn/ap-dung-he-thong-luc-keo-dong-bo-nam-cham-vinh-cuu-cho-tau- cao-toc-5037379.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Thông số giả định của hai đoàn tàu: Thông số (kí hiệu) | Đoàn tàu X | Đoàn tàu Y: Khối lượng m (t) | 400 | 360; Lực kéo khi tăng tốc F_k (kN) | 240 | 216; Lực cản F_c (kN) | 40 | 36; Lực hãm tái sinh F_h (kN) | 160 | 144; Hiệu suất truyền động η_k (%) | 80 | 90; Hiệu suất thu hồi η_h (%) | 50 | 60; Tốc độ hành trình tham chiếu v0 (m/s) | 30 | 30; Quãng đường chuyển động đều s0 (m) | 3000 | 3000; Tốc độ hành trình thay thế v1 (m/s) | 24 | 24.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khi tàu chuyển động đều, động cơ không cần cung cấp năng lượng."
+    },
+    {
+     "label": "B",
+     "text": "Toàn bộ động năng của tàu trước khi hãm đều có thể chuyển thành điện năng hữu ích."
+    },
+    {
+     "label": "C",
+     "text": "Lực cản thông thường góp phần làm tàu giảm tốc nhưng phần năng lượng tiêu hao do lực này không được thu hồi."
+    },
+    {
+     "label": "D",
+     "text": "Hiệu suất thu hồi năng lượng càng lớn thì lực hãm tái sinh chắc chắn càng lớn."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong hành trình tham chiếu, tổng thời gian tăng tốc và quãng đường tăng tốc của đoàn tàu Y lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03\nĐỘNG LỰC HỌC VÀ THU HỒI NĂNG LƯỢNG TRONG VẬN TẢI ĐƯỜNG SẮT\nCác hệ thống truyền động điện hiện đại đang được nghiên cứu nhằm nâng cao hiệu quả sử dụng năng lượng của tàu cao tốc. Một hướng phát triển là sử dụng động cơ đồng bộ nam châm vĩnh cửu để cải thiện hiệu suất truyền động và giảm khối lượng thiết bị. Ngoài hiệu suất động cơ, điện năng tiêu thụ của đoàn tàu còn phụ thuộc vào khối lượng, lực cản chuyển động và phương thức hãm tàu.\nXét một mô hình đoàn tàu chuyển động trên đường ray nằm ngang. Hành trình gồm ba giai đoạn liên tiếp: tăng tốc đều từ trạng thái đứng yên, chuyển động đều và giảm tốc đều đến khi dừng hẳn. Trong mô hình, lực cản chuyển động 𝐹𝑐 được xem là không đổi đối với mỗi đoàn tàu trong mọi giai đoạn.\nKhi tăng tốc, động cơ tạo lực kéo 𝐹𝑘 cùng chiều chuyển động. Gia tốc của đoàn tàu khối lượng 𝑚 được xác định theo định luật II Newton:\n𝐹𝑘 −𝐹𝑐\n𝑎=\n𝑚\nKhi tàu chuyển động đều, lực kéo cân bằng lực cản. Điện năng lấy từ nguồn trong một giai đoạn kéo tàu bằng công của lực kéo chia cho hiệu suất truyền động 𝜂𝑘 .\n𝐹𝑠\n𝐸cấp =\n𝜂𝑘\nTrong giai đoạn giảm tốc, động cơ làm việc ở chế độ phát điện, tạo lực hãm tái sinh 𝐹ℎ ngược chiều chuyển động. Lực cản thông thường tiếp tục tác dụng lên đoàn tàu. Độ lớn gia tốc hãm và điện năng thu hồi hữu ích lần lượt được tính theo:\n𝐹ℎ +𝐹𝑐\n𝑎ℎ =\n𝑚\n𝐸thu =𝜂ℎ 𝐹ℎ 𝑠ℎ\nỞ đây, 𝜂ℎ là hiệu suất thu hồi năng lượng và 𝑠ℎ là quãng đường hãm. Phần năng lượng tiêu hao bởi lực cản thông thường không được thu hồi. Điện năng tiêu thụ ròng bằng tổng điện năng lấy từ nguồn trong các giai đoạn kéo trừ điện năng thu hồi khi hãm.\nMô hình chuyển động, lực kéo, lực cản, lực hãm, hiệu suất và toàn bộ số liệu trong bảng do người biên soạn giả định. Bỏ qua điện năng của thiết bị phụ trợ và các tổn thất ngoài những đại lượng đã nêu. Mô hình lực cản không đổi chỉ dùng trong phạm vi bài toán, không đại diện đầy đủ cho đặc tính lực cản của tàu cao tốc thực tế.\nBảng 3. Thông số giả định của hai đoàn tàu trong mô hình thử nghiệm.\nThông số Kí hiệu Đoàn tàu X Đoàn tàu Y\nKhối lượng (t) 𝑚 400 360\nLực kéo khi tăng tốc\n𝐹𝑘 240 216\n(kN)\nLực cản chuyển\n𝐹𝑐 40 36\nđộng (kN)\nLực hãm tái sinh\n𝐹ℎ 160 144\n(kN)\nHiệu suất truyền\n𝜂𝑘 80 90\nđộng (%)\nHiệu suất thu hồi\n𝜂ℎ 50 60\n(%)\nTốc độ hành trình\n𝑣0 30 30\ntham chiếu (m/s)\nQuãng đường\nchuyển động đều\n𝑠0 3000 3000\ntrong hành trình\ntham chiếu (m)\nTốc độ hành trình\n𝑣1 24 24\nthay thế (m/s)\nKhi giảm tốc độ hành trình nhưng giữ nguyên tổng chiều dài tuyến đường, quãng đường tăng tốc và hãm sẽ thay đổi, kéo theo sự thay đổi của quãng đường chuyển động đều. Vì vậy, việc lựa chọn tốc độ cần cân nhắc đồng thời thời gian di chuyển và điện năng tiêu thụ ròng.\nNguồn tham khảo: Tia Sáng: “Áp dụng hệ thống lực kéo đồng bộ nam châm vĩnh cửu cho tàu cao tốc” (1/11/2024).\nhttps://tiasang.com.vn/ap-dung-he-thong-luc-keo-dong-bo-nam-cham-vinh-cuu-cho-tau- cao-toc-5037379.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Thông số giả định của hai đoàn tàu: Thông số (kí hiệu) | Đoàn tàu X | Đoàn tàu Y: Khối lượng m (t) | 400 | 360; Lực kéo khi tăng tốc F_k (kN) | 240 | 216; Lực cản F_c (kN) | 40 | 36; Lực hãm tái sinh F_h (kN) | 160 | 144; Hiệu suất truyền động η_k (%) | 80 | 90; Hiệu suất thu hồi η_h (%) | 50 | 60; Tốc độ hành trình tham chiếu v0 (m/s) | 30 | 30; Quãng đường chuyển động đều s0 (m) | 3000 | 3000; Tốc độ hành trình thay thế v1 (m/s) | 24 | 24.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "50 s và 750 m."
+    },
+    {
+     "label": "B",
+     "text": "60 s và 1800 m."
+    },
+    {
+     "label": "C",
+     "text": "72 s và 1080 m."
+    },
+    {
+     "label": "D",
+     "text": "60 s và 900 m."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Đoàn tàu X thực hiện trọn vẹn hành trình tham chiếu gồm tăng tốc, chuyển động đều và hãm đến khi dừng hẳn.\nĐiện năng tiêu thụ ròng của đoàn tàu trong toàn bộ hành trình bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03\nĐỘNG LỰC HỌC VÀ THU HỒI NĂNG LƯỢNG TRONG VẬN TẢI ĐƯỜNG SẮT\nCác hệ thống truyền động điện hiện đại đang được nghiên cứu nhằm nâng cao hiệu quả sử dụng năng lượng của tàu cao tốc. Một hướng phát triển là sử dụng động cơ đồng bộ nam châm vĩnh cửu để cải thiện hiệu suất truyền động và giảm khối lượng thiết bị. Ngoài hiệu suất động cơ, điện năng tiêu thụ của đoàn tàu còn phụ thuộc vào khối lượng, lực cản chuyển động và phương thức hãm tàu.\nXét một mô hình đoàn tàu chuyển động trên đường ray nằm ngang. Hành trình gồm ba giai đoạn liên tiếp: tăng tốc đều từ trạng thái đứng yên, chuyển động đều và giảm tốc đều đến khi dừng hẳn. Trong mô hình, lực cản chuyển động 𝐹𝑐 được xem là không đổi đối với mỗi đoàn tàu trong mọi giai đoạn.\nKhi tăng tốc, động cơ tạo lực kéo 𝐹𝑘 cùng chiều chuyển động. Gia tốc của đoàn tàu khối lượng 𝑚 được xác định theo định luật II Newton:\n𝐹𝑘 −𝐹𝑐\n𝑎=\n𝑚\nKhi tàu chuyển động đều, lực kéo cân bằng lực cản. Điện năng lấy từ nguồn trong một giai đoạn kéo tàu bằng công của lực kéo chia cho hiệu suất truyền động 𝜂𝑘 .\n𝐹𝑠\n𝐸cấp =\n𝜂𝑘\nTrong giai đoạn giảm tốc, động cơ làm việc ở chế độ phát điện, tạo lực hãm tái sinh 𝐹ℎ ngược chiều chuyển động. Lực cản thông thường tiếp tục tác dụng lên đoàn tàu. Độ lớn gia tốc hãm và điện năng thu hồi hữu ích lần lượt được tính theo:\n𝐹ℎ +𝐹𝑐\n𝑎ℎ =\n𝑚\n𝐸thu =𝜂ℎ 𝐹ℎ 𝑠ℎ\nỞ đây, 𝜂ℎ là hiệu suất thu hồi năng lượng và 𝑠ℎ là quãng đường hãm. Phần năng lượng tiêu hao bởi lực cản thông thường không được thu hồi. Điện năng tiêu thụ ròng bằng tổng điện năng lấy từ nguồn trong các giai đoạn kéo trừ điện năng thu hồi khi hãm.\nMô hình chuyển động, lực kéo, lực cản, lực hãm, hiệu suất và toàn bộ số liệu trong bảng do người biên soạn giả định. Bỏ qua điện năng của thiết bị phụ trợ và các tổn thất ngoài những đại lượng đã nêu. Mô hình lực cản không đổi chỉ dùng trong phạm vi bài toán, không đại diện đầy đủ cho đặc tính lực cản của tàu cao tốc thực tế.\nBảng 3. Thông số giả định của hai đoàn tàu trong mô hình thử nghiệm.\nThông số Kí hiệu Đoàn tàu X Đoàn tàu Y\nKhối lượng (t) 𝑚 400 360\nLực kéo khi tăng tốc\n𝐹𝑘 240 216\n(kN)\nLực cản chuyển\n𝐹𝑐 40 36\nđộng (kN)\nLực hãm tái sinh\n𝐹ℎ 160 144\n(kN)\nHiệu suất truyền\n𝜂𝑘 80 90\nđộng (%)\nHiệu suất thu hồi\n𝜂ℎ 50 60\n(%)\nTốc độ hành trình\n𝑣0 30 30\ntham chiếu (m/s)\nQuãng đường\nchuyển động đều\n𝑠0 3000 3000\ntrong hành trình\ntham chiếu (m)\nTốc độ hành trình\n𝑣1 24 24\nthay thế (m/s)\nKhi giảm tốc độ hành trình nhưng giữ nguyên tổng chiều dài tuyến đường, quãng đường tăng tốc và hãm sẽ thay đổi, kéo theo sự thay đổi của quãng đường chuyển động đều. Vì vậy, việc lựa chọn tốc độ cần cân nhắc đồng thời thời gian di chuyển và điện năng tiêu thụ ròng.\nNguồn tham khảo: Tia Sáng: “Áp dụng hệ thống lực kéo đồng bộ nam châm vĩnh cửu cho tàu cao tốc” (1/11/2024).\nhttps://tiasang.com.vn/ap-dung-he-thong-luc-keo-dong-bo-nam-cham-vinh-cuu-cho-tau- cao-toc-5037379.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Thông số giả định của hai đoàn tàu: Thông số (kí hiệu) | Đoàn tàu X | Đoàn tàu Y: Khối lượng m (t) | 400 | 360; Lực kéo khi tăng tốc F_k (kN) | 240 | 216; Lực cản F_c (kN) | 40 | 36; Lực hãm tái sinh F_h (kN) | 160 | 144; Hiệu suất truyền động η_k (%) | 80 | 90; Hiệu suất thu hồi η_h (%) | 50 | 60; Tốc độ hành trình tham chiếu v0 (m/s) | 30 | 30; Quãng đường chuyển động đều s0 (m) | 3000 | 3000; Tốc độ hành trình thay thế v1 (m/s) | 24 | 24.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "330 MJ."
+    },
+    {
+     "label": "B",
+     "text": "348 MJ."
+    },
+    {
+     "label": "C",
+     "text": "420 MJ."
+    },
+    {
+     "label": "D",
+     "text": "276 MJ."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "So sánh hai đoàn tàu X và Y khi cùng thực hiện hành trình tham chiếu. Các tỉ lệ phần trăm dưới đây được làm tròn đến hai chữ số thập phân nếu cần.\nXác định tính đúng hoặc sai của mỗi nhận định.",
+   "code": "DRIVE50DE13KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03\nĐỘNG LỰC HỌC VÀ THU HỒI NĂNG LƯỢNG TRONG VẬN TẢI ĐƯỜNG SẮT\nCác hệ thống truyền động điện hiện đại đang được nghiên cứu nhằm nâng cao hiệu quả sử dụng năng lượng của tàu cao tốc. Một hướng phát triển là sử dụng động cơ đồng bộ nam châm vĩnh cửu để cải thiện hiệu suất truyền động và giảm khối lượng thiết bị. Ngoài hiệu suất động cơ, điện năng tiêu thụ của đoàn tàu còn phụ thuộc vào khối lượng, lực cản chuyển động và phương thức hãm tàu.\nXét một mô hình đoàn tàu chuyển động trên đường ray nằm ngang. Hành trình gồm ba giai đoạn liên tiếp: tăng tốc đều từ trạng thái đứng yên, chuyển động đều và giảm tốc đều đến khi dừng hẳn. Trong mô hình, lực cản chuyển động 𝐹𝑐 được xem là không đổi đối với mỗi đoàn tàu trong mọi giai đoạn.\nKhi tăng tốc, động cơ tạo lực kéo 𝐹𝑘 cùng chiều chuyển động. Gia tốc của đoàn tàu khối lượng 𝑚 được xác định theo định luật II Newton:\n𝐹𝑘 −𝐹𝑐\n𝑎=\n𝑚\nKhi tàu chuyển động đều, lực kéo cân bằng lực cản. Điện năng lấy từ nguồn trong một giai đoạn kéo tàu bằng công của lực kéo chia cho hiệu suất truyền động 𝜂𝑘 .\n𝐹𝑠\n𝐸cấp =\n𝜂𝑘\nTrong giai đoạn giảm tốc, động cơ làm việc ở chế độ phát điện, tạo lực hãm tái sinh 𝐹ℎ ngược chiều chuyển động. Lực cản thông thường tiếp tục tác dụng lên đoàn tàu. Độ lớn gia tốc hãm và điện năng thu hồi hữu ích lần lượt được tính theo:\n𝐹ℎ +𝐹𝑐\n𝑎ℎ =\n𝑚\n𝐸thu =𝜂ℎ 𝐹ℎ 𝑠ℎ\nỞ đây, 𝜂ℎ là hiệu suất thu hồi năng lượng và 𝑠ℎ là quãng đường hãm. Phần năng lượng tiêu hao bởi lực cản thông thường không được thu hồi. Điện năng tiêu thụ ròng bằng tổng điện năng lấy từ nguồn trong các giai đoạn kéo trừ điện năng thu hồi khi hãm.\nMô hình chuyển động, lực kéo, lực cản, lực hãm, hiệu suất và toàn bộ số liệu trong bảng do người biên soạn giả định. Bỏ qua điện năng của thiết bị phụ trợ và các tổn thất ngoài những đại lượng đã nêu. Mô hình lực cản không đổi chỉ dùng trong phạm vi bài toán, không đại diện đầy đủ cho đặc tính lực cản của tàu cao tốc thực tế.\nBảng 3. Thông số giả định của hai đoàn tàu trong mô hình thử nghiệm.\nThông số Kí hiệu Đoàn tàu X Đoàn tàu Y\nKhối lượng (t) 𝑚 400 360\nLực kéo khi tăng tốc\n𝐹𝑘 240 216\n(kN)\nLực cản chuyển\n𝐹𝑐 40 36\nđộng (kN)\nLực hãm tái sinh\n𝐹ℎ 160 144\n(kN)\nHiệu suất truyền\n𝜂𝑘 80 90\nđộng (%)\nHiệu suất thu hồi\n𝜂ℎ 50 60\n(%)\nTốc độ hành trình\n𝑣0 30 30\ntham chiếu (m/s)\nQuãng đường\nchuyển động đều\n𝑠0 3000 3000\ntrong hành trình\ntham chiếu (m)\nTốc độ hành trình\n𝑣1 24 24\nthay thế (m/s)\nKhi giảm tốc độ hành trình nhưng giữ nguyên tổng chiều dài tuyến đường, quãng đường tăng tốc và hãm sẽ thay đổi, kéo theo sự thay đổi của quãng đường chuyển động đều. Vì vậy, việc lựa chọn tốc độ cần cân nhắc đồng thời thời gian di chuyển và điện năng tiêu thụ ròng.\nNguồn tham khảo: Tia Sáng: “Áp dụng hệ thống lực kéo đồng bộ nam châm vĩnh cửu cho tàu cao tốc” (1/11/2024).\nhttps://tiasang.com.vn/ap-dung-he-thong-luc-keo-dong-bo-nam-cham-vinh-cuu-cho-tau- cao-toc-5037379.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Thông số giả định của hai đoàn tàu: Thông số (kí hiệu) | Đoàn tàu X | Đoàn tàu Y: Khối lượng m (t) | 400 | 360; Lực kéo khi tăng tốc F_k (kN) | 240 | 216; Lực cản F_c (kN) | 40 | 36; Lực hãm tái sinh F_h (kN) | 160 | 144; Hiệu suất truyền động η_k (%) | 80 | 90; Hiệu suất thu hồi η_h (%) | 50 | 60; Tốc độ hành trình tham chiếu v0 (m/s) | 30 | 30; Quãng đường chuyển động đều s0 (m) | 3000 | 3000; Tốc độ hành trình thay thế v1 (m/s) | 24 | 24.]",
+   "statements": [
+    "a) Mặc dù khối lượng và lực kéo khác nhau, hai đoàn tàu đều hoàn thành hành trình tham chiếu dài 4800 m trong 220 s.",
+    "b) Điện năng tiêu thụ ròng của đoàn tàu Y nhỏ hơn điện năng tiêu thụ ròng của đoàn tàu X đúng 30%.",
+    "c) Tỉ số giữa điện năng thu hồi hữu ích và động năng của đoàn tàu Y tại thời điểm bắt đầu hãm bằng 48%.",
+    "d) Điện năng tiêu thụ ròng trên mỗi đơn vị khối lượng của đoàn tàu Y lớn hơn của đoàn tàu X."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Đoàn tàu Y chuyển từ tốc độ hành trình tham chiếu sang tốc độ hành trình thay thế trong Bảng 3, đồng thời giữ nguyên tổng chiều dài hành trình tham chiếu. Các thông số về lực và hiệu suất không thay đổi.\nGọi R là lượng điện năng tiêu thụ ròng tiết kiệm được trên mỗi giây thời gian hành trình tăng thêm.\nGiá trị của R bằng bao nhiêu? Làm tròn kết quả đến ba chữ số thập phân.",
+   "code": "DRIVE50DE13KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03\nĐỘNG LỰC HỌC VÀ THU HỒI NĂNG LƯỢNG TRONG VẬN TẢI ĐƯỜNG SẮT\nCác hệ thống truyền động điện hiện đại đang được nghiên cứu nhằm nâng cao hiệu quả sử dụng năng lượng của tàu cao tốc. Một hướng phát triển là sử dụng động cơ đồng bộ nam châm vĩnh cửu để cải thiện hiệu suất truyền động và giảm khối lượng thiết bị. Ngoài hiệu suất động cơ, điện năng tiêu thụ của đoàn tàu còn phụ thuộc vào khối lượng, lực cản chuyển động và phương thức hãm tàu.\nXét một mô hình đoàn tàu chuyển động trên đường ray nằm ngang. Hành trình gồm ba giai đoạn liên tiếp: tăng tốc đều từ trạng thái đứng yên, chuyển động đều và giảm tốc đều đến khi dừng hẳn. Trong mô hình, lực cản chuyển động 𝐹𝑐 được xem là không đổi đối với mỗi đoàn tàu trong mọi giai đoạn.\nKhi tăng tốc, động cơ tạo lực kéo 𝐹𝑘 cùng chiều chuyển động. Gia tốc của đoàn tàu khối lượng 𝑚 được xác định theo định luật II Newton:\n𝐹𝑘 −𝐹𝑐\n𝑎=\n𝑚\nKhi tàu chuyển động đều, lực kéo cân bằng lực cản. Điện năng lấy từ nguồn trong một giai đoạn kéo tàu bằng công của lực kéo chia cho hiệu suất truyền động 𝜂𝑘 .\n𝐹𝑠\n𝐸cấp =\n𝜂𝑘\nTrong giai đoạn giảm tốc, động cơ làm việc ở chế độ phát điện, tạo lực hãm tái sinh 𝐹ℎ ngược chiều chuyển động. Lực cản thông thường tiếp tục tác dụng lên đoàn tàu. Độ lớn gia tốc hãm và điện năng thu hồi hữu ích lần lượt được tính theo:\n𝐹ℎ +𝐹𝑐\n𝑎ℎ =\n𝑚\n𝐸thu =𝜂ℎ 𝐹ℎ 𝑠ℎ\nỞ đây, 𝜂ℎ là hiệu suất thu hồi năng lượng và 𝑠ℎ là quãng đường hãm. Phần năng lượng tiêu hao bởi lực cản thông thường không được thu hồi. Điện năng tiêu thụ ròng bằng tổng điện năng lấy từ nguồn trong các giai đoạn kéo trừ điện năng thu hồi khi hãm.\nMô hình chuyển động, lực kéo, lực cản, lực hãm, hiệu suất và toàn bộ số liệu trong bảng do người biên soạn giả định. Bỏ qua điện năng của thiết bị phụ trợ và các tổn thất ngoài những đại lượng đã nêu. Mô hình lực cản không đổi chỉ dùng trong phạm vi bài toán, không đại diện đầy đủ cho đặc tính lực cản của tàu cao tốc thực tế.\nBảng 3. Thông số giả định của hai đoàn tàu trong mô hình thử nghiệm.\nThông số Kí hiệu Đoàn tàu X Đoàn tàu Y\nKhối lượng (t) 𝑚 400 360\nLực kéo khi tăng tốc\n𝐹𝑘 240 216\n(kN)\nLực cản chuyển\n𝐹𝑐 40 36\nđộng (kN)\nLực hãm tái sinh\n𝐹ℎ 160 144\n(kN)\nHiệu suất truyền\n𝜂𝑘 80 90\nđộng (%)\nHiệu suất thu hồi\n𝜂ℎ 50 60\n(%)\nTốc độ hành trình\n𝑣0 30 30\ntham chiếu (m/s)\nQuãng đường\nchuyển động đều\n𝑠0 3000 3000\ntrong hành trình\ntham chiếu (m)\nTốc độ hành trình\n𝑣1 24 24\nthay thế (m/s)\nKhi giảm tốc độ hành trình nhưng giữ nguyên tổng chiều dài tuyến đường, quãng đường tăng tốc và hãm sẽ thay đổi, kéo theo sự thay đổi của quãng đường chuyển động đều. Vì vậy, việc lựa chọn tốc độ cần cân nhắc đồng thời thời gian di chuyển và điện năng tiêu thụ ròng.\nNguồn tham khảo: Tia Sáng: “Áp dụng hệ thống lực kéo đồng bộ nam châm vĩnh cửu cho tàu cao tốc” (1/11/2024).\nhttps://tiasang.com.vn/ap-dung-he-thong-luc-keo-dong-bo-nam-cham-vinh-cuu-cho-tau- cao-toc-5037379.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Thông số giả định của hai đoàn tàu: Thông số (kí hiệu) | Đoàn tàu X | Đoàn tàu Y: Khối lượng m (t) | 400 | 360; Lực kéo khi tăng tốc F_k (kN) | 240 | 216; Lực cản F_c (kN) | 40 | 36; Lực hãm tái sinh F_h (kN) | 160 | 144; Hiệu suất truyền động η_k (%) | 80 | 90; Hiệu suất thu hồi η_h (%) | 50 | 60; Tốc độ hành trình tham chiếu v0 (m/s) | 30 | 30; Quãng đường chuyển động đều s0 (m) | 3000 | 3000; Tốc độ hành trình thay thế v1 (m/s) | 24 | 24.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,852 MJ/s."
+    },
+    {
+     "label": "B",
+     "text": "1,248 MJ/s."
+    },
+    {
+     "label": "C",
+     "text": "0,551 MJ/s."
+    },
+    {
+     "label": "D",
+     "text": "1,903 MJ/s."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, đặc điểm cấu trúc nào của vật liệu MOF góp phần tạo nên khả năng hấp phụ khí?",
+   "code": "DRIVE50DE13KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01\nVẬT LIỆU KHUNG KIM LOẠI – HỮU CƠ VÀ KHẢ NĂNG THU GIỮ CARBON\nDIOXIDE\nVật liệu khung kim loại – hữu cơ, viết tắt là MOF, được hình thành từ các ion hoặc cụm ion kim loại liên kết với những phối tử hữu cơ, tạo nên cấu trúc có nhiều khoảng trống.\nTheo bài viết được giới thiệu trên Tia Sáng, giải Nobel Hóa học năm 2025 được trao cho\nOmar Yaghi, Susumu Kitagawa và Richard Robson vì những đóng góp trong lĩnh vực vật liệu này. MOF-5, một vật liệu tiêu biểu được công bố năm 1999, góp phần thúc đẩy hướng nghiên cứu các cấu trúc xốp có khả năng lưu trữ khí, thu giữ CO2 và thu nước từ không khí.\nNhờ cấu trúc xốp và diện tích bề mặt lớn, MOF có thể giữ các phân tử khí thông qua quá trình hấp phụ. Khi thay đổi nhiệt độ hoặc áp suất trong điều kiện thích hợp, một phần khí được hấp phụ có thể giải phóng khỏi vật liệu, giúp vật liệu tiếp tục được sử dụng.\nXét bốn loại MOF giả định P, Q, R và S. Mỗi mẫu có khối lượng 100 g. Dung lượng hấp phụ CO2 ban đầu được biểu diễn bằng số mmol CO2 hấp phụ trên mỗi gram vật liệu. Sau 100 chu kỳ hấp phụ – giải hấp, dung lượng còn lại bằng dung lượng ban đầu nhân với hệ số duy trì r.\nTrong mỗi chu kỳ, hiệu suất giải hấp được tính bằng tỉ lệ lượng CO2 thu hồi so với lượng đã hấp phụ. Giả sử không xảy ra phản ứng phụ và lượng CO2 cấp vào luôn đủ. Cho C = 12;\n𝑂 = 16. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Đặc điểm hấp phụ và thu hồi CO2 của bốn loại MOF giả định\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nP 1200 3,0 0,95 80 3\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nQ 1800 4,0 0,90 90 5\nR 2500 5,0 0,85 95 8\nS 2200 4,5 0,80 85 6\nHình 1. So sánh dung lượng hấp phụ trước và sau 100 chu kỳ trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Những khối Lego của khoa học và kỷ niệm với Giáo sư Omar\nYaghi\" (28/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các loại MOF P–S, diện tích bề mặt, dung lượng hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/doi-moi-sang-tao/nhung-khoi-lego-cua-khoa-hoc-va-ky-niem-voi- giao-su-omar-yaghi/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. MOF giả định: Vật liệu | Diện tích bề mặt riêng (m2/g) | Dung lượng hấp phụ ban đầu (mmol/g) | Hệ số duy trì r sau 100 chu kỳ | Hiệu suất giải hấp (%) | Chi phí (đơn vị): P | 1200 | 3,0 | 0,95 | 80 | 3; Q | 1800 | 4,0 | 0,90 | 90 | 5; R | 2500 | 5,0 | 0,85 | 95 | 8; S | 2200 | 4,5 | 0,80 | 85 | 6.] [Hình 1. Biểu đồ cột dung lượng hấp phụ CO2 (mmol/g) trước/sau 100 chu kỳ: P: 3,0/2,85; Q: 4,0/3,60; R: 5,0/4,25; S: 4,5/3,60.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cấu trúc đặc khít và không có khoảng trống."
+    },
+    {
+     "label": "B",
+     "text": "Cấu trúc xốp và diện tích bề mặt lớn."
+    },
+    {
+     "label": "C",
+     "text": "Cấu trúc chỉ gồm các nguyên tử kim loại tự do."
+    },
+    {
+     "label": "D",
+     "text": "Cấu trúc không chứa thành phần hữu cơ."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Trước khi vật liệu bị suy giảm dung lượng hấp phụ, khối lượng CO2 tối đa mà 100 g vật liệu R có thể hấp phụ theo mô hình bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01\nVẬT LIỆU KHUNG KIM LOẠI – HỮU CƠ VÀ KHẢ NĂNG THU GIỮ CARBON\nDIOXIDE\nVật liệu khung kim loại – hữu cơ, viết tắt là MOF, được hình thành từ các ion hoặc cụm ion kim loại liên kết với những phối tử hữu cơ, tạo nên cấu trúc có nhiều khoảng trống.\nTheo bài viết được giới thiệu trên Tia Sáng, giải Nobel Hóa học năm 2025 được trao cho\nOmar Yaghi, Susumu Kitagawa và Richard Robson vì những đóng góp trong lĩnh vực vật liệu này. MOF-5, một vật liệu tiêu biểu được công bố năm 1999, góp phần thúc đẩy hướng nghiên cứu các cấu trúc xốp có khả năng lưu trữ khí, thu giữ CO2 và thu nước từ không khí.\nNhờ cấu trúc xốp và diện tích bề mặt lớn, MOF có thể giữ các phân tử khí thông qua quá trình hấp phụ. Khi thay đổi nhiệt độ hoặc áp suất trong điều kiện thích hợp, một phần khí được hấp phụ có thể giải phóng khỏi vật liệu, giúp vật liệu tiếp tục được sử dụng.\nXét bốn loại MOF giả định P, Q, R và S. Mỗi mẫu có khối lượng 100 g. Dung lượng hấp phụ CO2 ban đầu được biểu diễn bằng số mmol CO2 hấp phụ trên mỗi gram vật liệu. Sau 100 chu kỳ hấp phụ – giải hấp, dung lượng còn lại bằng dung lượng ban đầu nhân với hệ số duy trì r.\nTrong mỗi chu kỳ, hiệu suất giải hấp được tính bằng tỉ lệ lượng CO2 thu hồi so với lượng đã hấp phụ. Giả sử không xảy ra phản ứng phụ và lượng CO2 cấp vào luôn đủ. Cho C = 12;\n𝑂 = 16. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Đặc điểm hấp phụ và thu hồi CO2 của bốn loại MOF giả định\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nP 1200 3,0 0,95 80 3\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nQ 1800 4,0 0,90 90 5\nR 2500 5,0 0,85 95 8\nS 2200 4,5 0,80 85 6\nHình 1. So sánh dung lượng hấp phụ trước và sau 100 chu kỳ trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Những khối Lego của khoa học và kỷ niệm với Giáo sư Omar\nYaghi\" (28/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các loại MOF P–S, diện tích bề mặt, dung lượng hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/doi-moi-sang-tao/nhung-khoi-lego-cua-khoa-hoc-va-ky-niem-voi- giao-su-omar-yaghi/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. MOF giả định: Vật liệu | Diện tích bề mặt riêng (m2/g) | Dung lượng hấp phụ ban đầu (mmol/g) | Hệ số duy trì r sau 100 chu kỳ | Hiệu suất giải hấp (%) | Chi phí (đơn vị): P | 1200 | 3,0 | 0,95 | 80 | 3; Q | 1800 | 4,0 | 0,90 | 90 | 5; R | 2500 | 5,0 | 0,85 | 95 | 8; S | 2200 | 4,5 | 0,80 | 85 | 6.] [Hình 1. Biểu đồ cột dung lượng hấp phụ CO2 (mmol/g) trước/sau 100 chu kỳ: P: 3,0/2,85; Q: 4,0/3,60; R: 5,0/4,25; S: 4,5/3,60.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "11,0 g."
+    },
+    {
+     "label": "B",
+     "text": "44,0 g."
+    },
+    {
+     "label": "C",
+     "text": "5,0 g."
+    },
+    {
+     "label": "D",
+     "text": "22,0 g."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE13KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01\nVẬT LIỆU KHUNG KIM LOẠI – HỮU CƠ VÀ KHẢ NĂNG THU GIỮ CARBON\nDIOXIDE\nVật liệu khung kim loại – hữu cơ, viết tắt là MOF, được hình thành từ các ion hoặc cụm ion kim loại liên kết với những phối tử hữu cơ, tạo nên cấu trúc có nhiều khoảng trống.\nTheo bài viết được giới thiệu trên Tia Sáng, giải Nobel Hóa học năm 2025 được trao cho\nOmar Yaghi, Susumu Kitagawa và Richard Robson vì những đóng góp trong lĩnh vực vật liệu này. MOF-5, một vật liệu tiêu biểu được công bố năm 1999, góp phần thúc đẩy hướng nghiên cứu các cấu trúc xốp có khả năng lưu trữ khí, thu giữ CO2 và thu nước từ không khí.\nNhờ cấu trúc xốp và diện tích bề mặt lớn, MOF có thể giữ các phân tử khí thông qua quá trình hấp phụ. Khi thay đổi nhiệt độ hoặc áp suất trong điều kiện thích hợp, một phần khí được hấp phụ có thể giải phóng khỏi vật liệu, giúp vật liệu tiếp tục được sử dụng.\nXét bốn loại MOF giả định P, Q, R và S. Mỗi mẫu có khối lượng 100 g. Dung lượng hấp phụ CO2 ban đầu được biểu diễn bằng số mmol CO2 hấp phụ trên mỗi gram vật liệu. Sau 100 chu kỳ hấp phụ – giải hấp, dung lượng còn lại bằng dung lượng ban đầu nhân với hệ số duy trì r.\nTrong mỗi chu kỳ, hiệu suất giải hấp được tính bằng tỉ lệ lượng CO2 thu hồi so với lượng đã hấp phụ. Giả sử không xảy ra phản ứng phụ và lượng CO2 cấp vào luôn đủ. Cho C = 12;\n𝑂 = 16. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Đặc điểm hấp phụ và thu hồi CO2 của bốn loại MOF giả định\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nP 1200 3,0 0,95 80 3\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nQ 1800 4,0 0,90 90 5\nR 2500 5,0 0,85 95 8\nS 2200 4,5 0,80 85 6\nHình 1. So sánh dung lượng hấp phụ trước và sau 100 chu kỳ trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Những khối Lego của khoa học và kỷ niệm với Giáo sư Omar\nYaghi\" (28/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các loại MOF P–S, diện tích bề mặt, dung lượng hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/doi-moi-sang-tao/nhung-khoi-lego-cua-khoa-hoc-va-ky-niem-voi- giao-su-omar-yaghi/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. MOF giả định: Vật liệu | Diện tích bề mặt riêng (m2/g) | Dung lượng hấp phụ ban đầu (mmol/g) | Hệ số duy trì r sau 100 chu kỳ | Hiệu suất giải hấp (%) | Chi phí (đơn vị): P | 1200 | 3,0 | 0,95 | 80 | 3; Q | 1800 | 4,0 | 0,90 | 90 | 5; R | 2500 | 5,0 | 0,85 | 95 | 8; S | 2200 | 4,5 | 0,80 | 85 | 6.] [Hình 1. Biểu đồ cột dung lượng hấp phụ CO2 (mmol/g) trước/sau 100 chu kỳ: P: 3,0/2,85; Q: 4,0/3,60; R: 5,0/4,25; S: 4,5/3,60.]",
+   "statements": [
+    "a) Vật liệu P có hệ số duy trì dung lượng hấp phụ sau 100 chu kỳ cao nhất trong bốn loại MOF.",
+    "b) Sau 100 chu kỳ, dung lượng hấp phụ của vật liệu S lớn hơn vật liệu Q vì S có diện tích bề mặt riêng lớn hơn.",
+    "c) Sau 100 chu kỳ, nếu 100 g vật liệu Q được sử dụng trong một chu kỳ tiếp theo ở dung lượng hấp phụ còn lại thì khối lượng CO2 thu hồi sau giải hấp bằng 14,256 g.",
+    "d) Việc hấp phụ và giải hấp CO2 bằng MOF nhất thiết làm thay đổi số oxi hóa của carbon trong phân tử CO2."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống gồm 200 g vật liệu Q và 300 g vật liệu S đã trải qua 100 chu kỳ hấp phụ – giải hấp. Trong chu kỳ tiếp theo, mỗi loại vật liệu hoạt động độc lập, hấp phụ đến dung lượng còn lại theo Hình 1 và giải hấp với hiệu suất tương ứng trong Bảng 1. Tổng khối lượng CO2 thu hồi được từ hai loại vật liệu bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01\nVẬT LIỆU KHUNG KIM LOẠI – HỮU CƠ VÀ KHẢ NĂNG THU GIỮ CARBON\nDIOXIDE\nVật liệu khung kim loại – hữu cơ, viết tắt là MOF, được hình thành từ các ion hoặc cụm ion kim loại liên kết với những phối tử hữu cơ, tạo nên cấu trúc có nhiều khoảng trống.\nTheo bài viết được giới thiệu trên Tia Sáng, giải Nobel Hóa học năm 2025 được trao cho\nOmar Yaghi, Susumu Kitagawa và Richard Robson vì những đóng góp trong lĩnh vực vật liệu này. MOF-5, một vật liệu tiêu biểu được công bố năm 1999, góp phần thúc đẩy hướng nghiên cứu các cấu trúc xốp có khả năng lưu trữ khí, thu giữ CO2 và thu nước từ không khí.\nNhờ cấu trúc xốp và diện tích bề mặt lớn, MOF có thể giữ các phân tử khí thông qua quá trình hấp phụ. Khi thay đổi nhiệt độ hoặc áp suất trong điều kiện thích hợp, một phần khí được hấp phụ có thể giải phóng khỏi vật liệu, giúp vật liệu tiếp tục được sử dụng.\nXét bốn loại MOF giả định P, Q, R và S. Mỗi mẫu có khối lượng 100 g. Dung lượng hấp phụ CO2 ban đầu được biểu diễn bằng số mmol CO2 hấp phụ trên mỗi gram vật liệu. Sau 100 chu kỳ hấp phụ – giải hấp, dung lượng còn lại bằng dung lượng ban đầu nhân với hệ số duy trì r.\nTrong mỗi chu kỳ, hiệu suất giải hấp được tính bằng tỉ lệ lượng CO2 thu hồi so với lượng đã hấp phụ. Giả sử không xảy ra phản ứng phụ và lượng CO2 cấp vào luôn đủ. Cho C = 12;\n𝑂 = 16. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Đặc điểm hấp phụ và thu hồi CO2 của bốn loại MOF giả định\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nP 1200 3,0 0,95 80 3\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nQ 1800 4,0 0,90 90 5\nR 2500 5,0 0,85 95 8\nS 2200 4,5 0,80 85 6\nHình 1. So sánh dung lượng hấp phụ trước và sau 100 chu kỳ trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Những khối Lego của khoa học và kỷ niệm với Giáo sư Omar\nYaghi\" (28/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các loại MOF P–S, diện tích bề mặt, dung lượng hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/doi-moi-sang-tao/nhung-khoi-lego-cua-khoa-hoc-va-ky-niem-voi- giao-su-omar-yaghi/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. MOF giả định: Vật liệu | Diện tích bề mặt riêng (m2/g) | Dung lượng hấp phụ ban đầu (mmol/g) | Hệ số duy trì r sau 100 chu kỳ | Hiệu suất giải hấp (%) | Chi phí (đơn vị): P | 1200 | 3,0 | 0,95 | 80 | 3; Q | 1800 | 4,0 | 0,90 | 90 | 5; R | 2500 | 5,0 | 0,85 | 95 | 8; S | 2200 | 4,5 | 0,80 | 85 | 6.] [Hình 1. Biểu đồ cột dung lượng hấp phụ CO2 (mmol/g) trước/sau 100 chu kỳ: P: 3,0/2,85; Q: 4,0/3,60; R: 5,0/4,25; S: 4,5/3,60.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "68,904 g."
+    },
+    {
+     "label": "B",
+     "text": "79,200 g."
+    },
+    {
+     "label": "C",
+     "text": "28,512 g."
+    },
+    {
+     "label": "D",
+     "text": "40,392 g."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn 100 g của một trong bốn loại vật liệu MOF ở Bảng 1. Sau 100 chu kỳ, hệ số duy trì dung lượng thực tế có thể thấp hơn giá trị danh định tối đa 0,03 và hiệu suất giải hấp có thể thấp hơn tối đa 2 điểm phần trăm. Các sai số được xét độc lập; dung lượng hấp phụ ban đầu, khối lượng vật liệu và chi phí được coi là chính xác. Vật liệu được lựa chọn phải bảo đảm trong mọi trường hợp sai số cho phép: dung lượng hấp phụ còn lại không nhỏ hơn 3,40 mmol/g; khối lượng CO2 thu hồi trong chu kỳ tiếp theo không nhỏ hơn 13,0 g khi vật liệu được nạp đến dung lượng còn lại; hiệu suất giải hấp không nhỏ hơn 85%; chi phí không vượt quá 6 đơn vị. Vật liệu nào đáp ứng đồng thời cả bốn yêu cầu?",
+   "code": "DRIVE50DE13KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01\nVẬT LIỆU KHUNG KIM LOẠI – HỮU CƠ VÀ KHẢ NĂNG THU GIỮ CARBON\nDIOXIDE\nVật liệu khung kim loại – hữu cơ, viết tắt là MOF, được hình thành từ các ion hoặc cụm ion kim loại liên kết với những phối tử hữu cơ, tạo nên cấu trúc có nhiều khoảng trống.\nTheo bài viết được giới thiệu trên Tia Sáng, giải Nobel Hóa học năm 2025 được trao cho\nOmar Yaghi, Susumu Kitagawa và Richard Robson vì những đóng góp trong lĩnh vực vật liệu này. MOF-5, một vật liệu tiêu biểu được công bố năm 1999, góp phần thúc đẩy hướng nghiên cứu các cấu trúc xốp có khả năng lưu trữ khí, thu giữ CO2 và thu nước từ không khí.\nNhờ cấu trúc xốp và diện tích bề mặt lớn, MOF có thể giữ các phân tử khí thông qua quá trình hấp phụ. Khi thay đổi nhiệt độ hoặc áp suất trong điều kiện thích hợp, một phần khí được hấp phụ có thể giải phóng khỏi vật liệu, giúp vật liệu tiếp tục được sử dụng.\nXét bốn loại MOF giả định P, Q, R và S. Mỗi mẫu có khối lượng 100 g. Dung lượng hấp phụ CO2 ban đầu được biểu diễn bằng số mmol CO2 hấp phụ trên mỗi gram vật liệu. Sau 100 chu kỳ hấp phụ – giải hấp, dung lượng còn lại bằng dung lượng ban đầu nhân với hệ số duy trì r.\nTrong mỗi chu kỳ, hiệu suất giải hấp được tính bằng tỉ lệ lượng CO2 thu hồi so với lượng đã hấp phụ. Giả sử không xảy ra phản ứng phụ và lượng CO2 cấp vào luôn đủ. Cho C = 12;\n𝑂 = 16. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Đặc điểm hấp phụ và thu hồi CO2 của bốn loại MOF giả định\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nP 1200 3,0 0,95 80 3\nDiện tích bề Dung lượng\nHệ số duy trì r Hiệu suất giải Chi phí (đơn\nVật liệu mặt riêng (𝑚2 / hấp phụ ban\nsau 100 chu kỳ hấp (%) vị)\n𝑔) đầu (mmol/g)\nQ 1800 4,0 0,90 90 5\nR 2500 5,0 0,85 95 8\nS 2200 4,5 0,80 85 6\nHình 1. So sánh dung lượng hấp phụ trước và sau 100 chu kỳ trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Những khối Lego của khoa học và kỷ niệm với Giáo sư Omar\nYaghi\" (28/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các loại MOF P–S, diện tích bề mặt, dung lượng hấp phụ, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/doi-moi-sang-tao/nhung-khoi-lego-cua-khoa-hoc-va-ky-niem-voi- giao-su-omar-yaghi/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. MOF giả định: Vật liệu | Diện tích bề mặt riêng (m2/g) | Dung lượng hấp phụ ban đầu (mmol/g) | Hệ số duy trì r sau 100 chu kỳ | Hiệu suất giải hấp (%) | Chi phí (đơn vị): P | 1200 | 3,0 | 0,95 | 80 | 3; Q | 1800 | 4,0 | 0,90 | 90 | 5; R | 2500 | 5,0 | 0,85 | 95 | 8; S | 2200 | 4,5 | 0,80 | 85 | 6.] [Hình 1. Biểu đồ cột dung lượng hấp phụ CO2 (mmol/g) trước/sau 100 chu kỳ: P: 3,0/2,85; Q: 4,0/3,60; R: 5,0/4,25; S: 4,5/3,60.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vật liệu S."
+    },
+    {
+     "label": "B",
+     "text": "Vật liệu R."
+    },
+    {
+     "label": "C",
+     "text": "Vật liệu Q."
+    },
+    {
+     "label": "D",
+     "text": "Vật liệu P."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, trong quá trình điện phân nước, hydrogen được tạo thành tại điện cực nào?",
+   "code": "DRIVE50DE13KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02\nSẢN XUẤT HYDROGEN XANH VÀ NƯỚC SẠCH TỪ NĂNG LƯỢNG MẶT TRỜI\nHydrogen xanh là một hướng phát triển nhiên liệu có khả năng góp phần giảm sự phụ thuộc vào nguồn năng lượng hóa thạch. Tuy nhiên, việc sản xuất hydrogen bằng phương pháp điện phân nước còn gặp những thách thức về chi phí và nguồn nguyên liệu. Theo bài viết được giới thiệu trên Tia Sáng, một thiết bị sử dụng ánh sáng mặt trời và nước biển có khả năng tạo ra khoảng 200 mL hydrogen mỗi giờ, với hiệu suất năng lượng đạt 12,6%. Bài viết đề cập mức giá hydrogen xanh khoảng 10 USD/kg tại thời điểm công bố và kỳ vọng giảm xuống khoảng 1 USD/kg trong 15 năm tiếp theo.\nNước biển chứa nhiều ion hòa tan, đặc biệt là Na+ và Cl− . Việc điện phân trực tiếp nước biển có thể dẫn đến những phản ứng phụ không mong muốn. Trong mô hình khảo sát dưới đây, nước biển được xử lý để thu nước tinh khiết trước khi đưa vào thiết bị điện phân.\nPhản ứng điện phân nước được biểu diễn bằng phương trình 2H2 O → 2H2 + O2 . Tại cathode xảy ra quá trình khử tạo hydrogen, còn tại anode xảy ra quá trình oxi hóa tạo oxygen.\nXét bốn hệ thống giả định A, B, C và D hoạt động trong tám giờ mỗi ngày. Các khí được thu ở cùng điều kiện nhiệt độ và áp suất, với thể tích mol bằng 24 L/mol. Giả sử không xảy ra phản ứng phụ và toàn bộ khí tạo thành được thu hồi. Cho 𝐻 = 1; 𝑂 = 16. Toàn bộ thông số dưới đây là giả định của ILP.\nBảng 2. Thông số sản xuất hydrogen và thu nước tinh khiết của bốn hệ thống giả định\nLượng nước Hiệu suất Chi phí vận\nTốc độ tạo H2\nHệ thống tinh khiết tạo ra chuyển đổi hành mỗi ngày (mL/giờ)\n(mL/giờ) năng lượng (%) (đơn vị)\nA 150 20 10,0 3\nB 200 30 12,6 5\nC 300 45 15,0 8\nD 240 25 11,5 6\nHình 2. So sánh thể tích hydrogen và oxygen tạo thành trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Sản xuất nước sạch và hydro xanh giá rẻ từ ánh nắng và nước biển\" (30/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống A–D, thông số sản xuất nước, điện phân, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/san-xuat-nuoc-sach-va-va-hydro-xanh-gia-re- tu-anh-nang-va-nuoc-bien/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Hệ thống giả định: Hệ thống | Tốc độ tạo H2 (mL/giờ) | Nước tinh khiết tạo ra (mL/giờ) | Hiệu suất chuyển đổi năng lượng (%) | Chi phí vận hành mỗi ngày (đơn vị): A | 150 | 20 | 10,0 | 3; B | 200 | 30 | 12,6 | 5; C | 300 | 45 | 15,0 | 8; D | 240 | 25 | 11,5 | 6.] [Hình 2. Biểu đồ cột thể tích khí mỗi giờ (mL) hydrogen/oxygen: A: 150/75; B: 200/100; C: 300/150; D: 240/120.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cathode, nơi xảy ra quá trình khử."
+    },
+    {
+     "label": "B",
+     "text": "Anode, nơi xảy ra quá trình khử."
+    },
+    {
+     "label": "C",
+     "text": "Cathode, nơi xảy ra quá trình oxi hóa."
+    },
+    {
+     "label": "D",
+     "text": "Anode, nơi xảy ra quá trình oxi hóa."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau tám giờ hoạt động liên tục, hệ thống B tạo ra một lượng hydrogen có khối lượng gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE13KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02\nSẢN XUẤT HYDROGEN XANH VÀ NƯỚC SẠCH TỪ NĂNG LƯỢNG MẶT TRỜI\nHydrogen xanh là một hướng phát triển nhiên liệu có khả năng góp phần giảm sự phụ thuộc vào nguồn năng lượng hóa thạch. Tuy nhiên, việc sản xuất hydrogen bằng phương pháp điện phân nước còn gặp những thách thức về chi phí và nguồn nguyên liệu. Theo bài viết được giới thiệu trên Tia Sáng, một thiết bị sử dụng ánh sáng mặt trời và nước biển có khả năng tạo ra khoảng 200 mL hydrogen mỗi giờ, với hiệu suất năng lượng đạt 12,6%. Bài viết đề cập mức giá hydrogen xanh khoảng 10 USD/kg tại thời điểm công bố và kỳ vọng giảm xuống khoảng 1 USD/kg trong 15 năm tiếp theo.\nNước biển chứa nhiều ion hòa tan, đặc biệt là Na+ và Cl− . Việc điện phân trực tiếp nước biển có thể dẫn đến những phản ứng phụ không mong muốn. Trong mô hình khảo sát dưới đây, nước biển được xử lý để thu nước tinh khiết trước khi đưa vào thiết bị điện phân.\nPhản ứng điện phân nước được biểu diễn bằng phương trình 2H2 O → 2H2 + O2 . Tại cathode xảy ra quá trình khử tạo hydrogen, còn tại anode xảy ra quá trình oxi hóa tạo oxygen.\nXét bốn hệ thống giả định A, B, C và D hoạt động trong tám giờ mỗi ngày. Các khí được thu ở cùng điều kiện nhiệt độ và áp suất, với thể tích mol bằng 24 L/mol. Giả sử không xảy ra phản ứng phụ và toàn bộ khí tạo thành được thu hồi. Cho 𝐻 = 1; 𝑂 = 16. Toàn bộ thông số dưới đây là giả định của ILP.\nBảng 2. Thông số sản xuất hydrogen và thu nước tinh khiết của bốn hệ thống giả định\nLượng nước Hiệu suất Chi phí vận\nTốc độ tạo H2\nHệ thống tinh khiết tạo ra chuyển đổi hành mỗi ngày (mL/giờ)\n(mL/giờ) năng lượng (%) (đơn vị)\nA 150 20 10,0 3\nB 200 30 12,6 5\nC 300 45 15,0 8\nD 240 25 11,5 6\nHình 2. So sánh thể tích hydrogen và oxygen tạo thành trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Sản xuất nước sạch và hydro xanh giá rẻ từ ánh nắng và nước biển\" (30/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống A–D, thông số sản xuất nước, điện phân, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/san-xuat-nuoc-sach-va-va-hydro-xanh-gia-re- tu-anh-nang-va-nuoc-bien/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Hệ thống giả định: Hệ thống | Tốc độ tạo H2 (mL/giờ) | Nước tinh khiết tạo ra (mL/giờ) | Hiệu suất chuyển đổi năng lượng (%) | Chi phí vận hành mỗi ngày (đơn vị): A | 150 | 20 | 10,0 | 3; B | 200 | 30 | 12,6 | 5; C | 300 | 45 | 15,0 | 8; D | 240 | 25 | 11,5 | 6.] [Hình 2. Biểu đồ cột thể tích khí mỗi giờ (mL) hydrogen/oxygen: A: 150/75; B: 200/100; C: 300/150; D: 240/120.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,0667 g."
+    },
+    {
+     "label": "B",
+     "text": "1,6000 g."
+    },
+    {
+     "label": "C",
+     "text": "0,1333 g."
+    },
+    {
+     "label": "D",
+     "text": "0,2667 g."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét quá trình điện phân nước trong môi trường acid, bỏ qua các phản ứng phụ. Hãy kéo các thẻ phương trình thích hợp vào ba chỗ trống để mô tả quá trình xảy ra tại cathode, anode và phản ứng điện phân tổng quát. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Bán phản ứng xảy ra tại cathode: [[1]]\n(2) Bán phản ứng xảy ra tại anode: [[2]]\n(3) Phương trình phản ứng điện phân nước tổng quát: [[3]]",
+   "code": "DRIVE50DE13KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02\nSẢN XUẤT HYDROGEN XANH VÀ NƯỚC SẠCH TỪ NĂNG LƯỢNG MẶT TRỜI\nHydrogen xanh là một hướng phát triển nhiên liệu có khả năng góp phần giảm sự phụ thuộc vào nguồn năng lượng hóa thạch. Tuy nhiên, việc sản xuất hydrogen bằng phương pháp điện phân nước còn gặp những thách thức về chi phí và nguồn nguyên liệu. Theo bài viết được giới thiệu trên Tia Sáng, một thiết bị sử dụng ánh sáng mặt trời và nước biển có khả năng tạo ra khoảng 200 mL hydrogen mỗi giờ, với hiệu suất năng lượng đạt 12,6%. Bài viết đề cập mức giá hydrogen xanh khoảng 10 USD/kg tại thời điểm công bố và kỳ vọng giảm xuống khoảng 1 USD/kg trong 15 năm tiếp theo.\nNước biển chứa nhiều ion hòa tan, đặc biệt là Na+ và Cl− . Việc điện phân trực tiếp nước biển có thể dẫn đến những phản ứng phụ không mong muốn. Trong mô hình khảo sát dưới đây, nước biển được xử lý để thu nước tinh khiết trước khi đưa vào thiết bị điện phân.\nPhản ứng điện phân nước được biểu diễn bằng phương trình 2H2 O → 2H2 + O2 . Tại cathode xảy ra quá trình khử tạo hydrogen, còn tại anode xảy ra quá trình oxi hóa tạo oxygen.\nXét bốn hệ thống giả định A, B, C và D hoạt động trong tám giờ mỗi ngày. Các khí được thu ở cùng điều kiện nhiệt độ và áp suất, với thể tích mol bằng 24 L/mol. Giả sử không xảy ra phản ứng phụ và toàn bộ khí tạo thành được thu hồi. Cho 𝐻 = 1; 𝑂 = 16. Toàn bộ thông số dưới đây là giả định của ILP.\nBảng 2. Thông số sản xuất hydrogen và thu nước tinh khiết của bốn hệ thống giả định\nLượng nước Hiệu suất Chi phí vận\nTốc độ tạo H2\nHệ thống tinh khiết tạo ra chuyển đổi hành mỗi ngày (mL/giờ)\n(mL/giờ) năng lượng (%) (đơn vị)\nA 150 20 10,0 3\nB 200 30 12,6 5\nC 300 45 15,0 8\nD 240 25 11,5 6\nHình 2. So sánh thể tích hydrogen và oxygen tạo thành trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Sản xuất nước sạch và hydro xanh giá rẻ từ ánh nắng và nước biển\" (30/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống A–D, thông số sản xuất nước, điện phân, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/san-xuat-nuoc-sach-va-va-hydro-xanh-gia-re- tu-anh-nang-va-nuoc-bien/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Hệ thống giả định: Hệ thống | Tốc độ tạo H2 (mL/giờ) | Nước tinh khiết tạo ra (mL/giờ) | Hiệu suất chuyển đổi năng lượng (%) | Chi phí vận hành mỗi ngày (đơn vị): A | 150 | 20 | 10,0 | 3; B | 200 | 30 | 12,6 | 5; C | 300 | 45 | 15,0 | 8; D | 240 | 25 | 11,5 | 6.] [Hình 2. Biểu đồ cột thể tích khí mỗi giờ (mL) hydrogen/oxygen: A: 150/75; B: 200/100; C: 300/150; D: 240/120.]",
+   "bank": [
+    "(A) 2H2O → O2 + 4H+ + 4e−",
+    "(B) 2H+ + 2e− → H2",
+    "(C) 2Cl− → Cl2 + 2e−",
+    "(D) 2H2O → 2H2 + O2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống D hoạt động liên tục trong 25 ngày, mỗi ngày tám giờ. Giả sử tốc độ sản xuất hydrogen và nước tinh khiết không thay đổi. Toàn bộ hydrogen được tạo thành từ chính lượng nước tinh khiết do hệ thống sản xuất. Biết khối lượng riêng của nước bằng 1 g/mL. Bỏ qua mọi tổn thất nước ngoài lượng nước tham gia phản ứng điện phân.\nKhối lượng nước tinh khiết còn lại sau khi trừ lượng nước dùng để sản xuất hydrogen bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02\nSẢN XUẤT HYDROGEN XANH VÀ NƯỚC SẠCH TỪ NĂNG LƯỢNG MẶT TRỜI\nHydrogen xanh là một hướng phát triển nhiên liệu có khả năng góp phần giảm sự phụ thuộc vào nguồn năng lượng hóa thạch. Tuy nhiên, việc sản xuất hydrogen bằng phương pháp điện phân nước còn gặp những thách thức về chi phí và nguồn nguyên liệu. Theo bài viết được giới thiệu trên Tia Sáng, một thiết bị sử dụng ánh sáng mặt trời và nước biển có khả năng tạo ra khoảng 200 mL hydrogen mỗi giờ, với hiệu suất năng lượng đạt 12,6%. Bài viết đề cập mức giá hydrogen xanh khoảng 10 USD/kg tại thời điểm công bố và kỳ vọng giảm xuống khoảng 1 USD/kg trong 15 năm tiếp theo.\nNước biển chứa nhiều ion hòa tan, đặc biệt là Na+ và Cl− . Việc điện phân trực tiếp nước biển có thể dẫn đến những phản ứng phụ không mong muốn. Trong mô hình khảo sát dưới đây, nước biển được xử lý để thu nước tinh khiết trước khi đưa vào thiết bị điện phân.\nPhản ứng điện phân nước được biểu diễn bằng phương trình 2H2 O → 2H2 + O2 . Tại cathode xảy ra quá trình khử tạo hydrogen, còn tại anode xảy ra quá trình oxi hóa tạo oxygen.\nXét bốn hệ thống giả định A, B, C và D hoạt động trong tám giờ mỗi ngày. Các khí được thu ở cùng điều kiện nhiệt độ và áp suất, với thể tích mol bằng 24 L/mol. Giả sử không xảy ra phản ứng phụ và toàn bộ khí tạo thành được thu hồi. Cho 𝐻 = 1; 𝑂 = 16. Toàn bộ thông số dưới đây là giả định của ILP.\nBảng 2. Thông số sản xuất hydrogen và thu nước tinh khiết của bốn hệ thống giả định\nLượng nước Hiệu suất Chi phí vận\nTốc độ tạo H2\nHệ thống tinh khiết tạo ra chuyển đổi hành mỗi ngày (mL/giờ)\n(mL/giờ) năng lượng (%) (đơn vị)\nA 150 20 10,0 3\nB 200 30 12,6 5\nC 300 45 15,0 8\nD 240 25 11,5 6\nHình 2. So sánh thể tích hydrogen và oxygen tạo thành trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Sản xuất nước sạch và hydro xanh giá rẻ từ ánh nắng và nước biển\" (30/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống A–D, thông số sản xuất nước, điện phân, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/san-xuat-nuoc-sach-va-va-hydro-xanh-gia-re- tu-anh-nang-va-nuoc-bien/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Hệ thống giả định: Hệ thống | Tốc độ tạo H2 (mL/giờ) | Nước tinh khiết tạo ra (mL/giờ) | Hiệu suất chuyển đổi năng lượng (%) | Chi phí vận hành mỗi ngày (đơn vị): A | 150 | 20 | 10,0 | 3; B | 200 | 30 | 12,6 | 5; C | 300 | 45 | 15,0 | 8; D | 240 | 25 | 11,5 | 6.] [Hình 2. Biểu đồ cột thể tích khí mỗi giờ (mL) hydrogen/oxygen: A: 150/75; B: 200/100; C: 300/150; D: 240/120.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "5000 g."
+    },
+    {
+     "label": "B",
+     "text": "4964 g."
+    },
+    {
+     "label": "C",
+     "text": "4982 g."
+    },
+    {
+     "label": "D",
+     "text": "4800 g."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở thử nghiệm cần lựa chọn một trong bốn hệ thống ở Bảng 2, hoạt động tám giờ mỗi ngày. Tốc độ tạo hydrogen thực tế có thể sai lệch tối đa 10% theo cả hai chiều; lượng nước tinh khiết tạo ra mỗi giờ có thể thấp hơn giá trị danh định tối đa 10%; hiệu suất chuyển đổi năng lượng có thể thấp hơn tối đa 0,5 điểm phần trăm. Các sai số được xét độc lập. Chi phí vận hành được coi là chính xác. Toàn bộ nước dùng để điện phân được lấy từ lượng nước tinh khiết do hệ thống tạo ra. Biết khối lượng riêng của nước bằng 1 g/mL và bỏ qua mọi tổn thất nước khác. Hệ thống phải bảo đảm trong mọi trường hợp sai số cho phép: thể tích hydrogen tạo thành không nhỏ hơn 1400 mL/ngày; lượng nước tinh khiết còn lại sau điện phân không nhỏ hơn 210 g/ngày; hiệu suất chuyển đổi năng lượng không nhỏ hơn 12%; chi phí không vượt quá 6 đơn vị/ngày. Hệ thống nào đáp ứng đồng thời cả bốn yêu cầu?",
+   "code": "DRIVE50DE13KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02\nSẢN XUẤT HYDROGEN XANH VÀ NƯỚC SẠCH TỪ NĂNG LƯỢNG MẶT TRỜI\nHydrogen xanh là một hướng phát triển nhiên liệu có khả năng góp phần giảm sự phụ thuộc vào nguồn năng lượng hóa thạch. Tuy nhiên, việc sản xuất hydrogen bằng phương pháp điện phân nước còn gặp những thách thức về chi phí và nguồn nguyên liệu. Theo bài viết được giới thiệu trên Tia Sáng, một thiết bị sử dụng ánh sáng mặt trời và nước biển có khả năng tạo ra khoảng 200 mL hydrogen mỗi giờ, với hiệu suất năng lượng đạt 12,6%. Bài viết đề cập mức giá hydrogen xanh khoảng 10 USD/kg tại thời điểm công bố và kỳ vọng giảm xuống khoảng 1 USD/kg trong 15 năm tiếp theo.\nNước biển chứa nhiều ion hòa tan, đặc biệt là Na+ và Cl− . Việc điện phân trực tiếp nước biển có thể dẫn đến những phản ứng phụ không mong muốn. Trong mô hình khảo sát dưới đây, nước biển được xử lý để thu nước tinh khiết trước khi đưa vào thiết bị điện phân.\nPhản ứng điện phân nước được biểu diễn bằng phương trình 2H2 O → 2H2 + O2 . Tại cathode xảy ra quá trình khử tạo hydrogen, còn tại anode xảy ra quá trình oxi hóa tạo oxygen.\nXét bốn hệ thống giả định A, B, C và D hoạt động trong tám giờ mỗi ngày. Các khí được thu ở cùng điều kiện nhiệt độ và áp suất, với thể tích mol bằng 24 L/mol. Giả sử không xảy ra phản ứng phụ và toàn bộ khí tạo thành được thu hồi. Cho 𝐻 = 1; 𝑂 = 16. Toàn bộ thông số dưới đây là giả định của ILP.\nBảng 2. Thông số sản xuất hydrogen và thu nước tinh khiết của bốn hệ thống giả định\nLượng nước Hiệu suất Chi phí vận\nTốc độ tạo H2\nHệ thống tinh khiết tạo ra chuyển đổi hành mỗi ngày (mL/giờ)\n(mL/giờ) năng lượng (%) (đơn vị)\nA 150 20 10,0 3\nB 200 30 12,6 5\nC 300 45 15,0 8\nD 240 25 11,5 6\nHình 2. So sánh thể tích hydrogen và oxygen tạo thành trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Sản xuất nước sạch và hydro xanh giá rẻ từ ánh nắng và nước biển\" (30/04/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các hệ thống A–D, thông số sản xuất nước, điện phân, bảng, biểu đồ và chi phí là giả định của ILP.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/san-xuat-nuoc-sach-va-va-hydro-xanh-gia-re- tu-anh-nang-va-nuoc-bien/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Hệ thống giả định: Hệ thống | Tốc độ tạo H2 (mL/giờ) | Nước tinh khiết tạo ra (mL/giờ) | Hiệu suất chuyển đổi năng lượng (%) | Chi phí vận hành mỗi ngày (đơn vị): A | 150 | 20 | 10,0 | 3; B | 200 | 30 | 12,6 | 5; C | 300 | 45 | 15,0 | 8; D | 240 | 25 | 11,5 | 6.] [Hình 2. Biểu đồ cột thể tích khí mỗi giờ (mL) hydrogen/oxygen: A: 150/75; B: 200/100; C: 300/150; D: 240/120.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ thống D."
+    },
+    {
+     "label": "B",
+     "text": "Hệ thống C."
+    },
+    {
+     "label": "C",
+     "text": "Hệ thống A."
+    },
+    {
+     "label": "D",
+     "text": "Hệ thống B."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, carrageenan được sử dụng để chế tạo hydrogel thuộc nhóm hợp chất hữu cơ nào?",
+   "code": "DRIVE50DE13KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03\nHYDROGEL TỪ CARRAGEENAN VÀ KHẢ NĂNG HẤP THỤ, GIỮ NƯỚC CHO CÂY\nTRỒNG\nHạn hán và sự thiếu hụt nguồn nước tưới là những thách thức đối với hoạt động sản xuất nông nghiệp. Một hướng nghiên cứu nhằm cải thiện khả năng giữ nước của đất là sử dụng hydrogel, loại vật liệu polymer có thể hấp thụ một lượng nước lớn. Theo bài viết được giới thiệu trên Tia Sáng, các nhà khoa học đã phát triển hydrogel từ carrageenan, một polysaccharide có nguồn gốc từ tảo đỏ. Vật liệu có khả năng phân hủy sinh học và mức trương nở được báo cáo lên đến 7000%. Khả năng hỗ trợ cây trồng chịu hạn đã được khảo sát trên cây Arabidopsis.\nHydrogel có cấu trúc mạng polymer không gian. Các nhóm chức ưa nước trong mạng polymer có thể tương tác với phân tử nước, giúp vật liệu trương nở mà vẫn duy trì cấu trúc mạng trong những điều kiện thích hợp. Mật độ liên kết giữa các mạch polymer và thành phần ion trong môi trường có thể ảnh hưởng đến khả năng hút nước.\nXét bốn mẫu hydrogel giả định P, Q, R và S, mỗi mẫu có khối lượng khô bằng 10 g. Độ 𝑚−𝑚0 trương nở được xác định bằng 𝐻 = 100 × , trong đó 𝑚0 là khối lượng hydrogel khô và 𝑚0 m là khối lượng sau khi hấp thụ nước.\nHệ số giữ nước r biểu thị phần khối lượng nước còn được giữ lại sau 48 giờ so với lượng nước hấp thụ ban đầu. Giả sử khối lượng polymer khô không thay đổi trong phép đo. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 3. Đặc điểm hấp thụ và giữ nước của bốn mẫu hydrogel giả định\nHệ số giữ\nĐộ trương nở Độ trương nở Tỉ lệ phân hủy\nnước r sau 48 Chi phí (đơn\nMẫu hydrogel trong nước trong dung sau 60 ngày giờ trong dung vị)\ntinh khiết (%) dịch muối (%) (%)\ndịch muối\nP 4000 2500 0,80 90 3\nQ 6000 4000 0,85 85 5\nR 7000 5000 0,90 65 8\nS 6500 4500 0,70 80 6\nHình 3. So sánh khả năng trương nở của hydrogel trong nước tinh khiết và dung dịch muối ở mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Hydrogel siêu hút nước tăng khả năng chịu hạn cho cây trồng\" (04/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu hydrogel P–S, độ trương nở, hệ số giữ nước, tỉ lệ phân hủy, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nhttps://tiasang.com.vn/hydrogel-sieu-hut-nuoc-tang-kha-nang-chiu-han-cho-cay-trong- 4966141.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Hydrogel giả định: Mẫu | Độ trương nở trong nước tinh khiết (%) | Độ trương nở trong dung dịch muối (%) | Hệ số giữ nước r sau 48 giờ trong dung dịch muối | Tỉ lệ phân hủy sau 60 ngày (%) | Chi phí (đơn vị): P | 4000 | 2500 | 0,80 | 90 | 3; Q | 6000 | 4000 | 0,85 | 85 | 5; R | 7000 | 5000 | 0,90 | 65 | 8; S | 6500 | 4500 | 0,70 | 80 | 6.] [Hình 3. Biểu đồ cột độ trương nở (%) trong nước tinh khiết/dung dịch muối: P: 4000/2500; Q: 6000/4000; R: 7000/5000; S: 6500/4500.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Protein."
+    },
+    {
+     "label": "B",
+     "text": "Lipid."
+    },
+    {
+     "label": "C",
+     "text": "Polysaccharide."
+    },
+    {
+     "label": "D",
+     "text": "Hydrocarbon thơm."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi 10 g hydrogel khô thuộc mẫu R đạt độ trương nở 7000% trong nước tinh khiết, tổng khối lượng hydrogel sau khi hấp thụ nước bằng bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03\nHYDROGEL TỪ CARRAGEENAN VÀ KHẢ NĂNG HẤP THỤ, GIỮ NƯỚC CHO CÂY\nTRỒNG\nHạn hán và sự thiếu hụt nguồn nước tưới là những thách thức đối với hoạt động sản xuất nông nghiệp. Một hướng nghiên cứu nhằm cải thiện khả năng giữ nước của đất là sử dụng hydrogel, loại vật liệu polymer có thể hấp thụ một lượng nước lớn. Theo bài viết được giới thiệu trên Tia Sáng, các nhà khoa học đã phát triển hydrogel từ carrageenan, một polysaccharide có nguồn gốc từ tảo đỏ. Vật liệu có khả năng phân hủy sinh học và mức trương nở được báo cáo lên đến 7000%. Khả năng hỗ trợ cây trồng chịu hạn đã được khảo sát trên cây Arabidopsis.\nHydrogel có cấu trúc mạng polymer không gian. Các nhóm chức ưa nước trong mạng polymer có thể tương tác với phân tử nước, giúp vật liệu trương nở mà vẫn duy trì cấu trúc mạng trong những điều kiện thích hợp. Mật độ liên kết giữa các mạch polymer và thành phần ion trong môi trường có thể ảnh hưởng đến khả năng hút nước.\nXét bốn mẫu hydrogel giả định P, Q, R và S, mỗi mẫu có khối lượng khô bằng 10 g. Độ 𝑚−𝑚0 trương nở được xác định bằng 𝐻 = 100 × , trong đó 𝑚0 là khối lượng hydrogel khô và 𝑚0 m là khối lượng sau khi hấp thụ nước.\nHệ số giữ nước r biểu thị phần khối lượng nước còn được giữ lại sau 48 giờ so với lượng nước hấp thụ ban đầu. Giả sử khối lượng polymer khô không thay đổi trong phép đo. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 3. Đặc điểm hấp thụ và giữ nước của bốn mẫu hydrogel giả định\nHệ số giữ\nĐộ trương nở Độ trương nở Tỉ lệ phân hủy\nnước r sau 48 Chi phí (đơn\nMẫu hydrogel trong nước trong dung sau 60 ngày giờ trong dung vị)\ntinh khiết (%) dịch muối (%) (%)\ndịch muối\nP 4000 2500 0,80 90 3\nQ 6000 4000 0,85 85 5\nR 7000 5000 0,90 65 8\nS 6500 4500 0,70 80 6\nHình 3. So sánh khả năng trương nở của hydrogel trong nước tinh khiết và dung dịch muối ở mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Hydrogel siêu hút nước tăng khả năng chịu hạn cho cây trồng\" (04/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu hydrogel P–S, độ trương nở, hệ số giữ nước, tỉ lệ phân hủy, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nhttps://tiasang.com.vn/hydrogel-sieu-hut-nuoc-tang-kha-nang-chiu-han-cho-cay-trong- 4966141.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Hydrogel giả định: Mẫu | Độ trương nở trong nước tinh khiết (%) | Độ trương nở trong dung dịch muối (%) | Hệ số giữ nước r sau 48 giờ trong dung dịch muối | Tỉ lệ phân hủy sau 60 ngày (%) | Chi phí (đơn vị): P | 4000 | 2500 | 0,80 | 90 | 3; Q | 6000 | 4000 | 0,85 | 85 | 5; R | 7000 | 5000 | 0,90 | 65 | 8; S | 6500 | 4500 | 0,70 | 80 | 6.] [Hình 3. Biểu đồ cột độ trương nở (%) trong nước tinh khiết/dung dịch muối: P: 4000/2500; Q: 6000/4000; R: 7000/5000; S: 6500/4500.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "710 g."
+    },
+    {
+     "label": "B",
+     "text": "700 g."
+    },
+    {
+     "label": "C",
+     "text": "70 g."
+    },
+    {
+     "label": "D",
+     "text": "7010 g."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Cho bốn mẫu hydrogel khô, mỗi mẫu 10 g, vào dung dịch muối đến khi đạt độ trương nở như Bảng 3, sau đó để 48 giờ. Coi khối lượng polymer khô không đổi, chi phí trong bảng ứng với 10 g hydrogel khô và lượng nước giữ được tỉ lệ thuận với khối lượng hydrogel. Hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE13KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03\nHYDROGEL TỪ CARRAGEENAN VÀ KHẢ NĂNG HẤP THỤ, GIỮ NƯỚC CHO CÂY\nTRỒNG\nHạn hán và sự thiếu hụt nguồn nước tưới là những thách thức đối với hoạt động sản xuất nông nghiệp. Một hướng nghiên cứu nhằm cải thiện khả năng giữ nước của đất là sử dụng hydrogel, loại vật liệu polymer có thể hấp thụ một lượng nước lớn. Theo bài viết được giới thiệu trên Tia Sáng, các nhà khoa học đã phát triển hydrogel từ carrageenan, một polysaccharide có nguồn gốc từ tảo đỏ. Vật liệu có khả năng phân hủy sinh học và mức trương nở được báo cáo lên đến 7000%. Khả năng hỗ trợ cây trồng chịu hạn đã được khảo sát trên cây Arabidopsis.\nHydrogel có cấu trúc mạng polymer không gian. Các nhóm chức ưa nước trong mạng polymer có thể tương tác với phân tử nước, giúp vật liệu trương nở mà vẫn duy trì cấu trúc mạng trong những điều kiện thích hợp. Mật độ liên kết giữa các mạch polymer và thành phần ion trong môi trường có thể ảnh hưởng đến khả năng hút nước.\nXét bốn mẫu hydrogel giả định P, Q, R và S, mỗi mẫu có khối lượng khô bằng 10 g. Độ 𝑚−𝑚0 trương nở được xác định bằng 𝐻 = 100 × , trong đó 𝑚0 là khối lượng hydrogel khô và 𝑚0 m là khối lượng sau khi hấp thụ nước.\nHệ số giữ nước r biểu thị phần khối lượng nước còn được giữ lại sau 48 giờ so với lượng nước hấp thụ ban đầu. Giả sử khối lượng polymer khô không thay đổi trong phép đo. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 3. Đặc điểm hấp thụ và giữ nước của bốn mẫu hydrogel giả định\nHệ số giữ\nĐộ trương nở Độ trương nở Tỉ lệ phân hủy\nnước r sau 48 Chi phí (đơn\nMẫu hydrogel trong nước trong dung sau 60 ngày giờ trong dung vị)\ntinh khiết (%) dịch muối (%) (%)\ndịch muối\nP 4000 2500 0,80 90 3\nQ 6000 4000 0,85 85 5\nR 7000 5000 0,90 65 8\nS 6500 4500 0,70 80 6\nHình 3. So sánh khả năng trương nở của hydrogel trong nước tinh khiết và dung dịch muối ở mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Hydrogel siêu hút nước tăng khả năng chịu hạn cho cây trồng\" (04/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu hydrogel P–S, độ trương nở, hệ số giữ nước, tỉ lệ phân hủy, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nhttps://tiasang.com.vn/hydrogel-sieu-hut-nuoc-tang-kha-nang-chiu-han-cho-cay-trong- 4966141.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Hydrogel giả định: Mẫu | Độ trương nở trong nước tinh khiết (%) | Độ trương nở trong dung dịch muối (%) | Hệ số giữ nước r sau 48 giờ trong dung dịch muối | Tỉ lệ phân hủy sau 60 ngày (%) | Chi phí (đơn vị): P | 4000 | 2500 | 0,80 | 90 | 3; Q | 6000 | 4000 | 0,85 | 85 | 5; R | 7000 | 5000 | 0,90 | 65 | 8; S | 6500 | 4500 | 0,70 | 80 | 6.] [Hình 3. Biểu đồ cột độ trương nở (%) trong nước tinh khiết/dung dịch muối: P: 4000/2500; Q: 6000/4000; R: 7000/5000; S: 6500/4500.]",
+   "statements": [
+    "a) Trong 48 giờ, 10 g mẫu Q đã nhả ra 60 g nước.",
+    "b) Tính theo khối lượng polymer khô, độ trương nở của mẫu S sau 48 giờ còn 3150%.",
+    "c) Sau 48 giờ, tính trên một đơn vị chi phí, mẫu P giữ được nhiều nước hơn mẫu Q.",
+    "d) Để sau 48 giờ cùng giữ được 900 g nước, khối lượng khô mẫu S cần dùng nhiều hơn mẫu R khoảng 8,6 g."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Cho 10 g mẫu Q khô vào 1000 g dung dịch NaCl 0,90% (theo khối lượng). Giả sử hydrogel chỉ hút nước, không giữ NaCl, và đạt độ trương nở trong dung dịch muối như Bảng 3. Sau đó hydrogel vẫn nằm trong cốc 48 giờ, phần nước nó nhả ra trở lại dung dịch bên ngoài; bỏ qua bay hơi. Đây là giả định của ILP. Nồng độ phần trăm của NaCl trong dung dịch bên ngoài sau 48 giờ gần nhất với giá trị nào?",
+   "code": "DRIVE50DE13KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03\nHYDROGEL TỪ CARRAGEENAN VÀ KHẢ NĂNG HẤP THỤ, GIỮ NƯỚC CHO CÂY\nTRỒNG\nHạn hán và sự thiếu hụt nguồn nước tưới là những thách thức đối với hoạt động sản xuất nông nghiệp. Một hướng nghiên cứu nhằm cải thiện khả năng giữ nước của đất là sử dụng hydrogel, loại vật liệu polymer có thể hấp thụ một lượng nước lớn. Theo bài viết được giới thiệu trên Tia Sáng, các nhà khoa học đã phát triển hydrogel từ carrageenan, một polysaccharide có nguồn gốc từ tảo đỏ. Vật liệu có khả năng phân hủy sinh học và mức trương nở được báo cáo lên đến 7000%. Khả năng hỗ trợ cây trồng chịu hạn đã được khảo sát trên cây Arabidopsis.\nHydrogel có cấu trúc mạng polymer không gian. Các nhóm chức ưa nước trong mạng polymer có thể tương tác với phân tử nước, giúp vật liệu trương nở mà vẫn duy trì cấu trúc mạng trong những điều kiện thích hợp. Mật độ liên kết giữa các mạch polymer và thành phần ion trong môi trường có thể ảnh hưởng đến khả năng hút nước.\nXét bốn mẫu hydrogel giả định P, Q, R và S, mỗi mẫu có khối lượng khô bằng 10 g. Độ 𝑚−𝑚0 trương nở được xác định bằng 𝐻 = 100 × , trong đó 𝑚0 là khối lượng hydrogel khô và 𝑚0 m là khối lượng sau khi hấp thụ nước.\nHệ số giữ nước r biểu thị phần khối lượng nước còn được giữ lại sau 48 giờ so với lượng nước hấp thụ ban đầu. Giả sử khối lượng polymer khô không thay đổi trong phép đo. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 3. Đặc điểm hấp thụ và giữ nước của bốn mẫu hydrogel giả định\nHệ số giữ\nĐộ trương nở Độ trương nở Tỉ lệ phân hủy\nnước r sau 48 Chi phí (đơn\nMẫu hydrogel trong nước trong dung sau 60 ngày giờ trong dung vị)\ntinh khiết (%) dịch muối (%) (%)\ndịch muối\nP 4000 2500 0,80 90 3\nQ 6000 4000 0,85 85 5\nR 7000 5000 0,90 65 8\nS 6500 4500 0,70 80 6\nHình 3. So sánh khả năng trương nở của hydrogel trong nước tinh khiết và dung dịch muối ở mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Hydrogel siêu hút nước tăng khả năng chịu hạn cho cây trồng\" (04/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu hydrogel P–S, độ trương nở, hệ số giữ nước, tỉ lệ phân hủy, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nhttps://tiasang.com.vn/hydrogel-sieu-hut-nuoc-tang-kha-nang-chiu-han-cho-cay-trong- 4966141.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Hydrogel giả định: Mẫu | Độ trương nở trong nước tinh khiết (%) | Độ trương nở trong dung dịch muối (%) | Hệ số giữ nước r sau 48 giờ trong dung dịch muối | Tỉ lệ phân hủy sau 60 ngày (%) | Chi phí (đơn vị): P | 4000 | 2500 | 0,80 | 90 | 3; Q | 6000 | 4000 | 0,85 | 85 | 5; R | 7000 | 5000 | 0,90 | 65 | 8; S | 6500 | 4500 | 0,70 | 80 | 6.] [Hình 3. Biểu đồ cột độ trương nở (%) trong nước tinh khiết/dung dịch muối: P: 4000/2500; Q: 6000/4000; R: 7000/5000; S: 6500/4500.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,96%."
+    },
+    {
+     "label": "B",
+     "text": "1,36%."
+    },
+    {
+     "label": "C",
+     "text": "1,50%."
+    },
+    {
+     "label": "D",
+     "text": "2,65%."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần dùng một loại hydrogel ở Bảng 3, đóng thành các gói nguyên, mỗi gói 10 g khô, sao cho sau 48 giờ trong dung dịch muối tổng lượng nước còn giữ được không nhỏ hơn 900 g ngay cả trong trường hợp bất lợi nhất: độ trương nở chỉ đạt 95% giá trị trong bảng, hệ số giữ nước thấp hơn giá trị danh định 0,03 và tỉ lệ phân hủy sau 60 ngày thấp hơn 4 điểm phần trăm. Chi phí trong bảng tính cho một gói. Yêu cầu thêm: tổng chi phí không quá 20 đơn vị, tổng khối lượng hydrogel khô không quá 40 g và tỉ lệ phân hủy không nhỏ hơn 80%. Các điều kiện này là giả định của ILP. Mẫu nào đáp ứng đầy đủ các yêu cầu?",
+   "code": "DRIVE50DE13KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03\nHYDROGEL TỪ CARRAGEENAN VÀ KHẢ NĂNG HẤP THỤ, GIỮ NƯỚC CHO CÂY\nTRỒNG\nHạn hán và sự thiếu hụt nguồn nước tưới là những thách thức đối với hoạt động sản xuất nông nghiệp. Một hướng nghiên cứu nhằm cải thiện khả năng giữ nước của đất là sử dụng hydrogel, loại vật liệu polymer có thể hấp thụ một lượng nước lớn. Theo bài viết được giới thiệu trên Tia Sáng, các nhà khoa học đã phát triển hydrogel từ carrageenan, một polysaccharide có nguồn gốc từ tảo đỏ. Vật liệu có khả năng phân hủy sinh học và mức trương nở được báo cáo lên đến 7000%. Khả năng hỗ trợ cây trồng chịu hạn đã được khảo sát trên cây Arabidopsis.\nHydrogel có cấu trúc mạng polymer không gian. Các nhóm chức ưa nước trong mạng polymer có thể tương tác với phân tử nước, giúp vật liệu trương nở mà vẫn duy trì cấu trúc mạng trong những điều kiện thích hợp. Mật độ liên kết giữa các mạch polymer và thành phần ion trong môi trường có thể ảnh hưởng đến khả năng hút nước.\nXét bốn mẫu hydrogel giả định P, Q, R và S, mỗi mẫu có khối lượng khô bằng 10 g. Độ 𝑚−𝑚0 trương nở được xác định bằng 𝐻 = 100 × , trong đó 𝑚0 là khối lượng hydrogel khô và 𝑚0 m là khối lượng sau khi hấp thụ nước.\nHệ số giữ nước r biểu thị phần khối lượng nước còn được giữ lại sau 48 giờ so với lượng nước hấp thụ ban đầu. Giả sử khối lượng polymer khô không thay đổi trong phép đo. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 3. Đặc điểm hấp thụ và giữ nước của bốn mẫu hydrogel giả định\nHệ số giữ\nĐộ trương nở Độ trương nở Tỉ lệ phân hủy\nnước r sau 48 Chi phí (đơn\nMẫu hydrogel trong nước trong dung sau 60 ngày giờ trong dung vị)\ntinh khiết (%) dịch muối (%) (%)\ndịch muối\nP 4000 2500 0,80 90 3\nQ 6000 4000 0,85 85 5\nR 7000 5000 0,90 65 8\nS 6500 4500 0,70 80 6\nHình 3. So sánh khả năng trương nở của hydrogel trong nước tinh khiết và dung dịch muối ở mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Hydrogel siêu hút nước tăng khả năng chịu hạn cho cây trồng\" (04/10/2025). Ngữ liệu được biên soạn lại từ thông tin nguồn; các mẫu hydrogel P–S, độ trương nở, hệ số giữ nước, tỉ lệ phân hủy, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nhttps://tiasang.com.vn/hydrogel-sieu-hut-nuoc-tang-kha-nang-chiu-han-cho-cay-trong- 4966141.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 3. Hydrogel giả định: Mẫu | Độ trương nở trong nước tinh khiết (%) | Độ trương nở trong dung dịch muối (%) | Hệ số giữ nước r sau 48 giờ trong dung dịch muối | Tỉ lệ phân hủy sau 60 ngày (%) | Chi phí (đơn vị): P | 4000 | 2500 | 0,80 | 90 | 3; Q | 6000 | 4000 | 0,85 | 85 | 5; R | 7000 | 5000 | 0,90 | 65 | 8; S | 6500 | 4500 | 0,70 | 80 | 6.] [Hình 3. Biểu đồ cột độ trương nở (%) trong nước tinh khiết/dung dịch muối: P: 4000/2500; Q: 6000/4000; R: 7000/5000; S: 6500/4500.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu R."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu P."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu Q."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Mối quan hệ giữa thực vật và nấm rễ AM được xem là quan hệ cộng sinh vì nguyên nhân nào sau đây?",
+   "code": "DRIVE50DE13KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01\nVAI TRÒ CỦA PROTEIN CKL TRONG MỐI QUAN HỆ CỘNG SINH GIỮA THỰC\nVẬT VÀ NẤM RỄ\nNấm rễ cộng sinh AM (arbuscular mycorrhizal fungi) có thể phát triển các cấu trúc phân nhánh bên trong tế bào vỏ rễ thực vật. Mối quan hệ này mang lại lợi ích cho cả hai bên: nấm hỗ trợ cây hấp thụ nước và các chất khoáng, đặc biệt là phosphorus, trong khi cây cung cấp các hợp chất hữu cơ cần thiết cho sự sinh trưởng của nấm. Việc tìm hiểu cơ chế trao đổi dinh dưỡng giữa cây và nấm có ý nghĩa đối với phát triển nông nghiệp bền vững.\nTheo nghiên cứu của Viện Boyce Thompson được công bố trên Science và giới thiệu trên\nTia Sáng, hai protein CKL1 và CKL2 có liên quan đến màng tế bào rễ, bao gồm màng thực vật bao quanh cấu trúc phân nhánh của nấm. Khác với các CDK tham gia điều hòa chu kỳ tế bào, hai protein này có vai trò kiểm soát quá trình cung cấp lipid từ cây sang nấm.\nKhi thiếu protein CKL, các gene liên quan đến vận chuyển lipid không được hoạt hóa bình thường, khiến nấm thiếu nguồn dinh dưỡng. Protein RAM2 tham gia con đường chuyển hóa lipid dưới sự điều phối của RAM1. Sự phối hợp giữa con đường CKL và con đường RAM1 cần thiết để duy trì nguồn lipid cung cấp cho nấm.\nXét bốn dòng cây giả định G0, G1, G2 và G3 được trồng trong cùng điều kiện. Mỗi dòng gồm 100 cây. Chỉ số vận chuyển lipid được quy ước bằng 100 ở dòng đối chứng G0. Tỉ lệ cộng sinh thành công biểu thị phần trăm số cây hình thành cấu trúc cộng sinh với nấm.\nLượng phosphorus hấp thụ trong bảng là lượng trung bình của mỗi cây cộng sinh thành công. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Hoạt tính của các con đường điều hòa lipid và hiệu quả cộng sinh ở bốn dòng cây giả định\nLượng\nHoạt tính\nHoạt tính Chỉ số vận Tỉ lệ cộng phosphorus Sinh khối\nRAM1\nDòng cây CKL tương chuyển sinh thành hấp thụ khô trung tương đối đối (%) lipid công (%) (mg/cây bình (g/cây)\n(%)\ncộng sinh)\nG0 100 100 100 90 12 20\nG1 60 100 80 85 15 21\nG2 100 70 90 80 17 22\nG3 60 70 45 50 8 12\nHình 1. So sánh chỉ số vận chuyển lipid và tỉ lệ cộng sinh thành công trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Mạng lưới ngầm: giải đoán động lực học của sự cộng sinh cây - nấm\" (30/01/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các dòng cây G0–G3, hoạt tính protein, chỉ số vận chuyển lipid, lượng phosphorus hấp thụ, sinh khối, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/mang-luoi-ngam-giai-doan-dong-luc-hoc-cua- su-cong-sinh-cay-nam/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Dòng cây giả định: Dòng | Hoạt tính CKL tương đối (%) | Hoạt tính RAM1 tương đối (%) | Chỉ số vận chuyển lipid | Tỉ lệ cộng sinh thành công (%) | Phosphorus hấp thụ (mg/cây cộng sinh) | Sinh khối khô trung bình (g/cây): G0 | 100 | 100 | 100 | 90 | 12 | 20; G1 | 60 | 100 | 80 | 85 | 15 | 21; G2 | 100 | 70 | 90 | 80 | 17 | 22; G3 | 60 | 70 | 45 | 50 | 8 | 12.] [Hình 1. Biểu đồ cột chỉ số vận chuyển lipid/tỉ lệ cộng sinh thành công (%): G0: 100/90; G1: 80/85; G2: 90/80; G3: 45/50.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nấm nhận chất hữu cơ từ cây nhưng không mang lại lợi ích cho cây."
+    },
+    {
+     "label": "B",
+     "text": "Cây được hỗ trợ hấp thụ nước và chất khoáng, còn nấm nhận các hợp chất hữu cơ từ cây."
+    },
+    {
+     "label": "C",
+     "text": "Cây và nấm cạnh tranh trực tiếp nguồn ánh sáng để quang hợp."
+    },
+    {
+     "label": "D",
+     "text": "Nấm sử dụng chất dinh dưỡng của cây và luôn gây bệnh cho cây."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn khảo sát riêng ảnh hưởng của việc giảm hoạt tính CKL khi hoạt tính RAM1 được duy trì ở mức 70%. Cặp dòng cây nào phù hợp nhất để thực hiện phép so sánh này?",
+   "code": "DRIVE50DE13KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01\nVAI TRÒ CỦA PROTEIN CKL TRONG MỐI QUAN HỆ CỘNG SINH GIỮA THỰC\nVẬT VÀ NẤM RỄ\nNấm rễ cộng sinh AM (arbuscular mycorrhizal fungi) có thể phát triển các cấu trúc phân nhánh bên trong tế bào vỏ rễ thực vật. Mối quan hệ này mang lại lợi ích cho cả hai bên: nấm hỗ trợ cây hấp thụ nước và các chất khoáng, đặc biệt là phosphorus, trong khi cây cung cấp các hợp chất hữu cơ cần thiết cho sự sinh trưởng của nấm. Việc tìm hiểu cơ chế trao đổi dinh dưỡng giữa cây và nấm có ý nghĩa đối với phát triển nông nghiệp bền vững.\nTheo nghiên cứu của Viện Boyce Thompson được công bố trên Science và giới thiệu trên\nTia Sáng, hai protein CKL1 và CKL2 có liên quan đến màng tế bào rễ, bao gồm màng thực vật bao quanh cấu trúc phân nhánh của nấm. Khác với các CDK tham gia điều hòa chu kỳ tế bào, hai protein này có vai trò kiểm soát quá trình cung cấp lipid từ cây sang nấm.\nKhi thiếu protein CKL, các gene liên quan đến vận chuyển lipid không được hoạt hóa bình thường, khiến nấm thiếu nguồn dinh dưỡng. Protein RAM2 tham gia con đường chuyển hóa lipid dưới sự điều phối của RAM1. Sự phối hợp giữa con đường CKL và con đường RAM1 cần thiết để duy trì nguồn lipid cung cấp cho nấm.\nXét bốn dòng cây giả định G0, G1, G2 và G3 được trồng trong cùng điều kiện. Mỗi dòng gồm 100 cây. Chỉ số vận chuyển lipid được quy ước bằng 100 ở dòng đối chứng G0. Tỉ lệ cộng sinh thành công biểu thị phần trăm số cây hình thành cấu trúc cộng sinh với nấm.\nLượng phosphorus hấp thụ trong bảng là lượng trung bình của mỗi cây cộng sinh thành công. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Hoạt tính của các con đường điều hòa lipid và hiệu quả cộng sinh ở bốn dòng cây giả định\nLượng\nHoạt tính\nHoạt tính Chỉ số vận Tỉ lệ cộng phosphorus Sinh khối\nRAM1\nDòng cây CKL tương chuyển sinh thành hấp thụ khô trung tương đối đối (%) lipid công (%) (mg/cây bình (g/cây)\n(%)\ncộng sinh)\nG0 100 100 100 90 12 20\nG1 60 100 80 85 15 21\nG2 100 70 90 80 17 22\nG3 60 70 45 50 8 12\nHình 1. So sánh chỉ số vận chuyển lipid và tỉ lệ cộng sinh thành công trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Mạng lưới ngầm: giải đoán động lực học của sự cộng sinh cây - nấm\" (30/01/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các dòng cây G0–G3, hoạt tính protein, chỉ số vận chuyển lipid, lượng phosphorus hấp thụ, sinh khối, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/mang-luoi-ngam-giai-doan-dong-luc-hoc-cua- su-cong-sinh-cay-nam/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Dòng cây giả định: Dòng | Hoạt tính CKL tương đối (%) | Hoạt tính RAM1 tương đối (%) | Chỉ số vận chuyển lipid | Tỉ lệ cộng sinh thành công (%) | Phosphorus hấp thụ (mg/cây cộng sinh) | Sinh khối khô trung bình (g/cây): G0 | 100 | 100 | 100 | 90 | 12 | 20; G1 | 60 | 100 | 80 | 85 | 15 | 21; G2 | 100 | 70 | 90 | 80 | 17 | 22; G3 | 60 | 70 | 45 | 50 | 8 | 12.] [Hình 1. Biểu đồ cột chỉ số vận chuyển lipid/tỉ lệ cộng sinh thành công (%): G0: 100/90; G1: 80/85; G2: 90/80; G3: 45/50.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "G0 và G1."
+    },
+    {
+     "label": "B",
+     "text": "G0 và G3."
+    },
+    {
+     "label": "C",
+     "text": "G1 và G2."
+    },
+    {
+     "label": "D",
+     "text": "G2 và G3."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE13KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01\nVAI TRÒ CỦA PROTEIN CKL TRONG MỐI QUAN HỆ CỘNG SINH GIỮA THỰC\nVẬT VÀ NẤM RỄ\nNấm rễ cộng sinh AM (arbuscular mycorrhizal fungi) có thể phát triển các cấu trúc phân nhánh bên trong tế bào vỏ rễ thực vật. Mối quan hệ này mang lại lợi ích cho cả hai bên: nấm hỗ trợ cây hấp thụ nước và các chất khoáng, đặc biệt là phosphorus, trong khi cây cung cấp các hợp chất hữu cơ cần thiết cho sự sinh trưởng của nấm. Việc tìm hiểu cơ chế trao đổi dinh dưỡng giữa cây và nấm có ý nghĩa đối với phát triển nông nghiệp bền vững.\nTheo nghiên cứu của Viện Boyce Thompson được công bố trên Science và giới thiệu trên\nTia Sáng, hai protein CKL1 và CKL2 có liên quan đến màng tế bào rễ, bao gồm màng thực vật bao quanh cấu trúc phân nhánh của nấm. Khác với các CDK tham gia điều hòa chu kỳ tế bào, hai protein này có vai trò kiểm soát quá trình cung cấp lipid từ cây sang nấm.\nKhi thiếu protein CKL, các gene liên quan đến vận chuyển lipid không được hoạt hóa bình thường, khiến nấm thiếu nguồn dinh dưỡng. Protein RAM2 tham gia con đường chuyển hóa lipid dưới sự điều phối của RAM1. Sự phối hợp giữa con đường CKL và con đường RAM1 cần thiết để duy trì nguồn lipid cung cấp cho nấm.\nXét bốn dòng cây giả định G0, G1, G2 và G3 được trồng trong cùng điều kiện. Mỗi dòng gồm 100 cây. Chỉ số vận chuyển lipid được quy ước bằng 100 ở dòng đối chứng G0. Tỉ lệ cộng sinh thành công biểu thị phần trăm số cây hình thành cấu trúc cộng sinh với nấm.\nLượng phosphorus hấp thụ trong bảng là lượng trung bình của mỗi cây cộng sinh thành công. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Hoạt tính của các con đường điều hòa lipid và hiệu quả cộng sinh ở bốn dòng cây giả định\nLượng\nHoạt tính\nHoạt tính Chỉ số vận Tỉ lệ cộng phosphorus Sinh khối\nRAM1\nDòng cây CKL tương chuyển sinh thành hấp thụ khô trung tương đối đối (%) lipid công (%) (mg/cây bình (g/cây)\n(%)\ncộng sinh)\nG0 100 100 100 90 12 20\nG1 60 100 80 85 15 21\nG2 100 70 90 80 17 22\nG3 60 70 45 50 8 12\nHình 1. So sánh chỉ số vận chuyển lipid và tỉ lệ cộng sinh thành công trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Mạng lưới ngầm: giải đoán động lực học của sự cộng sinh cây - nấm\" (30/01/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các dòng cây G0–G3, hoạt tính protein, chỉ số vận chuyển lipid, lượng phosphorus hấp thụ, sinh khối, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/mang-luoi-ngam-giai-doan-dong-luc-hoc-cua- su-cong-sinh-cay-nam/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Dòng cây giả định: Dòng | Hoạt tính CKL tương đối (%) | Hoạt tính RAM1 tương đối (%) | Chỉ số vận chuyển lipid | Tỉ lệ cộng sinh thành công (%) | Phosphorus hấp thụ (mg/cây cộng sinh) | Sinh khối khô trung bình (g/cây): G0 | 100 | 100 | 100 | 90 | 12 | 20; G1 | 60 | 100 | 80 | 85 | 15 | 21; G2 | 100 | 70 | 90 | 80 | 17 | 22; G3 | 60 | 70 | 45 | 50 | 8 | 12.] [Hình 1. Biểu đồ cột chỉ số vận chuyển lipid/tỉ lệ cộng sinh thành công (%): G0: 100/90; G1: 80/85; G2: 90/80; G3: 45/50.]",
+   "statements": [
+    "a) Khi quá trình cung cấp lipid từ cây sang nấm bị hạn chế, sự phát triển của nấm cộng sinh có thể bị ảnh hưởng.",
+    "b) Dòng G0 có tỉ lệ cộng sinh thành công cao nhất nên lượng phosphorus hấp thụ trung bình trên mỗi cây cộng sinh cũng cao nhất.",
+    "c) Nếu gộp 100 cây của G0 và 100 cây của G3, tỉ lệ cộng sinh thành công chung bằng 70%.",
+    "d) So với G0, sinh khối khô trung bình của G3 giảm 60%."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Dòng G1 có tỉ lệ cộng sinh thành công cao hơn G2, nhưng mỗi cây cộng sinh của G2 hấp thụ nhiều phosphorus hơn. Nếu chỉ tính lượng phosphorus hấp thụ của những cây cộng sinh thành công, tổng lượng phosphorus của G2 lớn hơn G1 bao nhiêu?",
+   "code": "DRIVE50DE13KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01\nVAI TRÒ CỦA PROTEIN CKL TRONG MỐI QUAN HỆ CỘNG SINH GIỮA THỰC\nVẬT VÀ NẤM RỄ\nNấm rễ cộng sinh AM (arbuscular mycorrhizal fungi) có thể phát triển các cấu trúc phân nhánh bên trong tế bào vỏ rễ thực vật. Mối quan hệ này mang lại lợi ích cho cả hai bên: nấm hỗ trợ cây hấp thụ nước và các chất khoáng, đặc biệt là phosphorus, trong khi cây cung cấp các hợp chất hữu cơ cần thiết cho sự sinh trưởng của nấm. Việc tìm hiểu cơ chế trao đổi dinh dưỡng giữa cây và nấm có ý nghĩa đối với phát triển nông nghiệp bền vững.\nTheo nghiên cứu của Viện Boyce Thompson được công bố trên Science và giới thiệu trên\nTia Sáng, hai protein CKL1 và CKL2 có liên quan đến màng tế bào rễ, bao gồm màng thực vật bao quanh cấu trúc phân nhánh của nấm. Khác với các CDK tham gia điều hòa chu kỳ tế bào, hai protein này có vai trò kiểm soát quá trình cung cấp lipid từ cây sang nấm.\nKhi thiếu protein CKL, các gene liên quan đến vận chuyển lipid không được hoạt hóa bình thường, khiến nấm thiếu nguồn dinh dưỡng. Protein RAM2 tham gia con đường chuyển hóa lipid dưới sự điều phối của RAM1. Sự phối hợp giữa con đường CKL và con đường RAM1 cần thiết để duy trì nguồn lipid cung cấp cho nấm.\nXét bốn dòng cây giả định G0, G1, G2 và G3 được trồng trong cùng điều kiện. Mỗi dòng gồm 100 cây. Chỉ số vận chuyển lipid được quy ước bằng 100 ở dòng đối chứng G0. Tỉ lệ cộng sinh thành công biểu thị phần trăm số cây hình thành cấu trúc cộng sinh với nấm.\nLượng phosphorus hấp thụ trong bảng là lượng trung bình của mỗi cây cộng sinh thành công. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Hoạt tính của các con đường điều hòa lipid và hiệu quả cộng sinh ở bốn dòng cây giả định\nLượng\nHoạt tính\nHoạt tính Chỉ số vận Tỉ lệ cộng phosphorus Sinh khối\nRAM1\nDòng cây CKL tương chuyển sinh thành hấp thụ khô trung tương đối đối (%) lipid công (%) (mg/cây bình (g/cây)\n(%)\ncộng sinh)\nG0 100 100 100 90 12 20\nG1 60 100 80 85 15 21\nG2 100 70 90 80 17 22\nG3 60 70 45 50 8 12\nHình 1. So sánh chỉ số vận chuyển lipid và tỉ lệ cộng sinh thành công trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Mạng lưới ngầm: giải đoán động lực học của sự cộng sinh cây - nấm\" (30/01/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các dòng cây G0–G3, hoạt tính protein, chỉ số vận chuyển lipid, lượng phosphorus hấp thụ, sinh khối, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/mang-luoi-ngam-giai-doan-dong-luc-hoc-cua- su-cong-sinh-cay-nam/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Dòng cây giả định: Dòng | Hoạt tính CKL tương đối (%) | Hoạt tính RAM1 tương đối (%) | Chỉ số vận chuyển lipid | Tỉ lệ cộng sinh thành công (%) | Phosphorus hấp thụ (mg/cây cộng sinh) | Sinh khối khô trung bình (g/cây): G0 | 100 | 100 | 100 | 90 | 12 | 20; G1 | 60 | 100 | 80 | 85 | 15 | 21; G2 | 100 | 70 | 90 | 80 | 17 | 22; G3 | 60 | 70 | 45 | 50 | 8 | 12.] [Hình 1. Biểu đồ cột chỉ số vận chuyển lipid/tỉ lệ cộng sinh thành công (%): G0: 100/90; G1: 80/85; G2: 90/80; G3: 45/50.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "85 mg."
+    },
+    {
+     "label": "B",
+     "text": "200 mg."
+    },
+    {
+     "label": "C",
+     "text": "75 mg."
+    },
+    {
+     "label": "D",
+     "text": "160 mg."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Giả sử ảnh hưởng của việc giảm hoạt tính CKL và RAM1 lên chỉ số vận chuyển lipid có tính cộng gộp. Theo giả thiết này, mức giảm chỉ số khi cả hai con đường cùng suy giảm bằng tổng mức giảm khi từng con đường suy giảm riêng biệt so với G0. Kết quả nào sau đây phù hợp với Bảng 1?",
+   "code": "DRIVE50DE13KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01\nVAI TRÒ CỦA PROTEIN CKL TRONG MỐI QUAN HỆ CỘNG SINH GIỮA THỰC\nVẬT VÀ NẤM RỄ\nNấm rễ cộng sinh AM (arbuscular mycorrhizal fungi) có thể phát triển các cấu trúc phân nhánh bên trong tế bào vỏ rễ thực vật. Mối quan hệ này mang lại lợi ích cho cả hai bên: nấm hỗ trợ cây hấp thụ nước và các chất khoáng, đặc biệt là phosphorus, trong khi cây cung cấp các hợp chất hữu cơ cần thiết cho sự sinh trưởng của nấm. Việc tìm hiểu cơ chế trao đổi dinh dưỡng giữa cây và nấm có ý nghĩa đối với phát triển nông nghiệp bền vững.\nTheo nghiên cứu của Viện Boyce Thompson được công bố trên Science và giới thiệu trên\nTia Sáng, hai protein CKL1 và CKL2 có liên quan đến màng tế bào rễ, bao gồm màng thực vật bao quanh cấu trúc phân nhánh của nấm. Khác với các CDK tham gia điều hòa chu kỳ tế bào, hai protein này có vai trò kiểm soát quá trình cung cấp lipid từ cây sang nấm.\nKhi thiếu protein CKL, các gene liên quan đến vận chuyển lipid không được hoạt hóa bình thường, khiến nấm thiếu nguồn dinh dưỡng. Protein RAM2 tham gia con đường chuyển hóa lipid dưới sự điều phối của RAM1. Sự phối hợp giữa con đường CKL và con đường RAM1 cần thiết để duy trì nguồn lipid cung cấp cho nấm.\nXét bốn dòng cây giả định G0, G1, G2 và G3 được trồng trong cùng điều kiện. Mỗi dòng gồm 100 cây. Chỉ số vận chuyển lipid được quy ước bằng 100 ở dòng đối chứng G0. Tỉ lệ cộng sinh thành công biểu thị phần trăm số cây hình thành cấu trúc cộng sinh với nấm.\nLượng phosphorus hấp thụ trong bảng là lượng trung bình của mỗi cây cộng sinh thành công. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 1. Hoạt tính của các con đường điều hòa lipid và hiệu quả cộng sinh ở bốn dòng cây giả định\nLượng\nHoạt tính\nHoạt tính Chỉ số vận Tỉ lệ cộng phosphorus Sinh khối\nRAM1\nDòng cây CKL tương chuyển sinh thành hấp thụ khô trung tương đối đối (%) lipid công (%) (mg/cây bình (g/cây)\n(%)\ncộng sinh)\nG0 100 100 100 90 12 20\nG1 60 100 80 85 15 21\nG2 100 70 90 80 17 22\nG3 60 70 45 50 8 12\nHình 1. So sánh chỉ số vận chuyển lipid và tỉ lệ cộng sinh thành công trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Mạng lưới ngầm: giải đoán động lực học của sự cộng sinh cây - nấm\" (30/01/2024). Ngữ liệu được biên soạn lại từ thông tin nguồn; các dòng cây G0–G3, hoạt tính protein, chỉ số vận chuyển lipid, lượng phosphorus hấp thụ, sinh khối, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\nhttps://tiasang.com.vn/khoa-hoc-cong-nghe/mang-luoi-ngam-giai-doan-dong-luc-hoc-cua- su-cong-sinh-cay-nam/\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 1. Dòng cây giả định: Dòng | Hoạt tính CKL tương đối (%) | Hoạt tính RAM1 tương đối (%) | Chỉ số vận chuyển lipid | Tỉ lệ cộng sinh thành công (%) | Phosphorus hấp thụ (mg/cây cộng sinh) | Sinh khối khô trung bình (g/cây): G0 | 100 | 100 | 100 | 90 | 12 | 20; G1 | 60 | 100 | 80 | 85 | 15 | 21; G2 | 100 | 70 | 90 | 80 | 17 | 22; G3 | 60 | 70 | 45 | 50 | 8 | 12.] [Hình 1. Biểu đồ cột chỉ số vận chuyển lipid/tỉ lệ cộng sinh thành công (%): G0: 100/90; G1: 80/85; G2: 90/80; G3: 45/50.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ số dự đoán của G3 bằng 45, trùng với giá trị quan sát."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ số dự đoán của G3 bằng 30, thấp hơn giá trị quan sát 15 đơn vị."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ số dự đoán của G3 bằng 70, cao hơn giá trị quan sát 25 đơn vị."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ số dự đoán của G3 bằng 80, cao hơn giá trị quan sát 35 đơn vị."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Đặc điểm nào của tế bào gốc là cơ sở để các nhà khoa học tạo ra những cấu trúc giống ruột trong môi trường nuôi cấy?",
+   "code": "DRIVE50DE13KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02\nSỰ BIỆT HÓA CỦA TẾ BÀO GỐC VÀ KHẢ NĂNG HÌNH THÀNH CẤU TRÚC\nGIỐNG RUỘT\nTế bào gốc có khả năng tự tái tạo và biệt hóa thành những loại tế bào chuyên hóa trong điều kiện thích hợp. Việc tìm hiểu các con đường biệt hóa giúp giải thích quá trình hình thành mô và cơ quan trong phát triển phôi, đồng thời mở ra khả năng tạo vật liệu sinh học phục vụ nghiên cứu bệnh và thử nghiệm thuốc.\nTheo nghiên cứu của Đại học Copenhagen được công bố trên Nature Cell Biology và giới thiệu trên Tia Sáng, nhóm nghiên cứu thuộc trung tâm reNEW do Giáo sư Joshua Brickman tham gia dẫn dắt đã phát hiện một con đường phát triển mới, qua đó các tế bào nội bì ngoại phôi có thể đóng góp vào quá trình hình thành ruột. Nhóm hợp tác với Viện Niels Bohr để phát triển công cụ tính toán hỗ trợ so sánh các cụm tế bào và nhận diện những trạng thái biệt hóa khác nhau.\nCác nhà khoa học đã nuôi cấy tế bào gốc và tạo ra những cấu trúc giống ruột trong đĩa nuôi cấy. Một con đường biệt hóa từ phần khác của phôi cũng có thể tạo cấu trúc tương tự, nhưng các tế bào thu được chưa hoàn thiện đầy đủ chức năng. Vì vậy, việc đánh giá tế bào biệt hóa cần kết hợp đặc điểm hình thái, dấu ấn phân tử và khả năng thực hiện chức năng sinh học.\nXét bốn quy trình nuôi cấy giả định P, Q, R và S. Mỗi quy trình bắt đầu với 10000 tế bào gốc. Tỉ lệ sống được tính trên số tế bào ban đầu; tỉ lệ biệt hóa được tính trên số tế bào còn sống; tỉ lệ hoàn thiện chức năng được tính trên số tế bào đã biệt hóa. Giả sử không xảy ra sự tăng số lượng tế bào do phân chia trong thời gian khảo sát. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 2. Hiệu quả nuôi cấy và biệt hóa tế bào gốc trong bốn quy trình giả định\nTỉ lệ biệt hóa\nTỉ lệ hoàn\nTỉ lệ tế bào thành tế bào Thời gian nuôi Chi phí (đơn\nQuy trình thiện chức\nsống (%) mang dấu ấn cấy (ngày) vị)\nnăng (%)\nruột (%)\nP 90 80 65 12 4\nQ 85 90 80 14 6\nR 95 90 90 16 9\nS 90 85 70 13 5\nHình 2. So sánh số tế bào đã biệt hóa và số tế bào hoàn thiện chức năng trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Phương pháp mới tạo ra ruột từ tế bào gốc\" (26/06/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các quy trình P–S, số lượng tế bào, tỉ lệ sống, biệt hóa, hoàn thiện chức năng, thời gian, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Copenhagen.\nhttps://tiasang.com.vn/phuong-phap-moi-tao-ra-ruot-tu-te-bao-goc-4970591.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Quy trình giả định: Quy trình | Tỉ lệ tế bào sống (%) | Tỉ lệ biệt hóa thành tế bào mang dấu ấn ruột (%) | Tỉ lệ hoàn thiện chức năng (%) | Thời gian nuôi cấy (ngày) | Chi phí (đơn vị): P | 90 | 80 | 65 | 12 | 4; Q | 85 | 90 | 80 | 14 | 6; R | 95 | 90 | 90 | 16 | 9; S | 90 | 85 | 70 | 13 | 5.] [Hình 2. Biểu đồ cột số tế bào đã biệt hóa/hoàn thiện chức năng từ 10000 tế bào gốc: P: 7200/4680; Q: 7650/6120; R: 8550/7695; S: 7650/5355.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có khả năng biệt hóa thành các tế bào chuyên hóa khi nhận được tín hiệu thích hợp."
+    },
+    {
+     "label": "B",
+     "text": "Có khả năng tạo ra cơ quan hoàn chỉnh mà không cần điều kiện nuôi cấy phù hợp."
+    },
+    {
+     "label": "C",
+     "text": "Không có khả năng thay đổi đặc điểm hình thái và chức năng."
+    },
+    {
+     "label": "D",
+     "text": "Có khả năng thực hiện mọi chức năng của tất cả các loại tế bào ngay từ đầu."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 2 và Hình 2, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE13KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02\nSỰ BIỆT HÓA CỦA TẾ BÀO GỐC VÀ KHẢ NĂNG HÌNH THÀNH CẤU TRÚC\nGIỐNG RUỘT\nTế bào gốc có khả năng tự tái tạo và biệt hóa thành những loại tế bào chuyên hóa trong điều kiện thích hợp. Việc tìm hiểu các con đường biệt hóa giúp giải thích quá trình hình thành mô và cơ quan trong phát triển phôi, đồng thời mở ra khả năng tạo vật liệu sinh học phục vụ nghiên cứu bệnh và thử nghiệm thuốc.\nTheo nghiên cứu của Đại học Copenhagen được công bố trên Nature Cell Biology và giới thiệu trên Tia Sáng, nhóm nghiên cứu thuộc trung tâm reNEW do Giáo sư Joshua Brickman tham gia dẫn dắt đã phát hiện một con đường phát triển mới, qua đó các tế bào nội bì ngoại phôi có thể đóng góp vào quá trình hình thành ruột. Nhóm hợp tác với Viện Niels Bohr để phát triển công cụ tính toán hỗ trợ so sánh các cụm tế bào và nhận diện những trạng thái biệt hóa khác nhau.\nCác nhà khoa học đã nuôi cấy tế bào gốc và tạo ra những cấu trúc giống ruột trong đĩa nuôi cấy. Một con đường biệt hóa từ phần khác của phôi cũng có thể tạo cấu trúc tương tự, nhưng các tế bào thu được chưa hoàn thiện đầy đủ chức năng. Vì vậy, việc đánh giá tế bào biệt hóa cần kết hợp đặc điểm hình thái, dấu ấn phân tử và khả năng thực hiện chức năng sinh học.\nXét bốn quy trình nuôi cấy giả định P, Q, R và S. Mỗi quy trình bắt đầu với 10000 tế bào gốc. Tỉ lệ sống được tính trên số tế bào ban đầu; tỉ lệ biệt hóa được tính trên số tế bào còn sống; tỉ lệ hoàn thiện chức năng được tính trên số tế bào đã biệt hóa. Giả sử không xảy ra sự tăng số lượng tế bào do phân chia trong thời gian khảo sát. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 2. Hiệu quả nuôi cấy và biệt hóa tế bào gốc trong bốn quy trình giả định\nTỉ lệ biệt hóa\nTỉ lệ hoàn\nTỉ lệ tế bào thành tế bào Thời gian nuôi Chi phí (đơn\nQuy trình thiện chức\nsống (%) mang dấu ấn cấy (ngày) vị)\nnăng (%)\nruột (%)\nP 90 80 65 12 4\nQ 85 90 80 14 6\nR 95 90 90 16 9\nS 90 85 70 13 5\nHình 2. So sánh số tế bào đã biệt hóa và số tế bào hoàn thiện chức năng trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Phương pháp mới tạo ra ruột từ tế bào gốc\" (26/06/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các quy trình P–S, số lượng tế bào, tỉ lệ sống, biệt hóa, hoàn thiện chức năng, thời gian, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Copenhagen.\nhttps://tiasang.com.vn/phuong-phap-moi-tao-ra-ruot-tu-te-bao-goc-4970591.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Quy trình giả định: Quy trình | Tỉ lệ tế bào sống (%) | Tỉ lệ biệt hóa thành tế bào mang dấu ấn ruột (%) | Tỉ lệ hoàn thiện chức năng (%) | Thời gian nuôi cấy (ngày) | Chi phí (đơn vị): P | 90 | 80 | 65 | 12 | 4; Q | 85 | 90 | 80 | 14 | 6; R | 95 | 90 | 90 | 16 | 9; S | 90 | 85 | 70 | 13 | 5.] [Hình 2. Biểu đồ cột số tế bào đã biệt hóa/hoàn thiện chức năng từ 10000 tế bào gốc: P: 7200/4680; Q: 7650/6120; R: 8550/7695; S: 7650/5355.]",
+   "statements": [
+    "a) Hai quy trình Q và S tạo ra cùng số lượng tế bào đã biệt hóa nhưng số lượng tế bào hoàn thiện chức năng khác nhau.",
+    "b) Quy trình P có 8000 tế bào đã biệt hóa vì tỉ lệ biệt hóa bằng 80%.",
+    "c) Trong số 8550 tế bào đã biệt hóa của quy trình R, có 855 tế bào chưa hoàn thiện chức năng.",
+    "d) Chỉ cần tế bào có hình thái giống tế bào ruột là đủ để khẳng định chúng thực hiện đầy đủ chức năng sinh học của tế bào ruột."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một nhóm nghiên cứu thực hiện quy trình P với 10000 tế bào gốc ban đầu. Nhóm muốn xác định số tế bào bị loại khỏi nhóm đạt yêu cầu ở từng giai đoạn nuôi cấy. Kéo các thẻ số thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu.\n(1) Số tế bào không sống sót trong quá trình nuôi cấy là [[1]] tế bào.\n(2) Số tế bào còn sống nhưng chưa biệt hóa thành tế bào mang dấu ấn ruột là [[2]] tế bào.\n(3) Số tế bào đã biệt hóa nhưng chưa hoàn thiện chức năng là [[3]] tế bào.",
+   "code": "DRIVE50DE13KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02\nSỰ BIỆT HÓA CỦA TẾ BÀO GỐC VÀ KHẢ NĂNG HÌNH THÀNH CẤU TRÚC\nGIỐNG RUỘT\nTế bào gốc có khả năng tự tái tạo và biệt hóa thành những loại tế bào chuyên hóa trong điều kiện thích hợp. Việc tìm hiểu các con đường biệt hóa giúp giải thích quá trình hình thành mô và cơ quan trong phát triển phôi, đồng thời mở ra khả năng tạo vật liệu sinh học phục vụ nghiên cứu bệnh và thử nghiệm thuốc.\nTheo nghiên cứu của Đại học Copenhagen được công bố trên Nature Cell Biology và giới thiệu trên Tia Sáng, nhóm nghiên cứu thuộc trung tâm reNEW do Giáo sư Joshua Brickman tham gia dẫn dắt đã phát hiện một con đường phát triển mới, qua đó các tế bào nội bì ngoại phôi có thể đóng góp vào quá trình hình thành ruột. Nhóm hợp tác với Viện Niels Bohr để phát triển công cụ tính toán hỗ trợ so sánh các cụm tế bào và nhận diện những trạng thái biệt hóa khác nhau.\nCác nhà khoa học đã nuôi cấy tế bào gốc và tạo ra những cấu trúc giống ruột trong đĩa nuôi cấy. Một con đường biệt hóa từ phần khác của phôi cũng có thể tạo cấu trúc tương tự, nhưng các tế bào thu được chưa hoàn thiện đầy đủ chức năng. Vì vậy, việc đánh giá tế bào biệt hóa cần kết hợp đặc điểm hình thái, dấu ấn phân tử và khả năng thực hiện chức năng sinh học.\nXét bốn quy trình nuôi cấy giả định P, Q, R và S. Mỗi quy trình bắt đầu với 10000 tế bào gốc. Tỉ lệ sống được tính trên số tế bào ban đầu; tỉ lệ biệt hóa được tính trên số tế bào còn sống; tỉ lệ hoàn thiện chức năng được tính trên số tế bào đã biệt hóa. Giả sử không xảy ra sự tăng số lượng tế bào do phân chia trong thời gian khảo sát. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 2. Hiệu quả nuôi cấy và biệt hóa tế bào gốc trong bốn quy trình giả định\nTỉ lệ biệt hóa\nTỉ lệ hoàn\nTỉ lệ tế bào thành tế bào Thời gian nuôi Chi phí (đơn\nQuy trình thiện chức\nsống (%) mang dấu ấn cấy (ngày) vị)\nnăng (%)\nruột (%)\nP 90 80 65 12 4\nQ 85 90 80 14 6\nR 95 90 90 16 9\nS 90 85 70 13 5\nHình 2. So sánh số tế bào đã biệt hóa và số tế bào hoàn thiện chức năng trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Phương pháp mới tạo ra ruột từ tế bào gốc\" (26/06/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các quy trình P–S, số lượng tế bào, tỉ lệ sống, biệt hóa, hoàn thiện chức năng, thời gian, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Copenhagen.\nhttps://tiasang.com.vn/phuong-phap-moi-tao-ra-ruot-tu-te-bao-goc-4970591.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Quy trình giả định: Quy trình | Tỉ lệ tế bào sống (%) | Tỉ lệ biệt hóa thành tế bào mang dấu ấn ruột (%) | Tỉ lệ hoàn thiện chức năng (%) | Thời gian nuôi cấy (ngày) | Chi phí (đơn vị): P | 90 | 80 | 65 | 12 | 4; Q | 85 | 90 | 80 | 14 | 6; R | 95 | 90 | 90 | 16 | 9; S | 90 | 85 | 70 | 13 | 5.] [Hình 2. Biểu đồ cột số tế bào đã biệt hóa/hoàn thiện chức năng từ 10000 tế bào gốc: P: 7200/4680; Q: 7650/6120; R: 8550/7695; S: 7650/5355.]",
+   "bank": [
+    "2520",
+    "1800",
+    "2000",
+    "1000"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phòng thí nghiệm muốn so sánh hiệu quả của hai quy trình Q và S khi sử dụng cùng ngân sách 30 đơn vị. Mỗi mẻ bắt đầu với 10000 tế bào gốc và có các thông số như Bảng 2. Nếu toàn bộ ngân sách được sử dụng cho một quy trình duy nhất và các mẻ nuôi cấy có hiệu quả như nhau, nhận định nào đúng về tổng số tế bào hoàn thiện chức năng thu được?",
+   "code": "DRIVE50DE13KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02\nSỰ BIỆT HÓA CỦA TẾ BÀO GỐC VÀ KHẢ NĂNG HÌNH THÀNH CẤU TRÚC\nGIỐNG RUỘT\nTế bào gốc có khả năng tự tái tạo và biệt hóa thành những loại tế bào chuyên hóa trong điều kiện thích hợp. Việc tìm hiểu các con đường biệt hóa giúp giải thích quá trình hình thành mô và cơ quan trong phát triển phôi, đồng thời mở ra khả năng tạo vật liệu sinh học phục vụ nghiên cứu bệnh và thử nghiệm thuốc.\nTheo nghiên cứu của Đại học Copenhagen được công bố trên Nature Cell Biology và giới thiệu trên Tia Sáng, nhóm nghiên cứu thuộc trung tâm reNEW do Giáo sư Joshua Brickman tham gia dẫn dắt đã phát hiện một con đường phát triển mới, qua đó các tế bào nội bì ngoại phôi có thể đóng góp vào quá trình hình thành ruột. Nhóm hợp tác với Viện Niels Bohr để phát triển công cụ tính toán hỗ trợ so sánh các cụm tế bào và nhận diện những trạng thái biệt hóa khác nhau.\nCác nhà khoa học đã nuôi cấy tế bào gốc và tạo ra những cấu trúc giống ruột trong đĩa nuôi cấy. Một con đường biệt hóa từ phần khác của phôi cũng có thể tạo cấu trúc tương tự, nhưng các tế bào thu được chưa hoàn thiện đầy đủ chức năng. Vì vậy, việc đánh giá tế bào biệt hóa cần kết hợp đặc điểm hình thái, dấu ấn phân tử và khả năng thực hiện chức năng sinh học.\nXét bốn quy trình nuôi cấy giả định P, Q, R và S. Mỗi quy trình bắt đầu với 10000 tế bào gốc. Tỉ lệ sống được tính trên số tế bào ban đầu; tỉ lệ biệt hóa được tính trên số tế bào còn sống; tỉ lệ hoàn thiện chức năng được tính trên số tế bào đã biệt hóa. Giả sử không xảy ra sự tăng số lượng tế bào do phân chia trong thời gian khảo sát. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 2. Hiệu quả nuôi cấy và biệt hóa tế bào gốc trong bốn quy trình giả định\nTỉ lệ biệt hóa\nTỉ lệ hoàn\nTỉ lệ tế bào thành tế bào Thời gian nuôi Chi phí (đơn\nQuy trình thiện chức\nsống (%) mang dấu ấn cấy (ngày) vị)\nnăng (%)\nruột (%)\nP 90 80 65 12 4\nQ 85 90 80 14 6\nR 95 90 90 16 9\nS 90 85 70 13 5\nHình 2. So sánh số tế bào đã biệt hóa và số tế bào hoàn thiện chức năng trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Phương pháp mới tạo ra ruột từ tế bào gốc\" (26/06/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các quy trình P–S, số lượng tế bào, tỉ lệ sống, biệt hóa, hoàn thiện chức năng, thời gian, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Copenhagen.\nhttps://tiasang.com.vn/phuong-phap-moi-tao-ra-ruot-tu-te-bao-goc-4970591.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Quy trình giả định: Quy trình | Tỉ lệ tế bào sống (%) | Tỉ lệ biệt hóa thành tế bào mang dấu ấn ruột (%) | Tỉ lệ hoàn thiện chức năng (%) | Thời gian nuôi cấy (ngày) | Chi phí (đơn vị): P | 90 | 80 | 65 | 12 | 4; Q | 85 | 90 | 80 | 14 | 6; R | 95 | 90 | 90 | 16 | 9; S | 90 | 85 | 70 | 13 | 5.] [Hình 2. Biểu đồ cột số tế bào đã biệt hóa/hoàn thiện chức năng từ 10000 tế bào gốc: P: 7200/4680; Q: 7650/6120; R: 8550/7695; S: 7650/5355.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quy trình Q tạo ra nhiều hơn S 765 tế bào."
+    },
+    {
+     "label": "B",
+     "text": "Quy trình S tạo ra nhiều hơn Q 1530 tế bào."
+    },
+    {
+     "label": "C",
+     "text": "Hai quy trình tạo ra số tế bào hoàn thiện chức năng bằng nhau."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình Q tạo ra nhiều hơn S 1530 tế bào."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phòng thí nghiệm cần lựa chọn một quy trình nuôi cấy trong Bảng 2. Quy trình được chọn phải đồng thời đáp ứng ba điều kiện: (1) có ít nhất 5000 tế bào hoàn thiện chức năng; (2) tỉ lệ tế bào hoàn thiện chức năng trên tổng số tế bào còn sống không nhỏ hơn 70%; (3) chi phí không vượt quá 7 đơn vị. Mỗi mẻ bắt đầu với 10000 tế bào gốc. Quy trình nào đáp ứng đầy đủ cả ba điều kiện?",
+   "code": "DRIVE50DE13KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02\nSỰ BIỆT HÓA CỦA TẾ BÀO GỐC VÀ KHẢ NĂNG HÌNH THÀNH CẤU TRÚC\nGIỐNG RUỘT\nTế bào gốc có khả năng tự tái tạo và biệt hóa thành những loại tế bào chuyên hóa trong điều kiện thích hợp. Việc tìm hiểu các con đường biệt hóa giúp giải thích quá trình hình thành mô và cơ quan trong phát triển phôi, đồng thời mở ra khả năng tạo vật liệu sinh học phục vụ nghiên cứu bệnh và thử nghiệm thuốc.\nTheo nghiên cứu của Đại học Copenhagen được công bố trên Nature Cell Biology và giới thiệu trên Tia Sáng, nhóm nghiên cứu thuộc trung tâm reNEW do Giáo sư Joshua Brickman tham gia dẫn dắt đã phát hiện một con đường phát triển mới, qua đó các tế bào nội bì ngoại phôi có thể đóng góp vào quá trình hình thành ruột. Nhóm hợp tác với Viện Niels Bohr để phát triển công cụ tính toán hỗ trợ so sánh các cụm tế bào và nhận diện những trạng thái biệt hóa khác nhau.\nCác nhà khoa học đã nuôi cấy tế bào gốc và tạo ra những cấu trúc giống ruột trong đĩa nuôi cấy. Một con đường biệt hóa từ phần khác của phôi cũng có thể tạo cấu trúc tương tự, nhưng các tế bào thu được chưa hoàn thiện đầy đủ chức năng. Vì vậy, việc đánh giá tế bào biệt hóa cần kết hợp đặc điểm hình thái, dấu ấn phân tử và khả năng thực hiện chức năng sinh học.\nXét bốn quy trình nuôi cấy giả định P, Q, R và S. Mỗi quy trình bắt đầu với 10000 tế bào gốc. Tỉ lệ sống được tính trên số tế bào ban đầu; tỉ lệ biệt hóa được tính trên số tế bào còn sống; tỉ lệ hoàn thiện chức năng được tính trên số tế bào đã biệt hóa. Giả sử không xảy ra sự tăng số lượng tế bào do phân chia trong thời gian khảo sát. Toàn bộ số liệu dưới đây là giả định của ILP.\nBảng 2. Hiệu quả nuôi cấy và biệt hóa tế bào gốc trong bốn quy trình giả định\nTỉ lệ biệt hóa\nTỉ lệ hoàn\nTỉ lệ tế bào thành tế bào Thời gian nuôi Chi phí (đơn\nQuy trình thiện chức\nsống (%) mang dấu ấn cấy (ngày) vị)\nnăng (%)\nruột (%)\nP 90 80 65 12 4\nQ 85 90 80 14 6\nR 95 90 90 16 9\nS 90 85 70 13 5\nHình 2. So sánh số tế bào đã biệt hóa và số tế bào hoàn thiện chức năng trong mô hình giả định\nNguồn tham khảo: Tia Sáng: \"Phương pháp mới tạo ra ruột từ tế bào gốc\" (26/06/2022). Ngữ liệu được biên soạn lại từ thông tin nguồn; các quy trình P–S, số lượng tế bào, tỉ lệ sống, biệt hóa, hoàn thiện chức năng, thời gian, chi phí, bảng và biểu đồ là giả định của ILP, không phải kết quả thực nghiệm của Đại học Copenhagen.\nhttps://tiasang.com.vn/phuong-phap-moi-tao-ra-ruot-tu-te-bao-goc-4970591.html\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\n[Bảng 2. Quy trình giả định: Quy trình | Tỉ lệ tế bào sống (%) | Tỉ lệ biệt hóa thành tế bào mang dấu ấn ruột (%) | Tỉ lệ hoàn thiện chức năng (%) | Thời gian nuôi cấy (ngày) | Chi phí (đơn vị): P | 90 | 80 | 65 | 12 | 4; Q | 85 | 90 | 80 | 14 | 6; R | 95 | 90 | 90 | 16 | 9; S | 90 | 85 | 70 | 13 | 5.] [Hình 2. Biểu đồ cột số tế bào đã biệt hóa/hoàn thiện chức năng từ 10000 tế bào gốc: P: 7200/4680; Q: 7650/6120; R: 8550/7695; S: 7650/5355.]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quy trình R."
+    },
+    {
+     "label": "B",
+     "text": "Quy trình P."
+    },
+    {
+     "label": "C",
+     "text": "Quy trình S."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình Q."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de13khoahoc",
+  "short_code": "DRIVE50DE13KHOAHOC",
+  "title": "Drive TSA Đề 13 (ILP) — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "18,18 MN/m",
+     "10%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "Chế độ B",
+     "Chế độ A"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "(B) 2H+ + 2e− → H2",
+     "(A) 2H2O → O2 + 4H+ + 4e−",
+     "(D) 2H2O → 2H2 + O2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "1000",
+     "1800",
+     "2520"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Bản sao số dùng dữ liệu cảm biến đối chiếu mô hình tính toán để phát hiện thay đổi cần kiểm tra; sai lệch còn có thể do môi trường/thiết bị nên không thay thế hoàn toàn kiểm định. Khớp đáp án nguồn B.",
+  "2": "k=F/δ=80×10^3/(5,00×10^-3)=16,0 MN/m (20,0 là tham chiếu). Khớp đáp án nguồn D.",
+  "3": "k tham chiếu 20,0, k trước 16,0 MN/m; giảm (20−16)/20=20%. Khớp đáp án nguồn A.",
+  "4": "k sau=80×10^3/(4,40×10^-3)≈18,18 MN/m; chênh võng (4,40−4,00)/4,00=10%. Khớp lời giải nguồn.",
+  "5": "a) Đúng: W=½·80×10^3·5×10^-3=200 J. b) Sai: W sau=176 J, giảm 12%. c) Đúng: ở 40 kN W=50 J, 200/50=4. d) Sai: k sau≈18,18<20 MN/m. Khớp đáp án nguồn Đ|S|Đ|S.",
+  "6": "Điện năng phụ thuộc cột áp, lưu lượng, hiệu suất và thời gian; hiệu suất <100%. Khớp đáp án nguồn D.",
+  "7": "P_tl=1000·10·0,30·8=24 kW; P_điện=24/0,75=32 kW. Khớp đáp án nguồn C.",
+  "8": "V_A=10800, V_B=8640 m3; (10800−8640)/8640=25%. Khớp đáp án nguồn B.",
+  "9": "Điện năng A/B/C=320/300/400 kWh nên B nhỏ nhất; điện năng riêng ≈0,02963/0,03472/0,05556 kWh/m3 nên A nhỏ nhất. Khớp lời giải nguồn.",
+  "10": "Thiếu 10800−8640=2160 m3, C cần 2,40 h; điện năng 50·6+50·2,40=420 kWh so với 320 kWh, tăng 31,25%. Khớp đáp án nguồn A.",
+  "11": "Lực cản góp phần giảm tốc nhưng năng lượng tiêu hao do nó không thu hồi; chuyển động đều vẫn cần năng lượng thắng lực cản. Khớp đáp án nguồn C.",
+  "12": "a_Y=(216−36)/360=0,50 m/s2 (kN/t); t=30/0,5=60 s; s=30^2/(2·0,5)=900 m. Khớp đáp án nguồn D.",
+  "13": "E_cấp=(240·900+40·3000)/(1000·0,80)=420 MJ; E_thu=0,50·160·900/1000=72 MJ; ròng 348 MJ. Khớp đáp án nguồn B.",
+  "14": "a) Đúng: cả hai a=a_h=0,50 m/s2, tổng 4800 m, 220 s. b) Sai: E_Y=258,24 so với E_X=348 MJ, giảm ≈25,79%. c) Đúng: 77,76/162=48%. d) Sai: e_X=0,87>e_Y≈0,7173 MJ/t. Khớp đáp án nguồn Đ|S|Đ|S.",
+  "15": "v=24: s tăng tốc=hãm=576 m, s đều=3648 m, T=248 s (tăng 28 s); E ròng mới=234,3936 MJ, tiết kiệm 23,8464 MJ; R≈0,852 MJ/s. Khớp đáp án nguồn A.",
+  "16": "Cấu trúc xốp, diện tích bề mặt lớn. Khớp đáp án nguồn B.",
+  "17": "n=100·5,0=500 mmol=0,5 mol; m=0,5·44=22,0 g. Khớp đáp án nguồn D.",
+  "18": "a) Đúng: r_P=0,95 cao nhất. b) Sai: S và Q sau 100 chu kỳ đều 3,60 mmol/g. c) Đúng: thu hồi 0,9·360 mmol=324 mmol=14,256 g. d) Sai: hấp phụ/giải hấp không nhất thiết đổi số oxi hóa carbon. Khớp đáp án nguồn Đ|S|Đ|S.",
+  "19": "Q: 200·3,60·0,90=648 mmol; S: 300·3,60·0,85=918 mmol; tổng 1,566 mol·44=68,904 g. Khớp đáp án nguồn A.",
+  "20": "Xấu nhất: S q=3,465, η=83%, m≈12,654 g (loại); R đạt hiệu quả nhưng chi phí 8; Q q=3,48, η=88%, m=13,47456 g, chi phí 5 (đạt); P q=2,76 (loại). Khớp đáp án nguồn C.",
+  "21": "Cathode, quá trình khử. Khớp đáp án nguồn A.",
+  "22": "V=1,6 L; m=2·1,6/24≈0,1333 g. Khớp đáp án nguồn C.",
+  "23": "Cathode B, anode A, tổng quát D; thẻ C chloride là nhiễu. Khớp đáp án nguồn (1)B;(2)A;(3)D.",
+  "24": "Nước tạo 5000 g; H2 48 L=2 mol, nước phản ứng 36 g; còn 4964 g. Khớp đáp án nguồn B.",
+  "25": "Xấu nhất: D nước còn 178,416 g, η=11% (loại); C chi phí 8; A H2 min 1080 mL (loại); B H2 min 1440 mL, nước còn 214,68 g, η=12,1%, chi phí 5 (đạt). Khớp đáp án nguồn D.",
+  "26": "Polysaccharide từ tảo đỏ. Khớp đáp án nguồn C.",
+  "27": "Nước hấp thụ 700 g; tổng 710 g. Khớp đáp án nguồn A.",
+  "28": "a) Đúng: Q hấp thụ 400, giữ 340, nhả 60 g. b) Đúng: S giữ 315 g=3150%. c) Sai: P ≈66,7<Q 68 g/đơn vị. d) Đúng: S cần ≈28,6 g, R 20 g, chênh ≈8,6 g. Khớp đáp án nguồn Đ|Đ|S|Đ.",
+  "29": "Dung dịch ngoài 1000−340=660 g chứa 9 g NaCl; 9/660≈1,36%. Khớp đáp án nguồn B.",
+  "30": "Mỗi gói xấu nhất P≈182,9 g cần 5 gói/50 g (loại); Q 311,6 g cần 3 gói, chi phí 15, phân hủy 81% (đạt); R chi phí 24, phân hủy 61%; S chi phí 24, phân hủy 76%. Khớp đáp án nguồn C.",
+  "31": "Nấm hỗ trợ hấp thụ nước/khoáng, cây cấp chất hữu cơ; cùng có lợi. Khớp đáp án nguồn B.",
+  "32": "G2 (CKL100/RAM1 70) vs G3 (CKL60/RAM1 70). Khớp đáp án nguồn D.",
+  "33": "a) Đúng. b) Sai: G0 phosphorus 12 mg/cây, không cao nhất. c) Đúng: (90+50)/200=70%. d) Sai: giảm 40%. Khớp đáp án nguồn Đ|S|Đ|S.",
+  "34": "G2 80·17=1360, G1 85·15=1275 mg; chênh 85 mg. Khớp đáp án nguồn A.",
+  "35": "Dự đoán 100−20−10=70, cao hơn quan sát 45 là 25. Khớp đáp án nguồn C.",
+  "36": "Biệt hóa thành tế bào chuyên hóa khi có tín hiệu thích hợp. Khớp đáp án nguồn A.",
+  "37": "a) Đúng: Q/S cùng 7650 biệt hóa, hoàn thiện 6120/5355. b) Sai: P biệt hóa 7200. c) Đúng: 8550·10%=855. d) Sai: cần dấu ấn/chức năng. Khớp đáp án nguồn Đ|S|Đ|S.",
+  "38": "Không sống 1000; chưa biệt hóa 9000·20%=1800; chưa hoàn thiện 7200·35%=2520. Khớp đáp án nguồn.",
+  "39": "Q 5·6120=30600; S 6·5355=32130; S hơn 1530. Khớp đáp án nguồn B.",
+  "40": "Q: 6120 tế bào, 6120/8500=72%, chi phí 6; P thiếu số, R chi phí 9, S tỉ lệ 59,5%. Khớp đáp án nguồn D."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 13 (ILP), phần Khoa học ghép Vật lí (Câu 1–15 nguồn) + Hóa học (Câu 1–15 nguồn) + Sinh học (Câu 1–10 nguồn), đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lí Câu 01–15",
+   "16-30": "Hóa học Câu 01–15",
+   "31-40": "Sinh học Câu 01–10"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": [
+   "23e4cc165194664a80b6da4fa2b7b07d",
+   "f6b7854b1b8621886cddaa139c8e6173",
+   "b9939174cc2d91a3de21d0458e78d682"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-13/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": [
+   "24ead99aab3c79eb4a0891dfe4762332",
+   "7a67e76f73bfd4751f07cd0493a40050",
+   "de2ed96b32833f6c29b625a607701a2d"
+  ],
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm tính nhất quán (đáp án có trong phương án/thẻ, tính lại các câu số), chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "null": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu đọc từ PDF gốc (pdftotext + render pdftoppm kiểm chứng biểu đồ Hóa Hình 1–3, Sinh Hình 1–2); ngữ liệu lặp vào passage từng câu.",
+   "Chưa phản biện độc lập; _frame.correct và _solutions theo đáp án/lời giải nguồn sau khi kiểm nhất quán, 0 câu null.",
+   "Câu 23 (Hóa 08): thẻ phương trình trong PDF bị cắt dòng thứ hai khi in/hiển thị (chỉ thấy phần đầu trong khung thẻ), nhưng lớp text của PDF và lời giải nguồn cho đủ phương trình; đã ghi phương trình đầy đủ kèm nhãn thẻ (A)–(D) như lời giải nguồn.",
+   "Dedupe: đối chiếu body_ratio ≥ 0,6 với pool Khoa học 1511 câu (section=sci) trong assets/data/tsa/ theo logic doi-chieu-trung.py; kết quả 0/40 câu trùng."
+  ]
+ }
+}
