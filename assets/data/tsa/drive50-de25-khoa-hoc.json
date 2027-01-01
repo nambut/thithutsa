@@ -1,0 +1,1406 @@
+{
+ "id": "drive50-de25-khoa-hoc",
+ "examId": "drive50de25khoahoc",
+ "code": "DRIVE50DE25KHOAHOC",
+ "name": "TSA Drive ĐỀ 25 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "drag": 5,
+  "tf": 7,
+  "input": 0,
+  "multi": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE25KHOAHOC-Q01",
+   "passage": "PIN NHIÊN LIỆU HYDRO VÀ HIỆU QUẢ VẬN HÀNH XE MÁY ĐIỆN Các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển nguyên mẫu xe máy điện sử dụng pin nhiên liệu hydro nhằm khảo sát khả năng ứng dụng hydro trên những phương tiện có kích thước nhỏ. Khác với xe điện sử dụng hoàn toàn năng lượng tích trữ trong ắc quy, phương tiện này có thể tạo ra điện năng ngay trong quá trình vận hành thông qua phản ứng điện hóa giữa hydro và oxygen.\nTrong pin nhiên liệu, hóa năng của hydro được chuyển hóa thành điện năng và nhiệt năng. Điện năng sinh ra được cung cấp cho động cơ điện và các thiết bị phụ trợ như hệ thống điều khiển, bơm và quạt làm mát. Sản phẩm trực tiếp của phản ứng điện hóa chủ yếu là nước. Tuy nhiên, mức độ thân thiện với môi trường của toàn bộ hệ thống còn phụ thuộc vào phương pháp sản xuất, vận chuyển và lưu trữ hydro.\nGọi ṁ là khối lượng hydro tiêu thụ trong một đơn vị thời gian, q là nhiệt trị thấp của hydro và ηf là hiệu suất chuyển hóa hóa năng thành điện năng của pin nhiên liệu. Công\nsuất điện do pin nhiên liệu tạo ra được xác định theo công thức:\nPf =ηf ṁ q\nMột phần điện năng được sử dụng cho các thiết bị phụ trợ có tổng công suất Pp . Phần còn lại được đưa vào động cơ điện. Nếu hiệu suất của động cơ là ηm thì công suất cơ học hữu ích tại đầu ra động cơ bằng:\nPc =ηm (Pf -Pp )\nTrong một thí nghiệm giả định trên thiết bị mô phỏng đường chạy, xe được duy trì ở từng chế độ vận tốc không đổi. Các thông số được ghi nhận sau khi hệ thống đạt trạng thái\nổn định. Bỏ qua quá trình tăng tốc, giảm tốc và sự thay đổi hiệu suất khi lượng hydro trong bình giảm.\nBảng số liệu, mô hình tính toán và các điều kiện vận hành do người biên soạn giả định nhằm phục vụ mục đích đánh giá năng lực tư duy khoa học, không phải thông số thực nghiệm của nguyên mẫu MIT.\n[Bảng 1. Thông số giả định của ba chế độ vận hành. Nhiệt trị thấp của hydro là 120 MJ/kg; khối lượng hydro có thể sử dụng trong bình là 0,54 kg. Trong bài thử hỗn hợp, xe chạy 30 km ở chế độ A và 45 km ở chế độ B trước khi chuyển sang chế độ C. Cột: Chế độ | Vận tốc (km/h) | Hydro tiêu thụ (g/h) | ηf (%) | Pp (kW) | ηm (%). Hàng A: 30 | 120 | 50 | 0,20 | 80. Hàng B: 45 | 180 | 55 | 0,30 | 90. Hàng C: 60 | 300 | 48 | 0,40 | 90.]\nNguồn tham khảo: Tia Sáng: “Hydro- nhiên liệu tương lai cho xe máy” (21/1/2024). https://tiasang.com.vn/hydro-nhien-lieu-tuong-lai-cho-xe-may-5035521.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Pin nhiên liệu chuyển hóa trực tiếp một phần hóa năng của hydro thành điện năng."
+    },
+    {
+     "label": "B",
+     "text": "Động cơ điện chuyển hóa toàn bộ hóa năng của hydro thành cơ năng."
+    },
+    {
+     "label": "C",
+     "text": "Xe sử dụng hydro không gây phát thải trong bất kỳ công đoạn nào của vòng đời."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ có hiệu suất pin nhiên liệu cao nhất luôn cho quãng đường di chuyển lớn nhất."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở chế độ A, công suất điện do pin nhiên liệu tạo ra trước khi cấp điện cho các thiết bị phụ trợ bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q02",
+   "passage": "PIN NHIÊN LIỆU HYDRO VÀ HIỆU QUẢ VẬN HÀNH XE MÁY ĐIỆN Các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển nguyên mẫu xe máy điện sử dụng pin nhiên liệu hydro nhằm khảo sát khả năng ứng dụng hydro trên những phương tiện có kích thước nhỏ. Khác với xe điện sử dụng hoàn toàn năng lượng tích trữ trong ắc quy, phương tiện này có thể tạo ra điện năng ngay trong quá trình vận hành thông qua phản ứng điện hóa giữa hydro và oxygen.\nTrong pin nhiên liệu, hóa năng của hydro được chuyển hóa thành điện năng và nhiệt năng. Điện năng sinh ra được cung cấp cho động cơ điện và các thiết bị phụ trợ như hệ thống điều khiển, bơm và quạt làm mát. Sản phẩm trực tiếp của phản ứng điện hóa chủ yếu là nước. Tuy nhiên, mức độ thân thiện với môi trường của toàn bộ hệ thống còn phụ thuộc vào phương pháp sản xuất, vận chuyển và lưu trữ hydro.\nGọi ṁ là khối lượng hydro tiêu thụ trong một đơn vị thời gian, q là nhiệt trị thấp của hydro và ηf là hiệu suất chuyển hóa hóa năng thành điện năng của pin nhiên liệu. Công\nsuất điện do pin nhiên liệu tạo ra được xác định theo công thức:\nPf =ηf ṁ q\nMột phần điện năng được sử dụng cho các thiết bị phụ trợ có tổng công suất Pp . Phần còn lại được đưa vào động cơ điện. Nếu hiệu suất của động cơ là ηm thì công suất cơ học hữu ích tại đầu ra động cơ bằng:\nPc =ηm (Pf -Pp )\nTrong một thí nghiệm giả định trên thiết bị mô phỏng đường chạy, xe được duy trì ở từng chế độ vận tốc không đổi. Các thông số được ghi nhận sau khi hệ thống đạt trạng thái\nổn định. Bỏ qua quá trình tăng tốc, giảm tốc và sự thay đổi hiệu suất khi lượng hydro trong bình giảm.\nBảng số liệu, mô hình tính toán và các điều kiện vận hành do người biên soạn giả định nhằm phục vụ mục đích đánh giá năng lực tư duy khoa học, không phải thông số thực nghiệm của nguyên mẫu MIT.\n[Bảng 1. Thông số giả định của ba chế độ vận hành. Nhiệt trị thấp của hydro là 120 MJ/kg; khối lượng hydro có thể sử dụng trong bình là 0,54 kg. Trong bài thử hỗn hợp, xe chạy 30 km ở chế độ A và 45 km ở chế độ B trước khi chuyển sang chế độ C. Cột: Chế độ | Vận tốc (km/h) | Hydro tiêu thụ (g/h) | ηf (%) | Pp (kW) | ηm (%). Hàng A: 30 | 120 | 50 | 0,20 | 80. Hàng B: 45 | 180 | 55 | 0,30 | 90. Hàng C: 60 | 300 | 48 | 0,40 | 90.]\nNguồn tham khảo: Tia Sáng: “Hydro- nhiên liệu tương lai cho xe máy” (21/1/2024). https://tiasang.com.vn/hydro-nhien-lieu-tuong-lai-cho-xe-may-5035521.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,44 kW."
+    },
+    {
+     "label": "B",
+     "text": "2,00 kW."
+    },
+    {
+     "label": "C",
+     "text": "1,80 kW."
+    },
+    {
+     "label": "D",
+     "text": "4,00 kW."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ năng hữu ích do động cơ tạo ra trên mỗi kilomet di chuyển ở chế độ B lớn hơn ở chế độ A bao nhiêu phần trăm?",
+   "code": "DRIVE50DE25KHOAHOC-Q03",
+   "passage": "PIN NHIÊN LIỆU HYDRO VÀ HIỆU QUẢ VẬN HÀNH XE MÁY ĐIỆN Các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển nguyên mẫu xe máy điện sử dụng pin nhiên liệu hydro nhằm khảo sát khả năng ứng dụng hydro trên những phương tiện có kích thước nhỏ. Khác với xe điện sử dụng hoàn toàn năng lượng tích trữ trong ắc quy, phương tiện này có thể tạo ra điện năng ngay trong quá trình vận hành thông qua phản ứng điện hóa giữa hydro và oxygen.\nTrong pin nhiên liệu, hóa năng của hydro được chuyển hóa thành điện năng và nhiệt năng. Điện năng sinh ra được cung cấp cho động cơ điện và các thiết bị phụ trợ như hệ thống điều khiển, bơm và quạt làm mát. Sản phẩm trực tiếp của phản ứng điện hóa chủ yếu là nước. Tuy nhiên, mức độ thân thiện với môi trường của toàn bộ hệ thống còn phụ thuộc vào phương pháp sản xuất, vận chuyển và lưu trữ hydro.\nGọi ṁ là khối lượng hydro tiêu thụ trong một đơn vị thời gian, q là nhiệt trị thấp của hydro và ηf là hiệu suất chuyển hóa hóa năng thành điện năng của pin nhiên liệu. Công\nsuất điện do pin nhiên liệu tạo ra được xác định theo công thức:\nPf =ηf ṁ q\nMột phần điện năng được sử dụng cho các thiết bị phụ trợ có tổng công suất Pp . Phần còn lại được đưa vào động cơ điện. Nếu hiệu suất của động cơ là ηm thì công suất cơ học hữu ích tại đầu ra động cơ bằng:\nPc =ηm (Pf -Pp )\nTrong một thí nghiệm giả định trên thiết bị mô phỏng đường chạy, xe được duy trì ở từng chế độ vận tốc không đổi. Các thông số được ghi nhận sau khi hệ thống đạt trạng thái\nổn định. Bỏ qua quá trình tăng tốc, giảm tốc và sự thay đổi hiệu suất khi lượng hydro trong bình giảm.\nBảng số liệu, mô hình tính toán và các điều kiện vận hành do người biên soạn giả định nhằm phục vụ mục đích đánh giá năng lực tư duy khoa học, không phải thông số thực nghiệm của nguyên mẫu MIT.\n[Bảng 1. Thông số giả định của ba chế độ vận hành. Nhiệt trị thấp của hydro là 120 MJ/kg; khối lượng hydro có thể sử dụng trong bình là 0,54 kg. Trong bài thử hỗn hợp, xe chạy 30 km ở chế độ A và 45 km ở chế độ B trước khi chuyển sang chế độ C. Cột: Chế độ | Vận tốc (km/h) | Hydro tiêu thụ (g/h) | ηf (%) | Pp (kW) | ηm (%). Hàng A: 30 | 120 | 50 | 0,20 | 80. Hàng B: 45 | 180 | 55 | 0,30 | 90. Hàng C: 60 | 300 | 48 | 0,40 | 90.]\nNguồn tham khảo: Tia Sáng: “Hydro- nhiên liệu tương lai cho xe máy” (21/1/2024). https://tiasang.com.vn/hydro-nhien-lieu-tuong-lai-cho-xe-may-5035521.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,5%."
+    },
+    {
+     "label": "B",
+     "text": "20%."
+    },
+    {
+     "label": "C",
+     "text": "25%."
+    },
+    {
+     "label": "D",
+     "text": "87,5%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nXét khối lượng hydro tiêu thụ trên mỗi kilomet, hai chế độ có mức tiêu thụ bằng nhau là [[1]]. Chế độ có mức tiêu thụ hydro trên mỗi kilomet lớn nhất là [[2]].",
+   "code": "DRIVE50DE25KHOAHOC-Q04",
+   "passage": "PIN NHIÊN LIỆU HYDRO VÀ HIỆU QUẢ VẬN HÀNH XE MÁY ĐIỆN Các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển nguyên mẫu xe máy điện sử dụng pin nhiên liệu hydro nhằm khảo sát khả năng ứng dụng hydro trên những phương tiện có kích thước nhỏ. Khác với xe điện sử dụng hoàn toàn năng lượng tích trữ trong ắc quy, phương tiện này có thể tạo ra điện năng ngay trong quá trình vận hành thông qua phản ứng điện hóa giữa hydro và oxygen.\nTrong pin nhiên liệu, hóa năng của hydro được chuyển hóa thành điện năng và nhiệt năng. Điện năng sinh ra được cung cấp cho động cơ điện và các thiết bị phụ trợ như hệ thống điều khiển, bơm và quạt làm mát. Sản phẩm trực tiếp của phản ứng điện hóa chủ yếu là nước. Tuy nhiên, mức độ thân thiện với môi trường của toàn bộ hệ thống còn phụ thuộc vào phương pháp sản xuất, vận chuyển và lưu trữ hydro.\nGọi ṁ là khối lượng hydro tiêu thụ trong một đơn vị thời gian, q là nhiệt trị thấp của hydro và ηf là hiệu suất chuyển hóa hóa năng thành điện năng của pin nhiên liệu. Công\nsuất điện do pin nhiên liệu tạo ra được xác định theo công thức:\nPf =ηf ṁ q\nMột phần điện năng được sử dụng cho các thiết bị phụ trợ có tổng công suất Pp . Phần còn lại được đưa vào động cơ điện. Nếu hiệu suất của động cơ là ηm thì công suất cơ học hữu ích tại đầu ra động cơ bằng:\nPc =ηm (Pf -Pp )\nTrong một thí nghiệm giả định trên thiết bị mô phỏng đường chạy, xe được duy trì ở từng chế độ vận tốc không đổi. Các thông số được ghi nhận sau khi hệ thống đạt trạng thái\nổn định. Bỏ qua quá trình tăng tốc, giảm tốc và sự thay đổi hiệu suất khi lượng hydro trong bình giảm.\nBảng số liệu, mô hình tính toán và các điều kiện vận hành do người biên soạn giả định nhằm phục vụ mục đích đánh giá năng lực tư duy khoa học, không phải thông số thực nghiệm của nguyên mẫu MIT.\n[Bảng 1. Thông số giả định của ba chế độ vận hành. Nhiệt trị thấp của hydro là 120 MJ/kg; khối lượng hydro có thể sử dụng trong bình là 0,54 kg. Trong bài thử hỗn hợp, xe chạy 30 km ở chế độ A và 45 km ở chế độ B trước khi chuyển sang chế độ C. Cột: Chế độ | Vận tốc (km/h) | Hydro tiêu thụ (g/h) | ηf (%) | Pp (kW) | ηm (%). Hàng A: 30 | 120 | 50 | 0,20 | 80. Hàng B: 45 | 180 | 55 | 0,30 | 90. Hàng C: 60 | 300 | 48 | 0,40 | 90.]\nNguồn tham khảo: Tia Sáng: “Hydro- nhiên liệu tương lai cho xe máy” (21/1/2024). https://tiasang.com.vn/hydro-nhien-lieu-tuong-lai-cho-xe-may-5035521.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "A và B",
+    "C",
+    "Chỉ B",
+    "A và C"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Xe xuất phát với bình chứa đầy lượng hydro có thể sử dụng và thực hiện bài thử hỗn hợp được mô tả trong Bảng 1. Sau khi hoàn thành hai chặng đầu, xe tiếp tục chạy ở chế độ C cho đến khi hết hydro.\nTổng quãng đường xe di chuyển được bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q05",
+   "passage": "PIN NHIÊN LIỆU HYDRO VÀ HIỆU QUẢ VẬN HÀNH XE MÁY ĐIỆN Các nhà nghiên cứu tại Viện Công nghệ Massachusetts (MIT) đã phát triển nguyên mẫu xe máy điện sử dụng pin nhiên liệu hydro nhằm khảo sát khả năng ứng dụng hydro trên những phương tiện có kích thước nhỏ. Khác với xe điện sử dụng hoàn toàn năng lượng tích trữ trong ắc quy, phương tiện này có thể tạo ra điện năng ngay trong quá trình vận hành thông qua phản ứng điện hóa giữa hydro và oxygen.\nTrong pin nhiên liệu, hóa năng của hydro được chuyển hóa thành điện năng và nhiệt năng. Điện năng sinh ra được cung cấp cho động cơ điện và các thiết bị phụ trợ như hệ thống điều khiển, bơm và quạt làm mát. Sản phẩm trực tiếp của phản ứng điện hóa chủ yếu là nước. Tuy nhiên, mức độ thân thiện với môi trường của toàn bộ hệ thống còn phụ thuộc vào phương pháp sản xuất, vận chuyển và lưu trữ hydro.\nGọi ṁ là khối lượng hydro tiêu thụ trong một đơn vị thời gian, q là nhiệt trị thấp của hydro và ηf là hiệu suất chuyển hóa hóa năng thành điện năng của pin nhiên liệu. Công\nsuất điện do pin nhiên liệu tạo ra được xác định theo công thức:\nPf =ηf ṁ q\nMột phần điện năng được sử dụng cho các thiết bị phụ trợ có tổng công suất Pp . Phần còn lại được đưa vào động cơ điện. Nếu hiệu suất của động cơ là ηm thì công suất cơ học hữu ích tại đầu ra động cơ bằng:\nPc =ηm (Pf -Pp )\nTrong một thí nghiệm giả định trên thiết bị mô phỏng đường chạy, xe được duy trì ở từng chế độ vận tốc không đổi. Các thông số được ghi nhận sau khi hệ thống đạt trạng thái\nổn định. Bỏ qua quá trình tăng tốc, giảm tốc và sự thay đổi hiệu suất khi lượng hydro trong bình giảm.\nBảng số liệu, mô hình tính toán và các điều kiện vận hành do người biên soạn giả định nhằm phục vụ mục đích đánh giá năng lực tư duy khoa học, không phải thông số thực nghiệm của nguyên mẫu MIT.\n[Bảng 1. Thông số giả định của ba chế độ vận hành. Nhiệt trị thấp của hydro là 120 MJ/kg; khối lượng hydro có thể sử dụng trong bình là 0,54 kg. Trong bài thử hỗn hợp, xe chạy 30 km ở chế độ A và 45 km ở chế độ B trước khi chuyển sang chế độ C. Cột: Chế độ | Vận tốc (km/h) | Hydro tiêu thụ (g/h) | ηf (%) | Pp (kW) | ηm (%). Hàng A: 30 | 120 | 50 | 0,20 | 80. Hàng B: 45 | 180 | 55 | 0,30 | 90. Hàng C: 60 | 300 | 48 | 0,40 | 90.]\nNguồn tham khảo: Tia Sáng: “Hydro- nhiên liệu tương lai cho xe máy” (21/1/2024). https://tiasang.com.vn/hydro-nhien-lieu-tuong-lai-cho-xe-may-5035521.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "108 km."
+    },
+    {
+     "label": "B",
+     "text": "120 km."
+    },
+    {
+     "label": "C",
+     "text": "135 km."
+    },
+    {
+     "label": "D",
+     "text": "123 km."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, phát biểu nào sau đây mô tả đúng nhất chu kì bán rã của một mẫu đồng vị phóng xạ?",
+   "code": "DRIVE50DE25KHOAHOC-Q06",
+   "passage": "ĐỒNG VỊ PHÓNG XẠ Y TẾ VÀ BÀI TOÁN VẬN CHUYỂN Bên cạnh nghiên cứu khoa học cơ bản, các lò phản ứng nghiên cứu hạt nhân còn có vai trò quan trọng trong việc cung cấp đồng vị phóng xạ phục vụ y học. Tại Việt Nam, lò phản ứng hạt nhân Đà Lạt là một cơ sở có nhiều đóng góp trong lĩnh vực này. Các đồng vị thích hợp có thể được sử dụng để hỗ trợ chẩn đoán hình ảnh, khảo sát chức năng của cơ quan hoặc điều trị bệnh dưới sự kiểm soát chuyên môn.\nMột đặc điểm quan trọng của đồng vị phóng xạ là số hạt nhân chưa phân rã giảm dần theo thời gian. Quá trình này diễn ra tự phát và không thể ngăn chặn bằng cách làm lạnh thông thường. Hoạt độ phóng xạ A đặc trưng cho tốc độ phân rã của các hạt nhân, được đo bằng becquerel, kí hiệu là Bq.\nChu kì bán rã T là khoảng thời gian để số hạt nhân chưa phân rã và hoạt độ của một mẫu đồng vị phóng xạ giảm còn một nửa giá trị ban đầu. Nếu hoạt độ tại thời điểm xuất phát là A0 , hoạt độ còn lại sau thời gian t được xác định bằng biểu thức: t 1 T A=A0 ( ) 2 Trong thực tế, từ lúc mẫu được chuẩn bị đến lúc được đưa vào sử dụng, một phần hoạt độ có thể không được thu hồi do tổn thất trong quá trình xử lý và chuyển mẫu. Gọi k là hệ số thu hồi, được biểu diễn dưới dạng số thập phân. Trong mô hình đơn giản, hoạt độ hữu ích tại cơ sở tiếp nhận được tính bằng: tv 1 T An =kA0 ( ) 2 Trong đó, tv là tổng thời gian vận chuyển và xử lý trước khi bàn giao. Sau khi bàn giao, mẫu tiếp tục phân rã theo chu kì bán rã tương ứng nhưng không chịu thêm tổn thất do chuyển mẫu trong mô hình đang xét.\n[Bảng 2. Dữ liệu giả định của ba mẫu đồng vị phóng xạ. Khoảng thời gian khảo sát bổ sung sau khi bàn giao là 12 h. Quy đổi 1 MBq = 10^6 Bq. Cột: Mẫu | Hoạt độ ban đầu (MBq) | Chu kì bán rã (h) | Thời gian bàn giao (h) | Hệ số thu hồi (%). Hàng X: 800 | 6 | 12 | 80. Hàng Y: 600 | 8 | 8 | 90. Hàng Z: 640 | 4 | 4 | 75.]\nNguồn tham khảo: Tia Sáng: “Lò phản ứng nghiên cứu mới cho Việt Nam: Vì sao cần có sớm?” (22/8/2025). https://tiasang.com.vn/lo-phan-ung-nghien-cuu-moi-cho-viet-nam-vi-sao-can-co-som- 5038712.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khoảng thời gian để toàn bộ hạt nhân phóng xạ trong mẫu phân rã hết."
+    },
+    {
+     "label": "B",
+     "text": "Khoảng thời gian để hoạt độ giảm còn một nửa do quá trình phân rã phóng xạ."
+    },
+    {
+     "label": "C",
+     "text": "Khoảng thời gian để khối lượng toàn bộ mẫu, kể cả vật chứa, giảm còn một nửa."
+    },
+    {
+     "label": "D",
+     "text": "Khoảng thời gian vận chuyển tối đa mà mẫu vẫn giữ nguyên hoạt độ ban đầu."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Hoạt độ hữu ích của mẫu Z tại thời điểm bàn giao bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q07",
+   "passage": "ĐỒNG VỊ PHÓNG XẠ Y TẾ VÀ BÀI TOÁN VẬN CHUYỂN Bên cạnh nghiên cứu khoa học cơ bản, các lò phản ứng nghiên cứu hạt nhân còn có vai trò quan trọng trong việc cung cấp đồng vị phóng xạ phục vụ y học. Tại Việt Nam, lò phản ứng hạt nhân Đà Lạt là một cơ sở có nhiều đóng góp trong lĩnh vực này. Các đồng vị thích hợp có thể được sử dụng để hỗ trợ chẩn đoán hình ảnh, khảo sát chức năng của cơ quan hoặc điều trị bệnh dưới sự kiểm soát chuyên môn.\nMột đặc điểm quan trọng của đồng vị phóng xạ là số hạt nhân chưa phân rã giảm dần theo thời gian. Quá trình này diễn ra tự phát và không thể ngăn chặn bằng cách làm lạnh thông thường. Hoạt độ phóng xạ A đặc trưng cho tốc độ phân rã của các hạt nhân, được đo bằng becquerel, kí hiệu là Bq.\nChu kì bán rã T là khoảng thời gian để số hạt nhân chưa phân rã và hoạt độ của một mẫu đồng vị phóng xạ giảm còn một nửa giá trị ban đầu. Nếu hoạt độ tại thời điểm xuất phát là A0 , hoạt độ còn lại sau thời gian t được xác định bằng biểu thức: t 1 T A=A0 ( ) 2 Trong thực tế, từ lúc mẫu được chuẩn bị đến lúc được đưa vào sử dụng, một phần hoạt độ có thể không được thu hồi do tổn thất trong quá trình xử lý và chuyển mẫu. Gọi k là hệ số thu hồi, được biểu diễn dưới dạng số thập phân. Trong mô hình đơn giản, hoạt độ hữu ích tại cơ sở tiếp nhận được tính bằng: tv 1 T An =kA0 ( ) 2 Trong đó, tv là tổng thời gian vận chuyển và xử lý trước khi bàn giao. Sau khi bàn giao, mẫu tiếp tục phân rã theo chu kì bán rã tương ứng nhưng không chịu thêm tổn thất do chuyển mẫu trong mô hình đang xét.\n[Bảng 2. Dữ liệu giả định của ba mẫu đồng vị phóng xạ. Khoảng thời gian khảo sát bổ sung sau khi bàn giao là 12 h. Quy đổi 1 MBq = 10^6 Bq. Cột: Mẫu | Hoạt độ ban đầu (MBq) | Chu kì bán rã (h) | Thời gian bàn giao (h) | Hệ số thu hồi (%). Hàng X: 800 | 6 | 12 | 80. Hàng Y: 600 | 8 | 8 | 90. Hàng Z: 640 | 4 | 4 | 75.]\nNguồn tham khảo: Tia Sáng: “Lò phản ứng nghiên cứu mới cho Việt Nam: Vì sao cần có sớm?” (22/8/2025). https://tiasang.com.vn/lo-phan-ung-nghien-cuu-moi-cho-viet-nam-vi-sao-can-co-som- 5038712.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "320 MBq."
+    },
+    {
+     "label": "B",
+     "text": "480 MBq."
+    },
+    {
+     "label": "C",
+     "text": "240 MBq."
+    },
+    {
+     "label": "D",
+     "text": "160 MBq."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Gọi tỉ lệ bảo toàn hoạt độ là tỉ số giữa hoạt độ hữu ích tại thời điểm bàn giao và hoạt độ ban đầu của mẫu.\nTỉ lệ bảo toàn hoạt độ của mẫu Y lớn gấp bao nhiêu lần mẫu X?",
+   "code": "DRIVE50DE25KHOAHOC-Q08",
+   "passage": "ĐỒNG VỊ PHÓNG XẠ Y TẾ VÀ BÀI TOÁN VẬN CHUYỂN Bên cạnh nghiên cứu khoa học cơ bản, các lò phản ứng nghiên cứu hạt nhân còn có vai trò quan trọng trong việc cung cấp đồng vị phóng xạ phục vụ y học. Tại Việt Nam, lò phản ứng hạt nhân Đà Lạt là một cơ sở có nhiều đóng góp trong lĩnh vực này. Các đồng vị thích hợp có thể được sử dụng để hỗ trợ chẩn đoán hình ảnh, khảo sát chức năng của cơ quan hoặc điều trị bệnh dưới sự kiểm soát chuyên môn.\nMột đặc điểm quan trọng của đồng vị phóng xạ là số hạt nhân chưa phân rã giảm dần theo thời gian. Quá trình này diễn ra tự phát và không thể ngăn chặn bằng cách làm lạnh thông thường. Hoạt độ phóng xạ A đặc trưng cho tốc độ phân rã của các hạt nhân, được đo bằng becquerel, kí hiệu là Bq.\nChu kì bán rã T là khoảng thời gian để số hạt nhân chưa phân rã và hoạt độ của một mẫu đồng vị phóng xạ giảm còn một nửa giá trị ban đầu. Nếu hoạt độ tại thời điểm xuất phát là A0 , hoạt độ còn lại sau thời gian t được xác định bằng biểu thức: t 1 T A=A0 ( ) 2 Trong thực tế, từ lúc mẫu được chuẩn bị đến lúc được đưa vào sử dụng, một phần hoạt độ có thể không được thu hồi do tổn thất trong quá trình xử lý và chuyển mẫu. Gọi k là hệ số thu hồi, được biểu diễn dưới dạng số thập phân. Trong mô hình đơn giản, hoạt độ hữu ích tại cơ sở tiếp nhận được tính bằng: tv 1 T An =kA0 ( ) 2 Trong đó, tv là tổng thời gian vận chuyển và xử lý trước khi bàn giao. Sau khi bàn giao, mẫu tiếp tục phân rã theo chu kì bán rã tương ứng nhưng không chịu thêm tổn thất do chuyển mẫu trong mô hình đang xét.\n[Bảng 2. Dữ liệu giả định của ba mẫu đồng vị phóng xạ. Khoảng thời gian khảo sát bổ sung sau khi bàn giao là 12 h. Quy đổi 1 MBq = 10^6 Bq. Cột: Mẫu | Hoạt độ ban đầu (MBq) | Chu kì bán rã (h) | Thời gian bàn giao (h) | Hệ số thu hồi (%). Hàng X: 800 | 6 | 12 | 80. Hàng Y: 600 | 8 | 8 | 90. Hàng Z: 640 | 4 | 4 | 75.]\nNguồn tham khảo: Tia Sáng: “Lò phản ứng nghiên cứu mới cho Việt Nam: Vì sao cần có sớm?” (22/8/2025). https://tiasang.com.vn/lo-phan-ung-nghien-cuu-moi-cho-viet-nam-vi-sao-can-co-som- 5038712.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,25 lần."
+    },
+    {
+     "label": "B",
+     "text": "1,6875 lần."
+    },
+    {
+     "label": "C",
+     "text": "1,125 lần."
+    },
+    {
+     "label": "D",
+     "text": "2,00 lần."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai mẫu X và Z được khảo sát tại thời điểm mỗi mẫu đã trải qua thêm khoảng thời gian bổ sung quy định trong Bảng 2 kể từ lúc bàn giao tương ứng.\nTổng hoạt độ của hai mẫu tại các thời điểm khảo sát đó bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q09",
+   "passage": "ĐỒNG VỊ PHÓNG XẠ Y TẾ VÀ BÀI TOÁN VẬN CHUYỂN Bên cạnh nghiên cứu khoa học cơ bản, các lò phản ứng nghiên cứu hạt nhân còn có vai trò quan trọng trong việc cung cấp đồng vị phóng xạ phục vụ y học. Tại Việt Nam, lò phản ứng hạt nhân Đà Lạt là một cơ sở có nhiều đóng góp trong lĩnh vực này. Các đồng vị thích hợp có thể được sử dụng để hỗ trợ chẩn đoán hình ảnh, khảo sát chức năng của cơ quan hoặc điều trị bệnh dưới sự kiểm soát chuyên môn.\nMột đặc điểm quan trọng của đồng vị phóng xạ là số hạt nhân chưa phân rã giảm dần theo thời gian. Quá trình này diễn ra tự phát và không thể ngăn chặn bằng cách làm lạnh thông thường. Hoạt độ phóng xạ A đặc trưng cho tốc độ phân rã của các hạt nhân, được đo bằng becquerel, kí hiệu là Bq.\nChu kì bán rã T là khoảng thời gian để số hạt nhân chưa phân rã và hoạt độ của một mẫu đồng vị phóng xạ giảm còn một nửa giá trị ban đầu. Nếu hoạt độ tại thời điểm xuất phát là A0 , hoạt độ còn lại sau thời gian t được xác định bằng biểu thức: t 1 T A=A0 ( ) 2 Trong thực tế, từ lúc mẫu được chuẩn bị đến lúc được đưa vào sử dụng, một phần hoạt độ có thể không được thu hồi do tổn thất trong quá trình xử lý và chuyển mẫu. Gọi k là hệ số thu hồi, được biểu diễn dưới dạng số thập phân. Trong mô hình đơn giản, hoạt độ hữu ích tại cơ sở tiếp nhận được tính bằng: tv 1 T An =kA0 ( ) 2 Trong đó, tv là tổng thời gian vận chuyển và xử lý trước khi bàn giao. Sau khi bàn giao, mẫu tiếp tục phân rã theo chu kì bán rã tương ứng nhưng không chịu thêm tổn thất do chuyển mẫu trong mô hình đang xét.\n[Bảng 2. Dữ liệu giả định của ba mẫu đồng vị phóng xạ. Khoảng thời gian khảo sát bổ sung sau khi bàn giao là 12 h. Quy đổi 1 MBq = 10^6 Bq. Cột: Mẫu | Hoạt độ ban đầu (MBq) | Chu kì bán rã (h) | Thời gian bàn giao (h) | Hệ số thu hồi (%). Hàng X: 800 | 6 | 12 | 80. Hàng Y: 600 | 8 | 8 | 90. Hàng Z: 640 | 4 | 4 | 75.]\nNguồn tham khảo: Tia Sáng: “Lò phản ứng nghiên cứu mới cho Việt Nam: Vì sao cần có sớm?” (22/8/2025). https://tiasang.com.vn/lo-phan-ung-nghien-cuu-moi-cho-viet-nam-vi-sao-can-co-som- 5038712.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "100 MBq."
+    },
+    {
+     "label": "B",
+     "text": "400 MBq."
+    },
+    {
+     "label": "C",
+     "text": "90 MBq."
+    },
+    {
+     "label": "D",
+     "text": "70 MBq."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét sự phân rã phóng xạ và quá trình thu hồi hoạt độ của ba mẫu trong Bảng 2. Hãy xác định tính đúng hoặc sai của các nhận định sau.\na) Mẫu X có hoạt độ ban đầu lớn nhất nhưng hoạt độ hữu ích tại thời điểm bàn giao nhỏ nhất.\nb) Hoạt độ hữu ích tại thời điểm bàn giao của mẫu Y nhỏ hơn mẫu Z.\nc) Nếu cả ba mẫu cùng được khảo sát sau đúng một chu kì bán rã tương ứng kể từ lúc bàn giao, tổng hoạt độ của chúng bằng 335 MBq.\nd) Nếu loại bỏ hoàn toàn tổn thất do xử lý và chuyển mẫu nhưng giữ nguyên thời gian bàn giao, hoạt độ khi bàn giao của mẫu X sẽ tăng 20% so với trường hợp ban đầu.",
+   "code": "DRIVE50DE25KHOAHOC-Q10",
+   "passage": "ĐỒNG VỊ PHÓNG XẠ Y TẾ VÀ BÀI TOÁN VẬN CHUYỂN Bên cạnh nghiên cứu khoa học cơ bản, các lò phản ứng nghiên cứu hạt nhân còn có vai trò quan trọng trong việc cung cấp đồng vị phóng xạ phục vụ y học. Tại Việt Nam, lò phản ứng hạt nhân Đà Lạt là một cơ sở có nhiều đóng góp trong lĩnh vực này. Các đồng vị thích hợp có thể được sử dụng để hỗ trợ chẩn đoán hình ảnh, khảo sát chức năng của cơ quan hoặc điều trị bệnh dưới sự kiểm soát chuyên môn.\nMột đặc điểm quan trọng của đồng vị phóng xạ là số hạt nhân chưa phân rã giảm dần theo thời gian. Quá trình này diễn ra tự phát và không thể ngăn chặn bằng cách làm lạnh thông thường. Hoạt độ phóng xạ A đặc trưng cho tốc độ phân rã của các hạt nhân, được đo bằng becquerel, kí hiệu là Bq.\nChu kì bán rã T là khoảng thời gian để số hạt nhân chưa phân rã và hoạt độ của một mẫu đồng vị phóng xạ giảm còn một nửa giá trị ban đầu. Nếu hoạt độ tại thời điểm xuất phát là A0 , hoạt độ còn lại sau thời gian t được xác định bằng biểu thức: t 1 T A=A0 ( ) 2 Trong thực tế, từ lúc mẫu được chuẩn bị đến lúc được đưa vào sử dụng, một phần hoạt độ có thể không được thu hồi do tổn thất trong quá trình xử lý và chuyển mẫu. Gọi k là hệ số thu hồi, được biểu diễn dưới dạng số thập phân. Trong mô hình đơn giản, hoạt độ hữu ích tại cơ sở tiếp nhận được tính bằng: tv 1 T An =kA0 ( ) 2 Trong đó, tv là tổng thời gian vận chuyển và xử lý trước khi bàn giao. Sau khi bàn giao, mẫu tiếp tục phân rã theo chu kì bán rã tương ứng nhưng không chịu thêm tổn thất do chuyển mẫu trong mô hình đang xét.\n[Bảng 2. Dữ liệu giả định của ba mẫu đồng vị phóng xạ. Khoảng thời gian khảo sát bổ sung sau khi bàn giao là 12 h. Quy đổi 1 MBq = 10^6 Bq. Cột: Mẫu | Hoạt độ ban đầu (MBq) | Chu kì bán rã (h) | Thời gian bàn giao (h) | Hệ số thu hồi (%). Hàng X: 800 | 6 | 12 | 80. Hàng Y: 600 | 8 | 8 | 90. Hàng Z: 640 | 4 | 4 | 75.]\nNguồn tham khảo: Tia Sáng: “Lò phản ứng nghiên cứu mới cho Việt Nam: Vì sao cần có sớm?” (22/8/2025). https://tiasang.com.vn/lo-phan-ung-nghien-cuu-moi-cho-viet-nam-vi-sao-can-co-som- 5038712.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẫu X có hoạt độ ban đầu lớn nhất nhưng hoạt độ hữu ích tại thời điểm bàn giao nhỏ nhất.",
+    "Hoạt độ hữu ích tại thời điểm bàn giao của mẫu Y nhỏ hơn mẫu Z.",
+    "Nếu cả ba mẫu cùng được khảo sát sau đúng một chu kì bán rã tương ứng kể từ lúc bàn giao, tổng hoạt độ của chúng bằng 335 MBq.",
+    "Nếu loại bỏ hoàn toàn tổn thất do xử lý và chuyển mẫu nhưng giữ nguyên thời gian bàn giao, hoạt độ khi bàn giao của mẫu X sẽ tăng 20% so với trường hợp ban đầu."
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp với nội dung ngữ liệu?",
+   "code": "DRIVE50DE25KHOAHOC-Q11",
+   "passage": "PLASMA NHIỆT HẠCH VÀ CÂN BẰNG NĂNG LƯỢNG Nghiên cứu nhiệt hạch có mục tiêu khai thác năng lượng được giải phóng khi các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn. Một trong những thách thức của lĩnh vực này là duy trì vật chất ở trạng thái plasma có nhiệt độ rất cao trong khoảng thời gian đủ dài. Thiết bị EAST của Trung Quốc là một ví dụ về hệ thống nghiên cứu plasma phục vụ mục tiêu phát triển công nghệ nhiệt hạch.\nPlasma là trạng thái vật chất chứa các electron tự do và các hạt mang điện khác. Do các hạt mang điện chịu tác dụng của từ trường, các nhà khoa học có thể sử dụng từ trường để hỗ trợ giam giữ plasma, hạn chế sự tiếp xúc trực tiếp giữa plasma nóng với thành thiết bị. Tuy nhiên, plasma vẫn có thể mất năng lượng thông qua nhiều cơ chế như bức xạ và vận chuyển nhiệt.\nĐể minh họa nguyên lí bảo toàn năng lượng, xét một hệ plasma mô phỏng trong phòng thí nghiệm, không xét năng lượng sinh ra từ phản ứng nhiệt hạch. Hệ thống nhận điện năng từ nguồn ngoài để gia nhiệt và vận hành thiết bị phụ trợ. Gọi Pg là công suất điện cấp cho bộ gia nhiệt, ηg là hiệu suất truyền năng lượng từ bộ gia nhiệt sang plasma và Pt là công\nsuất năng lượng thất thoát khỏi plasma.\nTrong một khoảng thời gian t, nếu các công suất không đổi thì độ tăng nội năng của plasma được tính bằng:\nΔU=(ηg Pg -Pt )t Ngoài bộ gia nhiệt, hệ thống còn tiêu thụ điện năng cho các thiết bị phụ trợ với tổng công suất Pp . Tổng điện năng hệ thống lấy từ nguồn điện bên ngoài là:\nE=(Pg +Pp )t Hiệu suất tích lũy năng lượng của toàn hệ thống được xác định bằng tỉ số giữa độ tăng nội năng của plasma và tổng điện năng lấy từ nguồn. Đại lượng này khác với hiệu suất riêng của bộ gia nhiệt.\nBảng số liệu và mô hình cân bằng năng lượng được xây dựng giả định để minh họa định luật bảo toàn năng lượng. Đây không phải thông số vận hành của EAST hay của bất kỳ lò phản ứng nhiệt hạch thực tế nào.\n[Bảng 3. Thông số giả định của hệ plasma mô phỏng. Bài thử kết hợp sử dụng một nửa thời lượng chế độ A và một phần ba thời lượng chế độ B. Bài toán lập kế hoạch sử dụng hai chế độ B và C yêu cầu độ tăng nội năng đạt đúng 600 kJ trong thời gian không vượt quá 240 s. Cột: Chế độ | t (s) | Pg (kW) | ηg (%) | Pt (kW) | Pp (kW). Hàng A: 120 | 10 | 80 | 5 | 2. Hàng B: 180 | 12 | 75 | 6 | 3. Hàng C: 240 | 8 | 87,5 | 5 | 1,5.]\nNguồn tham khảo: Tia Sáng: “‘Mặt trời nhân tạo’ của Trung Quốc thiết lập kỷ lục mới” (6/2/2025). https://tiasang.com.vn/mat-troi-nhan-tao-cua-trung-quoc-thiet-lap-ky-luc-moi- 5037828.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Từ trường có thể loại bỏ hoàn toàn mọi dạng thất thoát năng lượng của plasma."
+    },
+    {
+     "label": "B",
+     "text": "Thời gian duy trì plasma càng dài thì chắc chắn hệ thống càng tạo ra nhiều điện năng ròng."
+    },
+    {
+     "label": "C",
+     "text": "Hiệu suất tích lũy năng lượng của toàn hệ thống luôn bằng hiệu suất của bộ gia nhiệt."
+    },
+    {
+     "label": "D",
+     "text": "Duy trì plasma cần xét đồng thời năng lượng cung cấp và năng lượng thất thoát."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi hệ thống hoạt động ở chế độ C trong toàn bộ thời lượng tương ứng trong Bảng 3, độ tăng nội năng của plasma bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q12",
+   "passage": "PLASMA NHIỆT HẠCH VÀ CÂN BẰNG NĂNG LƯỢNG Nghiên cứu nhiệt hạch có mục tiêu khai thác năng lượng được giải phóng khi các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn. Một trong những thách thức của lĩnh vực này là duy trì vật chất ở trạng thái plasma có nhiệt độ rất cao trong khoảng thời gian đủ dài. Thiết bị EAST của Trung Quốc là một ví dụ về hệ thống nghiên cứu plasma phục vụ mục tiêu phát triển công nghệ nhiệt hạch.\nPlasma là trạng thái vật chất chứa các electron tự do và các hạt mang điện khác. Do các hạt mang điện chịu tác dụng của từ trường, các nhà khoa học có thể sử dụng từ trường để hỗ trợ giam giữ plasma, hạn chế sự tiếp xúc trực tiếp giữa plasma nóng với thành thiết bị. Tuy nhiên, plasma vẫn có thể mất năng lượng thông qua nhiều cơ chế như bức xạ và vận chuyển nhiệt.\nĐể minh họa nguyên lí bảo toàn năng lượng, xét một hệ plasma mô phỏng trong phòng thí nghiệm, không xét năng lượng sinh ra từ phản ứng nhiệt hạch. Hệ thống nhận điện năng từ nguồn ngoài để gia nhiệt và vận hành thiết bị phụ trợ. Gọi Pg là công suất điện cấp cho bộ gia nhiệt, ηg là hiệu suất truyền năng lượng từ bộ gia nhiệt sang plasma và Pt là công\nsuất năng lượng thất thoát khỏi plasma.\nTrong một khoảng thời gian t, nếu các công suất không đổi thì độ tăng nội năng của plasma được tính bằng:\nΔU=(ηg Pg -Pt )t Ngoài bộ gia nhiệt, hệ thống còn tiêu thụ điện năng cho các thiết bị phụ trợ với tổng công suất Pp . Tổng điện năng hệ thống lấy từ nguồn điện bên ngoài là:\nE=(Pg +Pp )t Hiệu suất tích lũy năng lượng của toàn hệ thống được xác định bằng tỉ số giữa độ tăng nội năng của plasma và tổng điện năng lấy từ nguồn. Đại lượng này khác với hiệu suất riêng của bộ gia nhiệt.\nBảng số liệu và mô hình cân bằng năng lượng được xây dựng giả định để minh họa định luật bảo toàn năng lượng. Đây không phải thông số vận hành của EAST hay của bất kỳ lò phản ứng nhiệt hạch thực tế nào.\n[Bảng 3. Thông số giả định của hệ plasma mô phỏng. Bài thử kết hợp sử dụng một nửa thời lượng chế độ A và một phần ba thời lượng chế độ B. Bài toán lập kế hoạch sử dụng hai chế độ B và C yêu cầu độ tăng nội năng đạt đúng 600 kJ trong thời gian không vượt quá 240 s. Cột: Chế độ | t (s) | Pg (kW) | ηg (%) | Pt (kW) | Pp (kW). Hàng A: 120 | 10 | 80 | 5 | 2. Hàng B: 180 | 12 | 75 | 6 | 3. Hàng C: 240 | 8 | 87,5 | 5 | 1,5.]\nNguồn tham khảo: Tia Sáng: “‘Mặt trời nhân tạo’ của Trung Quốc thiết lập kỷ lục mới” (6/2/2025). https://tiasang.com.vn/mat-troi-nhan-tao-cua-trung-quoc-thiet-lap-ky-luc-moi- 5037828.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "480 kJ."
+    },
+    {
+     "label": "B",
+     "text": "720 kJ."
+    },
+    {
+     "label": "C",
+     "text": "1680 kJ."
+    },
+    {
+     "label": "D",
+     "text": "2280 kJ."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu thực hiện hai phép thử riêng biệt. Phép thử thứ nhất sử dụng chế độ A trong toàn bộ thời lượng tương ứng của Bảng 3. Phép thử thứ hai\nchỉ sử dụng chế độ C và dừng ngay khi độ tăng nội năng của plasma bằng kết quả của phép thử thứ nhất.\nTổng điện năng lấy từ nguồn ngoài của phép thử thứ nhất nhỏ hơn phép thử thứ hai bao nhiêu phần trăm? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE25KHOAHOC-Q13",
+   "passage": "PLASMA NHIỆT HẠCH VÀ CÂN BẰNG NĂNG LƯỢNG Nghiên cứu nhiệt hạch có mục tiêu khai thác năng lượng được giải phóng khi các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn. Một trong những thách thức của lĩnh vực này là duy trì vật chất ở trạng thái plasma có nhiệt độ rất cao trong khoảng thời gian đủ dài. Thiết bị EAST của Trung Quốc là một ví dụ về hệ thống nghiên cứu plasma phục vụ mục tiêu phát triển công nghệ nhiệt hạch.\nPlasma là trạng thái vật chất chứa các electron tự do và các hạt mang điện khác. Do các hạt mang điện chịu tác dụng của từ trường, các nhà khoa học có thể sử dụng từ trường để hỗ trợ giam giữ plasma, hạn chế sự tiếp xúc trực tiếp giữa plasma nóng với thành thiết bị. Tuy nhiên, plasma vẫn có thể mất năng lượng thông qua nhiều cơ chế như bức xạ và vận chuyển nhiệt.\nĐể minh họa nguyên lí bảo toàn năng lượng, xét một hệ plasma mô phỏng trong phòng thí nghiệm, không xét năng lượng sinh ra từ phản ứng nhiệt hạch. Hệ thống nhận điện năng từ nguồn ngoài để gia nhiệt và vận hành thiết bị phụ trợ. Gọi Pg là công suất điện cấp cho bộ gia nhiệt, ηg là hiệu suất truyền năng lượng từ bộ gia nhiệt sang plasma và Pt là công\nsuất năng lượng thất thoát khỏi plasma.\nTrong một khoảng thời gian t, nếu các công suất không đổi thì độ tăng nội năng của plasma được tính bằng:\nΔU=(ηg Pg -Pt )t Ngoài bộ gia nhiệt, hệ thống còn tiêu thụ điện năng cho các thiết bị phụ trợ với tổng công suất Pp . Tổng điện năng hệ thống lấy từ nguồn điện bên ngoài là:\nE=(Pg +Pp )t Hiệu suất tích lũy năng lượng của toàn hệ thống được xác định bằng tỉ số giữa độ tăng nội năng của plasma và tổng điện năng lấy từ nguồn. Đại lượng này khác với hiệu suất riêng của bộ gia nhiệt.\nBảng số liệu và mô hình cân bằng năng lượng được xây dựng giả định để minh họa định luật bảo toàn năng lượng. Đây không phải thông số vận hành của EAST hay của bất kỳ lò phản ứng nhiệt hạch thực tế nào.\n[Bảng 3. Thông số giả định của hệ plasma mô phỏng. Bài thử kết hợp sử dụng một nửa thời lượng chế độ A và một phần ba thời lượng chế độ B. Bài toán lập kế hoạch sử dụng hai chế độ B và C yêu cầu độ tăng nội năng đạt đúng 600 kJ trong thời gian không vượt quá 240 s. Cột: Chế độ | t (s) | Pg (kW) | ηg (%) | Pt (kW) | Pp (kW). Hàng A: 120 | 10 | 80 | 5 | 2. Hàng B: 180 | 12 | 75 | 6 | 3. Hàng C: 240 | 8 | 87,5 | 5 | 1,5.]\nNguồn tham khảo: Tia Sáng: “‘Mặt trời nhân tạo’ của Trung Quốc thiết lập kỷ lục mới” (6/2/2025). https://tiasang.com.vn/mat-troi-nhan-tao-cua-trung-quoc-thiet-lap-ky-luc-moi- 5037828.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "18,75%."
+    },
+    {
+     "label": "B",
+     "text": "15,79%."
+    },
+    {
+     "label": "C",
+     "text": "12,50%."
+    },
+    {
+     "label": "D",
+     "text": "36,84%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét bài thử kết hợp được mô tả trong Bảng 3. Hệ thống lần lượt hoạt động ở chế độ A và chế độ B với các thời lượng quy định. Bỏ qua mọi tổn thất phát sinh khi chuyển chế độ.\nHãy xác định tính đúng hoặc sai của các nhận định sau.\na) Năng lượng thực sự được các bộ gia nhiệt truyền đến plasma trong toàn bộ bài thử bằng 1020 kJ.\nb) Tổng năng lượng thất thoát trực tiếp khỏi plasma trong toàn bộ bài thử bằng 600 kJ.\nc) Nếu chỉ sử dụng chế độ C để tạo ra cùng độ tăng nội năng như bài thử kết hợp, tổng điện năng lấy từ nguồn ngoài sẽ lớn hơn điện năng của bài thử kết hợp.\nd) Hiệu suất tích lũy năng lượng của toàn hệ thống trong bài thử kết hợp bằng 25%.",
+   "code": "DRIVE50DE25KHOAHOC-Q14",
+   "passage": "PLASMA NHIỆT HẠCH VÀ CÂN BẰNG NĂNG LƯỢNG Nghiên cứu nhiệt hạch có mục tiêu khai thác năng lượng được giải phóng khi các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn. Một trong những thách thức của lĩnh vực này là duy trì vật chất ở trạng thái plasma có nhiệt độ rất cao trong khoảng thời gian đủ dài. Thiết bị EAST của Trung Quốc là một ví dụ về hệ thống nghiên cứu plasma phục vụ mục tiêu phát triển công nghệ nhiệt hạch.\nPlasma là trạng thái vật chất chứa các electron tự do và các hạt mang điện khác. Do các hạt mang điện chịu tác dụng của từ trường, các nhà khoa học có thể sử dụng từ trường để hỗ trợ giam giữ plasma, hạn chế sự tiếp xúc trực tiếp giữa plasma nóng với thành thiết bị. Tuy nhiên, plasma vẫn có thể mất năng lượng thông qua nhiều cơ chế như bức xạ và vận chuyển nhiệt.\nĐể minh họa nguyên lí bảo toàn năng lượng, xét một hệ plasma mô phỏng trong phòng thí nghiệm, không xét năng lượng sinh ra từ phản ứng nhiệt hạch. Hệ thống nhận điện năng từ nguồn ngoài để gia nhiệt và vận hành thiết bị phụ trợ. Gọi Pg là công suất điện cấp cho bộ gia nhiệt, ηg là hiệu suất truyền năng lượng từ bộ gia nhiệt sang plasma và Pt là công\nsuất năng lượng thất thoát khỏi plasma.\nTrong một khoảng thời gian t, nếu các công suất không đổi thì độ tăng nội năng của plasma được tính bằng:\nΔU=(ηg Pg -Pt )t Ngoài bộ gia nhiệt, hệ thống còn tiêu thụ điện năng cho các thiết bị phụ trợ với tổng công suất Pp . Tổng điện năng hệ thống lấy từ nguồn điện bên ngoài là:\nE=(Pg +Pp )t Hiệu suất tích lũy năng lượng của toàn hệ thống được xác định bằng tỉ số giữa độ tăng nội năng của plasma và tổng điện năng lấy từ nguồn. Đại lượng này khác với hiệu suất riêng của bộ gia nhiệt.\nBảng số liệu và mô hình cân bằng năng lượng được xây dựng giả định để minh họa định luật bảo toàn năng lượng. Đây không phải thông số vận hành của EAST hay của bất kỳ lò phản ứng nhiệt hạch thực tế nào.\n[Bảng 3. Thông số giả định của hệ plasma mô phỏng. Bài thử kết hợp sử dụng một nửa thời lượng chế độ A và một phần ba thời lượng chế độ B. Bài toán lập kế hoạch sử dụng hai chế độ B và C yêu cầu độ tăng nội năng đạt đúng 600 kJ trong thời gian không vượt quá 240 s. Cột: Chế độ | t (s) | Pg (kW) | ηg (%) | Pt (kW) | Pp (kW). Hàng A: 120 | 10 | 80 | 5 | 2. Hàng B: 180 | 12 | 75 | 6 | 3. Hàng C: 240 | 8 | 87,5 | 5 | 1,5.]\nNguồn tham khảo: Tia Sáng: “‘Mặt trời nhân tạo’ của Trung Quốc thiết lập kỷ lục mới” (6/2/2025). https://tiasang.com.vn/mat-troi-nhan-tao-cua-trung-quoc-thiet-lap-ky-luc-moi- 5037828.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Năng lượng thực sự được các bộ gia nhiệt truyền đến plasma trong toàn bộ bài thử bằng 1020 kJ.",
+    "Tổng năng lượng thất thoát trực tiếp khỏi plasma trong toàn bộ bài thử bằng 600 kJ.",
+    "Nếu chỉ sử dụng chế độ C để tạo ra cùng độ tăng nội năng như bài thử kết hợp, tổng điện năng lấy từ nguồn ngoài sẽ lớn hơn điện năng của bài thử kết hợp.",
+    "Hiệu suất tích lũy năng lượng của toàn hệ thống trong bài thử kết hợp bằng 25%."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Một bài thử mới chỉ được phép sử dụng hai chế độ B và C. Hệ thống phải đạt đúng độ tăng nội năng và giới hạn thời gian của bài toán lập kế hoạch trong Bảng 3.\nBiết rằng thời gian hoạt động của mỗi chế độ có thể được lựa chọn liên tục trong giới hạn cho phép. Tổng điện năng nhỏ nhất mà hệ thống cần lấy từ nguồn ngoài để đáp ứng đồng thời các yêu cầu trên bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q15",
+   "passage": "PLASMA NHIỆT HẠCH VÀ CÂN BẰNG NĂNG LƯỢNG Nghiên cứu nhiệt hạch có mục tiêu khai thác năng lượng được giải phóng khi các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn. Một trong những thách thức của lĩnh vực này là duy trì vật chất ở trạng thái plasma có nhiệt độ rất cao trong khoảng thời gian đủ dài. Thiết bị EAST của Trung Quốc là một ví dụ về hệ thống nghiên cứu plasma phục vụ mục tiêu phát triển công nghệ nhiệt hạch.\nPlasma là trạng thái vật chất chứa các electron tự do và các hạt mang điện khác. Do các hạt mang điện chịu tác dụng của từ trường, các nhà khoa học có thể sử dụng từ trường để hỗ trợ giam giữ plasma, hạn chế sự tiếp xúc trực tiếp giữa plasma nóng với thành thiết bị. Tuy nhiên, plasma vẫn có thể mất năng lượng thông qua nhiều cơ chế như bức xạ và vận chuyển nhiệt.\nĐể minh họa nguyên lí bảo toàn năng lượng, xét một hệ plasma mô phỏng trong phòng thí nghiệm, không xét năng lượng sinh ra từ phản ứng nhiệt hạch. Hệ thống nhận điện năng từ nguồn ngoài để gia nhiệt và vận hành thiết bị phụ trợ. Gọi Pg là công suất điện cấp cho bộ gia nhiệt, ηg là hiệu suất truyền năng lượng từ bộ gia nhiệt sang plasma và Pt là công\nsuất năng lượng thất thoát khỏi plasma.\nTrong một khoảng thời gian t, nếu các công suất không đổi thì độ tăng nội năng của plasma được tính bằng:\nΔU=(ηg Pg -Pt )t Ngoài bộ gia nhiệt, hệ thống còn tiêu thụ điện năng cho các thiết bị phụ trợ với tổng công suất Pp . Tổng điện năng hệ thống lấy từ nguồn điện bên ngoài là:\nE=(Pg +Pp )t Hiệu suất tích lũy năng lượng của toàn hệ thống được xác định bằng tỉ số giữa độ tăng nội năng của plasma và tổng điện năng lấy từ nguồn. Đại lượng này khác với hiệu suất riêng của bộ gia nhiệt.\nBảng số liệu và mô hình cân bằng năng lượng được xây dựng giả định để minh họa định luật bảo toàn năng lượng. Đây không phải thông số vận hành của EAST hay của bất kỳ lò phản ứng nhiệt hạch thực tế nào.\n[Bảng 3. Thông số giả định của hệ plasma mô phỏng. Bài thử kết hợp sử dụng một nửa thời lượng chế độ A và một phần ba thời lượng chế độ B. Bài toán lập kế hoạch sử dụng hai chế độ B và C yêu cầu độ tăng nội năng đạt đúng 600 kJ trong thời gian không vượt quá 240 s. Cột: Chế độ | t (s) | Pg (kW) | ηg (%) | Pt (kW) | Pp (kW). Hàng A: 120 | 10 | 80 | 5 | 2. Hàng B: 180 | 12 | 75 | 6 | 3. Hàng C: 240 | 8 | 87,5 | 5 | 1,5.]\nNguồn tham khảo: Tia Sáng: “‘Mặt trời nhân tạo’ của Trung Quốc thiết lập kỷ lục mới” (6/2/2025). https://tiasang.com.vn/mat-troi-nhan-tao-cua-trung-quoc-thiet-lap-ky-luc-moi- 5037828.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2850 kJ."
+    },
+    {
+     "label": "B",
+     "text": "3000 kJ."
+    },
+    {
+     "label": "C",
+     "text": "2940 kJ."
+    },
+    {
+     "label": "D",
+     "text": "2985 kJ."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào diễn giải đúng nhất phạm vi kết quả bảo quản được nêu trong ngữ liệu?",
+   "code": "DRIVE50DE25KHOAHOC-Q16",
+   "passage": "BỘT TRÀ XANH TỪ PHỤ PHẨM: CHẤT CHỐNG OXY HÓA TRONG BẢO QUẢN THỰC PHẨM Trong chế biến thực phẩm, quá trình oxy hóa có thể làm biến đổi màu, mùi và chất lượng của sản phẩm. Một hướng tiếp cận là tận dụng các hợp chất chống oxy hóa tự nhiên thay cho một phần chất bảo quản tổng hợp. Bài viết của Tia Sáng giới thiệu nghiên cứu tận dụng lá trà xanh già – phần phụ phẩm thường không được dùng để sản xuất trà thành phẩm – để tạo bột trà xanh hòa tan. Lá già vẫn chứa polyphenol, epigallocatechin gallate (EGCG), chlorophyll và caffeine. Trong đó, polyphenol có khả năng khử các gốc tự do; EGCG còn được quan tâm nhờ hoạt tính sinh học và khả năng kháng khuẩn.\nQuy trình nghiên cứu sử dụng phương pháp enzyme, kết hợp hỗ trợ vi sóng và siêu âm. Các hợp chất được trích ly bằng nước hoặc hỗn hợp ethanol–nước, sau đó tạo bột bằng sấy phun. Từ 2 kg lá trà tươi, nhóm nghiên cứu thu được 76 g bột; hàm lượng polyphenol đạt 348,71 mg GAE g -1 . Bột có thể phân tán trong nước ở khoảng 60 °C. Khi ứng dụng, bánh bông lan bổ sung 1% bột trà xanh được bảo quản 14 ngày ở nhiệt độ thường trong thử nghiệm. Với xúc xích tươi, mức bổ sung 0,25% được khảo sát ở 0–4 °C: thời gian bảo quản là 20 ngày khi hút chân không và 11 ngày khi không hút chân không. Đây là kết quả trong những công thức và điều kiện cụ thể, không có nghĩa mọi thực phẩm đều có thể dùng cùng một liều.\nCó thể mô hình hóa khả năng bắt giữ gốc tự do của một hợp chất phenolic bằng phản ứng cho nguyên tử hydrogen, trong đó ArOH đại diện cho polyphenol và DPPH• là gốc tự do dùng trong mô hình minh họa:\nArOH+DPPH • →ArO• +DPPH-H\nĐể luyện tập định lượng, bảng 1 tổng hợp một mẻ tham chiếu và ba mẻ giả định. Hiệu suất thu bột được tính bằng khối lượng bột chia cho khối lượng lá đầu vào, sau khi đổi về cùng đơn vị.\nMẻ P sử dụng các số liệu nghiên cứu được bài báo nêu về khối lượng lá, bột thu được, hàm lượng polyphenol và thử nghiệm xúc xích; khối lượng mẻ xúc xích 80 kg và hai khối lượng bột phân tích là giả định. Phương trình ArOH–DPPH là mô hình minh họa phản ứng chống gốc tự do, không phải phương trình thực nghiệm được bài báo công bố.\n[Bảng 1. Số liệu về hiệu suất thu bột, hàm lượng polyphenol và các mẻ xúc xích khảo sát. Cột: Mẻ | Lá trà đầu vào (kg) | Bột thu (g) | Hiệu suất thu bột (%) | Polyphenol (mg GAE/g) | Bột bổ sung xúc xích (%) | Khối lượng mẻ xúc xích (kg) | Hút chân không (ngày) | Không hút chân không (ngày) | Bột thử lần 1 (g) | Bột thử lần 2 (g). Hàng P: 2,00 | 76 | 3,80 | 348,71 | 0,25 | 80 | 20 | 11 | 25,0 | 10,0. Hàng Q: 5,00 | 190 | 3,80 | 348,71 | 0,25 | 50 | 20 | 11 | 25,0 | 10,0. Hàng R: 10,00 | 360 | 3,60 | 320,00 | 0,30 | 60 | 18 | 10 | 25,0 | 10,0. Hàng S: 10,00 | 400 | 4,00 | 300,00 | 0,30 | 100 | 18 | 10 | 25,0 | 10,0. Hình 1. Biểu đồ cột so sánh hiệu suất thu bột của các mẻ: P 3,80%; Q 3,80%; R 3,60%; S 4,00%.]\nNguồn tham khảo: Tia Sáng: “Nghiên cứu sản xuất bột trà xanh giàu polyphenol, caffeine, EGCG từ lá trà xanh camellia sinensis và ứng dụng trong thực phẩm, mỹ phẩm.” (25/10/2021). https://tiasang.com.vn/nghien-cuu-san-xuat-bot-tra-xanh-giau-polyphenol-caffeine-egcg- tu-la-tra-xanh-camellia-sinensis-va-ung-dung-trong-thuc-pham-my-pham-4971181.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bột trà xanh đã được chứng minh thay thế mọi chất bảo quản trong mọi loại thực phẩm."
+    },
+    {
+     "label": "B",
+     "text": "Phương pháp enzyme chứng minh enzyme còn nguyên vẹn và hoạt động như chất bảo quản trong thành phẩm."
+    },
+    {
+     "label": "C",
+     "text": "Hiệu quả bảo quản được ghi nhận ở một số công thức và điều kiện cụ thể, đồng thời phụ thuộc cách đóng gói."
+    },
+    {
+     "label": "D",
+     "text": "Bột trà xanh chỉ chứa polyphenol nên không thể có caffeine hoặc chlorophyll."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ P, hiệu suất thu bột trà xanh là bao nhiêu phần trăm khối lượng lá trà đầu vào?",
+   "code": "DRIVE50DE25KHOAHOC-Q17",
+   "passage": "BỘT TRÀ XANH TỪ PHỤ PHẨM: CHẤT CHỐNG OXY HÓA TRONG BẢO QUẢN THỰC PHẨM Trong chế biến thực phẩm, quá trình oxy hóa có thể làm biến đổi màu, mùi và chất lượng của sản phẩm. Một hướng tiếp cận là tận dụng các hợp chất chống oxy hóa tự nhiên thay cho một phần chất bảo quản tổng hợp. Bài viết của Tia Sáng giới thiệu nghiên cứu tận dụng lá trà xanh già – phần phụ phẩm thường không được dùng để sản xuất trà thành phẩm – để tạo bột trà xanh hòa tan. Lá già vẫn chứa polyphenol, epigallocatechin gallate (EGCG), chlorophyll và caffeine. Trong đó, polyphenol có khả năng khử các gốc tự do; EGCG còn được quan tâm nhờ hoạt tính sinh học và khả năng kháng khuẩn.\nQuy trình nghiên cứu sử dụng phương pháp enzyme, kết hợp hỗ trợ vi sóng và siêu âm. Các hợp chất được trích ly bằng nước hoặc hỗn hợp ethanol–nước, sau đó tạo bột bằng sấy phun. Từ 2 kg lá trà tươi, nhóm nghiên cứu thu được 76 g bột; hàm lượng polyphenol đạt 348,71 mg GAE g -1 . Bột có thể phân tán trong nước ở khoảng 60 °C. Khi ứng dụng, bánh bông lan bổ sung 1% bột trà xanh được bảo quản 14 ngày ở nhiệt độ thường trong thử nghiệm. Với xúc xích tươi, mức bổ sung 0,25% được khảo sát ở 0–4 °C: thời gian bảo quản là 20 ngày khi hút chân không và 11 ngày khi không hút chân không. Đây là kết quả trong những công thức và điều kiện cụ thể, không có nghĩa mọi thực phẩm đều có thể dùng cùng một liều.\nCó thể mô hình hóa khả năng bắt giữ gốc tự do của một hợp chất phenolic bằng phản ứng cho nguyên tử hydrogen, trong đó ArOH đại diện cho polyphenol và DPPH• là gốc tự do dùng trong mô hình minh họa:\nArOH+DPPH • →ArO• +DPPH-H\nĐể luyện tập định lượng, bảng 1 tổng hợp một mẻ tham chiếu và ba mẻ giả định. Hiệu suất thu bột được tính bằng khối lượng bột chia cho khối lượng lá đầu vào, sau khi đổi về cùng đơn vị.\nMẻ P sử dụng các số liệu nghiên cứu được bài báo nêu về khối lượng lá, bột thu được, hàm lượng polyphenol và thử nghiệm xúc xích; khối lượng mẻ xúc xích 80 kg và hai khối lượng bột phân tích là giả định. Phương trình ArOH–DPPH là mô hình minh họa phản ứng chống gốc tự do, không phải phương trình thực nghiệm được bài báo công bố.\n[Bảng 1. Số liệu về hiệu suất thu bột, hàm lượng polyphenol và các mẻ xúc xích khảo sát. Cột: Mẻ | Lá trà đầu vào (kg) | Bột thu (g) | Hiệu suất thu bột (%) | Polyphenol (mg GAE/g) | Bột bổ sung xúc xích (%) | Khối lượng mẻ xúc xích (kg) | Hút chân không (ngày) | Không hút chân không (ngày) | Bột thử lần 1 (g) | Bột thử lần 2 (g). Hàng P: 2,00 | 76 | 3,80 | 348,71 | 0,25 | 80 | 20 | 11 | 25,0 | 10,0. Hàng Q: 5,00 | 190 | 3,80 | 348,71 | 0,25 | 50 | 20 | 11 | 25,0 | 10,0. Hàng R: 10,00 | 360 | 3,60 | 320,00 | 0,30 | 60 | 18 | 10 | 25,0 | 10,0. Hàng S: 10,00 | 400 | 4,00 | 300,00 | 0,30 | 100 | 18 | 10 | 25,0 | 10,0. Hình 1. Biểu đồ cột so sánh hiệu suất thu bột của các mẻ: P 3,80%; Q 3,80%; R 3,60%; S 4,00%.]\nNguồn tham khảo: Tia Sáng: “Nghiên cứu sản xuất bột trà xanh giàu polyphenol, caffeine, EGCG từ lá trà xanh camellia sinensis và ứng dụng trong thực phẩm, mỹ phẩm.” (25/10/2021). https://tiasang.com.vn/nghien-cuu-san-xuat-bot-tra-xanh-giau-polyphenol-caffeine-egcg- tu-la-tra-xanh-camellia-sinensis-va-ung-dung-trong-thuc-pham-my-pham-4971181.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,80%"
+    },
+    {
+     "label": "B",
+     "text": "0,38%"
+    },
+    {
+     "label": "C",
+     "text": "26,3%"
+    },
+    {
+     "label": "D",
+     "text": "38,0%"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dùng hai khối lượng bột phân tích được ghi trong bảng 1 đối với mẻ P. Hãy xác định lượng polyphenol quy đổi theo GAE tương ứng với từng lượng bột.\nLượng polyphenol tương ứng với bột thử lần 1 là [[1]]; với bột thử lần 2 là [[2]].",
+   "code": "DRIVE50DE25KHOAHOC-Q18",
+   "passage": "BỘT TRÀ XANH TỪ PHỤ PHẨM: CHẤT CHỐNG OXY HÓA TRONG BẢO QUẢN THỰC PHẨM Trong chế biến thực phẩm, quá trình oxy hóa có thể làm biến đổi màu, mùi và chất lượng của sản phẩm. Một hướng tiếp cận là tận dụng các hợp chất chống oxy hóa tự nhiên thay cho một phần chất bảo quản tổng hợp. Bài viết của Tia Sáng giới thiệu nghiên cứu tận dụng lá trà xanh già – phần phụ phẩm thường không được dùng để sản xuất trà thành phẩm – để tạo bột trà xanh hòa tan. Lá già vẫn chứa polyphenol, epigallocatechin gallate (EGCG), chlorophyll và caffeine. Trong đó, polyphenol có khả năng khử các gốc tự do; EGCG còn được quan tâm nhờ hoạt tính sinh học và khả năng kháng khuẩn.\nQuy trình nghiên cứu sử dụng phương pháp enzyme, kết hợp hỗ trợ vi sóng và siêu âm. Các hợp chất được trích ly bằng nước hoặc hỗn hợp ethanol–nước, sau đó tạo bột bằng sấy phun. Từ 2 kg lá trà tươi, nhóm nghiên cứu thu được 76 g bột; hàm lượng polyphenol đạt 348,71 mg GAE g -1 . Bột có thể phân tán trong nước ở khoảng 60 °C. Khi ứng dụng, bánh bông lan bổ sung 1% bột trà xanh được bảo quản 14 ngày ở nhiệt độ thường trong thử nghiệm. Với xúc xích tươi, mức bổ sung 0,25% được khảo sát ở 0–4 °C: thời gian bảo quản là 20 ngày khi hút chân không và 11 ngày khi không hút chân không. Đây là kết quả trong những công thức và điều kiện cụ thể, không có nghĩa mọi thực phẩm đều có thể dùng cùng một liều.\nCó thể mô hình hóa khả năng bắt giữ gốc tự do của một hợp chất phenolic bằng phản ứng cho nguyên tử hydrogen, trong đó ArOH đại diện cho polyphenol và DPPH• là gốc tự do dùng trong mô hình minh họa:\nArOH+DPPH • →ArO• +DPPH-H\nĐể luyện tập định lượng, bảng 1 tổng hợp một mẻ tham chiếu và ba mẻ giả định. Hiệu suất thu bột được tính bằng khối lượng bột chia cho khối lượng lá đầu vào, sau khi đổi về cùng đơn vị.\nMẻ P sử dụng các số liệu nghiên cứu được bài báo nêu về khối lượng lá, bột thu được, hàm lượng polyphenol và thử nghiệm xúc xích; khối lượng mẻ xúc xích 80 kg và hai khối lượng bột phân tích là giả định. Phương trình ArOH–DPPH là mô hình minh họa phản ứng chống gốc tự do, không phải phương trình thực nghiệm được bài báo công bố.\n[Bảng 1. Số liệu về hiệu suất thu bột, hàm lượng polyphenol và các mẻ xúc xích khảo sát. Cột: Mẻ | Lá trà đầu vào (kg) | Bột thu (g) | Hiệu suất thu bột (%) | Polyphenol (mg GAE/g) | Bột bổ sung xúc xích (%) | Khối lượng mẻ xúc xích (kg) | Hút chân không (ngày) | Không hút chân không (ngày) | Bột thử lần 1 (g) | Bột thử lần 2 (g). Hàng P: 2,00 | 76 | 3,80 | 348,71 | 0,25 | 80 | 20 | 11 | 25,0 | 10,0. Hàng Q: 5,00 | 190 | 3,80 | 348,71 | 0,25 | 50 | 20 | 11 | 25,0 | 10,0. Hàng R: 10,00 | 360 | 3,60 | 320,00 | 0,30 | 60 | 18 | 10 | 25,0 | 10,0. Hàng S: 10,00 | 400 | 4,00 | 300,00 | 0,30 | 100 | 18 | 10 | 25,0 | 10,0. Hình 1. Biểu đồ cột so sánh hiệu suất thu bột của các mẻ: P 3,80%; Q 3,80%; R 3,60%; S 4,00%.]\nNguồn tham khảo: Tia Sáng: “Nghiên cứu sản xuất bột trà xanh giàu polyphenol, caffeine, EGCG từ lá trà xanh camellia sinensis và ứng dụng trong thực phẩm, mỹ phẩm.” (25/10/2021). https://tiasang.com.vn/nghien-cuu-san-xuat-bot-tra-xanh-giau-polyphenol-caffeine-egcg- tu-la-tra-xanh-camellia-sinensis-va-ung-dung-trong-thuc-pham-my-pham-4971181.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "8,71775 g",
+    "3,4871 g",
+    "0,871775 g",
+    "87,1775 g",
+    "8 717,75 mg",
+    "3 487,1 mg"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào bảng 1, xác định mỗi nhận định sau là đúng hay sai.\na) Hiệu suất thu bột của mẻ P bằng 3,80%.\nb) Mẻ R chứa 115,2 g polyphenol quy đổi theo GAE trong toàn bộ lượng bột thu được.\nc) Hiệu suất thu bột của mẻ S bằng 4,00%.\nd) Ở mẻ Q, hút chân không làm thời gian bảo quản tăng 9 ngày, bằng 45% thời gian bảo quản khi không hút chân không.",
+   "code": "DRIVE50DE25KHOAHOC-Q19",
+   "passage": "BỘT TRÀ XANH TỪ PHỤ PHẨM: CHẤT CHỐNG OXY HÓA TRONG BẢO QUẢN THỰC PHẨM Trong chế biến thực phẩm, quá trình oxy hóa có thể làm biến đổi màu, mùi và chất lượng của sản phẩm. Một hướng tiếp cận là tận dụng các hợp chất chống oxy hóa tự nhiên thay cho một phần chất bảo quản tổng hợp. Bài viết của Tia Sáng giới thiệu nghiên cứu tận dụng lá trà xanh già – phần phụ phẩm thường không được dùng để sản xuất trà thành phẩm – để tạo bột trà xanh hòa tan. Lá già vẫn chứa polyphenol, epigallocatechin gallate (EGCG), chlorophyll và caffeine. Trong đó, polyphenol có khả năng khử các gốc tự do; EGCG còn được quan tâm nhờ hoạt tính sinh học và khả năng kháng khuẩn.\nQuy trình nghiên cứu sử dụng phương pháp enzyme, kết hợp hỗ trợ vi sóng và siêu âm. Các hợp chất được trích ly bằng nước hoặc hỗn hợp ethanol–nước, sau đó tạo bột bằng sấy phun. Từ 2 kg lá trà tươi, nhóm nghiên cứu thu được 76 g bột; hàm lượng polyphenol đạt 348,71 mg GAE g -1 . Bột có thể phân tán trong nước ở khoảng 60 °C. Khi ứng dụng, bánh bông lan bổ sung 1% bột trà xanh được bảo quản 14 ngày ở nhiệt độ thường trong thử nghiệm. Với xúc xích tươi, mức bổ sung 0,25% được khảo sát ở 0–4 °C: thời gian bảo quản là 20 ngày khi hút chân không và 11 ngày khi không hút chân không. Đây là kết quả trong những công thức và điều kiện cụ thể, không có nghĩa mọi thực phẩm đều có thể dùng cùng một liều.\nCó thể mô hình hóa khả năng bắt giữ gốc tự do của một hợp chất phenolic bằng phản ứng cho nguyên tử hydrogen, trong đó ArOH đại diện cho polyphenol và DPPH• là gốc tự do dùng trong mô hình minh họa:\nArOH+DPPH • →ArO• +DPPH-H\nĐể luyện tập định lượng, bảng 1 tổng hợp một mẻ tham chiếu và ba mẻ giả định. Hiệu suất thu bột được tính bằng khối lượng bột chia cho khối lượng lá đầu vào, sau khi đổi về cùng đơn vị.\nMẻ P sử dụng các số liệu nghiên cứu được bài báo nêu về khối lượng lá, bột thu được, hàm lượng polyphenol và thử nghiệm xúc xích; khối lượng mẻ xúc xích 80 kg và hai khối lượng bột phân tích là giả định. Phương trình ArOH–DPPH là mô hình minh họa phản ứng chống gốc tự do, không phải phương trình thực nghiệm được bài báo công bố.\n[Bảng 1. Số liệu về hiệu suất thu bột, hàm lượng polyphenol và các mẻ xúc xích khảo sát. Cột: Mẻ | Lá trà đầu vào (kg) | Bột thu (g) | Hiệu suất thu bột (%) | Polyphenol (mg GAE/g) | Bột bổ sung xúc xích (%) | Khối lượng mẻ xúc xích (kg) | Hút chân không (ngày) | Không hút chân không (ngày) | Bột thử lần 1 (g) | Bột thử lần 2 (g). Hàng P: 2,00 | 76 | 3,80 | 348,71 | 0,25 | 80 | 20 | 11 | 25,0 | 10,0. Hàng Q: 5,00 | 190 | 3,80 | 348,71 | 0,25 | 50 | 20 | 11 | 25,0 | 10,0. Hàng R: 10,00 | 360 | 3,60 | 320,00 | 0,30 | 60 | 18 | 10 | 25,0 | 10,0. Hàng S: 10,00 | 400 | 4,00 | 300,00 | 0,30 | 100 | 18 | 10 | 25,0 | 10,0. Hình 1. Biểu đồ cột so sánh hiệu suất thu bột của các mẻ: P 3,80%; Q 3,80%; R 3,60%; S 4,00%.]\nNguồn tham khảo: Tia Sáng: “Nghiên cứu sản xuất bột trà xanh giàu polyphenol, caffeine, EGCG từ lá trà xanh camellia sinensis và ứng dụng trong thực phẩm, mỹ phẩm.” (25/10/2021). https://tiasang.com.vn/nghien-cuu-san-xuat-bot-tra-xanh-giau-polyphenol-caffeine-egcg- tu-la-tra-xanh-camellia-sinensis-va-ung-dung-trong-thuc-pham-my-pham-4971181.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hiệu suất thu bột của mẻ P bằng 3,80%.",
+    "Mẻ R chứa 115,2 g polyphenol quy đổi theo GAE trong toàn bộ lượng bột thu được.",
+    "Hiệu suất thu bột của mẻ S bằng 4,00%.",
+    "Ở mẻ Q, hút chân không làm thời gian bảo quản tăng 9 ngày, bằng 45% thời gian bảo quản khi không hút chân không."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào các tỉ lệ bổ sung và khối lượng mẻ xúc xích trong bảng 1, xác định mỗi nhận định sau là đúng hay sai.\na) Với mẻ P 80 kg, lượng bột trà xanh cần dùng ở mức 0,25% là 200 g.\nb) Với mẻ R 60 kg, lượng bột trà xanh cần dùng ở mức 0,30% là 180 g.\nc) Với mẻ S 100 kg, lượng bột trà xanh cần dùng ở mức 0,30% là 300 g.\nd) Với mẻ Q 50 kg, lượng bột trà xanh ở mức 0,25% là 150 g.",
+   "code": "DRIVE50DE25KHOAHOC-Q20",
+   "passage": "BỘT TRÀ XANH TỪ PHỤ PHẨM: CHẤT CHỐNG OXY HÓA TRONG BẢO QUẢN THỰC PHẨM Trong chế biến thực phẩm, quá trình oxy hóa có thể làm biến đổi màu, mùi và chất lượng của sản phẩm. Một hướng tiếp cận là tận dụng các hợp chất chống oxy hóa tự nhiên thay cho một phần chất bảo quản tổng hợp. Bài viết của Tia Sáng giới thiệu nghiên cứu tận dụng lá trà xanh già – phần phụ phẩm thường không được dùng để sản xuất trà thành phẩm – để tạo bột trà xanh hòa tan. Lá già vẫn chứa polyphenol, epigallocatechin gallate (EGCG), chlorophyll và caffeine. Trong đó, polyphenol có khả năng khử các gốc tự do; EGCG còn được quan tâm nhờ hoạt tính sinh học và khả năng kháng khuẩn.\nQuy trình nghiên cứu sử dụng phương pháp enzyme, kết hợp hỗ trợ vi sóng và siêu âm. Các hợp chất được trích ly bằng nước hoặc hỗn hợp ethanol–nước, sau đó tạo bột bằng sấy phun. Từ 2 kg lá trà tươi, nhóm nghiên cứu thu được 76 g bột; hàm lượng polyphenol đạt 348,71 mg GAE g -1 . Bột có thể phân tán trong nước ở khoảng 60 °C. Khi ứng dụng, bánh bông lan bổ sung 1% bột trà xanh được bảo quản 14 ngày ở nhiệt độ thường trong thử nghiệm. Với xúc xích tươi, mức bổ sung 0,25% được khảo sát ở 0–4 °C: thời gian bảo quản là 20 ngày khi hút chân không và 11 ngày khi không hút chân không. Đây là kết quả trong những công thức và điều kiện cụ thể, không có nghĩa mọi thực phẩm đều có thể dùng cùng một liều.\nCó thể mô hình hóa khả năng bắt giữ gốc tự do của một hợp chất phenolic bằng phản ứng cho nguyên tử hydrogen, trong đó ArOH đại diện cho polyphenol và DPPH• là gốc tự do dùng trong mô hình minh họa:\nArOH+DPPH • →ArO• +DPPH-H\nĐể luyện tập định lượng, bảng 1 tổng hợp một mẻ tham chiếu và ba mẻ giả định. Hiệu suất thu bột được tính bằng khối lượng bột chia cho khối lượng lá đầu vào, sau khi đổi về cùng đơn vị.\nMẻ P sử dụng các số liệu nghiên cứu được bài báo nêu về khối lượng lá, bột thu được, hàm lượng polyphenol và thử nghiệm xúc xích; khối lượng mẻ xúc xích 80 kg và hai khối lượng bột phân tích là giả định. Phương trình ArOH–DPPH là mô hình minh họa phản ứng chống gốc tự do, không phải phương trình thực nghiệm được bài báo công bố.\n[Bảng 1. Số liệu về hiệu suất thu bột, hàm lượng polyphenol và các mẻ xúc xích khảo sát. Cột: Mẻ | Lá trà đầu vào (kg) | Bột thu (g) | Hiệu suất thu bột (%) | Polyphenol (mg GAE/g) | Bột bổ sung xúc xích (%) | Khối lượng mẻ xúc xích (kg) | Hút chân không (ngày) | Không hút chân không (ngày) | Bột thử lần 1 (g) | Bột thử lần 2 (g). Hàng P: 2,00 | 76 | 3,80 | 348,71 | 0,25 | 80 | 20 | 11 | 25,0 | 10,0. Hàng Q: 5,00 | 190 | 3,80 | 348,71 | 0,25 | 50 | 20 | 11 | 25,0 | 10,0. Hàng R: 10,00 | 360 | 3,60 | 320,00 | 0,30 | 60 | 18 | 10 | 25,0 | 10,0. Hàng S: 10,00 | 400 | 4,00 | 300,00 | 0,30 | 100 | 18 | 10 | 25,0 | 10,0. Hình 1. Biểu đồ cột so sánh hiệu suất thu bột của các mẻ: P 3,80%; Q 3,80%; R 3,60%; S 4,00%.]\nNguồn tham khảo: Tia Sáng: “Nghiên cứu sản xuất bột trà xanh giàu polyphenol, caffeine, EGCG từ lá trà xanh camellia sinensis và ứng dụng trong thực phẩm, mỹ phẩm.” (25/10/2021). https://tiasang.com.vn/nghien-cuu-san-xuat-bot-tra-xanh-giau-polyphenol-caffeine-egcg- tu-la-tra-xanh-camellia-sinensis-va-ung-dung-trong-thuc-pham-my-pham-4971181.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Với mẻ P 80 kg, lượng bột trà xanh cần dùng ở mức 0,25% là 200 g.",
+    "Với mẻ R 60 kg, lượng bột trà xanh cần dùng ở mức 0,30% là 180 g.",
+    "Với mẻ S 100 kg, lượng bột trà xanh cần dùng ở mức 0,30% là 300 g.",
+    "Với mẻ Q 50 kg, lượng bột trà xanh ở mức 0,25% là 150 g."
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ sở hóa học trực tiếp nhất để cảm biến trong bài viết phát hiện HXA là gì?",
+   "code": "DRIVE50DE25KHOAHOC-Q21",
+   "passage": "CẢM BIẾN ĐIỆN HÓA ĐÁNH GIÁ ĐỘ TƯƠI CỦA THỊT Sau khi động vật bị giết mổ, quá trình tổng hợp adenosine triphosphate (ATP) trong tế bào dừng lại, trong khi lượng ATP còn lại tiếp tục bị phân hủy. Hypoxanthine (HXA) và xanthine là những chất trung gian xuất hiện trong chuỗi biến đổi này. Vì vậy, sự thay đổi hàm lượng HXA có thể cung cấp thông tin về quá trình lão hóa sau giết mổ và hỗ trợ đánh giá độ tươi của thịt. Chỉ dấu hóa học này không đồng nghĩa với phép thử trực tiếp mọi vi sinh vật gây bệnh, nhưng có thể bổ sung một phép đo nhanh trong kiểm soát chất lượng.\nBài viết của Tia Sáng giới thiệu cảm biến điện hóa không enzyme dựa trên hạt nano kẽm oxide (ZnO) và graphene xốp. Trong chế tạo, tia laser xung được chiếu lên màng polyimide để chuyển hóa bề mặt thành graphene có lỗ rỗng; các hạt nano ZnO được bổ sung nhằm thu hút phân tử HXA đến gần bề mặt điện cực. Khi HXA bị oxy hóa tại điện cực, quá trình chuyển electron làm thay đổi tín hiệu điện áp. Nhóm nghiên cứu đã thử cảm biến trên dung dịch HXA và mẫu thịt thăn lợn mua ở siêu thị; bài báo nêu độ chính xác cao hơn 98% trong thử nghiệm. Cảm biến có tiềm năng áp dụng cho nhiều loại thịt, song kết quả đo vẫn cần được diễn giải trong bối cảnh bảo quản và kiểm nghiệm thực phẩm.\nTrong mô hình điện hóa đơn giản, một phân tử HXA bị oxy hóa thành xanthine và nhường hai electron:\nC5 H4 N4 O+H2 O→C5 H4 N4 O2 +2H+ +2e- Với bài tập định lượng, giả sử toàn bộ HXA trong phần mẫu được lấy ra đều tham gia phản ứng trên. Nồng độ ghi trong bảng là nồng độ đo sau pha loãng; nồng độ mẫu ban đầu bằng nồng độ đo nhân hệ số pha loãng. Điện lượng được tính theo định luật Faraday, với hằng số Faraday ghi trong bảng.\nGiả thiết mỗi mol HXA nhường 2 mol electron được dùng theo phương trình bán phản ứng mô hình.\n[Bảng 2. Nồng độ HXA sau pha loãng và điều kiện tính điện lượng của các mẫu mô phỏng. Cột: Mẫu | [HXA] sau pha loãng (μmol/L) | Hệ số pha loãng | Thể tích mẫu gốc (mL) | F (C/mol). Hàng P: 18 | 4 | 0,50 | 96 500. Hàng Q: 25 | 3 | 0,40 | 96 500. Hàng R: 32 | 2 | 0,50 | 96 500. Hàng S: 45 | 2 | 0,40 | 96 500. Hình 2. Biểu đồ cột so sánh hệ số pha loãng của các mẫu: P 4; Q 3; R 2; S 2.]\nNguồn tham khảo: Tia Sáng: “Đánh giá được độ tươi của thịt bằng cảm biến.” (11/3/2024). https://tiasang.com.vn/danh-gia-duoc-do-tuoi-cua-thit-bang-cam-bien-5035796.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cảm biến đo trực tiếp lượng ATP còn nguyên vẹn trong tế bào thịt."
+    },
+    {
+     "label": "B",
+     "text": "ZnO hoạt động như enzyme, xúc tác tổng hợp HXA từ xanthine."
+    },
+    {
+     "label": "C",
+     "text": "HXA nhận electron tại điện cực làm điện áp giảm theo một cơ chế khử."
+    },
+    {
+     "label": "D",
+     "text": "HXA bị oxy hóa tại điện cực, tạo sự chuyển electron và làm thay đổi tín hiệu điện áp."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẫu P, nồng độ HXA đo sau pha loãng là 18 μmol L-1 . Nồng độ HXA trong mẫu ban đầu bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q22",
+   "passage": "CẢM BIẾN ĐIỆN HÓA ĐÁNH GIÁ ĐỘ TƯƠI CỦA THỊT Sau khi động vật bị giết mổ, quá trình tổng hợp adenosine triphosphate (ATP) trong tế bào dừng lại, trong khi lượng ATP còn lại tiếp tục bị phân hủy. Hypoxanthine (HXA) và xanthine là những chất trung gian xuất hiện trong chuỗi biến đổi này. Vì vậy, sự thay đổi hàm lượng HXA có thể cung cấp thông tin về quá trình lão hóa sau giết mổ và hỗ trợ đánh giá độ tươi của thịt. Chỉ dấu hóa học này không đồng nghĩa với phép thử trực tiếp mọi vi sinh vật gây bệnh, nhưng có thể bổ sung một phép đo nhanh trong kiểm soát chất lượng.\nBài viết của Tia Sáng giới thiệu cảm biến điện hóa không enzyme dựa trên hạt nano kẽm oxide (ZnO) và graphene xốp. Trong chế tạo, tia laser xung được chiếu lên màng polyimide để chuyển hóa bề mặt thành graphene có lỗ rỗng; các hạt nano ZnO được bổ sung nhằm thu hút phân tử HXA đến gần bề mặt điện cực. Khi HXA bị oxy hóa tại điện cực, quá trình chuyển electron làm thay đổi tín hiệu điện áp. Nhóm nghiên cứu đã thử cảm biến trên dung dịch HXA và mẫu thịt thăn lợn mua ở siêu thị; bài báo nêu độ chính xác cao hơn 98% trong thử nghiệm. Cảm biến có tiềm năng áp dụng cho nhiều loại thịt, song kết quả đo vẫn cần được diễn giải trong bối cảnh bảo quản và kiểm nghiệm thực phẩm.\nTrong mô hình điện hóa đơn giản, một phân tử HXA bị oxy hóa thành xanthine và nhường hai electron:\nC5 H4 N4 O+H2 O→C5 H4 N4 O2 +2H+ +2e- Với bài tập định lượng, giả sử toàn bộ HXA trong phần mẫu được lấy ra đều tham gia phản ứng trên. Nồng độ ghi trong bảng là nồng độ đo sau pha loãng; nồng độ mẫu ban đầu bằng nồng độ đo nhân hệ số pha loãng. Điện lượng được tính theo định luật Faraday, với hằng số Faraday ghi trong bảng.\nGiả thiết mỗi mol HXA nhường 2 mol electron được dùng theo phương trình bán phản ứng mô hình.\n[Bảng 2. Nồng độ HXA sau pha loãng và điều kiện tính điện lượng của các mẫu mô phỏng. Cột: Mẫu | [HXA] sau pha loãng (μmol/L) | Hệ số pha loãng | Thể tích mẫu gốc (mL) | F (C/mol). Hàng P: 18 | 4 | 0,50 | 96 500. Hàng Q: 25 | 3 | 0,40 | 96 500. Hàng R: 32 | 2 | 0,50 | 96 500. Hàng S: 45 | 2 | 0,40 | 96 500. Hình 2. Biểu đồ cột so sánh hệ số pha loãng của các mẫu: P 4; Q 3; R 2; S 2.]\nNguồn tham khảo: Tia Sáng: “Đánh giá được độ tươi của thịt bằng cảm biến.” (11/3/2024). https://tiasang.com.vn/danh-gia-duoc-do-tuoi-cua-thit-bang-cam-bien-5035796.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4,5 μmol L-1"
+    },
+    {
+     "label": "B",
+     "text": "72 μmol L-1"
+    },
+    {
+     "label": "C",
+     "text": "18 μmol L-1"
+    },
+    {
+     "label": "D",
+     "text": "90 μmol L-1"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẫu Q, dùng 0,40 mL mẫu ban đầu. Nồng độ HXA sau pha loãng là 25 μmol L-1 và hệ số pha loãng bằng 3. Nếu toàn bộ HXA trong phần mẫu này bị oxy hóa, điện lượng lý thuyết thu được là bao nhiêu? Cho 1 mol HXA nhường 2 mol electron.",
+   "code": "DRIVE50DE25KHOAHOC-Q23",
+   "passage": "CẢM BIẾN ĐIỆN HÓA ĐÁNH GIÁ ĐỘ TƯƠI CỦA THỊT Sau khi động vật bị giết mổ, quá trình tổng hợp adenosine triphosphate (ATP) trong tế bào dừng lại, trong khi lượng ATP còn lại tiếp tục bị phân hủy. Hypoxanthine (HXA) và xanthine là những chất trung gian xuất hiện trong chuỗi biến đổi này. Vì vậy, sự thay đổi hàm lượng HXA có thể cung cấp thông tin về quá trình lão hóa sau giết mổ và hỗ trợ đánh giá độ tươi của thịt. Chỉ dấu hóa học này không đồng nghĩa với phép thử trực tiếp mọi vi sinh vật gây bệnh, nhưng có thể bổ sung một phép đo nhanh trong kiểm soát chất lượng.\nBài viết của Tia Sáng giới thiệu cảm biến điện hóa không enzyme dựa trên hạt nano kẽm oxide (ZnO) và graphene xốp. Trong chế tạo, tia laser xung được chiếu lên màng polyimide để chuyển hóa bề mặt thành graphene có lỗ rỗng; các hạt nano ZnO được bổ sung nhằm thu hút phân tử HXA đến gần bề mặt điện cực. Khi HXA bị oxy hóa tại điện cực, quá trình chuyển electron làm thay đổi tín hiệu điện áp. Nhóm nghiên cứu đã thử cảm biến trên dung dịch HXA và mẫu thịt thăn lợn mua ở siêu thị; bài báo nêu độ chính xác cao hơn 98% trong thử nghiệm. Cảm biến có tiềm năng áp dụng cho nhiều loại thịt, song kết quả đo vẫn cần được diễn giải trong bối cảnh bảo quản và kiểm nghiệm thực phẩm.\nTrong mô hình điện hóa đơn giản, một phân tử HXA bị oxy hóa thành xanthine và nhường hai electron:\nC5 H4 N4 O+H2 O→C5 H4 N4 O2 +2H+ +2e- Với bài tập định lượng, giả sử toàn bộ HXA trong phần mẫu được lấy ra đều tham gia phản ứng trên. Nồng độ ghi trong bảng là nồng độ đo sau pha loãng; nồng độ mẫu ban đầu bằng nồng độ đo nhân hệ số pha loãng. Điện lượng được tính theo định luật Faraday, với hằng số Faraday ghi trong bảng.\nGiả thiết mỗi mol HXA nhường 2 mol electron được dùng theo phương trình bán phản ứng mô hình.\n[Bảng 2. Nồng độ HXA sau pha loãng và điều kiện tính điện lượng của các mẫu mô phỏng. Cột: Mẫu | [HXA] sau pha loãng (μmol/L) | Hệ số pha loãng | Thể tích mẫu gốc (mL) | F (C/mol). Hàng P: 18 | 4 | 0,50 | 96 500. Hàng Q: 25 | 3 | 0,40 | 96 500. Hàng R: 32 | 2 | 0,50 | 96 500. Hàng S: 45 | 2 | 0,40 | 96 500. Hình 2. Biểu đồ cột so sánh hệ số pha loãng của các mẫu: P 4; Q 3; R 2; S 2.]\nNguồn tham khảo: Tia Sáng: “Đánh giá được độ tươi của thịt bằng cảm biến.” (11/3/2024). https://tiasang.com.vn/danh-gia-duoc-do-tuoi-cua-thit-bang-cam-bien-5035796.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,895 mC"
+    },
+    {
+     "label": "B",
+     "text": "3,860 mC"
+    },
+    {
+     "label": "C",
+     "text": "5,790 mC"
+    },
+    {
+     "label": "D",
+     "text": "11,580 mC"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét mẫu R. Từ nồng độ đo sau pha loãng, hệ số pha loãng và thể tích mẫu trong bảng, hãy xác định nồng độ HXA ban đầu, lượng electron được nhường và điện lượng lý thuyết.\nNồng độ HXA ban đầu là [[1]]; số mol electron nhường ra là [[2]]; điện lượng lý thuyết là [[3]].",
+   "code": "DRIVE50DE25KHOAHOC-Q24",
+   "passage": "CẢM BIẾN ĐIỆN HÓA ĐÁNH GIÁ ĐỘ TƯƠI CỦA THỊT Sau khi động vật bị giết mổ, quá trình tổng hợp adenosine triphosphate (ATP) trong tế bào dừng lại, trong khi lượng ATP còn lại tiếp tục bị phân hủy. Hypoxanthine (HXA) và xanthine là những chất trung gian xuất hiện trong chuỗi biến đổi này. Vì vậy, sự thay đổi hàm lượng HXA có thể cung cấp thông tin về quá trình lão hóa sau giết mổ và hỗ trợ đánh giá độ tươi của thịt. Chỉ dấu hóa học này không đồng nghĩa với phép thử trực tiếp mọi vi sinh vật gây bệnh, nhưng có thể bổ sung một phép đo nhanh trong kiểm soát chất lượng.\nBài viết của Tia Sáng giới thiệu cảm biến điện hóa không enzyme dựa trên hạt nano kẽm oxide (ZnO) và graphene xốp. Trong chế tạo, tia laser xung được chiếu lên màng polyimide để chuyển hóa bề mặt thành graphene có lỗ rỗng; các hạt nano ZnO được bổ sung nhằm thu hút phân tử HXA đến gần bề mặt điện cực. Khi HXA bị oxy hóa tại điện cực, quá trình chuyển electron làm thay đổi tín hiệu điện áp. Nhóm nghiên cứu đã thử cảm biến trên dung dịch HXA và mẫu thịt thăn lợn mua ở siêu thị; bài báo nêu độ chính xác cao hơn 98% trong thử nghiệm. Cảm biến có tiềm năng áp dụng cho nhiều loại thịt, song kết quả đo vẫn cần được diễn giải trong bối cảnh bảo quản và kiểm nghiệm thực phẩm.\nTrong mô hình điện hóa đơn giản, một phân tử HXA bị oxy hóa thành xanthine và nhường hai electron:\nC5 H4 N4 O+H2 O→C5 H4 N4 O2 +2H+ +2e- Với bài tập định lượng, giả sử toàn bộ HXA trong phần mẫu được lấy ra đều tham gia phản ứng trên. Nồng độ ghi trong bảng là nồng độ đo sau pha loãng; nồng độ mẫu ban đầu bằng nồng độ đo nhân hệ số pha loãng. Điện lượng được tính theo định luật Faraday, với hằng số Faraday ghi trong bảng.\nGiả thiết mỗi mol HXA nhường 2 mol electron được dùng theo phương trình bán phản ứng mô hình.\n[Bảng 2. Nồng độ HXA sau pha loãng và điều kiện tính điện lượng của các mẫu mô phỏng. Cột: Mẫu | [HXA] sau pha loãng (μmol/L) | Hệ số pha loãng | Thể tích mẫu gốc (mL) | F (C/mol). Hàng P: 18 | 4 | 0,50 | 96 500. Hàng Q: 25 | 3 | 0,40 | 96 500. Hàng R: 32 | 2 | 0,50 | 96 500. Hàng S: 45 | 2 | 0,40 | 96 500. Hình 2. Biểu đồ cột so sánh hệ số pha loãng của các mẫu: P 4; Q 3; R 2; S 2.]\nNguồn tham khảo: Tia Sáng: “Đánh giá được độ tươi của thịt bằng cảm biến.” (11/3/2024). https://tiasang.com.vn/danh-gia-duoc-do-tuoi-cua-thit-bang-cam-bien-5035796.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "64 μmol L-1",
+    "32 μmol L-1",
+    "64 nmol",
+    "32 nmol",
+    "6,176 mC",
+    "3,088 mC",
+    "12,352 mC"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Mẫu nào có nồng độ HXA ban đầu cao hơn mẫu P đúng 25%?",
+   "code": "DRIVE50DE25KHOAHOC-Q25",
+   "passage": "CẢM BIẾN ĐIỆN HÓA ĐÁNH GIÁ ĐỘ TƯƠI CỦA THỊT Sau khi động vật bị giết mổ, quá trình tổng hợp adenosine triphosphate (ATP) trong tế bào dừng lại, trong khi lượng ATP còn lại tiếp tục bị phân hủy. Hypoxanthine (HXA) và xanthine là những chất trung gian xuất hiện trong chuỗi biến đổi này. Vì vậy, sự thay đổi hàm lượng HXA có thể cung cấp thông tin về quá trình lão hóa sau giết mổ và hỗ trợ đánh giá độ tươi của thịt. Chỉ dấu hóa học này không đồng nghĩa với phép thử trực tiếp mọi vi sinh vật gây bệnh, nhưng có thể bổ sung một phép đo nhanh trong kiểm soát chất lượng.\nBài viết của Tia Sáng giới thiệu cảm biến điện hóa không enzyme dựa trên hạt nano kẽm oxide (ZnO) và graphene xốp. Trong chế tạo, tia laser xung được chiếu lên màng polyimide để chuyển hóa bề mặt thành graphene có lỗ rỗng; các hạt nano ZnO được bổ sung nhằm thu hút phân tử HXA đến gần bề mặt điện cực. Khi HXA bị oxy hóa tại điện cực, quá trình chuyển electron làm thay đổi tín hiệu điện áp. Nhóm nghiên cứu đã thử cảm biến trên dung dịch HXA và mẫu thịt thăn lợn mua ở siêu thị; bài báo nêu độ chính xác cao hơn 98% trong thử nghiệm. Cảm biến có tiềm năng áp dụng cho nhiều loại thịt, song kết quả đo vẫn cần được diễn giải trong bối cảnh bảo quản và kiểm nghiệm thực phẩm.\nTrong mô hình điện hóa đơn giản, một phân tử HXA bị oxy hóa thành xanthine và nhường hai electron:\nC5 H4 N4 O+H2 O→C5 H4 N4 O2 +2H+ +2e- Với bài tập định lượng, giả sử toàn bộ HXA trong phần mẫu được lấy ra đều tham gia phản ứng trên. Nồng độ ghi trong bảng là nồng độ đo sau pha loãng; nồng độ mẫu ban đầu bằng nồng độ đo nhân hệ số pha loãng. Điện lượng được tính theo định luật Faraday, với hằng số Faraday ghi trong bảng.\nGiả thiết mỗi mol HXA nhường 2 mol electron được dùng theo phương trình bán phản ứng mô hình.\n[Bảng 2. Nồng độ HXA sau pha loãng và điều kiện tính điện lượng của các mẫu mô phỏng. Cột: Mẫu | [HXA] sau pha loãng (μmol/L) | Hệ số pha loãng | Thể tích mẫu gốc (mL) | F (C/mol). Hàng P: 18 | 4 | 0,50 | 96 500. Hàng Q: 25 | 3 | 0,40 | 96 500. Hàng R: 32 | 2 | 0,50 | 96 500. Hàng S: 45 | 2 | 0,40 | 96 500. Hình 2. Biểu đồ cột so sánh hệ số pha loãng của các mẫu: P 4; Q 3; R 2; S 2.]\nNguồn tham khảo: Tia Sáng: “Đánh giá được độ tươi của thịt bằng cảm biến.” (11/3/2024). https://tiasang.com.vn/danh-gia-duoc-do-tuoi-cua-thit-bang-cam-bien-5035796.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu Q"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu R"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu P"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách mô tả nào phù hợp nhất với thông tin về quy trình hiện tại của Prefer trong bài báo?",
+   "code": "DRIVE50DE25KHOAHOC-Q26",
+   "passage": "LÊN MEN PHỤ PHẨM THỰC PHẨM ĐỂ TẠO SẢN PHẨM THAY THẾ CÀ PHÊ Nguồn cung cà phê truyền thống chịu tác động của biến đổi khí hậu, trong khi trồng và chế biến cà phê tiêu tốn tài nguyên. Bài viết của Tia Sáng giới thiệu Prefer, một startup tại Singapore phát triển sản phẩm thay thế cà phê từ các phụ phẩm thực phẩm như bánh mì cũ, bã đậu nành và ngũ cốc đã qua sử dụng từ sản xuất bia. Hướng tiếp cận này vừa tìm cách tạo hương vị gần với cà phê, vừa đưa các dòng phụ phẩm trở lại chuỗi giá trị thay vì xem chúng chỉ là chất thải.\nQuy trình được mô tả gồm ba bước chính: lên men nguyên liệu thô bằng các vi khuẩn dùng trong thực phẩm, rang hỗn hợp, sau đó nghiền thành bột và đóng gói. Quá trình lên men góp phần hình thành các phân tử hương thơm; bước rang tiếp tục tạo đặc trưng mùi vị của sản phẩm. Tên Prefer bắt nguồn từ công nghệ “lên men chính xác” mà startup từng sử dụng ở giai đoạn đầu, nhưng bài báo cho biết công ty không còn dùng công nghệ đó. Một điểm khác biệt được nhấn mạnh là khả năng tùy chỉnh hàm lượng caffeine theo nhu cầu, từ sản phẩm ít caffeine đến sản phẩm có hàm lượng cao hơn. Ước tính của doanh nghiệp cho rằng dấu chân carbon của sản phẩm có thể thấp hơn cà phê thông thường nhiều lần, nhưng tại thời điểm bài viết, họ chưa thực hiện đánh giá vòng đời độc lập.\nĐể xây dựng bài toán hóa học, giả sử phần carbohydrate có thể lên men trong phụ phẩm được quy đổi thành glucose và chuyển hóa theo mô hình lên men lactic. Đây là giả thiết tính toán đơn giản, không khẳng định Prefer thực tế chỉ tạo acid lactic. Phương trình mô hình là:\nC6 H12 O6 →2C3 H6 O3 Trong một bước xử lý giả định tiếp theo, acid lactic được trung hòa bằng calcium carbonate:\nCaCO3 +2C3 H6 O3 →Ca(C3 H5 O3 )2 +CO2 +H2 O Cho khối lượng mol: glucose 180 g mol-1 , acid lactic 90 g mol-1 , calcium carbonate 100 g mol-1 và calcium lactate 218 g mol-1 . Bảng 3 là bộ số liệu mô phỏng cho bốn lô phụ phẩm; các tỉ lệ chuyển hóa và thu hồi được áp dụng tuần tự.\nPhương trình lên men lactic, việc trung hòa bằng calcium carbonate và các khối lượng mol được đưa vào như mô hình hóa học của bài tập, không phải mô tả hay kết quả thực nghiệm được bài báo gán cho quy trình Prefer.\n[Bảng 3. Các thông số mô phỏng cho bốn lô phụ phẩm thực phẩm. Cột: Lô | Phụ phẩm đầu vào (kg) | Carbohydrate tổng (%) | Phần carbohydrate quy đổi thành glucose lên men được (%) | Mức chuyển hóa glucose (%) | Hiệu suất thu hồi acid lactic (%) | CaCO3 có sẵn (kg). Hàng A: 100 | 30 | 80 | 75 | 90 | 10. Hàng B: 120 | 20 | 75 | 80 | 85 | 7. Hàng C: 150 | 24 | 80 | 75 | 90 | 10. Hàng D: 200 | 18 | 70 | 85 | 92 | 9. Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi acid lactic của các lô: A 90%; B 85%; C 90%; D 92%.]\nNguồn tham khảo: Tia Sáng: “Prefer: Ứng dụng công nghệ lên men để tạo ra cà phê.” (5/5/2024). https://tiasang.com.vn/prefer-ung-dung-cong-nghe-len-men-de-tao-ra-ca-phe- 5036190.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nguyên liệu phụ phẩm được lên men bằng vi khuẩn dùng trong thực phẩm, sau đó rang, nghiền và đóng gói; công ty không còn dùng công nghệ lên men chính xác ban đầu."
+    },
+    {
+     "label": "B",
+     "text": "Prefer dùng hạt Arabica làm nguyên liệu chính rồi bổ sung bã đậu nành để giảm giá thành."
+    },
+    {
+     "label": "C",
+     "text": "Bài báo xác nhận dấu chân carbon thấp hơn cà phê thông thường bằng một đánh giá vòng đời độc lập."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình bắt đầu bằng rang phụ phẩm, sau đó mới lên men và tách caffeine."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét lô A trong bảng 3. Khối lượng acid lactic thu hồi được là bao nhiêu nếu glucose chuyển hóa theo phương trình mô hình và hiệu suất thu hồi acid được tính sau chuyển hóa?",
+   "code": "DRIVE50DE25KHOAHOC-Q27",
+   "passage": "LÊN MEN PHỤ PHẨM THỰC PHẨM ĐỂ TẠO SẢN PHẨM THAY THẾ CÀ PHÊ Nguồn cung cà phê truyền thống chịu tác động của biến đổi khí hậu, trong khi trồng và chế biến cà phê tiêu tốn tài nguyên. Bài viết của Tia Sáng giới thiệu Prefer, một startup tại Singapore phát triển sản phẩm thay thế cà phê từ các phụ phẩm thực phẩm như bánh mì cũ, bã đậu nành và ngũ cốc đã qua sử dụng từ sản xuất bia. Hướng tiếp cận này vừa tìm cách tạo hương vị gần với cà phê, vừa đưa các dòng phụ phẩm trở lại chuỗi giá trị thay vì xem chúng chỉ là chất thải.\nQuy trình được mô tả gồm ba bước chính: lên men nguyên liệu thô bằng các vi khuẩn dùng trong thực phẩm, rang hỗn hợp, sau đó nghiền thành bột và đóng gói. Quá trình lên men góp phần hình thành các phân tử hương thơm; bước rang tiếp tục tạo đặc trưng mùi vị của sản phẩm. Tên Prefer bắt nguồn từ công nghệ “lên men chính xác” mà startup từng sử dụng ở giai đoạn đầu, nhưng bài báo cho biết công ty không còn dùng công nghệ đó. Một điểm khác biệt được nhấn mạnh là khả năng tùy chỉnh hàm lượng caffeine theo nhu cầu, từ sản phẩm ít caffeine đến sản phẩm có hàm lượng cao hơn. Ước tính của doanh nghiệp cho rằng dấu chân carbon của sản phẩm có thể thấp hơn cà phê thông thường nhiều lần, nhưng tại thời điểm bài viết, họ chưa thực hiện đánh giá vòng đời độc lập.\nĐể xây dựng bài toán hóa học, giả sử phần carbohydrate có thể lên men trong phụ phẩm được quy đổi thành glucose và chuyển hóa theo mô hình lên men lactic. Đây là giả thiết tính toán đơn giản, không khẳng định Prefer thực tế chỉ tạo acid lactic. Phương trình mô hình là:\nC6 H12 O6 →2C3 H6 O3 Trong một bước xử lý giả định tiếp theo, acid lactic được trung hòa bằng calcium carbonate:\nCaCO3 +2C3 H6 O3 →Ca(C3 H5 O3 )2 +CO2 +H2 O Cho khối lượng mol: glucose 180 g mol-1 , acid lactic 90 g mol-1 , calcium carbonate 100 g mol-1 và calcium lactate 218 g mol-1 . Bảng 3 là bộ số liệu mô phỏng cho bốn lô phụ phẩm; các tỉ lệ chuyển hóa và thu hồi được áp dụng tuần tự.\nPhương trình lên men lactic, việc trung hòa bằng calcium carbonate và các khối lượng mol được đưa vào như mô hình hóa học của bài tập, không phải mô tả hay kết quả thực nghiệm được bài báo gán cho quy trình Prefer.\n[Bảng 3. Các thông số mô phỏng cho bốn lô phụ phẩm thực phẩm. Cột: Lô | Phụ phẩm đầu vào (kg) | Carbohydrate tổng (%) | Phần carbohydrate quy đổi thành glucose lên men được (%) | Mức chuyển hóa glucose (%) | Hiệu suất thu hồi acid lactic (%) | CaCO3 có sẵn (kg). Hàng A: 100 | 30 | 80 | 75 | 90 | 10. Hàng B: 120 | 20 | 75 | 80 | 85 | 7. Hàng C: 150 | 24 | 80 | 75 | 90 | 10. Hàng D: 200 | 18 | 70 | 85 | 92 | 9. Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi acid lactic của các lô: A 90%; B 85%; C 90%; D 92%.]\nNguồn tham khảo: Tia Sáng: “Prefer: Ứng dụng công nghệ lên men để tạo ra cà phê.” (5/5/2024). https://tiasang.com.vn/prefer-ung-dung-cong-nghe-len-men-de-tao-ra-ca-phe- 5036190.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "18,00 kg"
+    },
+    {
+     "label": "B",
+     "text": "14,40 kg"
+    },
+    {
+     "label": "C",
+     "text": "20,00 kg"
+    },
+    {
+     "label": "D",
+     "text": "16,20 kg"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét lô B. Toàn bộ acid lactic thu hồi được cho phản ứng với lượng CaCO3 ghi trong bảng theo phương trình trung hòa. Giả sử phản ứng xảy ra hoàn toàn, không có thất thoát ở bước tạo muối. Khối lượng calcium lactate thu được gần nhất với giá trị nào?",
+   "code": "DRIVE50DE25KHOAHOC-Q28",
+   "passage": "LÊN MEN PHỤ PHẨM THỰC PHẨM ĐỂ TẠO SẢN PHẨM THAY THẾ CÀ PHÊ Nguồn cung cà phê truyền thống chịu tác động của biến đổi khí hậu, trong khi trồng và chế biến cà phê tiêu tốn tài nguyên. Bài viết của Tia Sáng giới thiệu Prefer, một startup tại Singapore phát triển sản phẩm thay thế cà phê từ các phụ phẩm thực phẩm như bánh mì cũ, bã đậu nành và ngũ cốc đã qua sử dụng từ sản xuất bia. Hướng tiếp cận này vừa tìm cách tạo hương vị gần với cà phê, vừa đưa các dòng phụ phẩm trở lại chuỗi giá trị thay vì xem chúng chỉ là chất thải.\nQuy trình được mô tả gồm ba bước chính: lên men nguyên liệu thô bằng các vi khuẩn dùng trong thực phẩm, rang hỗn hợp, sau đó nghiền thành bột và đóng gói. Quá trình lên men góp phần hình thành các phân tử hương thơm; bước rang tiếp tục tạo đặc trưng mùi vị của sản phẩm. Tên Prefer bắt nguồn từ công nghệ “lên men chính xác” mà startup từng sử dụng ở giai đoạn đầu, nhưng bài báo cho biết công ty không còn dùng công nghệ đó. Một điểm khác biệt được nhấn mạnh là khả năng tùy chỉnh hàm lượng caffeine theo nhu cầu, từ sản phẩm ít caffeine đến sản phẩm có hàm lượng cao hơn. Ước tính của doanh nghiệp cho rằng dấu chân carbon của sản phẩm có thể thấp hơn cà phê thông thường nhiều lần, nhưng tại thời điểm bài viết, họ chưa thực hiện đánh giá vòng đời độc lập.\nĐể xây dựng bài toán hóa học, giả sử phần carbohydrate có thể lên men trong phụ phẩm được quy đổi thành glucose và chuyển hóa theo mô hình lên men lactic. Đây là giả thiết tính toán đơn giản, không khẳng định Prefer thực tế chỉ tạo acid lactic. Phương trình mô hình là:\nC6 H12 O6 →2C3 H6 O3 Trong một bước xử lý giả định tiếp theo, acid lactic được trung hòa bằng calcium carbonate:\nCaCO3 +2C3 H6 O3 →Ca(C3 H5 O3 )2 +CO2 +H2 O Cho khối lượng mol: glucose 180 g mol-1 , acid lactic 90 g mol-1 , calcium carbonate 100 g mol-1 và calcium lactate 218 g mol-1 . Bảng 3 là bộ số liệu mô phỏng cho bốn lô phụ phẩm; các tỉ lệ chuyển hóa và thu hồi được áp dụng tuần tự.\nPhương trình lên men lactic, việc trung hòa bằng calcium carbonate và các khối lượng mol được đưa vào như mô hình hóa học của bài tập, không phải mô tả hay kết quả thực nghiệm được bài báo gán cho quy trình Prefer.\n[Bảng 3. Các thông số mô phỏng cho bốn lô phụ phẩm thực phẩm. Cột: Lô | Phụ phẩm đầu vào (kg) | Carbohydrate tổng (%) | Phần carbohydrate quy đổi thành glucose lên men được (%) | Mức chuyển hóa glucose (%) | Hiệu suất thu hồi acid lactic (%) | CaCO3 có sẵn (kg). Hàng A: 100 | 30 | 80 | 75 | 90 | 10. Hàng B: 120 | 20 | 75 | 80 | 85 | 7. Hàng C: 150 | 24 | 80 | 75 | 90 | 10. Hàng D: 200 | 18 | 70 | 85 | 92 | 9. Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi acid lactic của các lô: A 90%; B 85%; C 90%; D 92%.]\nNguồn tham khảo: Tia Sáng: “Prefer: Ứng dụng công nghệ lên men để tạo ra cà phê.” (5/5/2024). https://tiasang.com.vn/prefer-ung-dung-cong-nghe-len-men-de-tao-ra-ca-phe- 5036190.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,240 kg"
+    },
+    {
+     "label": "B",
+     "text": "14,824 kg"
+    },
+    {
+     "label": "C",
+     "text": "15,260 kg"
+    },
+    {
+     "label": "D",
+     "text": "21,800 kg"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào bảng 3 và phương trình lên men lactic mô hình, tính tuần tự lượng glucose được tạo thành, lượng glucose chuyển hóa và lượng acid lactic thu hồi ở từng lô. Xác định mỗi nhận định sau là đúng hay sai.\na) Lô A thu hồi được 16,20 kg acid lactic.\nb) Lô B thu hồi được 14,40 kg acid lactic.\nc) Lô C thu hồi được 19,44 kg acid lactic.\nd) Lô D thu hồi được 19,7064 kg acid lactic, ít hơn lượng thu hồi ở lô C.",
+   "code": "DRIVE50DE25KHOAHOC-Q29",
+   "passage": "LÊN MEN PHỤ PHẨM THỰC PHẨM ĐỂ TẠO SẢN PHẨM THAY THẾ CÀ PHÊ Nguồn cung cà phê truyền thống chịu tác động của biến đổi khí hậu, trong khi trồng và chế biến cà phê tiêu tốn tài nguyên. Bài viết của Tia Sáng giới thiệu Prefer, một startup tại Singapore phát triển sản phẩm thay thế cà phê từ các phụ phẩm thực phẩm như bánh mì cũ, bã đậu nành và ngũ cốc đã qua sử dụng từ sản xuất bia. Hướng tiếp cận này vừa tìm cách tạo hương vị gần với cà phê, vừa đưa các dòng phụ phẩm trở lại chuỗi giá trị thay vì xem chúng chỉ là chất thải.\nQuy trình được mô tả gồm ba bước chính: lên men nguyên liệu thô bằng các vi khuẩn dùng trong thực phẩm, rang hỗn hợp, sau đó nghiền thành bột và đóng gói. Quá trình lên men góp phần hình thành các phân tử hương thơm; bước rang tiếp tục tạo đặc trưng mùi vị của sản phẩm. Tên Prefer bắt nguồn từ công nghệ “lên men chính xác” mà startup từng sử dụng ở giai đoạn đầu, nhưng bài báo cho biết công ty không còn dùng công nghệ đó. Một điểm khác biệt được nhấn mạnh là khả năng tùy chỉnh hàm lượng caffeine theo nhu cầu, từ sản phẩm ít caffeine đến sản phẩm có hàm lượng cao hơn. Ước tính của doanh nghiệp cho rằng dấu chân carbon của sản phẩm có thể thấp hơn cà phê thông thường nhiều lần, nhưng tại thời điểm bài viết, họ chưa thực hiện đánh giá vòng đời độc lập.\nĐể xây dựng bài toán hóa học, giả sử phần carbohydrate có thể lên men trong phụ phẩm được quy đổi thành glucose và chuyển hóa theo mô hình lên men lactic. Đây là giả thiết tính toán đơn giản, không khẳng định Prefer thực tế chỉ tạo acid lactic. Phương trình mô hình là:\nC6 H12 O6 →2C3 H6 O3 Trong một bước xử lý giả định tiếp theo, acid lactic được trung hòa bằng calcium carbonate:\nCaCO3 +2C3 H6 O3 →Ca(C3 H5 O3 )2 +CO2 +H2 O Cho khối lượng mol: glucose 180 g mol-1 , acid lactic 90 g mol-1 , calcium carbonate 100 g mol-1 và calcium lactate 218 g mol-1 . Bảng 3 là bộ số liệu mô phỏng cho bốn lô phụ phẩm; các tỉ lệ chuyển hóa và thu hồi được áp dụng tuần tự.\nPhương trình lên men lactic, việc trung hòa bằng calcium carbonate và các khối lượng mol được đưa vào như mô hình hóa học của bài tập, không phải mô tả hay kết quả thực nghiệm được bài báo gán cho quy trình Prefer.\n[Bảng 3. Các thông số mô phỏng cho bốn lô phụ phẩm thực phẩm. Cột: Lô | Phụ phẩm đầu vào (kg) | Carbohydrate tổng (%) | Phần carbohydrate quy đổi thành glucose lên men được (%) | Mức chuyển hóa glucose (%) | Hiệu suất thu hồi acid lactic (%) | CaCO3 có sẵn (kg). Hàng A: 100 | 30 | 80 | 75 | 90 | 10. Hàng B: 120 | 20 | 75 | 80 | 85 | 7. Hàng C: 150 | 24 | 80 | 75 | 90 | 10. Hàng D: 200 | 18 | 70 | 85 | 92 | 9. Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi acid lactic của các lô: A 90%; B 85%; C 90%; D 92%.]\nNguồn tham khảo: Tia Sáng: “Prefer: Ứng dụng công nghệ lên men để tạo ra cà phê.” (5/5/2024). https://tiasang.com.vn/prefer-ung-dung-cong-nghe-len-men-de-tao-ra-ca-phe- 5036190.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Lô A thu hồi được 16,20 kg acid lactic.",
+    "Lô B thu hồi được 14,40 kg acid lactic.",
+    "Lô C thu hồi được 19,44 kg acid lactic.",
+    "Lô D thu hồi được 19,7064 kg acid lactic, ít hơn lượng thu hồi ở lô C."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét lô C. Dùng toàn bộ acid lactic thu hồi được để phản ứng với lượng CaCO3 ghi trong bảng theo phương trình trung hòa. Giả sử phản ứng hoàn toàn. Xác định chất giới hạn, lượng acid lactic còn dư và khối lượng calcium lactate tạo thành.\nChất giới hạn là [[1]]; sau phản ứng còn dư [[2]] acid lactic; khối lượng calcium lactate tạo thành là [[3]].",
+   "code": "DRIVE50DE25KHOAHOC-Q30",
+   "passage": "LÊN MEN PHỤ PHẨM THỰC PHẨM ĐỂ TẠO SẢN PHẨM THAY THẾ CÀ PHÊ Nguồn cung cà phê truyền thống chịu tác động của biến đổi khí hậu, trong khi trồng và chế biến cà phê tiêu tốn tài nguyên. Bài viết của Tia Sáng giới thiệu Prefer, một startup tại Singapore phát triển sản phẩm thay thế cà phê từ các phụ phẩm thực phẩm như bánh mì cũ, bã đậu nành và ngũ cốc đã qua sử dụng từ sản xuất bia. Hướng tiếp cận này vừa tìm cách tạo hương vị gần với cà phê, vừa đưa các dòng phụ phẩm trở lại chuỗi giá trị thay vì xem chúng chỉ là chất thải.\nQuy trình được mô tả gồm ba bước chính: lên men nguyên liệu thô bằng các vi khuẩn dùng trong thực phẩm, rang hỗn hợp, sau đó nghiền thành bột và đóng gói. Quá trình lên men góp phần hình thành các phân tử hương thơm; bước rang tiếp tục tạo đặc trưng mùi vị của sản phẩm. Tên Prefer bắt nguồn từ công nghệ “lên men chính xác” mà startup từng sử dụng ở giai đoạn đầu, nhưng bài báo cho biết công ty không còn dùng công nghệ đó. Một điểm khác biệt được nhấn mạnh là khả năng tùy chỉnh hàm lượng caffeine theo nhu cầu, từ sản phẩm ít caffeine đến sản phẩm có hàm lượng cao hơn. Ước tính của doanh nghiệp cho rằng dấu chân carbon của sản phẩm có thể thấp hơn cà phê thông thường nhiều lần, nhưng tại thời điểm bài viết, họ chưa thực hiện đánh giá vòng đời độc lập.\nĐể xây dựng bài toán hóa học, giả sử phần carbohydrate có thể lên men trong phụ phẩm được quy đổi thành glucose và chuyển hóa theo mô hình lên men lactic. Đây là giả thiết tính toán đơn giản, không khẳng định Prefer thực tế chỉ tạo acid lactic. Phương trình mô hình là:\nC6 H12 O6 →2C3 H6 O3 Trong một bước xử lý giả định tiếp theo, acid lactic được trung hòa bằng calcium carbonate:\nCaCO3 +2C3 H6 O3 →Ca(C3 H5 O3 )2 +CO2 +H2 O Cho khối lượng mol: glucose 180 g mol-1 , acid lactic 90 g mol-1 , calcium carbonate 100 g mol-1 và calcium lactate 218 g mol-1 . Bảng 3 là bộ số liệu mô phỏng cho bốn lô phụ phẩm; các tỉ lệ chuyển hóa và thu hồi được áp dụng tuần tự.\nPhương trình lên men lactic, việc trung hòa bằng calcium carbonate và các khối lượng mol được đưa vào như mô hình hóa học của bài tập, không phải mô tả hay kết quả thực nghiệm được bài báo gán cho quy trình Prefer.\n[Bảng 3. Các thông số mô phỏng cho bốn lô phụ phẩm thực phẩm. Cột: Lô | Phụ phẩm đầu vào (kg) | Carbohydrate tổng (%) | Phần carbohydrate quy đổi thành glucose lên men được (%) | Mức chuyển hóa glucose (%) | Hiệu suất thu hồi acid lactic (%) | CaCO3 có sẵn (kg). Hàng A: 100 | 30 | 80 | 75 | 90 | 10. Hàng B: 120 | 20 | 75 | 80 | 85 | 7. Hàng C: 150 | 24 | 80 | 75 | 90 | 10. Hàng D: 200 | 18 | 70 | 85 | 92 | 9. Hình 3. Biểu đồ cột so sánh hiệu suất thu hồi acid lactic của các lô: A 90%; B 85%; C 90%; D 92%.]\nNguồn tham khảo: Tia Sáng: “Prefer: Ứng dụng công nghệ lên men để tạo ra cà phê.” (5/5/2024). https://tiasang.com.vn/prefer-ung-dung-cong-nghe-len-men-de-tao-ra-ca-phe- 5036190.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "CaCO3",
+    "acid lactic",
+    "glucose",
+    "16 mol",
+    "8 mol",
+    "216 mol",
+    "21,8 kg",
+    "19,44 kg",
+    "23,54 kg"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi nước biển trở nên đục, lượng ánh sáng chiếu tới các thảm cỏ biển giảm đáng kể. Quá trình sinh lí nào trực tiếp bị hạn chế do thiếu ánh sáng?",
+   "code": "DRIVE50DE25KHOAHOC-Q31",
+   "passage": "CỎ BIỂN VÀ VAI TRÒ TÍCH LŨY CARBON HỮU CƠ TRONG HỆ SINH THÁI VEN BỜ\nCỏ biển là nhóm thực vật có hoa thích nghi với môi trường nước biển và nước lợ. Khác với nhiều loài rong biển, cỏ biển có hệ thống rễ, thân, lá và mô dẫn phát triển. Thông qua quá trình quang hợp, cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ các chất vô cơ. Một phần carbon hữu cơ được tích lũy trong sinh khối thực vật, phần khác có thể được lưu giữ trong trầm tích dưới đáy biển. Các thảm cỏ biển còn tạo môi trường sống, cung cấp thức ăn và nơi trú ẩn cho nhiều loài sinh vật thủy sinh.\nTheo bài viết \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" đăng trên Tia Sáng ngày 19/08/2024, TS Cao Văn Lương và các cộng sự thuộc Viện Tài nguyên và Môi trường biển, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đã khảo sát các thảm cỏ biển tại Hà Dong, Cửa Gianh, Vân Phong và Phú Quốc. Nhóm nghiên cứu ghi nhận 10 loại cỏ biển phân bố trên tổng diện tích hơn 8600 ha. Tổng trữ lượng carbon hữu cơ trong sinh khối và trầm tích tại bốn khu vực đạt hơn 346 nghìn tấn, trung bình khoảng 40,12 tấn carbon hữu cơ/ha.\nTừ kết quả khảo sát, nhóm nghiên cứu ước tính tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn, tương đương khoảng 3,2 triệu tấn CO2 . Tuy nhiên, đây là kết quả đánh giá tại những thời điểm khảo sát trong hai năm 2022 và 2023. Cần tiếp tục theo dõi dài hạn để xác định sự biến động của trữ lượng carbon và khả năng tích lũy carbon theo thời gian. Trữ lượng carbon hiện có không đồng nghĩa với lượng carbon được hấp thụ thêm trong một năm.\nILP xây dựng mô hình giả định khảo sát bốn khu vực phục hồi cỏ biển P, Q, R và S. Diện tích phục hồi thực tế bằng diện tích dự án nhân với tỉ lệ diện tích phục hồi thành công. Lượng carbon hữu cơ tích lũy thêm trong sinh khối và trầm tích được tính trên mỗi hecta phục hồi thành công trong một năm. Một phần carbon mới tích lũy có thể bị tái khoáng hóa và giải phóng trở lại môi trường; tỉ lệ thất thoát được tính trên tổng lượng carbon mới tích lũy trong sinh khối và trầm tích. Lượng carbon được lưu giữ ròng bằng tổng lượng carbon mới tích lũy trừ lượng carbon thất thoát. Cho khối lượng mol của C và CO2 lần lượt bằng 12 g/mol và 44 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc số liệu xác nhận tín chỉ carbon.\n[Bảng 1. Đặc điểm của bốn dự án phục hồi cỏ biển giả định. Cột: Khu vực | Diện tích dự án (ha) | Diện tích phục hồi thành công (%) | Carbon tích lũy thêm trong sinh khối (tấn C/ha/năm) | Carbon tích lũy thêm trong trầm tích (tấn C/ha/năm) | Tỉ lệ carbon thất thoát (%) | Chi phí dự án (đơn vị). Hàng P: 100 | 60 | 1,0 | 2,0 | 10 | 300. Hàng Q: 100 | 80 | 1,2 | 2,3 | 15 | 400. Hàng R: 120 | 75 | 1,0 | 2,5 | 20 | 450. Hàng S: 150 | 80 | 1,2 | 2,8 | 10 | 700. Hình 1. Biểu đồ cột so sánh lượng carbon tích lũy thêm trong sinh khối và trầm tích (tấn C/ha/năm): P sinh khối 1,0, trầm tích 2,0; Q 1,2 và 2,3; R 1,0 và 2,5; S 1,2 và 2,8.]\nNguồn tham khảo: Tia Sáng: \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" (19/08/2024).\nhttps://tiasang.com.vn/tong-tru-luong-carbon-huu-co-cua-cac-tham-co-bien-viet-nam-dat- hon-878-nghin-tan-4966987.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quang hợp."
+    },
+    {
+     "label": "B",
+     "text": "Hấp thụ nước bằng cơ chế thẩm thấu."
+    },
+    {
+     "label": "C",
+     "text": "Phân giải chất hữu cơ trong hô hấp tế bào."
+    },
+    {
+     "label": "D",
+     "text": "Vận chuyển nước qua mô dẫn."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu chỉ thu thập thân, lá và rễ của cỏ biển để xác định tổng trữ lượng carbon hữu cơ của toàn bộ thảm cỏ biển. Để kết quả đầy đủ hơn, nhóm cần bổ sung hoạt động nào?",
+   "code": "DRIVE50DE25KHOAHOC-Q32",
+   "passage": "CỎ BIỂN VÀ VAI TRÒ TÍCH LŨY CARBON HỮU CƠ TRONG HỆ SINH THÁI VEN BỜ\nCỏ biển là nhóm thực vật có hoa thích nghi với môi trường nước biển và nước lợ. Khác với nhiều loài rong biển, cỏ biển có hệ thống rễ, thân, lá và mô dẫn phát triển. Thông qua quá trình quang hợp, cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ các chất vô cơ. Một phần carbon hữu cơ được tích lũy trong sinh khối thực vật, phần khác có thể được lưu giữ trong trầm tích dưới đáy biển. Các thảm cỏ biển còn tạo môi trường sống, cung cấp thức ăn và nơi trú ẩn cho nhiều loài sinh vật thủy sinh.\nTheo bài viết \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" đăng trên Tia Sáng ngày 19/08/2024, TS Cao Văn Lương và các cộng sự thuộc Viện Tài nguyên và Môi trường biển, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đã khảo sát các thảm cỏ biển tại Hà Dong, Cửa Gianh, Vân Phong và Phú Quốc. Nhóm nghiên cứu ghi nhận 10 loại cỏ biển phân bố trên tổng diện tích hơn 8600 ha. Tổng trữ lượng carbon hữu cơ trong sinh khối và trầm tích tại bốn khu vực đạt hơn 346 nghìn tấn, trung bình khoảng 40,12 tấn carbon hữu cơ/ha.\nTừ kết quả khảo sát, nhóm nghiên cứu ước tính tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn, tương đương khoảng 3,2 triệu tấn CO2 . Tuy nhiên, đây là kết quả đánh giá tại những thời điểm khảo sát trong hai năm 2022 và 2023. Cần tiếp tục theo dõi dài hạn để xác định sự biến động của trữ lượng carbon và khả năng tích lũy carbon theo thời gian. Trữ lượng carbon hiện có không đồng nghĩa với lượng carbon được hấp thụ thêm trong một năm.\nILP xây dựng mô hình giả định khảo sát bốn khu vực phục hồi cỏ biển P, Q, R và S. Diện tích phục hồi thực tế bằng diện tích dự án nhân với tỉ lệ diện tích phục hồi thành công. Lượng carbon hữu cơ tích lũy thêm trong sinh khối và trầm tích được tính trên mỗi hecta phục hồi thành công trong một năm. Một phần carbon mới tích lũy có thể bị tái khoáng hóa và giải phóng trở lại môi trường; tỉ lệ thất thoát được tính trên tổng lượng carbon mới tích lũy trong sinh khối và trầm tích. Lượng carbon được lưu giữ ròng bằng tổng lượng carbon mới tích lũy trừ lượng carbon thất thoát. Cho khối lượng mol của C và CO2 lần lượt bằng 12 g/mol và 44 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc số liệu xác nhận tín chỉ carbon.\n[Bảng 1. Đặc điểm của bốn dự án phục hồi cỏ biển giả định. Cột: Khu vực | Diện tích dự án (ha) | Diện tích phục hồi thành công (%) | Carbon tích lũy thêm trong sinh khối (tấn C/ha/năm) | Carbon tích lũy thêm trong trầm tích (tấn C/ha/năm) | Tỉ lệ carbon thất thoát (%) | Chi phí dự án (đơn vị). Hàng P: 100 | 60 | 1,0 | 2,0 | 10 | 300. Hàng Q: 100 | 80 | 1,2 | 2,3 | 15 | 400. Hàng R: 120 | 75 | 1,0 | 2,5 | 20 | 450. Hàng S: 150 | 80 | 1,2 | 2,8 | 10 | 700. Hình 1. Biểu đồ cột so sánh lượng carbon tích lũy thêm trong sinh khối và trầm tích (tấn C/ha/năm): P sinh khối 1,0, trầm tích 2,0; Q 1,2 và 2,3; R 1,0 và 2,5; S 1,2 và 2,8.]\nNguồn tham khảo: Tia Sáng: \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" (19/08/2024).\nhttps://tiasang.com.vn/tong-tru-luong-carbon-huu-co-cua-cac-tham-co-bien-viet-nam-dat- hon-878-nghin-tan-4966987.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đếm số lượng cá sinh sống bên trong thảm cỏ biển."
+    },
+    {
+     "label": "B",
+     "text": "Thu thập và phân tích lượng carbon hữu cơ trong trầm tích bên dưới thảm cỏ biển."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ đo chiều dài lá của các cây cỏ biển."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ xác định độ mặn của nước biển tại thời điểm khảo sát."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào ngữ liệu và Bảng 1, hãy xác định tính đúng sai của các phát biểu sau.\na) Nếu cùng có 1 ha phục hồi thành công, khu vực R tích lũy thêm nhiều carbon trong trầm tích hơn khu vực P.\nb) Vì Q và R có tổng lượng carbon tích lũy thêm trên mỗi hecta bằng nhau nên lượng carbon tích lũy thêm của toàn bộ hai dự án trước thất thoát cũng bằng nhau.\nc) Khu vực P và S có cùng tỉ lệ carbon thất thoát nhưng lượng carbon thất thoát thực tế có thể khác nhau.\nd) Tổng trữ lượng carbon hữu cơ được ghi nhận tại một thời điểm đủ để xác định chính xác lượng carbon tích lũy thêm mỗi năm.",
+   "code": "DRIVE50DE25KHOAHOC-Q33",
+   "passage": "CỎ BIỂN VÀ VAI TRÒ TÍCH LŨY CARBON HỮU CƠ TRONG HỆ SINH THÁI VEN BỜ\nCỏ biển là nhóm thực vật có hoa thích nghi với môi trường nước biển và nước lợ. Khác với nhiều loài rong biển, cỏ biển có hệ thống rễ, thân, lá và mô dẫn phát triển. Thông qua quá trình quang hợp, cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ các chất vô cơ. Một phần carbon hữu cơ được tích lũy trong sinh khối thực vật, phần khác có thể được lưu giữ trong trầm tích dưới đáy biển. Các thảm cỏ biển còn tạo môi trường sống, cung cấp thức ăn và nơi trú ẩn cho nhiều loài sinh vật thủy sinh.\nTheo bài viết \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" đăng trên Tia Sáng ngày 19/08/2024, TS Cao Văn Lương và các cộng sự thuộc Viện Tài nguyên và Môi trường biển, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đã khảo sát các thảm cỏ biển tại Hà Dong, Cửa Gianh, Vân Phong và Phú Quốc. Nhóm nghiên cứu ghi nhận 10 loại cỏ biển phân bố trên tổng diện tích hơn 8600 ha. Tổng trữ lượng carbon hữu cơ trong sinh khối và trầm tích tại bốn khu vực đạt hơn 346 nghìn tấn, trung bình khoảng 40,12 tấn carbon hữu cơ/ha.\nTừ kết quả khảo sát, nhóm nghiên cứu ước tính tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn, tương đương khoảng 3,2 triệu tấn CO2 . Tuy nhiên, đây là kết quả đánh giá tại những thời điểm khảo sát trong hai năm 2022 và 2023. Cần tiếp tục theo dõi dài hạn để xác định sự biến động của trữ lượng carbon và khả năng tích lũy carbon theo thời gian. Trữ lượng carbon hiện có không đồng nghĩa với lượng carbon được hấp thụ thêm trong một năm.\nILP xây dựng mô hình giả định khảo sát bốn khu vực phục hồi cỏ biển P, Q, R và S. Diện tích phục hồi thực tế bằng diện tích dự án nhân với tỉ lệ diện tích phục hồi thành công. Lượng carbon hữu cơ tích lũy thêm trong sinh khối và trầm tích được tính trên mỗi hecta phục hồi thành công trong một năm. Một phần carbon mới tích lũy có thể bị tái khoáng hóa và giải phóng trở lại môi trường; tỉ lệ thất thoát được tính trên tổng lượng carbon mới tích lũy trong sinh khối và trầm tích. Lượng carbon được lưu giữ ròng bằng tổng lượng carbon mới tích lũy trừ lượng carbon thất thoát. Cho khối lượng mol của C và CO2 lần lượt bằng 12 g/mol và 44 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc số liệu xác nhận tín chỉ carbon.\n[Bảng 1. Đặc điểm của bốn dự án phục hồi cỏ biển giả định. Cột: Khu vực | Diện tích dự án (ha) | Diện tích phục hồi thành công (%) | Carbon tích lũy thêm trong sinh khối (tấn C/ha/năm) | Carbon tích lũy thêm trong trầm tích (tấn C/ha/năm) | Tỉ lệ carbon thất thoát (%) | Chi phí dự án (đơn vị). Hàng P: 100 | 60 | 1,0 | 2,0 | 10 | 300. Hàng Q: 100 | 80 | 1,2 | 2,3 | 15 | 400. Hàng R: 120 | 75 | 1,0 | 2,5 | 20 | 450. Hàng S: 150 | 80 | 1,2 | 2,8 | 10 | 700. Hình 1. Biểu đồ cột so sánh lượng carbon tích lũy thêm trong sinh khối và trầm tích (tấn C/ha/năm): P sinh khối 1,0, trầm tích 2,0; Q 1,2 và 2,3; R 1,0 và 2,5; S 1,2 và 2,8.]\nNguồn tham khảo: Tia Sáng: \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" (19/08/2024).\nhttps://tiasang.com.vn/tong-tru-luong-carbon-huu-co-cua-cac-tham-co-bien-viet-nam-dat- hon-878-nghin-tan-4966987.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nếu cùng có 1 ha phục hồi thành công, khu vực R tích lũy thêm nhiều carbon trong trầm tích hơn khu vực P.",
+    "Vì Q và R có tổng lượng carbon tích lũy thêm trên mỗi hecta bằng nhau nên lượng carbon tích lũy thêm của toàn bộ hai dự án trước thất thoát cũng bằng nhau.",
+    "Khu vực P và S có cùng tỉ lệ carbon thất thoát nhưng lượng carbon thất thoát thực tế có thể khác nhau.",
+    "Tổng trữ lượng carbon hữu cơ được ghi nhận tại một thời điểm đủ để xác định chính xác lượng carbon tích lũy thêm mỗi năm."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình giả định, khu vực Q có một phần carbon mới tích lũy bị giải phóng trở lại môi trường. Trong một năm, tổng lượng carbon thất thoát của khu vực này bằng bao nhiêu?",
+   "code": "DRIVE50DE25KHOAHOC-Q34",
+   "passage": "CỎ BIỂN VÀ VAI TRÒ TÍCH LŨY CARBON HỮU CƠ TRONG HỆ SINH THÁI VEN BỜ\nCỏ biển là nhóm thực vật có hoa thích nghi với môi trường nước biển và nước lợ. Khác với nhiều loài rong biển, cỏ biển có hệ thống rễ, thân, lá và mô dẫn phát triển. Thông qua quá trình quang hợp, cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ các chất vô cơ. Một phần carbon hữu cơ được tích lũy trong sinh khối thực vật, phần khác có thể được lưu giữ trong trầm tích dưới đáy biển. Các thảm cỏ biển còn tạo môi trường sống, cung cấp thức ăn và nơi trú ẩn cho nhiều loài sinh vật thủy sinh.\nTheo bài viết \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" đăng trên Tia Sáng ngày 19/08/2024, TS Cao Văn Lương và các cộng sự thuộc Viện Tài nguyên và Môi trường biển, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đã khảo sát các thảm cỏ biển tại Hà Dong, Cửa Gianh, Vân Phong và Phú Quốc. Nhóm nghiên cứu ghi nhận 10 loại cỏ biển phân bố trên tổng diện tích hơn 8600 ha. Tổng trữ lượng carbon hữu cơ trong sinh khối và trầm tích tại bốn khu vực đạt hơn 346 nghìn tấn, trung bình khoảng 40,12 tấn carbon hữu cơ/ha.\nTừ kết quả khảo sát, nhóm nghiên cứu ước tính tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn, tương đương khoảng 3,2 triệu tấn CO2 . Tuy nhiên, đây là kết quả đánh giá tại những thời điểm khảo sát trong hai năm 2022 và 2023. Cần tiếp tục theo dõi dài hạn để xác định sự biến động của trữ lượng carbon và khả năng tích lũy carbon theo thời gian. Trữ lượng carbon hiện có không đồng nghĩa với lượng carbon được hấp thụ thêm trong một năm.\nILP xây dựng mô hình giả định khảo sát bốn khu vực phục hồi cỏ biển P, Q, R và S. Diện tích phục hồi thực tế bằng diện tích dự án nhân với tỉ lệ diện tích phục hồi thành công. Lượng carbon hữu cơ tích lũy thêm trong sinh khối và trầm tích được tính trên mỗi hecta phục hồi thành công trong một năm. Một phần carbon mới tích lũy có thể bị tái khoáng hóa và giải phóng trở lại môi trường; tỉ lệ thất thoát được tính trên tổng lượng carbon mới tích lũy trong sinh khối và trầm tích. Lượng carbon được lưu giữ ròng bằng tổng lượng carbon mới tích lũy trừ lượng carbon thất thoát. Cho khối lượng mol của C và CO2 lần lượt bằng 12 g/mol và 44 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc số liệu xác nhận tín chỉ carbon.\n[Bảng 1. Đặc điểm của bốn dự án phục hồi cỏ biển giả định. Cột: Khu vực | Diện tích dự án (ha) | Diện tích phục hồi thành công (%) | Carbon tích lũy thêm trong sinh khối (tấn C/ha/năm) | Carbon tích lũy thêm trong trầm tích (tấn C/ha/năm) | Tỉ lệ carbon thất thoát (%) | Chi phí dự án (đơn vị). Hàng P: 100 | 60 | 1,0 | 2,0 | 10 | 300. Hàng Q: 100 | 80 | 1,2 | 2,3 | 15 | 400. Hàng R: 120 | 75 | 1,0 | 2,5 | 20 | 450. Hàng S: 150 | 80 | 1,2 | 2,8 | 10 | 700. Hình 1. Biểu đồ cột so sánh lượng carbon tích lũy thêm trong sinh khối và trầm tích (tấn C/ha/năm): P sinh khối 1,0, trầm tích 2,0; Q 1,2 và 2,3; R 1,0 và 2,5; S 1,2 và 2,8.]\nNguồn tham khảo: Tia Sáng: \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" (19/08/2024).\nhttps://tiasang.com.vn/tong-tru-luong-carbon-huu-co-cua-cac-tham-co-bien-viet-nam-dat- hon-878-nghin-tan-4966987.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "15 tấn C."
+    },
+    {
+     "label": "B",
+     "text": "28 tấn C."
+    },
+    {
+     "label": "C",
+     "text": "42 tấn C."
+    },
+    {
+     "label": "D",
+     "text": "238 tấn C."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một chương trình bảo vệ môi trường cần lựa chọn một trong bốn dự án tại Bảng 1. Dự án phải lưu giữ ròng ít nhất 230 tấn carbon trong một năm và có chi phí không vượt quá 500 đơn vị. Nếu nhiều dự án đáp ứng yêu cầu, ưu tiên dự án có chi phí thấp nhất. Phương án nào phù hợp nhất?",
+   "code": "DRIVE50DE25KHOAHOC-Q35",
+   "passage": "CỎ BIỂN VÀ VAI TRÒ TÍCH LŨY CARBON HỮU CƠ TRONG HỆ SINH THÁI VEN BỜ\nCỏ biển là nhóm thực vật có hoa thích nghi với môi trường nước biển và nước lợ. Khác với nhiều loài rong biển, cỏ biển có hệ thống rễ, thân, lá và mô dẫn phát triển. Thông qua quá trình quang hợp, cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ các chất vô cơ. Một phần carbon hữu cơ được tích lũy trong sinh khối thực vật, phần khác có thể được lưu giữ trong trầm tích dưới đáy biển. Các thảm cỏ biển còn tạo môi trường sống, cung cấp thức ăn và nơi trú ẩn cho nhiều loài sinh vật thủy sinh.\nTheo bài viết \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" đăng trên Tia Sáng ngày 19/08/2024, TS Cao Văn Lương và các cộng sự thuộc Viện Tài nguyên và Môi trường biển, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đã khảo sát các thảm cỏ biển tại Hà Dong, Cửa Gianh, Vân Phong và Phú Quốc. Nhóm nghiên cứu ghi nhận 10 loại cỏ biển phân bố trên tổng diện tích hơn 8600 ha. Tổng trữ lượng carbon hữu cơ trong sinh khối và trầm tích tại bốn khu vực đạt hơn 346 nghìn tấn, trung bình khoảng 40,12 tấn carbon hữu cơ/ha.\nTừ kết quả khảo sát, nhóm nghiên cứu ước tính tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn, tương đương khoảng 3,2 triệu tấn CO2 . Tuy nhiên, đây là kết quả đánh giá tại những thời điểm khảo sát trong hai năm 2022 và 2023. Cần tiếp tục theo dõi dài hạn để xác định sự biến động của trữ lượng carbon và khả năng tích lũy carbon theo thời gian. Trữ lượng carbon hiện có không đồng nghĩa với lượng carbon được hấp thụ thêm trong một năm.\nILP xây dựng mô hình giả định khảo sát bốn khu vực phục hồi cỏ biển P, Q, R và S. Diện tích phục hồi thực tế bằng diện tích dự án nhân với tỉ lệ diện tích phục hồi thành công. Lượng carbon hữu cơ tích lũy thêm trong sinh khối và trầm tích được tính trên mỗi hecta phục hồi thành công trong một năm. Một phần carbon mới tích lũy có thể bị tái khoáng hóa và giải phóng trở lại môi trường; tỉ lệ thất thoát được tính trên tổng lượng carbon mới tích lũy trong sinh khối và trầm tích. Lượng carbon được lưu giữ ròng bằng tổng lượng carbon mới tích lũy trừ lượng carbon thất thoát. Cho khối lượng mol của C và CO2 lần lượt bằng 12 g/mol và 44 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc số liệu xác nhận tín chỉ carbon.\n[Bảng 1. Đặc điểm của bốn dự án phục hồi cỏ biển giả định. Cột: Khu vực | Diện tích dự án (ha) | Diện tích phục hồi thành công (%) | Carbon tích lũy thêm trong sinh khối (tấn C/ha/năm) | Carbon tích lũy thêm trong trầm tích (tấn C/ha/năm) | Tỉ lệ carbon thất thoát (%) | Chi phí dự án (đơn vị). Hàng P: 100 | 60 | 1,0 | 2,0 | 10 | 300. Hàng Q: 100 | 80 | 1,2 | 2,3 | 15 | 400. Hàng R: 120 | 75 | 1,0 | 2,5 | 20 | 450. Hàng S: 150 | 80 | 1,2 | 2,8 | 10 | 700. Hình 1. Biểu đồ cột so sánh lượng carbon tích lũy thêm trong sinh khối và trầm tích (tấn C/ha/năm): P sinh khối 1,0, trầm tích 2,0; Q 1,2 và 2,3; R 1,0 và 2,5; S 1,2 và 2,8.]\nNguồn tham khảo: Tia Sáng: \"Tổng trữ lượng carbon hữu cơ của các thảm cỏ biển Việt Nam đạt hơn 878 nghìn tấn\" (19/08/2024).\nhttps://tiasang.com.vn/tong-tru-luong-carbon-huu-co-cua-cac-tham-co-bien-viet-nam-dat- hon-878-nghin-tan-4966987.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khu vực P, lưu giữ ròng 162 tấn C/năm."
+    },
+    {
+     "label": "B",
+     "text": "Khu vực R, lưu giữ ròng 252 tấn C/năm."
+    },
+    {
+     "label": "C",
+     "text": "Khu vực S, lưu giữ ròng 432 tấn C/năm."
+    },
+    {
+     "label": "D",
+     "text": "Khu vực Q, lưu giữ ròng 238 tấn C/năm."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Một số trứng cá được chim vận chuyển đến hồ nước biệt lập và nở thành cá con. Để hình thành quần thể cá có khả năng duy trì qua nhiều thế hệ, các cá con này cần tiếp tục thực hiện quá trình nào?",
+   "code": "DRIVE50DE25KHOAHOC-Q36",
+   "passage": "SỰ PHÁT TÁN TRỨNG CÁ QUA ĐƯỜNG TIÊU HÓA CỦA CHIM VÀ KHẢ NĂNG HÌNH THÀNH QUẦN THỂ MỚI\nSự phát tán cá thể, giao tử hoặc các cấu trúc sinh sản có vai trò quan trọng đối với quá trình mở rộng khu phân bố của sinh vật. Đối với các loài cá nước ngọt, sông, suối và những thủy vực có kết nối với nhau là các con đường di chuyển phổ biến. Tuy nhiên, sự xuất hiện của cá tại những hồ nước biệt lập đặt ra câu hỏi về khả năng phát tán thông qua các tác nhân trung gian. Chim di cư là một trong những nhóm động vật có khả năng vận chuyển vật chất sinh học giữa các thủy vực cách xa nhau.\nTheo bài viết \"Cá di cư nhờ hệ tiêu hóa của chim\" đăng trên Tia Sáng ngày 29/06/2020, các nhà khoa học thuộc những cơ sở nghiên cứu tại Hungary và Tây Ban Nha đã thực hiện thí nghiệm trên tám con vịt trời để kiểm tra khả năng sống sót của trứng cá diếc sau khi đi qua hệ tiêu hóa của chim. Các nhà nghiên cứu thu thập trứng cá từ chất thải của vịt và tiếp tục theo dõi khả năng phát triển. Trong số các trứng thu được, hai trứng cuối cùng đã nở thành cá con, thuộc hai loại cá diếc khác nhau.\nKết quả nghiên cứu cung cấp bằng chứng thực nghiệm cho khả năng trứng của một số loài cá được vận chuyển qua hệ tiêu hóa của chim. Mặc dù xác suất thành công của từng trứng tương đối thấp, số lượng trứng được vận chuyển lớn và sự lặp lại của các chuyến di cư có thể làm tăng khả năng xuất hiện cá tại thủy vực mới. Tuy nhiên, việc trứng đến được một hồ nước và nở thành cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể còn phải sống sót, trưởng thành và sinh sản trong điều kiện môi trường thích hợp.\nILP xây dựng mô hình giả định khảo sát bốn tuyến di chuyển của chim giữa các thủy vực P, Q, R và S. Số trứng cá được một cá thể chim nuốt trong một chuyến được giả định bằng 1000 trứng. Các tỉ lệ sống qua đường tiêu hóa, được thải vào môi trường nước thích hợp, nở thành cá con và sống đến tuổi sinh sản được áp dụng liên tiếp trên số cá thể còn lại của giai đoạn trước. Loài cá trong mô hình có khả năng sinh sản hữu tính, tỉ lệ cá đực và cá cái khi trưởng thành đều bằng 50%. Để mô hình hóa sự biến động ngẫu nhiên, mỗi trứng được coi là một phép thử độc lập, có cùng xác suất phát triển thành cá trưởng thành đối với từng tuyến. Khi số phép thử lớn và xác suất thành công rất nhỏ, có thể sử dụng xấp xỉ e- λ cho xác suất không xuất hiện cá thể thành công, trong đó λ là số cá thể thành công kì vọng. Toàn bộ số liệu trong bảng, biểu đồ và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc đề xuất phát tán cá vào tự nhiên.\n[Bảng 2. Các thông số phát tán trứng cá qua bốn tuyến di chuyển giả định. Cột: Tuyến | Số cá thể chim mỗi đợt | Tỉ lệ trứng sống qua đường tiêu hóa (%) | Tỉ lệ trứng còn sống được thải vào nước thích hợp (%) | Tỉ lệ nở của trứng đến nước thích hợp (%) | Tỉ lệ cá con sống đến tuổi sinh sản (%) | Chi phí giám sát/đợt (đơn vị). Hàng P: 100 | 0,10 | 60 | 40 | 50 | 40. Hàng Q: 200 | 0,20 | 80 | 50 | 20 | 50. Hàng R: 150 | 0,20 | 80 | 50 | 50 | 60. Hàng S: 200 | 0,30 | 90 | 60 | 60 | 100. Hình 2. Biểu đồ cột so sánh tỉ lệ nở và tỉ lệ cá con sống đến tuổi sinh sản (%): P nở 40, sống đến tuổi sinh sản 50; Q 50 và 20; R 50 và 50; S 60 và 60.]\nNguồn tham khảo: Tia Sáng: \"Cá di cư nhờ hệ tiêu hóa của chim\" (29/06/2020). https://tiasang.com.vn/ca-di-cu-nho-he-tieu-hoa-cua-chim-5025570.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sinh trưởng, trưởng thành và sinh sản trong môi trường thích hợp."
+    },
+    {
+     "label": "B",
+     "text": "Trở lại đường tiêu hóa của chim trước khi trưởng thành."
+    },
+    {
+     "label": "C",
+     "text": "Ngừng sinh trưởng sau khi nở thành công."
+    },
+    {
+     "label": "D",
+     "text": "Chuyển đổi hoàn toàn sang đời sống trên cạn."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn đánh giá ảnh hưởng của việc đi qua đường tiêu hóa của chim đến khả năng nở của trứng cá. Cách bố trí thí nghiệm nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE25KHOAHOC-Q37",
+   "passage": "SỰ PHÁT TÁN TRỨNG CÁ QUA ĐƯỜNG TIÊU HÓA CỦA CHIM VÀ KHẢ NĂNG HÌNH THÀNH QUẦN THỂ MỚI\nSự phát tán cá thể, giao tử hoặc các cấu trúc sinh sản có vai trò quan trọng đối với quá trình mở rộng khu phân bố của sinh vật. Đối với các loài cá nước ngọt, sông, suối và những thủy vực có kết nối với nhau là các con đường di chuyển phổ biến. Tuy nhiên, sự xuất hiện của cá tại những hồ nước biệt lập đặt ra câu hỏi về khả năng phát tán thông qua các tác nhân trung gian. Chim di cư là một trong những nhóm động vật có khả năng vận chuyển vật chất sinh học giữa các thủy vực cách xa nhau.\nTheo bài viết \"Cá di cư nhờ hệ tiêu hóa của chim\" đăng trên Tia Sáng ngày 29/06/2020, các nhà khoa học thuộc những cơ sở nghiên cứu tại Hungary và Tây Ban Nha đã thực hiện thí nghiệm trên tám con vịt trời để kiểm tra khả năng sống sót của trứng cá diếc sau khi đi qua hệ tiêu hóa của chim. Các nhà nghiên cứu thu thập trứng cá từ chất thải của vịt và tiếp tục theo dõi khả năng phát triển. Trong số các trứng thu được, hai trứng cuối cùng đã nở thành cá con, thuộc hai loại cá diếc khác nhau.\nKết quả nghiên cứu cung cấp bằng chứng thực nghiệm cho khả năng trứng của một số loài cá được vận chuyển qua hệ tiêu hóa của chim. Mặc dù xác suất thành công của từng trứng tương đối thấp, số lượng trứng được vận chuyển lớn và sự lặp lại của các chuyến di cư có thể làm tăng khả năng xuất hiện cá tại thủy vực mới. Tuy nhiên, việc trứng đến được một hồ nước và nở thành cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể còn phải sống sót, trưởng thành và sinh sản trong điều kiện môi trường thích hợp.\nILP xây dựng mô hình giả định khảo sát bốn tuyến di chuyển của chim giữa các thủy vực P, Q, R và S. Số trứng cá được một cá thể chim nuốt trong một chuyến được giả định bằng 1000 trứng. Các tỉ lệ sống qua đường tiêu hóa, được thải vào môi trường nước thích hợp, nở thành cá con và sống đến tuổi sinh sản được áp dụng liên tiếp trên số cá thể còn lại của giai đoạn trước. Loài cá trong mô hình có khả năng sinh sản hữu tính, tỉ lệ cá đực và cá cái khi trưởng thành đều bằng 50%. Để mô hình hóa sự biến động ngẫu nhiên, mỗi trứng được coi là một phép thử độc lập, có cùng xác suất phát triển thành cá trưởng thành đối với từng tuyến. Khi số phép thử lớn và xác suất thành công rất nhỏ, có thể sử dụng xấp xỉ e- λ cho xác suất không xuất hiện cá thể thành công, trong đó λ là số cá thể thành công kì vọng. Toàn bộ số liệu trong bảng, biểu đồ và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc đề xuất phát tán cá vào tự nhiên.\n[Bảng 2. Các thông số phát tán trứng cá qua bốn tuyến di chuyển giả định. Cột: Tuyến | Số cá thể chim mỗi đợt | Tỉ lệ trứng sống qua đường tiêu hóa (%) | Tỉ lệ trứng còn sống được thải vào nước thích hợp (%) | Tỉ lệ nở của trứng đến nước thích hợp (%) | Tỉ lệ cá con sống đến tuổi sinh sản (%) | Chi phí giám sát/đợt (đơn vị). Hàng P: 100 | 0,10 | 60 | 40 | 50 | 40. Hàng Q: 200 | 0,20 | 80 | 50 | 20 | 50. Hàng R: 150 | 0,20 | 80 | 50 | 50 | 60. Hàng S: 200 | 0,30 | 90 | 60 | 60 | 100. Hình 2. Biểu đồ cột so sánh tỉ lệ nở và tỉ lệ cá con sống đến tuổi sinh sản (%): P nở 40, sống đến tuổi sinh sản 50; Q 50 và 20; R 50 và 50; S 60 và 60.]\nNguồn tham khảo: Tia Sáng: \"Cá di cư nhờ hệ tiêu hóa của chim\" (29/06/2020). https://tiasang.com.vn/ca-di-cu-nho-he-tieu-hoa-cua-chim-5025570.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh trứng đã đi qua đường tiêu hóa của chim với trứng của một loài cá khác."
+    },
+    {
+     "label": "B",
+     "text": "So sánh hai nhóm trứng cá cùng loài, có chất lượng tương đương, gồm nhóm đã đi qua đường tiêu hóa của chim và nhóm đối chứng không đi qua, trong cùng điều kiện ấp."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ đếm số lượng chim xuất hiện tại một hồ nước."
+    },
+    {
+     "label": "D",
+     "text": "Nuôi hai nhóm trứng trong các môi trường có nhiệt độ và chất lượng nước khác nhau."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Trong một thí nghiệm mô phỏng tuyến Q, nhóm nghiên cứu thu được 200 trứng cá còn sống sau khi đi qua đường tiêu hóa của chim. Giả sử các tỉ lệ được thải vào nước thích hợp, tỉ lệ nở và tỉ lệ sống đến tuổi sinh sản được áp dụng theo Bảng 2. Kéo các thẻ thích hợp vào ba chỗ trống. Mỗi thẻ chỉ được sử dụng tối đa một lần và có một thẻ nhiễu.\n(1) Số trứng kì vọng được thải vào môi trường nước thích hợp là [[1]] trứng.\n(2) Số cá con kì vọng nở thành công là [[2]] cá thể.\n(3) Số cá trưởng thành có khả năng sinh sản kì vọng là [[3]] cá thể.",
+   "code": "DRIVE50DE25KHOAHOC-Q38",
+   "passage": "SỰ PHÁT TÁN TRỨNG CÁ QUA ĐƯỜNG TIÊU HÓA CỦA CHIM VÀ KHẢ NĂNG HÌNH THÀNH QUẦN THỂ MỚI\nSự phát tán cá thể, giao tử hoặc các cấu trúc sinh sản có vai trò quan trọng đối với quá trình mở rộng khu phân bố của sinh vật. Đối với các loài cá nước ngọt, sông, suối và những thủy vực có kết nối với nhau là các con đường di chuyển phổ biến. Tuy nhiên, sự xuất hiện của cá tại những hồ nước biệt lập đặt ra câu hỏi về khả năng phát tán thông qua các tác nhân trung gian. Chim di cư là một trong những nhóm động vật có khả năng vận chuyển vật chất sinh học giữa các thủy vực cách xa nhau.\nTheo bài viết \"Cá di cư nhờ hệ tiêu hóa của chim\" đăng trên Tia Sáng ngày 29/06/2020, các nhà khoa học thuộc những cơ sở nghiên cứu tại Hungary và Tây Ban Nha đã thực hiện thí nghiệm trên tám con vịt trời để kiểm tra khả năng sống sót của trứng cá diếc sau khi đi qua hệ tiêu hóa của chim. Các nhà nghiên cứu thu thập trứng cá từ chất thải của vịt và tiếp tục theo dõi khả năng phát triển. Trong số các trứng thu được, hai trứng cuối cùng đã nở thành cá con, thuộc hai loại cá diếc khác nhau.\nKết quả nghiên cứu cung cấp bằng chứng thực nghiệm cho khả năng trứng của một số loài cá được vận chuyển qua hệ tiêu hóa của chim. Mặc dù xác suất thành công của từng trứng tương đối thấp, số lượng trứng được vận chuyển lớn và sự lặp lại của các chuyến di cư có thể làm tăng khả năng xuất hiện cá tại thủy vực mới. Tuy nhiên, việc trứng đến được một hồ nước và nở thành cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể còn phải sống sót, trưởng thành và sinh sản trong điều kiện môi trường thích hợp.\nILP xây dựng mô hình giả định khảo sát bốn tuyến di chuyển của chim giữa các thủy vực P, Q, R và S. Số trứng cá được một cá thể chim nuốt trong một chuyến được giả định bằng 1000 trứng. Các tỉ lệ sống qua đường tiêu hóa, được thải vào môi trường nước thích hợp, nở thành cá con và sống đến tuổi sinh sản được áp dụng liên tiếp trên số cá thể còn lại của giai đoạn trước. Loài cá trong mô hình có khả năng sinh sản hữu tính, tỉ lệ cá đực và cá cái khi trưởng thành đều bằng 50%. Để mô hình hóa sự biến động ngẫu nhiên, mỗi trứng được coi là một phép thử độc lập, có cùng xác suất phát triển thành cá trưởng thành đối với từng tuyến. Khi số phép thử lớn và xác suất thành công rất nhỏ, có thể sử dụng xấp xỉ e- λ cho xác suất không xuất hiện cá thể thành công, trong đó λ là số cá thể thành công kì vọng. Toàn bộ số liệu trong bảng, biểu đồ và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc đề xuất phát tán cá vào tự nhiên.\n[Bảng 2. Các thông số phát tán trứng cá qua bốn tuyến di chuyển giả định. Cột: Tuyến | Số cá thể chim mỗi đợt | Tỉ lệ trứng sống qua đường tiêu hóa (%) | Tỉ lệ trứng còn sống được thải vào nước thích hợp (%) | Tỉ lệ nở của trứng đến nước thích hợp (%) | Tỉ lệ cá con sống đến tuổi sinh sản (%) | Chi phí giám sát/đợt (đơn vị). Hàng P: 100 | 0,10 | 60 | 40 | 50 | 40. Hàng Q: 200 | 0,20 | 80 | 50 | 20 | 50. Hàng R: 150 | 0,20 | 80 | 50 | 50 | 60. Hàng S: 200 | 0,30 | 90 | 60 | 60 | 100. Hình 2. Biểu đồ cột so sánh tỉ lệ nở và tỉ lệ cá con sống đến tuổi sinh sản (%): P nở 40, sống đến tuổi sinh sản 50; Q 50 và 20; R 50 và 50; S 60 và 60.]\nNguồn tham khảo: Tia Sáng: \"Cá di cư nhờ hệ tiêu hóa của chim\" (29/06/2020). https://tiasang.com.vn/ca-di-cu-nho-he-tieu-hoa-cua-chim-5025570.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "16",
+    "160",
+    "80",
+    "40"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "tf",
+   "text": "Hai nhóm nghiên cứu mô phỏng tuyến Q và R, mỗi nhóm bắt đầu với 100 trứng cá còn sống sau khi đi qua đường tiêu hóa của chim. Các tỉ lệ ở những giai đoạn\ntiếp theo và tỉ lệ giới tính được áp dụng theo mô hình. Hãy xác định tính đúng sai của các phát biểu sau.\na) Hai nhóm có cùng số cá con nở thành công theo giá trị kì vọng.\nb) Nhóm Q có nhiều cá trưởng thành kì vọng hơn nhóm R vì số cá thể chim mỗi đợt của tuyến Q lớn hơn.\nc) Nhóm R có số cá cái trưởng thành kì vọng bằng 10 cá thể.\nd) Nếu tỉ lệ cá con sống đến tuổi sinh sản của Q tăng từ 20% lên 40%, số cá trưởng thành kì vọng của Q sẽ bằng R.",
+   "code": "DRIVE50DE25KHOAHOC-Q39",
+   "passage": "SỰ PHÁT TÁN TRỨNG CÁ QUA ĐƯỜNG TIÊU HÓA CỦA CHIM VÀ KHẢ NĂNG HÌNH THÀNH QUẦN THỂ MỚI\nSự phát tán cá thể, giao tử hoặc các cấu trúc sinh sản có vai trò quan trọng đối với quá trình mở rộng khu phân bố của sinh vật. Đối với các loài cá nước ngọt, sông, suối và những thủy vực có kết nối với nhau là các con đường di chuyển phổ biến. Tuy nhiên, sự xuất hiện của cá tại những hồ nước biệt lập đặt ra câu hỏi về khả năng phát tán thông qua các tác nhân trung gian. Chim di cư là một trong những nhóm động vật có khả năng vận chuyển vật chất sinh học giữa các thủy vực cách xa nhau.\nTheo bài viết \"Cá di cư nhờ hệ tiêu hóa của chim\" đăng trên Tia Sáng ngày 29/06/2020, các nhà khoa học thuộc những cơ sở nghiên cứu tại Hungary và Tây Ban Nha đã thực hiện thí nghiệm trên tám con vịt trời để kiểm tra khả năng sống sót của trứng cá diếc sau khi đi qua hệ tiêu hóa của chim. Các nhà nghiên cứu thu thập trứng cá từ chất thải của vịt và tiếp tục theo dõi khả năng phát triển. Trong số các trứng thu được, hai trứng cuối cùng đã nở thành cá con, thuộc hai loại cá diếc khác nhau.\nKết quả nghiên cứu cung cấp bằng chứng thực nghiệm cho khả năng trứng của một số loài cá được vận chuyển qua hệ tiêu hóa của chim. Mặc dù xác suất thành công của từng trứng tương đối thấp, số lượng trứng được vận chuyển lớn và sự lặp lại của các chuyến di cư có thể làm tăng khả năng xuất hiện cá tại thủy vực mới. Tuy nhiên, việc trứng đến được một hồ nước và nở thành cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể còn phải sống sót, trưởng thành và sinh sản trong điều kiện môi trường thích hợp.\nILP xây dựng mô hình giả định khảo sát bốn tuyến di chuyển của chim giữa các thủy vực P, Q, R và S. Số trứng cá được một cá thể chim nuốt trong một chuyến được giả định bằng 1000 trứng. Các tỉ lệ sống qua đường tiêu hóa, được thải vào môi trường nước thích hợp, nở thành cá con và sống đến tuổi sinh sản được áp dụng liên tiếp trên số cá thể còn lại của giai đoạn trước. Loài cá trong mô hình có khả năng sinh sản hữu tính, tỉ lệ cá đực và cá cái khi trưởng thành đều bằng 50%. Để mô hình hóa sự biến động ngẫu nhiên, mỗi trứng được coi là một phép thử độc lập, có cùng xác suất phát triển thành cá trưởng thành đối với từng tuyến. Khi số phép thử lớn và xác suất thành công rất nhỏ, có thể sử dụng xấp xỉ e- λ cho xác suất không xuất hiện cá thể thành công, trong đó λ là số cá thể thành công kì vọng. Toàn bộ số liệu trong bảng, biểu đồ và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc đề xuất phát tán cá vào tự nhiên.\n[Bảng 2. Các thông số phát tán trứng cá qua bốn tuyến di chuyển giả định. Cột: Tuyến | Số cá thể chim mỗi đợt | Tỉ lệ trứng sống qua đường tiêu hóa (%) | Tỉ lệ trứng còn sống được thải vào nước thích hợp (%) | Tỉ lệ nở của trứng đến nước thích hợp (%) | Tỉ lệ cá con sống đến tuổi sinh sản (%) | Chi phí giám sát/đợt (đơn vị). Hàng P: 100 | 0,10 | 60 | 40 | 50 | 40. Hàng Q: 200 | 0,20 | 80 | 50 | 20 | 50. Hàng R: 150 | 0,20 | 80 | 50 | 50 | 60. Hàng S: 200 | 0,30 | 90 | 60 | 60 | 100. Hình 2. Biểu đồ cột so sánh tỉ lệ nở và tỉ lệ cá con sống đến tuổi sinh sản (%): P nở 40, sống đến tuổi sinh sản 50; Q 50 và 20; R 50 và 50; S 60 và 60.]\nNguồn tham khảo: Tia Sáng: \"Cá di cư nhờ hệ tiêu hóa của chim\" (29/06/2020). https://tiasang.com.vn/ca-di-cu-nho-he-tieu-hoa-cua-chim-5025570.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Hai nhóm có cùng số cá con nở thành công theo giá trị kì vọng.",
+    "Nhóm Q có nhiều cá trưởng thành kì vọng hơn nhóm R vì số cá thể chim mỗi đợt của tuyến Q lớn hơn.",
+    "Nhóm R có số cá cái trưởng thành kì vọng bằng 10 cá thể.",
+    "Nếu tỉ lệ cá con sống đến tuổi sinh sản của Q tăng từ 20% lên 40%, số cá trưởng thành kì vọng của Q sẽ bằng R."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một đợt khảo sát giả định, số cá con đã nở thành công tại các tuyến P, Q, R và S lần lượt là 40, 100, 60 và 100 cá thể. Giả sử tỉ lệ sống đến tuổi sinh sản và tỉ lệ giới tính được áp dụng như ngữ liệu. Nhóm nghiên cứu muốn ưu tiên giám sát tuyến có ít nhất 15 cá cái trưởng thành theo giá trị kì vọng, với chi phí giám sát không vượt quá 60 đơn vị/đợt. Phương án nào đáp ứng đầy đủ hai yêu cầu?",
+   "code": "DRIVE50DE25KHOAHOC-Q40",
+   "passage": "SỰ PHÁT TÁN TRỨNG CÁ QUA ĐƯỜNG TIÊU HÓA CỦA CHIM VÀ KHẢ NĂNG HÌNH THÀNH QUẦN THỂ MỚI\nSự phát tán cá thể, giao tử hoặc các cấu trúc sinh sản có vai trò quan trọng đối với quá trình mở rộng khu phân bố của sinh vật. Đối với các loài cá nước ngọt, sông, suối và những thủy vực có kết nối với nhau là các con đường di chuyển phổ biến. Tuy nhiên, sự xuất hiện của cá tại những hồ nước biệt lập đặt ra câu hỏi về khả năng phát tán thông qua các tác nhân trung gian. Chim di cư là một trong những nhóm động vật có khả năng vận chuyển vật chất sinh học giữa các thủy vực cách xa nhau.\nTheo bài viết \"Cá di cư nhờ hệ tiêu hóa của chim\" đăng trên Tia Sáng ngày 29/06/2020, các nhà khoa học thuộc những cơ sở nghiên cứu tại Hungary và Tây Ban Nha đã thực hiện thí nghiệm trên tám con vịt trời để kiểm tra khả năng sống sót của trứng cá diếc sau khi đi qua hệ tiêu hóa của chim. Các nhà nghiên cứu thu thập trứng cá từ chất thải của vịt và tiếp tục theo dõi khả năng phát triển. Trong số các trứng thu được, hai trứng cuối cùng đã nở thành cá con, thuộc hai loại cá diếc khác nhau.\nKết quả nghiên cứu cung cấp bằng chứng thực nghiệm cho khả năng trứng của một số loài cá được vận chuyển qua hệ tiêu hóa của chim. Mặc dù xác suất thành công của từng trứng tương đối thấp, số lượng trứng được vận chuyển lớn và sự lặp lại của các chuyến di cư có thể làm tăng khả năng xuất hiện cá tại thủy vực mới. Tuy nhiên, việc trứng đến được một hồ nước và nở thành cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể còn phải sống sót, trưởng thành và sinh sản trong điều kiện môi trường thích hợp.\nILP xây dựng mô hình giả định khảo sát bốn tuyến di chuyển của chim giữa các thủy vực P, Q, R và S. Số trứng cá được một cá thể chim nuốt trong một chuyến được giả định bằng 1000 trứng. Các tỉ lệ sống qua đường tiêu hóa, được thải vào môi trường nước thích hợp, nở thành cá con và sống đến tuổi sinh sản được áp dụng liên tiếp trên số cá thể còn lại của giai đoạn trước. Loài cá trong mô hình có khả năng sinh sản hữu tính, tỉ lệ cá đực và cá cái khi trưởng thành đều bằng 50%. Để mô hình hóa sự biến động ngẫu nhiên, mỗi trứng được coi là một phép thử độc lập, có cùng xác suất phát triển thành cá trưởng thành đối với từng tuyến. Khi số phép thử lớn và xác suất thành công rất nhỏ, có thể sử dụng xấp xỉ e- λ cho xác suất không xuất hiện cá thể thành công, trong đó λ là số cá thể thành công kì vọng. Toàn bộ số liệu trong bảng, biểu đồ và tình huống tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc đề xuất phát tán cá vào tự nhiên.\n[Bảng 2. Các thông số phát tán trứng cá qua bốn tuyến di chuyển giả định. Cột: Tuyến | Số cá thể chim mỗi đợt | Tỉ lệ trứng sống qua đường tiêu hóa (%) | Tỉ lệ trứng còn sống được thải vào nước thích hợp (%) | Tỉ lệ nở của trứng đến nước thích hợp (%) | Tỉ lệ cá con sống đến tuổi sinh sản (%) | Chi phí giám sát/đợt (đơn vị). Hàng P: 100 | 0,10 | 60 | 40 | 50 | 40. Hàng Q: 200 | 0,20 | 80 | 50 | 20 | 50. Hàng R: 150 | 0,20 | 80 | 50 | 50 | 60. Hàng S: 200 | 0,30 | 90 | 60 | 60 | 100. Hình 2. Biểu đồ cột so sánh tỉ lệ nở và tỉ lệ cá con sống đến tuổi sinh sản (%): P nở 40, sống đến tuổi sinh sản 50; Q 50 và 20; R 50 và 50; S 60 và 60.]\nNguồn tham khảo: Tia Sáng: \"Cá di cư nhờ hệ tiêu hóa của chim\" (29/06/2020). https://tiasang.com.vn/ca-di-cu-nho-he-tieu-hoa-cua-chim-5025570.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tuyến P, có 10 cá cái trưởng thành kì vọng."
+    },
+    {
+     "label": "B",
+     "text": "Tuyến Q, có 10 cá cái trưởng thành kì vọng."
+    },
+    {
+     "label": "C",
+     "text": "Tuyến R, có 15 cá cái trưởng thành kì vọng."
+    },
+    {
+     "label": "D",
+     "text": "Tuyến S, có 30 cá cái trưởng thành kì vọng."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de25khoahoc",
+  "short_code": "DRIVE50DE25KHOAHOC",
+  "title": "TSA Drive ĐỀ 25 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "A và B",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "drag",
+    "correct": [
+     "8,71775 g",
+     "3,4871 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": [
+     "64 μmol L-1",
+     "64 nmol",
+     "6,176 mC"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "CaCO3",
+     "16 mol",
+     "21,8 kg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "160",
+     "80",
+     "16"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Pin nhiên liệu thực hiện quá trình chuyển hóa hóa năng thành điện năng thông qua phản ứng điện hóa.\nĐộng cơ điện tiếp nhận điện năng chứ không trực tiếp sử dụng hóa năng của hydro. Phát thải trong toàn bộ vòng đời còn phụ thuộc vào nguồn sản xuất và phương thức vận chuyển hydro. Hiệu suất pin nhiên liệu không phải yếu tố duy nhất quyết định quãng đường di chuyển. Chọn A.",
+  "2": "Hóa năng của lượng hydro tiêu thụ trong một giờ là: Eℎ =0,12×120=14,4 MJ Công suất hóa năng đầu vào: 14,4×106 𝑃ℎ = =4000 W 3600 Công suất điện do pin nhiên liệu tạo ra: Pf =0,50×4000=2000 W=2,00 kW Giá trị 4,00 kW là công suất hóa năng; 1,80 kW là công suất điện cấp cho động cơ; 1,44 kW là công suất cơ học hữu ích. Chọn B.",
+  "3": "Ở chế độ A, công suất cơ học hữu ích là: PcA =0,80(2-0,20)=1,44 kW Ở chế độ B, công suất điện do pin nhiên liệu tạo ra là: 0,18×120×106 ×0,55 Pf𝐵 = =3300 W 3600 Công suất cơ học hữu ích ở chế độ B: Pc𝐵 =0,90(3,30-0,30)=2,70 kW Cơ năng hữu ích trên mỗi kilomet ở hai chế độ: 1,44 𝑒A = =0,048 kWh/km 30 2,70 𝑒𝐵 ==0,060 kWh/km 45 Phần trăm tăng cơ năng hữu ích trên mỗi kilomet: 0,060-0,048 ×100%=25% 0,048 Giá trị 20% xuất hiện khi lấy chế độ B làm mốc so sánh; 87,5% là mức tăng công suất cơ học, chưa xét vận tốc. Chọn C.",
+  "4": "Mức tiêu thụ hydro trên mỗi kilomet của chế độ A:\n120 𝑎A = =4 g/km 30 Mức tiêu thụ của chế độ B: 180 𝑎𝐵 = =4 g/km 45 Mức tiêu thụ của chế độ C: 300 𝑎𝐶 = =5 g/km 60 Vì vậy, A và B có mức tiêu thụ bằng nhau, còn C tiêu thụ nhiều hydro nhất trên mỗi kilomet.",
+  "5": "Thời gian chạy ở chế độ A và chế độ B lần lượt là: 30 tA = =1 h 30 45 t𝐵 = =1 h 45 Khối lượng hydro còn lại sau hai chặng: 𝑚𝐶 =540-120-180=240 g Thời gian xe có thể chạy tiếp ở chế độ C: 240 t𝐶 = =0,8 h 300 Quãng đường ở chặng cuối: 𝑠𝐶 =60×0,8=48 km Tổng quãng đường:\n𝑠=30+45+48=123 km Giá trị 135 km tương ứng với giả thiết sai rằng xe luôn tiêu thụ 4 g/km. Chọn D.",
+  "6": "Sau mỗi chu kì bán rã, số hạt nhân chưa phân rã và hoạt độ giảm còn một nửa. Điều này không có nghĩa toàn bộ hạt nhân phân rã hết hoặc khối lượng vật chứa giảm một nửa. Thời gian vận chuyển không phải là chu kì bán rã. Chọn B.",
+  "7": "Số chu kì bán rã trong thời gian vận chuyển: 4 𝑛= =1 4 Hoạt độ còn lại nếu chỉ xét phân rã phóng xạ: 1 A=640× =320 MBq 2 Hoạt độ hữu ích tại thời điểm bàn giao: An =320×0,75=240 MBq Giá trị 320 MBq chưa xét hệ số thu hồi; 480 MBq chưa xét sự phân rã. Chọn C.",
+  "8": "Tỉ lệ bảo toàn hoạt độ của mẫu X:\n1 12/6 𝑟𝑋 =0,80 ( ) =0,20 2 Tỉ lệ bảo toàn hoạt độ của mẫu Y: 1 8/8 𝑟𝑌 =0,90 ( ) =0,45 2 Tỉ số cần tìm: 𝑟𝑌 0,45 = =2,25 𝑟𝑋 0,20 Giá trị 1,6875 là tỉ số giữa hoạt độ hữu ích của hai mẫu; 1,125 là tỉ số giữa hai hệ số thu hồi; 2,00 chưa xét hệ số thu hồi. Chọn A.",
+  "9": "Hoạt độ hữu ích của mẫu X khi bàn giao: 1 2 An𝑋 =800×0,80× ( ) =160 MBq 2 Hoạt độ hữu ích của mẫu Z khi bàn giao: 1 An𝑍 =640×0,75× =240 MBq 2 Sau khoảng thời gian bổ sung 12 h, hoạt độ mẫu X là: 1 12/6 A𝑋 =160 ( ) =40 MBq 2 Hoạt độ mẫu Z là: 1 12/4 A𝑍 =240 ( ) =30 MBq 2\nTổng hoạt độ cần tìm: A𝑋 +A𝑍 =40+30=70 MBq Giá trị 400 MBq chỉ là tổng hoạt độ của hai mẫu tại các thời điểm bàn giao tương ứng. Chọn D.",
+  "10": "a) Đúng. Hoạt độ hữu ích của mẫu X khi bàn giao bằng: 1 An𝑋 =800×0,80× =160 MBq 4 Hoạt độ hữu ích của mẫu Y và Z lần lượt là:\n1 An𝑌 =600×0,90× =270 MBq 2 1 An𝑍 =640×0,75× =240 MBq 2 Mẫu X có hoạt độ ban đầu lớn nhất nhưng hoạt độ hữu ích khi bàn giao nhỏ nhất. b) Sai. Hoạt độ của mẫu Y khi bàn giao bằng 270 MBq, lớn hơn giá trị 240 MBq của mẫu Z. c) Đúng. Sau đúng một chu kì bán rã tương ứng, hoạt độ của mỗi mẫu giảm còn một nửa: 160+270+240 Atổng = =335 MBq 2 d) Sai. Khi không còn tổn thất do xử lý và chuyển mẫu, hoạt độ của mẫu X khi bàn giao là: 1 A′𝑋 =800× =200 MBq 4 Phần trăm tăng so với trường hợp ban đầu: 200-160 ×100%=25% 160 Không được nhầm mức tổn thất 20% tính theo hoạt độ trước thu hồi với mức tăng 25% tính theo hoạt độ sau thu hồi.",
+  "11": "Độ tăng nội năng của plasma phụ thuộc vào phần công suất gia nhiệt thực sự truyền đến plasma và công suất thất thoát. Từ trường không loại bỏ hoàn toàn mọi cơ chế mất năng lượng. Thời gian duy trì plasma không đủ để kết luận về điện năng ròng.\nHiệu suất toàn hệ thống còn chịu ảnh hưởng của thất thoát năng lượng và điện năng phụ trợ. Chọn D.",
+  "12": "Công suất gia nhiệt thực sự truyền đến plasma: 𝑃in =0,875×8=7 kW Công suất làm tăng nội năng: 𝑃𝑈 =7-5=2 kW Độ tăng nội năng trong thời gian khảo sát: ΔU=2×240=480 kJ Giá trị 1680 kJ là năng lượng truyền đến plasma trước khi trừ thất thoát; 2280 kJ là tổng điện năng lấy từ nguồn ngoài. Chọn A.",
+  "13": "Công suất làm tăng nội năng của plasma ở chế độ A: 𝑃𝑈A =0,80×10-5=3 kW Độ tăng nội năng sau khi hoàn thành phép thử thứ nhất: ΔUA =3×120=360 kJ Công suất làm tăng nội năng ở chế độ C: 𝑃𝑈𝐶 =0,875×8-5=2 kW Thời gian chế độ C cần hoạt động để tạo ra cùng độ tăng nội năng: 360 t𝐶 = =180 s 2 Thời gian này không vượt quá thời lượng khảo sát của chế độ C. Tổng điện năng lấy từ nguồn ngoài ở phép thử thứ nhất: EA =(10+2)×120=1440 kJ Tổng điện năng lấy từ nguồn ngoài ở phép thử thứ hai: E𝐶 =(8+1,5)×180=1710 kJ Phần trăm điện năng giảm khi sử dụng chế độ A thay cho chế độ C: 1710-1440 𝑟= ×100%=15,789473…% 1710 Làm tròn đến hai chữ số sau dấu phẩy, kết quả là 15,79%. Giá trị 18,75% xuất hiện khi lấy nhầm điện năng của chế độ A làm mốc. Giá trị 36,84% xuất hiện nếu so sánh hai chế độ theo toàn bộ thời lượng trong bảng thay vì cùng độ tăng nội năng. Chọn B.",
+  "14": "Thời gian hoạt động ở chế độ A và B lần lượt là: 120 tA = =60 s 2 180 t𝐵 = =60 s 3 a) Đúng. Năng lượng thực sự truyền từ các bộ gia nhiệt đến plasma trong hai giai đoạn: 𝑄A =0,80×10×60=480 kJ\n𝑄𝐵 =0,75×12×60=540 kJ Tổng năng lượng gia nhiệt: 𝑄=480+540=1020 kJ b) Sai. Tổng năng lượng thất thoát trực tiếp khỏi plasma: 𝑄t =5×60+6×60=660 kJ c) Đúng. Độ tăng nội năng của plasma trong bài thử kết hợp: ΔU=1020-660=360 kJ Tổng điện năng lấy từ nguồn ngoài trong bài thử kết hợp: EA𝐵 =(10+2)×60+(12+3)×60=1620 kJ Nếu chỉ sử dụng chế độ C, thời gian cần thiết để đạt cùng độ tăng nội năng là: 360 t𝐶 = =180 s 0,875×8-5 Tổng điện năng lấy từ nguồn ngoài khi chỉ sử dụng chế độ C: E𝐶 =(8+1,5)×180=1710 kJ Vì 1710>1620 nên chế độ C tiêu thụ nhiều điện năng hơn bài thử kết hợp. d) Sai. Hiệu suất tích lũy năng lượng của toàn hệ thống: 360 𝜂= ×100%=22,22…% 1620 Hiệu suất xấp xỉ 22,22%, không phải 25%.",
+  "15": "Công suất làm tăng nội năng của plasma ở chế độ B: 𝑃𝑈𝐵 =0,75×12-6=3 kW Công suất làm tăng nội năng ở chế độ C: 𝑃𝑈𝐶 =0,875×8-5=2 kW Gọi 𝑥 và 𝑦 lần lượt là thời gian hoạt động của chế độ B và C, tính bằng giây. Điều kiện về thời lượng của từng chế độ: 0≤𝑥≤180; 0≤𝑦≤240 Điều kiện về độ tăng nội năng: 3𝑥+2𝑦=600 Điều kiện về tổng thời gian: 𝑥+𝑦≤240 Từ phương trình độ tăng nội năng, suy ra: 𝑦=300-1,5𝑥 Thay vào điều kiện tổng thời gian: 𝑥+300-1,5𝑥≤240 0,5𝑥≥60 𝑥≥120 Kết hợp với giới hạn thời lượng của chế độ B và điều kiện của chế độ C, miền giá trị khả thi là: 120≤𝑥≤180 Tổng điện năng lấy từ nguồn ngoài: E=(12+3)𝑥+(8+1,5)𝑦 Thay biểu thức của 𝑦 vào phương trình điện năng: E=15𝑥+9,5(300-1,5𝑥) E=2850+0,75𝑥 (kJ) Vì hệ số của 𝑥 dương nên tổng điện năng nhỏ nhất đạt được tại giá trị nhỏ nhất khả thi của 𝑥: 𝑥=120 s Thời gian hoạt động tương ứng của chế độ C: 𝑦=300-1,5×120=120 s Kiểm tra độ tăng nội năng: ΔU=3×120+2×120=600 kJ Kiểm tra tổng thời gian: t=120+120=240 s\nCả hai điều kiện đều được thỏa mãn và thời lượng của mỗi chế độ không vượt quá giới hạn riêng. Tổng điện năng nhỏ nhất: Emin =2850+0,75×120=2940 kJ Giá trị 2850 kJ tương ứng với việc chỉ sử dụng chế độ C trong 300 s, vi phạm giới hạn thời gian. Giá trị 3000 kJ tương ứng với việc chỉ sử dụng chế độ B trong 200 s, vượt thời lượng cho phép của chế độ B. Giá trị 2985 kJ tương ứng với 𝑥=180 s và 𝑦=30 s, là phương án khả thi nhưng không tối ưu. Chọn C.",
+  "16": "Bài báo chỉ nêu các thử nghiệm trên bánh bông lan và xúc xích với liều bổ sung, nhiệt độ và bao bì xác định. Không có dữ liệu chứng minh hiệu quả cho mọi loại thực phẩm hoặc cho thấy enzyme còn hoạt động trong thành phẩm. Chọn C.",
+  "17": "Khối lượng lá đầu vào: 2,00 kg=2 000 g. 76 Hiệu suất = 2 000 ×100%=3,80%.\nChọn A.",
+  "18": "Trong 25,0 g: 348,71×25,0=8 717,75 mg=8,71775 g. Trong 10,0 g: 348,71×10,0=3 487,1 mg=3,4871 g.",
+  "19": "76 a) Đúng. ×100%=3,80%. 2 000\nb) Đúng. 320 mg g -1 ×360 g=115 200 mg=115,2 g. 400 g c) Đúng. ×100%=4,00%. 10 000 g 9 d) Sai. Mức tăng là 20-11=9 ngày; so với 11 ngày, mức tăng tương đối là ×100%≈81,8%, 11\nkhông phải 45%.",
+  "20": "a) Đúng. 80×0,25%=0,20 kg=200 g. b) Đúng. 60×0,30%=0,18 kg=180 g. c) Đúng. 100×0,30%=0,30 kg=300 g. d) Sai. 50×0,25%=0,125 kg=125 g, không phải 150 g.",
+  "21": "HXA là chất trung gian của quá trình phân hủy ATP; khi HXA bị oxy hóa, electron được chuyển đến điện cực và làm thay đổi tín hiệu. Cảm biến được mô tả là không enzyme, không đo ATP trực tiếp và không xúc tác quá trình tổng hợp HXA. Chọn D.",
+  "22": "𝐶(HXA)ban đầu =18×4=72 μmol L-1 . Chọn B.",
+  "23": "𝐶ban đầu =25×3=75 μmol L-1 . 𝑛(HXA)=75×10-6 ×0,40×10-3 =30×10-9 mol. 𝑛(𝑒 - )=2×30×10-9 =60×10-9 mol. 𝑄=60×10-9 ×96 500=0,005790 C=5,790 mC. Chọn C.",
+  "24": "𝐶(HXA)=32×2=64 μmol L-1. 𝑛(HXA)=64×10-6 ×0,50×10-3 =32 nmol; do đó 𝑛(𝑒 - )=64 nmol. 𝑄=64×10-9 ×96 500=0,006176 C=6,176 mC.",
+  "25": "Mẫu P: 18×4=72 μmol L-1. Mẫu S: 45×2=90 μmol L-1. 90-72 Mức cao hơn so với P: ×100%=25%. 72\nChọn D.",
+  "26": "Bài báo nêu quy trình hiện tại gồm lên men nguyên liệu bằng vi khuẩn dùng trong thực phẩm, rang, rồi nghiền và đóng gói. Bài viết cũng nói Prefer không còn sử dụng công nghệ lên men chính xác; ước tính dấu chân carbon chưa phải đánh giá vòng đời độc lập. Chọn A.",
+  "27": "Carbohydrate =100×30%=30 kg; glucose lên men được =30×80%=24 kg.\nGlucose chuyển hóa =24×75%=18 kg. Theo phương trình, 180 g glucose tạo 180 g acid lactic. Acid thu hồi =18×90%=16,20 kg. Chọn D.",
+  "28": "Carbohydrate =120×20%=24 kg; glucose lên men được =24×75%=18 kg. Glucose chuyển hóa =18×80%=14,4 kg; theo phương trình, khối lượng acid lactic lý thuyết bằng 14,4 kg. Acid thu hồi =14,4×85%=12,24 kg; 𝑛(acid)=12 240/90=136 mol. 𝑛(CaCO3 )=7 000/100=70 mol. Cần 68 mol CaCO3 để phản ứng với 136 mol acid, nên acid lactic là chất giới hạn. 𝑛(calcium lactate)=136/2=68 mol; 𝑚=68×218=14 824 g=14,824 kg. Chọn B.",
+  "29": "a) Đúng. 100×0,30×0,80×0,75×0,90=16,20 kg. b) Sai. 120×0,20×0,75×0,80×0,85=12,24 kg, không phải 14,40 kg; 14,40 kg là lượng glucose đã chuyển hóa. c) Đúng. 150×0,24×0,80×0,75×0,90=19,44 kg. d) Sai. 200×0,18×0,70×0,85×0,92=19,7064 kg; giá trị này lớn hơn 19,44 kg của lô C.",
+  "30": "Glucose lên men được =150×24%×80%=28,8 kg; glucose chuyển hóa =28,8×75%=21,6 kg. Acid lactic thu hồi =21,6×90%=19,44 kg; 𝑛(acid)=19 440/90=216 mol. 𝑛(CaCO3 )=10 000/100=100 mol. Lượng CaCO3 này phản ứng với 200 mol acid, nên CaCO3 là chất giới hạn và acid dư 216-200=16 mol. 𝑛(calcium lactate)=100 mol; 𝑚=100×218=21 800 g=21,8 kg.",
+  "31": "Cỏ biển sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ thông qua quá trình quang hợp. Khi lượng ánh sáng giảm đáng kể, quang hợp bị hạn chế trực tiếp. Chọn A.",
+  "32": "Carbon hữu cơ của thảm cỏ biển được lưu giữ trong cả sinh khối thực vật và trầm tích. Nếu chỉ khảo sát thân, lá và rễ thì sẽ bỏ sót lượng carbon hữu cơ trong trầm tích. Chọn B.",
+  "33": "a) Lượng carbon tích lũy trong trầm tích của R và P lần lượt là 2,5 và 2,0 tấn C/ha/năm. Phát biểu a đúng. b) Diện tích phục hồi thành công của Q là 100 × 80% = 80 ha, còn R là 120 × 75% = 90 ha. Hai khu vực cùng tích lũy 3,5 tấn C/ha/năm nhưng có diện tích phục hồi khác nhau. Phát biểu b sai. c) Lượng carbon thất thoát phụ thuộc vào tổng lượng carbon mới tích lũy và tỉ lệ thất thoát. Cùng tỉ lệ thất thoát không bảo đảm lượng carbon thất thoát bằng nhau. Phát biểu c đúng. d) Trữ lượng carbon tại một thời điểm không cho biết mức thay đổi của trữ lượng theo thời gian. Cần có thêm số liệu theo dõi ở các thời điểm khác nhau. Phát biểu d sai. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "34": "Diện tích phục hồi thành công của Q là 100 × 80% = 80 ha. Tổng lượng carbon mới tích lũy là 80 × (1,2 + 2,3) = 280 tấn C/năm. Lượng carbon thất thoát là 280 × 15% = 42 tấn C/năm. Chọn C.",
+  "35": "Lượng carbon lưu giữ ròng bằng diện tích phục hồi thành công × tổng lượng carbon tích lũy trên mỗi hecta × tỉ lệ carbon không thất thoát. Khu vực P lưu giữ 100 × 0,60 × 3 × 0,90 = 162 tấn C/năm, không đạt yêu cầu. Khu vực Q lưu giữ 100 × 0,80 × 3,5 × 0,85 = 238 tấn C/năm. Khu vực R lưu giữ 120 × 0,75 × 3,5 × 0,80 = 252 tấn C/năm.\nKhu vực S có chi phí 700 đơn vị, vượt ngân sách nên bị loại. Q và R đều đáp ứng yêu cầu về lượng carbon và ngân sách. Q có chi phí 400 đơn vị, thấp hơn mức 450 đơn vị của R nên được ưu tiên. Chọn D.",
+  "36": "Sự xuất hiện của cá con chưa bảo đảm hình thành quần thể ổn định. Các cá thể cần sống sót, trưởng thành và sinh sản để tạo ra thế hệ tiếp theo. Chọn A.",
+  "37": "Yếu tố cần kiểm tra là việc trứng cá đi qua đường tiêu hóa của chim. Hai nhóm cần có chất lượng trứng và điều kiện ấp tương đương để hạn chế ảnh hưởng của các yếu tố khác. So sánh tỉ lệ nở giữa hai nhóm giúp đánh giá tác động của đường tiêu hóa đối với khả năng nở của trứng. Chọn B.",
+  "38": "Số trứng được thải vào nước thích hợp là 200 × 80% = 160 trứng. Chỗ trống (1) chọn B. Số cá con nở thành công là 160 × 50% = 80 cá thể. Chỗ trống (2) chọn C. Số cá trưởng thành kì vọng là 80 × 20% = 16 cá thể. Chỗ trống (3) chọn A. Thẻ D là thẻ nhiễu, có thể xuất hiện nếu áp dụng trực tiếp tỉ lệ sống đến tuổi sinh sản lên 200 trứng ban đầu. Đáp án: (1) B; (2) C; (3) A.",
+  "39": "a) Hai nhóm có cùng tỉ lệ trứng đến nước thích hợp là 80% và tỉ lệ nở là 50%. Mỗi nhóm có 100 × 80% × 50% = 40 cá con kì vọng. Phát biểu a đúng. b) Hai nhóm cùng bắt đầu với 100 trứng còn sống nên sự khác biệt về số chim không ảnh hưởng đến phép so sánh này. Nhóm Q có 40 × 20% = 8 cá trưởng thành, còn R có 40 × 50% = 20 cá trưởng thành theo kì vọng. Phát biểu b sai. c) Tỉ lệ cá cái trưởng thành bằng 50% nên nhóm R có 20 × 50% = 10 cá cái kì vọng. Phát biểu c đúng. d) Sau khi điều chỉnh, nhóm Q có 40 × 40% = 16 cá trưởng thành kì vọng. Nhóm R vẫn có 20 cá trưởng thành kì vọng. Vì 16 < 20 nên phát biểu d sai. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "40": "Số cá cái trưởng thành kì vọng bằng số cá con đã nở × tỉ lệ sống đến tuổi sinh sản × 50%. Tuyến P có 40 × 0,50 × 0,50 = 10 cá cái, không đạt yêu cầu. Tuyến Q có 100 × 0,20 × 0,50 = 10 cá cái, không đạt yêu cầu. Tuyến R có 60 × 0,50 × 0,50 = 15 cá cái, đạt yêu cầu. Chi phí giám sát của R là 60 đơn vị, không vượt quá giới hạn cho phép.\nTuyến S có 100 × 0,60 × 0,50 = 30 cá cái nhưng chi phí giám sát là 100 đơn vị, vượt ngân sách. Chỉ tuyến R đáp ứng đầy đủ hai yêu cầu. Chọn C."
+ },
+ "meta": {
+  "nguon": "Drive TSA ĐỀ 25 (ILP, Mã dự thi ILPer TSA)",
+  "file_goc": {
+   "vat-ly": {
+    "de": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/vat-ly/de.pdf",
+    "de_md5": "4b74ff268c6d7fe2fbf01b1dbb3b37da",
+    "loi_giai": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/vat-ly/loi-giai.pdf",
+    "loi_giai_md5": "df4bb7c5276b7c121bd11c6c8305322f"
+   },
+   "hoa-hoc": {
+    "de": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/hoa-hoc/de.pdf",
+    "de_md5": "1e7658a951b82ba48a532471caa50dd6",
+    "loi_giai": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/hoa-hoc/loi-giai.pdf",
+    "loi_giai_md5": "3cbbf089d4e2945d31a5f8d366a050c3"
+   },
+   "sinh-hoc": {
+    "de": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/sinh-hoc/de.pdf",
+    "de_md5": "3e877115b049ddfc456baa8d66727aad",
+    "loi_giai": "/home/hatch/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-25/sinh-hoc/loi-giai.pdf",
+    "loi_giai_md5": "f943c2bbb4135b9f183d27ca4bce501e"
+   }
+  },
+  "so_cau": 40,
+  "phan": "TSA Drive ĐỀ 25 — Tư duy Khoa học",
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải từ loi-giai.pdf của nguồn, kiểm nhất quán (đáp án thuộc phương án/ngân hàng, kết luận khớp lời giải, kiểm tính mẫu các câu định lượng); chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "anh_xa_cau": [
+   "1=vat-ly Câu 01",
+   "2=vat-ly Câu 02",
+   "3=vat-ly Câu 03",
+   "4=vat-ly Câu 04",
+   "5=vat-ly Câu 05",
+   "6=vat-ly Câu 06",
+   "7=vat-ly Câu 07",
+   "8=vat-ly Câu 08",
+   "9=vat-ly Câu 09",
+   "10=vat-ly Câu 10",
+   "11=vat-ly Câu 11",
+   "12=vat-ly Câu 12",
+   "13=vat-ly Câu 13",
+   "14=vat-ly Câu 14",
+   "15=vat-ly Câu 15",
+   "16=hoa-hoc Câu 01",
+   "17=hoa-hoc Câu 02",
+   "18=hoa-hoc Câu 03",
+   "19=hoa-hoc Câu 04",
+   "20=hoa-hoc Câu 05",
+   "21=hoa-hoc Câu 06",
+   "22=hoa-hoc Câu 07",
+   "23=hoa-hoc Câu 08",
+   "24=hoa-hoc Câu 09",
+   "25=hoa-hoc Câu 10",
+   "26=hoa-hoc Câu 11",
+   "27=hoa-hoc Câu 12",
+   "28=hoa-hoc Câu 13",
+   "29=hoa-hoc Câu 14",
+   "30=hoa-hoc Câu 15",
+   "31=sinh-hoc Câu 01",
+   "32=sinh-hoc Câu 02",
+   "33=sinh-hoc Câu 03",
+   "34=sinh-hoc Câu 04",
+   "35=sinh-hoc Câu 05",
+   "36=sinh-hoc Câu 06",
+   "37=sinh-hoc Câu 07",
+   "38=sinh-hoc Câu 08",
+   "39=sinh-hoc Câu 09",
+   "40=sinh-hoc Câu 10"
+  ],
+  "ghi_chu": [
+   "Chưa phản biện độc lập.",
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu từ bảng gốc; biểu đồ cột mô tả theo số liệu bảng tương ứng.",
+   "Ngữ liệu lặp vào passage từng câu.",
+   "Toán của ĐỀ 25 bỏ theo quy ước (trùng), không tách.",
+   "Ghép Lý Câu 1–15 (câu 1–15) + Hóa Câu 1–15 (câu 16–30) + Sinh Câu 1–10 (câu 31–40), đánh số lại 1–40."
+  ],
+  "dedupe": "Đối chiếu body_ratio>=0,6 vs pool live assets/data/tsa (read 520 + reading 120 / sci 1511 câu): 0 câu trùng",
+  "trung_lap": []
+ }
+}

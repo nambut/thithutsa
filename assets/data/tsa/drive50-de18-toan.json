@@ -1,0 +1,1253 @@
+{
+ "id": "drive50-de18-toan",
+ "examId": "drive50de18toan",
+ "code": "DRIVE50DE18TOAN",
+ "name": "Drive TSA Đề 18 — Tư duy Toán học",
+ "durationMinutes": 60,
+ "duration": 60,
+ "combo_ngau_nhien": false,
+ "typeCounts": {
+  "single": 26,
+  "tf": 4,
+  "input": 6,
+  "drag": 1,
+  "multi": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "input",
+   "text": "Bánh xe của người đi xe đạp quay được 11 vòng trong 5 giây. Biết rằng đường kính bánh xe đạp là 600 mm. Quãng đường mà người đi xe đã đi được trong 30 giây là bao nhiêu mét? (Kết quả làm tròn đến hàng đơn vị). [[input:ans1]]",
+   "code": "DRIVE50DE18TOAN-Q01",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "drag",
+   "text": "Huyết áp của mỗi người thay đổi trong ngày. Giả sử huyết áp tâm trương (áp lực máu lên thành động mạch khi tim giãn ra) của một người ở trạng thái nghỉ ngơi tại thời điểm t được cho bởi công thức B(t) = 80 + 7sin(tπ/12) (mmHg), trong đó t là số giờ tính từ lúc nửa đêm (0 giờ 00 phút) và B(t) tính bằng mmHg (milimét thủy ngân). Kéo thả đáp án vào các ô trống:\na) Huyết áp tâm trương của người này vào 10 giờ 30 phút sáng là [[1]] (mmHg).\nb) Huyết áp tâm trương của người này vào 12 giờ trưa là [[2]] (mmHg).\nc) Huyết áp của người đó đạt cao nhất tại thời điểm sớm nhất trong ngày là lúc [[3]] (giờ).",
+   "code": "DRIVE50DE18TOAN-Q02",
+   "bank": [
+    "87",
+    "82,68",
+    "80",
+    "6",
+    "7"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số y = cos x + sin x. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "DRIVE50DE18TOAN-Q03",
+   "statements": [
+    "Hàm số đã cho tuần hoàn với chu kì T = π/2.",
+    "Hàm số đã cho là hàm số chẵn.",
+    "Số điểm biểu diễn của phương trình y = √2/2 trên đường tròn lượng giác là 1."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hai đường thẳng a và b song song với nhau và mặt phẳng (P). Xét các mệnh đề sau:\n(I) Nếu (P)//a thì (P)//b.\n(II) Nếu (P)//a thì (P) chứa đường thẳng b.\n(III) Nếu (P) cắt a thì (P) cắt b.\n(IV) Nếu (P)//a thì (P) song song hoặc chứa đường thẳng b.\nSố mệnh đề sai trong các mệnh đề trên là:",
+   "code": "DRIVE50DE18TOAN-Q04",
+   "options": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Sau khoảng thời gian từ 0 giờ đến 3 giờ thì kim giây đồng hồ sẽ quay được một góc có số đo bằng:",
+   "code": "DRIVE50DE18TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "12960°"
+    },
+    {
+     "label": "B",
+     "text": "32400°"
+    },
+    {
+     "label": "C",
+     "text": "324000°"
+    },
+    {
+     "label": "D",
+     "text": "64800°"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu số nguyên m để phương trình sin 3x = √(2m − 1) + 1 có nghiệm?",
+   "code": "DRIVE50DE18TOAN-Q06",
+   "options": [
+    {
+     "label": "A",
+     "text": "2"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "3"
+    },
+    {
+     "label": "D",
+     "text": "0"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình sin 2x = m² − 2m + 2 có tối đa bao nhiêu nghiệm trên khoảng (0; 2π)?",
+   "code": "DRIVE50DE18TOAN-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "1"
+    },
+    {
+     "label": "B",
+     "text": "2"
+    },
+    {
+     "label": "C",
+     "text": "3"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số y = f(x) = a·sin(bx + c) (a, b, c ∈ ℝ) có đồ thị như hình vẽ. [Hình: đồ thị dạng sóng sin, giá trị lớn nhất 1, nhỏ nhất −1; đạt cực tiểu tại x = −11π/6, x = π/6 và x = 13π/6; đạt cực đại tại x = −5π/6 và x = 7π/6.]\nĐiền đáp án vào các ô trống sau:\na) Chu kì của hàm số là T = kπ. Giá trị của k là: [[input:ans1]]\nb) Giá trị của |b| là [[input:ans2]]",
+   "code": "DRIVE50DE18TOAN-Q08",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = ax² + bx + c có đồ thị như hình bên. [Hình: parabol bề lõm hướng lên, đỉnh có hoành độ dương, cắt trục tung tại điểm có tung độ dương.] Khẳng định nào sau đây đúng?",
+   "code": "DRIVE50DE18TOAN-Q09",
+   "options": [
+    {
+     "label": "A",
+     "text": "a > 0, b < 0, c < 0"
+    },
+    {
+     "label": "B",
+     "text": "a > 0, b < 0, c > 0"
+    },
+    {
+     "label": "C",
+     "text": "a > 0, b > 0, c > 0"
+    },
+    {
+     "label": "D",
+     "text": "a < 0, b < 0, c > 0"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi S là tập hợp tất cả các giá trị thực của tham số m để giá trị nhỏ nhất của hàm số y = f(x) = 4x² − 4mx + m² − 2m trên đoạn [−2; 0] bằng 3. Tính tổng T các phần tử của S.",
+   "code": "DRIVE50DE18TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "T = −3/2."
+    },
+    {
+     "label": "B",
+     "text": "T = 1/2."
+    },
+    {
+     "label": "C",
+     "text": "T = 9/2."
+    },
+    {
+     "label": "D",
+     "text": "T = 3/2."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Với giá trị nào của m thì hàm số y = (2x + 1)/(x² − 2x − 3 − m) xác định trên ℝ?",
+   "code": "DRIVE50DE18TOAN-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "m ≤ −4."
+    },
+    {
+     "label": "B",
+     "text": "m < −4."
+    },
+    {
+     "label": "C",
+     "text": "m > 0."
+    },
+    {
+     "label": "D",
+     "text": "m < 4."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) = x² − |x|. Khẳng định nào sau đây là đúng?",
+   "code": "DRIVE50DE18TOAN-Q12",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đồ thị của hàm số f(x) đối xứng qua trục hoành."
+    },
+    {
+     "label": "B",
+     "text": "f(x) là hàm số chẵn."
+    },
+    {
+     "label": "C",
+     "text": "Đồ thị của hàm số f(x) đối xứng qua gốc tọa độ."
+    },
+    {
+     "label": "D",
+     "text": "f(x) là hàm số lẻ."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Cho tập hợp A = {1, 2, 3, 4, …, 20}. Chọn ngẫu nhiên 3 số trong tập hợp A. Tính xác suất để ba số được chọn không có 2 số tự nhiên liên tiếp.",
+   "code": "DRIVE50DE18TOAN-Q13",
+   "options": [
+    {
+     "label": "A",
+     "text": "68/95"
+    },
+    {
+     "label": "B",
+     "text": "27/95"
+    },
+    {
+     "label": "C",
+     "text": "63/95"
+    },
+    {
+     "label": "D",
+     "text": "32/95"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Trong một cái hộp có 3 bi đỏ, 4 bi vàng, 5 bi xanh cùng chất, cùng kích thước. Một người lấy ngẫu nhiên cùng lúc 4 viên bi. Tính xác suất để số bi đỏ mà người đó lấy được không lớn hơn 2.",
+   "code": "DRIVE50DE18TOAN-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "53/55"
+    },
+    {
+     "label": "B",
+     "text": "52/55"
+    },
+    {
+     "label": "C",
+     "text": "54/55"
+    },
+    {
+     "label": "D",
+     "text": "51/55"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "input",
+   "text": "Người ta quy định mật khẩu của chương trình máy tính gồm 3 kí tự. Điền các số nguyên vào các ô trống thích hợp:\na) Nếu mỗi kí tự là một chữ số. Hỏi có thể tạo được số mật khẩu khác nhau là: [[input:ans1]]\nb) Theo quy định mới, nếu mật khẩu vẫn gồm 3 kí tự, nhưng kí tự đầu tiên phải là một chữ cái in hoa trong bảng chữ cái tiếng Anh gồm 26 chữ (từ A đến Z) và 2 kí tự sau là các chữ số (từ 0 đến 9). Theo quy định mới, số mật khẩu tạo được nhiều hơn theo quy định cũ là [[input:ans2]]",
+   "code": "DRIVE50DE18TOAN-Q15",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "single",
+   "text": "Trong một giải cờ vua gồm nam và nữ vận động viên. Mỗi vận động viên phải chơi hai ván với mỗi vận động viên còn lại. Cho biết có 2 vận động viên nữ và số ván các vận động viên nam chơi với nhau hơn số ván họ chơi với hai vận động viên nữ là 84. Hỏi số ván tất cả các vận động viên đã chơi?",
+   "code": "DRIVE50DE18TOAN-Q16",
+   "options": [
+    {
+     "label": "A",
+     "text": "168"
+    },
+    {
+     "label": "B",
+     "text": "156"
+    },
+    {
+     "label": "C",
+     "text": "132"
+    },
+    {
+     "label": "D",
+     "text": "182"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "single",
+   "text": "Giá trị của n ∈ ℕ* thỏa mãn đẳng thức C(n,6) + 3C(n,7) + 3C(n,8) + C(n,9) = 2C(n+2,8) là:",
+   "code": "DRIVE50DE18TOAN-Q17",
+   "options": [
+    {
+     "label": "A",
+     "text": "n = 18"
+    },
+    {
+     "label": "B",
+     "text": "n = 16"
+    },
+    {
+     "label": "C",
+     "text": "n = 15"
+    },
+    {
+     "label": "D",
+     "text": "n = 14"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho khai triển (1/√2 + 3)^n. Khẳng định nào đúng trong các khẳng định sau?",
+   "code": "DRIVE50DE18TOAN-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "Số các số hạng trong khai triển là n + 1."
+    },
+    {
+     "label": "B",
+     "text": "Với n = 4 thì có 4 số hạng hữu tỉ."
+    },
+    {
+     "label": "C",
+     "text": "Số nguyên lẻ trong khai triển là 3^n."
+    },
+    {
+     "label": "D",
+     "text": "Tỉ số giữa số hạng thứ tư và thứ ba bằng 3√2 thì n = 6."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Để trang trí cho quán trà sữa sắp mở cửa của mình, bạn Việt quyết định tô màu một mảng tường hình vuông cạnh bằng 1 m. Phần tô màu dự kiến là các hình vuông nhỏ được đánh số lần lượt là 1, 2, 3, …, n, …, trong đó cạnh của hình vuông kế tiếp bằng một nửa cạnh hình vuông trước đó như hình vẽ. [Hình: tường hình vuông cạnh 1 m; hình vuông 1 có cạnh 1/2 m, hình vuông 2 có cạnh 1/4 m, hình vuông 3 có cạnh 1/8 m, xếp nối tiếp nhau.] Giả sử quá trình tô màu của Việt có thể diễn ra nhiều giờ. Hỏi bạn Việt tô màu đến hình vuông thứ mấy thì diện tích của hình vuông được tô bắt đầu nhỏ hơn 1/1000 (m²)?",
+   "code": "DRIVE50DE18TOAN-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "6"
+    },
+    {
+     "label": "B",
+     "text": "3"
+    },
+    {
+     "label": "C",
+     "text": "5"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "single",
+   "text": "Cho cấp số cộng (u_n) có u₁ = 3 và công sai d = 2, và cấp số cộng (v_n) có v₁ = 2 và công sai d' = 3. Gọi X, Y lần lượt là dãy 1000 số hạng đầu tiên của mỗi cấp số cộng. Chọn ngẫu nhiên 2 phần tử bất kỳ trong tập hợp X ∪ Y. Xác suất để chọn được 2 số hạng có giá trị bằng nhau gần với số nào nhất trong các số dưới đây?",
+   "code": "DRIVE50DE18TOAN-Q20",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,83·10⁻⁴."
+    },
+    {
+     "label": "B",
+     "text": "1,52·10⁻⁴."
+    },
+    {
+     "label": "C",
+     "text": "1,66·10⁻⁴."
+    },
+    {
+     "label": "D",
+     "text": "0,75·10⁻⁴."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số (u_n) với u₁ = 1, u_(n+1) = u_n + (−1)^(2n). Số hạng tổng quát u_n của dãy số là số hạng nào dưới đây?",
+   "code": "DRIVE50DE18TOAN-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "u_n = 1 + n."
+    },
+    {
+     "label": "B",
+     "text": "u_n = 1 − n."
+    },
+    {
+     "label": "C",
+     "text": "u_n = 1 + (−1)^(2n)."
+    },
+    {
+     "label": "D",
+     "text": "u_n = n."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Tổng n số hạng đầu tiên của cấp số cộng (u_n) là S_n = 2 + 4 + 6 + … + 2n, ∀n ∈ ℕ*. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+   "code": "DRIVE50DE18TOAN-Q22",
+   "statements": [
+    "Tổng của 10 số hạng đầu tiên của cấp số cộng (u_n) là 110.",
+    "S_n = n(n + 1)/2.",
+    "Số hạng tổng quát của (u_n) là u_n = 2n + 1."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Dãy số Phi-bô-na-xi là dãy số (u_n) được xác định: u₁ = u₂ = 1, u_n = u_(n−1) + u_(n−2) với n ≥ 3. Số hạng thứ 10 của dãy số này là:",
+   "code": "DRIVE50DE18TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "55"
+    },
+    {
+     "label": "B",
+     "text": "89"
+    },
+    {
+     "label": "C",
+     "text": "34"
+    },
+    {
+     "label": "D",
+     "text": "21"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "multi",
+   "text": "Một bể nước có hệ thống bơm vào và xả ra hoạt động đồng thời. Mực nước trong bể tại thời điểm t (phút) là h(t) (dm), với h(t) là hàm số liên tục trên đoạn [0; 10]. Thiết bị đo ghi nhận được: h(0) = 2, h(3) = 8, h(7) = 4, h(10) = 9. Những khẳng định nào sau đây chắc chắn đúng?",
+   "code": "DRIVE50DE18TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có ít nhất ba thời điểm khác nhau mà mực nước bằng 6 dm."
+    },
+    {
+     "label": "B",
+     "text": "Mực nước lớn nhất trong 10 phút là 9 dm."
+    },
+    {
+     "label": "C",
+     "text": "Có ít nhất một thời điểm t ∈ (3; 7) mà h(t) = t."
+    },
+    {
+     "label": "D",
+     "text": "Có đúng hai thời điểm mà mực nước bằng 8 dm."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số có giới hạn (u_n) xác định bởi u₁ = 1, u_(n+1) = 1/(2 − u_n), n ≥ 1. Tính lim u_n.",
+   "code": "DRIVE50DE18TOAN-Q25",
+   "options": [
+    {
+     "label": "A",
+     "text": "lim u_n = −1."
+    },
+    {
+     "label": "B",
+     "text": "lim u_n = 0."
+    },
+    {
+     "label": "C",
+     "text": "lim u_n = 1/2."
+    },
+    {
+     "label": "D",
+     "text": "lim u_n = 1."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số có giới hạn (u_n) xác định bởi u₁ = 2, u_(n+1) = (u_n + 1)/2, n ≥ 1. Tính lim u_n.",
+   "code": "DRIVE50DE18TOAN-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "lim u_n = 1."
+    },
+    {
+     "label": "B",
+     "text": "lim u_n = 0."
+    },
+    {
+     "label": "C",
+     "text": "lim u_n = 2."
+    },
+    {
+     "label": "D",
+     "text": "lim u_n = +∞."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Tính giới hạn lim (x→2⁺) |2 − x|/(2x² − 5x + 2).",
+   "code": "DRIVE50DE18TOAN-Q27",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/3"
+    },
+    {
+     "label": "B",
+     "text": "0"
+    },
+    {
+     "label": "C",
+     "text": "+∞"
+    },
+    {
+     "label": "D",
+     "text": "−∞"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Cho lim (x→3) (x − 3)/(x² + ax + b − 2) = 1/7 với a, b là các số hữu tỉ. Tính P = a − 3b.",
+   "code": "DRIVE50DE18TOAN-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "P = 25"
+    },
+    {
+     "label": "B",
+     "text": "P = 31"
+    },
+    {
+     "label": "C",
+     "text": "P = 37"
+    },
+    {
+     "label": "D",
+     "text": "P = 42"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) = (√(1 + mx) − √(1 + mx²))/(5x). Tìm giá trị thực của tham số m để hàm số f(x) có giới hạn bằng 1 khi x dần tới 0.",
+   "code": "DRIVE50DE18TOAN-Q29",
+   "options": [
+    {
+     "label": "A",
+     "text": "m = 10"
+    },
+    {
+     "label": "B",
+     "text": "m = 8"
+    },
+    {
+     "label": "C",
+     "text": "m = 9"
+    },
+    {
+     "label": "D",
+     "text": "m = 11"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "tf",
+   "text": "Từ một tấm tôn hình vuông có cạnh 8 dm, bác Hùng cắt bỏ bốn phần như nhau ở bốn góc, sau đó bác hàn các mép lại để được một chiếc thùng (không nắp) như hình bên dưới. [Hình: tấm tôn vuông cạnh 8 dm; đáy thùng ABCD là hình vuông cạnh 3 dm; miệng thùng A'B'C'D' là hình vuông cạnh 6 dm (mỗi góc cắt bỏ 1 dm theo mỗi cạnh); ba hình vẽ cho thấy tấm tôn phẳng, quá trình gấp và chiếc thùng hoàn chỉnh.] Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+   "code": "DRIVE50DE18TOAN-Q30",
+   "statements": [
+    "Chiếc thùng nhận được là hình chóp cụt.",
+    "Cạnh bên của chiếc thùng là 3 dm.",
+    "Thùng có thể chứa được nhiều nhất 42 lít nước."
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "input",
+   "text": "Cho ngôi nhà 4 mái dốc có kích thước như sau. [Hình: ngôi nhà có các kích thước ghi trên hình: BC = 3 m (chiều cao tường), CD = 2,5 m, BN = 9 m, AM = 9 m, cạnh trong 8 m, các đoạn 1,5 m ở các góc mái A, B, M, N; đỉnh cao nhất của mái là điểm giữa của cạnh nóc.] Điền số thích hợp vào ô trống (làm tròn đến chữ số thập phân thứ hai). Chiều cao từ đỉnh cao nhất của ngôi nhà đến mặt đất là [[input:ans1]] m.",
+   "code": "DRIVE50DE18TOAN-Q31",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABCD có đáy là hình vuông cạnh a, SA ⊥ (ABCD) và SA = a. Gọi F, G, H lần lượt là trung điểm của SB, SC, SD. Tính khoảng cách giữa AF và GH.",
+   "code": "DRIVE50DE18TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "a"
+    },
+    {
+     "label": "B",
+     "text": "a/2"
+    },
+    {
+     "label": "C",
+     "text": "a√2/2"
+    },
+    {
+     "label": "D",
+     "text": "a√3/2"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Cho lăng trụ đứng tam giác như hình vẽ: [Hình: lăng trụ đứng ABC.A'B'C' với AB = 4 m, BC = 12 m, CC' = 10 m; góc vuông tại B giữa AB và BC, góc vuông tại C' giữa CC' và B'C'.] Giá trị tan góc giữa đường thẳng CA' và (CC'B'B) là:",
+   "code": "DRIVE50DE18TOAN-Q33",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/√61"
+    },
+    {
+     "label": "B",
+     "text": "4/√61"
+    },
+    {
+     "label": "C",
+     "text": "3/√61"
+    },
+    {
+     "label": "D",
+     "text": "2/√61"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "tf",
+   "text": "Góc nhị diện [P, d, Q]: [Hình: hai nửa mặt phẳng (P) và (Q) có chung bờ d; từ O thuộc d kẻ Ox thuộc (P), Oy thuộc (Q), cùng vuông góc với d.] Hình gồm hai nửa mặt phẳng (P) và (Q) có chung bờ d được gọi là một góc nhị diện, kí hiệu [P, d, Q]. Từ một điểm O thuộc d, kẻ các tia Ox, Oy lần lượt thuộc hai nửa mặt phẳng (P) và (Q) và cùng vuông góc với d. Góc xOy được gọi là góc phẳng nhị diện của [P, d, Q]. Số đo của xOy được gọi là số đo của góc [P, d, Q]. Gọi A, B lần lượt là 2 điểm thuộc (P) và (Q) (A, B ∉ d). Khi đó ta coi [A, d, B] như là góc nhị diện [P, d, Q]. Cho hình chóp S.ABC có đáy là tam giác vuông cân tại B, AB = a, SA ⊥ (ABC), SA = a√3. [Hình: hình chóp S.ABC với SA thẳng đứng, M là trung điểm của SB.] Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+   "code": "DRIVE50DE18TOAN-Q34",
+   "statements": [
+    "Góc nhị diện [B, SA, C] là góc BSC.",
+    "Góc [B, SA, C] có số đo 45°.",
+    "Gọi M là trung điểm của SB. Giá trị tan của góc [M, BC, A] là √3."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "input",
+   "text": "Cho tứ diện ABCD. Lấy các điểm M và N lần lượt thuộc AD và BC sao cho vectơ AM = 3·vectơ MD, vectơ NB = −3·vectơ NC. Biết vectơ AB = a⃗, vectơ CD = b⃗. Biết vectơ MN = x·a⃗ − y·b⃗. Khi đó x + y = [[input:ans1]]",
+   "code": "DRIVE50DE18TOAN-Q35",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Viết liền nhau các số tự nhiên từ 1 đến 100. Khi đó chữ số 5 được viết bao nhiêu lần?",
+   "code": "DRIVE50DE18TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "10 lần"
+    },
+    {
+     "label": "B",
+     "text": "20 lần"
+    },
+    {
+     "label": "C",
+     "text": "30 lần"
+    },
+    {
+     "label": "D",
+     "text": "40 lần"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "multi",
+   "text": "Hàm Euler của một số nguyên dương N được định nghĩa là số các số nguyên dương nhỏ hơn hoặc bằng N và nguyên tố cùng nhau với N, kí hiệu là φ(N). Hai số nguyên dương a và b được gọi là nguyên tố cùng nhau nếu ƯCLN(a, b) = 1. Chọn các khẳng định đúng:",
+   "code": "DRIVE50DE18TOAN-Q37",
+   "options": [
+    {
+     "label": "A",
+     "text": "φ(1) = 1."
+    },
+    {
+     "label": "B",
+     "text": "φ(4) = 3."
+    },
+    {
+     "label": "C",
+     "text": "φ(9) = 6."
+    },
+    {
+     "label": "D",
+     "text": "φ(10) = 3."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "input",
+   "text": "Cho n là số tự nhiên nhỏ nhất lớn hơn 1 khi chia cho 7, 5, 3, 11 có cùng số dư là 1. Khi đó n = [[input:ans1]]",
+   "code": "DRIVE50DE18TOAN-Q38",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "single",
+   "text": "Chữ số tận cùng của 15²⁰ là:",
+   "code": "DRIVE50DE18TOAN-Q39",
+   "options": [
+    {
+     "label": "A",
+     "text": "3"
+    },
+    {
+     "label": "B",
+     "text": "0"
+    },
+    {
+     "label": "C",
+     "text": "7"
+    },
+    {
+     "label": "D",
+     "text": "5"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Cho −5 ≤ a ≤ 5, a nguyên. Giá trị của Σ (a từ −5 đến 5) ⌊a/3⌋ là:",
+   "code": "DRIVE50DE18TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "-2"
+    },
+    {
+     "label": "B",
+     "text": "-4"
+    },
+    {
+     "label": "C",
+     "text": "0"
+    },
+    {
+     "label": "D",
+     "text": "2"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de18toan",
+  "short_code": "DRIVE50DE18TOAN",
+  "title": "Drive TSA Đề 18 — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "fill",
+    "correct": "124",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "drag",
+    "correct": [
+     "82,68",
+     "80",
+     "6"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "fill",
+    "correct": {
+     "ans1": "2",
+     "ans2": "1"
+    },
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "fill",
+    "correct": {
+     "ans1": "1000",
+     "ans2": "1600"
+    },
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "multi",
+    "correct": [
+     "A"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "multi",
+    "correct": [
+     "A",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "fill",
+    "correct": "3,66",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "fill",
+    "correct": "1",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "multi",
+    "correct": [
+     "A",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "fill",
+    "correct": "1156",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Trong 30 giây bánh xe quay 30·11/5 = 66 vòng. Chu vi bánh xe là 600π mm nên quãng đường là 66·600π mm = 39,6π m ≈ 124 m. Đáp án: 124.",
+  "2": "a) B(10,5) = 80 + 7sin(10,5π/12) ≈ 82,68 mmHg. b) B(12) = 80 + 7sin(π) = 80 mmHg. c) B(t) lớn nhất khi sin(tπ/12) = 1, sớm nhất trong ngày tại tπ/12 = π/2, tức t = 6 giờ (khi đó B = 87 mmHg). Đáp án: 82,68; 80; 6.",
+  "3": "y = √2·sin(x + π/4) nên chu kì T = 2π, không phải π/2: phát biểu 1 sai. Hàm số không chẵn cũng không lẻ: phát biểu 2 sai. y = √2/2 ⇔ sin(x + π/4) = 1/2, có 2 điểm biểu diễn trên đường tròn lượng giác: phát biểu 3 sai. Đáp án: Sai; Sai; Sai.",
+  "4": "Nếu (P)//a và a//b thì (P) có thể song song với b hoặc chứa b, nên (I) và (II) sai, (IV) đúng. Nếu (P) cắt a thì (P) cắt b vì a//b, nên (III) đúng. Có 2 mệnh đề sai. Đáp án: C.",
+  "5": "Mỗi phút kim giây quay 1 vòng = 360°. Trong 3 giờ = 180 phút, góc quay là 180·360° = 64800°. Đáp án: D.",
+  "6": "Vế phải √(2m − 1) + 1 ≥ 1, trong khi sin 3x ≤ 1. Phương trình có nghiệm chỉ khi √(2m − 1) + 1 = 1, tức m = 1/2, không phải số nguyên. Vậy có 0 số nguyên m. Đáp án: D.",
+  "7": "m² − 2m + 2 = (m − 1)² + 1 ≥ 1 nên phương trình chỉ có nghiệm khi m = 1, khi đó sin 2x = 1 ⇔ x = π/4 + kπ. Trên (0; 2π) có x = π/4 và x = 5π/4: tối đa 2 nghiệm. Đáp án: B.",
+  "8": "Hai cực đại liên tiếp tại x = −5π/6 và x = 7π/6 cách nhau 2π nên chu kì T = 2π, tức k = 2. Với y = a·sin(bx + c), T = 2π/|b| nên |b| = 1. Đáp án: 2; 1.",
+  "9": "Bề lõm hướng lên nên a > 0. Hoành độ đỉnh −b/(2a) > 0 nên b < 0. Parabol cắt trục tung tại điểm có tung độ dương nên c > 0. Đáp án: B.",
+  "10": "Parabol có hoành độ đỉnh x = m/2. Nếu m < −4, f đồng biến trên [−2; 0], min = f(−2) = m² + 6m + 16 = 3 vô nghiệm. Nếu −4 ≤ m ≤ 0, min tại đỉnh bằng −2m = 3 nên m = −3/2 (thỏa mãn). Nếu m > 0, f nghịch biến trên [−2; 0], min = f(0) = m² − 2m = 3 cho m = 3 (thỏa mãn) hoặc m = −1 (loại). Tổng các phần tử của S là −3/2 + 3 = 3/2. Đáp án: D.",
+  "11": "Hàm số xác định trên ℝ khi x² − 2x − 3 − m = 0 vô nghiệm, tức Δ' = 1 + 3 + m = m + 4 < 0 ⇔ m < −4. Đáp án: B.",
+  "12": "Tập xác định D = ℝ và f(−x) = (−x)² − |−x| = x² − |x| = f(x) nên f là hàm số chẵn. Đáp án: B.",
+  "13": "Số cách chọn 3 số là C(20,3) = 1140. Số bộ 3 số liên tiếp là 18. Số bộ có đúng một cặp liên tiếp: các cặp ở hai đầu (1,2), (19,20) cho 2·17 = 34 bộ; 17 cặp còn lại mỗi cặp có 16 lựa chọn cho số thứ ba không kề cặp, cho 272 bộ. Vậy số bộ không có hai số liên tiếp là 1140 − 18 − 34 − 272 = 816 và xác suất là 816/1140 = 68/95. Đáp án: A.",
+  "14": "Số phần tử không gian mẫu là C(12,4) = 495. Biến cố đối là lấy được 3 bi đỏ: C(3,3)·C(9,1) = 9 cách, xác suất 9/495 = 1/55. Vậy xác suất cần tìm là 1 − 1/55 = 54/55. Đáp án: C.",
+  "15": "a) Mỗi kí tự có 10 cách chọn nên có 10³ = 1000 mật khẩu. b) Quy định mới có 26·10·10 = 2600 mật khẩu, nhiều hơn quy định cũ 2600 − 1000 = 1600 mật khẩu. Đáp án: 1000; 1600.",
+  "16": "Gọi số vận động viên nam là n. Số ván nam chơi với nhau là 2·C(n,2) = n(n − 1); số ván nam chơi với 2 nữ là 2·2n = 4n. Ta có n(n − 1) − 4n = 84 nên n = 12. Tổng số vận động viên là 14, tổng số ván là 2·C(14,2) = 182. Đáp án: D.",
+  "17": "Theo đẳng thức Pascal, vế trái bằng C(n+3,9). Thử các giá trị: với n = 15, C(18,9) = 48620 = 2·C(17,8); các giá trị còn lại không thỏa mãn. Vậy n = 15. Đáp án: C.",
+  "18": "Khai triển nhị thức có n + 1 số hạng: khẳng định 1 đúng. Với n = 4, số hạng tổng quát chứa 2^((k−4)/2) nên hữu tỉ khi k ∈ {0; 2; 4}: chỉ có 3 số hạng hữu tỉ, khẳng định 2 sai. Số hạng ứng với k = n là 3^n nhưng còn số nguyên lẻ khác, chẳng hạn n = 4, k = 2 cho 27: khẳng định 3 sai. Tỉ số số hạng thứ tư và thứ ba bằng 3√2 cho n = 5, không phải 6: khẳng định 4 sai. Đáp án: A.",
+  "19": "Diện tích các hình vuông lập thành cấp số nhân với u₁ = 1/4, công bội q = 1/4, nên u_n = 1/4^n. Điều kiện 1/4^n < 1/1000 ⇔ 4^n > 1000 cho n ≥ 5 (4⁴ = 256, 4⁵ = 1024). Vậy bắt đầu từ hình vuông thứ 5. Đáp án: C.",
+  "20": "Chọn 2 phần tử từ 2000 số hạng có C(2000,2) cách. u_k = v_l ⇔ 3 + 2(k − 1) = 2 + 3(l − 1) ⇔ k = 3l/2 − 1, với 1 ≤ k, l ≤ 1000 và l chẵn; có 333 cặp giá trị bằng nhau. Xác suất là 333/C(2000,2) ≈ 1,666·10⁻⁴, gần 1,66·10⁻⁴ nhất. Đáp án: C.",
+  "21": "(−1)^(2n) = 1 nên u_(n+1) = u_n + 1, với u₁ = 1 cho u₂ = 2, u₃ = 3, … Quy nạp cho u_n = n với mọi n ∈ ℕ*. Đáp án: D.",
+  "22": "S₁₀ = 2 + 4 + … + 20 = 110: phát biểu 1 đúng. S_n = n(2 + 2n)/2 = n(n + 1), không phải n(n + 1)/2: phát biểu 2 sai. u₁ = 2, công sai d = 2 nên u_n = 2n, không phải 2n + 1: phát biểu 3 sai. Đáp án: Đúng; Sai; Sai.",
+  "23": "Dãy là 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 nên u₁₀ = 55. Đáp án: A.",
+  "24": "Khẳng định 1 đúng: h liên tục và 6 nằm giữa các cặp giá trị h(0), h(3); h(3), h(7); h(7), h(10) nên h(t) = 6 có nghiệm trong mỗi khoảng (0; 3), (3; 7), (7; 10). Khẳng định 2 sai: giữa các lần đo mực nước có thể vượt 9 dm. Khẳng định 3 đúng: f(t) = h(t) − t liên tục, f(3) = 5 > 0, f(7) = −3 < 0 nên có t ∈ (3; 7) với h(t) = t. Khẳng định 4 sai: chỉ kết luận được ít nhất hai thời điểm mực nước bằng 8 dm, có thể nhiều hơn. Đáp án: A, C.",
+  "25": "Đặt lim u_n = a. Khi đó a = 1/(2 − a) ⇔ a(2 − a) = 1 ⇔ (a − 1)² = 0 ⇔ a = 1. Đáp án: D.",
+  "26": "Đặt lim u_n = a. Khi đó a = (a + 1)/2 ⇔ a = 1. Đáp án: A.",
+  "27": "Khi x → 2⁺, |2 − x| = x − 2 và 2x² − 5x + 2 = (x − 2)(2x − 1), nên giới hạn bằng lim (x→2⁺) 1/(2x − 1) = 1/3. Đáp án: A.",
+  "28": "Đặt f(x) = x² + ax + b − 2. Giới hạn hữu hạn khác 0 nên f(3) = 0, tức 3a + b = −7. Khi đó f(x) = (x − 3)(x + a + 3) và giới hạn bằng 1/(a + 6) = 1/7 nên a = 1, b = −10. Vậy P = 1 − 3·(−10) = 31. Đáp án: B.",
+  "29": "Nhân liên hợp: √(1 + mx) − √(1 + mx²) = (mx − mx²)/(√(1 + mx) + √(1 + mx²)) = mx(1 − x)/(√(1 + mx) + √(1 + mx²)). Do đó f(x) = m(1 − x)/(5(√(1 + mx) + √(1 + mx²))) và lim (x→0) f(x) = m/10. Giới hạn bằng 1 khi m = 10. Đáp án: A.",
+  "30": "Đáy và miệng thùng là hai hình vuông song song, các mặt bên là hình thang cân nên thùng là hình chóp cụt: phát biểu 1 đúng. Cạnh bên DD' thỏa DD'² = 2,5² + 1,5² = 17/2 nên DD' = √34/2 dm ≠ 3 dm: phát biểu 2 sai. Chiều cao thùng là 2 dm, thể tích hình chóp cụt là (1/3)·2·(3² + 6² + 3·6) = 42 dm³ = 42 lít: phát biểu 3 đúng. Đáp án: Đúng; Sai; Đúng.",
+  "31": "Gọi S là đỉnh cao nhất, H là hình chiếu của S lên mặt phẳng (ABNM). Từ kích thước trên hình, BH² = 1,25² + 0,5² = 29/16 và SH = √(1,5² − 29/16) = √7/4 m. Chiều cao cần tìm bằng SH + BC = √7/4 + 3 ≈ 3,66 m. Đáp án: 3,66.",
+  "32": "HG // AB nên HG // (SAB), do đó d(AF, GH) = d(H, (SAB)) = (1/2)d(D, (SAB)) = DA/2 = a/2. Đáp án: B.",
+  "33": "A'B' ⊥ (BCC'B') nên góc giữa CA' và (CC'B'B) là góc A'CB', tan của nó bằng A'B'/CB'. CB' = √(12² + 10²) = 2√61 và A'B' = AB = 4 nên tan = 4/(2√61) = 2/√61. Đáp án: D.",
+  "34": "SA ⊥ AB và SA ⊥ AC nên góc BAC là góc phẳng nhị diện của [B, SA, C], không phải góc BSC: phát biểu 1 sai. Tam giác ABC vuông cân tại B nên góc BAC = 45°: phát biểu 2 đúng. Góc [M, BC, A] bằng góc [S, BC, A]; BC ⊥ (SAB) nên góc SBA là góc phẳng nhị diện của nó và tan(SBA) = SA/AB = √3: phát biểu 3 đúng. Đáp án: Sai; Đúng; Đúng.",
+  "35": "Ta có vectơ MN = vectơ MD + vectơ DC + vectơ CN và vectơ MN = vectơ MA + vectơ AB + vectơ BN. Cộng đẳng thức thứ hai với 3 lần đẳng thức thứ nhất và dùng giả thiết được 4·vectơ MN = vectơ AB + 3·vectơ DC = a⃗ − 3b⃗, nên x = y = 1/4 và x + y = 1. Đáp án: 1.",
+  "36": "Từ 1 đến 10 chữ số 5 xuất hiện 1 lần. Các số dạng a5 với a ≠ 5 có 8 số, mỗi số 1 lần. Các số dạng 5b có 10 số, trong đó 55 chứa hai chữ số 5 nên tổng 11 lần. Tổng cộng 1 + 8 + 11 = 20 lần. Đáp án: B.",
+  "37": "φ(1) = 1: đúng. Các số nguyên tố cùng nhau với 4 là 1; 3 nên φ(4) = 2: khẳng định φ(4) = 3 sai. Các số nguyên tố cùng nhau với 9 là 1; 2; 4; 5; 7; 8 nên φ(9) = 6: đúng. Các số nguyên tố cùng nhau với 10 là 1; 3; 7; 9 nên φ(10) = 4: khẳng định φ(10) = 3 sai. Đáp án: A, C.",
+  "38": "n − 1 chia hết cho 7, 5, 3 và 11 nên n − 1 là bội chung nhỏ nhất của chúng: n − 1 = 3·5·7·11 = 1155, vậy n = 1156. Đáp án: 1156.",
+  "39": "Mọi lũy thừa nguyên dương của 15 đều tận cùng bằng 5 nên 15²⁰ tận cùng bằng 5. Đáp án: D.",
+  "40": "Các giá trị ⌊a/3⌋ với a = −5, −4, …, 5 lần lượt là −2, −2, −1, −1, −1, 0, 0, 0, 1, 1, 1. Tổng bằng (−2)·2 + (−1)·3 + 0·3 + 1·3 = −4. Đáp án: B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 18 (ILP), phần Toán",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-18/toan/de.pdf",
+  "file_goc_md5": "d322159febfecd5084dc5e12b87ec201",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-18/toan/loi-giai.pdf",
+  "file_dap_an_md5": "5d45f9ec09676ae9fca2409e6de9ba0f",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm tính nhất quán (đáp án thuộc phương án, lời giải khớp kết luận); chưa phản biện độc lập",
+  "chua_phan_bien_doc_lap": true,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm số liệu đọc từ trang gốc (Câu 8, 9, 19, 30, 31, 33, 34).",
+   "Câu 20: lời giải nguồn tính trên 2000 số hạng của hai dãy (333 cặp giá trị bằng nhau), đáp án C theo nguồn.",
+   "Câu 31: lời giải nguồn ghi SH = 7/4 nhưng giá trị đúng là √7/4; đáp án cuối 3,66 khớp.",
+   "Không có câu null: mọi đáp án nguồn nhất quán với phương án và lời giải."
+  ],
+  "dedupe": "Đối chiếu body_ratio>=0,6 (logic doi-chieu-trung.py) vs pool live Toán 1448 câu (pimax + thuc-chien-toan + tsa math): trùng 3/40 câu (7,5%), dưới ngưỡng 80%.",
+  "trung_lap": [
+   "de18 Q9 ~ tsa-so13 Q22 (body_ratio=0.734)",
+   "de18 Q27 ~ tsa-de4-2024-toan Q17 (body_ratio=0.667)",
+   "de18 Q32 ~ tsa-de2 Q18 (body_ratio=0.6)"
+  ]
+ }
+}

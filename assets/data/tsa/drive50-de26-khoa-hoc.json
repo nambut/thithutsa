@@ -1,0 +1,1349 @@
+{
+ "id": "drive50-de26-khoa-hoc",
+ "examId": "drive50de26khoahoc",
+ "code": "DRIVE50DE26KHOAHOC",
+ "name": "Drive TSA Đề 26 (ILP) — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "drag": 5,
+  "tf": 7,
+  "input": 0,
+  "multi": 0
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE26KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 LÒ PHẢN ỨNG HẠT NHÂN MÔ-ĐUN NHỎ VÀ KHẢ NĂNG CUNG CẤP ĐIỆN Lò phản ứng hạt nhân mô-đun nhỏ, thường được gọi là SMR, là một hướng phát triển của công nghệ điện hạt nhân. Thay vì xây dựng một tổ máy duy nhất có công suất rất lớn, nhà máy có thể được cấu thành từ nhiều mô-đun có công suất nhỏ hơn. Cách tổ chức này tạo điều kiện điều chỉnh quy mô đầu tư và khả năng cung cấp điện theo nhu cầu của từng khu vực. Trong nhà máy điện hạt nhân, năng lượng giải phóng từ phản ứng phân hạch được chuyển thành nhiệt năng. Nhiệt năng được sử dụng trong hệ thống chuyển đổi năng lượng để vận hành máy phát điện. Tuy nhiên, một phần điện năng tạo ra phải được sử dụng cho các thiết bị phục vụ hoạt động của chính nhà máy, chẳng hạn hệ thống điều khiển, thiết bị làm mát và các thiết bị phụ trợ khác. Gọi P_g là công suất điện tổng do máy phát tạo ra và P_p là công suất điện tiêu thụ nội bộ của một mô-đun. Công suất điện thực tế mà mô-đun cung cấp cho lưới điện, gọi là công suất điện ròng, được xác định theo biểu thức: P_r = P_g − P_p Nếu có n mô-đun giống nhau cùng hoạt động trong thời gian t với công suất không đổi thì điện năng ròng cung cấp cho lưới điện được tính bằng: E_r = n(P_g − P_p)t Một nhóm nghiên cứu xây dựng mô hình giả định gồm ba phương án tổ chức nhà máy. Trong mỗi phương án, các mô-đun có cùng thông số kĩ thuật và được vận hành đồng thời trong khoảng thời gian khảo sát. Ngoài khoảng thời gian này, các mô-đun không phát điện và không tiêu thụ điện trong phạm vi mô hình. Các phương án A, B, C, công suất điện, số mô-đun và thời gian hoạt động trong bảng do người biên soạn giả định, không phải thông số của các nhà máy được giới thiệu trong bài báo. [Bảng 1: Thông số giả định của ba phương án nhà máy điện hạt nhân mô-đun nhỏ trong cùng khoảng khảo sát 8 h — Phương án A: 2 mô-đun, P_g mỗi mô-đun 80 MW, P_p mỗi mô-đun 5 MW, thời gian hoạt động 6 h; Phương án B: 3 mô-đun, P_g 110 MW, P_p 10 MW, hoạt động 4 h; Phương án C: 1 mô-đun, P_g 150 MW, P_p 15 MW, hoạt động 8 h.]\n\nKhi so sánh các phương án, cần phân biệt công suất điện với điện năng sản xuất được trong một khoảng thời gian. Một nhà máy có công suất điện ròng lớn hơn không nhất thiết cung cấp nhiều điện năng hơn nếu thời gian hoạt động ngắn hơn. Bên cạnh đó, khả năng triển khai thương mại của công nghệ SMR còn phụ thuộc vào độ tin cậy, chi phí xây dựng và các yêu cầu quản lí an toàn.\n\nNguồn tham khảo: Tia Sáng: “Những thiết kế lò phản ứng mô-đun nhỏ có triển vọng thương mại” (18/11/2026). https://tiasang.com.vn/nhung-thiet-ke-lo-phan-ung-mo-dun-nho-co-trien-vong-thuong-mai-5145774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Công suất điện ròng của nhà máy nhỏ hơn công suất điện tổng khi nhà máy có tiêu thụ điện nội bộ."
+    },
+    {
+     "label": "B",
+     "text": "Nhà máy có nhiều mô-đun hơn luôn cung cấp nhiều điện năng hơn."
+    },
+    {
+     "label": "C",
+     "text": "Toàn bộ điện năng do máy phát tạo ra đều được cung cấp cho lưới điện."
+    },
+    {
+     "label": "D",
+     "text": "Công suất điện ròng là đại lượng duy nhất quyết định khả năng triển khai thương mại của nhà máy."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong khoảng thời gian hoạt động được quy định tại Bảng 1, phương án B cung cấp cho lưới điện bao nhiêu điện năng?",
+   "code": "DRIVE50DE26KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 LÒ PHẢN ỨNG HẠT NHÂN MÔ-ĐUN NHỎ VÀ KHẢ NĂNG CUNG CẤP ĐIỆN Lò phản ứng hạt nhân mô-đun nhỏ, thường được gọi là SMR, là một hướng phát triển của công nghệ điện hạt nhân. Thay vì xây dựng một tổ máy duy nhất có công suất rất lớn, nhà máy có thể được cấu thành từ nhiều mô-đun có công suất nhỏ hơn. Cách tổ chức này tạo điều kiện điều chỉnh quy mô đầu tư và khả năng cung cấp điện theo nhu cầu của từng khu vực. Trong nhà máy điện hạt nhân, năng lượng giải phóng từ phản ứng phân hạch được chuyển thành nhiệt năng. Nhiệt năng được sử dụng trong hệ thống chuyển đổi năng lượng để vận hành máy phát điện. Tuy nhiên, một phần điện năng tạo ra phải được sử dụng cho các thiết bị phục vụ hoạt động của chính nhà máy, chẳng hạn hệ thống điều khiển, thiết bị làm mát và các thiết bị phụ trợ khác. Gọi P_g là công suất điện tổng do máy phát tạo ra và P_p là công suất điện tiêu thụ nội bộ của một mô-đun. Công suất điện thực tế mà mô-đun cung cấp cho lưới điện, gọi là công suất điện ròng, được xác định theo biểu thức: P_r = P_g − P_p Nếu có n mô-đun giống nhau cùng hoạt động trong thời gian t với công suất không đổi thì điện năng ròng cung cấp cho lưới điện được tính bằng: E_r = n(P_g − P_p)t Một nhóm nghiên cứu xây dựng mô hình giả định gồm ba phương án tổ chức nhà máy. Trong mỗi phương án, các mô-đun có cùng thông số kĩ thuật và được vận hành đồng thời trong khoảng thời gian khảo sát. Ngoài khoảng thời gian này, các mô-đun không phát điện và không tiêu thụ điện trong phạm vi mô hình. Các phương án A, B, C, công suất điện, số mô-đun và thời gian hoạt động trong bảng do người biên soạn giả định, không phải thông số của các nhà máy được giới thiệu trong bài báo. [Bảng 1: Thông số giả định của ba phương án nhà máy điện hạt nhân mô-đun nhỏ trong cùng khoảng khảo sát 8 h — Phương án A: 2 mô-đun, P_g mỗi mô-đun 80 MW, P_p mỗi mô-đun 5 MW, thời gian hoạt động 6 h; Phương án B: 3 mô-đun, P_g 110 MW, P_p 10 MW, hoạt động 4 h; Phương án C: 1 mô-đun, P_g 150 MW, P_p 15 MW, hoạt động 8 h.]\n\nKhi so sánh các phương án, cần phân biệt công suất điện với điện năng sản xuất được trong một khoảng thời gian. Một nhà máy có công suất điện ròng lớn hơn không nhất thiết cung cấp nhiều điện năng hơn nếu thời gian hoạt động ngắn hơn. Bên cạnh đó, khả năng triển khai thương mại của công nghệ SMR còn phụ thuộc vào độ tin cậy, chi phí xây dựng và các yêu cầu quản lí an toàn.\n\nNguồn tham khảo: Tia Sáng: “Những thiết kế lò phản ứng mô-đun nhỏ có triển vọng thương mại” (18/11/2026). https://tiasang.com.vn/nhung-thiet-ke-lo-phan-ung-mo-dun-nho-co-trien-vong-thuong-mai-5145774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1320 MWh."
+    },
+    {
+     "label": "B",
+     "text": "1200 MWh."
+    },
+    {
+     "label": "C",
+     "text": "400 MWh."
+    },
+    {
+     "label": "D",
+     "text": "1080 MWh."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Điện năng ròng của phương án B lớn hơn điện năng ròng của phương án C bao nhiêu phần trăm? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 LÒ PHẢN ỨNG HẠT NHÂN MÔ-ĐUN NHỎ VÀ KHẢ NĂNG CUNG CẤP ĐIỆN Lò phản ứng hạt nhân mô-đun nhỏ, thường được gọi là SMR, là một hướng phát triển của công nghệ điện hạt nhân. Thay vì xây dựng một tổ máy duy nhất có công suất rất lớn, nhà máy có thể được cấu thành từ nhiều mô-đun có công suất nhỏ hơn. Cách tổ chức này tạo điều kiện điều chỉnh quy mô đầu tư và khả năng cung cấp điện theo nhu cầu của từng khu vực. Trong nhà máy điện hạt nhân, năng lượng giải phóng từ phản ứng phân hạch được chuyển thành nhiệt năng. Nhiệt năng được sử dụng trong hệ thống chuyển đổi năng lượng để vận hành máy phát điện. Tuy nhiên, một phần điện năng tạo ra phải được sử dụng cho các thiết bị phục vụ hoạt động của chính nhà máy, chẳng hạn hệ thống điều khiển, thiết bị làm mát và các thiết bị phụ trợ khác. Gọi P_g là công suất điện tổng do máy phát tạo ra và P_p là công suất điện tiêu thụ nội bộ của một mô-đun. Công suất điện thực tế mà mô-đun cung cấp cho lưới điện, gọi là công suất điện ròng, được xác định theo biểu thức: P_r = P_g − P_p Nếu có n mô-đun giống nhau cùng hoạt động trong thời gian t với công suất không đổi thì điện năng ròng cung cấp cho lưới điện được tính bằng: E_r = n(P_g − P_p)t Một nhóm nghiên cứu xây dựng mô hình giả định gồm ba phương án tổ chức nhà máy. Trong mỗi phương án, các mô-đun có cùng thông số kĩ thuật và được vận hành đồng thời trong khoảng thời gian khảo sát. Ngoài khoảng thời gian này, các mô-đun không phát điện và không tiêu thụ điện trong phạm vi mô hình. Các phương án A, B, C, công suất điện, số mô-đun và thời gian hoạt động trong bảng do người biên soạn giả định, không phải thông số của các nhà máy được giới thiệu trong bài báo. [Bảng 1: Thông số giả định của ba phương án nhà máy điện hạt nhân mô-đun nhỏ trong cùng khoảng khảo sát 8 h — Phương án A: 2 mô-đun, P_g mỗi mô-đun 80 MW, P_p mỗi mô-đun 5 MW, thời gian hoạt động 6 h; Phương án B: 3 mô-đun, P_g 110 MW, P_p 10 MW, hoạt động 4 h; Phương án C: 1 mô-đun, P_g 150 MW, P_p 15 MW, hoạt động 8 h.]\n\nKhi so sánh các phương án, cần phân biệt công suất điện với điện năng sản xuất được trong một khoảng thời gian. Một nhà máy có công suất điện ròng lớn hơn không nhất thiết cung cấp nhiều điện năng hơn nếu thời gian hoạt động ngắn hơn. Bên cạnh đó, khả năng triển khai thương mại của công nghệ SMR còn phụ thuộc vào độ tin cậy, chi phí xây dựng và các yêu cầu quản lí an toàn.\n\nNguồn tham khảo: Tia Sáng: “Những thiết kế lò phản ứng mô-đun nhỏ có triển vọng thương mại” (18/11/2026). https://tiasang.com.vn/nhung-thiet-ke-lo-phan-ung-mo-dun-nho-co-trien-vong-thuong-mai-5145774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10,00%."
+    },
+    {
+     "label": "B",
+     "text": "20,00%."
+    },
+    {
+     "label": "C",
+     "text": "11,11%."
+    },
+    {
+     "label": "D",
+     "text": "122,22%."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nXét điện năng ròng trung bình do một mô-đun cung cấp trong toàn bộ khoảng thời gian hoạt động tương ứng, phương án có giá trị lớn nhất là (1) [[1]], còn phương án có giá trị nhỏ nhất là (2) [[2]].",
+   "code": "DRIVE50DE26KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 LÒ PHẢN ỨNG HẠT NHÂN MÔ-ĐUN NHỎ VÀ KHẢ NĂNG CUNG CẤP ĐIỆN Lò phản ứng hạt nhân mô-đun nhỏ, thường được gọi là SMR, là một hướng phát triển của công nghệ điện hạt nhân. Thay vì xây dựng một tổ máy duy nhất có công suất rất lớn, nhà máy có thể được cấu thành từ nhiều mô-đun có công suất nhỏ hơn. Cách tổ chức này tạo điều kiện điều chỉnh quy mô đầu tư và khả năng cung cấp điện theo nhu cầu của từng khu vực. Trong nhà máy điện hạt nhân, năng lượng giải phóng từ phản ứng phân hạch được chuyển thành nhiệt năng. Nhiệt năng được sử dụng trong hệ thống chuyển đổi năng lượng để vận hành máy phát điện. Tuy nhiên, một phần điện năng tạo ra phải được sử dụng cho các thiết bị phục vụ hoạt động của chính nhà máy, chẳng hạn hệ thống điều khiển, thiết bị làm mát và các thiết bị phụ trợ khác. Gọi P_g là công suất điện tổng do máy phát tạo ra và P_p là công suất điện tiêu thụ nội bộ của một mô-đun. Công suất điện thực tế mà mô-đun cung cấp cho lưới điện, gọi là công suất điện ròng, được xác định theo biểu thức: P_r = P_g − P_p Nếu có n mô-đun giống nhau cùng hoạt động trong thời gian t với công suất không đổi thì điện năng ròng cung cấp cho lưới điện được tính bằng: E_r = n(P_g − P_p)t Một nhóm nghiên cứu xây dựng mô hình giả định gồm ba phương án tổ chức nhà máy. Trong mỗi phương án, các mô-đun có cùng thông số kĩ thuật và được vận hành đồng thời trong khoảng thời gian khảo sát. Ngoài khoảng thời gian này, các mô-đun không phát điện và không tiêu thụ điện trong phạm vi mô hình. Các phương án A, B, C, công suất điện, số mô-đun và thời gian hoạt động trong bảng do người biên soạn giả định, không phải thông số của các nhà máy được giới thiệu trong bài báo. [Bảng 1: Thông số giả định của ba phương án nhà máy điện hạt nhân mô-đun nhỏ trong cùng khoảng khảo sát 8 h — Phương án A: 2 mô-đun, P_g mỗi mô-đun 80 MW, P_p mỗi mô-đun 5 MW, thời gian hoạt động 6 h; Phương án B: 3 mô-đun, P_g 110 MW, P_p 10 MW, hoạt động 4 h; Phương án C: 1 mô-đun, P_g 150 MW, P_p 15 MW, hoạt động 8 h.]\n\nKhi so sánh các phương án, cần phân biệt công suất điện với điện năng sản xuất được trong một khoảng thời gian. Một nhà máy có công suất điện ròng lớn hơn không nhất thiết cung cấp nhiều điện năng hơn nếu thời gian hoạt động ngắn hơn. Bên cạnh đó, khả năng triển khai thương mại của công nghệ SMR còn phụ thuộc vào độ tin cậy, chi phí xây dựng và các yêu cầu quản lí an toàn.\n\nNguồn tham khảo: Tia Sáng: “Những thiết kế lò phản ứng mô-đun nhỏ có triển vọng thương mại” (18/11/2026). https://tiasang.com.vn/nhung-thiet-ke-lo-phan-ung-mo-dun-nho-co-trien-vong-thuong-mai-5145774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Phương án A",
+    "Phương án B",
+    "Phương án C",
+    "Cả ba phương án"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Giả sử cả ba nhà máy trong Bảng 1 đều được triển khai và hoạt động trong cùng khoảng khảo sát. Gọi hệ số cung cấp điện ròng là tỉ số giữa tổng điện năng thực tế cung cấp cho lưới điện và tổng điện năng do tất cả máy phát tạo ra. Hệ số cung cấp điện ròng của cả ba nhà máy bằng bao nhiêu? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 LÒ PHẢN ỨNG HẠT NHÂN MÔ-ĐUN NHỎ VÀ KHẢ NĂNG CUNG CẤP ĐIỆN Lò phản ứng hạt nhân mô-đun nhỏ, thường được gọi là SMR, là một hướng phát triển của công nghệ điện hạt nhân. Thay vì xây dựng một tổ máy duy nhất có công suất rất lớn, nhà máy có thể được cấu thành từ nhiều mô-đun có công suất nhỏ hơn. Cách tổ chức này tạo điều kiện điều chỉnh quy mô đầu tư và khả năng cung cấp điện theo nhu cầu của từng khu vực. Trong nhà máy điện hạt nhân, năng lượng giải phóng từ phản ứng phân hạch được chuyển thành nhiệt năng. Nhiệt năng được sử dụng trong hệ thống chuyển đổi năng lượng để vận hành máy phát điện. Tuy nhiên, một phần điện năng tạo ra phải được sử dụng cho các thiết bị phục vụ hoạt động của chính nhà máy, chẳng hạn hệ thống điều khiển, thiết bị làm mát và các thiết bị phụ trợ khác. Gọi P_g là công suất điện tổng do máy phát tạo ra và P_p là công suất điện tiêu thụ nội bộ của một mô-đun. Công suất điện thực tế mà mô-đun cung cấp cho lưới điện, gọi là công suất điện ròng, được xác định theo biểu thức: P_r = P_g − P_p Nếu có n mô-đun giống nhau cùng hoạt động trong thời gian t với công suất không đổi thì điện năng ròng cung cấp cho lưới điện được tính bằng: E_r = n(P_g − P_p)t Một nhóm nghiên cứu xây dựng mô hình giả định gồm ba phương án tổ chức nhà máy. Trong mỗi phương án, các mô-đun có cùng thông số kĩ thuật và được vận hành đồng thời trong khoảng thời gian khảo sát. Ngoài khoảng thời gian này, các mô-đun không phát điện và không tiêu thụ điện trong phạm vi mô hình. Các phương án A, B, C, công suất điện, số mô-đun và thời gian hoạt động trong bảng do người biên soạn giả định, không phải thông số của các nhà máy được giới thiệu trong bài báo. [Bảng 1: Thông số giả định của ba phương án nhà máy điện hạt nhân mô-đun nhỏ trong cùng khoảng khảo sát 8 h — Phương án A: 2 mô-đun, P_g mỗi mô-đun 80 MW, P_p mỗi mô-đun 5 MW, thời gian hoạt động 6 h; Phương án B: 3 mô-đun, P_g 110 MW, P_p 10 MW, hoạt động 4 h; Phương án C: 1 mô-đun, P_g 150 MW, P_p 15 MW, hoạt động 8 h.]\n\nKhi so sánh các phương án, cần phân biệt công suất điện với điện năng sản xuất được trong một khoảng thời gian. Một nhà máy có công suất điện ròng lớn hơn không nhất thiết cung cấp nhiều điện năng hơn nếu thời gian hoạt động ngắn hơn. Bên cạnh đó, khả năng triển khai thương mại của công nghệ SMR còn phụ thuộc vào độ tin cậy, chi phí xây dựng và các yêu cầu quản lí an toàn.\n\nNguồn tham khảo: Tia Sáng: “Những thiết kế lò phản ứng mô-đun nhỏ có triển vọng thương mại” (18/11/2026). https://tiasang.com.vn/nhung-thiet-ke-lo-phan-ung-mo-dun-nho-co-trien-vong-thuong-mai-5145774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "90,63%."
+    },
+    {
+     "label": "B",
+     "text": "91,55%."
+    },
+    {
+     "label": "C",
+     "text": "91,82%."
+    },
+    {
+     "label": "D",
+     "text": "91,38%."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, cơ chế nào có thể giải thích sự xuất hiện vết nứt trong bê tông chịu tác động lâu dài của bức xạ?",
+   "code": "DRIVE50DE26KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 SỰ SUY THOÁI VẬT LIỆU BÊ TÔNG DƯỚI TÁC DỤNG CỦA BỨC XẠ Trong các nhà máy điện hạt nhân, bê tông là một trong những vật liệu được sử dụng để xây dựng kết cấu bảo vệ xung quanh lò phản ứng. Ngoài chức năng chịu lực, vật liệu này còn góp phần hạn chế sự truyền bức xạ ra môi trường bên ngoài. Vì vậy, việc đánh giá sự thay đổi tính chất của bê tông trong thời gian sử dụng dài có ý nghĩa quan trọng đối với nghiên cứu an toàn công trình. Một nghiên cứu của các nhà khoa học Việt Nam và Nhật Bản đã khảo sát sự thay đổi cấu trúc của thạch anh dưới tác dụng của bức xạ. Thạch anh là khoáng vật có thể xuất hiện trong thành phần cốt liệu đá dùng để chế tạo bê tông. Khi chịu tác động của các hạt năng lượng cao, cấu trúc tinh thể của khoáng vật có thể bị biến đổi và dần mất đi tính trật tự ban đầu. Sự biến đổi cấu trúc này có thể dẫn đến hiện tượng giãn nở thể tích. Nếu các thành phần trong bê tông có mức giãn nở khác nhau hoặc bị cản trở về mặt cơ học, ứng suất bên trong vật liệu có thể xuất hiện và làm tăng nguy cơ hình thành vết nứt. Tuy nhiên, sự biến đổi của một mẫu khoáng vật riêng lẻ không đủ để kết luận trực tiếp về mức độ hư hỏng của toàn bộ kết cấu bê tông. Gọi V_0 là thể tích ban đầu, V_1 là thể tích sau thí nghiệm và m là khối lượng mẫu. Độ giãn nở thể tích tương đối được xác định bằng công thức: ε_V = (V_1 − V_0)/V_0 × 100% Trong mô hình khảo sát đơn giản, giả sử khối lượng mẫu không thay đổi trong quá trình chiếu xạ. Khối lượng riêng trước và sau thí nghiệm lần lượt được xác định bằng: ρ_0 = m/V_0; ρ_1 = m/V_1 Các thông số khối lượng, thể tích và điều kiện thí nghiệm trong bảng do người biên soạn giả định. Mô hình không được sử dụng để đánh giá tuổi thọ hoặc mức độ an toàn thực tế của công trình hạt nhân. [Bảng 2: Số liệu giả định của ba mẫu vật liệu — Mẫu X: khối lượng 260 g, thể tích ban đầu 100 cm^3, thể tích sau thí nghiệm 106 cm^3; Mẫu Y: 390 g, 150 cm^3, 168 cm^3; Mẫu Z: 520 g, 200 cm^3, 218 cm^3. Bài toán tổ hợp xét một nhóm gồm hai mẫu X, một mẫu Y và một mẫu Z.]\n\nBa mẫu được khảo sát độc lập trong những điều kiện thí nghiệm giả định khác nhau. Các phép tính chỉ nhằm đánh giá biến đổi thể tích và khối lượng riêng trung bình. Khi xét một nhóm mẫu, giả sử thể tích và khối lượng của nhóm bằng tổng thể tích và khối lượng của các mẫu thành phần.\n\nNguồn tham khảo: Tia Sáng: “Cơ chế suy thoái do bức xạ ở tường chắn sinh học bê tông trong lò phản ứng nước nhẹ” (28/12/2020). https://tiasang.com.vn/co-che-suy-thoai-do-buc-xa-o-tuong-chan-sinh-hoc-be-tong-trong-lo-phan-ung-nuoc-nhe-4972240.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bức xạ luôn làm tăng khối lượng của tất cả thành phần trong bê tông."
+    },
+    {
+     "label": "B",
+     "text": "Sự biến đổi cấu trúc khoáng vật gây giãn nở không đồng đều và có thể tạo ứng suất bên trong vật liệu."
+    },
+    {
+     "label": "C",
+     "text": "Mọi khoáng vật trong bê tông luôn giãn nở với cùng một tỉ lệ."
+    },
+    {
+     "label": "D",
+     "text": "Sự giãn nở của một mẫu khoáng vật chứng minh toàn bộ kết cấu bê tông đã mất khả năng chịu lực."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Khối lượng riêng của mẫu Y sau thí nghiệm bằng bao nhiêu? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 SỰ SUY THOÁI VẬT LIỆU BÊ TÔNG DƯỚI TÁC DỤNG CỦA BỨC XẠ Trong các nhà máy điện hạt nhân, bê tông là một trong những vật liệu được sử dụng để xây dựng kết cấu bảo vệ xung quanh lò phản ứng. Ngoài chức năng chịu lực, vật liệu này còn góp phần hạn chế sự truyền bức xạ ra môi trường bên ngoài. Vì vậy, việc đánh giá sự thay đổi tính chất của bê tông trong thời gian sử dụng dài có ý nghĩa quan trọng đối với nghiên cứu an toàn công trình. Một nghiên cứu của các nhà khoa học Việt Nam và Nhật Bản đã khảo sát sự thay đổi cấu trúc của thạch anh dưới tác dụng của bức xạ. Thạch anh là khoáng vật có thể xuất hiện trong thành phần cốt liệu đá dùng để chế tạo bê tông. Khi chịu tác động của các hạt năng lượng cao, cấu trúc tinh thể của khoáng vật có thể bị biến đổi và dần mất đi tính trật tự ban đầu. Sự biến đổi cấu trúc này có thể dẫn đến hiện tượng giãn nở thể tích. Nếu các thành phần trong bê tông có mức giãn nở khác nhau hoặc bị cản trở về mặt cơ học, ứng suất bên trong vật liệu có thể xuất hiện và làm tăng nguy cơ hình thành vết nứt. Tuy nhiên, sự biến đổi của một mẫu khoáng vật riêng lẻ không đủ để kết luận trực tiếp về mức độ hư hỏng của toàn bộ kết cấu bê tông. Gọi V_0 là thể tích ban đầu, V_1 là thể tích sau thí nghiệm và m là khối lượng mẫu. Độ giãn nở thể tích tương đối được xác định bằng công thức: ε_V = (V_1 − V_0)/V_0 × 100% Trong mô hình khảo sát đơn giản, giả sử khối lượng mẫu không thay đổi trong quá trình chiếu xạ. Khối lượng riêng trước và sau thí nghiệm lần lượt được xác định bằng: ρ_0 = m/V_0; ρ_1 = m/V_1 Các thông số khối lượng, thể tích và điều kiện thí nghiệm trong bảng do người biên soạn giả định. Mô hình không được sử dụng để đánh giá tuổi thọ hoặc mức độ an toàn thực tế của công trình hạt nhân. [Bảng 2: Số liệu giả định của ba mẫu vật liệu — Mẫu X: khối lượng 260 g, thể tích ban đầu 100 cm^3, thể tích sau thí nghiệm 106 cm^3; Mẫu Y: 390 g, 150 cm^3, 168 cm^3; Mẫu Z: 520 g, 200 cm^3, 218 cm^3. Bài toán tổ hợp xét một nhóm gồm hai mẫu X, một mẫu Y và một mẫu Z.]\n\nBa mẫu được khảo sát độc lập trong những điều kiện thí nghiệm giả định khác nhau. Các phép tính chỉ nhằm đánh giá biến đổi thể tích và khối lượng riêng trung bình. Khi xét một nhóm mẫu, giả sử thể tích và khối lượng của nhóm bằng tổng thể tích và khối lượng của các mẫu thành phần.\n\nNguồn tham khảo: Tia Sáng: “Cơ chế suy thoái do bức xạ ở tường chắn sinh học bê tông trong lò phản ứng nước nhẹ” (28/12/2020). https://tiasang.com.vn/co-che-suy-thoai-do-buc-xa-o-tuong-chan-sinh-hoc-be-tong-trong-lo-phan-ung-nuoc-nhe-4972240.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,60 g/cm^3."
+    },
+    {
+     "label": "B",
+     "text": "2,29 g/cm^3."
+    },
+    {
+     "label": "C",
+     "text": "2,32 g/cm^3."
+    },
+    {
+     "label": "D",
+     "text": "2,91 g/cm^3."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Khối lượng riêng của mẫu Z sau thí nghiệm giảm bao nhiêu phần trăm so với khối lượng riêng ban đầu? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 SỰ SUY THOÁI VẬT LIỆU BÊ TÔNG DƯỚI TÁC DỤNG CỦA BỨC XẠ Trong các nhà máy điện hạt nhân, bê tông là một trong những vật liệu được sử dụng để xây dựng kết cấu bảo vệ xung quanh lò phản ứng. Ngoài chức năng chịu lực, vật liệu này còn góp phần hạn chế sự truyền bức xạ ra môi trường bên ngoài. Vì vậy, việc đánh giá sự thay đổi tính chất của bê tông trong thời gian sử dụng dài có ý nghĩa quan trọng đối với nghiên cứu an toàn công trình. Một nghiên cứu của các nhà khoa học Việt Nam và Nhật Bản đã khảo sát sự thay đổi cấu trúc của thạch anh dưới tác dụng của bức xạ. Thạch anh là khoáng vật có thể xuất hiện trong thành phần cốt liệu đá dùng để chế tạo bê tông. Khi chịu tác động của các hạt năng lượng cao, cấu trúc tinh thể của khoáng vật có thể bị biến đổi và dần mất đi tính trật tự ban đầu. Sự biến đổi cấu trúc này có thể dẫn đến hiện tượng giãn nở thể tích. Nếu các thành phần trong bê tông có mức giãn nở khác nhau hoặc bị cản trở về mặt cơ học, ứng suất bên trong vật liệu có thể xuất hiện và làm tăng nguy cơ hình thành vết nứt. Tuy nhiên, sự biến đổi của một mẫu khoáng vật riêng lẻ không đủ để kết luận trực tiếp về mức độ hư hỏng của toàn bộ kết cấu bê tông. Gọi V_0 là thể tích ban đầu, V_1 là thể tích sau thí nghiệm và m là khối lượng mẫu. Độ giãn nở thể tích tương đối được xác định bằng công thức: ε_V = (V_1 − V_0)/V_0 × 100% Trong mô hình khảo sát đơn giản, giả sử khối lượng mẫu không thay đổi trong quá trình chiếu xạ. Khối lượng riêng trước và sau thí nghiệm lần lượt được xác định bằng: ρ_0 = m/V_0; ρ_1 = m/V_1 Các thông số khối lượng, thể tích và điều kiện thí nghiệm trong bảng do người biên soạn giả định. Mô hình không được sử dụng để đánh giá tuổi thọ hoặc mức độ an toàn thực tế của công trình hạt nhân. [Bảng 2: Số liệu giả định của ba mẫu vật liệu — Mẫu X: khối lượng 260 g, thể tích ban đầu 100 cm^3, thể tích sau thí nghiệm 106 cm^3; Mẫu Y: 390 g, 150 cm^3, 168 cm^3; Mẫu Z: 520 g, 200 cm^3, 218 cm^3. Bài toán tổ hợp xét một nhóm gồm hai mẫu X, một mẫu Y và một mẫu Z.]\n\nBa mẫu được khảo sát độc lập trong những điều kiện thí nghiệm giả định khác nhau. Các phép tính chỉ nhằm đánh giá biến đổi thể tích và khối lượng riêng trung bình. Khi xét một nhóm mẫu, giả sử thể tích và khối lượng của nhóm bằng tổng thể tích và khối lượng của các mẫu thành phần.\n\nNguồn tham khảo: Tia Sáng: “Cơ chế suy thoái do bức xạ ở tường chắn sinh học bê tông trong lò phản ứng nước nhẹ” (28/12/2020). https://tiasang.com.vn/co-che-suy-thoai-do-buc-xa-o-tuong-chan-sinh-hoc-be-tong-trong-lo-phan-ung-nuoc-nhe-4972240.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9,00%."
+    },
+    {
+     "label": "B",
+     "text": "9,81%."
+    },
+    {
+     "label": "C",
+     "text": "7,56%."
+    },
+    {
+     "label": "D",
+     "text": "8,26%."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2 và mô hình biến đổi thể tích của vật liệu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 SỰ SUY THOÁI VẬT LIỆU BÊ TÔNG DƯỚI TÁC DỤNG CỦA BỨC XẠ Trong các nhà máy điện hạt nhân, bê tông là một trong những vật liệu được sử dụng để xây dựng kết cấu bảo vệ xung quanh lò phản ứng. Ngoài chức năng chịu lực, vật liệu này còn góp phần hạn chế sự truyền bức xạ ra môi trường bên ngoài. Vì vậy, việc đánh giá sự thay đổi tính chất của bê tông trong thời gian sử dụng dài có ý nghĩa quan trọng đối với nghiên cứu an toàn công trình. Một nghiên cứu của các nhà khoa học Việt Nam và Nhật Bản đã khảo sát sự thay đổi cấu trúc của thạch anh dưới tác dụng của bức xạ. Thạch anh là khoáng vật có thể xuất hiện trong thành phần cốt liệu đá dùng để chế tạo bê tông. Khi chịu tác động của các hạt năng lượng cao, cấu trúc tinh thể của khoáng vật có thể bị biến đổi và dần mất đi tính trật tự ban đầu. Sự biến đổi cấu trúc này có thể dẫn đến hiện tượng giãn nở thể tích. Nếu các thành phần trong bê tông có mức giãn nở khác nhau hoặc bị cản trở về mặt cơ học, ứng suất bên trong vật liệu có thể xuất hiện và làm tăng nguy cơ hình thành vết nứt. Tuy nhiên, sự biến đổi của một mẫu khoáng vật riêng lẻ không đủ để kết luận trực tiếp về mức độ hư hỏng của toàn bộ kết cấu bê tông. Gọi V_0 là thể tích ban đầu, V_1 là thể tích sau thí nghiệm và m là khối lượng mẫu. Độ giãn nở thể tích tương đối được xác định bằng công thức: ε_V = (V_1 − V_0)/V_0 × 100% Trong mô hình khảo sát đơn giản, giả sử khối lượng mẫu không thay đổi trong quá trình chiếu xạ. Khối lượng riêng trước và sau thí nghiệm lần lượt được xác định bằng: ρ_0 = m/V_0; ρ_1 = m/V_1 Các thông số khối lượng, thể tích và điều kiện thí nghiệm trong bảng do người biên soạn giả định. Mô hình không được sử dụng để đánh giá tuổi thọ hoặc mức độ an toàn thực tế của công trình hạt nhân. [Bảng 2: Số liệu giả định của ba mẫu vật liệu — Mẫu X: khối lượng 260 g, thể tích ban đầu 100 cm^3, thể tích sau thí nghiệm 106 cm^3; Mẫu Y: 390 g, 150 cm^3, 168 cm^3; Mẫu Z: 520 g, 200 cm^3, 218 cm^3. Bài toán tổ hợp xét một nhóm gồm hai mẫu X, một mẫu Y và một mẫu Z.]\n\nBa mẫu được khảo sát độc lập trong những điều kiện thí nghiệm giả định khác nhau. Các phép tính chỉ nhằm đánh giá biến đổi thể tích và khối lượng riêng trung bình. Khi xét một nhóm mẫu, giả sử thể tích và khối lượng của nhóm bằng tổng thể tích và khối lượng của các mẫu thành phần.\n\nNguồn tham khảo: Tia Sáng: “Cơ chế suy thoái do bức xạ ở tường chắn sinh học bê tông trong lò phản ứng nước nhẹ” (28/12/2020). https://tiasang.com.vn/co-che-suy-thoai-do-buc-xa-o-tuong-chan-sinh-hoc-be-tong-trong-lo-phan-ung-nuoc-nhe-4972240.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Ba mẫu X, Y và Z có khối lượng riêng ban đầu bằng nhau.",
+    "Mẫu Z có độ giãn nở thể tích tương đối lớn nhất.",
+    "Sau thí nghiệm, mẫu X có khối lượng riêng lớn nhất trong ba mẫu.",
+    "Độ giãn nở thể tích tương đối của mẫu Y lớn gấp ba lần mẫu X."
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét nhóm mẫu được quy định trong bài toán tổ hợp tại Bảng 2. Độ giãn nở thể tích tương đối của toàn bộ nhóm và khối lượng riêng trung bình của nhóm sau thí nghiệm lần lượt bằng bao nhiêu? Làm tròn các kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 SỰ SUY THOÁI VẬT LIỆU BÊ TÔNG DƯỚI TÁC DỤNG CỦA BỨC XẠ Trong các nhà máy điện hạt nhân, bê tông là một trong những vật liệu được sử dụng để xây dựng kết cấu bảo vệ xung quanh lò phản ứng. Ngoài chức năng chịu lực, vật liệu này còn góp phần hạn chế sự truyền bức xạ ra môi trường bên ngoài. Vì vậy, việc đánh giá sự thay đổi tính chất của bê tông trong thời gian sử dụng dài có ý nghĩa quan trọng đối với nghiên cứu an toàn công trình. Một nghiên cứu của các nhà khoa học Việt Nam và Nhật Bản đã khảo sát sự thay đổi cấu trúc của thạch anh dưới tác dụng của bức xạ. Thạch anh là khoáng vật có thể xuất hiện trong thành phần cốt liệu đá dùng để chế tạo bê tông. Khi chịu tác động của các hạt năng lượng cao, cấu trúc tinh thể của khoáng vật có thể bị biến đổi và dần mất đi tính trật tự ban đầu. Sự biến đổi cấu trúc này có thể dẫn đến hiện tượng giãn nở thể tích. Nếu các thành phần trong bê tông có mức giãn nở khác nhau hoặc bị cản trở về mặt cơ học, ứng suất bên trong vật liệu có thể xuất hiện và làm tăng nguy cơ hình thành vết nứt. Tuy nhiên, sự biến đổi của một mẫu khoáng vật riêng lẻ không đủ để kết luận trực tiếp về mức độ hư hỏng của toàn bộ kết cấu bê tông. Gọi V_0 là thể tích ban đầu, V_1 là thể tích sau thí nghiệm và m là khối lượng mẫu. Độ giãn nở thể tích tương đối được xác định bằng công thức: ε_V = (V_1 − V_0)/V_0 × 100% Trong mô hình khảo sát đơn giản, giả sử khối lượng mẫu không thay đổi trong quá trình chiếu xạ. Khối lượng riêng trước và sau thí nghiệm lần lượt được xác định bằng: ρ_0 = m/V_0; ρ_1 = m/V_1 Các thông số khối lượng, thể tích và điều kiện thí nghiệm trong bảng do người biên soạn giả định. Mô hình không được sử dụng để đánh giá tuổi thọ hoặc mức độ an toàn thực tế của công trình hạt nhân. [Bảng 2: Số liệu giả định của ba mẫu vật liệu — Mẫu X: khối lượng 260 g, thể tích ban đầu 100 cm^3, thể tích sau thí nghiệm 106 cm^3; Mẫu Y: 390 g, 150 cm^3, 168 cm^3; Mẫu Z: 520 g, 200 cm^3, 218 cm^3. Bài toán tổ hợp xét một nhóm gồm hai mẫu X, một mẫu Y và một mẫu Z.]\n\nBa mẫu được khảo sát độc lập trong những điều kiện thí nghiệm giả định khác nhau. Các phép tính chỉ nhằm đánh giá biến đổi thể tích và khối lượng riêng trung bình. Khi xét một nhóm mẫu, giả sử thể tích và khối lượng của nhóm bằng tổng thể tích và khối lượng của các mẫu thành phần.\n\nNguồn tham khảo: Tia Sáng: “Cơ chế suy thoái do bức xạ ở tường chắn sinh học bê tông trong lò phản ứng nước nhẹ” (28/12/2020). https://tiasang.com.vn/co-che-suy-thoai-do-buc-xa-o-tuong-chan-sinh-hoc-be-tong-trong-lo-phan-ung-nuoc-nhe-4972240.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "8,73% và 2,39 g/cm^3."
+    },
+    {
+     "label": "B",
+     "text": "8,25% và 2,39 g/cm^3."
+    },
+    {
+     "label": "C",
+     "text": "9,00% và 2,36 g/cm^3."
+    },
+    {
+     "label": "D",
+     "text": "8,73% và 2,60 g/cm^3."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhận định nào sau đây phù hợp nhất với nội dung ngữ liệu?",
+   "code": "DRIVE50DE26KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 MẠNG QUAN TRẮC BỨC XẠ MÔI TRƯỜNG VÀ XỬ LÍ DỮ LIỆU SUẤT LIỀU GAMMA Việc theo dõi bức xạ môi trường liên tục giúp các cơ quan chuyên môn phát hiện những biến động bất thường và thu thập dữ liệu phục vụ đánh giá tình trạng môi trường. Trong khuôn khổ hợp tác giữa Liên minh châu Âu và các nước ASEAN, Việt Nam đã đưa vào sử dụng thêm mạng lưới thiết bị quan trắc bức xạ tự động, cho phép truyền dữ liệu về trung tâm xử lí và chia sẻ thông tin với mạng lưới khu vực. Một đại lượng thường được theo dõi tại các trạm quan trắc là suất liều gamma. Đại lượng này đặc trưng cho mức liều bức xạ ghi nhận trong một đơn vị thời gian. Suất liều có thể thay đổi theo địa điểm, điều kiện môi trường và đặc điểm của nguồn bức xạ. Sự gia tăng của suất liều không tự động chứng minh rằng đã xảy ra sự cố hạt nhân. Để minh họa quá trình xử lí dữ liệu, xét hai trạm quan trắc giả định A và B. Mỗi thiết bị có một độ lệch cố định và một hệ số hiệu chỉnh riêng. Gọi R là suất liều hiển thị ban đầu, b là độ lệch cố định và k là hệ số hiệu chỉnh. Suất liều sau hiệu chỉnh được tính theo mô hình: Ḣ = k(R − b) Gọi Ḣ_0 là suất liều nền tham chiếu riêng của mỗi trạm. Suất liều vượt nền được xác định bằng phần chênh lệch dương giữa suất liều sau hiệu chỉnh và suất liều nền: Ḣ_v = max(0; Ḣ − Ḣ_0) Nếu suất liều không đổi trong khoảng thời gian t thì liều tích lũy và liều vượt nền tích lũy tương ứng được xác định bằng: H = Ḣt; H_v = Ḣ_v·t Số liệu quan trắc, hệ số hiệu chỉnh, suất liều nền, quy tắc đánh dấu và giá trị mục tiêu đều do người biên soạn giả định. Chúng không phải dữ liệu của mạng EU-ASEANTOM hoặc tiêu chuẩn đánh giá an toàn bức xạ. [Bảng 3: Dữ liệu giả định của hai trạm. Trạm A có b_A = 20 nSv/h, k_A = 1,25, Ḣ_0A = 100 nSv/h. Trạm B có b_B = 10 nSv/h, k_B = 1,50, Ḣ_0B = 150 nSv/h. Quy tắc đánh dấu dữ liệu giả định: suất liều vượt nền phải đạt ít nhất 75 nSv/h liên tục trong ít nhất 2 h. Bài toán kiểm tra ngược sử dụng suất liều trung bình toàn mạng mục tiêu là 200 nSv/h. Các khoảng thời gian — I: thời lượng 2 h, R_A 120 nSv/h, R_B 140 nSv/h; II: 3 h, R_A 180, R_B 120; III: 1 h, R_A 260, R_B 210; IV: 2 h, R_A 140, R_B 160.]\n\nCác khoảng thời gian trong bảng diễn ra liên tiếp và không chồng lấn. Giả sử suất liều hiển thị không thay đổi trong từng khoảng. Suất liều trung bình toàn mạng được xác định bằng tổng liều tích lũy của hai trạm chia cho tổng thời lượng quan trắc của cả hai trạm. Quy tắc đánh dấu dữ liệu chỉ phục vụ bài tập, không phải ngưỡng cảnh báo an toàn bức xạ trong thực tế.\n\nNguồn tham khảo: Tia Sáng: “Thêm mạng quan trắc cảnh báo sớm bức xạ môi trường” (20/5/2026). https://tiasang.com.vn/them-mang-quan-trac-canh-bao-som-buc-xa-moi-truong-5075673.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Suất liều hiển thị ban đầu luôn bằng suất liều sau hiệu chỉnh."
+    },
+    {
+     "label": "B",
+     "text": "Hai trạm quan trắc khác nhau bắt buộc phải có cùng suất liều nền."
+    },
+    {
+     "label": "C",
+     "text": "Sự gia tăng suất liều là thông tin cần được phân tích thêm trước khi kết luận nguyên nhân."
+    },
+    {
+     "label": "D",
+     "text": "Liều tích lũy chỉ phụ thuộc vào suất liều, không phụ thuộc vào thời gian quan trắc."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Suất liều sau hiệu chỉnh tại trạm B trong khoảng thời gian I bằng bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 MẠNG QUAN TRẮC BỨC XẠ MÔI TRƯỜNG VÀ XỬ LÍ DỮ LIỆU SUẤT LIỀU GAMMA Việc theo dõi bức xạ môi trường liên tục giúp các cơ quan chuyên môn phát hiện những biến động bất thường và thu thập dữ liệu phục vụ đánh giá tình trạng môi trường. Trong khuôn khổ hợp tác giữa Liên minh châu Âu và các nước ASEAN, Việt Nam đã đưa vào sử dụng thêm mạng lưới thiết bị quan trắc bức xạ tự động, cho phép truyền dữ liệu về trung tâm xử lí và chia sẻ thông tin với mạng lưới khu vực. Một đại lượng thường được theo dõi tại các trạm quan trắc là suất liều gamma. Đại lượng này đặc trưng cho mức liều bức xạ ghi nhận trong một đơn vị thời gian. Suất liều có thể thay đổi theo địa điểm, điều kiện môi trường và đặc điểm của nguồn bức xạ. Sự gia tăng của suất liều không tự động chứng minh rằng đã xảy ra sự cố hạt nhân. Để minh họa quá trình xử lí dữ liệu, xét hai trạm quan trắc giả định A và B. Mỗi thiết bị có một độ lệch cố định và một hệ số hiệu chỉnh riêng. Gọi R là suất liều hiển thị ban đầu, b là độ lệch cố định và k là hệ số hiệu chỉnh. Suất liều sau hiệu chỉnh được tính theo mô hình: Ḣ = k(R − b) Gọi Ḣ_0 là suất liều nền tham chiếu riêng của mỗi trạm. Suất liều vượt nền được xác định bằng phần chênh lệch dương giữa suất liều sau hiệu chỉnh và suất liều nền: Ḣ_v = max(0; Ḣ − Ḣ_0) Nếu suất liều không đổi trong khoảng thời gian t thì liều tích lũy và liều vượt nền tích lũy tương ứng được xác định bằng: H = Ḣt; H_v = Ḣ_v·t Số liệu quan trắc, hệ số hiệu chỉnh, suất liều nền, quy tắc đánh dấu và giá trị mục tiêu đều do người biên soạn giả định. Chúng không phải dữ liệu của mạng EU-ASEANTOM hoặc tiêu chuẩn đánh giá an toàn bức xạ. [Bảng 3: Dữ liệu giả định của hai trạm. Trạm A có b_A = 20 nSv/h, k_A = 1,25, Ḣ_0A = 100 nSv/h. Trạm B có b_B = 10 nSv/h, k_B = 1,50, Ḣ_0B = 150 nSv/h. Quy tắc đánh dấu dữ liệu giả định: suất liều vượt nền phải đạt ít nhất 75 nSv/h liên tục trong ít nhất 2 h. Bài toán kiểm tra ngược sử dụng suất liều trung bình toàn mạng mục tiêu là 200 nSv/h. Các khoảng thời gian — I: thời lượng 2 h, R_A 120 nSv/h, R_B 140 nSv/h; II: 3 h, R_A 180, R_B 120; III: 1 h, R_A 260, R_B 210; IV: 2 h, R_A 140, R_B 160.]\n\nCác khoảng thời gian trong bảng diễn ra liên tiếp và không chồng lấn. Giả sử suất liều hiển thị không thay đổi trong từng khoảng. Suất liều trung bình toàn mạng được xác định bằng tổng liều tích lũy của hai trạm chia cho tổng thời lượng quan trắc của cả hai trạm. Quy tắc đánh dấu dữ liệu chỉ phục vụ bài tập, không phải ngưỡng cảnh báo an toàn bức xạ trong thực tế.\n\nNguồn tham khảo: Tia Sáng: “Thêm mạng quan trắc cảnh báo sớm bức xạ môi trường” (20/5/2026). https://tiasang.com.vn/them-mang-quan-trac-canh-bao-som-buc-xa-moi-truong-5075673.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "140 nSv/h."
+    },
+    {
+     "label": "B",
+     "text": "210 nSv/h."
+    },
+    {
+     "label": "C",
+     "text": "45 nSv/h."
+    },
+    {
+     "label": "D",
+     "text": "195 nSv/h."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn so sánh tổng liều vượt nền tích lũy tại hai trạm A và B trong toàn bộ thời gian quan trắc, thay vì so sánh trực tiếp các giá trị suất liều hiển thị. Tổng liều vượt nền tích lũy tại trạm A lớn hơn tại trạm B bao nhiêu phần trăm? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 MẠNG QUAN TRẮC BỨC XẠ MÔI TRƯỜNG VÀ XỬ LÍ DỮ LIỆU SUẤT LIỀU GAMMA Việc theo dõi bức xạ môi trường liên tục giúp các cơ quan chuyên môn phát hiện những biến động bất thường và thu thập dữ liệu phục vụ đánh giá tình trạng môi trường. Trong khuôn khổ hợp tác giữa Liên minh châu Âu và các nước ASEAN, Việt Nam đã đưa vào sử dụng thêm mạng lưới thiết bị quan trắc bức xạ tự động, cho phép truyền dữ liệu về trung tâm xử lí và chia sẻ thông tin với mạng lưới khu vực. Một đại lượng thường được theo dõi tại các trạm quan trắc là suất liều gamma. Đại lượng này đặc trưng cho mức liều bức xạ ghi nhận trong một đơn vị thời gian. Suất liều có thể thay đổi theo địa điểm, điều kiện môi trường và đặc điểm của nguồn bức xạ. Sự gia tăng của suất liều không tự động chứng minh rằng đã xảy ra sự cố hạt nhân. Để minh họa quá trình xử lí dữ liệu, xét hai trạm quan trắc giả định A và B. Mỗi thiết bị có một độ lệch cố định và một hệ số hiệu chỉnh riêng. Gọi R là suất liều hiển thị ban đầu, b là độ lệch cố định và k là hệ số hiệu chỉnh. Suất liều sau hiệu chỉnh được tính theo mô hình: Ḣ = k(R − b) Gọi Ḣ_0 là suất liều nền tham chiếu riêng của mỗi trạm. Suất liều vượt nền được xác định bằng phần chênh lệch dương giữa suất liều sau hiệu chỉnh và suất liều nền: Ḣ_v = max(0; Ḣ − Ḣ_0) Nếu suất liều không đổi trong khoảng thời gian t thì liều tích lũy và liều vượt nền tích lũy tương ứng được xác định bằng: H = Ḣt; H_v = Ḣ_v·t Số liệu quan trắc, hệ số hiệu chỉnh, suất liều nền, quy tắc đánh dấu và giá trị mục tiêu đều do người biên soạn giả định. Chúng không phải dữ liệu của mạng EU-ASEANTOM hoặc tiêu chuẩn đánh giá an toàn bức xạ. [Bảng 3: Dữ liệu giả định của hai trạm. Trạm A có b_A = 20 nSv/h, k_A = 1,25, Ḣ_0A = 100 nSv/h. Trạm B có b_B = 10 nSv/h, k_B = 1,50, Ḣ_0B = 150 nSv/h. Quy tắc đánh dấu dữ liệu giả định: suất liều vượt nền phải đạt ít nhất 75 nSv/h liên tục trong ít nhất 2 h. Bài toán kiểm tra ngược sử dụng suất liều trung bình toàn mạng mục tiêu là 200 nSv/h. Các khoảng thời gian — I: thời lượng 2 h, R_A 120 nSv/h, R_B 140 nSv/h; II: 3 h, R_A 180, R_B 120; III: 1 h, R_A 260, R_B 210; IV: 2 h, R_A 140, R_B 160.]\n\nCác khoảng thời gian trong bảng diễn ra liên tiếp và không chồng lấn. Giả sử suất liều hiển thị không thay đổi trong từng khoảng. Suất liều trung bình toàn mạng được xác định bằng tổng liều tích lũy của hai trạm chia cho tổng thời lượng quan trắc của cả hai trạm. Quy tắc đánh dấu dữ liệu chỉ phục vụ bài tập, không phải ngưỡng cảnh báo an toàn bức xạ trong thực tế.\n\nNguồn tham khảo: Tia Sáng: “Thêm mạng quan trắc cảnh báo sớm bức xạ môi trường” (20/5/2026). https://tiasang.com.vn/them-mang-quan-trac-canh-bao-som-buc-xa-moi-truong-5075673.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "49,43%."
+    },
+    {
+     "label": "B",
+     "text": "33,08%."
+    },
+    {
+     "label": "C",
+     "text": "11,31%."
+    },
+    {
+     "label": "D",
+     "text": "149,43%."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Trung tâm xử lí áp dụng quy tắc đánh dấu dữ liệu được mô tả tại Bảng 3. Một chuỗi thời gian đạt ngưỡng được tính từ thời điểm suất liều vượt nền bắt đầu đạt ngưỡng cho đến khi giảm xuống dưới ngưỡng. Đối với chuỗi đạt yêu cầu về thời lượng, xét toàn bộ dữ liệu của chuỗi, kể cả phần thời gian trước khi đủ thời lượng tối thiểu để xác nhận đánh dấu. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 MẠNG QUAN TRẮC BỨC XẠ MÔI TRƯỜNG VÀ XỬ LÍ DỮ LIỆU SUẤT LIỀU GAMMA Việc theo dõi bức xạ môi trường liên tục giúp các cơ quan chuyên môn phát hiện những biến động bất thường và thu thập dữ liệu phục vụ đánh giá tình trạng môi trường. Trong khuôn khổ hợp tác giữa Liên minh châu Âu và các nước ASEAN, Việt Nam đã đưa vào sử dụng thêm mạng lưới thiết bị quan trắc bức xạ tự động, cho phép truyền dữ liệu về trung tâm xử lí và chia sẻ thông tin với mạng lưới khu vực. Một đại lượng thường được theo dõi tại các trạm quan trắc là suất liều gamma. Đại lượng này đặc trưng cho mức liều bức xạ ghi nhận trong một đơn vị thời gian. Suất liều có thể thay đổi theo địa điểm, điều kiện môi trường và đặc điểm của nguồn bức xạ. Sự gia tăng của suất liều không tự động chứng minh rằng đã xảy ra sự cố hạt nhân. Để minh họa quá trình xử lí dữ liệu, xét hai trạm quan trắc giả định A và B. Mỗi thiết bị có một độ lệch cố định và một hệ số hiệu chỉnh riêng. Gọi R là suất liều hiển thị ban đầu, b là độ lệch cố định và k là hệ số hiệu chỉnh. Suất liều sau hiệu chỉnh được tính theo mô hình: Ḣ = k(R − b) Gọi Ḣ_0 là suất liều nền tham chiếu riêng của mỗi trạm. Suất liều vượt nền được xác định bằng phần chênh lệch dương giữa suất liều sau hiệu chỉnh và suất liều nền: Ḣ_v = max(0; Ḣ − Ḣ_0) Nếu suất liều không đổi trong khoảng thời gian t thì liều tích lũy và liều vượt nền tích lũy tương ứng được xác định bằng: H = Ḣt; H_v = Ḣ_v·t Số liệu quan trắc, hệ số hiệu chỉnh, suất liều nền, quy tắc đánh dấu và giá trị mục tiêu đều do người biên soạn giả định. Chúng không phải dữ liệu của mạng EU-ASEANTOM hoặc tiêu chuẩn đánh giá an toàn bức xạ. [Bảng 3: Dữ liệu giả định của hai trạm. Trạm A có b_A = 20 nSv/h, k_A = 1,25, Ḣ_0A = 100 nSv/h. Trạm B có b_B = 10 nSv/h, k_B = 1,50, Ḣ_0B = 150 nSv/h. Quy tắc đánh dấu dữ liệu giả định: suất liều vượt nền phải đạt ít nhất 75 nSv/h liên tục trong ít nhất 2 h. Bài toán kiểm tra ngược sử dụng suất liều trung bình toàn mạng mục tiêu là 200 nSv/h. Các khoảng thời gian — I: thời lượng 2 h, R_A 120 nSv/h, R_B 140 nSv/h; II: 3 h, R_A 180, R_B 120; III: 1 h, R_A 260, R_B 210; IV: 2 h, R_A 140, R_B 160.]\n\nCác khoảng thời gian trong bảng diễn ra liên tiếp và không chồng lấn. Giả sử suất liều hiển thị không thay đổi trong từng khoảng. Suất liều trung bình toàn mạng được xác định bằng tổng liều tích lũy của hai trạm chia cho tổng thời lượng quan trắc của cả hai trạm. Quy tắc đánh dấu dữ liệu chỉ phục vụ bài tập, không phải ngưỡng cảnh báo an toàn bức xạ trong thực tế.\n\nNguồn tham khảo: Tia Sáng: “Thêm mạng quan trắc cảnh báo sớm bức xạ môi trường” (20/5/2026). https://tiasang.com.vn/them-mang-quan-trac-canh-bao-som-buc-xa-moi-truong-5075673.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Tại trạm A, chuỗi thời gian liên tục có suất liều vượt nền đạt ngưỡng kéo dài 4 h.",
+    "Tại trạm B, không có chuỗi thời gian nào đủ điều kiện đánh dấu do khoảng thời gian III chỉ kéo dài 1 h.",
+    "Tổng liều vượt nền tích lũy trong chuỗi được đánh dấu tại trạm A lớn hơn tại trạm B đúng 200 nSv.",
+    "Trạm B đủ điều kiện xác nhận đánh dấu sớm hơn trạm A đúng 3 h."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một phép mô phỏng kiểm tra ngược, nhóm nghiên cứu giữ nguyên toàn bộ dữ liệu của Bảng 3, ngoại trừ suất liều hiển thị của trạm B trong khoảng thời gian III. Nhóm muốn suất liều trung bình toàn mạng sau hiệu chỉnh, chưa trừ suất liều nền, đạt đúng giá trị mục tiêu quy định trong Bảng 3. Suất liều hiển thị của trạm B trong khoảng thời gian III phải tăng thêm bao nhiêu so với giá trị ban đầu trong bảng? Làm tròn kết quả đến hai chữ số sau dấu phẩy.",
+   "code": "DRIVE50DE26KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 MẠNG QUAN TRẮC BỨC XẠ MÔI TRƯỜNG VÀ XỬ LÍ DỮ LIỆU SUẤT LIỀU GAMMA Việc theo dõi bức xạ môi trường liên tục giúp các cơ quan chuyên môn phát hiện những biến động bất thường và thu thập dữ liệu phục vụ đánh giá tình trạng môi trường. Trong khuôn khổ hợp tác giữa Liên minh châu Âu và các nước ASEAN, Việt Nam đã đưa vào sử dụng thêm mạng lưới thiết bị quan trắc bức xạ tự động, cho phép truyền dữ liệu về trung tâm xử lí và chia sẻ thông tin với mạng lưới khu vực. Một đại lượng thường được theo dõi tại các trạm quan trắc là suất liều gamma. Đại lượng này đặc trưng cho mức liều bức xạ ghi nhận trong một đơn vị thời gian. Suất liều có thể thay đổi theo địa điểm, điều kiện môi trường và đặc điểm của nguồn bức xạ. Sự gia tăng của suất liều không tự động chứng minh rằng đã xảy ra sự cố hạt nhân. Để minh họa quá trình xử lí dữ liệu, xét hai trạm quan trắc giả định A và B. Mỗi thiết bị có một độ lệch cố định và một hệ số hiệu chỉnh riêng. Gọi R là suất liều hiển thị ban đầu, b là độ lệch cố định và k là hệ số hiệu chỉnh. Suất liều sau hiệu chỉnh được tính theo mô hình: Ḣ = k(R − b) Gọi Ḣ_0 là suất liều nền tham chiếu riêng của mỗi trạm. Suất liều vượt nền được xác định bằng phần chênh lệch dương giữa suất liều sau hiệu chỉnh và suất liều nền: Ḣ_v = max(0; Ḣ − Ḣ_0) Nếu suất liều không đổi trong khoảng thời gian t thì liều tích lũy và liều vượt nền tích lũy tương ứng được xác định bằng: H = Ḣt; H_v = Ḣ_v·t Số liệu quan trắc, hệ số hiệu chỉnh, suất liều nền, quy tắc đánh dấu và giá trị mục tiêu đều do người biên soạn giả định. Chúng không phải dữ liệu của mạng EU-ASEANTOM hoặc tiêu chuẩn đánh giá an toàn bức xạ. [Bảng 3: Dữ liệu giả định của hai trạm. Trạm A có b_A = 20 nSv/h, k_A = 1,25, Ḣ_0A = 100 nSv/h. Trạm B có b_B = 10 nSv/h, k_B = 1,50, Ḣ_0B = 150 nSv/h. Quy tắc đánh dấu dữ liệu giả định: suất liều vượt nền phải đạt ít nhất 75 nSv/h liên tục trong ít nhất 2 h. Bài toán kiểm tra ngược sử dụng suất liều trung bình toàn mạng mục tiêu là 200 nSv/h. Các khoảng thời gian — I: thời lượng 2 h, R_A 120 nSv/h, R_B 140 nSv/h; II: 3 h, R_A 180, R_B 120; III: 1 h, R_A 260, R_B 210; IV: 2 h, R_A 140, R_B 160.]\n\nCác khoảng thời gian trong bảng diễn ra liên tiếp và không chồng lấn. Giả sử suất liều hiển thị không thay đổi trong từng khoảng. Suất liều trung bình toàn mạng được xác định bằng tổng liều tích lũy của hai trạm chia cho tổng thời lượng quan trắc của cả hai trạm. Quy tắc đánh dấu dữ liệu chỉ phục vụ bài tập, không phải ngưỡng cảnh báo an toàn bức xạ trong thực tế.\n\nNguồn tham khảo: Tia Sáng: “Thêm mạng quan trắc cảnh báo sớm bức xạ môi trường” (20/5/2026). https://tiasang.com.vn/them-mang-quan-trac-canh-bao-som-buc-xa-moi-truong-5075673.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "115,00 nSv/h."
+    },
+    {
+     "label": "B",
+     "text": "76,67 nSv/h."
+    },
+    {
+     "label": "C",
+     "text": "86,67 nSv/h."
+    },
+    {
+     "label": "D",
+     "text": "286,67 nSv/h."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo cơ chế được mô tả, nhận định nào giải thích đúng nhất việc Penicillin-PPG chỉ có tác dụng kháng khuẩn sau khi chiếu ánh sáng xanh?",
+   "code": "DRIVE50DE26KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 KHÁNG SINH ĐƯỢC KÍCH HOẠT BẰNG ÁNH SÁNG XANH Việc sử dụng kháng sinh rộng rãi khiến một phần dược chất dư thừa đi vào nguồn nước, tạo áp lực chọn lọc thuận lợi cho sự xuất hiện và lan rộng của vi khuẩn kháng thuốc. Để hạn chế tác động ngoài mục tiêu, một nhóm nghiên cứu tại Đại học Groningen (Hà Lan) phát triển tiền dược Penicillin-PPG. Phân tử này được tạo bằng cách liên kết một thành phần có nguồn gốc từ coumarin với penicillin – chất kháng sinh có khả năng tiêu diệt vi khuẩn bằng cách phá hủy vách tế bào. Khi nhóm coumarin còn gắn với penicillin, phân tử ở trạng thái chưa hoạt hóa và chưa thể hiện tác dụng kháng khuẩn như penicillin tự do. Khi được chiếu ánh sáng xanh, Penicillin-PPG được kích hoạt, giải phóng penicillin và có thể tiêu diệt vi khuẩn tại vùng được chiếu. Nhờ vậy, hoạt tính của thuốc có thể được điều khiển theo không gian: ánh sáng có thể chiếu từ bên ngoài nếu vùng nhiễm khuẩn không nằm quá sâu, hoặc được truyền vào bên trong cơ thể thông qua ống nội soi. Cách tiếp cận này hướng tới điều trị nhiễm khuẩn tại chỗ, giảm lượng kháng sinh hoạt động ngoài vùng cần điều trị. Tuy nhiên, không thể suy ra rằng mọi vị trí trong cơ thể đều tiếp cận được ánh sáng xanh từ bên ngoài. Để xử lí định lượng, đề bài quy ước quá trình tách nhóm bảo vệ là phản ứng sơ đồ theo tỉ lệ mol 1:1; mỗi mol tiền dược bị tách nhóm tạo một mol penicillin tự do. Với photon, năng lượng được tính theo E = hc/λ, trong đó h = 6,626×10^-34 J·s, c = 3,00×10^8 m·s^-1 và N_A = 6,022×10^23 mol^-1. Các kết quả trong bảng dưới đây là mô phỏng cho bốn mẫu khảo sát; nồng độ còn lại là nồng độ tiền dược chưa bị hoạt hóa sau chiếu sáng, còn hiệu suất hoạt hóa được xác định từ mức giảm nồng độ. P−PPG + hν → P + PPG Phương trình P–PPG là sơ đồ giản lược theo quy ước của đề. [Bảng 1: Số liệu mô phỏng về sự hoạt hóa tiền dược Penicillin-PPG dưới ánh sáng xanh — Mẫu P: bước sóng 450 nm, nồng độ ban đầu 0,80 mmol/L, nồng độ còn lại 0,20 mmol/L, thể tích mẫu 20 mL, thời gian chiếu 5 phút, hiệu suất hoạt hóa 75%; Mẫu Q: 470 nm, 1,00 mmol/L, 0,25 mmol/L, 20 mL, 5 phút, 75%; Mẫu R: 490 nm, 0,80 mmol/L, 0,48 mmol/L, 20 mL, 5 phút, 40%; Mẫu S: 450 nm, 1,20 mmol/L, 0,30 mmol/L, 25 mL, 8 phút, 75%.]\n\n[Hình 1: Biểu đồ cột so sánh thời gian chiếu của các mẫu (trục tung: thời gian chiếu, phút) — P: 5 phút; Q: 5 phút; R: 5 phút; S: 8 phút.]\n\nNguồn tham khảo: Tia Sáng: “Thuốc kháng sinh chỉ tiêu diệt vi khuẩn khi được kích hoạt bằng ánh sáng xanh” (20/6/2025). https://tiasang.com.vn/thuoc-khang-sinh-chi-tieu-diet-vi-khuan-khi-duoc-kich-hoat-bang-anh-sang-xanh-5013138.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhóm coumarin còn gắn giữ penicillin ở trạng thái chưa hoạt hóa; ánh sáng làm tách nhóm này để giải phóng penicillin."
+    },
+    {
+     "label": "B",
+     "text": "Coumarin trực tiếp phá hủy vách tế bào vi khuẩn, còn penicillin chỉ có vai trò hấp thụ ánh sáng."
+    },
+    {
+     "label": "C",
+     "text": "Penicillin-PPG tự phân hủy hoàn toàn trong bóng tối, ánh sáng chỉ làm tăng tốc độ khuếch tán của sản phẩm."
+    },
+    {
+     "label": "D",
+     "text": "Ánh sáng xanh tổng hợp thêm phân tử penicillin từ nước nên làm tăng nồng độ kháng sinh."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Năng lượng của một mol photon có bước sóng 450 nm xấp xỉ bằng bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 KHÁNG SINH ĐƯỢC KÍCH HOẠT BẰNG ÁNH SÁNG XANH Việc sử dụng kháng sinh rộng rãi khiến một phần dược chất dư thừa đi vào nguồn nước, tạo áp lực chọn lọc thuận lợi cho sự xuất hiện và lan rộng của vi khuẩn kháng thuốc. Để hạn chế tác động ngoài mục tiêu, một nhóm nghiên cứu tại Đại học Groningen (Hà Lan) phát triển tiền dược Penicillin-PPG. Phân tử này được tạo bằng cách liên kết một thành phần có nguồn gốc từ coumarin với penicillin – chất kháng sinh có khả năng tiêu diệt vi khuẩn bằng cách phá hủy vách tế bào. Khi nhóm coumarin còn gắn với penicillin, phân tử ở trạng thái chưa hoạt hóa và chưa thể hiện tác dụng kháng khuẩn như penicillin tự do. Khi được chiếu ánh sáng xanh, Penicillin-PPG được kích hoạt, giải phóng penicillin và có thể tiêu diệt vi khuẩn tại vùng được chiếu. Nhờ vậy, hoạt tính của thuốc có thể được điều khiển theo không gian: ánh sáng có thể chiếu từ bên ngoài nếu vùng nhiễm khuẩn không nằm quá sâu, hoặc được truyền vào bên trong cơ thể thông qua ống nội soi. Cách tiếp cận này hướng tới điều trị nhiễm khuẩn tại chỗ, giảm lượng kháng sinh hoạt động ngoài vùng cần điều trị. Tuy nhiên, không thể suy ra rằng mọi vị trí trong cơ thể đều tiếp cận được ánh sáng xanh từ bên ngoài. Để xử lí định lượng, đề bài quy ước quá trình tách nhóm bảo vệ là phản ứng sơ đồ theo tỉ lệ mol 1:1; mỗi mol tiền dược bị tách nhóm tạo một mol penicillin tự do. Với photon, năng lượng được tính theo E = hc/λ, trong đó h = 6,626×10^-34 J·s, c = 3,00×10^8 m·s^-1 và N_A = 6,022×10^23 mol^-1. Các kết quả trong bảng dưới đây là mô phỏng cho bốn mẫu khảo sát; nồng độ còn lại là nồng độ tiền dược chưa bị hoạt hóa sau chiếu sáng, còn hiệu suất hoạt hóa được xác định từ mức giảm nồng độ. P−PPG + hν → P + PPG Phương trình P–PPG là sơ đồ giản lược theo quy ước của đề. [Bảng 1: Số liệu mô phỏng về sự hoạt hóa tiền dược Penicillin-PPG dưới ánh sáng xanh — Mẫu P: bước sóng 450 nm, nồng độ ban đầu 0,80 mmol/L, nồng độ còn lại 0,20 mmol/L, thể tích mẫu 20 mL, thời gian chiếu 5 phút, hiệu suất hoạt hóa 75%; Mẫu Q: 470 nm, 1,00 mmol/L, 0,25 mmol/L, 20 mL, 5 phút, 75%; Mẫu R: 490 nm, 0,80 mmol/L, 0,48 mmol/L, 20 mL, 5 phút, 40%; Mẫu S: 450 nm, 1,20 mmol/L, 0,30 mmol/L, 25 mL, 8 phút, 75%.]\n\n[Hình 1: Biểu đồ cột so sánh thời gian chiếu của các mẫu (trục tung: thời gian chiếu, phút) — P: 5 phút; Q: 5 phút; R: 5 phút; S: 8 phút.]\n\nNguồn tham khảo: Tia Sáng: “Thuốc kháng sinh chỉ tiêu diệt vi khuẩn khi được kích hoạt bằng ánh sáng xanh” (20/6/2025). https://tiasang.com.vn/thuoc-khang-sinh-chi-tieu-diet-vi-khuan-khi-duoc-kich-hoat-bang-anh-sang-xanh-5013138.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "177 kJ/mol"
+    },
+    {
+     "label": "B",
+     "text": "212 kJ/mol"
+    },
+    {
+     "label": "C",
+     "text": "266 kJ/mol"
+    },
+    {
+     "label": "D",
+     "text": "399 kJ/mol"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào cơ chế hoạt hóa và số liệu ở Bảng 1, hãy xác định tính đúng hoặc sai của các phát biểu sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 KHÁNG SINH ĐƯỢC KÍCH HOẠT BẰNG ÁNH SÁNG XANH Việc sử dụng kháng sinh rộng rãi khiến một phần dược chất dư thừa đi vào nguồn nước, tạo áp lực chọn lọc thuận lợi cho sự xuất hiện và lan rộng của vi khuẩn kháng thuốc. Để hạn chế tác động ngoài mục tiêu, một nhóm nghiên cứu tại Đại học Groningen (Hà Lan) phát triển tiền dược Penicillin-PPG. Phân tử này được tạo bằng cách liên kết một thành phần có nguồn gốc từ coumarin với penicillin – chất kháng sinh có khả năng tiêu diệt vi khuẩn bằng cách phá hủy vách tế bào. Khi nhóm coumarin còn gắn với penicillin, phân tử ở trạng thái chưa hoạt hóa và chưa thể hiện tác dụng kháng khuẩn như penicillin tự do. Khi được chiếu ánh sáng xanh, Penicillin-PPG được kích hoạt, giải phóng penicillin và có thể tiêu diệt vi khuẩn tại vùng được chiếu. Nhờ vậy, hoạt tính của thuốc có thể được điều khiển theo không gian: ánh sáng có thể chiếu từ bên ngoài nếu vùng nhiễm khuẩn không nằm quá sâu, hoặc được truyền vào bên trong cơ thể thông qua ống nội soi. Cách tiếp cận này hướng tới điều trị nhiễm khuẩn tại chỗ, giảm lượng kháng sinh hoạt động ngoài vùng cần điều trị. Tuy nhiên, không thể suy ra rằng mọi vị trí trong cơ thể đều tiếp cận được ánh sáng xanh từ bên ngoài. Để xử lí định lượng, đề bài quy ước quá trình tách nhóm bảo vệ là phản ứng sơ đồ theo tỉ lệ mol 1:1; mỗi mol tiền dược bị tách nhóm tạo một mol penicillin tự do. Với photon, năng lượng được tính theo E = hc/λ, trong đó h = 6,626×10^-34 J·s, c = 3,00×10^8 m·s^-1 và N_A = 6,022×10^23 mol^-1. Các kết quả trong bảng dưới đây là mô phỏng cho bốn mẫu khảo sát; nồng độ còn lại là nồng độ tiền dược chưa bị hoạt hóa sau chiếu sáng, còn hiệu suất hoạt hóa được xác định từ mức giảm nồng độ. P−PPG + hν → P + PPG Phương trình P–PPG là sơ đồ giản lược theo quy ước của đề. [Bảng 1: Số liệu mô phỏng về sự hoạt hóa tiền dược Penicillin-PPG dưới ánh sáng xanh — Mẫu P: bước sóng 450 nm, nồng độ ban đầu 0,80 mmol/L, nồng độ còn lại 0,20 mmol/L, thể tích mẫu 20 mL, thời gian chiếu 5 phút, hiệu suất hoạt hóa 75%; Mẫu Q: 470 nm, 1,00 mmol/L, 0,25 mmol/L, 20 mL, 5 phút, 75%; Mẫu R: 490 nm, 0,80 mmol/L, 0,48 mmol/L, 20 mL, 5 phút, 40%; Mẫu S: 450 nm, 1,20 mmol/L, 0,30 mmol/L, 25 mL, 8 phút, 75%.]\n\n[Hình 1: Biểu đồ cột so sánh thời gian chiếu của các mẫu (trục tung: thời gian chiếu, phút) — P: 5 phút; Q: 5 phút; R: 5 phút; S: 8 phút.]\n\nNguồn tham khảo: Tia Sáng: “Thuốc kháng sinh chỉ tiêu diệt vi khuẩn khi được kích hoạt bằng ánh sáng xanh” (20/6/2025). https://tiasang.com.vn/thuoc-khang-sinh-chi-tieu-diet-vi-khuan-khi-duoc-kich-hoat-bang-anh-sang-xanh-5013138.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Penicillin-PPG ở trạng thái chưa hoạt hóa khi nhóm coumarin vẫn còn liên kết với penicillin.",
+    "Photon có bước sóng 490 nm mang năng lượng lớn hơn photon có bước sóng 450 nm.",
+    "Ở mẫu P, có 75% lượng tiền dược ban đầu được hoạt hóa.",
+    "Bài báo khẳng định ánh sáng xanh chiếu từ bên ngoài có thể kích hoạt thuốc ở mọi vị trí trong cơ thể, kể cả các mô nằm sâu."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẫu S, giả sử mỗi mol tiền dược được hoạt hóa tạo một mol penicillin tự do. Số mol penicillin được giải phóng trong toàn bộ mẫu là bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 KHÁNG SINH ĐƯỢC KÍCH HOẠT BẰNG ÁNH SÁNG XANH Việc sử dụng kháng sinh rộng rãi khiến một phần dược chất dư thừa đi vào nguồn nước, tạo áp lực chọn lọc thuận lợi cho sự xuất hiện và lan rộng của vi khuẩn kháng thuốc. Để hạn chế tác động ngoài mục tiêu, một nhóm nghiên cứu tại Đại học Groningen (Hà Lan) phát triển tiền dược Penicillin-PPG. Phân tử này được tạo bằng cách liên kết một thành phần có nguồn gốc từ coumarin với penicillin – chất kháng sinh có khả năng tiêu diệt vi khuẩn bằng cách phá hủy vách tế bào. Khi nhóm coumarin còn gắn với penicillin, phân tử ở trạng thái chưa hoạt hóa và chưa thể hiện tác dụng kháng khuẩn như penicillin tự do. Khi được chiếu ánh sáng xanh, Penicillin-PPG được kích hoạt, giải phóng penicillin và có thể tiêu diệt vi khuẩn tại vùng được chiếu. Nhờ vậy, hoạt tính của thuốc có thể được điều khiển theo không gian: ánh sáng có thể chiếu từ bên ngoài nếu vùng nhiễm khuẩn không nằm quá sâu, hoặc được truyền vào bên trong cơ thể thông qua ống nội soi. Cách tiếp cận này hướng tới điều trị nhiễm khuẩn tại chỗ, giảm lượng kháng sinh hoạt động ngoài vùng cần điều trị. Tuy nhiên, không thể suy ra rằng mọi vị trí trong cơ thể đều tiếp cận được ánh sáng xanh từ bên ngoài. Để xử lí định lượng, đề bài quy ước quá trình tách nhóm bảo vệ là phản ứng sơ đồ theo tỉ lệ mol 1:1; mỗi mol tiền dược bị tách nhóm tạo một mol penicillin tự do. Với photon, năng lượng được tính theo E = hc/λ, trong đó h = 6,626×10^-34 J·s, c = 3,00×10^8 m·s^-1 và N_A = 6,022×10^23 mol^-1. Các kết quả trong bảng dưới đây là mô phỏng cho bốn mẫu khảo sát; nồng độ còn lại là nồng độ tiền dược chưa bị hoạt hóa sau chiếu sáng, còn hiệu suất hoạt hóa được xác định từ mức giảm nồng độ. P−PPG + hν → P + PPG Phương trình P–PPG là sơ đồ giản lược theo quy ước của đề. [Bảng 1: Số liệu mô phỏng về sự hoạt hóa tiền dược Penicillin-PPG dưới ánh sáng xanh — Mẫu P: bước sóng 450 nm, nồng độ ban đầu 0,80 mmol/L, nồng độ còn lại 0,20 mmol/L, thể tích mẫu 20 mL, thời gian chiếu 5 phút, hiệu suất hoạt hóa 75%; Mẫu Q: 470 nm, 1,00 mmol/L, 0,25 mmol/L, 20 mL, 5 phút, 75%; Mẫu R: 490 nm, 0,80 mmol/L, 0,48 mmol/L, 20 mL, 5 phút, 40%; Mẫu S: 450 nm, 1,20 mmol/L, 0,30 mmol/L, 25 mL, 8 phút, 75%.]\n\n[Hình 1: Biểu đồ cột so sánh thời gian chiếu của các mẫu (trục tung: thời gian chiếu, phút) — P: 5 phút; Q: 5 phút; R: 5 phút; S: 8 phút.]\n\nNguồn tham khảo: Tia Sáng: “Thuốc kháng sinh chỉ tiêu diệt vi khuẩn khi được kích hoạt bằng ánh sáng xanh” (20/6/2025). https://tiasang.com.vn/thuoc-khang-sinh-chi-tieu-diet-vi-khuan-khi-duoc-kich-hoat-bang-anh-sang-xanh-5013138.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,50× 10^-6 mol"
+    },
+    {
+     "label": "B",
+     "text": "1,80× 10^-5 mol"
+    },
+    {
+     "label": "C",
+     "text": "3,00× 10^-5 mol"
+    },
+    {
+     "label": "D",
+     "text": "2,25× 10^-5 mol"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành nhận xét về mẫu R.\nỞ mẫu R, nồng độ penicillin tự do tạo thành là (1) [[1]] mmol/L; phần trăm tiền dược đã được hoạt hóa là (2) [[2]]%.",
+   "code": "DRIVE50DE26KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 KHÁNG SINH ĐƯỢC KÍCH HOẠT BẰNG ÁNH SÁNG XANH Việc sử dụng kháng sinh rộng rãi khiến một phần dược chất dư thừa đi vào nguồn nước, tạo áp lực chọn lọc thuận lợi cho sự xuất hiện và lan rộng của vi khuẩn kháng thuốc. Để hạn chế tác động ngoài mục tiêu, một nhóm nghiên cứu tại Đại học Groningen (Hà Lan) phát triển tiền dược Penicillin-PPG. Phân tử này được tạo bằng cách liên kết một thành phần có nguồn gốc từ coumarin với penicillin – chất kháng sinh có khả năng tiêu diệt vi khuẩn bằng cách phá hủy vách tế bào. Khi nhóm coumarin còn gắn với penicillin, phân tử ở trạng thái chưa hoạt hóa và chưa thể hiện tác dụng kháng khuẩn như penicillin tự do. Khi được chiếu ánh sáng xanh, Penicillin-PPG được kích hoạt, giải phóng penicillin và có thể tiêu diệt vi khuẩn tại vùng được chiếu. Nhờ vậy, hoạt tính của thuốc có thể được điều khiển theo không gian: ánh sáng có thể chiếu từ bên ngoài nếu vùng nhiễm khuẩn không nằm quá sâu, hoặc được truyền vào bên trong cơ thể thông qua ống nội soi. Cách tiếp cận này hướng tới điều trị nhiễm khuẩn tại chỗ, giảm lượng kháng sinh hoạt động ngoài vùng cần điều trị. Tuy nhiên, không thể suy ra rằng mọi vị trí trong cơ thể đều tiếp cận được ánh sáng xanh từ bên ngoài. Để xử lí định lượng, đề bài quy ước quá trình tách nhóm bảo vệ là phản ứng sơ đồ theo tỉ lệ mol 1:1; mỗi mol tiền dược bị tách nhóm tạo một mol penicillin tự do. Với photon, năng lượng được tính theo E = hc/λ, trong đó h = 6,626×10^-34 J·s, c = 3,00×10^8 m·s^-1 và N_A = 6,022×10^23 mol^-1. Các kết quả trong bảng dưới đây là mô phỏng cho bốn mẫu khảo sát; nồng độ còn lại là nồng độ tiền dược chưa bị hoạt hóa sau chiếu sáng, còn hiệu suất hoạt hóa được xác định từ mức giảm nồng độ. P−PPG + hν → P + PPG Phương trình P–PPG là sơ đồ giản lược theo quy ước của đề. [Bảng 1: Số liệu mô phỏng về sự hoạt hóa tiền dược Penicillin-PPG dưới ánh sáng xanh — Mẫu P: bước sóng 450 nm, nồng độ ban đầu 0,80 mmol/L, nồng độ còn lại 0,20 mmol/L, thể tích mẫu 20 mL, thời gian chiếu 5 phút, hiệu suất hoạt hóa 75%; Mẫu Q: 470 nm, 1,00 mmol/L, 0,25 mmol/L, 20 mL, 5 phút, 75%; Mẫu R: 490 nm, 0,80 mmol/L, 0,48 mmol/L, 20 mL, 5 phút, 40%; Mẫu S: 450 nm, 1,20 mmol/L, 0,30 mmol/L, 25 mL, 8 phút, 75%.]\n\n[Hình 1: Biểu đồ cột so sánh thời gian chiếu của các mẫu (trục tung: thời gian chiếu, phút) — P: 5 phút; Q: 5 phút; R: 5 phút; S: 8 phút.]\n\nNguồn tham khảo: Tia Sáng: “Thuốc kháng sinh chỉ tiêu diệt vi khuẩn khi được kích hoạt bằng ánh sáng xanh” (20/6/2025). https://tiasang.com.vn/thuoc-khang-sinh-chi-tieu-diet-vi-khuan-khi-duoc-kich-hoat-bang-anh-sang-xanh-5013138.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "0,32",
+    "40",
+    "0,48",
+    "60",
+    "75"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong quy trình nghiên cứu quả dứa dại, việc tinh chế Pinoresinol 4-O- beta-D-glucopyranoside và Vladinol F để làm chất đối chiếu có ý nghĩa trực tiếp nhất là gì?",
+   "code": "DRIVE50DE26KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 CHIẾT XUẤT HỢP CHẤT CÓ TIỀM NĂNG BẢO VỆ GAN TỪ QUẢ DỨA DẠI Quả dứa dại (Pandanus tonkinensis Mart. ex B Stone) là nguồn nguyên liệu thực vật được nhóm nghiên cứu của Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội khảo sát nhằm phát triển chế phẩm có tác dụng kháng viêm và hỗ trợ bảo vệ gan. Trước nghiên cứu này, thành phần hóa học và tác dụng dược lý của quả dứa dại Bắc Bộ chưa được công bố đầy đủ. Nhóm nghiên cứu đã phân lập và xác định 14 hợp chất, thuộc các nhóm lignan, neolignan, flavan, lignan glycoside, phenylpropanoic glycoside và megastigmane glycoside. Một số nhóm hợp chất có hoạt tính sinh học được quan tâm nhờ khả năng chống oxy hóa, kháng viêm và tiềm năng bảo vệ gan. Hai hợp chất Pinoresinol 4-O-beta-D-glucopyranoside và Vladinol F được chiết xuất, tinh chế để làm chất đối chiếu trong kiểm nghiệm dược liệu và chế phẩm. Quy trình điều chế cao toàn phần được xây dựng bằng cách chiết hồi lưu bột quả dứa dại khô với ethanol 40% trong 4 giờ 30 phút ở 40 độ C. Dịch chiết sau đó được cô quay chân không để thu cao lỏng, rồi cô cách thủy thành cao đặc. Kết quả kiểm nghiệm được bài báo nêu cho thấy hàm lượng mỗi chất đánh dấu trong cao đạt 1 mg/g, đáp ứng tiêu chuẩn cơ sở. Việc sử dụng chất đối chiếu giúp kiểm tra tính ổn định thành phần giữa các lô nguyên liệu, chứ không tự nó chứng minh hiệu quả điều trị trên người. Trong các phép tính dưới đây, hiệu suất cao được tính bằng khối lượng cao thu được chia cho khối lượng bột dược liệu ban đầu. Tổng khối lượng hai chất đánh dấu bằng khối lượng cao nhân với tổng nồng độ của chúng. Với hợp chất thuộc nhóm glycoside, có thể mô tả khái quát quá trình thủy phân liên kết glycoside như sau; đây là sơ đồ hóa học minh họa, không phải bước được khẳng định là đã thực hiện trong quy trình chiết hồi lưu. R−O−C6H11O5 + H2O → R−OH + C6H12O6 Bài báo công bố quy trình chiết với ethanol 40%, 4 giờ 30 phút ở 40 độ C và hàm lượng mỗi chất đánh dấu trong cao là 1 mg/g. Phương trình thủy phân glycoside chỉ là sơ đồ minh họa cho kiến thức hóa học. [Bảng 2: Số liệu mô phỏng về hiệu suất chiết và hàm lượng hai chất đánh dấu trong bốn mẻ cao dứa dại — Mẻ P: khối lượng bột khô 200 g, thể tích ethanol 40% 2,0 L, hiệu suất cao 12,0%, Pinoresinol 1,0 mg/g cao, Vladinol F 0,8 mg/g cao, tỉ số Pinoresinol/Vladinol F 1,25; Mẻ Q: 250 g, 2,5 L, 10,0%, 1,2 mg/g, 0,6 mg/g, tỉ số 2,00; Mẻ R: 300 g, 3,0 L, 11,0%, 0,9 mg/g, 0,9 mg/g, tỉ số 1,00; Mẻ S: 240 g, 2,4 L, 12,5%, 0,9 mg/g, 0,6 mg/g, tỉ số 1,50.]\n\n[Hình 2: Biểu đồ cột so sánh hiệu suất cao của các mẻ (trục tung: hiệu suất cao, %) — P: 12,0%; Q: 10,0%; R: 11,0%; S: 12,5%.]\n\nNguồn tham khảo: Tia Sáng: “Nghiên cứu chế phẩm bảo vệ gan từ cây dứa dại” (1/8/2023). https://tiasang.com.vn/nghien-cuu-che-pham-bao-ve-gan-tu-cay-dua-dai-5034437.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chứng minh hai chất này là thành phần duy nhất tạo nên tác dụng bảo vệ gan của cao dứa dại."
+    },
+    {
+     "label": "B",
+     "text": "Tạo chuẩn để nhận diện, định lượng và kiểm soát chất lượng thành phần của dược liệu hoặc chế phẩm."
+    },
+    {
+     "label": "C",
+     "text": "Chứng minh cao dứa dại có thể thay thế mọi thuốc điều trị bệnh gan ở người."
+    },
+    {
+     "label": "D",
+     "text": "Làm tăng hiệu suất chiết bằng cách chuyển toàn bộ lignan thành hai chất đánh dấu."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 2, hãy xác định tính đúng hoặc sai của các phát biểu sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 CHIẾT XUẤT HỢP CHẤT CÓ TIỀM NĂNG BẢO VỆ GAN TỪ QUẢ DỨA DẠI Quả dứa dại (Pandanus tonkinensis Mart. ex B Stone) là nguồn nguyên liệu thực vật được nhóm nghiên cứu của Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội khảo sát nhằm phát triển chế phẩm có tác dụng kháng viêm và hỗ trợ bảo vệ gan. Trước nghiên cứu này, thành phần hóa học và tác dụng dược lý của quả dứa dại Bắc Bộ chưa được công bố đầy đủ. Nhóm nghiên cứu đã phân lập và xác định 14 hợp chất, thuộc các nhóm lignan, neolignan, flavan, lignan glycoside, phenylpropanoic glycoside và megastigmane glycoside. Một số nhóm hợp chất có hoạt tính sinh học được quan tâm nhờ khả năng chống oxy hóa, kháng viêm và tiềm năng bảo vệ gan. Hai hợp chất Pinoresinol 4-O-beta-D-glucopyranoside và Vladinol F được chiết xuất, tinh chế để làm chất đối chiếu trong kiểm nghiệm dược liệu và chế phẩm. Quy trình điều chế cao toàn phần được xây dựng bằng cách chiết hồi lưu bột quả dứa dại khô với ethanol 40% trong 4 giờ 30 phút ở 40 độ C. Dịch chiết sau đó được cô quay chân không để thu cao lỏng, rồi cô cách thủy thành cao đặc. Kết quả kiểm nghiệm được bài báo nêu cho thấy hàm lượng mỗi chất đánh dấu trong cao đạt 1 mg/g, đáp ứng tiêu chuẩn cơ sở. Việc sử dụng chất đối chiếu giúp kiểm tra tính ổn định thành phần giữa các lô nguyên liệu, chứ không tự nó chứng minh hiệu quả điều trị trên người. Trong các phép tính dưới đây, hiệu suất cao được tính bằng khối lượng cao thu được chia cho khối lượng bột dược liệu ban đầu. Tổng khối lượng hai chất đánh dấu bằng khối lượng cao nhân với tổng nồng độ của chúng. Với hợp chất thuộc nhóm glycoside, có thể mô tả khái quát quá trình thủy phân liên kết glycoside như sau; đây là sơ đồ hóa học minh họa, không phải bước được khẳng định là đã thực hiện trong quy trình chiết hồi lưu. R−O−C6H11O5 + H2O → R−OH + C6H12O6 Bài báo công bố quy trình chiết với ethanol 40%, 4 giờ 30 phút ở 40 độ C và hàm lượng mỗi chất đánh dấu trong cao là 1 mg/g. Phương trình thủy phân glycoside chỉ là sơ đồ minh họa cho kiến thức hóa học. [Bảng 2: Số liệu mô phỏng về hiệu suất chiết và hàm lượng hai chất đánh dấu trong bốn mẻ cao dứa dại — Mẻ P: khối lượng bột khô 200 g, thể tích ethanol 40% 2,0 L, hiệu suất cao 12,0%, Pinoresinol 1,0 mg/g cao, Vladinol F 0,8 mg/g cao, tỉ số Pinoresinol/Vladinol F 1,25; Mẻ Q: 250 g, 2,5 L, 10,0%, 1,2 mg/g, 0,6 mg/g, tỉ số 2,00; Mẻ R: 300 g, 3,0 L, 11,0%, 0,9 mg/g, 0,9 mg/g, tỉ số 1,00; Mẻ S: 240 g, 2,4 L, 12,5%, 0,9 mg/g, 0,6 mg/g, tỉ số 1,50.]\n\n[Hình 2: Biểu đồ cột so sánh hiệu suất cao của các mẻ (trục tung: hiệu suất cao, %) — P: 12,0%; Q: 10,0%; R: 11,0%; S: 12,5%.]\n\nNguồn tham khảo: Tia Sáng: “Nghiên cứu chế phẩm bảo vệ gan từ cây dứa dại” (1/8/2023). https://tiasang.com.vn/nghien-cuu-che-pham-bao-ve-gan-tu-cay-dua-dai-5034437.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mẻ Q thu được 25,0 g cao dứa dại.",
+    "Tổng nồng độ hai chất đánh dấu trong cao của mẻ R là 1,8 mg/g.",
+    "Tổng khối lượng hai chất đánh dấu trong cao mẻ P là 48,0 mg.",
+    "Mẻ S thu được tổng khối lượng hai chất đánh dấu lớn hơn mẻ R."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mẻ R, tổng khối lượng Pinoresinol và Vladinol F có trong lượng cao thu được là bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 CHIẾT XUẤT HỢP CHẤT CÓ TIỀM NĂNG BẢO VỆ GAN TỪ QUẢ DỨA DẠI Quả dứa dại (Pandanus tonkinensis Mart. ex B Stone) là nguồn nguyên liệu thực vật được nhóm nghiên cứu của Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội khảo sát nhằm phát triển chế phẩm có tác dụng kháng viêm và hỗ trợ bảo vệ gan. Trước nghiên cứu này, thành phần hóa học và tác dụng dược lý của quả dứa dại Bắc Bộ chưa được công bố đầy đủ. Nhóm nghiên cứu đã phân lập và xác định 14 hợp chất, thuộc các nhóm lignan, neolignan, flavan, lignan glycoside, phenylpropanoic glycoside và megastigmane glycoside. Một số nhóm hợp chất có hoạt tính sinh học được quan tâm nhờ khả năng chống oxy hóa, kháng viêm và tiềm năng bảo vệ gan. Hai hợp chất Pinoresinol 4-O-beta-D-glucopyranoside và Vladinol F được chiết xuất, tinh chế để làm chất đối chiếu trong kiểm nghiệm dược liệu và chế phẩm. Quy trình điều chế cao toàn phần được xây dựng bằng cách chiết hồi lưu bột quả dứa dại khô với ethanol 40% trong 4 giờ 30 phút ở 40 độ C. Dịch chiết sau đó được cô quay chân không để thu cao lỏng, rồi cô cách thủy thành cao đặc. Kết quả kiểm nghiệm được bài báo nêu cho thấy hàm lượng mỗi chất đánh dấu trong cao đạt 1 mg/g, đáp ứng tiêu chuẩn cơ sở. Việc sử dụng chất đối chiếu giúp kiểm tra tính ổn định thành phần giữa các lô nguyên liệu, chứ không tự nó chứng minh hiệu quả điều trị trên người. Trong các phép tính dưới đây, hiệu suất cao được tính bằng khối lượng cao thu được chia cho khối lượng bột dược liệu ban đầu. Tổng khối lượng hai chất đánh dấu bằng khối lượng cao nhân với tổng nồng độ của chúng. Với hợp chất thuộc nhóm glycoside, có thể mô tả khái quát quá trình thủy phân liên kết glycoside như sau; đây là sơ đồ hóa học minh họa, không phải bước được khẳng định là đã thực hiện trong quy trình chiết hồi lưu. R−O−C6H11O5 + H2O → R−OH + C6H12O6 Bài báo công bố quy trình chiết với ethanol 40%, 4 giờ 30 phút ở 40 độ C và hàm lượng mỗi chất đánh dấu trong cao là 1 mg/g. Phương trình thủy phân glycoside chỉ là sơ đồ minh họa cho kiến thức hóa học. [Bảng 2: Số liệu mô phỏng về hiệu suất chiết và hàm lượng hai chất đánh dấu trong bốn mẻ cao dứa dại — Mẻ P: khối lượng bột khô 200 g, thể tích ethanol 40% 2,0 L, hiệu suất cao 12,0%, Pinoresinol 1,0 mg/g cao, Vladinol F 0,8 mg/g cao, tỉ số Pinoresinol/Vladinol F 1,25; Mẻ Q: 250 g, 2,5 L, 10,0%, 1,2 mg/g, 0,6 mg/g, tỉ số 2,00; Mẻ R: 300 g, 3,0 L, 11,0%, 0,9 mg/g, 0,9 mg/g, tỉ số 1,00; Mẻ S: 240 g, 2,4 L, 12,5%, 0,9 mg/g, 0,6 mg/g, tỉ số 1,50.]\n\n[Hình 2: Biểu đồ cột so sánh hiệu suất cao của các mẻ (trục tung: hiệu suất cao, %) — P: 12,0%; Q: 10,0%; R: 11,0%; S: 12,5%.]\n\nNguồn tham khảo: Tia Sáng: “Nghiên cứu chế phẩm bảo vệ gan từ cây dứa dại” (1/8/2023). https://tiasang.com.vn/nghien-cuu-che-pham-bao-ve-gan-tu-cay-dua-dai-5034437.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "59,4 mg"
+    },
+    {
+     "label": "B",
+     "text": "45,0 mg"
+    },
+    {
+     "label": "C",
+     "text": "54,0 mg"
+    },
+    {
+     "label": "D",
+     "text": "64,8 mg"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết quả tính cho mẻ Q.\nMẻ Q thu được (1) [[1]] g cao và chứa tổng cộng (2) [[2]] mg hai chất đánh dấu.",
+   "code": "DRIVE50DE26KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 CHIẾT XUẤT HỢP CHẤT CÓ TIỀM NĂNG BẢO VỆ GAN TỪ QUẢ DỨA DẠI Quả dứa dại (Pandanus tonkinensis Mart. ex B Stone) là nguồn nguyên liệu thực vật được nhóm nghiên cứu của Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội khảo sát nhằm phát triển chế phẩm có tác dụng kháng viêm và hỗ trợ bảo vệ gan. Trước nghiên cứu này, thành phần hóa học và tác dụng dược lý của quả dứa dại Bắc Bộ chưa được công bố đầy đủ. Nhóm nghiên cứu đã phân lập và xác định 14 hợp chất, thuộc các nhóm lignan, neolignan, flavan, lignan glycoside, phenylpropanoic glycoside và megastigmane glycoside. Một số nhóm hợp chất có hoạt tính sinh học được quan tâm nhờ khả năng chống oxy hóa, kháng viêm và tiềm năng bảo vệ gan. Hai hợp chất Pinoresinol 4-O-beta-D-glucopyranoside và Vladinol F được chiết xuất, tinh chế để làm chất đối chiếu trong kiểm nghiệm dược liệu và chế phẩm. Quy trình điều chế cao toàn phần được xây dựng bằng cách chiết hồi lưu bột quả dứa dại khô với ethanol 40% trong 4 giờ 30 phút ở 40 độ C. Dịch chiết sau đó được cô quay chân không để thu cao lỏng, rồi cô cách thủy thành cao đặc. Kết quả kiểm nghiệm được bài báo nêu cho thấy hàm lượng mỗi chất đánh dấu trong cao đạt 1 mg/g, đáp ứng tiêu chuẩn cơ sở. Việc sử dụng chất đối chiếu giúp kiểm tra tính ổn định thành phần giữa các lô nguyên liệu, chứ không tự nó chứng minh hiệu quả điều trị trên người. Trong các phép tính dưới đây, hiệu suất cao được tính bằng khối lượng cao thu được chia cho khối lượng bột dược liệu ban đầu. Tổng khối lượng hai chất đánh dấu bằng khối lượng cao nhân với tổng nồng độ của chúng. Với hợp chất thuộc nhóm glycoside, có thể mô tả khái quát quá trình thủy phân liên kết glycoside như sau; đây là sơ đồ hóa học minh họa, không phải bước được khẳng định là đã thực hiện trong quy trình chiết hồi lưu. R−O−C6H11O5 + H2O → R−OH + C6H12O6 Bài báo công bố quy trình chiết với ethanol 40%, 4 giờ 30 phút ở 40 độ C và hàm lượng mỗi chất đánh dấu trong cao là 1 mg/g. Phương trình thủy phân glycoside chỉ là sơ đồ minh họa cho kiến thức hóa học. [Bảng 2: Số liệu mô phỏng về hiệu suất chiết và hàm lượng hai chất đánh dấu trong bốn mẻ cao dứa dại — Mẻ P: khối lượng bột khô 200 g, thể tích ethanol 40% 2,0 L, hiệu suất cao 12,0%, Pinoresinol 1,0 mg/g cao, Vladinol F 0,8 mg/g cao, tỉ số Pinoresinol/Vladinol F 1,25; Mẻ Q: 250 g, 2,5 L, 10,0%, 1,2 mg/g, 0,6 mg/g, tỉ số 2,00; Mẻ R: 300 g, 3,0 L, 11,0%, 0,9 mg/g, 0,9 mg/g, tỉ số 1,00; Mẻ S: 240 g, 2,4 L, 12,5%, 0,9 mg/g, 0,6 mg/g, tỉ số 1,50.]\n\n[Hình 2: Biểu đồ cột so sánh hiệu suất cao của các mẻ (trục tung: hiệu suất cao, %) — P: 12,0%; Q: 10,0%; R: 11,0%; S: 12,5%.]\n\nNguồn tham khảo: Tia Sáng: “Nghiên cứu chế phẩm bảo vệ gan từ cây dứa dại” (1/8/2023). https://tiasang.com.vn/nghien-cuu-che-pham-bao-ve-gan-tu-cay-dua-dai-5034437.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "25",
+    "45",
+    "30",
+    "1,8",
+    "59,4"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu mở rộng quy trình của mẻ R lên 500 g bột dứa dại khô và giữ nguyên hiệu suất chiết cũng như nồng độ hai chất đánh dấu, tổng khối lượng hai chất đánh dấu thu được xấp xỉ bằng bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 CHIẾT XUẤT HỢP CHẤT CÓ TIỀM NĂNG BẢO VỆ GAN TỪ QUẢ DỨA DẠI Quả dứa dại (Pandanus tonkinensis Mart. ex B Stone) là nguồn nguyên liệu thực vật được nhóm nghiên cứu của Trường Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội khảo sát nhằm phát triển chế phẩm có tác dụng kháng viêm và hỗ trợ bảo vệ gan. Trước nghiên cứu này, thành phần hóa học và tác dụng dược lý của quả dứa dại Bắc Bộ chưa được công bố đầy đủ. Nhóm nghiên cứu đã phân lập và xác định 14 hợp chất, thuộc các nhóm lignan, neolignan, flavan, lignan glycoside, phenylpropanoic glycoside và megastigmane glycoside. Một số nhóm hợp chất có hoạt tính sinh học được quan tâm nhờ khả năng chống oxy hóa, kháng viêm và tiềm năng bảo vệ gan. Hai hợp chất Pinoresinol 4-O-beta-D-glucopyranoside và Vladinol F được chiết xuất, tinh chế để làm chất đối chiếu trong kiểm nghiệm dược liệu và chế phẩm. Quy trình điều chế cao toàn phần được xây dựng bằng cách chiết hồi lưu bột quả dứa dại khô với ethanol 40% trong 4 giờ 30 phút ở 40 độ C. Dịch chiết sau đó được cô quay chân không để thu cao lỏng, rồi cô cách thủy thành cao đặc. Kết quả kiểm nghiệm được bài báo nêu cho thấy hàm lượng mỗi chất đánh dấu trong cao đạt 1 mg/g, đáp ứng tiêu chuẩn cơ sở. Việc sử dụng chất đối chiếu giúp kiểm tra tính ổn định thành phần giữa các lô nguyên liệu, chứ không tự nó chứng minh hiệu quả điều trị trên người. Trong các phép tính dưới đây, hiệu suất cao được tính bằng khối lượng cao thu được chia cho khối lượng bột dược liệu ban đầu. Tổng khối lượng hai chất đánh dấu bằng khối lượng cao nhân với tổng nồng độ của chúng. Với hợp chất thuộc nhóm glycoside, có thể mô tả khái quát quá trình thủy phân liên kết glycoside như sau; đây là sơ đồ hóa học minh họa, không phải bước được khẳng định là đã thực hiện trong quy trình chiết hồi lưu. R−O−C6H11O5 + H2O → R−OH + C6H12O6 Bài báo công bố quy trình chiết với ethanol 40%, 4 giờ 30 phút ở 40 độ C và hàm lượng mỗi chất đánh dấu trong cao là 1 mg/g. Phương trình thủy phân glycoside chỉ là sơ đồ minh họa cho kiến thức hóa học. [Bảng 2: Số liệu mô phỏng về hiệu suất chiết và hàm lượng hai chất đánh dấu trong bốn mẻ cao dứa dại — Mẻ P: khối lượng bột khô 200 g, thể tích ethanol 40% 2,0 L, hiệu suất cao 12,0%, Pinoresinol 1,0 mg/g cao, Vladinol F 0,8 mg/g cao, tỉ số Pinoresinol/Vladinol F 1,25; Mẻ Q: 250 g, 2,5 L, 10,0%, 1,2 mg/g, 0,6 mg/g, tỉ số 2,00; Mẻ R: 300 g, 3,0 L, 11,0%, 0,9 mg/g, 0,9 mg/g, tỉ số 1,00; Mẻ S: 240 g, 2,4 L, 12,5%, 0,9 mg/g, 0,6 mg/g, tỉ số 1,50.]\n\n[Hình 2: Biểu đồ cột so sánh hiệu suất cao của các mẻ (trục tung: hiệu suất cao, %) — P: 12,0%; Q: 10,0%; R: 11,0%; S: 12,5%.]\n\nNguồn tham khảo: Tia Sáng: “Nghiên cứu chế phẩm bảo vệ gan từ cây dứa dại” (1/8/2023). https://tiasang.com.vn/nghien-cuu-che-pham-bao-ve-gan-tu-cay-dua-dai-5034437.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "66 mg"
+    },
+    {
+     "label": "B",
+     "text": "90 mg"
+    },
+    {
+     "label": "C",
+     "text": "99 mg"
+    },
+    {
+     "label": "D",
+     "text": "110 mg"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Cách diễn giải nào phân biệt đúng hai thông tin về hydrogel được nêu trong ngữ liệu: hàm lượng nước khoảng 95% và khả năng giữ nước tới 200% khối lượng?",
+   "code": "DRIVE50DE26KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 HYDROGEL ĐA CHỨC NĂNG HỖ TRỢ ĐIỀU TRỊ VẾT THƯƠNG Hydrogel là vật liệu polymer có cấu trúc mạng không gian ba chiều, trong đó nước chiếm phần lớn thành phần. Theo bài viết, một số hydrogel có hàm lượng nước khoảng 95% và khả năng giữ nước có thể đạt tới 200% so với khối lượng vật liệu. Lớp gel tạo hàng rào che phủ vùng tổn thương, hạn chế tiếp xúc với môi trường bên ngoài, đồng thời duy trì độ ẩm và hấp thụ dịch tiết. Môi trường ẩm thích hợp có thể hỗ trợ sự tăng sinh nguyên bào sợi, quá trình tái tạo collagen và hình thành mao mạch mới. Hydrogel cũng có ưu điểm là có thể được loại bỏ tương đối dễ dàng, hạn chế làm tổn thương mô mềm mới hình thành. Nhóm nghiên cứu tại Viện Khoa học Vật liệu Ứng dụng đã điều chế hydrogel composite từ các thành phần như chitosan, sodium alginate, quercetin, resveratrol, L-glutamic và L-arginine. Quercetin và resveratrol được đưa vào với vai trò chống oxy hóa, kháng viêm và kháng khuẩn; L-glutamic là tiền tố tham gia tổng hợp collagen, còn L-arginine liên quan đến quá trình giãn mạch và phát triển mạch máu tại vết thương. Trên mô hình chuột đái tháo đường, hydrogel mang hoạt chất cho hiệu quả chữa lành tương đương sản phẩm gel Regranex sau 14 ngày điều trị; thử nghiệm trên da thỏ không ghi nhận kích ứng sau 7 ngày bôi liên tục. Đây là kết quả tiền lâm sàng, không đồng nghĩa đã chứng minh hiệu quả điều trị trên người. Để xây dựng bài toán định lượng, đề sử dụng mô hình liên kết ion giả định giữa các mắt xích sodium alginate và calcium chloride. Coi mỗi mắt xích có công thức quy ước C6H7NaO6, khối lượng mol 198 g/mol; phản ứng liên kết xảy ra theo tỉ lệ 2:1. Khối lượng mol của sodium chloride là 58,5 g/mol. Hệ số hút nước trong bảng được tính theo số gam nước hấp thụ trên mỗi gam chất mang khô; khối lượng hydrogel sau trương nở gồm chất mang khô, hoạt chất đã nạp và lượng nước hấp thụ. 2Alg−COONa + CaCl2 → (Alg−COO)2Ca + 2NaCl Phản ứng liên kết ion giữa sodium alginate và CaCl2 là mô hình hóa học giả định dùng cho bài toán; không khẳng định đó là quy trình cụ thể của nghiên cứu được dẫn. [Bảng 3: Số liệu mô phỏng về thành phần và khả năng giải phóng hoạt chất của bốn mẫu hydrogel — Mẫu P: khối lượng sodium alginate 1,980 g, lượng CaCl2 thêm 4,0 mmol, khối lượng chất mang khô 2,980 g, hệ số hút nước 2,0 g/g, khối lượng hoạt chất nạp 120 mg, tỉ lệ giải phóng sau 14 ngày 70%; Mẫu Q: 2,376 g, 6,0 mmol, 3,376 g, 1,8 g/g, 150 mg, 80%; Mẫu R: 1,584 g, 5,0 mmol, 2,584 g, 2,2 g/g, 100 mg, 75%; Mẫu S: 1,980 g, 7,0 mmol, 2,980 g, 1,6 g/g, 160 mg, 85%.]\n\n[Hình 3: Biểu đồ cột so sánh khối lượng hoạt chất nạp của các mẫu (trục tung: khối lượng hoạt chất nạp, mg) — P: 120 mg; Q: 150 mg; R: 100 mg; S: 160 mg.]\n\nNguồn tham khảo: Tia Sáng: “Điều chế hydrogel hoạt tính điều trị vết thương loét ở bệnh nhân đái tháo đường” (14/9/2021). https://tiasang.com.vn/dieu-che-hydrogel-hoat-tinh-dieu-tri-vet-thuong-loet-o-benh-nhan-dai-thao-duong-5029407.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cả hai đều là phần trăm nước có trong cấu trúc gel ở cùng một thời điểm."
+    },
+    {
+     "label": "B",
+     "text": "95% là hiệu suất giải phóng hoạt chất, còn 200% là độ tinh khiết của polymer."
+    },
+    {
+     "label": "C",
+     "text": "200% có nghĩa hydrogel luôn chứa lượng nước gấp đôi tổng khối lượng gel ướt."
+    },
+    {
+     "label": "D",
+     "text": "95% mô tả tỉ lệ nước trong thành phần hydrogel, còn 200% mô tả khả năng giữ lượng nước tối đa so với khối lượng vật liệu."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, nếu mẫu P hấp thụ nước đúng theo hệ số hút nước đã cho thì khối lượng nước được hấp thụ là bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 HYDROGEL ĐA CHỨC NĂNG HỖ TRỢ ĐIỀU TRỊ VẾT THƯƠNG Hydrogel là vật liệu polymer có cấu trúc mạng không gian ba chiều, trong đó nước chiếm phần lớn thành phần. Theo bài viết, một số hydrogel có hàm lượng nước khoảng 95% và khả năng giữ nước có thể đạt tới 200% so với khối lượng vật liệu. Lớp gel tạo hàng rào che phủ vùng tổn thương, hạn chế tiếp xúc với môi trường bên ngoài, đồng thời duy trì độ ẩm và hấp thụ dịch tiết. Môi trường ẩm thích hợp có thể hỗ trợ sự tăng sinh nguyên bào sợi, quá trình tái tạo collagen và hình thành mao mạch mới. Hydrogel cũng có ưu điểm là có thể được loại bỏ tương đối dễ dàng, hạn chế làm tổn thương mô mềm mới hình thành. Nhóm nghiên cứu tại Viện Khoa học Vật liệu Ứng dụng đã điều chế hydrogel composite từ các thành phần như chitosan, sodium alginate, quercetin, resveratrol, L-glutamic và L-arginine. Quercetin và resveratrol được đưa vào với vai trò chống oxy hóa, kháng viêm và kháng khuẩn; L-glutamic là tiền tố tham gia tổng hợp collagen, còn L-arginine liên quan đến quá trình giãn mạch và phát triển mạch máu tại vết thương. Trên mô hình chuột đái tháo đường, hydrogel mang hoạt chất cho hiệu quả chữa lành tương đương sản phẩm gel Regranex sau 14 ngày điều trị; thử nghiệm trên da thỏ không ghi nhận kích ứng sau 7 ngày bôi liên tục. Đây là kết quả tiền lâm sàng, không đồng nghĩa đã chứng minh hiệu quả điều trị trên người. Để xây dựng bài toán định lượng, đề sử dụng mô hình liên kết ion giả định giữa các mắt xích sodium alginate và calcium chloride. Coi mỗi mắt xích có công thức quy ước C6H7NaO6, khối lượng mol 198 g/mol; phản ứng liên kết xảy ra theo tỉ lệ 2:1. Khối lượng mol của sodium chloride là 58,5 g/mol. Hệ số hút nước trong bảng được tính theo số gam nước hấp thụ trên mỗi gam chất mang khô; khối lượng hydrogel sau trương nở gồm chất mang khô, hoạt chất đã nạp và lượng nước hấp thụ. 2Alg−COONa + CaCl2 → (Alg−COO)2Ca + 2NaCl Phản ứng liên kết ion giữa sodium alginate và CaCl2 là mô hình hóa học giả định dùng cho bài toán; không khẳng định đó là quy trình cụ thể của nghiên cứu được dẫn. [Bảng 3: Số liệu mô phỏng về thành phần và khả năng giải phóng hoạt chất của bốn mẫu hydrogel — Mẫu P: khối lượng sodium alginate 1,980 g, lượng CaCl2 thêm 4,0 mmol, khối lượng chất mang khô 2,980 g, hệ số hút nước 2,0 g/g, khối lượng hoạt chất nạp 120 mg, tỉ lệ giải phóng sau 14 ngày 70%; Mẫu Q: 2,376 g, 6,0 mmol, 3,376 g, 1,8 g/g, 150 mg, 80%; Mẫu R: 1,584 g, 5,0 mmol, 2,584 g, 2,2 g/g, 100 mg, 75%; Mẫu S: 1,980 g, 7,0 mmol, 2,980 g, 1,6 g/g, 160 mg, 85%.]\n\n[Hình 3: Biểu đồ cột so sánh khối lượng hoạt chất nạp của các mẫu (trục tung: khối lượng hoạt chất nạp, mg) — P: 120 mg; Q: 150 mg; R: 100 mg; S: 160 mg.]\n\nNguồn tham khảo: Tia Sáng: “Điều chế hydrogel hoạt tính điều trị vết thương loét ở bệnh nhân đái tháo đường” (14/9/2021). https://tiasang.com.vn/dieu-che-hydrogel-hoat-tinh-dieu-tri-vet-thuong-loet-o-benh-nhan-dai-thao-duong-5029407.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,98 g"
+    },
+    {
+     "label": "B",
+     "text": "5,96 g"
+    },
+    {
+     "label": "C",
+     "text": "4,00 g"
+    },
+    {
+     "label": "D",
+     "text": "7,45 g"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "drag",
+   "text": "Với mẫu P, giả sử phản ứng liên kết ion xảy ra hoàn toàn theo phương trình đã cho và không có phản ứng phụ. Kéo thả kết quả thích hợp vào chỗ trống.\nKhối lượng NaCl tạo thành là (1) [[1]] g; số mmol mắt xích sodium alginate còn chưa tham gia liên kết là (2) [[2]] mmol.",
+   "code": "DRIVE50DE26KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 HYDROGEL ĐA CHỨC NĂNG HỖ TRỢ ĐIỀU TRỊ VẾT THƯƠNG Hydrogel là vật liệu polymer có cấu trúc mạng không gian ba chiều, trong đó nước chiếm phần lớn thành phần. Theo bài viết, một số hydrogel có hàm lượng nước khoảng 95% và khả năng giữ nước có thể đạt tới 200% so với khối lượng vật liệu. Lớp gel tạo hàng rào che phủ vùng tổn thương, hạn chế tiếp xúc với môi trường bên ngoài, đồng thời duy trì độ ẩm và hấp thụ dịch tiết. Môi trường ẩm thích hợp có thể hỗ trợ sự tăng sinh nguyên bào sợi, quá trình tái tạo collagen và hình thành mao mạch mới. Hydrogel cũng có ưu điểm là có thể được loại bỏ tương đối dễ dàng, hạn chế làm tổn thương mô mềm mới hình thành. Nhóm nghiên cứu tại Viện Khoa học Vật liệu Ứng dụng đã điều chế hydrogel composite từ các thành phần như chitosan, sodium alginate, quercetin, resveratrol, L-glutamic và L-arginine. Quercetin và resveratrol được đưa vào với vai trò chống oxy hóa, kháng viêm và kháng khuẩn; L-glutamic là tiền tố tham gia tổng hợp collagen, còn L-arginine liên quan đến quá trình giãn mạch và phát triển mạch máu tại vết thương. Trên mô hình chuột đái tháo đường, hydrogel mang hoạt chất cho hiệu quả chữa lành tương đương sản phẩm gel Regranex sau 14 ngày điều trị; thử nghiệm trên da thỏ không ghi nhận kích ứng sau 7 ngày bôi liên tục. Đây là kết quả tiền lâm sàng, không đồng nghĩa đã chứng minh hiệu quả điều trị trên người. Để xây dựng bài toán định lượng, đề sử dụng mô hình liên kết ion giả định giữa các mắt xích sodium alginate và calcium chloride. Coi mỗi mắt xích có công thức quy ước C6H7NaO6, khối lượng mol 198 g/mol; phản ứng liên kết xảy ra theo tỉ lệ 2:1. Khối lượng mol của sodium chloride là 58,5 g/mol. Hệ số hút nước trong bảng được tính theo số gam nước hấp thụ trên mỗi gam chất mang khô; khối lượng hydrogel sau trương nở gồm chất mang khô, hoạt chất đã nạp và lượng nước hấp thụ. 2Alg−COONa + CaCl2 → (Alg−COO)2Ca + 2NaCl Phản ứng liên kết ion giữa sodium alginate và CaCl2 là mô hình hóa học giả định dùng cho bài toán; không khẳng định đó là quy trình cụ thể của nghiên cứu được dẫn. [Bảng 3: Số liệu mô phỏng về thành phần và khả năng giải phóng hoạt chất của bốn mẫu hydrogel — Mẫu P: khối lượng sodium alginate 1,980 g, lượng CaCl2 thêm 4,0 mmol, khối lượng chất mang khô 2,980 g, hệ số hút nước 2,0 g/g, khối lượng hoạt chất nạp 120 mg, tỉ lệ giải phóng sau 14 ngày 70%; Mẫu Q: 2,376 g, 6,0 mmol, 3,376 g, 1,8 g/g, 150 mg, 80%; Mẫu R: 1,584 g, 5,0 mmol, 2,584 g, 2,2 g/g, 100 mg, 75%; Mẫu S: 1,980 g, 7,0 mmol, 2,980 g, 1,6 g/g, 160 mg, 85%.]\n\n[Hình 3: Biểu đồ cột so sánh khối lượng hoạt chất nạp của các mẫu (trục tung: khối lượng hoạt chất nạp, mg) — P: 120 mg; Q: 150 mg; R: 100 mg; S: 160 mg.]\n\nNguồn tham khảo: Tia Sáng: “Điều chế hydrogel hoạt tính điều trị vết thương loét ở bệnh nhân đái tháo đường” (14/9/2021). https://tiasang.com.vn/dieu-che-hydrogel-hoat-tinh-dieu-tri-vet-thuong-loet-o-benh-nhan-dai-thao-duong-5029407.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "0,468",
+    "2,0",
+    "0,585",
+    "4,0",
+    "0,222"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Chỉ xét các mẫu mà lượng CaCl2 không thiếu để liên kết hết sodium alginate; giả sử muối tan dư được rửa sạch. Để so sánh khả năng đưa hoạt chất, dùng chỉ số bằng khối lượng hoạt chất giải phóng sau 14 ngày chia cho khối lượng hydrogel sau trương nở. Khối lượng hydrogel sau trương nở bằng khối lượng chất mang khô cộng khối lượng hoạt chất nạp và khối lượng nước hấp thụ. Mẫu nào có chỉ số này lớn nhất?",
+   "code": "DRIVE50DE26KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 HYDROGEL ĐA CHỨC NĂNG HỖ TRỢ ĐIỀU TRỊ VẾT THƯƠNG Hydrogel là vật liệu polymer có cấu trúc mạng không gian ba chiều, trong đó nước chiếm phần lớn thành phần. Theo bài viết, một số hydrogel có hàm lượng nước khoảng 95% và khả năng giữ nước có thể đạt tới 200% so với khối lượng vật liệu. Lớp gel tạo hàng rào che phủ vùng tổn thương, hạn chế tiếp xúc với môi trường bên ngoài, đồng thời duy trì độ ẩm và hấp thụ dịch tiết. Môi trường ẩm thích hợp có thể hỗ trợ sự tăng sinh nguyên bào sợi, quá trình tái tạo collagen và hình thành mao mạch mới. Hydrogel cũng có ưu điểm là có thể được loại bỏ tương đối dễ dàng, hạn chế làm tổn thương mô mềm mới hình thành. Nhóm nghiên cứu tại Viện Khoa học Vật liệu Ứng dụng đã điều chế hydrogel composite từ các thành phần như chitosan, sodium alginate, quercetin, resveratrol, L-glutamic và L-arginine. Quercetin và resveratrol được đưa vào với vai trò chống oxy hóa, kháng viêm và kháng khuẩn; L-glutamic là tiền tố tham gia tổng hợp collagen, còn L-arginine liên quan đến quá trình giãn mạch và phát triển mạch máu tại vết thương. Trên mô hình chuột đái tháo đường, hydrogel mang hoạt chất cho hiệu quả chữa lành tương đương sản phẩm gel Regranex sau 14 ngày điều trị; thử nghiệm trên da thỏ không ghi nhận kích ứng sau 7 ngày bôi liên tục. Đây là kết quả tiền lâm sàng, không đồng nghĩa đã chứng minh hiệu quả điều trị trên người. Để xây dựng bài toán định lượng, đề sử dụng mô hình liên kết ion giả định giữa các mắt xích sodium alginate và calcium chloride. Coi mỗi mắt xích có công thức quy ước C6H7NaO6, khối lượng mol 198 g/mol; phản ứng liên kết xảy ra theo tỉ lệ 2:1. Khối lượng mol của sodium chloride là 58,5 g/mol. Hệ số hút nước trong bảng được tính theo số gam nước hấp thụ trên mỗi gam chất mang khô; khối lượng hydrogel sau trương nở gồm chất mang khô, hoạt chất đã nạp và lượng nước hấp thụ. 2Alg−COONa + CaCl2 → (Alg−COO)2Ca + 2NaCl Phản ứng liên kết ion giữa sodium alginate và CaCl2 là mô hình hóa học giả định dùng cho bài toán; không khẳng định đó là quy trình cụ thể của nghiên cứu được dẫn. [Bảng 3: Số liệu mô phỏng về thành phần và khả năng giải phóng hoạt chất của bốn mẫu hydrogel — Mẫu P: khối lượng sodium alginate 1,980 g, lượng CaCl2 thêm 4,0 mmol, khối lượng chất mang khô 2,980 g, hệ số hút nước 2,0 g/g, khối lượng hoạt chất nạp 120 mg, tỉ lệ giải phóng sau 14 ngày 70%; Mẫu Q: 2,376 g, 6,0 mmol, 3,376 g, 1,8 g/g, 150 mg, 80%; Mẫu R: 1,584 g, 5,0 mmol, 2,584 g, 2,2 g/g, 100 mg, 75%; Mẫu S: 1,980 g, 7,0 mmol, 2,980 g, 1,6 g/g, 160 mg, 85%.]\n\n[Hình 3: Biểu đồ cột so sánh khối lượng hoạt chất nạp của các mẫu (trục tung: khối lượng hoạt chất nạp, mg) — P: 120 mg; Q: 150 mg; R: 100 mg; S: 160 mg.]\n\nNguồn tham khảo: Tia Sáng: “Điều chế hydrogel hoạt tính điều trị vết thương loét ở bệnh nhân đái tháo đường” (14/9/2021). https://tiasang.com.vn/dieu-che-hydrogel-hoat-tinh-dieu-tri-vet-thuong-loet-o-benh-nhan-dai-thao-duong-5029407.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu S"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu R"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu P"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một cơ sở sản xuất mở rộng mẫu R thành 10 mẻ giống hệt nhau. Giả sử mỗi mẻ tuân theo phương trình liên kết ion đã cho, lượng CaCl2 dư được rửa bỏ, hiệu suất giải phóng hoạt chất và hệ số hút nước không đổi. Hãy xác định tính đúng hoặc sai của các phát biểu sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 HYDROGEL ĐA CHỨC NĂNG HỖ TRỢ ĐIỀU TRỊ VẾT THƯƠNG Hydrogel là vật liệu polymer có cấu trúc mạng không gian ba chiều, trong đó nước chiếm phần lớn thành phần. Theo bài viết, một số hydrogel có hàm lượng nước khoảng 95% và khả năng giữ nước có thể đạt tới 200% so với khối lượng vật liệu. Lớp gel tạo hàng rào che phủ vùng tổn thương, hạn chế tiếp xúc với môi trường bên ngoài, đồng thời duy trì độ ẩm và hấp thụ dịch tiết. Môi trường ẩm thích hợp có thể hỗ trợ sự tăng sinh nguyên bào sợi, quá trình tái tạo collagen và hình thành mao mạch mới. Hydrogel cũng có ưu điểm là có thể được loại bỏ tương đối dễ dàng, hạn chế làm tổn thương mô mềm mới hình thành. Nhóm nghiên cứu tại Viện Khoa học Vật liệu Ứng dụng đã điều chế hydrogel composite từ các thành phần như chitosan, sodium alginate, quercetin, resveratrol, L-glutamic và L-arginine. Quercetin và resveratrol được đưa vào với vai trò chống oxy hóa, kháng viêm và kháng khuẩn; L-glutamic là tiền tố tham gia tổng hợp collagen, còn L-arginine liên quan đến quá trình giãn mạch và phát triển mạch máu tại vết thương. Trên mô hình chuột đái tháo đường, hydrogel mang hoạt chất cho hiệu quả chữa lành tương đương sản phẩm gel Regranex sau 14 ngày điều trị; thử nghiệm trên da thỏ không ghi nhận kích ứng sau 7 ngày bôi liên tục. Đây là kết quả tiền lâm sàng, không đồng nghĩa đã chứng minh hiệu quả điều trị trên người. Để xây dựng bài toán định lượng, đề sử dụng mô hình liên kết ion giả định giữa các mắt xích sodium alginate và calcium chloride. Coi mỗi mắt xích có công thức quy ước C6H7NaO6, khối lượng mol 198 g/mol; phản ứng liên kết xảy ra theo tỉ lệ 2:1. Khối lượng mol của sodium chloride là 58,5 g/mol. Hệ số hút nước trong bảng được tính theo số gam nước hấp thụ trên mỗi gam chất mang khô; khối lượng hydrogel sau trương nở gồm chất mang khô, hoạt chất đã nạp và lượng nước hấp thụ. 2Alg−COONa + CaCl2 → (Alg−COO)2Ca + 2NaCl Phản ứng liên kết ion giữa sodium alginate và CaCl2 là mô hình hóa học giả định dùng cho bài toán; không khẳng định đó là quy trình cụ thể của nghiên cứu được dẫn. [Bảng 3: Số liệu mô phỏng về thành phần và khả năng giải phóng hoạt chất của bốn mẫu hydrogel — Mẫu P: khối lượng sodium alginate 1,980 g, lượng CaCl2 thêm 4,0 mmol, khối lượng chất mang khô 2,980 g, hệ số hút nước 2,0 g/g, khối lượng hoạt chất nạp 120 mg, tỉ lệ giải phóng sau 14 ngày 70%; Mẫu Q: 2,376 g, 6,0 mmol, 3,376 g, 1,8 g/g, 150 mg, 80%; Mẫu R: 1,584 g, 5,0 mmol, 2,584 g, 2,2 g/g, 100 mg, 75%; Mẫu S: 1,980 g, 7,0 mmol, 2,980 g, 1,6 g/g, 160 mg, 85%.]\n\n[Hình 3: Biểu đồ cột so sánh khối lượng hoạt chất nạp của các mẫu (trục tung: khối lượng hoạt chất nạp, mg) — P: 120 mg; Q: 150 mg; R: 100 mg; S: 160 mg.]\n\nNguồn tham khảo: Tia Sáng: “Điều chế hydrogel hoạt tính điều trị vết thương loét ở bệnh nhân đái tháo đường” (14/9/2021). https://tiasang.com.vn/dieu-che-hydrogel-hoat-tinh-dieu-tri-vet-thuong-loet-o-benh-nhan-dai-thao-duong-5029407.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong một mẻ R, lượng CaCl2 dư sau phản ứng là 1,0 mmol.",
+    "Mười mẻ R tạo ra tổng cộng 5,85 g NaCl.",
+    "Mười mẻ R giải phóng tổng cộng 0,750 g hoạt chất sau 14 ngày.",
+    "Mười mẻ R hấp thụ tổng cộng 5,6848 g nước."
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Vai trò trực tiếp của enzyme nitrogenase trong hoạt động sống của vi khuẩn nốt sần là gì?",
+   "code": "DRIVE50DE26KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 VI KHUẨN NỐT SẦN VÀ KHẢ NĂNG CẢI THIỆN DINH DƯỠNG NITƠ TRONG ĐẤT NÔNG NGHIỆP Nitơ là nguyên tố dinh dưỡng khoáng thiết yếu đối với thực vật, tham gia cấu tạo protein, nucleic acid, diệp lục và nhiều hợp chất sinh học khác. Mặc dù nitrogen phân tử (N2) chiếm phần lớn thể tích khí quyển, phần lớn thực vật không thể trực tiếp sử dụng dạng nitrogen này. Một số vi khuẩn có khả năng cố định nitrogen nhờ hệ enzyme nitrogenase, chuyển N2 thành ammonia. Trong mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu, cây cung cấp các hợp chất hữu cơ cho vi khuẩn, còn vi khuẩn cung cấp nguồn nitrogen đã được chuyển hóa cho cây. Theo bài viết \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" đăng trên Tia Sáng ngày 16/03/2023, ThS Nguyễn Thị Hạnh Nguyên và cộng sự thuộc Trung tâm Công nghệ sinh học TP.HCM đã nghiên cứu các vi khuẩn cố định đạm từ 17 mẫu rễ có nốt sần của một số cây họ Đậu. Nhóm nghiên cứu tuyển chọn hai chủng Rhizobium tropici QN3-R3 và Bradyrhizobium liaoningense LA3-R3 để phát triển chế phẩm sinh học. Than sinh học từ trấu được sử dụng làm chất mang nhằm hỗ trợ bảo vệ vi khuẩn, đồng thời tận dụng khả năng giữ nước và chất dinh dưỡng của vật liệu. Kết quả thử nghiệm được bài báo giới thiệu cho thấy việc sử dụng chế phẩm có thể cải thiện các chỉ tiêu sinh trưởng của cây lúa và cây đậu phộng. Năng suất lúa tăng khoảng 24% so với nhóm không sử dụng chế phẩm; hàm lượng nitrogen trong đất trồng đậu phộng tăng từ hai đến bốn lần và năng suất đậu phộng tăng trên 10%. Tuy nhiên, hiệu quả cố định nitrogen và sinh trưởng của cây còn phụ thuộc vào đặc điểm đất, giống cây, điều kiện môi trường và khả năng thích nghi của từng chủng vi khuẩn. Do đó, không thể mặc định rằng chế phẩm sẽ mang lại mức tăng năng suất giống nhau trong mọi điều kiện canh tác. ILP xây dựng mô hình giả định khảo sát bốn biện pháp bổ sung chế phẩm vi sinh P, Q, R và S trên cùng một giống cây họ Đậu. Mỗi lô đất có diện tích 1 ha, chứa lượng nitrogen khoáng có khả năng cung cấp cho cây ban đầu bằng 30 kg N. Trong mỗi vụ, nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen của vi khuẩn. Một phần tổng lượng nitrogen từ ba nguồn này bị thất thoát khỏi hệ thống, phần còn lại có thể được cây hấp thụ hoặc lưu giữ trong đất. Khi thu hoạch, nitrogen chứa trong nông sản được đưa ra khỏi hệ thống, còn toàn bộ phần phụ phẩm thực vật được hoàn trả cho đất. Giả sử nitrogen trong phụ phẩm được tính đầy đủ vào lượng nitrogen lưu giữ cuối vụ và không xảy ra các tổn thất khác. Nông sản khô có hàm lượng nitrogen bằng 3% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình cân bằng nitrogen dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo. [Bảng 1: Các thông số của bốn biện pháp cải thiện dinh dưỡng nitrogen trong một vụ canh tác giả định — Biện pháp P: nitrogen bổ sung từ phân bón 40 kg N/ha, nitrogen được vi khuẩn cố định 30 kg N/ha, tỉ lệ thất thoát nitrogen 20%, năng suất nông sản khô 2,0 tấn/ha, chi phí 350 đơn vị/ha; Q: 30 kg N/ha, 50 kg N/ha, 10%, 2,4 tấn/ha, 420 đơn vị/ha; R: 20 kg N/ha, 70 kg N/ha, 15%, 2,5 tấn/ha, 480 đơn vị/ha; S: 10 kg N/ha, 90 kg N/ha, 10%, 2,8 tấn/ha, 650 đơn vị/ha.]\n\n[Hình 1: Biểu đồ cột ghép so sánh lượng nitrogen từ phân bón (cột đỏ) và nitrogen do vi khuẩn cố định (cột xanh, trục tung: lượng nitrogen bổ sung, kg N/ha) — P: phân bón 40, cố định 30; Q: 30 và 50; R: 20 và 70; S: 10 và 90.]\n\nNguồn tham khảo: Tia Sáng: \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" (16/03/2023). https://tiasang.com.vn/hai-che-pham-sinh-hoc-moi-giup-cai-tao-dat-nong-nghiep-5033317.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Oxi hóa ammonia thành nitrate để cung cấp năng lượng."
+    },
+    {
+     "label": "B",
+     "text": "Xúc tác quá trình chuyển nitrogen phân tử thành ammonia."
+    },
+    {
+     "label": "C",
+     "text": "Phân giải protein thành nitrogen phân tử trong khí quyển."
+    },
+    {
+     "label": "D",
+     "text": "Chuyển nitrate thành glucose thông qua quá trình quang hợp."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn xác định riêng tác động của vi khuẩn cố định nitrogen và tác động của chất mang than sinh học đến sinh trưởng của cây họ Đậu, đồng thời đánh giá khả năng tương tác giữa hai yếu tố này. Thiết kế thí nghiệm nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE26KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 VI KHUẨN NỐT SẦN VÀ KHẢ NĂNG CẢI THIỆN DINH DƯỠNG NITƠ TRONG ĐẤT NÔNG NGHIỆP Nitơ là nguyên tố dinh dưỡng khoáng thiết yếu đối với thực vật, tham gia cấu tạo protein, nucleic acid, diệp lục và nhiều hợp chất sinh học khác. Mặc dù nitrogen phân tử (N2) chiếm phần lớn thể tích khí quyển, phần lớn thực vật không thể trực tiếp sử dụng dạng nitrogen này. Một số vi khuẩn có khả năng cố định nitrogen nhờ hệ enzyme nitrogenase, chuyển N2 thành ammonia. Trong mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu, cây cung cấp các hợp chất hữu cơ cho vi khuẩn, còn vi khuẩn cung cấp nguồn nitrogen đã được chuyển hóa cho cây. Theo bài viết \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" đăng trên Tia Sáng ngày 16/03/2023, ThS Nguyễn Thị Hạnh Nguyên và cộng sự thuộc Trung tâm Công nghệ sinh học TP.HCM đã nghiên cứu các vi khuẩn cố định đạm từ 17 mẫu rễ có nốt sần của một số cây họ Đậu. Nhóm nghiên cứu tuyển chọn hai chủng Rhizobium tropici QN3-R3 và Bradyrhizobium liaoningense LA3-R3 để phát triển chế phẩm sinh học. Than sinh học từ trấu được sử dụng làm chất mang nhằm hỗ trợ bảo vệ vi khuẩn, đồng thời tận dụng khả năng giữ nước và chất dinh dưỡng của vật liệu. Kết quả thử nghiệm được bài báo giới thiệu cho thấy việc sử dụng chế phẩm có thể cải thiện các chỉ tiêu sinh trưởng của cây lúa và cây đậu phộng. Năng suất lúa tăng khoảng 24% so với nhóm không sử dụng chế phẩm; hàm lượng nitrogen trong đất trồng đậu phộng tăng từ hai đến bốn lần và năng suất đậu phộng tăng trên 10%. Tuy nhiên, hiệu quả cố định nitrogen và sinh trưởng của cây còn phụ thuộc vào đặc điểm đất, giống cây, điều kiện môi trường và khả năng thích nghi của từng chủng vi khuẩn. Do đó, không thể mặc định rằng chế phẩm sẽ mang lại mức tăng năng suất giống nhau trong mọi điều kiện canh tác. ILP xây dựng mô hình giả định khảo sát bốn biện pháp bổ sung chế phẩm vi sinh P, Q, R và S trên cùng một giống cây họ Đậu. Mỗi lô đất có diện tích 1 ha, chứa lượng nitrogen khoáng có khả năng cung cấp cho cây ban đầu bằng 30 kg N. Trong mỗi vụ, nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen của vi khuẩn. Một phần tổng lượng nitrogen từ ba nguồn này bị thất thoát khỏi hệ thống, phần còn lại có thể được cây hấp thụ hoặc lưu giữ trong đất. Khi thu hoạch, nitrogen chứa trong nông sản được đưa ra khỏi hệ thống, còn toàn bộ phần phụ phẩm thực vật được hoàn trả cho đất. Giả sử nitrogen trong phụ phẩm được tính đầy đủ vào lượng nitrogen lưu giữ cuối vụ và không xảy ra các tổn thất khác. Nông sản khô có hàm lượng nitrogen bằng 3% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình cân bằng nitrogen dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo. [Bảng 1: Các thông số của bốn biện pháp cải thiện dinh dưỡng nitrogen trong một vụ canh tác giả định — Biện pháp P: nitrogen bổ sung từ phân bón 40 kg N/ha, nitrogen được vi khuẩn cố định 30 kg N/ha, tỉ lệ thất thoát nitrogen 20%, năng suất nông sản khô 2,0 tấn/ha, chi phí 350 đơn vị/ha; Q: 30 kg N/ha, 50 kg N/ha, 10%, 2,4 tấn/ha, 420 đơn vị/ha; R: 20 kg N/ha, 70 kg N/ha, 15%, 2,5 tấn/ha, 480 đơn vị/ha; S: 10 kg N/ha, 90 kg N/ha, 10%, 2,8 tấn/ha, 650 đơn vị/ha.]\n\n[Hình 1: Biểu đồ cột ghép so sánh lượng nitrogen từ phân bón (cột đỏ) và nitrogen do vi khuẩn cố định (cột xanh, trục tung: lượng nitrogen bổ sung, kg N/ha) — P: phân bón 40, cố định 30; Q: 30 và 50; R: 20 và 70; S: 10 và 90.]\n\nNguồn tham khảo: Tia Sáng: \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" (16/03/2023). https://tiasang.com.vn/hai-che-pham-sinh-hoc-moi-giup-cai-tao-dat-nong-nghiep-5033317.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh một nhóm sử dụng chế phẩm chứa cả vi khuẩn và than sinh học với một nhóm không sử dụng chế phẩm."
+    },
+    {
+     "label": "B",
+     "text": "Sử dụng than sinh học cho cây đậu xanh và chế phẩm vi khuẩn cho cây đậu phộng, sau đó so sánh năng suất."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ thay đổi khối lượng than sinh học trong các nhóm đều được bổ sung cùng một lượng vi khuẩn."
+    },
+    {
+     "label": "D",
+     "text": "Thiết lập bốn nhóm gồm không bổ sung cả hai yếu tố, chỉ bổ sung vi khuẩn, chỉ bổ sung than sinh học và bổ sung đồng thời cả hai; giữ các điều kiện khác tương đương và thực hiện thí nghiệm lặp."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 VI KHUẨN NỐT SẦN VÀ KHẢ NĂNG CẢI THIỆN DINH DƯỠNG NITƠ TRONG ĐẤT NÔNG NGHIỆP Nitơ là nguyên tố dinh dưỡng khoáng thiết yếu đối với thực vật, tham gia cấu tạo protein, nucleic acid, diệp lục và nhiều hợp chất sinh học khác. Mặc dù nitrogen phân tử (N2) chiếm phần lớn thể tích khí quyển, phần lớn thực vật không thể trực tiếp sử dụng dạng nitrogen này. Một số vi khuẩn có khả năng cố định nitrogen nhờ hệ enzyme nitrogenase, chuyển N2 thành ammonia. Trong mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu, cây cung cấp các hợp chất hữu cơ cho vi khuẩn, còn vi khuẩn cung cấp nguồn nitrogen đã được chuyển hóa cho cây. Theo bài viết \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" đăng trên Tia Sáng ngày 16/03/2023, ThS Nguyễn Thị Hạnh Nguyên và cộng sự thuộc Trung tâm Công nghệ sinh học TP.HCM đã nghiên cứu các vi khuẩn cố định đạm từ 17 mẫu rễ có nốt sần của một số cây họ Đậu. Nhóm nghiên cứu tuyển chọn hai chủng Rhizobium tropici QN3-R3 và Bradyrhizobium liaoningense LA3-R3 để phát triển chế phẩm sinh học. Than sinh học từ trấu được sử dụng làm chất mang nhằm hỗ trợ bảo vệ vi khuẩn, đồng thời tận dụng khả năng giữ nước và chất dinh dưỡng của vật liệu. Kết quả thử nghiệm được bài báo giới thiệu cho thấy việc sử dụng chế phẩm có thể cải thiện các chỉ tiêu sinh trưởng của cây lúa và cây đậu phộng. Năng suất lúa tăng khoảng 24% so với nhóm không sử dụng chế phẩm; hàm lượng nitrogen trong đất trồng đậu phộng tăng từ hai đến bốn lần và năng suất đậu phộng tăng trên 10%. Tuy nhiên, hiệu quả cố định nitrogen và sinh trưởng của cây còn phụ thuộc vào đặc điểm đất, giống cây, điều kiện môi trường và khả năng thích nghi của từng chủng vi khuẩn. Do đó, không thể mặc định rằng chế phẩm sẽ mang lại mức tăng năng suất giống nhau trong mọi điều kiện canh tác. ILP xây dựng mô hình giả định khảo sát bốn biện pháp bổ sung chế phẩm vi sinh P, Q, R và S trên cùng một giống cây họ Đậu. Mỗi lô đất có diện tích 1 ha, chứa lượng nitrogen khoáng có khả năng cung cấp cho cây ban đầu bằng 30 kg N. Trong mỗi vụ, nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen của vi khuẩn. Một phần tổng lượng nitrogen từ ba nguồn này bị thất thoát khỏi hệ thống, phần còn lại có thể được cây hấp thụ hoặc lưu giữ trong đất. Khi thu hoạch, nitrogen chứa trong nông sản được đưa ra khỏi hệ thống, còn toàn bộ phần phụ phẩm thực vật được hoàn trả cho đất. Giả sử nitrogen trong phụ phẩm được tính đầy đủ vào lượng nitrogen lưu giữ cuối vụ và không xảy ra các tổn thất khác. Nông sản khô có hàm lượng nitrogen bằng 3% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình cân bằng nitrogen dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo. [Bảng 1: Các thông số của bốn biện pháp cải thiện dinh dưỡng nitrogen trong một vụ canh tác giả định — Biện pháp P: nitrogen bổ sung từ phân bón 40 kg N/ha, nitrogen được vi khuẩn cố định 30 kg N/ha, tỉ lệ thất thoát nitrogen 20%, năng suất nông sản khô 2,0 tấn/ha, chi phí 350 đơn vị/ha; Q: 30 kg N/ha, 50 kg N/ha, 10%, 2,4 tấn/ha, 420 đơn vị/ha; R: 20 kg N/ha, 70 kg N/ha, 15%, 2,5 tấn/ha, 480 đơn vị/ha; S: 10 kg N/ha, 90 kg N/ha, 10%, 2,8 tấn/ha, 650 đơn vị/ha.]\n\n[Hình 1: Biểu đồ cột ghép so sánh lượng nitrogen từ phân bón (cột đỏ) và nitrogen do vi khuẩn cố định (cột xanh, trục tung: lượng nitrogen bổ sung, kg N/ha) — P: phân bón 40, cố định 30; Q: 30 và 50; R: 20 và 70; S: 10 và 90.]\n\nNguồn tham khảo: Tia Sáng: \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" (16/03/2023). https://tiasang.com.vn/hai-che-pham-sinh-hoc-moi-giup-cai-tao-dat-nong-nghiep-5033317.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu có thể mang lại lợi ích cho cả hai bên thông qua sự trao đổi các chất dinh dưỡng.",
+    "Tổng lượng nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen ở biện pháp R bằng 90 kg N/ha/vụ.",
+    "Biện pháp S có năng suất nông sản khô cao hơn biện pháp P đúng 28,57% khi tính theo năng suất của P.",
+    "Vì lượng nitrogen bổ sung từ phân bón của biện pháp S thấp nhất nên tổng lượng nitrogen có trong hệ thống trước khi xảy ra thất thoát cũng thấp nhất."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Một trang trại áp dụng biện pháp R trên diện tích 4 ha trong một vụ canh tác. Giả sử các thông số trong Bảng 1 không thay đổi theo quy mô. Sau khi xét lượng nitrogen thất thoát và lượng nitrogen được đưa ra khỏi hệ thống trong nông sản thu hoạch, tổng lượng nitrogen còn được lưu giữ trong hệ thống của toàn bộ trang trại bằng bao nhiêu?",
+   "code": "DRIVE50DE26KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 VI KHUẨN NỐT SẦN VÀ KHẢ NĂNG CẢI THIỆN DINH DƯỠNG NITƠ TRONG ĐẤT NÔNG NGHIỆP Nitơ là nguyên tố dinh dưỡng khoáng thiết yếu đối với thực vật, tham gia cấu tạo protein, nucleic acid, diệp lục và nhiều hợp chất sinh học khác. Mặc dù nitrogen phân tử (N2) chiếm phần lớn thể tích khí quyển, phần lớn thực vật không thể trực tiếp sử dụng dạng nitrogen này. Một số vi khuẩn có khả năng cố định nitrogen nhờ hệ enzyme nitrogenase, chuyển N2 thành ammonia. Trong mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu, cây cung cấp các hợp chất hữu cơ cho vi khuẩn, còn vi khuẩn cung cấp nguồn nitrogen đã được chuyển hóa cho cây. Theo bài viết \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" đăng trên Tia Sáng ngày 16/03/2023, ThS Nguyễn Thị Hạnh Nguyên và cộng sự thuộc Trung tâm Công nghệ sinh học TP.HCM đã nghiên cứu các vi khuẩn cố định đạm từ 17 mẫu rễ có nốt sần của một số cây họ Đậu. Nhóm nghiên cứu tuyển chọn hai chủng Rhizobium tropici QN3-R3 và Bradyrhizobium liaoningense LA3-R3 để phát triển chế phẩm sinh học. Than sinh học từ trấu được sử dụng làm chất mang nhằm hỗ trợ bảo vệ vi khuẩn, đồng thời tận dụng khả năng giữ nước và chất dinh dưỡng của vật liệu. Kết quả thử nghiệm được bài báo giới thiệu cho thấy việc sử dụng chế phẩm có thể cải thiện các chỉ tiêu sinh trưởng của cây lúa và cây đậu phộng. Năng suất lúa tăng khoảng 24% so với nhóm không sử dụng chế phẩm; hàm lượng nitrogen trong đất trồng đậu phộng tăng từ hai đến bốn lần và năng suất đậu phộng tăng trên 10%. Tuy nhiên, hiệu quả cố định nitrogen và sinh trưởng của cây còn phụ thuộc vào đặc điểm đất, giống cây, điều kiện môi trường và khả năng thích nghi của từng chủng vi khuẩn. Do đó, không thể mặc định rằng chế phẩm sẽ mang lại mức tăng năng suất giống nhau trong mọi điều kiện canh tác. ILP xây dựng mô hình giả định khảo sát bốn biện pháp bổ sung chế phẩm vi sinh P, Q, R và S trên cùng một giống cây họ Đậu. Mỗi lô đất có diện tích 1 ha, chứa lượng nitrogen khoáng có khả năng cung cấp cho cây ban đầu bằng 30 kg N. Trong mỗi vụ, nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen của vi khuẩn. Một phần tổng lượng nitrogen từ ba nguồn này bị thất thoát khỏi hệ thống, phần còn lại có thể được cây hấp thụ hoặc lưu giữ trong đất. Khi thu hoạch, nitrogen chứa trong nông sản được đưa ra khỏi hệ thống, còn toàn bộ phần phụ phẩm thực vật được hoàn trả cho đất. Giả sử nitrogen trong phụ phẩm được tính đầy đủ vào lượng nitrogen lưu giữ cuối vụ và không xảy ra các tổn thất khác. Nông sản khô có hàm lượng nitrogen bằng 3% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình cân bằng nitrogen dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo. [Bảng 1: Các thông số của bốn biện pháp cải thiện dinh dưỡng nitrogen trong một vụ canh tác giả định — Biện pháp P: nitrogen bổ sung từ phân bón 40 kg N/ha, nitrogen được vi khuẩn cố định 30 kg N/ha, tỉ lệ thất thoát nitrogen 20%, năng suất nông sản khô 2,0 tấn/ha, chi phí 350 đơn vị/ha; Q: 30 kg N/ha, 50 kg N/ha, 10%, 2,4 tấn/ha, 420 đơn vị/ha; R: 20 kg N/ha, 70 kg N/ha, 15%, 2,5 tấn/ha, 480 đơn vị/ha; S: 10 kg N/ha, 90 kg N/ha, 10%, 2,8 tấn/ha, 650 đơn vị/ha.]\n\n[Hình 1: Biểu đồ cột ghép so sánh lượng nitrogen từ phân bón (cột đỏ) và nitrogen do vi khuẩn cố định (cột xanh, trục tung: lượng nitrogen bổ sung, kg N/ha) — P: phân bón 40, cố định 30; Q: 30 và 50; R: 20 và 70; S: 10 và 90.]\n\nNguồn tham khảo: Tia Sáng: \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" (16/03/2023). https://tiasang.com.vn/hai-che-pham-sinh-hoc-moi-giup-cai-tao-dat-nong-nghiep-5033317.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "108 kg N."
+    },
+    {
+     "label": "B",
+     "text": "408 kg N."
+    },
+    {
+     "label": "C",
+     "text": "180 kg N."
+    },
+    {
+     "label": "D",
+     "text": "300 kg N."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một trang trại áp dụng biện pháp Q liên tục trong hai vụ trên diện tích 1 ha. Lượng nitrogen lưu giữ cuối vụ thứ nhất trở thành lượng nitrogen ban đầu của vụ thứ hai, thay cho giá trị 30 kg N/ha được sử dụng ở vụ thứ nhất. Trong vụ thứ hai, do điều kiện môi trường bất lợi, lượng nitrogen do vi khuẩn cố định giảm 20% so với giá trị danh định và tỉ lệ thất thoát nitrogen tăng thêm 5 điểm phần trăm. Lượng nitrogen bổ sung từ phân bón và năng suất nông sản của cả hai vụ vẫn đúng bằng giá trị của biện pháp Q trong Bảng 1. Sau hai vụ, lượng nitrogen lưu giữ trong hệ thống thay đổi như thế nào so với lượng nitrogen ban đầu của vụ thứ nhất?",
+   "code": "DRIVE50DE26KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 VI KHUẨN NỐT SẦN VÀ KHẢ NĂNG CẢI THIỆN DINH DƯỠNG NITƠ TRONG ĐẤT NÔNG NGHIỆP Nitơ là nguyên tố dinh dưỡng khoáng thiết yếu đối với thực vật, tham gia cấu tạo protein, nucleic acid, diệp lục và nhiều hợp chất sinh học khác. Mặc dù nitrogen phân tử (N2) chiếm phần lớn thể tích khí quyển, phần lớn thực vật không thể trực tiếp sử dụng dạng nitrogen này. Một số vi khuẩn có khả năng cố định nitrogen nhờ hệ enzyme nitrogenase, chuyển N2 thành ammonia. Trong mối quan hệ cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu, cây cung cấp các hợp chất hữu cơ cho vi khuẩn, còn vi khuẩn cung cấp nguồn nitrogen đã được chuyển hóa cho cây. Theo bài viết \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" đăng trên Tia Sáng ngày 16/03/2023, ThS Nguyễn Thị Hạnh Nguyên và cộng sự thuộc Trung tâm Công nghệ sinh học TP.HCM đã nghiên cứu các vi khuẩn cố định đạm từ 17 mẫu rễ có nốt sần của một số cây họ Đậu. Nhóm nghiên cứu tuyển chọn hai chủng Rhizobium tropici QN3-R3 và Bradyrhizobium liaoningense LA3-R3 để phát triển chế phẩm sinh học. Than sinh học từ trấu được sử dụng làm chất mang nhằm hỗ trợ bảo vệ vi khuẩn, đồng thời tận dụng khả năng giữ nước và chất dinh dưỡng của vật liệu. Kết quả thử nghiệm được bài báo giới thiệu cho thấy việc sử dụng chế phẩm có thể cải thiện các chỉ tiêu sinh trưởng của cây lúa và cây đậu phộng. Năng suất lúa tăng khoảng 24% so với nhóm không sử dụng chế phẩm; hàm lượng nitrogen trong đất trồng đậu phộng tăng từ hai đến bốn lần và năng suất đậu phộng tăng trên 10%. Tuy nhiên, hiệu quả cố định nitrogen và sinh trưởng của cây còn phụ thuộc vào đặc điểm đất, giống cây, điều kiện môi trường và khả năng thích nghi của từng chủng vi khuẩn. Do đó, không thể mặc định rằng chế phẩm sẽ mang lại mức tăng năng suất giống nhau trong mọi điều kiện canh tác. ILP xây dựng mô hình giả định khảo sát bốn biện pháp bổ sung chế phẩm vi sinh P, Q, R và S trên cùng một giống cây họ Đậu. Mỗi lô đất có diện tích 1 ha, chứa lượng nitrogen khoáng có khả năng cung cấp cho cây ban đầu bằng 30 kg N. Trong mỗi vụ, nitrogen được bổ sung từ phân bón và hoạt động cố định nitrogen của vi khuẩn. Một phần tổng lượng nitrogen từ ba nguồn này bị thất thoát khỏi hệ thống, phần còn lại có thể được cây hấp thụ hoặc lưu giữ trong đất. Khi thu hoạch, nitrogen chứa trong nông sản được đưa ra khỏi hệ thống, còn toàn bộ phần phụ phẩm thực vật được hoàn trả cho đất. Giả sử nitrogen trong phụ phẩm được tính đầy đủ vào lượng nitrogen lưu giữ cuối vụ và không xảy ra các tổn thất khác. Nông sản khô có hàm lượng nitrogen bằng 3% khối lượng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình cân bằng nitrogen dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo. [Bảng 1: Các thông số của bốn biện pháp cải thiện dinh dưỡng nitrogen trong một vụ canh tác giả định — Biện pháp P: nitrogen bổ sung từ phân bón 40 kg N/ha, nitrogen được vi khuẩn cố định 30 kg N/ha, tỉ lệ thất thoát nitrogen 20%, năng suất nông sản khô 2,0 tấn/ha, chi phí 350 đơn vị/ha; Q: 30 kg N/ha, 50 kg N/ha, 10%, 2,4 tấn/ha, 420 đơn vị/ha; R: 20 kg N/ha, 70 kg N/ha, 15%, 2,5 tấn/ha, 480 đơn vị/ha; S: 10 kg N/ha, 90 kg N/ha, 10%, 2,8 tấn/ha, 650 đơn vị/ha.]\n\n[Hình 1: Biểu đồ cột ghép so sánh lượng nitrogen từ phân bón (cột đỏ) và nitrogen do vi khuẩn cố định (cột xanh, trục tung: lượng nitrogen bổ sung, kg N/ha) — P: phân bón 40, cố định 30; Q: 30 và 50; R: 20 và 70; S: 10 và 90.]\n\nNguồn tham khảo: Tia Sáng: \"Hai chế phẩm sinh học mới giúp cải tạo đất nông nghiệp\" (16/03/2023). https://tiasang.com.vn/hai-che-pham-sinh-hoc-moi-giup-cai-tao-dat-nong-nghiep-5033317.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng 7,0 kg N."
+    },
+    {
+     "label": "B",
+     "text": "Giảm 3,0 kg N."
+    },
+    {
+     "label": "C",
+     "text": "Giảm 19,55 kg N."
+    },
+    {
+     "label": "D",
+     "text": "Giảm 15,5 kg N."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong quá trình biểu hiện gene F9 ở tế bào gan, phân tử nào trực tiếp làm khuôn để ribosome tổng hợp chuỗi polypeptide của protein IX?",
+   "code": "DRIVE50DE26KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 LIỆU PHÁP GENE VÀ KHẢ NĂNG PHỤC HỒI CHỨC NĂNG ĐÔNG MÁU TRONG BỆNH HEMOPHILIA B Đông máu là một quá trình sinh lí giúp hạn chế mất máu khi mạch máu bị tổn thương. Quá trình này có sự tham gia của tiểu cầu và nhiều yếu tố đông máu, phần lớn là các protein có chức năng chuyên hóa. Hemophilia B là bệnh di truyền liên quan đến những biến đổi ở gene F9 nằm trên nhiễm sắc thể X, dẫn đến sự thiếu hụt hoặc suy giảm chức năng của yếu tố đông máu IX. Người mắc bệnh có thể gặp tình trạng chảy máu kéo dài hoặc xuất huyết bất thường. Do gene liên quan nằm trên nhiễm sắc thể X, bệnh thường biểu hiện ở nam giới nhiều hơn nữ giới. Theo bài viết \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" đăng trên Tia Sáng ngày 24/07/2022, nhóm nghiên cứu có sự tham gia của các chuyên gia thuộc University College London, Bệnh viện Royal Free và công ty Freeline Therapeutics đã thử nghiệm liệu pháp gene FLT180a trên bệnh nhân hemophilia B. Trong nghiên cứu kéo dài 26 tuần, chín trong số mười bệnh nhân được ghi nhận có khả năng sản xuất yếu tố đông máu IX một cách duy trì từ gan sau một lần sử dụng liệu pháp. Phương pháp này hướng đến việc cung cấp thông tin di truyền có khả năng giúp tế bào gan tổng hợp yếu tố đông máu IX, từ đó giảm sự phụ thuộc vào việc bổ sung protein đông máu thường xuyên. Tuy nhiên, nghiên cứu cũng ghi nhận những tác dụng bất lợi và bệnh nhân cần được theo dõi lâu dài. Việc tăng mức biểu hiện của một protein không nhất thiết luôn mang lại lợi ích lớn hơn, bởi hoạt động đông máu cần được duy trì trong giới hạn sinh lí phù hợp. Kết quả nghiên cứu cũng không có nghĩa là biến đổi di truyền gây bệnh đã được loại bỏ khỏi mọi tế bào của cơ thể hoặc chắc chắn không còn khả năng truyền cho thế hệ sau. ILP xây dựng mô hình giả định khảo sát bốn phương án chuyển gene P, Q, R và S trên các quần thể tế bào gan nuôi cấy, mỗi quần thể ban đầu gồm 2 triệu tế bào. Tỉ lệ tiếp nhận gene được tính trên tổng số tế bào ban đầu; tỉ lệ biểu hiện gene được tính trên số tế bào đã tiếp nhận gene. Chỉ các tế bào biểu hiện gene mới tổng hợp protein IX trong mô hình. Mỗi phân tử mRNA hoàn chỉnh được giả định làm khuôn tổng hợp trung bình 20 phân tử protein IX. Tỉ lệ protein có hoạt tính được tính trên tổng số phân tử protein IX đã được tổng hợp. Trong khoảng thời gian khảo sát, coi số tế bào không thay đổi, protein không bị phân hủy và không có nguồn protein IX khác. Cho protein IX có khối lượng mol quy ước bằng 57000 g/mol và hằng số Avogadro N_a = 6,02 × 10^23 mol^-1. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo, tiêu chuẩn điều trị hoặc hướng dẫn sử dụng liệu pháp gene cho người bệnh. [Bảng 2: Các thông số biểu hiện gene F9 và tổng hợp protein IX trong mô hình tế bào giả định — Phương án P: tỉ lệ tế bào tiếp nhận gene 50%, tỉ lệ biểu hiện gene trong số tế bào tiếp nhận 60%, số phân tử mRNA tạo thành/tế bào biểu hiện/giờ 1200, tỉ lệ protein IX có hoạt tính 90%, chi phí/mẻ 70 đơn vị; Q: 80%, 70%, 1600, 65%, 80 đơn vị; R: 75%, 80%, 1500, 90%, 100 đơn vị; S: 90%, 90%, 1800, 95%, 160 đơn vị.]\n\n[Hình 2: Biểu đồ cột ghép so sánh tỉ lệ tiếp nhận gene (cột đỏ) và tỉ lệ biểu hiện gene (cột xanh, trục tung: tỉ lệ, %) — P: tiếp nhận 50%, biểu hiện 60%; Q: 80% và 70%; R: 75% và 80%; S: 90% và 90%.]\n\nNguồn tham khảo: Tia Sáng: \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" (24/07/2022). https://tiasang.com.vn/lieu-phap-gen-lam-giam-nguy-co-chay-mau-o-benh-nhan-mau-kho-dong-5031774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "DNA mạch kép."
+    },
+    {
+     "label": "B",
+     "text": "RNA ribosome."
+    },
+    {
+     "label": "C",
+     "text": "RNA vận chuyển."
+    },
+    {
+     "label": "D",
+     "text": "RNA thông tin."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Một người đàn ông mắc hemophilia B được điều trị bằng liệu pháp gene hướng đến tế bào gan. Giả sử bệnh trong gia đình này do allele lặn h trên nhiễm sắc thể X quy định; allele H quy định kiểu hình bình thường và trội hoàn toàn so với h. Người đàn ông có kiểu gene X^hY, còn người vợ không mắc bệnh và có kiểu gene X^H X^H. Liệu pháp chỉ tác động đến tế bào sinh dưỡng, không làm thay đổi kiểu gene của tế bào sinh dục. Nhận định nào sau đây đúng về khả năng di truyền allele gây bệnh cho con của họ?",
+   "code": "DRIVE50DE26KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 LIỆU PHÁP GENE VÀ KHẢ NĂNG PHỤC HỒI CHỨC NĂNG ĐÔNG MÁU TRONG BỆNH HEMOPHILIA B Đông máu là một quá trình sinh lí giúp hạn chế mất máu khi mạch máu bị tổn thương. Quá trình này có sự tham gia của tiểu cầu và nhiều yếu tố đông máu, phần lớn là các protein có chức năng chuyên hóa. Hemophilia B là bệnh di truyền liên quan đến những biến đổi ở gene F9 nằm trên nhiễm sắc thể X, dẫn đến sự thiếu hụt hoặc suy giảm chức năng của yếu tố đông máu IX. Người mắc bệnh có thể gặp tình trạng chảy máu kéo dài hoặc xuất huyết bất thường. Do gene liên quan nằm trên nhiễm sắc thể X, bệnh thường biểu hiện ở nam giới nhiều hơn nữ giới. Theo bài viết \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" đăng trên Tia Sáng ngày 24/07/2022, nhóm nghiên cứu có sự tham gia của các chuyên gia thuộc University College London, Bệnh viện Royal Free và công ty Freeline Therapeutics đã thử nghiệm liệu pháp gene FLT180a trên bệnh nhân hemophilia B. Trong nghiên cứu kéo dài 26 tuần, chín trong số mười bệnh nhân được ghi nhận có khả năng sản xuất yếu tố đông máu IX một cách duy trì từ gan sau một lần sử dụng liệu pháp. Phương pháp này hướng đến việc cung cấp thông tin di truyền có khả năng giúp tế bào gan tổng hợp yếu tố đông máu IX, từ đó giảm sự phụ thuộc vào việc bổ sung protein đông máu thường xuyên. Tuy nhiên, nghiên cứu cũng ghi nhận những tác dụng bất lợi và bệnh nhân cần được theo dõi lâu dài. Việc tăng mức biểu hiện của một protein không nhất thiết luôn mang lại lợi ích lớn hơn, bởi hoạt động đông máu cần được duy trì trong giới hạn sinh lí phù hợp. Kết quả nghiên cứu cũng không có nghĩa là biến đổi di truyền gây bệnh đã được loại bỏ khỏi mọi tế bào của cơ thể hoặc chắc chắn không còn khả năng truyền cho thế hệ sau. ILP xây dựng mô hình giả định khảo sát bốn phương án chuyển gene P, Q, R và S trên các quần thể tế bào gan nuôi cấy, mỗi quần thể ban đầu gồm 2 triệu tế bào. Tỉ lệ tiếp nhận gene được tính trên tổng số tế bào ban đầu; tỉ lệ biểu hiện gene được tính trên số tế bào đã tiếp nhận gene. Chỉ các tế bào biểu hiện gene mới tổng hợp protein IX trong mô hình. Mỗi phân tử mRNA hoàn chỉnh được giả định làm khuôn tổng hợp trung bình 20 phân tử protein IX. Tỉ lệ protein có hoạt tính được tính trên tổng số phân tử protein IX đã được tổng hợp. Trong khoảng thời gian khảo sát, coi số tế bào không thay đổi, protein không bị phân hủy và không có nguồn protein IX khác. Cho protein IX có khối lượng mol quy ước bằng 57000 g/mol và hằng số Avogadro N_a = 6,02 × 10^23 mol^-1. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo, tiêu chuẩn điều trị hoặc hướng dẫn sử dụng liệu pháp gene cho người bệnh. [Bảng 2: Các thông số biểu hiện gene F9 và tổng hợp protein IX trong mô hình tế bào giả định — Phương án P: tỉ lệ tế bào tiếp nhận gene 50%, tỉ lệ biểu hiện gene trong số tế bào tiếp nhận 60%, số phân tử mRNA tạo thành/tế bào biểu hiện/giờ 1200, tỉ lệ protein IX có hoạt tính 90%, chi phí/mẻ 70 đơn vị; Q: 80%, 70%, 1600, 65%, 80 đơn vị; R: 75%, 80%, 1500, 90%, 100 đơn vị; S: 90%, 90%, 1800, 95%, 160 đơn vị.]\n\n[Hình 2: Biểu đồ cột ghép so sánh tỉ lệ tiếp nhận gene (cột đỏ) và tỉ lệ biểu hiện gene (cột xanh, trục tung: tỉ lệ, %) — P: tiếp nhận 50%, biểu hiện 60%; Q: 80% và 70%; R: 75% và 80%; S: 90% và 90%.]\n\nNguồn tham khảo: Tia Sáng: \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" (24/07/2022). https://tiasang.com.vn/lieu-phap-gen-lam-giam-nguy-co-chay-mau-o-benh-nhan-mau-kho-dong-5031774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tất cả con gái mang allele h nhưng không biểu hiện bệnh theo mô hình; tất cả con trai không mang allele h."
+    },
+    {
+     "label": "B",
+     "text": "Tất cả con trai mắc bệnh vì nhận nhiễm sắc thể X từ bố."
+    },
+    {
+     "label": "C",
+     "text": "Một nửa số con gái mắc bệnh, còn tất cả con trai mang allele h."
+    },
+    {
+     "label": "D",
+     "text": "Sau điều trị, tất cả con trai và con gái đều không thể nhận allele h từ bố."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một phòng thí nghiệm sử dụng phương án R trong Bảng 2 trên quần thể ban đầu gồm 2 triệu tế bào gan. Sau khi quá trình tiếp nhận và biểu hiện gene đã ổn định, các tế bào được theo dõi trong ba giờ. Giả sử toàn bộ các thông số đúng bằng giá trị danh định và số phân tử mRNA được tạo ra trong thời gian khảo sát đều hoàn thành quá trình dịch mã theo quy ước của ngữ liệu. Kéo các thẻ giá trị số thích hợp vào ba chỗ trống. Mỗi thẻ chỉ được sử dụng tối đa một lần và có một thẻ nhiễu. Làm tròn khối lượng protein đến hai chữ số thập phân.\n(1) Tổng số phân tử mRNA được tạo ra trong ba giờ là [[1]] phân tử.\n(2) Tổng số phân tử protein IX có hoạt tính được tạo thành trong ba giờ là [[2]] phân tử.\n(3) Khối lượng protein IX có hoạt tính được tạo thành trong ba giờ là [[3]] ng.",
+   "code": "DRIVE50DE26KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 LIỆU PHÁP GENE VÀ KHẢ NĂNG PHỤC HỒI CHỨC NĂNG ĐÔNG MÁU TRONG BỆNH HEMOPHILIA B Đông máu là một quá trình sinh lí giúp hạn chế mất máu khi mạch máu bị tổn thương. Quá trình này có sự tham gia của tiểu cầu và nhiều yếu tố đông máu, phần lớn là các protein có chức năng chuyên hóa. Hemophilia B là bệnh di truyền liên quan đến những biến đổi ở gene F9 nằm trên nhiễm sắc thể X, dẫn đến sự thiếu hụt hoặc suy giảm chức năng của yếu tố đông máu IX. Người mắc bệnh có thể gặp tình trạng chảy máu kéo dài hoặc xuất huyết bất thường. Do gene liên quan nằm trên nhiễm sắc thể X, bệnh thường biểu hiện ở nam giới nhiều hơn nữ giới. Theo bài viết \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" đăng trên Tia Sáng ngày 24/07/2022, nhóm nghiên cứu có sự tham gia của các chuyên gia thuộc University College London, Bệnh viện Royal Free và công ty Freeline Therapeutics đã thử nghiệm liệu pháp gene FLT180a trên bệnh nhân hemophilia B. Trong nghiên cứu kéo dài 26 tuần, chín trong số mười bệnh nhân được ghi nhận có khả năng sản xuất yếu tố đông máu IX một cách duy trì từ gan sau một lần sử dụng liệu pháp. Phương pháp này hướng đến việc cung cấp thông tin di truyền có khả năng giúp tế bào gan tổng hợp yếu tố đông máu IX, từ đó giảm sự phụ thuộc vào việc bổ sung protein đông máu thường xuyên. Tuy nhiên, nghiên cứu cũng ghi nhận những tác dụng bất lợi và bệnh nhân cần được theo dõi lâu dài. Việc tăng mức biểu hiện của một protein không nhất thiết luôn mang lại lợi ích lớn hơn, bởi hoạt động đông máu cần được duy trì trong giới hạn sinh lí phù hợp. Kết quả nghiên cứu cũng không có nghĩa là biến đổi di truyền gây bệnh đã được loại bỏ khỏi mọi tế bào của cơ thể hoặc chắc chắn không còn khả năng truyền cho thế hệ sau. ILP xây dựng mô hình giả định khảo sát bốn phương án chuyển gene P, Q, R và S trên các quần thể tế bào gan nuôi cấy, mỗi quần thể ban đầu gồm 2 triệu tế bào. Tỉ lệ tiếp nhận gene được tính trên tổng số tế bào ban đầu; tỉ lệ biểu hiện gene được tính trên số tế bào đã tiếp nhận gene. Chỉ các tế bào biểu hiện gene mới tổng hợp protein IX trong mô hình. Mỗi phân tử mRNA hoàn chỉnh được giả định làm khuôn tổng hợp trung bình 20 phân tử protein IX. Tỉ lệ protein có hoạt tính được tính trên tổng số phân tử protein IX đã được tổng hợp. Trong khoảng thời gian khảo sát, coi số tế bào không thay đổi, protein không bị phân hủy và không có nguồn protein IX khác. Cho protein IX có khối lượng mol quy ước bằng 57000 g/mol và hằng số Avogadro N_a = 6,02 × 10^23 mol^-1. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo, tiêu chuẩn điều trị hoặc hướng dẫn sử dụng liệu pháp gene cho người bệnh. [Bảng 2: Các thông số biểu hiện gene F9 và tổng hợp protein IX trong mô hình tế bào giả định — Phương án P: tỉ lệ tế bào tiếp nhận gene 50%, tỉ lệ biểu hiện gene trong số tế bào tiếp nhận 60%, số phân tử mRNA tạo thành/tế bào biểu hiện/giờ 1200, tỉ lệ protein IX có hoạt tính 90%, chi phí/mẻ 70 đơn vị; Q: 80%, 70%, 1600, 65%, 80 đơn vị; R: 75%, 80%, 1500, 90%, 100 đơn vị; S: 90%, 90%, 1800, 95%, 160 đơn vị.]\n\n[Hình 2: Biểu đồ cột ghép so sánh tỉ lệ tiếp nhận gene (cột đỏ) và tỉ lệ biểu hiện gene (cột xanh, trục tung: tỉ lệ, %) — P: tiếp nhận 50%, biểu hiện 60%; Q: 80% và 70%; R: 75% và 80%; S: 90% và 90%.]\n\nNguồn tham khảo: Tia Sáng: \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" (24/07/2022). https://tiasang.com.vn/lieu-phap-gen-lam-giam-nguy-co-chay-mau-o-benh-nhan-mau-kho-dong-5031774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "A. 7,67",
+    "B. 5,40 × 10^9",
+    "C. 9,72 × 10^10",
+    "D. 9,20"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "tf",
+   "text": "Hai quần thể tế bào gan được xử lí theo phương án Q và R trong Bảng 2. Mỗi quần thể ban đầu gồm 2 triệu tế bào. Trong hai giờ đầu, mọi thông số biểu hiện gene và tổng hợp protein đúng bằng giá trị danh định. Ngay sau hai giờ đầu, một yếu tố bất lợi làm 25% số tế bào đang biểu hiện gene của mỗi nhóm ngừng phiên mã hoàn toàn. Các tế bào còn lại tiếp tục tạo mRNA trong ba giờ tiếp theo với tốc độ không đổi. Protein đã được tổng hợp trước thời điểm xuất hiện yếu tố bất lợi vẫn được giữ nguyên và có hoạt tính như ban đầu. Mỗi phân tử mRNA tạo thành đều được dịch mã đầy đủ theo quy ước của mô hình, không xét sự chậm trễ giữa phiên mã và dịch mã. Hãy xác định tính đúng sai của các phát biểu sau.",
+   "code": "DRIVE50DE26KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 LIỆU PHÁP GENE VÀ KHẢ NĂNG PHỤC HỒI CHỨC NĂNG ĐÔNG MÁU TRONG BỆNH HEMOPHILIA B Đông máu là một quá trình sinh lí giúp hạn chế mất máu khi mạch máu bị tổn thương. Quá trình này có sự tham gia của tiểu cầu và nhiều yếu tố đông máu, phần lớn là các protein có chức năng chuyên hóa. Hemophilia B là bệnh di truyền liên quan đến những biến đổi ở gene F9 nằm trên nhiễm sắc thể X, dẫn đến sự thiếu hụt hoặc suy giảm chức năng của yếu tố đông máu IX. Người mắc bệnh có thể gặp tình trạng chảy máu kéo dài hoặc xuất huyết bất thường. Do gene liên quan nằm trên nhiễm sắc thể X, bệnh thường biểu hiện ở nam giới nhiều hơn nữ giới. Theo bài viết \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" đăng trên Tia Sáng ngày 24/07/2022, nhóm nghiên cứu có sự tham gia của các chuyên gia thuộc University College London, Bệnh viện Royal Free và công ty Freeline Therapeutics đã thử nghiệm liệu pháp gene FLT180a trên bệnh nhân hemophilia B. Trong nghiên cứu kéo dài 26 tuần, chín trong số mười bệnh nhân được ghi nhận có khả năng sản xuất yếu tố đông máu IX một cách duy trì từ gan sau một lần sử dụng liệu pháp. Phương pháp này hướng đến việc cung cấp thông tin di truyền có khả năng giúp tế bào gan tổng hợp yếu tố đông máu IX, từ đó giảm sự phụ thuộc vào việc bổ sung protein đông máu thường xuyên. Tuy nhiên, nghiên cứu cũng ghi nhận những tác dụng bất lợi và bệnh nhân cần được theo dõi lâu dài. Việc tăng mức biểu hiện của một protein không nhất thiết luôn mang lại lợi ích lớn hơn, bởi hoạt động đông máu cần được duy trì trong giới hạn sinh lí phù hợp. Kết quả nghiên cứu cũng không có nghĩa là biến đổi di truyền gây bệnh đã được loại bỏ khỏi mọi tế bào của cơ thể hoặc chắc chắn không còn khả năng truyền cho thế hệ sau. ILP xây dựng mô hình giả định khảo sát bốn phương án chuyển gene P, Q, R và S trên các quần thể tế bào gan nuôi cấy, mỗi quần thể ban đầu gồm 2 triệu tế bào. Tỉ lệ tiếp nhận gene được tính trên tổng số tế bào ban đầu; tỉ lệ biểu hiện gene được tính trên số tế bào đã tiếp nhận gene. Chỉ các tế bào biểu hiện gene mới tổng hợp protein IX trong mô hình. Mỗi phân tử mRNA hoàn chỉnh được giả định làm khuôn tổng hợp trung bình 20 phân tử protein IX. Tỉ lệ protein có hoạt tính được tính trên tổng số phân tử protein IX đã được tổng hợp. Trong khoảng thời gian khảo sát, coi số tế bào không thay đổi, protein không bị phân hủy và không có nguồn protein IX khác. Cho protein IX có khối lượng mol quy ước bằng 57000 g/mol và hằng số Avogadro N_a = 6,02 × 10^23 mol^-1. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo, tiêu chuẩn điều trị hoặc hướng dẫn sử dụng liệu pháp gene cho người bệnh. [Bảng 2: Các thông số biểu hiện gene F9 và tổng hợp protein IX trong mô hình tế bào giả định — Phương án P: tỉ lệ tế bào tiếp nhận gene 50%, tỉ lệ biểu hiện gene trong số tế bào tiếp nhận 60%, số phân tử mRNA tạo thành/tế bào biểu hiện/giờ 1200, tỉ lệ protein IX có hoạt tính 90%, chi phí/mẻ 70 đơn vị; Q: 80%, 70%, 1600, 65%, 80 đơn vị; R: 75%, 80%, 1500, 90%, 100 đơn vị; S: 90%, 90%, 1800, 95%, 160 đơn vị.]\n\n[Hình 2: Biểu đồ cột ghép so sánh tỉ lệ tiếp nhận gene (cột đỏ) và tỉ lệ biểu hiện gene (cột xanh, trục tung: tỉ lệ, %) — P: tiếp nhận 50%, biểu hiện 60%; Q: 80% và 70%; R: 75% và 80%; S: 90% và 90%.]\n\nNguồn tham khảo: Tia Sáng: \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" (24/07/2022). https://tiasang.com.vn/lieu-phap-gen-lam-giam-nguy-co-chay-mau-o-benh-nhan-mau-kho-dong-5031774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trước khi xuất hiện yếu tố bất lợi, phương án Q có 1,12 triệu tế bào biểu hiện gene, ít hơn phương án R 80000 tế bào.",
+    "Vì số phân tử mRNA tạo thành trên mỗi tế bào trong một giờ của phương án Q lớn hơn R nên tổng số phân tử protein IX có hoạt tính được tạo ra trong hai giờ đầu của Q cũng lớn hơn R.",
+    "Sau toàn bộ năm giờ khảo sát có xét yếu tố bất lợi, tổng số phân tử protein IX có hoạt tính được tạo ra ở phương án R bằng 1,377 × 1011 phân tử.",
+    "Nếu không có yếu tố bất lợi, tổng lượng protein IX có hoạt tính của mỗi nhóm sẽ lớn hơn đúng 25% so với lượng protein tương ứng khi có yếu tố bất lợi."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở nghiên cứu cần lựa chọn một trong bốn phương án P, Q, R và S ở Bảng 2 để khảo sát khả năng tổng hợp protein IX có hoạt tính trong bốn giờ. Mỗi phương án sử dụng 2 triệu tế bào gan ban đầu. Do sai số kĩ thuật, tỉ lệ tế bào tiếp nhận gene và tỉ lệ biểu hiện gene trong số tế bào tiếp nhận đều có thể thấp hơn giá trị danh định tối đa 5 điểm phần trăm. Hai sai số độc lập và có thể đồng thời đạt mức bất lợi nhất. Ngoài ra, hiệu suất dịch mã có thể giảm từ 20 xuống còn 18 phân tử protein IX trên mỗi phân tử mRNA. Tốc độ tạo mRNA, tỉ lệ protein IX có hoạt tính và chi phí được coi là chính xác. Phương án được chọn phải đồng thời bảo đảm trong mọi trường hợp sai số cho phép: (1) tổng số phân tử protein IX có hoạt tính tạo thành trong bốn giờ không thấp hơn 4,5 × 1010 phân tử; (2) trong số protein IX được tạo thành, tỉ lệ giữa số phân tử có hoạt tính và số phân tử không có hoạt tính không thấp hơn 4; (3) chi phí thực hiện một mẻ không vượt quá 120 đơn vị. Sau khi xác định phương án duy nhất đáp ứng cả ba điều kiện, hãy tính khối lượng protein IX có hoạt tính nhỏ nhất được tạo thành trong bốn giờ và chi phí lớn nhất trên mỗi nanogram protein IX có hoạt tính. Làm tròn các kết quả đến hai chữ số thập phân và không làm tròn kết quả trung gian.",
+   "code": "DRIVE50DE26KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 LIỆU PHÁP GENE VÀ KHẢ NĂNG PHỤC HỒI CHỨC NĂNG ĐÔNG MÁU TRONG BỆNH HEMOPHILIA B Đông máu là một quá trình sinh lí giúp hạn chế mất máu khi mạch máu bị tổn thương. Quá trình này có sự tham gia của tiểu cầu và nhiều yếu tố đông máu, phần lớn là các protein có chức năng chuyên hóa. Hemophilia B là bệnh di truyền liên quan đến những biến đổi ở gene F9 nằm trên nhiễm sắc thể X, dẫn đến sự thiếu hụt hoặc suy giảm chức năng của yếu tố đông máu IX. Người mắc bệnh có thể gặp tình trạng chảy máu kéo dài hoặc xuất huyết bất thường. Do gene liên quan nằm trên nhiễm sắc thể X, bệnh thường biểu hiện ở nam giới nhiều hơn nữ giới. Theo bài viết \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" đăng trên Tia Sáng ngày 24/07/2022, nhóm nghiên cứu có sự tham gia của các chuyên gia thuộc University College London, Bệnh viện Royal Free và công ty Freeline Therapeutics đã thử nghiệm liệu pháp gene FLT180a trên bệnh nhân hemophilia B. Trong nghiên cứu kéo dài 26 tuần, chín trong số mười bệnh nhân được ghi nhận có khả năng sản xuất yếu tố đông máu IX một cách duy trì từ gan sau một lần sử dụng liệu pháp. Phương pháp này hướng đến việc cung cấp thông tin di truyền có khả năng giúp tế bào gan tổng hợp yếu tố đông máu IX, từ đó giảm sự phụ thuộc vào việc bổ sung protein đông máu thường xuyên. Tuy nhiên, nghiên cứu cũng ghi nhận những tác dụng bất lợi và bệnh nhân cần được theo dõi lâu dài. Việc tăng mức biểu hiện của một protein không nhất thiết luôn mang lại lợi ích lớn hơn, bởi hoạt động đông máu cần được duy trì trong giới hạn sinh lí phù hợp. Kết quả nghiên cứu cũng không có nghĩa là biến đổi di truyền gây bệnh đã được loại bỏ khỏi mọi tế bào của cơ thể hoặc chắc chắn không còn khả năng truyền cho thế hệ sau. ILP xây dựng mô hình giả định khảo sát bốn phương án chuyển gene P, Q, R và S trên các quần thể tế bào gan nuôi cấy, mỗi quần thể ban đầu gồm 2 triệu tế bào. Tỉ lệ tiếp nhận gene được tính trên tổng số tế bào ban đầu; tỉ lệ biểu hiện gene được tính trên số tế bào đã tiếp nhận gene. Chỉ các tế bào biểu hiện gene mới tổng hợp protein IX trong mô hình. Mỗi phân tử mRNA hoàn chỉnh được giả định làm khuôn tổng hợp trung bình 20 phân tử protein IX. Tỉ lệ protein có hoạt tính được tính trên tổng số phân tử protein IX đã được tổng hợp. Trong khoảng thời gian khảo sát, coi số tế bào không thay đổi, protein không bị phân hủy và không có nguồn protein IX khác. Cho protein IX có khối lượng mol quy ước bằng 57000 g/mol và hằng số Avogadro N_a = 6,02 × 10^23 mol^-1. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và mô hình dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo, tiêu chuẩn điều trị hoặc hướng dẫn sử dụng liệu pháp gene cho người bệnh. [Bảng 2: Các thông số biểu hiện gene F9 và tổng hợp protein IX trong mô hình tế bào giả định — Phương án P: tỉ lệ tế bào tiếp nhận gene 50%, tỉ lệ biểu hiện gene trong số tế bào tiếp nhận 60%, số phân tử mRNA tạo thành/tế bào biểu hiện/giờ 1200, tỉ lệ protein IX có hoạt tính 90%, chi phí/mẻ 70 đơn vị; Q: 80%, 70%, 1600, 65%, 80 đơn vị; R: 75%, 80%, 1500, 90%, 100 đơn vị; S: 90%, 90%, 1800, 95%, 160 đơn vị.]\n\n[Hình 2: Biểu đồ cột ghép so sánh tỉ lệ tiếp nhận gene (cột đỏ) và tỉ lệ biểu hiện gene (cột xanh, trục tung: tỉ lệ, %) — P: tiếp nhận 50%, biểu hiện 60%; Q: 80% và 70%; R: 75% và 80%; S: 90% và 90%.]\n\nNguồn tham khảo: Tia Sáng: \"Liệu pháp gen làm giảm nguy cơ chảy máu ở bệnh nhân máu khó đông\" (24/07/2022). https://tiasang.com.vn/lieu-phap-gen-lam-giam-nguy-co-chay-mau-o-benh-nhan-mau-kho-dong-5031774.html Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án P; 3,64 ng; 19,21 đơn vị/ng."
+    },
+    {
+     "label": "B",
+     "text": "Phương án R; 9,66 ng; 10,35 đơn vị/ng."
+    },
+    {
+     "label": "C",
+     "text": "Phương án Q; 6,91 ng; 11,57 đơn vị/ng."
+    },
+    {
+     "label": "D",
+     "text": "Phương án S; 17,55 ng; 9,12 đơn vị/ng."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de26khoahoc",
+  "short_code": "DRIVE50DE26KHOAHOC",
+  "title": "Drive TSA Đề 26 (ILP) — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "Phương án C",
+     "Phương án B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "0,32",
+     "40"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "drag",
+    "correct": [
+     "25",
+     "45"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "drag",
+    "correct": [
+     "0,468",
+     "2,0"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "B. 5,40 × 10^9",
+     "C. 9,72 × 10^10",
+     "D. 9,20"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: A. P_r = P_g − P_p; khi P_p > 0 thì công suất ròng nhỏ hơn công suất tổng. Số mô-đun không phải yếu tố duy nhất quyết định điện năng hay khả năng thương mại.",
+  "2": "Đáp án: B. Phương án B: mỗi mô-đun ròng 110 − 10 = 100 MW; 3 mô-đun trong 4 h cho E = 3×100×4 = 1200 MWh.",
+  "3": "Đáp án: C. E_B = 1200 MWh, E_C = (150 − 15)×8 = 1080 MWh; (1200 − 1080)/1080 × 100% ≈ 11,11%.",
+  "4": "Đáp án: (1) Phương án C; (2) Phương án B. Điện năng ròng một mô-đun: A (80−5)×6 = 450 MWh; B (110−10)×4 = 400 MWh; C (150−15)×8 = 1080 MWh.",
+  "5": "Đáp án: D. Tổng điện năng phát: 2×80×6 + 3×110×4 + 150×8 = 3480 MWh; tiêu thụ nội bộ 2×5×6 + 3×10×4 + 15×8 = 300 MWh; hệ số ròng = 3180/3480 × 100% ≈ 91,38%.",
+  "6": "Đáp án: B. Biến đổi cấu trúc khoáng vật gây giãn nở không đồng đều, tạo ứng suất bên trong và tăng nguy cơ nứt; một mẫu riêng lẻ không đủ kết luận toàn bộ kết cấu.",
+  "7": "Đáp án: C. Mẫu Y sau thí nghiệm: ρ = 390/168 ≈ 2,32 g/cm^3.",
+  "8": "Đáp án: D. Mẫu Z: ρ_0 = 520/200 = 2,60 g/cm^3, ρ_1 = 520/218 ≈ 2,385 g/cm^3; mức giảm ≈ (2,60 − 2,385)/2,60 × 100% ≈ 8,26%.",
+  "9": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. Khối lượng riêng ban đầu cả ba mẫu đều 2,60 g/cm^3. Độ giãn nở: X 6%, Y 12%, Z 9% nên Y lớn nhất và gấp đôi X, không gấp ba. Sau thí nghiệm ρ_X ≈ 2,45 > ρ_Z ≈ 2,39 > ρ_Y ≈ 2,32 g/cm^3.",
+  "10": "Đáp án: A. Nhóm 2X + Y + Z: V_0 = 550 cm^3, V_1 = 598 cm^3, giãn nở 48/550 × 100% ≈ 8,73%; khối lượng 1430 g nên ρ trung bình sau = 1430/598 ≈ 2,39 g/cm^3.",
+  "11": "Đáp án: C. Suất liều tăng cần phân tích thêm trước khi kết luận nguyên nhân; không tự động chứng minh sự cố hạt nhân.",
+  "12": "Đáp án: D. Trạm B khoảng I: Ḣ = 1,50×(140 − 10) = 195 nSv/h.",
+  "13": "Đáp án: A. Suất liều vượt nền A theo khoảng I–IV: 25, 100, 200, 50 nSv/h → liều vượt nền tích lũy 25×2 + 100×3 + 200×1 + 50×2 = 650 nSv. B: 45, 15, 150, 75 → 45×2 + 15×3 + 150×1 + 75×2 = 435 nSv. A lớn hơn B (650−435)/435 × 100% ≈ 49,43%.",
+  "14": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. Ngưỡng vượt nền ≥75 nSv/h: A đạt ở khoảng II–III liên tục 4 h, liều chuỗi 100×3 + 200×1 = 500 nSv. B đạt ở III–IV (150 rồi 75 nSv/h) liên tục 3 h nên đủ đánh dấu, liều chuỗi 150×1 + 75×2 = 300 nSv, kém A đúng 200 nSv. A xác nhận sau 2 h của chuỗi bắt đầu ở giờ 2 (giờ 4), B chuỗi bắt đầu giờ 5, xác nhận giờ 7 — B muộn hơn, không sớm hơn.",
+  "15": "Đáp án: B. Liều tích lũy hiện tại hai trạm: A (125×2 + 200×3 + 300×1 + 150×2) = 1450 nSv; B (195×2 + 165×3 + 300×1 + 225×2) = 1635 nSv; tổng 3085 nSv trên 16 giờ-trạm. Mục tiêu trung bình 200 nSv/h cần tổng 3200 nSv, thiếu 115 nSv; tăng R_B khoảng III (1 h, k_B = 1,50) cần ΔR = 115/1,50 ≈ 76,67 nSv/h.",
+  "16": "Đáp án: A. Coumarin còn gắn giữ penicillin chưa hoạt hóa; ánh sáng xanh tách nhóm này, giải phóng penicillin tự do.",
+  "17": "Đáp án: C. E mol photon = N_A·hc/λ = 6,022×10^23 × 6,626×10^-34 × 3,00×10^8 / (450×10^-9) ≈ 2,66×10^5 J/mol = 266 kJ/mol.",
+  "18": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) Đúng cơ chế chưa hoạt hóa. b) E = hc/λ nên photon 490 nm năng lượng nhỏ hơn 450 nm. c) Mẫu P hiệu suất 75%. d) Ánh sáng ngoài chỉ tới vùng không quá sâu, vùng sâu có thể cần nội soi.",
+  "19": "Đáp án: D. Mẫu S: ΔC = 1,20 − 0,30 = 0,90 mmol/L; n = 0,90 mmol/L × 0,025 L = 0,0225 mmol = 2,25×10^-5 mol penicillin (tỉ lệ 1:1).",
+  "20": "Đáp án: (1) 0,32; (2) 40. Mẫu R: nồng độ tạo thành 0,80 − 0,48 = 0,32 mmol/L; hiệu suất 0,32/0,80 × 100% = 40%.",
+  "21": "Đáp án: B. Chất đối chiếu dùng để nhận diện, định lượng và kiểm soát chất lượng dược liệu/chế phẩm; không tự chứng minh hiệu quả điều trị trên người.",
+  "22": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. a) Mẻ Q: 250 × 10,0% = 25,0 g cao. b) Mẻ R tổng nồng độ 0,9 + 0,9 = 1,8 mg/g. c) Mẻ P: cao 24 g × (1,0 + 0,8) mg/g = 43,2 mg, không phải 48,0 mg. d) Mẻ S: 30 g × 1,5 = 45 mg < mẻ R 33 g × 1,8 = 59,4 mg.",
+  "23": "Đáp án: A. Mẻ R: cao 300 × 11,0% = 33 g; tổng hai chất 33 × 1,8 = 59,4 mg.",
+  "24": "Đáp án: (1) 25; (2) 45. Mẻ Q: cao 250 × 10,0% = 25 g; tổng hai chất 25 × (1,2 + 0,6) = 45 mg.",
+  "25": "Đáp án: C. Mở rộng mẻ R lên 500 g bột: cao 500 × 11,0% = 55 g; tổng hai chất 55 × 1,8 = 99 mg.",
+  "26": "Đáp án: D. 95% là tỉ lệ nước trong thành phần hydrogel; 200% là khả năng giữ nước tối đa so với khối lượng vật liệu — hai đại lượng khác nhau.",
+  "27": "Đáp án: B. Mẫu P: nước hấp thụ = chất mang khô 2,980 g × hệ số 2,0 g/g = 5,96 g.",
+  "28": "Đáp án: (1) 0,468; (2) 2,0. Mẫu P: alginate 1,980/198 = 10 mmol mắt xích, CaCl2 4,0 mmol liên kết 8 mmol mắt xích, còn 2,0 mmol chưa liên kết; NaCl tạo thành 8 mmol × 58,5 mg/mmol = 468 mg = 0,468 g.",
+  "29": "Đáp án: A. Chỉ xét mẫu CaCl2 không thiếu (Q cần 6,0, R cần 4,0, S cần 5,0 mmol; P cần 5,0 nhưng chỉ có 4,0 nên loại). Chỉ số giải phóng/khối lượng trương nở: Q 120 mg/9,603 g ≈ 12,50 mg/g; R 75/8,369 ≈ 8,96; S 136/7,908 ≈ 17,20 — lớn nhất là mẫu S.",
+  "30": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. Một mẻ R: alginate 8 mmol cần 4 mmol CaCl2, dư 1,0 mmol (a đúng); NaCl 8 mmol = 0,468 g/mẻ, mười mẻ 4,68 g, không phải 5,85 g (b sai); hoạt chất giải phóng 100 × 75% × 10 = 750 mg = 0,750 g (c đúng); nước hấp thụ 2,584 × 2,2 × 10 = 56,848 g, không phải 5,6848 g (d sai).",
+  "31": "Đáp án: B. Nitrogenase xúc tác chuyển nitrogen phân tử N2 thành ammonia.",
+  "32": "Đáp án: D. Thiết kế giai thừa 2×2 (không bổ sung / chỉ vi khuẩn / chỉ than sinh học / cả hai), điều kiện khác tương đương và lặp lại, mới tách được tác động riêng và tương tác.",
+  "33": "Đáp án: a) Đúng; b) Đúng; c) Sai; d) Sai. a) Cộng sinh trao đổi dinh dưỡng hai chiều. b) R: 20 + 70 = 90 kg N/ha/vụ. c) S cao hơn P (2,8−2,0)/2,0 = 40%, không phải 28,57%. d) Tổng trước thất thoát của S là 30 + 10 + 90 = 130 kg N/ha, cao nhất chứ không thấp nhất.",
+  "34": "Đáp án: A. Biện pháp R mỗi ha: tổng (30 + 20 + 70) × (1 − 15%) = 102 kg N; nông sản 2,5 tấn khô chứa 2500 × 3% = 75 kg N đưa ra; lưu giữ 27 kg N/ha, trên 4 ha là 108 kg N.",
+  "35": "Đáp án: C. Vụ 1 biện pháp Q: (30 + 30 + 50) × 90% − 2400×3% = 99 − 72 = 27 kg N/ha. Vụ 2: ban đầu 27, phân bón 30, cố định giảm 20% còn 40, thất thoát 15%: (27+30+40) × 85% − 72 = 82,45 − 72 = 10,45 kg N/ha; so với ban đầu vụ 1 (30) giảm 19,55 kg N.",
+  "36": "Đáp án: D. Ribosome dùng RNA thông tin (mRNA) làm khuôn tổng hợp chuỗi polypeptide protein IX.",
+  "37": "Đáp án: A. Bố X^hY × mẹ X^H X^H: con gái nhận X^h từ bố và X^H từ mẹ nên mang allele h nhưng không biểu hiện bệnh (lặn); con trai nhận X^H từ mẹ nên không mang h. Liệu pháp tế bào sinh dưỡng không đổi kiểu gene tế bào sinh dục.",
+  "38": "Đáp án: (1) B. 5,40 × 10^9; (2) C. 9,72 × 10^10; (3) D. 9,20. Phương án R: tế bào biểu hiện 2×10^6 × 75% × 80% = 1,2×10^6; mRNA trong 3 giờ 1,2×10^6 × 1500 × 3 = 5,40×10^9; protein có hoạt tính 5,40×10^9 × 20 × 90% = 9,72×10^10 phân tử; khối lượng 9,72×10^10/6,02×10^23 × 57000 g ≈ 9,20 ng.",
+  "39": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) Q biểu hiện 2×10^6×80%×70% = 1,12 triệu, R 1,20 triệu, hơn 80000. b) Protein hoạt tính 2 giờ đầu: Q 1,12×10^6×1600×2×20×65% ≈ 4,66×10^10 < R 1,20×10^6×1500×2×20×90% = 6,48×10^10. c) R: tốc độ 3,24×10^10/giờ, tổng (2 + 3×75%) giờ hiệu dụng = 4,25 × 3,24×10^10 = 1,377×10^11. d) Không bất lợi 5 giờ so với 4,25 giờ hiệu dụng chỉ lớn hơn khoảng 17,6%, không phải 25%.",
+  "40": "Đáp án: B. Trường hợp xấu nhất (tiếp nhận/biểu hiện đều giảm 5 điểm phần trăm, dịch mã 18): P tạo ≈3,85×10^10 < 4,5×10^10 (loại); Q tỉ lệ hoạt tính/không hoạt tính 65/35 ≈ 1,86 < 4 (loại); S chi phí 160 > 120 (loại); R đạt cả ba: tế bào biểu hiện xấu nhất 2×10^6×70%×75% = 1,05×10^6, protein hoạt tính 1,05×10^6×1500×4×18×90% = 1,0206×10^11 phân tử, khối lượng ≈ 9,66 ng, chi phí tối đa 100/9,66 ≈ 10,35 đơn vị/ng."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 26 (ILP), phần Tư duy Khoa học ghép Vật lí Câu 01–15 + Hóa học Câu 01–15 + Sinh học Câu 01–10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lí (Ngữ liệu 01 SMR Câu 1–5; Ngữ liệu 02 bê tông/bức xạ Câu 6–10; Ngữ liệu 03 quan trắc bức xạ Câu 11–15)",
+   "16-30": "Hóa học (Ngữ liệu 01 Penicillin-PPG Câu 16–20; Ngữ liệu 02 dứa dại Câu 21–25; Ngữ liệu 03 hydrogel Câu 26–30)",
+   "31-40": "Sinh học (Ngữ liệu 01 vi khuẩn nốt sần Câu 31–35; Ngữ liệu 02 liệu pháp gene hemophilia B Câu 36–40)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": {
+   "vat-ly": "3d5c774ffd30216237c3f1473c63039b",
+   "hoa-hoc": "9955d4fe2546d99f71debfbd77b347d4",
+   "sinh-hoc": "ff8274c779962c720c5d5dc26876441d"
+  },
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-26/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": {
+   "vat-ly": "7d50a83527a33e5d083b5655b6697eda",
+   "hoa-hoc": "a0f2e6cef09521dae1ef8bdc0f1f2381",
+   "sinh-hoc": "f68b705b6e6045aa5d57ad48bd0d25c5"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "dap_an_loi_giai": "Đáp án từ loi-giai.pdf từng môn, đã kiểm nhất quán bằng tính lại các câu định lượng và đối chiếu phương án (40/40 khớp, không câu null); chưa phản biện độc lập. _solutions tóm tắt theo lời giải nguồn kèm phép tính kiểm chứng.",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); biểu đồ cột Hóa Hình 1–3 và Sinh Hình 1–2 lặp số liệu bảng, đã ghi giá trị từng cột (render trang gốc kiểm chứng).",
+   "Kéo thả: Câu 4 (Lý 4), 20 (Hóa 5), 24 (Hóa 9), 28 (Hóa 13), 38 (Sinh 8, ngân hàng thẻ A–D có 1 thẻ nhiễu). Đúng/sai 4 mệnh đề: Câu 9, 14, 18, 22, 30, 33, 39.",
+   "Số liệu bảng/biểu đồ/mô hình trong ngữ liệu là giả định của người biên soạn (ILP) theo lưu ý in trong đề, không phải kết quả bài báo gốc.",
+   "Toán Đề 26 bỏ theo quy ước (trùng), không tách."
+  ],
+  "trung_lap": "Dedupe vs pool live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (phần sci 1511 câu, body_ratio>=0,6 theo doi-chieu-trung.py): 0/40 câu trùng, không câu lẻ trùng; giữ file."
+ }
+}

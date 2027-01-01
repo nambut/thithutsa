@@ -1,0 +1,653 @@
+{
+ "id": "drive50-de23-doc-hieu",
+ "examId": "drive50de23dochieu",
+ "code": "DRIVE50DE23DOCHIEU",
+ "name": "Drive TSA Đề 23 — Tư duy Đọc hiểu",
+ "durationMinutes": 30,
+ "typeCounts": {
+  "single": 13,
+  "tf": 3,
+  "input": 3,
+  "drag": 1
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "read",
+   "type": "single",
+   "text": "Mục đích chính của văn bản trên là gì?",
+   "code": "DRIVE50DE23DOCHIEU-Q01",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Làm rõ nguyên lý thiết kế, khả năng thích ứng và những điều kiện ứng dụng robot mềm trong thu hoạch nông sản."
+    },
+    {
+     "label": "B",
+     "text": "Phân tích những nguyên nhân khiến chất lượng nông sản suy giảm trong quá trình bảo quản và vận chuyển."
+    },
+    {
+     "label": "C",
+     "text": "So sánh năng suất lao động giữa người thu hoạch thủ công và các hệ thống robot công nghiệp."
+    },
+    {
+     "label": "D",
+     "text": "Trình bày phương pháp xác định đặc điểm hình học của những loại cây trồng có giá trị thương mại."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [3], hiện tượng nào trực tiếp làm thu hẹp không gian chứa vật thể của bộ kẹp ROSE?",
+   "code": "DRIVE50DE23DOCHIEU-Q02",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sự gia tăng độ cứng của lớp vật liệu bên ngoài khi động cơ hoạt động."
+    },
+    {
+     "label": "B",
+     "text": "Sự mở rộng đường kính của khoang chứa khi tiếp xúc với vật thể."
+    },
+    {
+     "label": "C",
+     "text": "Sự hình thành các nếp gấp hướng về phía trung tâm khi lớp bên trong xoay."
+    },
+    {
+     "label": "D",
+     "text": "Sự thay đổi chiều cao của khoang chứa khi động cơ ngừng hoạt động."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "read",
+   "type": "input",
+   "text": "Dựa vào đoạn [4], điền nguyên văn một cụm từ gồm đúng 2 tiếng vào chỗ trống sau:\nNếu được tổ chức phù hợp, quá trình [[input:ans1]] của bộ phận cơ khí có thể trở thành một phần chức năng của thiết bị, thay vì chỉ là hiện tượng cần hạn chế.",
+   "code": "DRIVE50DE23DOCHIEU-Q03",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "read",
+   "type": "tf",
+   "text": "Dựa vào nội dung văn bản, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE23DOCHIEU-Q04",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "statements": [
+    "Các sản phẩm nông nghiệp thuộc cùng một giống cây trồng vẫn có thể khác nhau đáng kể về đặc điểm hình dạng và kích thước.",
+    "Việc tăng lực giữ vật thể luôn làm tăng chất lượng thu hoạch nông sản.",
+    "Nhóm nghiên cứu đã đối chiếu kết quả tính toán với những phép thử thực tế để kiểm tra mô hình.",
+    "Khả năng thu hoạch nguyên vẹn một cụm nấm của ROSE không phụ thuộc vào kích thước của cụm nấm."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "read",
+   "type": "single",
+   "text": "Tình huống giả định nào thể hiện rõ nhất sự khác biệt giữa khả năng giữ vật thể và khả năng bảo toàn chất lượng vật thể được phân tích tại đoạn [2]?",
+   "code": "DRIVE50DE23DOCHIEU-Q05",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai bộ kẹp có hình dạng khác nhau nhưng được chế tạo từ cùng một loại vật liệu."
+    },
+    {
+     "label": "B",
+     "text": "Một bộ kẹp được sử dụng để vận chuyển nhiều loại sản phẩm có kích thước tương đương nhau."
+    },
+    {
+     "label": "C",
+     "text": "Hai thiết bị hoàn thành nhiệm vụ thu hoạch trong những khoảng thời gian khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Một bộ kẹp giữ chắc quả trong quá trình di chuyển nhưng khiến bề mặt quả bị dập."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "read",
+   "type": "single",
+   "text": "Một doanh nghiệp dựa vào kết quả thu hoạch dâu tây và nấm để kết luận rằng ROSE có thể thu hoạch hiệu quả mọi loại nông sản mà không cần điều chỉnh thiết kế. Hạn chế quan trọng nhất của kết luận trên là gì?",
+   "code": "DRIVE50DE23DOCHIEU-Q06",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chưa xác định số lượng doanh nghiệp đang sử dụng robot trong sản xuất nông nghiệp."
+    },
+    {
+     "label": "B",
+     "text": "Đã mở rộng kết quả thử nghiệm sang những đối tượng chưa được kiểm chứng về mức độ phù hợp."
+    },
+    {
+     "label": "C",
+     "text": "Chưa so sánh hình thức bên ngoài của bộ kẹp với hình dạng của các loại nông sản."
+    },
+    {
+     "label": "D",
+     "text": "Đã sử dụng kết quả thực nghiệm thay vì chỉ sử dụng kết quả mô phỏng để đánh giá thiết bị."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [3], khoang dạng chén của bộ kẹp ROSE được tạo thành từ bao nhiêu lớp vật liệu đàn hồi?",
+   "code": "DRIVE50DE23DOCHIEU-Q07",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai lớp."
+    },
+    {
+     "label": "B",
+     "text": "Ba lớp."
+    },
+    {
+     "label": "C",
+     "text": "Bốn lớp."
+    },
+    {
+     "label": "D",
+     "text": "Năm lớp."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "read",
+   "type": "drag",
+   "text": "Dựa vào đoạn [6], kéo thả các cụm từ thích hợp vào chỗ trống để xác định phương diện đánh giá tương ứng với từng nhóm thông tin. Mỗi cụm từ chỉ được sử dụng một lần. Có một cụm từ không được sử dụng.\n(a) [[1]] Khả năng xử lý những sản phẩm có hình dạng, kích thước và đặc điểm khác nhau.\n(b) [[2]] Khả năng hạn chế dập, gãy hoặc những tổn thương khác của sản phẩm khi thu hoạch.\n(c) [[3]] Mức độ sử dụng thời gian, năng lượng và các nguồn lực để hoàn thành nhiệm vụ.",
+   "code": "DRIVE50DE23DOCHIEU-Q08",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "bank": [
+    "Hiệu quả vận hành",
+    "Mức độ bảo vệ",
+    "Khả năng thích ứng",
+    "Hình thức quảng bá"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "read",
+   "type": "single",
+   "text": "Một cơ sở sản xuất cho rằng việc thay thế bộ kẹp thông thường bằng robot mềm sẽ giúp giảm tổn thất kinh tế do nông sản bị hư hỏng trong quá trình thu hoạch. Giả định nào quan trọng nhất để lập luận trên có căn cứ?",
+   "code": "DRIVE50DE23DOCHIEU-Q09",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai loại bộ kẹp được chế tạo bởi những doanh nghiệp có quy mô tương đương nhau."
+    },
+    {
+     "label": "B",
+     "text": "Robot mềm có hình thức bên ngoài giống thiết bị đang được sử dụng tại cơ sở."
+    },
+    {
+     "label": "C",
+     "text": "Robot mềm có thể giảm tỷ lệ sản phẩm bị tổn thương trong điều kiện thu hoạch thực tế."
+    },
+    {
+     "label": "D",
+     "text": "Mọi loại nông sản được thu hoạch đều có giá bán giống nhau trên thị trường."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "read",
+   "type": "single",
+   "text": "Một cơ sở trồng nấm và dâu tây đang lựa chọn thiết bị thu hoạch tự động. Cơ sở đặt ra ba yêu cầu:\n- Thiết bị có khả năng tương tác với sản phẩm có nhiều hình dạng và kích thước.\n- Tỷ lệ sản phẩm bị tổn thương trong quá trình thu hoạch được duy trì ở mức thấp.\n- Thiết bị có tốc độ làm việc và mức tiêu thụ năng lượng phù hợp với quy mô sản xuất.\nPhương án đánh giá nào đáp ứng đầy đủ nhất ba yêu cầu trên?",
+   "code": "DRIVE50DE23DOCHIEU-Q10",
+   "passage": "ROBOT MỀM VÀ KHẢ NĂNG THÍCH ỨNG TRONG HOẠT ĐỘNG THU HOẠCH NÔNG SẢN\n[1] Khi thiết kế robot phục vụ sản xuất, một vấn đề quan trọng là xác định mức độ biến động của môi trường mà thiết bị phải tương tác. Trong dây chuyền công nghiệp, những vật thể cần di chuyển thường được chuẩn hóa về kích thước và hình dạng. Tuy nhiên, các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng.\nNếu bộ phận thu hoạch chỉ hoạt động hiệu quả đối với những vật thể có hình dạng cố định, phạm vi ứng dụng của robot sẽ bị hạn chế. Vì vậy, khả năng thích ứng với sự đa dạng của đối tượng là một yêu cầu đáng chú ý.\n[2] Việc đánh giá thiết bị thu hoạch cũng cần phân biệt khả năng giữ vật thể với khả năng bảo toàn chất lượng vật thể. Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn. Những tổn thương ấy có thể làm giảm giá trị thương mại hoặc ảnh hưởng đến thời gian bảo quản. Ngược lại, nếu lực tác động quá nhỏ, vật thể có thể rơi khỏi thiết bị. Bài toán thiết kế vì thế không đơn thuần là tăng lực giữ mà là tìm kiếm mức độ tương tác phù hợp.\n[3] Để giải quyết vấn đề này, nhóm nghiên cứu do PGS.TS Hồ Anh Văn tại Viện Khoa học và Công nghệ Tiên tiến Nhật Bản (JAIST) đứng đầu đã phát triển bộ kẹp mềm mang tên ROSE. Thiết bị lấy cảm hứng từ hoa hồng và sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén. Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại.\n[4] Cơ chế trên gợi mở một cách khai thác đặc tính vật liệu khác với quan niệm thiết kế thông thường. Trong nhiều trường hợp, biến dạng của một bộ phận cơ khí được xem là hiện tượng cần hạn chế vì có thể làm thay đổi hình dạng dự kiến. Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị. Thay vì duy trì hình dạng cố định trong suốt quá trình hoạt động, bộ kẹp có thể tận dụng sự thay đổi hình dạng để thích ứng với vật thể.\n[5] Nhóm nghiên cứu sử dụng phương pháp phần tử hữu hạn để khảo sát ảnh hưởng của các thông số hình học đến khả năng hoạt động của ROSE. Hai phương án phân bố độ dày vật liệu được xem xét là tuyến tính và phi tuyến tính. Tỷ lệ giữa đường kính và chiều cao của bộ kẹp cũng là một thông số đáng quan tâm. Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình.\n[6] Có thể tổ chức việc đánh giá bộ kẹp thu hoạch theo ba phương diện: khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành. Phương diện thứ nhất xem xét khả năng tương tác với những vật thể có đặc điểm khác nhau. Phương diện thứ hai đánh giá mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch. Phương diện thứ ba liên quan đến thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ. Một thiết kế có ưu thế ở phương diện này chưa chắc có ưu thế tương ứng ở phương diện khác.\n[7] Trong các thử nghiệm ứng dụng, ROSE được sử dụng để thu hoạch dâu tây và nấm.\nThiết bị có thể lấy một cụm nấm mà không làm gãy các bộ phận của cụm nếu kích thước của nó nằm trong giới hạn chứa của bộ kẹp. Điều kiện này cho thấy khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể.\n[8] Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất. Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm, nhưng cần đánh giá thêm độ bền, tốc độ làm việc và chi phí bảo trì. Các kết quả thử nghiệm ban đầu cung cấp căn cứ để tiếp tục hoàn thiện thiết kế.\nViệc lựa chọn giải pháp cuối cùng cần xuất phát từ yêu cầu của từng loại nông sản và điều kiện vận hành tại cơ sở sản xuất.\n(Biên soạn theo: Kim Dung tổng hợp, Tia Sáng, 17/11/2024 - ROSE - Kẹp robot mềm cải tiến.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đo lực giữ lớn nhất của thiết bị và lựa chọn mẫu có khả năng tạo lực cao nhất."
+    },
+    {
+     "label": "B",
+     "text": "Thử nghiệm trên nhiều nhóm sản phẩm, kiểm tra tỷ lệ tổn thương và đo thời gian, năng lượng vận hành."
+    },
+    {
+     "label": "C",
+     "text": "Thử nghiệm trên sản phẩm có kích thước đồng nhất, sau đó lựa chọn mẫu có tốc độ làm việc cao nhất."
+    },
+    {
+     "label": "D",
+     "text": "Kiểm tra độ mềm của vật liệu và sử dụng kết quả đó để xác nhận hiệu quả sản xuất của thiết bị."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "read",
+   "type": "single",
+   "text": "Nội dung chính của văn bản trên là gì?",
+   "code": "DRIVE50DE23DOCHIEU-Q11",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Những nguyên nhân khiến hoạt động sản xuất thực phẩm tại các làng nghề ngày càng phát triển."
+    },
+    {
+     "label": "B",
+     "text": "Sự khác biệt về đặc điểm sinh trưởng giữa những loài thực vật sống trong môi trường nước."
+    },
+    {
+     "label": "C",
+     "text": "Các phương pháp xác định thành phần hóa học của nước thải từ hoạt động chế biến thực phẩm."
+    },
+    {
+     "label": "D",
+     "text": "Cơ sở khoa học, hiệu quả và những điều kiện triển khai hệ thống xử lý nước thải làng nghề bằng thực vật."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "read",
+   "type": "input",
+   "text": "Dựa vào đoạn [3], điền nguyên văn một cụm từ gồm đúng 2 tiếng vào chỗ trống sau:\nTrong các thông số được sử dụng để đánh giá chất lượng nước, TSS biểu thị lượng chất rắn [[input:ans1]] trong nước.",
+   "code": "DRIVE50DE23DOCHIEU-Q12",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [4], điểm khác biệt giữa hai hệ thống xử lý nước thải được nhóm nghiên cứu sử dụng là gì?",
+   "code": "DRIVE50DE23DOCHIEU-Q13",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Một hệ thống có trồng thực vật, còn hệ thống kia không trồng thực vật."
+    },
+    {
+     "label": "B",
+     "text": "Một hệ thống sử dụng đá vôi, còn hệ thống kia chỉ sử dụng cát."
+    },
+    {
+     "label": "C",
+     "text": "Một hệ thống tiếp nhận nước thải làng nghề, còn hệ thống kia tiếp nhận nước sạch."
+    },
+    {
+     "label": "D",
+     "text": "Một hệ thống được đánh giá bằng COD, còn hệ thống kia chỉ được đánh giá bằng TSS."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "read",
+   "type": "single",
+   "text": "Cụm từ “Cách bố trí này” tại đoạn [4] được sử dụng để chỉ nội dung nào?",
+   "code": "DRIVE50DE23DOCHIEU-Q14",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Việc sử dụng đồng thời các thông số pH, COD và TSS để đánh giá chất lượng nước."
+    },
+    {
+     "label": "B",
+     "text": "Việc khảo sát khả năng chống chịu của ba loài thực vật trong môi trường nước thải."
+    },
+    {
+     "label": "C",
+     "text": "Việc xây dựng hai hệ thống có cùng nhóm vật liệu lọc nhưng khác nhau về sự hiện diện của thực vật."
+    },
+    {
+     "label": "D",
+     "text": "Việc tổ chức theo dõi lưu lượng nước và thực hiện bảo dưỡng hệ thống theo định kỳ."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "read",
+   "type": "single",
+   "text": "Theo đoạn [5], hiệu suất xử lý thấp nhất được báo cáo đối với thủy trúc là bao nhiêu?",
+   "code": "DRIVE50DE23DOCHIEU-Q15",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "69,3%."
+    },
+    {
+     "label": "B",
+     "text": "82,3%."
+    },
+    {
+     "label": "C",
+     "text": "90,4%."
+    },
+    {
+     "label": "D",
+     "text": "98,4%."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "read",
+   "type": "tf",
+   "text": "Một nhóm nghiên cứu xây dựng hai hệ thống thử nghiệm để đánh giá khả năng xử lý nước thải của một loài thực vật:\n- Hệ thống X: Có vật liệu lọc và trồng loài thực vật cần khảo sát.\n- Hệ thống Y: Sử dụng cùng loại và lượng vật liệu lọc như hệ thống X nhưng không trồng thực vật.\nHai hệ thống tiếp nhận nước thải có đặc điểm tương đương, với cùng lưu lượng và thời gian xử lý. Kết quả cho thấy hệ thống X có hiệu suất loại bỏ COD cao hơn hệ thống Y.\nDựa vào lập luận của văn bản, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE23DOCHIEU-Q16",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "statements": [
+    "Kết quả trên chứng minh rằng toàn bộ lượng COD được loại bỏ trong hệ thống X đều do thực vật trực tiếp hấp thu.",
+    "Việc sử dụng hệ thống Y tạo thêm căn cứ để đánh giá phần đóng góp của thực vật vào hiệu quả xử lý.",
+    "Hiệu suất loại bỏ COD cao hơn chưa đủ để khẳng định hệ thống X cũng đạt hiệu suất loại bỏ TSS cao hơn.",
+    "Chỉ cần kết quả thử nghiệm trên là có thể bảo đảm hệ thống X hoạt động ổn định trong mọi điều kiện sản xuất của làng nghề."
+   ]
+  },
+  {
+   "n": 17,
+   "section": "read",
+   "type": "input",
+   "text": "Đối chiếu thiết kế hai hệ thống có và không trồng thực vật tại đoạn [4], sự khác biệt về hiệu suất xử lý giữa các loài cây tại đoạn [5], yêu cầu xem xét đặc điểm nước đầu vào tại đoạn [6] và điều kiện duy trì vận hành tại đoạn [7], có thể nhận thấy một kết luận khoa học chỉ có giá trị ứng dụng khi kết quả xử lý được đặt trong một quy trình đánh giá có căn cứ.\nĐiền cụm từ nguyên văn gồm đúng 4 tiếng tại đoạn [8] để hoàn thiện nhận định sau:\nMột giải pháp xử lý nước thải có khả năng được đánh giá khách quan và theo dõi hiệu quả trong quá trình chuyển giao cần tạo ra kết quả xử lý [[input:ans1]]",
+   "code": "DRIVE50DE23DOCHIEU-Q17",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "read",
+   "type": "single",
+   "text": "Xét mối quan hệ giữa khả năng sinh trưởng của thực vật tại đoạn [2], thiết kế hệ thống đối chiếu tại đoạn [4], kết quả khảo sát ba loài cây tại đoạn [5], giới hạn diễn giải hiệu suất tại đoạn [6] và yêu cầu duy trì hoạt động tại đoạn [7], nhận định nào phản ánh chính xác nhất logic đánh giá tính phù hợp của giải pháp xử lý nước thải bằng thực vật?",
+   "code": "DRIVE50DE23DOCHIEU-Q18",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Loài cây có khả năng chống chịu tốt nhất và đạt hiệu suất xử lý cao nhất trong điều kiện khảo sát có thể được xem là lựa chọn tối ưu cho các làng nghề khác, miễn là hệ thống sử dụng cùng nhóm vật liệu lọc."
+    },
+    {
+     "label": "B",
+     "text": "Việc sử dụng hệ thống không trồng cây làm đối chứng cho phép xác định chính xác toàn bộ hiệu quả xử lý do thực vật tạo ra, vì hai hệ thống có cùng vật liệu lọc nên mọi khác biệt về kết quả đều bắt nguồn từ cây trồng."
+    },
+    {
+     "label": "C",
+     "text": "Đánh giá giải pháp cần phân biệt khả năng tồn tại của thực vật với hiệu quả xử lý, xác định phần đóng góp bổ sung của cây thông qua đối chiếu và xem xét kết quả trong điều kiện nước đầu vào cũng như khả năng vận hành thực tế."
+    },
+    {
+     "label": "D",
+     "text": "Hiệu suất xử lý của từng loài cây là căn cứ quyết định chủ yếu; các yêu cầu về diện tích, lưu lượng và bảo dưỡng chỉ cần xem xét sau khi đã lựa chọn được loài có hiệu suất cao nhất."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "read",
+   "type": "single",
+   "text": "Nghiên cứu tại làng bún Đa Mai cho thấy thủy trúc có khả năng chống chịu tốt nhất trong môi trường nước thải đã qua biogas, với hiệu suất xử lý được báo cáo trong khoảng 82,3–98,4%. Tuy nhiên, văn bản đồng thời nhấn mạnh sự khác biệt giữa hiệu suất xử lý, chất lượng nước đầu ra và khả năng duy trì hệ thống.\nNhận định nào sau đây KHÔNG được bảo đảm bởi những bằng chứng và lập luận trong văn bản?",
+   "code": "DRIVE50DE23DOCHIEU-Q19",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "options": [
+    {
+     "label": "A",
+     "text": "Kết quả xử lý của thủy trúc trong điều kiện khảo sát cung cấp căn cứ để xem xét loài cây này khi lựa chọn thực vật cho hệ thống bãi lọc tại những địa phương có điều kiện tương đồng."
+    },
+    {
+     "label": "B",
+     "text": "Nếu hai hệ thống có cùng hiệu suất xử lý nhưng mức độ ô nhiễm ban đầu khác nhau, chất lượng nước đầu ra vẫn có thể khác nhau; do đó, chỉ so sánh tỷ lệ loại bỏ chất ô nhiễm là chưa đủ."
+    },
+    {
+     "label": "C",
+     "text": "Việc thủy trúc có khả năng chống chịu tốt nhất trong ba loài được khảo sát chứng minh rằng loài cây này sẽ duy trì hiệu suất cao nhất tại mọi làng nghề, bất kể đặc điểm nguồn thải và điều kiện vận hành."
+    },
+    {
+     "label": "D",
+     "text": "Một hệ thống đạt kết quả xử lý tốt trong thử nghiệm vẫn cần được đánh giá thêm về diện tích, lưu lượng, bảo dưỡng, kinh phí và trách nhiệm quản lý khi chuyển giao cho cộng đồng."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "read",
+   "type": "tf",
+   "text": "Một địa phương dự kiến chuyển giao hệ thống bãi lọc trồng thực vật dựa trên kết quả nghiên cứu tại làng bún Đa Mai. Nhóm triển khai đề xuất sử dụng thủy trúc, kế thừa nhóm vật liệu lọc đã khảo sát và đánh giá hiệu quả thông qua tỷ lệ loại bỏ chất ô nhiễm.\nDựa trên toàn bộ lập luận của văn bản, hãy xác định các nhận định sau là đúng hay sai.",
+   "code": "DRIVE50DE23DOCHIEU-Q20",
+   "passage": "XỬ LÝ NƯỚC THẢI LÀNG NGHỀ BẰNG THỰC VẬT VÀ NHỮNG ĐIỀU KIỆN ỨNG DỤNG\n[1] Hoạt động sản xuất tại các làng nghề tạo ra nguồn thu nhập cho nhiều hộ gia đình nhưng cũng có thể làm phát sinh những vấn đề môi trường. Đối với các cơ sở chế biến thực phẩm, nước thải thường chứa chất hữu cơ và những thành phần có khả năng ảnh hưởng đến chất lượng nguồn nước tiếp nhận. Khi nhiều hộ sản xuất hoạt động trong cùng một khu vực, tác động của từng nguồn thải có thể tích lũy thành vấn đề chung. Vì vậy, việc lựa chọn công nghệ xử lý cần xem xét cả hiệu quả kỹ thuật và đặc điểm tổ chức sản xuất tại địa phương.\n[2] Một hướng tiếp cận là sử dụng hệ thống bãi lọc có trồng thực vật. Trong hệ thống này, nước thải đi qua môi trường chứa vật liệu lọc và vùng rễ cây. Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm. Tuy nhiên, khả năng sinh trưởng của thực vật trong hệ thống và hiệu quả xử lý nước là hai phương diện cần được đánh giá riêng biệt. Một loài cây tồn tại được trong môi trường nước thải chưa chắc đã có khả năng xử lý phù hợp nhất.\n[3] PGS.TS Bùi Thị Kim Anh cùng các cộng sự tại Viện Công nghệ môi trường đã nghiên cứu giải pháp xử lý nước thải của làng bún Đa Mai, Bắc Giang. Nhóm khảo sát ba loài cây gồm thủy trúc, khoai nước và rau muống. Các thông số được sử dụng để đánh giá nước gồm pH, COD và TSS. Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước.\n[4] Để xem xét đóng góp của thực vật, nghiên cứu sử dụng hai hệ thống có cùng nhóm vật liệu lọc là đá vôi, sỏi và cát. Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây. Cách bố trí này giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật. Nếu chỉ khảo sát hệ thống có cây, nhà nghiên cứu sẽ gặp khó khăn hơn trong việc xác định phần đóng góp của cây so với tác động của vật liệu lọc.\n[5] Trong môi trường nước thải đã qua công đoạn biogas, thủy trúc thể hiện khả năng chống chịu tốt nhất, tiếp theo là khoai nước và rau muống. Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3–98,4%, còn rau muống đạt 69,3–90,4%. Khoai nước có kết quả xử lý ở mức trung gian. Những thông tin này tạo căn cứ để xem xét sự phù hợp của từng loài với điều kiện khảo sát.\n[6] Khi diễn giải hiệu suất xử lý, cần phân biệt tỷ lệ chất ô nhiễm được loại bỏ với lượng chất ô nhiễm còn lại. Hai hệ thống có cùng hiệu suất vẫn có thể tạo ra nước đầu ra có chất lượng khác nhau nếu mức độ ô nhiễm ban đầu không giống nhau. Tương tự, một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác. Vì vậy, việc đánh giá cần gắn với đặc điểm nước đầu vào và những yêu cầu cụ thể đối với nước sau xử lý.\n[7] Việc triển khai bãi lọc trồng cây tại làng nghề còn đặt ra những yêu cầu về diện tích, lưu lượng nước và công tác bảo dưỡng. Nếu lượng nước thải thay đổi theo thời điểm sản xuất, hệ thống cần có khả năng tiếp nhận những biến động ấy. Sự tích tụ chất rắn trong vật liệu lọc hoặc sự suy giảm sinh trưởng của thực vật cũng có thể ảnh hưởng đến hoạt động lâu dài. Do đó, cần xây dựng phương thức theo dõi và bảo trì phù hợp với điều kiện sử dụng.\n[8] Hiệu quả của một giải pháp môi trường không chỉ được xác định tại thời điểm kết thúc thử nghiệm. Đối với các làng nghề, cần xem xét khả năng duy trì hoạt động khi công nghệ được chuyển giao cho cộng đồng. Việc phân công trách nhiệm quản lý, bố trí kinh phí vận hành và kiểm tra chất lượng nước định kỳ có ý nghĩa đối với tính ổn định của hệ thống. Một giải pháp phù hợp cần tạo ra kết quả xử lý có thể kiểm chứng, đồng thời đáp ứng được những điều kiện kinh tế và tổ chức tại địa phương.\n[9] Như vậy, sử dụng thực vật trong xử lý nước thải là một hướng tiếp cận có triển vọng nhưng cần được triển khai dựa trên những bằng chứng phù hợp. Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ. Kết quả nghiên cứu tại một làng nghề có thể cung cấp thông tin tham khảo cho địa phương khác, nhưng việc áp dụng cần tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống.\n(Biên soạn theo: Phương Anh, Tia Sáng, 27/04/2023 - Xử lý nước thải từ làng nghề sản xuất bún nhờ hệ thực vật.)",
+   "statements": [
+    "Việc bố trí hai hệ thống có cùng nhóm vật liệu lọc, chỉ khác nhau ở sự hiện diện của thực vật, giúp tạo cơ sở đánh giá phần đóng góp bổ sung của cây trồng; tuy nhiên, kết quả đối chiếu vẫn cần được đặt trong phạm vi các điều kiện khảo sát.",
+    "Nếu hệ thống sử dụng thủy trúc đạt hiệu suất xử lý 90%, có thể kết luận chất lượng nước đầu ra đạt yêu cầu tương ứng với mọi nguồn nước đầu vào, bởi hiệu suất loại bỏ đã phản ánh đầy đủ mức độ ô nhiễm còn lại.",
+    "Nếu một địa phương có nguồn nước thải khác với làng bún Đa Mai nhưng vẫn sử dụng thủy trúc và cùng nhóm vật liệu lọc, việc áp dụng kết quả nghiên cứu cần được đánh giá lại theo đặc điểm nguồn thải và khả năng duy trì hệ thống tại địa phương đó.",
+    "Nếu hệ thống đạt hiệu suất xử lý cao trong giai đoạn thử nghiệm, có thể xem việc chuyển giao cho cộng đồng là bước triển khai kỹ thuật đơn thuần; các vấn đề về kinh phí vận hành, phân công trách nhiệm và kiểm tra định kỳ không ảnh hưởng trực tiếp đến tính ổn định của giải pháp."
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de23dochieu",
+  "short_code": "DRIVE50DE23DOCHIEU",
+  "title": "Drive TSA Đề 23 — Tư duy Đọc hiểu",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": "biến dạng",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "Khả năng thích ứng",
+     "Mức độ bảo vệ",
+     "Hiệu quả vận hành"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "lơ lửng",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "fill",
+    "correct": "có thể kiểm chứng",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: A. Đoạn [8] xác định: “Triển vọng ứng dụng robot mềm trong nông nghiệp phụ thuộc vào khả năng chuyển những ưu điểm kỹ thuật thành hiệu quả sản xuất”. A đúng vì bao quát nguyên lý hoạt động, phương pháp nghiên cứu, kết quả thử nghiệm và những điều kiện triển khai robot mềm. B chỉ phản ánh một vấn đề liên quan đến chất lượng nông sản. C không phù hợp vì văn bản không cung cấp kết quả so sánh năng suất giữa người và robot. D thu hẹp nội dung vào việc xác định đặc điểm hình học của đối tượng thu hoạch.",
+  "2": "Đáp án: C. Đoạn [3] nêu: “Khi động cơ làm xoay lớp bên trong, các nếp gấp xuất hiện và hướng về phía trung tâm, khiến không gian chứa vật thể thu hẹp lại”. C đúng vì xác định chính xác hiện tượng làm thay đổi không gian chứa của bộ kẹp. A không phải cơ chế được văn bản mô tả. B trái với kết quả thu hẹp không gian chứa. D không phải hiện tượng trực tiếp tạo ra khả năng giữ vật thể được đề cập.",
+  "3": "Đáp án: biến dạng. Đoạn [4] nêu: “Tuy nhiên, nếu quá trình biến dạng được tổ chức phù hợp, nó có thể trở thành một phần của chức năng thiết bị”. Cụm từ “biến dạng” gồm hai tiếng: biến – dạng. Đáp án có nghĩa trọn vẹn, xuất hiện nguyên văn trong ngữ liệu, hoàn chỉnh nội dung câu dẫn và đáp ứng đúng yêu cầu về số tiếng.",
+  "4": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) Đúng. Đoạn [1] xác định: “các sản phẩm nông nghiệp có thể khác nhau đáng kể ngay cả khi thuộc cùng một giống cây trồng”. b) Sai. Đoạn [2] cho biết một cơ cấu có thể giữ chắc quả nhưng “đồng thời gây tổn thương bề mặt do lực tác động quá lớn”. c) Đúng. Đoạn [5] nêu: “Kết quả tính toán được đối chiếu với các phép thử thực tế nhằm kiểm tra mức độ phù hợp của mô hình”. d) Sai. Đoạn [7] xác định thiết bị có thể lấy nguyên vẹn một cụm nấm với điều kiện “kích thước của nó nằm trong giới hạn chứa của bộ kẹp”.",
+  "5": "Đáp án: D. Đoạn [2] nêu: “Một cơ cấu có thể giữ chắc quả trong quá trình di chuyển nhưng đồng thời gây tổn thương bề mặt do lực tác động quá lớn”. D đúng vì thiết bị thực hiện thành công nhiệm vụ giữ vật thể nhưng không bảo toàn được chất lượng sản phẩm. A chỉ phản ánh sự khác biệt về hình dạng thiết bị. B mô tả phạm vi đối tượng được vận chuyển. C chỉ phản ánh sự khác biệt về thời gian thực hiện nhiệm vụ.",
+  "6": "Đáp án: B. Đoạn [7] khẳng định: “khả năng thích ứng của một thiết bị vẫn cần được xem xét trong phạm vi thiết kế cụ thể, thay vì được hiểu là khả năng xử lý mọi vật thể”. B đúng vì kết quả thử nghiệm trên một số loại nông sản chưa đủ để khẳng định thiết bị phù hợp với mọi đối tượng và điều kiện thu hoạch. A không trực tiếp giải quyết vấn đề khái quát kết quả. C không phải căn cứ đủ để xác định khả năng tương tác thực tế. D sai vì việc kết hợp mô phỏng với thực nghiệm giúp tăng độ tin cậy của quá trình đánh giá.",
+  "7": "Đáp án: A. Đoạn [3] nêu thiết bị “sử dụng hai lớp vật liệu đàn hồi tạo thành một khoang dạng chén”. A đúng với số lượng lớp vật liệu được xác định. B, C và D đều không phù hợp với thông tin được cung cấp trong ngữ liệu.",
+  "8": "Đáp án: (a) Khả năng thích ứng; (b) Mức độ bảo vệ; (c) Hiệu quả vận hành. (a) Khả năng thích ứng. Đoạn [6] xác định phương diện thứ nhất xem xét “khả năng tương tác với những vật thể có đặc điểm khác nhau”. (b) Mức độ bảo vệ. Đoạn [6] nêu phương diện thứ hai đánh giá “mức độ hạn chế tổn thương đối với sản phẩm trong quá trình thu hoạch”. (c) Hiệu quả vận hành. Đoạn [6] xác định phương diện thứ ba liên quan đến “thời gian, năng lượng và nguồn lực cần thiết để hoàn thành nhiệm vụ”. Cụm từ “Hình thức quảng bá” không được sử dụng vì không thuộc ba phương diện đánh giá bộ kẹp thu hoạch được xác định tại đoạn [6].",
+  "9": "Đáp án: C. Đoạn [8] nêu: “Một thiết bị thu hoạch nhẹ nhàng có thể giúp hạn chế tổn thất sản phẩm”. C đúng vì lập luận về khả năng giảm tổn thất do hư hỏng cần dựa trên điều kiện robot mềm thực sự làm giảm mức độ tổn thương của nông sản khi được sử dụng. A không xác định hiệu quả bảo vệ sản phẩm. B chỉ phản ánh sự tương đồng về hình thức thiết bị. D không phải điều kiện cần để giảm tổn thất kinh tế do sản phẩm bị hư hỏng.",
+  "10": "Đáp án: B. Đoạn [6] xác định ba phương diện đánh giá là “khả năng thích ứng, mức độ bảo vệ và hiệu quả vận hành”. B đúng vì kiểm tra đồng thời phạm vi đối tượng thu hoạch, chất lượng sản phẩm sau tương tác và nguồn lực cần thiết để thực hiện nhiệm vụ. A chỉ tập trung vào lực giữ, chưa đánh giá những yêu cầu còn lại. C không kiểm tra đầy đủ khả năng thích ứng và mức độ bảo vệ sản phẩm. D đánh đồng một đặc tính vật liệu với hiệu quả của toàn bộ thiết bị.",
+  "11": "Đáp án: D. Đoạn [9] xác định: “Việc lựa chọn loài cây, xác định điều kiện vận hành và xây dựng cơ chế quản lý là những nhiệm vụ có quan hệ chặt chẽ”. D đúng vì bao quát nguyên lý xử lý, thiết kế nghiên cứu, kết quả đánh giá và những điều kiện ứng dụng hệ thống. A không phản ánh trọng tâm về xử lý nước thải. B thu hẹp nội dung vào đặc điểm của các loài thực vật. C chỉ đề cập một phương diện trong quá trình đánh giá chất lượng nước.",
+  "12": "Đáp án: lơ lửng. Đoạn [3] nêu: “Trong đó, COD phản ánh nhu cầu oxy hóa học, còn TSS biểu thị lượng chất rắn lơ lửng trong nước”. Cụm từ “lơ lửng” gồm hai tiếng: lơ – lửng.",
+  "13": "Đáp án: A. Đoạn [4] nêu: “Điểm khác biệt là hệ thống thứ nhất có trồng cây, trong khi hệ thống thứ hai không trồng cây”. A đúng vì xác định chính xác yếu tố được thay đổi giữa hai hệ thống. B sai vì hai hệ thống sử dụng cùng nhóm vật liệu lọc. C không phải sự khác biệt được văn bản xác định. D không phù hợp vì ngữ liệu không đề cập việc sử dụng các chỉ tiêu đánh giá riêng biệt cho từng hệ thống.",
+  "14": "Đáp án: C. Đoạn [4] trình bày hai hệ thống có cùng nhóm vật liệu lọc, sau đó xác định một hệ thống có trồng cây và một hệ thống không trồng cây. C đúng vì cụm từ “Cách bố trí này” quy chiếu đến thiết kế đối chiếu được mô tả trong hai câu đứng trước. A thuộc nội dung đánh giá chất lượng nước tại đoạn [3]. B liên quan đến kết quả khảo sát được trình bày tại đoạn [5]. D thuộc nội dung tổ chức vận hành và bảo dưỡng tại đoạn [7] và [8].",
+  "15": "Đáp án: B. Đoạn [5] nêu: “Hiệu suất xử lý được báo cáo đối với thủy trúc nằm trong khoảng 82,3– 98,4%”. B đúng vì 82,3% là giới hạn dưới của khoảng hiệu suất được báo cáo đối với thủy trúc. A là giới hạn dưới của khoảng hiệu suất đối với rau muống. C là giới hạn trên của khoảng hiệu suất đối với rau muống. D là giới hạn trên của khoảng hiệu suất đối với thủy trúc.",
+  "16": "Đáp án: a) Sai; b) Đúng; c) Đúng; d) Sai. a) Sai. Đoạn [2] xác định: “Những quá trình vật lý, hóa học và sinh học có thể cùng tham gia vào việc làm giảm lượng chất ô nhiễm”. Không thể quy toàn bộ hiệu quả loại bỏ COD cho hoạt động hấp thu trực tiếp của thực vật. b) Đúng. Đoạn [4] nêu cách bố trí hai hệ thống “giúp tạo ra cơ sở đối chiếu khi đánh giá hiệu quả bổ sung thực vật”. Hệ thống Y có vai trò đối chứng trong tình huống đã cho. c) Đúng. Đoạn [6] xác định: “một hệ thống đạt hiệu suất cao đối với một chỉ tiêu chưa chắc đạt hiệu suất tương đương đối với mọi chỉ tiêu khác”. d) Sai. Đoạn [7] đề cập những yêu cầu về diện tích, lưu lượng nước và bảo dưỡng. Kết quả của một thử nghiệm chưa đủ để khẳng định khả năng vận hành ổn định trong mọi điều kiện.",
+  "17": "Đáp án: có thể kiểm chứng. Đoạn [8] xác định kết quả xử lý phải có khả năng kiểm chứng, đồng thời đáp ứng điều kiện kinh tế và tổ chức tại địa phương. Cụm từ “có thể kiểm chứng” gồm đúng 4 tiếng: có – thể – kiểm – chứng.",
+  "18": "Đáp án: C. C đúng vì kết hợp đầy đủ các yêu cầu đánh giá từ đoạn [2], [4], [5], [6] và [7]. A sai vì kết quả tại một địa phương không bảo đảm phù hợp với mọi nguồn thải. B sai vì thiết kế đối chứng tạo cơ sở so sánh, không cho phép khẳng định mọi khác biệt đều chỉ do cây trồng. D sai vì điều kiện vận hành là yếu tố cần được xem xét ngay trong đánh giá tính phù hợp của giải pháp.",
+  "19": "Đáp án: C. C không được bảo đảm vì kết quả thủy trúc chống chịu tốt nhất chỉ thuộc điều kiện khảo sát tại đoạn [5], không chứng minh ưu thế trong mọi nguồn thải và điều kiện vận hành. A phù hợp với khả năng sử dụng kết quả nghiên cứu làm thông tin tham khảo tại đoạn [9]. B phù hợp với nguyên tắc diễn giải hiệu suất tại đoạn [6]. D phù hợp với yêu cầu duy trì hệ thống tại đoạn [7], [8].",
+  "20": "Đáp án: a) Đúng; b) Sai; c) Đúng; d) Sai. a) Đúng. Đoạn [4] xác định hệ thống đối chiếu giúp đánh giá đóng góp bổ sung của thực vật. b) Sai. Đoạn [6] khẳng định cùng hiệu suất vẫn có thể tạo ra chất lượng nước đầu ra khác nhau nếu mức ô nhiễm ban đầu khác nhau. c) Đúng. Đoạn [9] yêu cầu tính đến sự khác biệt về nguồn thải và khả năng duy trì hệ thống khi áp dụng tại địa phương khác. d) Sai. Đoạn [8] xác định kinh phí, trách nhiệm quản lý và kiểm tra định kỳ là những điều kiện quan trọng đối với tính ổn định của hệ thống."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 23 (ILP, mã dự thi ILPer TSA), phần Đọc hiểu",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-23/doc-hieu/de.pdf",
+  "file_goc_md5": "dc4f7155e4e4bc723ab0c1cb9fb89052",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-23/doc-hieu/loi-giai.pdf",
+  "file_dap_an_md5": "f9af1cb0f8a4c05f3f32fadd6b5d35c9",
+  "so_cau": 20,
+  "phan": "Tư duy Đọc hiểu (Câu 01–20 nguồn, giữ nguyên số)",
+  "thoi_gian_phut": 30,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf), đã kiểm nhất quán với ngữ liệu/phương án; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "2 ngữ liệu: Ngữ liệu 01 Robot mềm và khả năng thích ứng trong hoạt động thu hoạch nông sản (Q1–10), Ngữ liệu 02 Xử lý nước thải làng nghề bằng thực vật và những điều kiện ứng dụng (Q11–20), lặp nguyên vào passage từng câu.",
+   "Chưa phản biện độc lập; đáp án/lời giải theo nguồn, đã kiểm nhất quán: đáp án trắc nghiệm có trong phương án, cụm điền nguyên văn có trong ngữ liệu và đúng số tiếng yêu cầu (Q3 “biến dạng” 2 tiếng, Q12 “lơ lửng” 2 tiếng, Q17 “có thể kiểm chứng” 4 tiếng), kéo thả Q8 đủ 3 ô trong ngân hàng 4 cụm (1 cụm nhiễu “Hình thức quảng bá” không dùng), Đúng/Sai Q4/Q16/Q20 khớp đoạn dẫn.",
+   "Không có hình/bảng trong đề phần này."
+  ],
+  "trung_lap": "Đối chiếu 2026-12-31 vs pool Đọc hiểu live (640 câu read+reading, tổng pool 3599) bằng helpers norm/strings/item/ratio/compare của doi-chieu-trung.py, body_ratio >= 0,6: không câu nào trùng.",
+  "dedupe": "Đối chiếu 2026-12-31 vs pool Đọc hiểu live (640 câu read+reading, tổng pool 3599) bằng helpers norm/strings/item/ratio/compare của doi-chieu-trung.py, body_ratio >= 0,6: không câu nào trùng."
+ }
+}

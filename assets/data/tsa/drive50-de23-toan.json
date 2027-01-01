@@ -1,0 +1,1189 @@
+{
+ "id": "drive50-de23-toan",
+ "examId": "drive50de23toan",
+ "code": "DRIVE50DE23TOAN",
+ "name": "TSA ĐỀ 23 (ILP) — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 23,
+  "tf": 9,
+  "input": 7,
+  "drag": 1
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số f(x) = {6x² khi x ≤ 0; a − a²x khi x > 0} và I = ∫₋₁⁴ f(x)dx. Có tất cả bao nhiêu số nguyên a để I > −5?\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q01",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "single",
+   "text": "Trong dịp hội trại của trường, lớp An (học sinh khóa TSA ILP) cùng nhau làm đèn trang trí hình chóp tứ giác đều từ các miếng bìa hình vuông ABCD có cạnh bằng 5 cm (tham khảo hình vẽ).\n[Hình: Hình vuông ABCD (A góc trên trái, D góc trên phải, C góc dưới phải, B góc dưới trái) với các điểm E, F, G, H nằm trong hình vuông tạo thành hình vuông EFGH ở giữa; các đoạn AE, AH, BE, BF, CF, CG, DG, DH và các đường chéo của các tam giác cân AEB, BFC, CGD, DHA được vẽ. Hình dưới là bốn đèn lồng dạng hình chóp tứ giác đều treo.]\nCắt miếng bìa theo các tam giác cân AEB, BFC, CGD, DHA và sau đó dán mép các cạnh của các tam giác AEH, BEF, CFG, DGH sao cho bốn đỉnh A, B, C, D trùng nhau tạo thành khối chóp tứ giác đều (các mép dán không đáng kể).\nThể tích lớn nhất của khối chóp tứ giác đều tạo thành bằng:",
+   "code": "DRIVE50DE23TOAN-Q02",
+   "options": [
+    {
+     "label": "A",
+     "text": "4√10/3 (cm³)."
+    },
+    {
+     "label": "B",
+     "text": "4√10/5 (cm³)."
+    },
+    {
+     "label": "C",
+     "text": "8√10/3 (cm³)."
+    },
+    {
+     "label": "D",
+     "text": "8√10/5 (cm³)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình hộp ABCD.A′B′C′D′ có cạnh đều bằng a, góc B′A′D′ = 60°, góc B′A′A = góc D′A′A = 120°. Mỗi phát biểu sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q03",
+   "statements": [
+    "Vectơ AA′ · vectơ AB = a²/2.",
+    "Vectơ AB · vectơ AD = a²/2.",
+    "Vectơ AC′ · vectơ B′D = 0.",
+    "Góc giữa hai vectơ AB và A′D bằng 60°."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "input",
+   "text": "Trong mặt phẳng Oxy, lấy 2 điểm phân biệt trong góc phần tư thứ nhất, 3 điểm phân biệt trong góc phần tư thứ hai, 4 điểm phân biệt trong góc phần tư thứ ba và 5 điểm phân biệt trong góc phần tư thứ tư (các điểm không nằm trên hệ trục tọa độ). Chọn hai điểm bất kì trong các điểm vừa lấy. Tính xác suất để đoạn thẳng nối hai điểm đó cắt cả hai trục tọa độ.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q04",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Ba người cùng bắn vào 1 bia. Xác suất để người thứ nhất, thứ hai, thứ ba bắn trúng đích lần lượt là 0,8; 0,6; 0,5. Xác suất để có đúng 2 người bắn trúng đích bằng:",
+   "code": "DRIVE50DE23TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,24."
+    },
+    {
+     "label": "B",
+     "text": "0,96."
+    },
+    {
+     "label": "C",
+     "text": "0,46."
+    },
+    {
+     "label": "D",
+     "text": "0,92."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Đường cong ở hình bên dưới là đồ thị của hàm số y = (ax + b)/(cx + d) với a, b, c, d là các số thực. Giá trị nhỏ nhất của hàm số trên đoạn [−1; 0] là:\n[Hình: Đồ thị hàm phân thức có tiệm cận ngang y = 2 và tiệm cận đứng x = 1; nhánh trái nằm dưới đường y = 2, nghịch biến, cắt trục hoành tại x = −1/2 và cắt trục tung tại y = −1; nhánh phải nằm trên đường y = 2 và nghịch biến. Trục tung đánh dấu các mốc −1, 2, 3; trục hoành đánh dấu −1, −1/2, 0, 1.]",
+   "code": "DRIVE50DE23TOAN-Q06",
+   "options": [
+    {
+     "label": "A",
+     "text": "-1."
+    },
+    {
+     "label": "B",
+     "text": "2."
+    },
+    {
+     "label": "C",
+     "text": "0."
+    },
+    {
+     "label": "D",
+     "text": "1."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "input",
+   "text": "Cho đa giác đều (H) có 105 đỉnh. Hỏi có bao nhiêu đa giác đều trong đó các đỉnh của đa giác đó đều là đỉnh của đa giác (H).\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q07",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình m·sin3x − m·cos3x = 2 vô nghiệm với những giá trị nào của m?",
+   "code": "DRIVE50DE23TOAN-Q08",
+   "options": [
+    {
+     "label": "A",
+     "text": "−2 < m < 2"
+    },
+    {
+     "label": "B",
+     "text": "|m| ≥ √2"
+    },
+    {
+     "label": "C",
+     "text": "−2 ≤ m ≤ 2"
+    },
+    {
+     "label": "D",
+     "text": "−√2 < m < √2"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) có đạo hàm trên [0; π/2] và xét I = ∫₀^(π/2) f(x)·cosx dx. Khẳng định nào dưới đây đúng?",
+   "code": "DRIVE50DE23TOAN-Q09",
+   "options": [
+    {
+     "label": "A",
+     "text": "I = [f(x)·sinx]₀^(π/2) − ∫₀^(π/2) f′(x)·sinx dx."
+    },
+    {
+     "label": "B",
+     "text": "I = [f(x)·cosx]₀^(π/2) + ∫₀^(π/2) f′(x)·cosx dx."
+    },
+    {
+     "label": "C",
+     "text": "I = [f(x)·sinx]₀^(π/2) + ∫₀^(π/2) f′(x)·sinx dx."
+    },
+    {
+     "label": "D",
+     "text": "I = [f(x)·cosx]₀^(π/2) − ∫₀^(π/2) f′(x)·cosx dx."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) thỏa mãn f′(x) = 5ˣ và f(0) = 1/ln5. Mệnh đề nào dưới đây đúng?",
+   "code": "DRIVE50DE23TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "f(x) = 5ˣ/ln5."
+    },
+    {
+     "label": "B",
+     "text": "f(x) = 5ˣ/ln5 + 1/ln5."
+    },
+    {
+     "label": "C",
+     "text": "f(x) = 5ˣ·ln5."
+    },
+    {
+     "label": "D",
+     "text": "f(x) = 5ˣ·ln5 + 1/ln5."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "input",
+   "text": "Bạn Dũng đổ nước vào một bể kính dạng hình hộp chữ nhật đặt nằm nghiêng thì thấy chiều cao của nước (tại điểm sâu nhất) bằng 1/3 chiều cao của bể (như hình vẽ minh họa). Nếu đặt bể nằm ngang (tức là đáy bể nằm trên một mặt phẳng) thì chiều cao của nước bằng bao nhiêu chiều cao của bể?\n[Hình: Bể kính hình hộp chữ nhật đặt nghiêng, phần nước ở đáy tạo thành một khối lăng trụ tam giác (mặt nước là mặt phẳng nghiêng, chiều cao nước lớn nhất ở một cạnh đáy bằng 1/3 chiều cao bể và giảm dần về 0 ở cạnh đối diện).]\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q11",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hai biểu thức A = (4x − 7)/(x − 2); B = (−6x − 2)/(x² + 3).\nCó [[input:ans1]] giá trị nguyên của x để A nguyên.\nKhi B nguyên thì tổng các giá trị của x là [[input:ans2]].\nVới x bằng [[input:ans3]] thì A và B đều nguyên.",
+   "code": "DRIVE50DE23TOAN-Q12",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans3",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "tf",
+   "text": "Tổng của hai số nguyên tố có hai chữ số là một số nằm giữa 149 và 155. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q13",
+   "statements": [
+    "Một trong các số nguyên tố có thể là 71",
+    "Một trong các số nguyên tố có thể là 89",
+    "Một trong các số nguyên tố có thể là 97",
+    "Một trong các số nguyên tố có thể là 59",
+    "Một trong các số nguyên tố có thể là 47"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Cho lưới ô vuông đơn vị có kích thước 4 × 6 như hình vẽ bên dưới. Một con kiến bò từ A, mỗi lần di chuyển nó bò theo cạnh hình vuông đơn vị để tới mắt lưới liền kề. Có tất cả bao nhiêu cách đi từ A đến B với số bước đi tối thiểu?\n[Hình: Lưới điểm gồm 6 cột ô vuông theo chiều ngang và 4 hàng ô vuông theo chiều dọc; điểm A ở góc trên bên trái, điểm B ở góc dưới bên phải của lưới.]",
+   "code": "DRIVE50DE23TOAN-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "210"
+    },
+    {
+     "label": "B",
+     "text": "420"
+    },
+    {
+     "label": "C",
+     "text": "105"
+    },
+    {
+     "label": "D",
+     "text": "200"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "tf",
+   "text": "Để test lò nung mới, chủ cơ sở gốm sứ đã nung thử một lô sản phẩm gồm 100 chiếc ấm sứ. Sau khi nung xong, công nhân lò nung thống kê thì thấy rằng có 20 chiếc vỡ nắp, 15 chiếc sứt vòi, 10 chiếc mẻ miệng, 7 chiếc vừa vỡ nắp vừa sứt vòi, 5 chiếc vừa vỡ nắp vừa mẻ miệng, 3 chiếc vừa sứt vòi vừa mẻ miệng; 1 chiếc vừa vỡ nắp vừa sứt vòi vừa mẻ miệng. Người chủ đã lấy ngẫu nhiên một chiếc ấm để kiểm tra.\n[Hình ảnh minh họa: Lò nung gốm sứ, không chứa số liệu.]\nMỗi phát biểu sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q15",
+   "statements": [
+    "Xác suất chọn được sản phẩm lỗi là 31%.",
+    "Có 6 sản phẩm chỉ bị sứt vòi.",
+    "Xác suất để sản phẩm đó bị sứt vòi biết rằng nó bị vỡ nắp là 32%."
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình vuông ABCD có độ dài cạnh bằng 1 và cung BD là một phần tư đường tròn tâm A, bán kính AB chứa trong hình vuông (minh họa như hình vẽ). Tiếp tuyến tại điểm M của cung BD cắt đoạn thẳng CD và BC lần lượt tại điểm P và Q. Đặt x = DP và y = BQ.\n[Hình: Hình vuông ABCD với A góc trên trái, B góc trên phải, C góc dưới phải, D góc dưới trái; cung phần tư BD tâm A nằm trong hình vuông; tiếp tuyến tại M trên cung cắt CD tại P (DP = x) và cắt BC tại Q (BQ = y).]\nMỗi phát biểu sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q16",
+   "statements": [
+    "Công thức thể hiện mối liên hệ giữa x và y là y = (1 − x)/(1 + x).",
+    "Công thức thể hiện độ dài cạnh PQ là f(x) = x + (1 − x)/(1 + x) với 0 < x < 1.",
+    "Xét trên khoảng (−∞; +∞), đồ thị hàm số f(x) có đường tiệm cận xiên là y = x.",
+    "PQ có độ dài nhỏ nhất bằng 2(1 + √2)."
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho khối lập phương ABCD.A′B′C′D′ có cạnh bằng 4. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q17",
+   "statements": [
+    "Thể tích khối lập phương là 64.",
+    "Bán kính mặt cầu ngoại tiếp khối lập phương gấp √2 lần bán kính mặt cầu nội tiếp khối lập phương.",
+    "Tổng thể tích khối cầu nội tiếp và ngoại tiếp khối lập phương bằng thể tích khối lập phương."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) thỏa mãn lim f(x) = −1 khi x → −∞ và lim f(x) = m khi x → +∞. Có bao nhiêu giá trị thực của tham số m để hàm số y = 1/(f(x) + 2) có duy nhất một tiệm cận ngang?",
+   "code": "DRIVE50DE23TOAN-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "1."
+    },
+    {
+     "label": "B",
+     "text": "0."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "Vô số."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Một giáo viên muốn ra đề kiểm tra 1 tiết môn toán phần tổ hợp - xác suất. Trong ngân hàng câu hỏi có 5 chủ đề, mỗi chủ đề có 4 câu. Để ra đề kiểm tra 1 tiết gồm 5 câu và bao gồm tất cả các chủ đề thì giáo viên có bao nhiêu cách ra đề?",
+   "code": "DRIVE50DE23TOAN-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "5⁴."
+    },
+    {
+     "label": "B",
+     "text": "4⁵."
+    },
+    {
+     "label": "C",
+     "text": "20."
+    },
+    {
+     "label": "D",
+     "text": "9."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "single",
+   "text": "Một con lăn sơn có ống lăn dạng hình trụ với đường kính ống lăn là 80 mm và chiều dài ống lăn là 260 mm (hình vẽ). Thấm đẫm sơn và lăn con lăn lên tường phẳng theo phương thẳng đứng 10 vòng, khi đó diện tích tường vừa sơn được là bao nhiêu? (Lấy π ≈ 3,14).\n[Hình: Con lăn sơn, ống lăn hình trụ ghi đường kính 80 mm và chiều dài 260 mm.]",
+   "code": "DRIVE50DE23TOAN-Q20",
+   "options": [
+    {
+     "label": "A",
+     "text": "6531,2 cm²."
+    },
+    {
+     "label": "B",
+     "text": "6315,2 cm²."
+    },
+    {
+     "label": "C",
+     "text": "6135,2 cm²."
+    },
+    {
+     "label": "D",
+     "text": "6235,1 cm²."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Khối mười hai mặt đều có số đỉnh bằng:",
+   "code": "DRIVE50DE23TOAN-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "20."
+    },
+    {
+     "label": "B",
+     "text": "8."
+    },
+    {
+     "label": "C",
+     "text": "30."
+    },
+    {
+     "label": "D",
+     "text": "12."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Bảng số liệu dưới đây cho biết sao kê chi tiết giao dịch của anh Bình từ ngày 10/02/2023 đến ngày 19/02/2023. (Đơn vị Việt Nam đồng)\n[Bảng: Cột Ngày | Giờ | Nội dung giao dịch | Số tiền giao dịch (Nợ | Có) | Số dư. Số dư đầu kì: 17,636,025. 10/02/2023 13:38, RRN304560715841 Thanh toan truc tuyen, Nợ 142,000. 13/02/2023 17:16, 820125 - NGUYEN THANH HANG Chuyen tien, Nợ 70,000. 14/02/2023 10:58, 101520 - CK 24/7 cho 0001455103180, Nợ 180,000. 18/02/2023 14:11, RRN303760700825 Thanh toan truc tuyen, Nợ 187,000. Cột Có và cột Số dư của các dòng giao dịch để trống.]\nSố dư cuối kì (ngày 19/02/2023) của anh Bình là 17 297 025 đồng. Đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q22",
+   "statements": [
+    "Số dư cuối kì (ngày 19/02/2023) của anh Bình là 17 297 025 đồng."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) có bảng biến thiên như sau:\n[Bảng biến thiên: x chạy từ −∞ đến +∞; f′(x) = 0 tại x = −1, x = 0, x = 1; dấu f′(x): âm trên (−∞; −1), dương trên (−1; 0), âm trên (0; 1), dương trên (1; +∞); f(x) giảm từ +∞ xuống −1 tại x = −1, tăng lên 4 tại x = 0, giảm xuống −1 tại x = 1, rồi tăng lên +∞.]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+   "code": "DRIVE50DE23TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−∞; −1)."
+    },
+    {
+     "label": "B",
+     "text": "(−1; 0)."
+    },
+    {
+     "label": "C",
+     "text": "(−1; 1)."
+    },
+    {
+     "label": "D",
+     "text": "(0; 1)."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Cho cấp số cộng (uₙ) có u₁ = 123, u₃ − u₁₅ = 84. Số hạng u₁₇ bằng:",
+   "code": "DRIVE50DE23TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "235."
+    },
+    {
+     "label": "B",
+     "text": "11."
+    },
+    {
+     "label": "C",
+     "text": "4."
+    },
+    {
+     "label": "D",
+     "text": "-3."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABCD có SA ⊥ (ABCD) và ABCD là hình vuông có cạnh bằng a. Góc giữa SC và mặt đáy (ABCD) bằng 45°. Tính khoảng cách giữa hai đường thẳng chéo nhau BD và SC.",
+   "code": "DRIVE50DE23TOAN-Q25",
+   "options": [
+    {
+     "label": "A",
+     "text": "a/2."
+    },
+    {
+     "label": "B",
+     "text": "a√2/2."
+    },
+    {
+     "label": "C",
+     "text": "a√2."
+    },
+    {
+     "label": "D",
+     "text": "a."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Tiệm cận ngang của đồ thị hàm số y = (3x − 2)/(4 − x) là:",
+   "code": "DRIVE50DE23TOAN-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = 2."
+    },
+    {
+     "label": "B",
+     "text": "y = 3/4."
+    },
+    {
+     "label": "C",
+     "text": "y = −3."
+    },
+    {
+     "label": "D",
+     "text": "x = −3."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Các đỉnh của Elip (E) có phương trình x²/a² + y²/b² = 1; (a > b > 0) tạo thành hình thoi có một góc ở đỉnh là 60°, tiêu cự của (E) là 8. Tính a² + b².",
+   "code": "DRIVE50DE23TOAN-Q27",
+   "options": [
+    {
+     "label": "A",
+     "text": "16."
+    },
+    {
+     "label": "B",
+     "text": "32."
+    },
+    {
+     "label": "C",
+     "text": "64."
+    },
+    {
+     "label": "D",
+     "text": "128."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Tổng các nghiệm thuộc khoảng (0; 2π) của phương trình: tan²x + cot²x = 1 + cos²(3x + π/4)",
+   "code": "DRIVE50DE23TOAN-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "3π/5"
+    },
+    {
+     "label": "B",
+     "text": "7π/12"
+    },
+    {
+     "label": "C",
+     "text": "0"
+    },
+    {
+     "label": "D",
+     "text": "3π/2"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "tf",
+   "text": "Mỗi mệnh đề sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q29",
+   "statements": [
+    "∫cos²x dx = cos³x/3 + C.",
+    "∫(2x + 1)/(x² + x + 2024) dx = ln(x² + x + 2024) + C.",
+    "∫3ˣ(2ˣ + 3⁻ˣ) dx = 6ˣ/ln6 + x + C.",
+    "∫5ˣ dx = 5ˣ·ln5 + C."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Cho phương trình (m·sinx − 2)/(m − 2cosx) = (m·cosx − 2)/(m − 2sinx) (*). Tất cả giá trị m để phương trình (*) luôn có 2 điểm biểu diễn nghiệm trên đường tròn lượng giác là:",
+   "code": "DRIVE50DE23TOAN-Q30",
+   "options": [
+    {
+     "label": "A",
+     "text": "m ≠ ±√2"
+    },
+    {
+     "label": "B",
+     "text": "−√2 < m < √2"
+    },
+    {
+     "label": "C",
+     "text": "m > √2"
+    },
+    {
+     "label": "D",
+     "text": "m < −√2"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hình vuông có kích cỡ 4 × 4 như hình vẽ bên dưới:\n[Hình: Bảng 4 × 4 ô, các số in sẵn theo hàng từ trên xuống: hàng 1: 1, 2, 3, 4; hàng 2: 12, 13, 14, 5; hàng 3: 11, 16, 15, 6; hàng 4: 10, 9, 8, 7.]\nBạn Vũ Đình Thái sắp xếp ngẫu nhiên 16 số tự nhiên từ 1 đến 16 vào 16 ô vuông. Tính xác suất để tổng bốn số trong cùng một hàng hoặc cùng một cột đều là các số lẻ.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q31",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian Oxyz, đường băng của một sân bay thuộc trục Oy. Một máy bay sau khi chạy đà trên đường băng đó đã cất cánh tại điểm A(0; 2; 0) với vận tốc không đổi trong khoảng thời gian ngắn ban đầu theo vectơ vận tốc v = (1; 4; 1). Các mệnh đề sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q32",
+   "statements": [
+    "Máy bay chạy đà trên một đường thẳng có phương trình là {x = 0; y = t; z = t} với t là tham số.",
+    "Trong khoảng thời gian ngắn sau khi cất cánh nói trên, máy bay chuyển động trên đường thẳng nhận vectơ v làm vectơ chỉ phương.",
+    "Trong khoảng thời gian ngắn sau khi cất cánh nói trên, máy bay chuyển động trên đường thẳng có phương trình x/1 = (y + 2)/4 = z/1.",
+    "Góc cất cánh của máy bay (góc giữa hướng bay và đường băng) bằng 19,5° (làm tròn đến hàng phần mười)."
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Trong khai triển (x − 2)¹⁰⁰ = a₀ + a₁x¹ + … + a₁₀₀x¹⁰⁰. Tổng hệ số a₀ + a₁ + … + a₁₀₀ bằng:",
+   "code": "DRIVE50DE23TOAN-Q33",
+   "options": [
+    {
+     "label": "A",
+     "text": "-1"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "3¹⁰⁰"
+    },
+    {
+     "label": "D",
+     "text": "2¹⁰⁰"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số y = f(x) có bảng biến thiên như sau:\n[Bảng biến thiên: x chạy từ −∞ đến +∞; f′(x) = 0 tại x = −3 và x = 1, f(x) không xác định tại x = 0; dấu f′(x): dương trên (−∞; −3), âm trên (−3; 0), âm trên (0; 1), dương trên (1; +∞); f(x) tăng từ −2 lên 1 tại x = −3, giảm xuống −∞ khi x → 0⁻, từ +∞ khi x → 0⁺ giảm xuống 2 tại x = 1, rồi tăng lên +∞.]\nCác mệnh đề sau là đúng hay sai?",
+   "code": "DRIVE50DE23TOAN-Q34",
+   "statements": [
+    "Hàm số f(x) có hai điểm cực trị.",
+    "Cực đại hàm số bằng -3.",
+    "Điểm A(1; 2) là điểm cực tiểu của hàm số.",
+    "Hàm số nghịch biến trên (−3; 1) \\ {0}."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "drag",
+   "text": "Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nCho các số thực a, b, c thỏa mãn 9a − 27 > 3b − c và c là số âm. Số nghiệm thực phân biệt của phương trình x³ + ax² + bx + c = 0 bằng [[1]].",
+   "code": "DRIVE50DE23TOAN-Q35",
+   "bank": [
+    "3",
+    "2",
+    "1"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình log₃²x − 2·log√₃x − 2·log₁/₃x − 3 = 0 có hai nghiệm là x₁, x₂ (x₁ < x₂). Tính giá trị của biểu thức P = log₃x₁ + log₂₇x₂.",
+   "code": "DRIVE50DE23TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "P = 1/3."
+    },
+    {
+     "label": "B",
+     "text": "P = 0."
+    },
+    {
+     "label": "C",
+     "text": "P = 8/3."
+    },
+    {
+     "label": "D",
+     "text": "P = 1."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình (sin(x/2) + cos(x/2))² + √3·cosx = 2 có nghiệm là:",
+   "code": "DRIVE50DE23TOAN-Q37",
+   "options": [
+    {
+     "label": "A",
+     "text": "x = −π/6 + kπ hoặc x = π/2 + kπ (k ∈ ℤ)"
+    },
+    {
+     "label": "B",
+     "text": "x = −π/6 + k2π hoặc x = π/2 + k2π (k ∈ ℤ)"
+    },
+    {
+     "label": "C",
+     "text": "x = −π/6 + k2π, k ∈ ℤ"
+    },
+    {
+     "label": "D",
+     "text": "x = π/2 + kπ, k ∈ ℤ"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình lập phương ABCD.A′B′C′D′ cạnh a. Thiết diện của hình lập phương khi cắt bởi mặt phẳng (ADC′B′) là hình gì?",
+   "code": "DRIVE50DE23TOAN-Q38",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hình vuông."
+    },
+    {
+     "label": "B",
+     "text": "Hình bình hành."
+    },
+    {
+     "label": "C",
+     "text": "Hình chữ nhật."
+    },
+    {
+     "label": "D",
+     "text": "Hình thoi."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "single",
+   "text": "Cả hai xạ thủ cùng bắn vào bia. Xác suất người thứ nhất bắn trúng bia là 0,8; người thứ hai bắn trúng bia là 0,7. Hãy tính xác suất để cả hai người cùng không bắn trúng?",
+   "code": "DRIVE50DE23TOAN-Q39",
+   "options": [
+    {
+     "label": "A",
+     "text": "P(B) = 0,04."
+    },
+    {
+     "label": "B",
+     "text": "P(B) = 0,06."
+    },
+    {
+     "label": "C",
+     "text": "P(B) = 0,08."
+    },
+    {
+     "label": "D",
+     "text": "P(B) = 0,05"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "input",
+   "text": "Có 8 người ngồi xung quanh một chiếc bàn tròn. Mỗi người cầm một đồng xu cân đối, đồng chất. Cả 8 người đồng thời tung đồng xu. Ai tung được mặt ngửa thì phải đứng dậy, ai tung được mặt sấp thì ngồi yên tại chỗ. Tính xác suất để không có hai người nào ngồi cạnh nhau phải đứng dậy.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE23TOAN-Q40",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de23toan",
+  "short_code": "DRIVE50DE23TOAN",
+  "title": "TSA ĐỀ 23 (ILP) — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "fill",
+    "correct": "2",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "fill",
+    "correct": "23/91",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "fill",
+    "correct": "87",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "fill",
+    "correct": "1/6",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": {
+     "ans1": "2",
+     "ans2": "8/3",
+     "ans3": "1"
+    },
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": null,
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "fill",
+    "correct": "8/715",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "drag",
+    "correct": [
+     "3"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "fill",
+    "correct": "47/256",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "I = ∫₋₁⁰ 6x²dx + ∫₀⁴ (a − a²x)dx = 2 + (4a − 8a²). Điều kiện I > −5 ⇔ 8a² − 4a − 7 < 0 ⇔ (1 − √15)/4 < a < (1 + √15)/4. Số nguyên a thỏa mãn là a ∈ {0; 1}. Đáp án: 2.",
+  "2": "Gọi K là trung điểm của AD, đặt HK = x (0 < x ≤ 5/2). Đáy hình chóp là hình vuông EFGH có diện tích 2(5/2 − x)²; cạnh bên của hình chóp bằng HD = √((5/2)² + x²) và nửa đường chéo đáy bằng 5/2 − x nên chiều cao hình chóp bằng √(HD² − (5/2 − x)²) = √(5x). Thể tích V = (2/3)(5/2 − x)²√(5x). V′ = 0 tại x = 1/2 (nghiệm x = 5/2 bị loại vì thể tích bằng 0); bảng biến thiên cho V lớn nhất bằng 4√10/3 cm³ khi x = 1/2. Đáp án: A.",
+  "3": "Đáp án: Đúng | Đúng | Sai | Sai. Vì ABCD.A′B′C′D′ là hình hộp các cạnh đều bằng a và góc B′A′D′ = 60°, góc B′A′A = góc D′A′A = 120° nên góc BAD = 60° và góc giữa AA′ với AB, giữa AA′ với AD đều bằng 60°. Do đó vectơ AA′·vectơ AB = a²cos60° = a²/2 (Đúng) và vectơ AB·vectơ AD = a²/2 (Đúng). Theo quy tắc hình hộp, vectơ AC′·vectơ B′D = −2a² ≠ 0 (Sai). Vectơ AB·vectơ A′D = vectơ AB·(vectơ AD − vectơ AA′) = a²/2 − a²/2 = 0 nên góc giữa AB và A′D bằng 90°, không phải 60° (Sai).",
+  "4": "Số cách chọn hai điểm bất kì là C(14,2) = 91. Đoạn thẳng cắt cả hai trục tọa độ khi hai đầu mút thuộc góc phần tư thứ nhất và thứ ba, hoặc thứ hai và thứ tư: số đoạn là 2·4 + 3·5 = 23. Xác suất cần tìm là 23/91. Đáp án: 23/91.",
+  "5": "Xác suất đúng 2 người bắn trúng = 0,8·0,6·0,5 + 0,8·0,4·0,5 + 0,2·0,6·0,5 = 0,24 + 0,16 + 0,06 = 0,46. Đáp án: C.",
+  "6": "Từ đồ thị, trên đoạn [−1; 0] hàm số nghịch biến và f(0) = −1 nên giá trị nhỏ nhất của hàm số trên đoạn [−1; 0] là −1. Đáp án: A.",
+  "7": "Một đa giác đều k cạnh có các đỉnh đều là đỉnh của (H) khi k là ước của 105 và k ≥ 3; với mỗi k như vậy có 105/k đa giác. Vì 105 = 3·5·7 nên k ∈ {3; 5; 7; 15; 21; 35; 105}, tổng số đa giác đều là 35 + 21 + 15 + 7 + 5 + 3 + 1 = 87. Đáp án: 87.",
+  "8": "Phương trình m·sin3x − m·cos3x = 2 vô nghiệm ⇔ m² + (−m)² < 2² ⇔ m² < 2 ⇔ −√2 < m < √2. Đáp án: D.",
+  "9": "Đặt u = f(x), dv = cosx dx thì du = f′(x)dx, v = sinx. Tích phân từng phần: I = [f(x)·sinx]₀^(π/2) − ∫₀^(π/2) f′(x)·sinx dx. Đáp án: A.",
+  "10": "f(x) = ∫5ˣdx = 5ˣ/ln5 + C. Từ f(0) = 1/ln5 suy ra C = 0 nên f(x) = 5ˣ/ln5. Đáp án: A.",
+  "11": "Gọi h₀ là chiều cao của bể, x và y là hai kích thước đáy. Khi đặt nghiêng, nước tạo thành khối lăng trụ tam giác có thể tích V = (1/2)·xy·(h₀/3) = xyh₀/6. Khi đặt nằm ngang, V = xyh với h là chiều cao nước, nên h = h₀/6. Đáp án: 1/6.",
+  "12": "A = (4x − 7)/(x − 2) = 4 + 1/(x − 2); với x nguyên, A nguyên khi x − 2 = ±1, tức x ∈ {1; 3}: có 2 giá trị. B = (−6x − 2)/(x² + 3) nguyên: đặt B = k ∈ ℤ thì kx² + 6x + 3k + 2 = 0; xét k = 0 được x = −1/3, với k ≠ 0 điều kiện có nghiệm cho k ∈ {−2; −1; 1} ứng với x ∈ {1; 2}, x = 3 ± 2√2, x ∈ {−1; −5}. Tổng tất cả các giá trị của x là 8/3. A và B cùng nguyên khi x = 1. Đáp án: 2; 8/3; 1.",
+  "13": "Đáp án: Đúng | Đúng | Đúng | Sai | Sai. Hai số nguyên tố có hai chữ số đều lẻ nên tổng của chúng chẵn; tổng nằm giữa 149 và 155 nên có thể bằng 150, 152 hoặc 154. 71 + 79 = 150 (Đúng), 89 + 61 = 150 (Đúng), 97 + 53 = 150 (Đúng). Với 59, số còn lại là 91, 93 hoặc 95, đều không nguyên tố (Sai). Với 47, số còn lại là 103, 105 hoặc 107, không phải số nguyên tố có hai chữ số (Sai).",
+  "14": "Để đi từ A đến B với số bước tối thiểu, con kiến cần 6 bước ngang và 4 bước dọc, tổng cộng 10 bước; mỗi hành trình ứng với một cách chọn 4 bước dọc trong 10 bước. Số cách đi là C(10,4) = 210. Đáp án: A.",
+  "15": "Đáp án: Đúng | Đúng | Sai. Số sản phẩm chỉ vỡ nắp là 9, chỉ sứt vòi là 15 − 7 − 3 + 1 = 6, chỉ mẻ miệng là 3, vừa vỡ nắp vừa sứt vòi (không mẻ miệng) là 6, vừa vỡ nắp vừa mẻ miệng (không sứt vòi) là 4, vừa sứt vòi vừa mẻ miệng (không vỡ nắp) là 2, cả ba lỗi là 1; tổng số sản phẩm lỗi là 31 nên xác suất chọn được sản phẩm lỗi là 31% (Đúng, Đúng). Xác suất bị sứt vòi biết rằng bị vỡ nắp là 7/20 = 35%, không phải 32% (Sai).",
+  "16": "Đáp án: Đúng | Đúng | Sai | Sai. Vì PQ là tiếp tuyến của đường tròn (A; AB) nên PD = PM = x, QB = QM = y và PQ = x + y. Tam giác CPQ vuông tại C cho (x + y)² = (1 − x)² + (1 − y)², rút gọn được y = (1 − x)/(1 + x) (Đúng) và PQ = f(x) = x + (1 − x)/(1 + x) với 0 < x < 1 (Đúng). f(x) = x − 1 + 2/(x + 1) nên tiệm cận xiên là y = x − 1, không phải y = x (Sai). f′(x) = 0 tại x = √2 − 1 ∈ (0; 1), giá trị nhỏ nhất của PQ là 2(√2 − 1), không phải 2(1 + √2) (Sai).",
+  "17": "Đáp án: Đúng | Sai | Sai. Thể tích khối lập phương là 4³ = 64 (Đúng). Bán kính mặt cầu ngoại tiếp R = (4√3)/2 = 2√3, bán kính mặt cầu nội tiếp r = 2 nên R = r√3, không gấp √2 lần (Sai). Tổng thể tích hai khối cầu là (4/3)π(R³ + r³) = 32π√3 + 32π/3 ≠ 64 (Sai).",
+  "18": "Khi x → −∞, y → 1/(−1 + 2) = 1 nên đồ thị có tiệm cận ngang y = 1. Nếu m = −1, giới hạn khi x → +∞ cũng bằng 1, chỉ có một tiệm cận ngang. Nếu m ≠ −1, để không có thêm tiệm cận ngang hữu hạn khi x → +∞ cần m + 2 = 0, tức m = −2. Vậy có 2 giá trị m ∈ {−2; −1}. Đáp án: C.",
+  "19": "Đề gồm 5 câu thuộc cả 5 chủ đề nên mỗi chủ đề lấy đúng 1 câu; mỗi chủ đề có 4 cách chọn nên số cách ra đề là 4⁵. Đáp án: B.",
+  "20": "Một vòng lăn sơn được diện tích bằng diện tích xung quanh của ống lăn: π·80·260 ≈ 3,14·80·260 = 65312 mm² = 653,12 cm². Lăn 10 vòng được 6531,2 cm². Đáp án: A.",
+  "21": "Khối mười hai mặt đều có 20 đỉnh. Đáp án: A.",
+  "22": "Đáp án: Sai. Theo bảng sao kê, cả bốn giao dịch đều ghi ở cột Nợ với tổng 142000 + 70000 + 180000 + 187000 = 579000 đồng, nên số dư cuối kì là 17636025 − 579000 = 17057025 đồng, khác 17297025 đồng. (Lời giải nguồn tính khoản 70000 là tiền Có nên được 17197025 đồng; kết luận Sai vẫn đúng nhưng số dư cuối kì theo bảng là 17057025 đồng.)",
+  "23": "Từ bảng biến thiên, f′(x) > 0 trên (−1; 0) nên hàm số đồng biến trên khoảng (−1; 0). Đáp án: B.",
+  "24": "u₃ − u₁₅ = −12d = 84 nên công sai d = −7. u₁₇ = 123 + 16·(−7) = 11. Đáp án: B.",
+  "25": "Góc giữa SC và mặt đáy là góc SCA = 45° nên tam giác SAC vuông cân tại A. Gọi O là tâm hình vuông, E là trung điểm SC, H là trung điểm EC; OH ⊥ SC và BD ⊥ (SAC) nên BD ⊥ OH, vậy khoảng cách giữa BD và SC bằng OH = SC/4. AC = a√2 nên SC = 2a và OH = a/2. Đáp án: A.",
+  "26": "lim y khi x → ±∞ bằng −3 nên tiệm cận ngang của đồ thị là y = −3. Đáp án: C.",
+  "27": "Chưa có đáp án (correct = null). Lời giải nguồn lấy tiêu cự bằng 8 suy ra a² − b² = 64 rồi kết luận a² + b² = 128 (phương án D), nhưng tiêu cự là 2c = 8 nên c = 4 và a² − b² = c² = 16. Với góc ở đỉnh hình thoi bằng 60°, b/a = tan30° = 1/√3, suy ra a² = 24, b² = 8 và a² + b² = 32 (phương án B). Đáp án nguồn D không nhất quán với đề nên để null, chờ phản biện chốt.",
+  "28": "Phương trình tương đương với 16 = 7 − 7cos4x − sin6x + cos4x·sin6x, tức cos4x = −1 và sin6x = −1, cho x = π/4 + kπ. Trong khoảng (0; 2π) nghiệm là π/4 và 5π/4, tổng bằng 3π/2. Đáp án: D.",
+  "29": "Đáp án: Sai | Đúng | Đúng | Sai. ∫cos²x dx = (x/2) + (sin2x/4) + C (Sai). ∫(2x + 1)/(x² + x + 2024) dx = ln(x² + x + 2024) + C (Đúng). ∫3ˣ(2ˣ + 3⁻ˣ) dx = ∫(6ˣ + 1) dx = 6ˣ/ln6 + x + C (Đúng). ∫5ˣ dx = 5ˣ/ln5 + C (Sai).",
+  "30": "Điều kiện m − 2cosx ≠ 0, m − 2sinx ≠ 0. Nhân chéo và rút gọn được (sinx − cosx)[(m² + 4) − 2m(sinx + cosx)] = 0. Trường hợp sinx + cosx = (m² + 4)/(2m) vô nghiệm với mọi m ≠ 0 vì |(m² + 4)/(2m)| ≥ 2 > √2 (và m = 0 cũng vô nghiệm), nên chỉ còn sinx = cosx cho 2 điểm biểu diễn x = π/4 + kπ. Hai điểm này thuộc tập xác định khi m ≠ ±√2. Đáp án: A.",
+  "31": "Có 8 số lẻ và 8 số chẵn; số cách chọn 8 ô xếp số lẻ là C(16,8) = 12870. Tổng mỗi hàng/cột lẻ khi hàng/cột chứa 1 hoặc 3 số lẻ, nên có đúng 2 hàng và 2 cột chứa 3 số lẻ: chọn 2 hàng và 2 cột có C(4,2)² = 36 cách, vị trí các ô chẵn/lẻ còn lại có 2!·2! cách, tổng cộng 144 cách chọn ô cho số lẻ. Xác suất là 144/12870 = 8/715. Đáp án: 8/715.",
+  "32": "Đáp án: Sai | Đúng | Sai | Đúng. Đường băng là trục Oy có phương trình {x = 0; y = t; z = 0}, không phải z = t (Sai). Sau cất cánh máy bay chuyển động trên đường thẳng qua A(0; 2; 0) nhận v = (1; 4; 1) làm vectơ chỉ phương (Đúng), phương trình đúng là x/1 = (y − 2)/4 = z/1, không phải (y + 2)/4 (Sai). cos góc giữa v và trục Oy bằng 4/√18 = 2√2/3 nên góc ≈ 19,5° (Đúng).",
+  "33": "Thay x = 1 vào khai triển: a₀ + a₁ + … + a₁₀₀ = (1 − 2)¹⁰⁰ = 1. Đáp án: B.",
+  "34": "Đáp án: Đúng | Sai | Sai | Sai. Từ bảng biến thiên, hàm số có hai điểm cực trị x = −3 (cực đại, giá trị cực đại bằng 1) và x = 1 (cực tiểu, giá trị cực tiểu bằng 2): phát biểu a Đúng, b Sai (cực đại bằng 1, không phải −3), c Sai theo cách gọi của nguồn (điểm cực tiểu của hàm số là x = 1; A(1; 2) là điểm cực tiểu của đồ thị). Hàm số nghịch biến trên từng khoảng (−3; 0) và (0; 1) nhưng không nghịch biến trên hợp (−3; 1) \\ {0} vì f(x) → −∞ khi x → 0⁻ và f(x) → +∞ khi x → 0⁺ (Sai).",
+  "35": "Đặt f(x) = x³ + ax² + bx + c. Giả thiết 9a − 27 > 3b − c cho f(−3) > 0 và c < 0 cho f(0) < 0, nên phương trình có nghiệm trong (−3; 0); đồng thời f(x) → −∞ khi x → −∞ và f(x) → +∞ khi x → +∞ nên có thêm nghiệm trong (−∞; −3) và (0; +∞). Phương trình bậc ba có tối đa 3 nghiệm nên có đúng 3 nghiệm thực phân biệt. Đáp án: 3.",
+  "36": "Điều kiện x > 0. Vì log√₃x = 2log₃x và log₁/₃x = −log₃x, phương trình trở thành log₃²x − 2log₃x − 3 = 0, cho log₃x = −1 hoặc log₃x = 3, tức x₁ = 1/3, x₂ = 27. P = log₃(1/3) + log₂₇27 = −1 + 1 = 0. Đáp án: B.",
+  "37": "(sin(x/2) + cos(x/2))² = 1 + sinx nên phương trình thành sinx + √3·cosx = 1, tức sin(x + π/3) = 1/2. Nghiệm là x = −π/6 + k2π hoặc x = π/2 + k2π (k ∈ ℤ). Đáp án: B.",
+  "38": "Thiết diện là tứ giác ADC′B′; AD ⊥ C′D, DC′ = AB′ = a√2 và AD = B′C′ = a nên ADC′B′ là hình chữ nhật. Đáp án: C.",
+  "39": "Xác suất cả hai cùng không bắn trúng là (1 − 0,8)(1 − 0,7) = 0,2·0,3 = 0,06. Đáp án: B.",
+  "40": "Không gian mẫu có 2⁸ = 256 kết quả. Gọi k là số người đứng dậy (tung mặt ngửa), 0 ≤ k ≤ 4. Số cách chọn k người không kề nhau trên vòng tròn 8 người lần lượt là: k = 0: 1; k = 1: 8; k = 2: C(8,2) − 8 = 20; k = 3: 16; k = 4: 2. Tổng số kết quả thuận lợi là 47 nên xác suất là 47/256. Đáp án: 47/256."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 23 (ILP, mã dự thi ILPer TSA), phần Toán",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-23/toan/de.pdf",
+  "file_goc_md5": "3d9860a342fa85cf93a5f91c1800bd8e",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-23/toan/loi-giai.pdf",
+  "file_dap_an_md5": "c20081b85b282a9c5170ec5b9a09abc2",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf), đã kiểm nhất quán với phương án/bank và kết luận lời giải; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm số liệu đọc từ trang gốc (render pdftoppm): Câu 2 hình cắt dán chóp, Câu 6 đồ thị phân thức (tiệm cận ngang y = 2, tiệm cận đứng x = 1, cắt trục hoành tại −1/2, cắt trục tung tại −1), Câu 11 bể nước nghiêng, Câu 14 lưới 4 × 6 (A góc trên trái, B góc dưới phải), Câu 15 ảnh minh họa lò nung (không số liệu), Câu 16 cung phần tư + tiếp tuyến, Câu 20 con lăn 80 mm × 260 mm, Câu 22 bảng sao kê đầy đủ 4 giao dịch, Câu 23 và Câu 34 bảng biến thiên đầy đủ dấu/giá trị, Câu 31 bảng 4 × 4 in sẵn số 1–16.",
+   "Chưa phản biện độc lập; đáp án giữ theo loi-giai.pdf sau khi kiểm nhất quán, trừ Câu 27 (null) và các cờ dưới đây.",
+   "CỜ ĐỎ Câu 27 (correct = null, chưa có đáp án): lời giải nguồn lấy tiêu cự 8 suy ra a² − b² = 64 và kết luận a² + b² = 128 (D); đúng ra tiêu cự 2c = 8 nên a² − b² = 16, kết hợp b/a = tan30° cho a² + b² = 32 (B). Đáp án nguồn không nhất quán với đề nên để null, chờ phản biện chốt.",
+   "Câu 22: bảng sao kê in cả 4 khoản (kể cả 70,000 ngày 13/02/2023) ở cột Nợ, số dư cuối kì đúng theo bảng là 17,057,025 đồng; lời giải nguồn tính khoản 70,000 là tiền Có nên được 17,197,025 đồng. Phát biểu trong đề (17,297,025 đồng) sai trong cả hai cách tính nên giữ correct = [Sai], _solutions đã sửa theo bảng.",
+   "Câu 34 ý c: giữ verdict Sai theo nguồn với cách gọi điểm cực tiểu của hàm số là x = 1 (A(1; 2) là điểm cực tiểu của đồ thị); cần phản biện xác nhận cách gọi này.",
+   "Câu 12 mã hoá input 3 trường (2; 8/3; 1), Câu 35 kéo thả 1 ô với bank [3, 2, 1]."
+  ],
+  "trung_lap": [
+   {
+    "cau": 5,
+    "trung_voi": "tsa-de3 Q10",
+    "body_ratio": 0.839
+   },
+   {
+    "cau": 26,
+    "trung_voi": "tsa-de4 Q8",
+    "body_ratio": 0.6
+   }
+  ],
+  "dedupe": "Đối chiếu 2026-12-31 vs pool Toán live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (1448 câu math, tổng pool 3599) bằng helpers norm/strings/item/ratio/compare của doi-chieu-trung.py, body_ratio >= 0,6: 2/40 câu trùng lẻ (Câu 5 ~ tsa-de3 Q10 body_ratio 0,839; Câu 26 ~ tsa-de4 Q8 body_ratio 0,600), dưới ngưỡng 80% nên vẫn ghi file."
+ }
+}

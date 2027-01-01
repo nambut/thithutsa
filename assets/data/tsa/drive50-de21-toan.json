@@ -1,0 +1,1239 @@
+{
+ "id": "drive50-de21-toan",
+ "examId": "drive50de21toan",
+ "code": "DRIVE50DE21TOAN",
+ "name": "Drive TSA ĐỀ 21 — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "input": 11,
+  "tf": 4,
+  "drag": 4,
+  "multi": 2,
+  "single": 19
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số f(x) = { (x² + a·x + b)/(x² − 4) khi x < −2; x + 1 khi x ≥ −2 } có giới hạn hữu hạn khi x dần tới −2. Tính 3a − b. [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q01",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "tf",
+   "text": "Một nhóm có 50 người được phỏng vấn họ đã mua cành đào hay quất vào dịp Tết vừa qua, trong đó có 31 người mua cành đào, 12 người mua cây quất và 5 người mua cả cành đào và cây quất. Chọn ngẫu nhiên một người. Trong các phát biểu sau, những phát biểu nào đúng?",
+   "code": "DRIVE50DE21TOAN-Q02",
+   "statements": [
+    "Xác suất người đó mua cành đào hoặc cây quất là 19/25.",
+    "Xác suất để người đó mua cành đào và không mua cây quất là 7/50.",
+    "Xác suất để người đó không mua cành đào và không mua cây quất là 6/25.",
+    "Xác suất để người đó mua cây quất và không mua cành đào là 13/25"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "drag",
+   "text": "Thống kê điểm trung bình môn học sinh lớp 11A và 11B được cho ở bảng sau:\n[Bảng: Khoảng điểm [5;6), [6;7), [7;8), [8;9), [9;10); lớp 11A có số học sinh lần lượt 3, 10, 15, 5, 7; lớp 11B có số học sinh lần lượt 4, 9, 10, 12, 5.]\nKéo thả đáp án vào các ô trống tương ứng:\nLớp có điểm trung bình cao hơn là: [[1]]\nNhà trường chọn các bạn học sinh có số điểm trung bình môn Toán thuộc top 25% bạn có số điểm cao nhất ở cả lớp để học bồi dưỡng. Số điểm để học sinh được đi học là: [[2]]",
+   "code": "DRIVE50DE21TOAN-Q03",
+   "bank": [
+    "11A",
+    "11B",
+    "8,58",
+    "8,4",
+    "8,53"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "multi",
+   "text": "Trong các bất phương trình sau, những bất phương trình nào có nghiệm?",
+   "code": "DRIVE50DE21TOAN-Q04",
+   "options": [
+    {
+     "label": "A",
+     "text": "2x² − 3x + 1 > 0"
+    },
+    {
+     "label": "B",
+     "text": "x² + 5x + 4 < 0"
+    },
+    {
+     "label": "C",
+     "text": "−3x² + 12x − 12 ≥ 0"
+    },
+    {
+     "label": "D",
+     "text": "2x² + 2x + 1 < 0"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Một đồng hồ có kim giờ dài 8 cm và kim phút dài 15 cm. Tính tổng quãng đường hai đầu mút của kim giờ và kim phút từ lúc đồng hồ chỉ 4 giờ cho đến lần gần nhất hai kim vuông góc với nhau là bao nhiêu?",
+   "code": "DRIVE50DE21TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "37π/22 cm"
+    },
+    {
+     "label": "B",
+     "text": "90π/22 cm"
+    },
+    {
+     "label": "C",
+     "text": "94π/33 cm"
+    },
+    {
+     "label": "D",
+     "text": "90π/33 cm"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm số tự nhiên m lớn nhất sao cho m!·2025! là giai thừa của một số nguyên.",
+   "code": "DRIVE50DE21TOAN-Q06",
+   "options": [
+    {
+     "label": "A",
+     "text": "m = 2024!"
+    },
+    {
+     "label": "B",
+     "text": "m = 2025! + 1"
+    },
+    {
+     "label": "C",
+     "text": "m = 2025! − 1"
+    },
+    {
+     "label": "D",
+     "text": "m = 2025!"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các hàm số sau hàm số nào là hàm số chẵn?",
+   "code": "DRIVE50DE21TOAN-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = 1 − sin x"
+    },
+    {
+     "label": "B",
+     "text": "y = cos(x + π/4)"
+    },
+    {
+     "label": "C",
+     "text": "y = |sin x|"
+    },
+    {
+     "label": "D",
+     "text": "y = cos x + sin x"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm tất cả các giá trị của tham số m để phương trình cos 4x = cos²3x + m·sin²x có nghiệm thuộc khoảng (0; π/12).",
+   "code": "DRIVE50DE21TOAN-Q08",
+   "options": [
+    {
+     "label": "A",
+     "text": "m ∈ (−1/2; 1/2)"
+    },
+    {
+     "label": "B",
+     "text": "m ∈ (0; 1)"
+    },
+    {
+     "label": "C",
+     "text": "m ∈ (−1; 1/4)"
+    },
+    {
+     "label": "D",
+     "text": "m ∈ (1/2; 2)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Tổng các nghiệm nguyên của bất phương trình 2log₂x + 1 ≤ 2 − log₂(x − 2) là:",
+   "code": "DRIVE50DE21TOAN-Q09",
+   "options": [
+    {
+     "label": "A",
+     "text": "12"
+    },
+    {
+     "label": "B",
+     "text": "9"
+    },
+    {
+     "label": "C",
+     "text": "5"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm số hạng không chứa x trong khai triển (x² − 1/x)ⁿ biết Aₙ² − Cₙ² = 105.",
+   "code": "DRIVE50DE21TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "−3003"
+    },
+    {
+     "label": "B",
+     "text": "−5005"
+    },
+    {
+     "label": "C",
+     "text": "3003"
+    },
+    {
+     "label": "D",
+     "text": "5005"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi X là tập hợp tất cả các số tự nhiên có 8 chữ số lập từ các chữ số 1; 2; 3; 4; 5; 6. Chọn ngẫu nhiên một số trong tập hợp X. Xác suất để số đó chọn ra có đúng ba chữ số 1, các chữ số còn lại đôi một khác nhau và hai chữ số chẵn không đứng cạnh nhau là?",
+   "code": "DRIVE50DE21TOAN-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "25/2916"
+    },
+    {
+     "label": "B",
+     "text": "105/4096"
+    },
+    {
+     "label": "C",
+     "text": "35/8748"
+    },
+    {
+     "label": "D",
+     "text": "25/17496"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "single",
+   "text": "Cho tam giác ABC có độ dài ba cạnh a; b; c theo thứ tự tạo thành một cấp số cộng. Đẳng thức nào sau đây đúng?",
+   "code": "DRIVE50DE21TOAN-Q12",
+   "options": [
+    {
+     "label": "A",
+     "text": "tan(A/2)·tan(C/2) = 1/3"
+    },
+    {
+     "label": "B",
+     "text": "tan(A/2)·tan(C/2) = 1/2"
+    },
+    {
+     "label": "C",
+     "text": "tan(A/2)·tan(C/2) = 3"
+    },
+    {
+     "label": "D",
+     "text": "tan(A/2)·tan(C/2) = 2"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Trong mặt phẳng Oxy cho tam giác ABC có A(2; 1), đường cao BH có phương trình x − 3y − 7 = 0 và trung tuyến CM có phương trình x + y + 1 = 0. Tìm tọa độ đỉnh C.",
+   "code": "DRIVE50DE21TOAN-Q13",
+   "options": [
+    {
+     "label": "A",
+     "text": "(4; −5)"
+    },
+    {
+     "label": "B",
+     "text": "(−1; 0)"
+    },
+    {
+     "label": "C",
+     "text": "(1; 2)"
+    },
+    {
+     "label": "D",
+     "text": "(1; 4)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "single",
+   "text": "Người ta đúc một khối bê tông có dạng khối chóp cụt tứ giác đều ABCD.MNPQ như hình. Cạnh đáy dưới dài 5 m, cạnh đáy trên dài 2 m, cạnh bên dài 3 m. Biết rằng khối bê tông được đúc với giá tiền là 1 500 000 đồng/m³. Tính số tiền để đúc khối bê tông theo đơn vị đồng (làm tròn đến hàng nghìn).\n[Hình: khối chóp cụt tứ giác đều ABCD.MNPQ, đáy dưới ABCD cạnh 5 m, đáy trên MNPQ cạnh 2 m, cạnh bên 3 m.]",
+   "code": "DRIVE50DE21TOAN-Q14",
+   "options": [
+    {
+     "label": "A",
+     "text": "41 360 000"
+    },
+    {
+     "label": "B",
+     "text": "41 367 000"
+    },
+    {
+     "label": "C",
+     "text": "41 365 000"
+    },
+    {
+     "label": "D",
+     "text": "41 366 000"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "drag",
+   "text": "Lạm phát là sự tăng mức giá chung một cách liên tục của hàng hóa và dịch vụ theo thời gian, tức là sự mất giá trị của một loại tiền tệ nào đó. Chẳng hạn, nếu lạm phát 5% một năm thì sức mua của 1 triệu đồng sau một năm chỉ còn 950 nghìn đồng (vì đã giảm mất 5% của một triệu đồng, tức là 50 nghìn). Nói chung, nếu tỷ lệ lạm phát trung bình là r% một năm thì tổng số tiền P ban đầu, sau n năm số tiền đó còn giá trị là A = P(1 − r/100)ⁿ.\nKéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nNếu tỷ lệ lạm phát là 7% một năm thì sức mua của 100 triệu đồng sau 2 năm còn lại là: [[1]]\nNếu sức mua của 100 triệu đồng sau 3 năm chỉ còn lại 80 triệu đồng thì tỷ lệ lạm phát trung bình của 3 năm đó là: [[2]]\nNếu tỷ lệ lạm phát trung bình là 6% mỗi năm thì sau ít nhất [[3]] năm (làm tròn lên đến số nguyên) sức mua của số tiền ban đầu còn không quá một nửa.",
+   "code": "DRIVE50DE21TOAN-Q15",
+   "bank": [
+    "86490000",
+    "89460000",
+    "7,17",
+    "12",
+    "10,2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "input",
+   "text": "Có 100 người bao gồm cả Ánh và Bình sống trong vài thành phố. Ánh nhận ra rằng khi cộng tất cả khoảng cách từ thành phố của cô ấy đến 99 người bạn còn lại thì được 1000 km. Nếu Bình cũng làm như cô ấy thì khoảng cách tối đa Bình nhận được là? (giả sử tất cả các thành phố là các điểm trên mặt phẳng, nếu hai người cùng một thành phố thì khoảng cách của họ là 0). [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q16",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian Oxyz, cho tứ diện ABCD với tọa độ của các đỉnh như sau A(1; 3; −2), B(3; 2; −4), C(2; 1; 0), D(3; 5; −1). Cho các mệnh đề sau, những mệnh đề nào đúng?",
+   "code": "DRIVE50DE21TOAN-Q17",
+   "statements": [
+    "Đường thẳng AB vuông góc với đường thẳng CD.",
+    "Cho M là trung điểm của BC thì góc AMD ≈ 50°.",
+    "Thể tích của khối tứ diện ABCD = 1 (đvtt).",
+    "Tam giác BCD là tam giác đều."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hình chóp S.ABC có SA vuông góc với mặt phẳng đáy (ABC) và tam giác ABC là tam giác vuông tại B. Kẻ AM vuông góc với SB tại M và AN vuông góc với SC tại N.\n[Hình: hình chóp S.ABC với SA ⊥ (ABC), tam giác ABC vuông tại B, M là chân đường vuông góc từ A xuống SB, N là chân đường vuông góc từ A xuống SC.]\nKéo thả đáp án vào các ô trống tương ứng.\nĐường thẳng BC vuông góc với mặt phẳng [[1]]\nĐường thẳng AM vuông góc với mặt phẳng [[2]]\nĐường thẳng SC vuông góc với mặt phẳng [[3]]",
+   "code": "DRIVE50DE21TOAN-Q18",
+   "bank": [
+    "(SAB)",
+    "(SBC)",
+    "(AMN)",
+    "(ABN)",
+    "(SAC)"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "input",
+   "text": "Một quả bóng rơi từ một vị trí có độ cao 150 cm. Mỗi lần chạm đất, quả bóng luôn nảy lên một độ cao bằng 3/5 so với lần rơi ngay trước đó. Hỏi tổng số quãng đường mà quả bóng di chuyển từ lúc rơi cho đến khi dừng lại là: [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q19",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số f(x) = 1/(x(2 − 2x)). Tính f''(1/2). [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q20",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "input",
+   "text": "Người ta dùng 18 cuốn sách bao gồm 7 cuốn sách Toán, 6 cuốn sách Lý và 5 cuốn sách Hóa (các cuốn cùng loại thì giống nhau) để làm phần thưởng cho 9 học sinh A, B, C, D, E, F, G, H, I, mỗi học sinh nhận được 2 cuốn sách khác thể loại. Tính xác suất để hai học sinh A, B nhận được phần thưởng giống nhau là a/b (a/b là phân số tối giản). Tính a + b? [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q21",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hình chóp S.ABCD đáy là hình bình hành tâm O. Điểm I nằm trên đoạn thẳng SC (I không trùng với S và C). (P) là mặt phẳng chứa AI và song song với BD. Gọi H, K lần lượt là giao điểm của (P) với SB và SD. Tính biểu thức SB/SH + SD/SK − SC/SI? [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q22",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) có bảng biến thiên như hình vẽ:\n[Hình: bảng biến thiên của y = f(x): khi x tăng từ −∞ đến 1, f'(x) > 0 và f(x) tăng từ −∞ lên 3; f'(1) = 0; khi x tăng từ 1 đến 2, f'(x) < 0 và f(x) giảm từ 3 xuống 0; f'(2) = 0; khi x tăng từ 2 đến +∞, f'(x) > 0 và f(x) tăng từ 0 lên +∞.]\nHàm số y = f(f(x)) có bao nhiêu điểm cực đại?",
+   "code": "DRIVE50DE21TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "5"
+    },
+    {
+     "label": "B",
+     "text": "6"
+    },
+    {
+     "label": "C",
+     "text": "8"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "input",
+   "text": "Cho lăng trụ tam giác đều ABC.A'B'C' có tất cả các cạnh bằng a. Cosin góc giữa hai đường thẳng AB' và BC' bằng bao nhiêu? [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q24",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "input",
+   "text": "Đồ thị hàm số y = (x + 1)/√(x² − 4) có bao nhiêu tiệm cận? [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q25",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hai biến cố A, B có P(A) = 0,15; P(B) = 0,5; P(A ∩ B) = 0,1. Xác suất P(A|B) bằng? (Đáp án ở dạng số thập phân). [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q26",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "input",
+   "text": "Cho hàm số y = f(x) có bảng biến thiên hàm số y = f'(x) như hình vẽ:\n[Hình: bảng biến thiên của y = f'(x): khi x tăng từ −∞ đến −1, f'(x) giảm từ +∞ xuống −3; khi x tăng từ −1 đến 0, f'(x) tăng từ −3 lên 2; khi x tăng từ 0 đến 1, f'(x) giảm từ 2 xuống −1; khi x tăng từ 1 đến +∞, f'(x) tăng từ −1 lên +∞. Do đó f'(x) = 0 tại bốn điểm a < −1, b ∈ (−1; 0), c ∈ (0; 1), d > 1.]\nSố điểm cực trị của hàm số y = f(4x² − 4x)? [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q27",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "input",
+   "text": "Một thiết bị được hiệu chỉnh bằng tham số nguyên dương m. Chỉ số hoạt động của thiết bị tại thời điểm t được mô hình hóa bởi P(t) = 9t − (t − m)³/3. Thiết bị đạt yêu cầu nếu P(t) đồng biến trên khoảng (2; 6). Tính tổng tất cả các giá trị m để thiết bị đạt yêu cầu. [[input:ans1]]",
+   "code": "DRIVE50DE21TOAN-Q28",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số y = f(x) có đồ thị như hình vẽ:\n[Hình: đồ thị hàm bậc ba y = f(x) đi lên từ −∞, cắt trục hoành tại x = −1, đạt cực đại tại (0; 0), giảm xuống cực tiểu tại (2; −4), rồi đi lên cắt trục hoành tại x = 3.]\nXét tính đúng sai của các khẳng định sau:",
+   "code": "DRIVE50DE21TOAN-Q29",
+   "statements": [
+    "Hàm số có hai điểm cực trị là: (0; 0) và (2; −4).",
+    "Phương trình f(x) − m + 1 = 0 có hai nghiệm phân biệt khi m ∈ {−3; 0}.",
+    "Đạo hàm hàm số g(x) = |f(x) + 4| là: g'(x) = f'(x)·[f(x) + 4]/(f(x) + 4).",
+    "Đồ thị hàm số g(x) = |f(x) + 4| có tổng tung độ của các điểm cực trị là 4."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Có thể chia khối lập phương thành bao nhiêu khối tứ diện bằng nhau?",
+   "code": "DRIVE50DE21TOAN-Q30",
+   "options": [
+    {
+     "label": "A",
+     "text": "2"
+    },
+    {
+     "label": "B",
+     "text": "6"
+    },
+    {
+     "label": "C",
+     "text": "8"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "single",
+   "text": "Cho biết kim tự tháp Memphis tại bang Tennessee (Mỹ) có dạng hình chóp tứ giác đều với chiều cao 98 m và cạnh đáy 180 m. Tính số đo góc nhị diện tạo bởi mặt bên và mặt đáy?\n[Hình: kim tự tháp dạng hình chóp tứ giác đều, chiều cao 98 m, cạnh đáy 180 m.]",
+   "code": "DRIVE50DE21TOAN-Q31",
+   "options": [
+    {
+     "label": "A",
+     "text": "50°"
+    },
+    {
+     "label": "B",
+     "text": "47°26′"
+    },
+    {
+     "label": "C",
+     "text": "46°"
+    },
+    {
+     "label": "D",
+     "text": "57°25′"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm các giá trị của tham số m sao cho hàm số y = (x² + x + m²)/(x + 1) đạt cực đại tại x = 1 là?",
+   "code": "DRIVE50DE21TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "∅"
+    },
+    {
+     "label": "B",
+     "text": "{2}"
+    },
+    {
+     "label": "C",
+     "text": "{−2; 2}"
+    },
+    {
+     "label": "D",
+     "text": "{−2}"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi M và m lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số f(x) = 2x − 4√(6 − x) trên đoạn [−3; 6]. Tổng M + m là bao nhiêu?",
+   "code": "DRIVE50DE21TOAN-Q33",
+   "options": [
+    {
+     "label": "A",
+     "text": "−18"
+    },
+    {
+     "label": "B",
+     "text": "−6"
+    },
+    {
+     "label": "C",
+     "text": "12"
+    },
+    {
+     "label": "D",
+     "text": "−4"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Hai con chuồn chuồn bay trên hai quỹ đạo khác nhau tại cùng một thời điểm. Một con bay trên quỹ đạo đường thẳng từ điểm B(0; 100) đến điểm A(0; 0) với vận tốc 5 m/s. Con còn lại bay trên quỹ đạo đường thẳng từ điểm C(60; 80) về điểm A(0; 0) với vận tốc 10 m/s. Hỏi trong quá trình bay thì khoảng cách ngắn nhất hai con đạt được là bao nhiêu?",
+   "code": "DRIVE50DE21TOAN-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "20√3 m"
+    },
+    {
+     "label": "B",
+     "text": "20√10 m"
+    },
+    {
+     "label": "C",
+     "text": "50 m"
+    },
+    {
+     "label": "D",
+     "text": "20√5 m"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "single",
+   "text": "Trong các hàm số sau hàm số nào nghịch biến trên khoảng (1; 3)?",
+   "code": "DRIVE50DE21TOAN-Q35",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = (1/2)x² − 2x + 3"
+    },
+    {
+     "label": "B",
+     "text": "y = (2x − 5)/(x − 1)"
+    },
+    {
+     "label": "C",
+     "text": "y = (x² + x − 1)/(x − 1)"
+    },
+    {
+     "label": "D",
+     "text": "y = (2/3)x³ − 4x² + 6x + 9"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị nguyên của tham số m trong đoạn [−10; 10] để hàm số y = (mx − 4)/(x − m) nghịch biến trên khoảng (−∞; 2)?",
+   "code": "DRIVE50DE21TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "5"
+    },
+    {
+     "label": "B",
+     "text": "2"
+    },
+    {
+     "label": "C",
+     "text": "8"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) xác định và liên tục trên R có đồ thị của hàm số y = f'(x) như hình vẽ. Hàm số đã cho có mấy điểm cực đại?\n[Hình: đồ thị y = f'(x) cắt trục hoành tại ba điểm a ∈ (−2; −1), b ∈ (0; 1), c ∈ (1; 2); f' đổi dấu từ âm sang dương tại a, dương sang âm tại b, âm sang dương tại c.]",
+   "code": "DRIVE50DE21TOAN-Q37",
+   "options": [
+    {
+     "label": "A",
+     "text": "4"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho hình chóp S.ABC có đáy là tam giác ABC đều cạnh bằng a, SA ⊥ (ABC) và SA = 2a. Những khẳng định đúng là:",
+   "code": "DRIVE50DE21TOAN-Q38",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khoảng cách từ điểm B đến mặt phẳng (SAC) là a√3/2."
+    },
+    {
+     "label": "B",
+     "text": "Khoảng cách từ điểm A đến mặt phẳng (SBC) là a√15/√19."
+    },
+    {
+     "label": "C",
+     "text": "Khoảng cách giữa hai đường thẳng AB và SC là 2a√57/19."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số y = f(x) = x³ − 3x + m với m là tham số thực. Các mệnh đề sau đúng hay sai?",
+   "code": "DRIVE50DE21TOAN-Q39",
+   "statements": [
+    "Khi m = 0 thì hàm số đồng biến trên khoảng (−1; 1).",
+    "Khi m = 0 đồ thị hàm số có hai điểm cực trị.",
+    "Hàm số có giá trị nhỏ nhất trên đoạn [0; 2] bằng −4 khi m = −2.",
+    "Gọi S là tập hợp tất cả các giá trị của tham số sao cho giá trị lớn nhất của hàm số y = f(x) trên đoạn [0; 2] bằng 3. Số phần tử của S là 1."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = f(x) có đạo hàm trên R và có đồ thị y = f'(x) như hình vẽ:\n[Hình: đồ thị y = f'(x) nằm phía trên trục hoành khi x < a và phía dưới khi x > a, với a ∈ (−3; −2); f' chỉ cắt trục hoành tại x = a.]\nKéo kết quả ở những ô vuông thả vào vị trí thích hợp trong các câu sau:\nHàm số y = f(x) có số cực trị nằm trong khoảng [[1]]\nHàm số y = f(x) đồng biến trên khoảng [[2]]\nHàm số g(x) = f(1 − x) nghịch biến trên khoảng [[3]]",
+   "code": "DRIVE50DE21TOAN-Q40",
+   "bank": [
+    "(0;2)",
+    "(−∞; −3)",
+    "(1;3)",
+    "(−1;1)",
+    "(5;7)"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de21toan",
+  "short_code": "DRIVE50DE21TOAN",
+  "title": "Drive TSA ĐỀ 21 — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "fill",
+    "correct": "12",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "drag",
+    "correct": [
+     "11B",
+     "8,53"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "drag",
+    "correct": [
+     "86490000",
+     "7,17",
+     "12"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "fill",
+    "correct": "99000",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "drag",
+    "correct": [
+     "(SAB)",
+     "(SBC)",
+     "(AMN)"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "fill",
+    "correct": "600",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "fill",
+    "correct": "16",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "fill",
+    "correct": "23",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "fill",
+    "correct": "1",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "fill",
+    "correct": "1/4",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "fill",
+    "correct": "4",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "fill",
+    "correct": "0,2",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "fill",
+    "correct": "7",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "fill",
+    "correct": "12",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "multi",
+    "correct": [
+     "A",
+     "C"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "drag",
+    "correct": [
+     "(0;2)",
+     "(−∞; −3)",
+     "(5;7)"
+    ],
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Giới hạn trái hữu hạn nên tử số triệt tiêu tại x = −2: 4 − 2a + b = 0. Khi đó (x² + ax + b)/(x² − 4) = (x + a − 2)/(x − 2) với x < −2, giới hạn trái bằng (a − 4)/(−4). Giới hạn hai phía tồn tại nên (a − 4)/(−4) = f(−2) = −1, suy ra a = 8, b = 12. Vậy 3a − b = 12.",
+  "2": "Đào hoặc quất: (31 + 12 − 5)/50 = 38/50 = 19/25 (Đúng). Đào và không quất: (31 − 5)/50 = 13/25, không phải 7/50 (Sai). Không đào và không quất: 1 − 19/25 = 6/25 (Đúng). Quất và không đào: (12 − 5)/50 = 7/50, không phải 13/25 (Sai).",
+  "3": "Dùng điểm giữa các khoảng: trung bình 11A = (3·5,5 + 10·6,5 + 15·7,5 + 5·8,5 + 7·9,5)/40 = 7,575; trung bình 11B = (4·5,5 + 9·6,5 + 10·7,5 + 12·8,5 + 5·9,5)/40 = 7,625 nên lớp cao hơn là 11B. Gộp hai lớp (80 học sinh), tứ phân vị thứ ba thuộc nhóm [8;9): Q3 = 8 + (60 − 51)/17 ≈ 8,53.",
+  "4": "2x² − 3x + 1 > 0 có nghiệm x < 1/2 hoặc x > 1. x² + 5x + 4 < 0 có nghiệm −4 < x < −1. −3x² + 12x − 12 = −3(x − 2)² ≥ 0 có nghiệm x = 2. 2x² + 2x + 1 > 0 với mọi x nên bất phương trình cuối vô nghiệm. Chọn A, B, C.",
+  "5": "Lúc 4 giờ hai kim tạo góc 2π/3; để vuông góc lần đầu, kim phút phải đuổi kịp kim giờ một góc 2π/3 − π/2 = π/6. Vận tốc góc tương đối là 2π − π/6 = 11π/6 rad/giờ nên thời gian là (π/6)/(11π/6) = 1/11 giờ. Quãng đường hai đầu mút: 8·(π/6)(1/11) + 15·2π(1/11) = 94π/33 cm. Chọn C.",
+  "6": "Với m = 2025! − 1 thì m!·2025! = (2025!)! là giai thừa. Nếu m ≥ 2025! thì m! < m!·2025! < (m+1)! nên tích nằm giữa hai giai thừa liên tiếp, không thể là giai thừa. Vậy m lớn nhất là 2025! − 1. Chọn C.",
+  "7": "|sin(−x)| = |−sin x| = |sin x| với mọi x nên y = |sin x| là hàm chẵn; ba hàm còn lại không thỏa mãn f(−x) = f(x) với mọi x. Chọn C.",
+  "8": "Viết cos²3x = (1 + cos 6x)/2, cos 6x = 4cos³2x − 3cos 2x, cos 4x = 2cos²2x − 1 và sin²x = (1 − cos 2x)/2. Đặt t = cos 2x ∈ (√3/2; 1), phương trình rút gọn thành m = 4t² − 3. Hàm 4t² − 3 trên (√3/2; 1) nhận mọi giá trị trong (0; 1) nên điều kiện là m ∈ (0; 1). Chọn B.",
+  "9": "Điều kiện x > 2. Bất phương trình tương đương log₂(x + 1) ≤ log₂(4/(x − 2)), tức x + 1 ≤ 4/(x − 2), hay (x² − x − 6)/(x − 2) ≤ 0. Kết hợp x > 2 được 2 < x ≤ 3; nghiệm nguyên duy nhất x = 3, tổng bằng 3. Chọn D.",
+  "10": "Aₙ² − Cₙ² = n(n−1)/2 = 105 cho n = 15. Số hạng tổng quát: C(15,k)(x²)¹⁵⁻ᵏ(−1/x)ᵏ = C(15,k)(−1)ᵏx³⁰⁻³ᵏ. Không chứa x khi k = 10, số hạng bằng C(15,10) = 3003. Chọn C.",
+  "11": "|X| = 6⁸. Năm chữ số còn lại gồm ba chữ số 1 và hai chữ số lẻ 3, 5 (vì các chữ số còn lại đôi một khác nhau và phải có mặt cả ba chữ số chẵn 2, 4, 6): xếp 5 chữ số lẻ có 5!/3! = 20 cách, tạo 6 khe; xếp 2, 4, 6 vào 6 khe có A(6,3) = 120 cách. Xác suất = 20·120/6⁸ = 25/17496. Chọn D.",
+  "12": "a + c = 2b cho sin A + sin C = 2sin B, tức 2sin((A+C)/2)cos((A−C)/2) = 4sin(B/2)cos(B/2). Vì (A+C)/2 = π/2 − B/2 nên cos((A−C)/2) = 2cos((A+C)/2), khai triển cho 3sin(A/2)sin(C/2) = cos(A/2)cos(C/2). Vậy tan(A/2)tan(C/2) = 1/3. Chọn A.",
+  "13": "C thuộc CM nên C(x; −x − 1). Vectơ AC = (x − 2; −x − 2) vuông góc với đường cao BH có vectơ chỉ phương (3; 1): 3(x − 2) + (−x − 2) = 0, suy ra x = 4. Vậy C(4; −5). Chọn A.",
+  "14": "Hiệu hai nửa đường chéo đáy là (5√2 − 2√2)/2 = 3√2/2 nên chiều cao h = √(3² − (3√2/2)²) = 3√2/2 m. Thể tích V = (h/3)(25 + √(25·4) + 4) = 39√2/2 ≈ 27,58 m³. Số tiền ≈ 27,58 × 1 500 000 ≈ 41 366 000 đồng (làm tròn đến hàng nghìn). Chọn D.",
+  "15": "100·10⁶(1 − 0,07)² = 86 490 000 đồng. Từ (1 − r/100)³ = 0,8 được r ≈ 7,17. Từ 0,94ⁿ ≤ 1/2 được n ≥ ln(1/2)/ln(0,94) ≈ 11,2 nên ít nhất 12 năm.",
+  "16": "Với mỗi người bạn X của Bình, theo bất đẳng thức tam giác BX ≤ BA + AX; cộng theo 99 người được tổng của Bình ≤ 99·BA + (1000 − BA) = 1000 + 98·BA ≤ 1000 + 98·1000 = 99 000 km vì BA ≤ 1000. Dấu bằng khi 98 người còn lại ở cùng thành phố với Ánh và Bình cách Ánh 1000 km. Vậy tối đa 99 000 km.",
+  "17": "AB = (2; −1; −2), CD = (1; 4; −1), tích vô hướng bằng 0 nên AB ⊥ CD (Đúng). M(5/2; 3/2; −2), cos góc AMD = 1/√3 nên góc ≈ 54,7°, không phải 50° (Sai). Thể tích = (1/6)|[AB, AC]·AD| = 9/6 = 3 (Sai). BC = CD = BD = 3√2 nên BCD đều (Đúng).",
+  "18": "BC ⊥ AB và BC ⊥ SA nên BC ⊥ (SAB). Từ đó BC ⊥ AM; cùng AM ⊥ SB suy ra AM ⊥ (SBC). Do đó AM ⊥ SC; cùng AN ⊥ SC suy ra SC ⊥ (AMN).",
+  "19": "Tổng quãng đường rơi xuống là 150/(1 − 3/5) = 375 cm; tổng quãng đường nảy lên bằng 375 − 150 = 225 cm. Tổng quãng đường là 375 + 225 = 600 cm.",
+  "20": "f(x) = 1/(−2x² + 2x). Tính đạo hàm hai lần được f''(x) = (24x² − 24x + 8)/(−2x² + 2x)³. Tại x = 1/2: tử số bằng 2, mẫu số bằng (1/2)³ = 1/8 nên f''(1/2) = 16.",
+  "21": "Số học sinh nhận Toán–Lý, Toán–Hóa, Lý–Hóa lần lượt là 4, 3, 2 (từ hệ đếm sách mỗi loại), nên n(Ω) = C(9,4)C(5,3) = 1260. A, B cùng nhận Toán–Lý: C(7,2)C(5,3) = 210 cách; cùng Toán–Hóa: C(7,1)C(6,4) = 105; cùng Lý–Hóa: C(7,3) = 35. Xác suất = (210 + 105 + 35)/1260 = 5/18 nên a + b = 23.",
+  "22": "Đặt SI = x·SC. Gọi E = AI ∩ SO và P là trung điểm SC; OP song song AI nên SE/SO = SI/SP = 2x/(x+1). Do HK song song BD, SB/SH + SD/SK = 2·SO/SE = (x+1)/x. Trừ SC/SI = 1/x được 1.",
+  "23": "Đạo hàm của f(f(x)) là f'(x)·f'(f(x)), bằng 0 khi x = 1, x = 2, f(x) = 1 hoặc f(x) = 2. Mỗi phương trình f(x) = 1 và f(x) = 2 có 3 nghiệm (một trên mỗi nhánh đơn điệu), tổng cộng 8 điểm tới hạn và đạo hàm đổi dấu tại cả 8 điểm; xét dấu cho 4 cực đại và 4 cực tiểu. Chọn D.",
+  "24": "AB'·BC' = AB'·(AC' − AB') = a²/2 (tính theo độ dài các cạnh bằng a), |AB'| = |BC'| = a√2. Cosin góc giữa hai đường thẳng bằng (a²/2)/(a√2·a√2) = 1/4.",
+  "25": "Tập xác định (−∞; −2) ∪ (2; +∞). Khi x → +∞, y → 1; khi x → −∞, y → −1: hai tiệm cận ngang y = 1, y = −1. Khi x → −2⁻ và x → 2⁺, |y| → ∞: hai tiệm cận đứng x = −2, x = 2. Tổng cộng 4 tiệm cận.",
+  "26": "P(A|B) = P(A ∩ B)/P(B) = 0,1/0,5 = 0,2.",
+  "27": "y' = (8x − 4)f'(4x² − 4x). y' = 0 khi x = 1/2 hoặc 4x² − 4x bằng a, b, c, d. Parabol 4x² − 4x có đỉnh −1 tại x = 1/2: phương trình bằng a < −1 vô nghiệm; bằng b, c, d mỗi phương trình có 2 nghiệm phân biệt khác 1/2. Tổng cộng 7 nghiệm bội lẻ nên hàm có 7 điểm cực trị.",
+  "28": "P'(t) = 9 − (t − m)² ≥ 0 khi m − 3 ≤ t ≤ m + 3. Đồng biến trên (2; 6) cần m − 3 ≤ 2 và m + 3 ≥ 6, tức 3 ≤ m ≤ 5. Các giá trị nguyên dương 3, 4, 5 có tổng 12.",
+  "29": "Điểm cực trị là các điểm của đồ thị tại x = 0 và x = 2 — phát biểu viết lẫn điểm cực trị với giá trị nên theo lời giải nguồn là Sai. f(x) = m − 1 có hai nghiệm phân biệt khi m − 1 = 0 hoặc m − 1 = −4, tức m ∈ {1; −3}, không phải {−3; 0} (Sai). Đạo hàm đúng là g'(x) = f'(x)[f(x) + 4]/|f(x) + 4| (Sai). Đồ thị g có các điểm cực trị (−1; 0), (0; 4), (2; 0), tổng tung độ bằng 4 (Đúng).",
+  "30": "Mặt phẳng chéo chia lập phương thành hai khối lăng trụ tam giác bằng nhau; mỗi lăng trụ chia tiếp thành ba khối tứ diện bằng nhau. Tổng cộng 6 khối tứ diện bằng nhau. Chọn B.",
+  "31": "Gọi O là tâm đáy, M là trung điểm một cạnh đáy; góc nhị diện là góc SMO với OM = 90 m, SO = 98 m. tan(SMO) = 98/90 = 49/45 nên góc ≈ 47°26′. Chọn B.",
+  "32": "y' = (x² + 2x + 1 − m²)/(x + 1)² nên y'(1) = (4 − m²)/4 = 0 cho m = ±2. Nhưng y''(x) = 2m²/(x + 1)³ nên y''(1) = m²/4 > 0 với m = ±2: x = 1 là điểm cực tiểu, không phải cực đại. Không có m thỏa mãn. Chọn A.",
+  "33": "f'(x) = 2 + 2/√(6 − x) > 0 trên [−3; 6) nên f tăng; M = f(6) = 12, m = f(−3) = −18. M + m = −6. Chọn B.",
+  "34": "Tại thời điểm t (giây), hai con ở (0; 100 − 5t) và (60 − 6t; 80 − 8t). Bình phương khoảng cách d² = (60 − 6t)² + (20 + 3t)² = 45t² − 600t + 4000, nhỏ nhất tại t = 20/3 cho d² = 2000, d = 20√5 m. Chọn D.",
+  "35": "Đạo hàm của phương án D là 2x² − 8x + 6 = 2(x − 1)(x − 3) < 0 trên (1; 3) nên hàm nghịch biến trên khoảng này; ba hàm còn lại đổi chiều biến thiên hoặc đồng biến trên (1; 3). Chọn D.",
+  "36": "y' = (4 − m²)/(x − m)² < 0 cần m² > 4; đồng thời điểm gián đoạn m không thuộc (−∞; 2) nên m ≥ 2. Kết hợp được m > 2; với m nguyên trong [−10; 10] có m ∈ {3; 4; 5; 6; 7; 8; 9; 10}, gồm 8 giá trị. Chọn C.",
+  "37": "f' đổi dấu − sang + tại a (cực tiểu), + sang − tại b (cực đại), − sang + tại c (cực tiểu). Hàm số có đúng 1 điểm cực đại. Chọn B.",
+  "38": "Hạ BH ⊥ AC thì BH ⊥ (SAC) và BH = a√3/2 (đúng). Khoảng cách từ A đến (SBC) bằng 2a√57/19 (từ 1/d² = 1/SA² + 1/AM² với AM = a√3/2), khác a√15/√19 (sai). Dựng hình bình hành ABCD, d(AB, SC) = d(A, (SCD)) = 2a√57/19 (đúng). Chọn A, C.",
+  "39": "y' = 3x² − 3 < 0 trên (−1; 1) nên hàm nghịch biến ở đó (Sai); y' = 0 tại x = ±1 cho hai cực trị (Đúng). Với m = −2, f(0) = −2, f(1) = −4, f(2) = 0 nên giá trị nhỏ nhất trên [0; 2] là −4 (Đúng). Trên [0; 2] giá trị lớn nhất đạt tại x = 2, bằng m + 2; m + 2 = 3 cho m = 1 duy nhất (Đúng).",
+  "40": "f' đổi dấu một lần tại a ∈ (−3; −2) nên f có đúng 1 cực trị, và 1 ∈ (0; 2). f đồng biến khi x < a nên đồng biến trên (−∞; −3). g'(x) = −f'(1 − x) ≤ 0 khi f'(1 − x) ≥ 0, tức 1 − x ≤ a, hay x ≥ 1 − a với 1 − a ∈ (3; 4); khoảng (5; 7) nằm trong vùng này."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 21 (ILP, mã dự thi ILPer TSA)",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf), đã kiểm nhất quán với phương án/bank và kết luận lời giải; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "file_goc": {
+   "toan": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/toan/de.pdf",
+    "de_md5": "9724f3b8a4b741c86c880dda6cce7da0",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/toan/loi-giai.pdf",
+    "loi_giai_md5": "9f704dccf449fab084f679f53400a875"
+   }
+  },
+  "ghi_chu": [
+   "Hình/bảng biến thiên/đồ thị mô tả bằng chữ kèm số liệu đọc từ PDF gốc (render trang kiểm chứng Câu 23, 27, 29, 37, 38, 40).",
+   "Chưa phản biện độc lập.",
+   "Câu 29 phát biểu 1: giữ đáp án Sai của nguồn (phát biểu lẫn điểm cực trị với giá trị cực trị).",
+   "Câu 38: chỉ in 3 khẳng định a/b/c, mã hoá thành multi với nhãn A/B/C; đáp án đúng A và C theo lời giải nguồn (khoảng cách ở b bằng 2a√57/19, khác a√15/√19).",
+   "Câu 40 ý 1 giữ nguyên văn đề (“có số cực trị nằm trong khoảng”), đáp án (0;2) theo nguồn vì số cực trị là 1."
+  ],
+  "dedupe": {
+   "phuong_phap": "doi-chieu-trung.py (norm/strings/item/ratio/compare) vs pool live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/",
+   "pool_so_cau": 1448,
+   "nguong": "body_ratio >= 0.6",
+   "so_cap_trung": 6,
+   "so_cau_trung": 6
+  },
+  "trung_lap": [
+   {
+    "cau": 24,
+    "trung_voi": "tsa-so9 Q23",
+    "body_ratio": 0.71,
+    "ratio": 0.71
+   },
+   {
+    "cau": 25,
+    "trung_voi": "thuc-chien-de05-toan Q30",
+    "body_ratio": 0.649,
+    "ratio": 0.649
+   },
+   {
+    "cau": 35,
+    "trung_voi": "thuc-chien-de01-toan Q13",
+    "body_ratio": 0.639,
+    "ratio": 0.639
+   },
+   {
+    "cau": 33,
+    "trung_voi": "pimax-208 Q16",
+    "body_ratio": 0.633,
+    "ratio": 0.633
+   },
+   {
+    "cau": 36,
+    "trung_voi": "thuc-chien-de09-toan Q23",
+    "body_ratio": 0.627,
+    "ratio": 0.627
+   },
+   {
+    "cau": 20,
+    "trung_voi": "pimax-208 Q15",
+    "body_ratio": 0.615,
+    "ratio": 0.615
+   }
+  ]
+ }
+}

@@ -1,0 +1,1197 @@
+{
+ "id": "drive50-de19-toan",
+ "examId": "drive50de19toan",
+ "code": "DRIVE50DE19TOAN",
+ "name": "Drive TSA Đề 19 — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "tf": 8,
+  "input": 8,
+  "single": 18,
+  "drag": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian Oxyz, cho điểm I(1; 2; −2) và mặt phẳng (P): 2x + 2y + z + 5 = 0. Mặt cầu (S) có tâm I cắt mặt phẳng (P) theo một đường tròn có chu vi bằng 8π. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q01",
+   "statements": [
+    "Bán kính mặt cầu (S) bằng 3.",
+    "Mặt cầu (S) tiếp xúc với mặt phẳng có phương trình 2x + 2y + z + 11 = 0."
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "tf",
+   "text": "Một cảm biến có tín hiệu đầu ra f(x) được xác định bởi f(x) = (√(x+5) − 3)/(x − 4) khi 0 ≤ x < 4, f(4) = a và f(x) = bx − 1 khi x > 4, với a, b ∈ ℝ. Người ta muốn hiệu chỉnh cảm biến để tín hiệu liên tục tại x = 4. Mỗi phát biểu sau đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q02",
+   "statements": [
+    "Giới hạn bên trái của f(x) tại x = 4 bằng 1/6.",
+    "Nếu b = 1/4 thì có thể chọn a để hàm số liên tục tại x = 4.",
+    "Để hàm số liên tục tại x = 4 thì cần và đủ là a = 1/6 và b = 7/24."
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "input",
+   "text": "Điền các số nguyên dương thích hợp vào những chỗ trống. Cho bảng ô vuông sau: [Hình: bảng ô vuông gồm 8 cột và 5 hàng ô vuông đơn vị bằng nhau]. Số hình chữ nhật có trên hình là: [[input:ans1]]. Số hình vuông có trên hình là: [[input:ans2]].",
+   "code": "DRIVE50DE19TOAN-Q03",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "single",
+   "text": "Một nhà bán buôn cung cấp sản phẩm cho 10 cửa hàng bán lẻ, mỗi cửa hàng đặt hàng độc lập và có cùng xác suất đặt hàng trong một ngày là 0,4. Trong một ngày, nhà bán buôn đó cung cấp sản phẩm cho bao nhiêu cửa hàng bán lẻ để xác suất nhà buôn cung cấp sản phẩm cho các cửa hàng là lớn nhất?",
+   "code": "DRIVE50DE19TOAN-Q04",
+   "options": [
+    {
+     "label": "A",
+     "text": "3."
+    },
+    {
+     "label": "B",
+     "text": "4."
+    },
+    {
+     "label": "C",
+     "text": "5."
+    },
+    {
+     "label": "D",
+     "text": "6."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Một bộ đồ chơi gồm 5 thanh nhựa có độ dài lần lượt là 2, 3, 4, 5, 6 cm. Bạn An chọn 3 thanh bất kỳ và nối các đầu mút để tạo thành một tam giác. Có bao nhiêu cách chọn để An thực hiện được ý định của mình?",
+   "code": "DRIVE50DE19TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "6."
+    },
+    {
+     "label": "B",
+     "text": "7."
+    },
+    {
+     "label": "C",
+     "text": "8."
+    },
+    {
+     "label": "D",
+     "text": "10."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống: Cho hàm số f(x) = (√(4x+1) − 1)/(ax² + (2a+1)x) khi x ≠ 0; f(x) = 3 khi x = 0. Biết a là giá trị để hàm số liên tục tại x0 = 0, khi đó số nghiệm nguyên của bất phương trình x² + 36ax + 5 ≤ 0 là [[input:ans1]].",
+   "code": "DRIVE50DE19TOAN-Q06",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống: Cho hình lập phương ABCD.A′B′C′D′ có cạnh bằng a. Gọi K là một điểm thuộc cạnh DD′ (K khác D và D′) sao cho khoảng cách giữa hai đường thẳng CK và A′D bằng a/3. Tỉ số DK/DD′ bằng [[input:ans1]].",
+   "code": "DRIVE50DE19TOAN-Q07",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "drag",
+   "text": "Kéo số ở các ô vuông thả vào vị trí thích hợp: Cho hàm số y = sinx/(1+cosx) + 1/(1−cosx) + cotx (C). Số giao điểm của đồ thị hàm số (C) với đường thẳng y = 2 trên đoạn [−π; π] là [[1]], trong đó điểm có hoành độ πa/b với a = [[2]], b = [[3]] (a, b ∈ ℤ; b > 0; (a; b) = 1) nằm gần trục tung nhất.",
+   "code": "DRIVE50DE19TOAN-Q08",
+   "bank": [
+    "-4",
+    "3",
+    "-1",
+    "4"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống: Cho x, y là các số thực dương thỏa mãn log2023(17x) + log2023(119y) − 1 ≥ log2023(x² + y + 1). Giá trị nhỏ nhất của biểu thức x + y bằng [[input:ans1]].",
+   "code": "DRIVE50DE19TOAN-Q09",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "drag",
+   "text": "Một xe tự hành bắt đầu chuyển động từ trạng thái nghỉ trên đường thẳng. Trong 4 giây đầu, vận tốc của xe được mô tả bởi v(t) = 12t − 3t², trong đó t tính bằng giây và v(t) tính bằng mét trên giây. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau: Từ lúc bắt đầu chuyển động đến khi vận tốc đạt giá trị lớn nhất, xe đi được [[1]] mét. Vận tốc lớn nhất của xe trong khoảng thời gian khảo sát là [[2]] m/s. Tại thời điểm trước khi vận tốc đạt giá trị lớn nhất đúng 1 giây, gia tốc của xe bằng [[3]] m/s².",
+   "code": "DRIVE50DE19TOAN-Q10",
+   "bank": [
+    "12",
+    "6",
+    "32",
+    "16"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho khối chóp S.ABC có đáy là tam giác đều, SA ⊥ (ABC), SC = a√3 và SC hợp với đáy một góc 30°. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q11",
+   "statements": [
+    "Chiều cao của khối chóp bằng a√3/2.",
+    "Độ dài mỗi cạnh của tam giác ABC bằng a/3.",
+    "Thể tích của khối chóp là 9a³/32."
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) = x³ + 1 có đồ thị hàm số là (C). Phát biểu nào dưới đây là sai?",
+   "code": "DRIVE50DE19TOAN-Q12",
+   "options": [
+    {
+     "label": "A",
+     "text": "f′(x) = 3x²."
+    },
+    {
+     "label": "B",
+     "text": "Hệ số góc của phương trình tiếp tuyến của (C) tại điểm M(1; 2) là k = 3."
+    },
+    {
+     "label": "C",
+     "text": "f″(x) = 6x + 1."
+    },
+    {
+     "label": "D",
+     "text": "f′(2) = 12."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho khối chóp S.ABC có ba cạnh SA, SB, SC bằng nhau và đôi một vuông góc. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q13",
+   "statements": [
+    "Thể tích khối chóp S.ABC là V(S.ABC) = (1/3)·SA·S(ABC).",
+    "Diện tích mặt cầu ngoại tiếp khối chóp S.ABC là S = 3π·SA²."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = x³ − (m − 2)x² + 3x − 1 (C). Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau: Với m = 2, đồ thị (C) có [[1]] điểm cực trị. Có [[2]] giá trị nguyên âm của tham số m để đồ thị (C) cắt trục hoành tại đúng một điểm.",
+   "code": "DRIVE50DE19TOAN-Q14",
+   "bank": [
+    "0",
+    "3",
+    "1",
+    "2"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "single",
+   "text": "Cho dãy số u1 = 1; u(n+1) = √(3·u(n)² + 2) và S = u1² + u2² + … + u2023² + 2023. Khi đó S có bao nhiêu chữ số.",
+   "code": "DRIVE50DE19TOAN-Q15",
+   "options": [
+    {
+     "label": "A",
+     "text": "966."
+    },
+    {
+     "label": "B",
+     "text": "965."
+    },
+    {
+     "label": "C",
+     "text": "964."
+    },
+    {
+     "label": "D",
+     "text": "963."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "single",
+   "text": "Trong hệ trục tọa độ Oxy, cho đường thẳng d: x = −4t + 1; y = −2 + 3t. Một vectơ chỉ phương của d là:",
+   "code": "DRIVE50DE19TOAN-Q16",
+   "options": [
+    {
+     "label": "A",
+     "text": "(1; 3)."
+    },
+    {
+     "label": "B",
+     "text": "(−4; 2)."
+    },
+    {
+     "label": "C",
+     "text": "(4; −3)."
+    },
+    {
+     "label": "D",
+     "text": "(−1; 3)."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "tf",
+   "text": "Một khối lập phương ABCD.A′B′C′D′ cạnh a được cắt bằng mặt phẳng (P) đi qua ba đỉnh B, D, A′. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q17",
+   "statements": [
+    "Khoảng cách từ C′ đến (P) gấp đôi khoảng cách từ A đến (P).",
+    "Góc giữa hai mặt phẳng (P) và (ACC′A′) bằng 45°."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Tập hợp các giá trị của tham số m để hàm số y = x³ + 6x² + 3(m + 2)x − m − 1 đạt cực trị tại các điểm x1 và x2 thỏa mãn x1 < −1 < x2 là:",
+   "code": "DRIVE50DE19TOAN-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−∞; 1)."
+    },
+    {
+     "label": "B",
+     "text": "(1; +∞)."
+    },
+    {
+     "label": "C",
+     "text": "(1; 2)."
+    },
+    {
+     "label": "D",
+     "text": "(−∞; 2)."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp cụt tam giác đều ngoại tiếp một hình cầu có bán kính r = √3. Biết hình chóp cụt có độ dài cạnh đáy lớn gấp đôi độ dài cạnh đáy nhỏ. Thể tích khối chóp cụt bằng:",
+   "code": "DRIVE50DE19TOAN-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "27."
+    },
+    {
+     "label": "B",
+     "text": "81/2."
+    },
+    {
+     "label": "C",
+     "text": "63."
+    },
+    {
+     "label": "D",
+     "text": "189."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "input",
+   "text": "Trên một đường tròn có 6 điểm phân biệt tạo thành các đỉnh của một lục giác đều. Chọn ngẫu nhiên đồng thời 3 trong 6 điểm đó. Tính xác suất để tâm đường tròn nằm trên một cạnh của tam giác có ba đỉnh là ba điểm được chọn. Đáp án: [[input:ans1]]",
+   "code": "DRIVE50DE19TOAN-Q20",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) = (√(2x+3) − √(x+6))/(x − 3) khi x ≠ 3; f(x) = a + 2 khi x = 3. Tổng tất cả các giá trị thực của tham số a để hàm số liên tục tại x0 = 3 là:",
+   "code": "DRIVE50DE19TOAN-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "5/2."
+    },
+    {
+     "label": "B",
+     "text": "2."
+    },
+    {
+     "label": "C",
+     "text": "−11/6."
+    },
+    {
+     "label": "D",
+     "text": "-3."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số nguyên vào chỗ trống: Cho hai số thực x, y dương thỏa mãn cos(x + y + 1) + 4 = cos(4xy) + 16xy − 4x − 4y. Giá trị nhỏ nhất của biểu thức S = x(y + 2) bằng (a + b√5)/c (a, b, c ∈ ℕ*, a, b, c không có ước chung lớn hơn 1) với abc bằng [[input:ans1]].",
+   "code": "DRIVE50DE19TOAN-Q22",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho hàm số y = f(x) có đạo hàm xác định và liên tục trên ℝ. Biết đồ thị hàm số f′(x) như hình vẽ. [Hình: đồ thị y = f′(x) cắt trục Ox tại x = −2 (f′(x) < 0 khi x < −2, f′(x) > 0 khi x > −2), tiếp xúc trục Ox tại x = −1 và x = 1 (f′(−1) = f′(1) = 0), đạt một cực đại địa phương lớn hơn 1 trong khoảng (−2; −1), tăng tới f′(0) = 2 rồi giảm về 0 tại x = 1 và tăng mạnh khi x > 1]. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau: Hàm số y = f(x) có [[1]] điểm cực trị. Hàm số y = f(x) đạt giá trị nhỏ nhất tại [[2]]. Hàm số y = f(x) − x có [[3]] điểm cực trị.",
+   "code": "DRIVE50DE19TOAN-Q23",
+   "bank": [
+    "3",
+    "1",
+    "-2",
+    "-1",
+    "5"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Biết bất phương trình log2(3^x − 3)·log8(3^x·2^(−2) − 3/4) ≤ 1 có tập nghiệm là đoạn [a; b]. Giá trị biểu thức a + b bằng:",
+   "code": "DRIVE50DE19TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "1 + log3(77)."
+    },
+    {
+     "label": "B",
+     "text": "log3(77/2)."
+    },
+    {
+     "label": "C",
+     "text": "−2 + log2(77/2)."
+    },
+    {
+     "label": "D",
+     "text": "−1 + log2(77)."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống: Cho các số nguyên a, b, c thỏa mãn a + (b + log2(5))/(c + log2(3)) = log6(45). Tổng a + b + c bằng: [[input:ans1]]",
+   "code": "DRIVE50DE19TOAN-Q25",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "single",
+   "text": "Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình vẽ? [Hình: đồ thị đối xứng qua trục Oy, có tiệm cận đứng x = 0, cắt trục Ox tại x = −1 và x = 1, tiến tới −∞ khi x tiến tới 0 từ hai phía, tăng trên (0; +∞) và giảm trên (−∞; 0)]",
+   "code": "DRIVE50DE19TOAN-Q26",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = (x² − 1)/x."
+    },
+    {
+     "label": "B",
+     "text": "y = (x + 1)/x."
+    },
+    {
+     "label": "C",
+     "text": "y = log|x|."
+    },
+    {
+     "label": "D",
+     "text": "y = e^|x|."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho n là số tự nhiên thỏa mãn: C(n,0) + 2C(n,1) + 4C(n,2) + … + 2^n·C(n,n) = 243. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau: Giá trị của n bằng [[1]]. Khi đó hệ số của số hạng chứa x của khai triển (3x − 1)^n là [[2]]. Giá trị của biểu thức C(n,0) + C(n,1) + C(n,2) + … + C(n,n) bằng [[3]].",
+   "code": "DRIVE50DE19TOAN-Q27",
+   "bank": [
+    "5",
+    "32",
+    "10",
+    "15",
+    "1024"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "single",
+   "text": "Một lớp học trong một trường đại học có 60 sinh viên, trong đó có 40 sinh viên học tiếng Anh, 30 sinh viên học tiếng Pháp và 20 sinh viên học cả tiếng Anh và tiếng Pháp. Chọn ngẫu nhiên 2 sinh viên của lớp học này. Tính xác suất để 2 sinh viên được chọn không học ngoại ngữ. Biết rằng trường này chỉ dạy hai loại ngoại ngữ là tiếng Anh và tiếng Pháp.",
+   "code": "DRIVE50DE19TOAN-Q28",
+   "options": [
+    {
+     "label": "A",
+     "text": "29/106."
+    },
+    {
+     "label": "B",
+     "text": "3/118."
+    },
+    {
+     "label": "C",
+     "text": "26/59."
+    },
+    {
+     "label": "D",
+     "text": "19/177."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình tứ diện được tô màu tại các đỉnh, trung điểm các cạnh, trọng tâm các mặt và trọng tâm tứ diện. Số cách chọn 4 điểm tô màu là 4 đỉnh của một tứ diện bằng:",
+   "code": "DRIVE50DE19TOAN-Q29",
+   "options": [
+    {
+     "label": "A",
+     "text": "920."
+    },
+    {
+     "label": "B",
+     "text": "880."
+    },
+    {
+     "label": "C",
+     "text": "940."
+    },
+    {
+     "label": "D",
+     "text": "860."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "single",
+   "text": "Phần nguyên của x, kí hiệu là [x], là số nguyên lớn nhất không vượt quá x. Tìm [x] biết x = 1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(n·(n+1)) (n ∈ ℕ*).",
+   "code": "DRIVE50DE19TOAN-Q30",
+   "options": [
+    {
+     "label": "A",
+     "text": "1."
+    },
+    {
+     "label": "B",
+     "text": "0."
+    },
+    {
+     "label": "C",
+     "text": "2."
+    },
+    {
+     "label": "D",
+     "text": "4."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "drag",
+   "text": "Một hộp đựng 8 quả cầu giống nhau được đánh số từ 1 đến 8. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau: a) Lấy ngẫu nhiên 2 quả cầu từ hộp thì xác suất để lấy được 2 quả cầu ghi số có tổng bằng 5 là [[1]]. b) Lấy ngẫu nhiên từ hộp một số quả cầu. Cần phải lấy ít nhất [[2]] quả cầu để xác suất lấy được ít nhất 1 quả ghi số chia hết cho 3 lớn hơn 3/4.",
+   "code": "DRIVE50DE19TOAN-Q31",
+   "bank": [
+    "3",
+    "5",
+    "1/5",
+    "1/14",
+    "4"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho vật thể có mặt đáy là hình tròn có tâm trùng gốc tọa độ, bán kính bằng 1 nằm trên (Oxy) (minh họa như hình vẽ). [Hình: vật thể dạng nón cong có đáy tròn bán kính 1, đỉnh ở phía trên tâm đáy]. Khi cắt vật thể bởi mặt phẳng vuông góc với trục Ox tại điểm có hoành độ x (−1 ≤ x ≤ 1) thì được thiết diện là một tam giác đều. Thể tích V của vật thể đó là:",
+   "code": "DRIVE50DE19TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = √3."
+    },
+    {
+     "label": "B",
+     "text": "V = 3√3."
+    },
+    {
+     "label": "C",
+     "text": "V = 4√3/3."
+    },
+    {
+     "label": "D",
+     "text": "V = π."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "tf",
+   "text": "Bạn Xuân là thành viên trong một nhóm gồm 15 người. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q33",
+   "statements": [
+    "Chọn ngẫu nhiên 3 người từ nhóm để lập một ban đại diện. Xác suất để Xuân là 1 trong 3 người được chọn là 0,2.",
+    "Chọn ngẫu nhiên 2 người từ nhóm để làm nhóm trưởng và nhóm phó. Xác suất để Xuân không làm nhóm trưởng cũng như nhóm phó nhỏ hơn 0,8."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu bộ số (a; b; c; d) thỏa mãn a; b; c; d; a + c; b + c; a + d; b + d là tám số tự nhiên khác nhau từ 1 đến 8 và a là số lớn nhất?",
+   "code": "DRIVE50DE19TOAN-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "0."
+    },
+    {
+     "label": "B",
+     "text": "2."
+    },
+    {
+     "label": "C",
+     "text": "4."
+    },
+    {
+     "label": "D",
+     "text": "8."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "single",
+   "text": "Tìm tất cả các giá trị của tham số m để bất phương trình x² − (m + 2)x + 8m + 1 ≤ 0 vô nghiệm.",
+   "code": "DRIVE50DE19TOAN-Q35",
+   "options": [
+    {
+     "label": "A",
+     "text": "m ∈ [0; 28]."
+    },
+    {
+     "label": "B",
+     "text": "m ∈ (0; 28)."
+    },
+    {
+     "label": "C",
+     "text": "m ∈ (−∞; 0) ∪ (28; +∞)."
+    },
+    {
+     "label": "D",
+     "text": "m ∈ (−∞; 0] ∪ [28; +∞)."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "single",
+   "text": "Một cửa hàng trực tuyến có 320 đơn hàng trong tháng đầu tiên. Kể từ tháng thứ hai, số đơn hàng mỗi tháng tăng 50% so với tháng liền trước. Hỏi tổng số đơn hàng trong 5 tháng đầu tiên là bao nhiêu?",
+   "code": "DRIVE50DE19TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "1 620 đơn hàng."
+    },
+    {
+     "label": "B",
+     "text": "3 900 đơn hàng."
+    },
+    {
+     "label": "C",
+     "text": "4 220 đơn hàng."
+    },
+    {
+     "label": "D",
+     "text": "4 860 đơn hàng."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "tf",
+   "text": "Tổng n số hạng đầu tiên của một cấp số cộng (u_n) là S_n = n² + 4n với n ∈ ℕ*. Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q37",
+   "statements": [
+    "Tổng của 50 số hạng đầu tiên của cấp số cộng (u_n) là 2700.",
+    "201 là số hạng thứ 100 của cấp số cộng (u_n).",
+    "Số hạng tổng quát của (u_n) là u_n = 3n + 2."
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số f(x) = (2x − 7)·ln(x + 1). Mỗi phát biểu sau đây là đúng hay sai?",
+   "code": "DRIVE50DE19TOAN-Q38",
+   "statements": [
+    "Tập xác định của hàm số là D = (7/2; +∞).",
+    "Đồ thị hàm số cắt trục hoành tại hai điểm phân biệt.",
+    "Đồ thị hàm số không cắt trục tung."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "input",
+   "text": "Điền số thích hợp vào chỗ trống: Trong không gian Oxyz, cho ba điểm A(0; 1; 2), B(3; 0; −1), C(−1; −2; 0). Diện tích tam giác ABC là √a/2 với a = [[input:ans1]].",
+   "code": "DRIVE50DE19TOAN-Q39",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi S là tập hợp tất cả các giá trị của tham số m để bất phương trình log3(x² − 5x + m) > log3(x − 2) có tập nghiệm chứa khoảng (2; +∞). Khẳng định nào sau đây là đúng?",
+   "code": "DRIVE50DE19TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "S = (7; +∞)."
+    },
+    {
+     "label": "B",
+     "text": "S = [6; +∞)."
+    },
+    {
+     "label": "C",
+     "text": "S = (−∞; 4)."
+    },
+    {
+     "label": "D",
+     "text": "S = (−∞; 5]."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de19toan",
+  "short_code": "DRIVE50DE19TOAN",
+  "title": "Drive TSA Đề 19 — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": {
+     "ans1": "540",
+     "ans2": "100"
+    },
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "fill",
+    "correct": "5",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "fill",
+    "correct": "1/2",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "3",
+     "-1",
+     "4"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "fill",
+    "correct": "7",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "drag",
+    "correct": [
+     "16",
+     "12",
+     "6"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "0",
+     "1"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "fill",
+    "correct": "0,6",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "fill",
+    "correct": "168",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "1",
+     "-2",
+     "5"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "fill",
+    "correct": "1",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "drag",
+    "correct": [
+     "5",
+     "15",
+     "32"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "drag",
+    "correct": [
+     "1/14",
+     "4"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "fill",
+    "correct": "230",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Đáp án: Sai | Đúng\nGọi H là hình chiếu của I trên mặt phẳng (P). Ta có IH = d (I, (P)) =\n2.1 + 2.2 + 1. (−2) + 5 22 + 22 + 12\n= 3.\nGọi r là bán kính đường tròn và R là bán kính mặt cầu. Ta có chu vi đường tròn là 2π r = 8π ⇒ r = 4. Bán kính mặt cầu là R = IH 2 + r2 = 32 + 42 = 5. Gọi (α): 2 x + 2 y + z + 11 = 0.\nTa có d (I, (α)) =\n2.1 + 2.2 + 1. (−2) + 11 22 + 22 + 12\n=5= R.\n⇒ (S) tiếp xúc với (α).",
+  "2": "Đáp án: Đúng | Sai | Đúng\nVới 0 ≤ x < 4, ta có f(x) =\n1.\n√x+5+3\n1\nDo đó giới hạn bên trái tại x = 4 bằng, còn giới hạn bên phải bằng 4b − 1. 6\n1\nKhi b = 4, giới hạn bên phải bằng 0, khác giới hạn bên trái. 1\n1\n7\nĐiều kiện liên tục là a = 4b − 1 = 6, suy ra a = 6 và b = 24.",
+  "3": "Đáp án: 540; 100\nCứ hai đường kẻ ngang phân biệt và 2 đường kẻ dọc phân biệt cho ta một hình chữ nhật. Vậy số hình chữ nhật là: C92 × C62 = 540. Số hình vuông là: 8 × 5 + 7 × 4 + 6 × 3 + 5 × 2 + 4 ×1 = 100.",
+  "4": "Đáp án: B. 4\nXác suất bán cho k cửa hàng trong một ngày là C10k.(0, 4) k.(0, 6)10− k. Thử lần lượt các giá trị của k, thì giá trị lớn nhất đạt tại k = 4.",
+  "5": "Đáp án: B. 7\nCó C35 = 10 cách chọn 3 thanh nhựa. Ba thanh có độ dài a < b < c không tạo thành tam giác khi a + b ≤ c.\nD. 10.\nCác bộ độ dài không thỏa mãn là (2; 3; 5), (2; 3; 6) và (2; 4; 6). Vậy có 10 − 3 = 7 cách chọn thỏa mãn.",
+  "6": "Đáp án: 5\nTa có: lim x→0 f (x) = lim x→0 = lim x→0\n= lim x→0\n4x [[ax + (2a + 1) x]] 2\n4x + 1 −1 ax + (2a + 1) x2\n(4 x + 1 + 1)\n4\n ax + 2a + 1 (4 x + 1 + 1)\nĐặt g (x) = ax + 2a + 1. Hàm số liên tục tại x0 = 0 ⇔ lim x→0 f (x) = f (0) = 3. 1 Để tồn tại lim x→0 f (x) thì g (0) ≠ 0 ⇔ a ≠ −. 2\nVới a ≠ −\n2 2 1 1 thì lim f (x) = ⇒ =3⇔ a =−. x → 0 2a + 1 2a + 1 2 6\nBất phương trình trở thành: x2 − 6 x + 5 ≤ 0 ⇔ 1 ≤ x ≤ 5. Vì x nguyên nên x ∈ 1; 2;3; 4;5. Vậy bất phương trình có 5 nghiệm nguyên.",
+  "7": "Đáp án: 1/2\nĐặt\nDK = x. DD'\nGọi M là điểm thuộc cạnh BB' sao cho\nB'M = x. B'B\nTa có A'M / / KC nên d (CK; A'D) = d (CK; (A'MD)) = d (K; (A'MD)). Gọi N = AK  A'D; P = AB  A'M. Khi đó\nd (K; (A'MD)) d (A; (A'MD))\n=\nNK DK = = x. NA AA'\nSuy ra d (CK; A'D) = x.d (A; (A'MD)) = x.d (A; (A'DP)).\nA'B' (1 − x) a (1 − x) a (1 − x) a A'B' B'M x = +a =. suy ra BP = nên AP = BP + AB = = = x x x x BP BM 1 − x Tứ diện A. A'DP vuông tại A nên Suy ra d (A; (A'DP)) = Mà d (CK; A'D) = Vậy\nDK 1 =. DD' 2\na x +2 2\na suy ra 3\n1 1 1 1 x2 + 2 = + + = a2 d2 (A; (A'DP)) A ' A2 AD 2 AP 2. Do đó d (CK; A'D) =\nx\nax x2 + 2\n1 1 =. Giải phương trình này thu được x =. 2 x +2 3 2",
+  "8": "Đáp án: 3; −1; 4\n(cosx ≠ 1) Điều kiện xác định của hàm số (C): () ⇔ x ≠ kπ (k,∈, ). (sinx ≠ 0) Xét phương trình hoành độ giao điểm: sinx 1 + + cotx = 2 (*) 1 + cosx 1 − cosx\n⇔\nsinx (1 − cosx) + 1 + cosx 2\nsin x\n+\ncosx =2 sinx\n⇒ sinx − sinxcosx + 1 + cosx + sinxcosx = 2sin 2 x\n⇔ sinx + cosx + 1 − 2sin 2 x = 0\n⇔ sinx + cosx + cos2x = 0 ⇔ (sinx + cosx)(1 + cosx − sinx) = 0\nπ () (x = − 4 + kπ (t, m)) tan x = −1 () () (sin x + cos x = 0) (π) () ⇔(π) 2) ⇔ (x = + k2π (t, m)) (k,∈, '))⇔((2 (1 + cos x − sin x = 0) (sin (x, −,) = 4) 2)) (x = π + k2π (L)) (((()) () Xét −π ≤ − Xét −π ≤\nπ 2\nπ 4\n+ kπ ≤ π ⇔ −\n+ k2π ≤ π ⇔ −\n3 5 ≤ k ≤ ⇔ k ∈ 0;1. 4 4 3 1 ≤ k ≤ ⇔ k = 0. 4 4\nVậy có 3 nghiệm của (*) trên  −π; π  hay số giao điểm của đồ thị hàm số (C) với đường\nthẳng y = 2 trên đoạn  −π; π  là 3, trong đó điểm có hoành độ\n−π nằm gần trục tung nhất 4\n⇒ a = −1; b = 4.",
+  "9": "Đáp án: 7\nTa có:\n()\nlog 2023 (17 x) + log 2023 (119 y) − 1 ≥ log 2023 x2 + y + 1\n⇔ log 2023 (17 x) + log 2023 (119 y) + log 2023\n1 ≥ log 2023 x2 + y + 1 2023\n()\n1) (2 ⇔ log 2023 (17 x.119 y.) ≥ log 2023 x + y + 1 2023) (()\n⇔ xy ≥ x2 + y + 1 ⇔ y (x − 1) ≥ x2 + 1\n⇔ y≥\nx2 + 1 (vì y  0, y (x − 1) ≥ x2 + 1  0 nên x − 1  0) x −1\n⇒ x+ y ≥ x+\nx2 + 1 x  1; y  0. x −1\nx2 + 1 Khi đó bài toán đã cho trở thành: Tìm giá trị nhỏ nhất của x + với x  1. x −1 Ta có: x +\nx2 + 1 x2 − x + x2 + 1 2x2 − x + 1 = = = f (x). x −1 x −1 x −1\n⇒ f '(x) =\n2 x2 − 4 x; f ' (x) = 0 ⇔ x = 2 (vì x  1). (x − 1) 2\n2 x2 − x + 1 2.22 − 2 + 1 = +∞, f (2) = =7, Ta có: lim+ f (x) = lim+ x →1 x →1 x −1 2 −1 2 x2 − x + 1 = +∞. x →+∞ x −1\nlim f (x) = lim\nx →+∞\nDo đó min f (x) = f (2) = 7. (1;+∞)\nVậy giá trị nhỏ nhất của x + y là 7.",
+  "10": "Đáp án: 16; 12; 6\nTa có v(t) = 12 − 3(t − 2)2 nên vận tốc đạt giá trị lớn nhất bằng 12 m/s tại t = 2. Vì v(t) ≥ 0 trên đoạn [0; 4] nên quãng đường xe đi được trong 2 giây đầu là 2\n∫0 (12t − 3t2)dt. Quãng đường này bằng 6 ⋅ 22 − 23 = 16 mét. Gia tốc của xe là a(t) = v′(t) = 12 − 6t. Thời điểm cần xét là t = 2 − 1 = 1, khi đó a(1) = 6 m/s2.\nm/s.",
+  "11": "Đáp án: Đúng | Sai | Đúng\nTa có: SA ⊥ (ABC) ⇒ SA ⊥ AC.\n= 30. SC hợp với đáy một góc 30⇒ SCA Xét ΔSAC vuông tại A có:\na. 3\nsin30 =\nSA a3 3a. ⇒ SA =, AC = SC 2 − SA2 = SC 2 2\nTam giác ABC đều cạnh AC =\n3a 2\n2\n3 9 3a 2 (3a) Nên S ABC = (). (đvdt). = 16 (2) 4\nThể tích khối chóp S. ABC là: 1 1 a3 9 3a 2 9a 3 (đvtt). VS. ABC = SA.S ABC =.. = 3 3 2 16 32",
+  "12": "Đáp án: C. f″(x) = 6x + 1 là phát biểu sai\nTa có: f ' (x) = (x3 + 1) = 3x 2 ⇒ f '' (x) = (3x 2) = 6 x và f ' (2) = 3.22 = 12. '\n'\nCó: f ' (1) = 3.12 = 3\n⇒ Hệ số góc của phương trình tiếp tuyến của (C) tại điểm M(1; 2) là k = f ' (1) = 3",
+  "13": "Đáp án: Sai | Đúng\n1 Ta có: VS. ABC = SA.S SBC 3\nBán kính mặt cầu ngoại tiếp khối chóp S. ABC là:\nSA2 SA2 BC 2 SA2 2SB 2 SA 3 2 IS = R = + MS = + = + =. 4 4 4 4 4 2 Khi đó, diện tích mặt cầu ngoại tiếp khối chóp S. ABC là: S = 4πR 2 = 3πSA2.",
+  "14": "Đáp án: 0; 1\nVới m = 2 ta có: y = x3 + 3x −1 ⇒ y' = 3x2 + 3  0, x ∈ℝ.\n⇒ Hàm số đã cho không có điểm cực trị. Phương trình hoành độ giao điểm là: x3 − (m − 2) x2 + 3 x − 1 = 0 (*). Vì x = 0 không là nghiệm của phương trình (*) nên ta có:\nx3 + 3x − 1 3 1 = m−2 ⇔ x+ − 2 = m−2. 2 x x x\n3 1 3 2 x3 − 3x + 2 Xét hàm số f (x) = x + − 2 ⇒ f ' (x) = 1 − 2 + 3 =. x x x x x3 [x =1 f '(x) = 0 ⇔ . [x = −2 Bảng biến thiên:\nDựa vào bảng biến thiên, ta thấy f (x) = m − 2 có nghiệm duy nhất ⇔ m−2  −\n15 7 ⇔m−. 4 4\nVậy có duy nhất một giá trị nguyên âm của tham số m để đồ thị hàm số (C) cắt trục hoành tại đúng một điểm.\n{u1 = 1 2 + 2023. Khi đó S có và S = u12 + u22 +…+ u2023 2 }un +1 = 3un + 2",
+  "15": "Đáp án: A. 966\nĐặt vn = un2 + 1. Chứng minh vn là một cấp số nhân. Từ đó tìm công thức tổng quát của u n2. Tính S bằng cách sử dụng công thức tính tổng của cấp số nhân. Sử dụng ứng dụng của logarit để tìm số chữ số của S.\nD. 963.\nTa có: un +1 = 3un2 + 2 ⇔ un2+1 = 3un2 + 2\n()\n⇔ un2+1 + 1 = 3 un2 + 1\n{v = 2. Đặt vn = un2 + 1 ⇒ { 1 }vn +1 = 3vn. Do (vn) là cấp số nhân có v1 = 2 công bội q = 3 Nên vn = 2.3n −1 ⇒ un2 = 2.3n −1 − 1. Khi đó: S = 2. (1 + 31 + 32 +…+ 32022) = 32023 − 1. Ta có: S + 1 = 32023 có [[log 32023]] + 1 = 966 (chữ số). Do đó S có 966 hoặc 965 chữ số.\nS có 965 chữ số khi S + 1 = 10965 ⇔ 32023 = 10965 (vô lý do 32023 là số lẻ còn 10965 là số chẵn) Vậy số chữ số của S = 966 (chữ số).\n{ x = −4t + 1. Một vectơ chỉ } y = −2 + 3t",
+  "16": "Đáp án: C. (4; −3)\n{ x = x0 + at  Phương trình d: { nhận u = (a; b) làm vectơ chỉ phương. } y = y0 + bt\nMột vectơ chỉ phương của d là (−4;3) hay (4; −3).",
+  "17": "Đáp án: Đúng | Sai\nChọn hệ trục tọa độ có gốc A, các trục lần lượt cùng hướng với AB, AD, AA′. Khi đó B(a; 0; 0), D(0; a; 0), A′(0; 0; a). Mặt phẳng (P) có phương trình x + y + z − a = 0 và C′(a; a; a). Khoảng cách từ A và C′ đến (P) lần lượt bằng\na\n√3\nvà\n2a. Phát biểu thứ nhất đúng.\n√3\nMặt phẳng (ACC′A′) có phương trình x − y = 0. Hai mặt phẳng có các vectơ pháp tuyến lần lượt là (1; 1; 1) và (1; −1; 0). Tích vô hướng của hai vectơ này bằng 0 nên góc giữa hai mặt phẳng bằng 90∘. Phát biểu thứ hai sai.",
+  "18": "Đáp án: A. (−∞; 1)\nTa có y' = 3x 2 + 12 x + 3 (m + 2); y' = 0 ⇔ x2 + 4 x + m + 2 = 0 (*). Hàm số có hai điểm cực trị x1 và x2 thỏa mãn x1  −1  x2\n⇔ Phương trình (*) có hai nghiệm phân biệt x1 và x2 thỏa mãn: {Δ' = 4 − (m + 2)  0\n{m  2 ⇔{ ⇔ m 1 m  1 x x + x + x + 1  0 } } 1 2 1 2\n(x1 + 1)(x2 + 1)  0 ⇔ {",
+  "19": "Đáp án: C. 63\nGiả sử ta có hình chóp cụt tam giác đều ABC.A′B′C′ như hình vẽ.\n⇒ ΔABC, ΔA'B'C' đều.\nGọi H, H ' lần lượt là tâm đường tròn nội tiếp các tam giác đều ABC, A'B'C'.\n⇒ HH ' ⊥ (ABC) và tâm mặt cầu nội tiếp hình chóp cụt thuộc HH '. Gọi I, I ' lần lượt là trung điểm cạnh AB, A'B'. Ta có:\nAB ⊥ CI   ⇒ AB ⊥ (CHH ') ⇒ (ABB'A') ⊥ (CII 'C ') AB ⊥ HH '\n⇒ OK ⊥ (CII 'C ')\n⇒ Hình cầu nội tiếp hình chóp cụt ABC.A'B'C' tiếp xúc với hai mặt phẳng đáy tại H, H ' và tiếp xúc với mặt bên (ABB'A') tại điểm K ∈ II '. Gọi O là trung điểm cạnh HH '. Khi đó, O là tâm mặt cầu nội tiếp hình chóp cụt và OK ⊥ II '\n⇒ OK = r = 3 1 x3 1 x3; IK = IH = IC = Đặt A'B' = x ⇒ AB = 2x. Ta có: I 'K = I 'H = I 'C ' = 3 6 3 3\n'I O (tính chất hai tiếp tuyến cắt nhau). = HIO; KI 'H ' = H Ta có: KIO\n+ KI 'O = 90⇒ IOI ' = 90 ⇒ KIO\n⇒ ΔIOI ' vuông tại O ⇒ OK 2 = IK.I 'K\n⇔3=\nx3 x3. ⇔ x=3 2 3 6\n⇒ S ABC =\n(2 x) 2 3 x2 3 9 3 = 18 3; S A'B'C ' = = 4 4 2\nThể tích khối chóp cụt ABC. A'B'C' là: V=\nHH ' S ABC + S A'B'C ' + S ABC.S A'B'C ' = 63 3\n()",
+  "20": "Đáp án: 0,6\nSố cách chọn ba điểm là\n6⋅5⋅4 3⋅2\n= 20.\nTâm đường tròn nằm trên một cạnh của tam giác khi và chỉ khi cạnh đó là một đường kính. Có 3 cách chọn đường kính và 4 cách chọn đỉnh còn lại. Mỗi tam giác chỉ có thể chứa một cạnh là đường kính nên xác suất cần tìm là\n{ 2x + 3 − x + 6",
+  "21": "Đáp án: C. −11/6\nHàm số liên tục tại x = 3 khi f (3) = lim f (x). x →3\nTa có f (3) = a + 2; lim f (x) = lim x →3\nx →3\n2x + 3 − x + 6 2x + 3 − x − 6 1 1 = lim = lim = x →3 x −3 (x − 3) 2 x + 3 + x + 6 x→3 2 x + 3 + x + 6 6\n(Suy ra f (3) = lim f (x) ⇔ a + 2 = x →3\n1 11 ⇔a=−. 6 6)",
+  "22": "Đáp án: 168\nTa có: cos (x + y + 1) + 4 = cos (4 xy) + 16 xy − 4 x − 4 y\n⇔ cos (x + y + 1) + 4 (x + y + 1) = cos (4 xy) + 4.4 xy. Xét hàm f (t) = cost + 4t với t ∈ℝ. Ta có f ' (t) = −sint + 4  0, t ∈ ℝ ⇒ f (t) đồng biến trên ℝ.\nMà f (x + y + 1) = f (4 xy) nên x + y + 1 = 4 xy ⇔ x =\nKhi đó\nS'(y) =\ny + 1)(y + 2) y2 + 3 y + 2 (S= = 4 y −1\n4 y −1\n4 y2 − 2 y − 11. (4 y − 1) 2\nBảng biến thiên:\nVậy minS =\n7+3 5 ⇒ abc = 168. 8\n1\nvới y > 4.\ny +1. 4 y −1",
+  "23": "Đáp án: 1; −2; 5\nĐồ thị hàm số f ' (x) cắt (nhưng không tiếp xúc) trục Ox tại 1 điểm nên hàm số y = f (x) có 1 điểm cực trị. Ta có BBT của hàm số y = f (x):\nVậy hàm số y = f (x) đạt giá trị nhỏ nhất tại x = −2. Hàm số y = f (x) − x có y' = f ' (x) − 1.\nf ' (x) −1 = 0 ⇔ f ' (x) = 1 Ta thấy đường thẳng y = 1 cắt đồ thị hàm số y = f ' (x) tại 5 điểm phân biệt. Vậy hàm số\ny = f (x) − x có 5 điểm cực trị. ((3)\nC. −2 + log 2\n77. 2",
+  "24": "Đáp án: B. log3(77/2)\nĐặt ẩn phụ t = log 2 (3x − 3)\n{3x − 3  0\nĐiều kiện { x − 2 3 ⇔ x  1. 3 −  0\n4 }\n3) (log 2 3x − 3 log8 (3x 2−2 −) ≤ 1 4) (()\n1 ⇔ log 2 3x − 3. [[log 2 3x − 3 − 2]] − 1 ≤ 0 3\n()\n()\nĐặt t = log 2 (3x − 3) Ta có: 1 1 2 t (t − 2) − 1 ≤ 0 ⇔ t2 − t − 1 ≤ 0 3 3 3\n()\n⇔ −1 ≤ t ≤ 3 ⇔ −1 ≤ log 2 3x − 3 ≤ 3\n⇔\n7 7 ≤ 3x ≤ 11 ⇔ log 3 ≤ x ≤ log 3 11 2 2\n7 77 [] Suy ra tập nghiệm là S = log 3;log 3 11 ⇒ a + b = log 3. 2 2 []",
+  "25": "Đáp án: 1\nSử dụng các công thức: log a b =\nlog c b (0  a, c ≠ 1, b  0) log c a\nloga (xy) = loga x + log a y (0  a ≠ 1, x, y  0) log an b m =\nm log a b (0  a ≠ 1, b  0) n\nTa có: a +\nb + log 2 5 b + log 2 5 log 2 45 = log 6 45 ⇔ a + = c + log 2 3 c + log 2 3 log 2 6\n()\n2 b + log 2 5 log 2 3.5 b + log 2 5 2 log 2 3 + log 2 5 ⇔ a+ = ⇔ a+ = c + log 2 3 log 2 (2.3) c + log 2 3 1 + log 2 3\n⇔ a+\nb + log 2 5 2 + 2 log 2 3 − 2 + log 2 5 = c + log 2 3 1 + log 2 3\n⇔ a+\nb + log 2 5 −2 + log 2 5 = 2+ c + log 2 3 1 + log 2 3\nĐồng nhất hệ số ta có a = 2, b = −2, c = 1. Vậy a + b + c = 2 + (−2) + 1 = 1.",
+  "26": "Đáp án: C. y = log|x|\nTa thấy đồ thị hàm số nhận trục Oy làm trục đối xứng nên hàm số là hàm số chẵn.\nMặt khác, đồ thị hàm số nhận đường thẳng x = 0 làm đường tiệm cận đứng nên chỉ có hàm số y = log x thỏa mãn.",
+  "27": "Đáp án: 5; 15; 32\nXét khai triển: (1 + x) n = Cn0 + xCn1 + x2Cn2 +…+ x nCnn. Thay x = 2 ta có: Cn0 + 2Cn1 + 4Cn2 +…+ 2n Cnn = (1 + 2) n = 3n. Theo đề bài: 3n = 243 ⇔ n = 5. Với n = 5 thì: 5\n5\nk =0\nk =0\n+) (3x − 1) n = (3x − 1)5 = Σ C5k (3x)5−k.(−1) k = Σ C5k 35−k.(−1) k.x5−k Ta có: 5 − k = 1 ⇔ k = 4. Hệ số của số hạng chứa x của khai triển là C54.35− 4.(−1) 4 = 15. +) Cn0 + Cn1 + Cn2 +…+ Cnn = (1 + 1) n = 2n = 25 = 32.",
+  "28": "Đáp án: B. 3/118\nTa có sơ đồ Ven như hình vẽ.\nSố lượng sinh viên học ít nhất một môn ngoại ngữ là: 40 + 30 − 20 = 50 (học sinh). Số lượng sinh viên không học ngoại ngữ là: 60 − 50 = 10 (học sinh). Ta xét phép thử: Chọn 2 sinh viên bất kỳ trong số 60 sinh viên của lớp học.\n⇒ Số phần tử của không gian mẫu là: n (Ω) = C602. Xét biến cố A: \"Chọn ra 2 sinh viên không học ngoại ngữ\".\n⇒ Số phần tử của biến cố A là: n (A) = C102. n (A)\nC102 3 Vậy xác suất để chọn được 2 sinh viên không học ngoại ngữ là: P (A) =. = 2 = n (Ω) C60 118",
+  "29": "Đáp án: C. 940\nCó tất cả 15 điểm được tô màu gồm 4 đỉnh tứ diện, 6 trung điểm của 6 cạnh, 4 trọng tâm của\n4 mặt bên và 1 trọng tâm của tứ diện. Chọn 4 điểm trong 15 điểm có C154 cách. Để chọn 4 điểm đồng phẳng trong 15 điểm, ta có các trường hợp sau: TH1: 4 điểm cùng thuộc 1 mặt bên + Mỗi mặt bên có 7 điểm được tô màu nên chọn 4 điểm trong 7 điểm có C74 cách. + Có tất cả 4 mặt bên. ⇒ 4.C74 cách cho TH1.\nTH2: 4 điểm cùng thuộc 1 mặt phẳng chứa 1 cạnh của tứ diện và trung điểm của cạnh đối diện với cạnh đó + Mỗi mặt phẳng này có 7 điểm được tô màu nên chọn 4 điểm trong 7 điểm có C74 cách. + Tứ diện có 6 cạnh nên có tất cả 6 mặt phẳng như vậy. ⇒ 6.C74 cách cho TH2.\nTH3: 4 điểm cùng thuộc 1 mặt phẳng chứa 1 đỉnh và đường trung bình của tam giác đối diện với đỉnh đó + Mỗi mặt phẳng này có 5 điểm được tô màu nên chọn 4 điểm trong 5 điểm có C54 cách. + Tứ diện có 4 đỉnh và mỗi tam giác có 3 đường trung bình nên có tất cả 12 mặt phẳng như vậy. ⇒ 12.C54 cách cho TH3.\nTH4: 4 điểm cùng thuộc 1 mặt phẳng chứa 2 đường nối 2 trung điểm của các cạnh đối diện + Mỗi mặt phẳng này có 5 điểm được tô màu nên chọn 4 điểm trong 5 điểm có C54 cách. + Có tất cả 3 đường nối 2 trung điểm của các cạnh đối diện nên chọn 2 đường trong 3 đường để tạo ra mặt phẳng có C32 cách. ⇒ C32. C54 cách cho TH4.\nVậy số cách chọn 4 điểm không đồng phẳng hay chính là chọn 4 điểm là 4 đỉnh của một tứ diện là C154 − 4.C74 − 6.C74 − 12.C54 − C32.C54 = 940.",
+  "30": "Đáp án: B. 0\n1) 1 (1) (1 1) (1 Ta có: x = (1 −) + (−) +…+ (−.) = 1− n +1 (2) (2 3) (n n +1) Vì n ∈ ℕ * nên n + 1  1 ⇔ 0 \n1 1  1 ⇒ 0  1−  1 ⇔ 0  x  1 ⇒  x = 0. n +1 n +1",
+  "31": "Đáp án: 1/14; 4\na) Lấy ngẫu nhiên 2 quả cầu từ hộp thì số phần tử của không gian mẫu là n (Ω) = C82. Gọi biến cố A: \"Lấy được 2 quả cầu ghi số có tổng bằng 5\". Hai quả cầu ghi số có tổng bằng 5 thì số trên 2 quả là 1 và 4 hoặc 2 và 3. ⇒ n(A) = 2 n(A)\n2\n1\nVậy xác suất cần tìm là P(A) = n(Ω) = C2 = 14. 8\nb) Nhận thấy trong 8 quả cầu đã cho, có 2 quả ghi số chia hết cho 3 là 3 và 6;6 quả còn lại ghi số không chia hết cho 3. Giả sử rút ra x quả (1 ≤ x ≤ 8, x ∈ℕ). Lấy ngẫu nhiên x quả từ 8 quả trong hộp thì số phần tử của không gian mẫu là n (Ω) = C8x. Gọi biến cố A: \"Trong x quả lấy ra có ít nhất 1 quả ghi số chia hết cho 3 \". Biến cố đối của A là A: \"Trong x quả lấy ra không có quả nào ghi số chia hết cho 3\"\n()\n⇒ n A = C6x.\nn (A) 8 − x)(7 − x). () n (Ω) = CC = x!(66!− x)!: x!(88!− x)! = (56 x6 x8\n⇒P A =\nTheo đề bài: P (A) \n⇔ 1− ⇔\n()\n3 3 ⇒ 1− P A  4 4\n(8 − x)(7 − x)  3 56\n4\n(8 − x)(7 − x)  1 56\n4\n⇔ x2 −15x + 42  0 ⇔ 3, 7 \n15 − 57 15 + 57 x  11,3 mà 1 ≤ x ≤ 8, x ∈ℕ 2 2\n⇒ Giá trị nhỏ nhất của x là 4. Vậy cần phải lấy ít nhất 4 quả cầu.",
+  "32": "Đáp án: C. V = 4√3/3\nTại vị trí có hoành độ x (−1 ≤ x ≤ 1) thì tam giác thiết diện có độ dài cạnh là 2 1 − x2.\n(Do đó tam giác thiết diện có diện tích S (x) = 2 1 − x2 1\nVậy thể tích V của vật thể là ∫ 3 (1 − x2) dx = −1) 43 = 3 (1 − x). 2\n2\n4 3. 3",
+  "33": "Đáp án: Đúng | Sai\n+) Chọn ngẫu nhiên 3 người từ nhóm để lập một ban đại diện thì số phần tử của không gian mẫu là n (Ω) = C15 = 455. 3\nGọi A là biến cố: \"Xuân là một trong ba người được chọn\". Có 1 cách chọn Xuân trong nhóm 15 người. Có C142 cách chọn 2 người trong 14 người còn lại. Suy ra n (A) = 1.C142 = 91. Xác suất cần tìm là P (A) =\n91 = 0, 2. 455\n+) Chọn ngẫu nhiên 2 người từ nhóm để làm nhóm trưởng và nhóm phó thì số phần tử của không gian mẫu là n (Ω) = 15.14 = 210. Gọi A là biến cố: \"Xuân không làm nhóm trưởng cũng như nhóm phó\". Trong 14 người còn lại, chọn nhóm trưởng có 14 cách, chọn nhóm phó có 13 cách. Suy ra n (A) = 14.13 = 182. Xác suất cần tìm là P (A) =\n182 13 =  0,87  0,8. 210 15",
+  "34": "Đáp án: B. 2\nVì a; b; c; d; a + c; b + c; a + d; b + d là tám số tự nhiên khác nhau từ 1 đến 8 nên tổng của 8 số này là:\na + b + c + d + (a + c) + (b + c) + (a + d) + (b + d) = 1 + 2 +…+ 8. ⇔ 3 (a + b + c + d) = 36 ⇔ a + b + c + d = 12. Mà b + c + d ≥ 1 + 2 + 3 = 6 ⇒ a = 12 − (b + c + d) ≤ 6. Mặt khác, a là số lớn nhất nên 4a  a + b + c + d ⇔ a  3. Với a = 4 ta có: b + c + d = 8 mà max (b + c + d) = 1 + 2 + 3 = 6 nên không thỏa mãn.\n{b + c + d = 7 ⇒ b, c, d ∈ 1; 2; 4. Với a = 5 ta có: { }b, c, d ∈ 1; 2;3; 4 (a  b, c, d) Vì a + c; a + d ≤ 8\n{ [{c = 1; d = 2\n{ b = 4 }a + c = b + d = 6 Nên { (vô lí). ⇒  c; d ∈ {1; 2}  {c = 2; d = 1 {\n[}a + d = b + c = 6 }\n{b + c + d = 6 ⇒ b; c; d ∈{1; 2;3}. Với a = 6 ta có: { }b, c, d ∈{1; 2;3; 4;5}(a  b, c, d) Vì a + c; a + d ≤ 8\n{ [{ c = 1; d = 2\n{ b = 3 }a + c = 7; b + c = 4; a + d = 8; b + d = 5 Nên { (thỏa mãn). ⇒  c = 2; d = 1 c; d ∈ 1; 2  { {\n[}a + c = 8; b + c = 5; a + d = 7; b + d = 4 } Vậy có 2 bộ số (a; b; c; d) thỏa mãn.",
+  "35": "Đáp án: B. m ∈ (0; 28)\nĐể hàm số f (x) ≤ 0 vô nghiệm thì f (x)  0, x ∈. Sử dụng ứng dụng về dấu của tam thức bậc hai:\n{a  0 ax 2 + bx + c  0, x ∈  ⇔ {. }Δ  0\nĐể bất phương trình x2 − (m + 2) x + 8m + 1 ≤ 0 vô nghiệm thì x2 − (m + 2) x + 8m + 1  0, x ∈.\n{a = 1  0 ⇔{ 2 }Δ = (m + 2) − 4(8m + 1)  0 ⇔ m2 + 4m + 4 − 32m − 4  0 ⇔ m2 − 28m  0 ⇔ 0  m  28.",
+  "36": "Đáp án: C. 4 220 đơn hàng\nSố đơn hàng mỗi tháng lập thành một cấp số nhân với số hạng đầu 320 và công bội 1,5. Tháng thứ hai: 320 x1,5 = 480; tháng thứ ba: 480 x1,5 = 720; tháng thứ tư: 720 x1,5 = 1 080; tháng thứ năm: 1 080 x1,5 = 1 620. Tổng số đơn hàng là 320 + 480 + 720 + 1 080 + 1 620 = 4 220. Vậy chọn C.",
+  "37": "Đáp án: Đúng | Sai | Sai\nTa có: S50 = 502 + 4.50 = 2700. Mặt khác:\n{ d2 = 1 {u = 5 d2 (d) d2 (d) 2 Sn = n + (u1 −) n ⇔ n + 4n = n + (u1 −) n ⇔ { ⇔{ 1 ⇒ un = 2n + 3. 2 2) 2 2) ((}d = 2 u − d = 4 } 1 2\nTheo bài ra ta có: 201 = 2n + 3 ⇒ n = 99 ⇒ 201 là số hạng thứ 99 của cấp số cộng.",
+  "38": "Đáp án: Sai | Đúng | Sai\nĐiều kiện xác định: x + 1  0 ⇔ x  −1 ⇒ Tập xác định của hàm số là D = (−1; +∞). 7 { { 2x − 7 = 0 x = (t / m) Xét f (x) = 0 ⇔ (2 x − 7)ln(x + 1) = 0 ⇔ { ⇔{ 2 }ln(x + 1) = 0\n} x=0\n⇒ Đồ thị hàm số cắt trục hoành tại hai điểm phân biệt. Tại x = 0 ⇒ f (0) = 0.\n⇒ Đồ thị hàm số cắt trục tung tại điểm duy nhất.",
+  "39": "Đáp án: 230\n AB = (3; −1; −3).\n AC = (−1; −3; −2).  [AB, AC] = (−7;9; −10) []\nDiện tích tam giác ABC là S =\n1 [ 230. AB, AC]] = [2 2",
+  "40": "Đáp án: A. S = (7; +∞)\n{ x−20 x2 { ⇔{ Ta có: log 3 x2 − 5 x + m  log 3 (x − 2) ⇔ { 2. 2 }m  − x + 6 x − 2 } x − 5x + m  x − 2\n()\nBất phương trình log 3 (x2 − 5 x + m)  log 3 (x − 2) có tập nghiệm chứa khoảng (2; +∞) ⇔ m  − x2 + 6 x − 2 có nghiệm với mọi x ∈ (2; +∞).\nXét hàm số f (x) = − x2 + 6 x − 2 trên (2; +∞). Ta có f ' (x) = −2 x + 6, f ' (x) = 0 ⇔ x = 3 Bảng biến thiên:\nDựa vào bảng biến thiên ta có: m  − x2 + 6x − 2 có nghiệm với mọi x ∈ (2; +∞) ⇔ m  7."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, Đề 19 (ILPer TSA), Phần 1 Tư duy Toán học",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-19/toan/de.pdf",
+  "file_goc_md5": "0b810b9eb03613df4374c83cc3ea0505",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-19/toan/loi-giai.pdf",
+  "file_dap_an_md5": "bb7c89d73b471b245ca5b355bfa63c32",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "chua_phan_bien_doc_lap": true,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn ILP, đã kiểm tính nhất quán (đáp án thuộc phương án/bank, lời giải khớp kết luận); chưa phản biện độc lập",
+  "dedupe": "Đối chiếu body_ratio>=0,6 (logic doi-chieu-trung.py) vs pool live Toán 1448 câu: trùng 2/40 câu (5%), dưới ngưỡng 80%.",
+  "trung_lap": [
+   {
+    "cau": 7,
+    "trung_voi": "thuc-chien-de05-toan Q11",
+    "body_ratio": 0.612,
+    "ratio": 0.612
+   },
+   {
+    "cau": 9,
+    "trung_voi": "thuc-chien-de06-toan Q12",
+    "body_ratio": 0.602,
+    "ratio": 0.602
+   }
+  ],
+  "ghi_chu": [
+   "Hình mô tả bằng chữ kèm số liệu đọc từ trang gốc: Câu 3 bảng ô vuông 8 cột × 5 hàng, Câu 23 đồ thị f′(x), Câu 26 đồ thị log|x|, Câu 32 vật thể đáy tròn bán kính 1.",
+   "Câu trắc nghiệm nguồn không in chữ đáp án riêng; correct suy từ giá trị kết luận của lời giải nguồn khớp duy nhất một phương án (đã kiểm từng câu).",
+   "Không có câu null: mọi đáp án nguồn nhất quán với phương án/bank và lời giải."
+  ]
+ }
+}

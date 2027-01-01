@@ -1,0 +1,1386 @@
+{
+ "id": "drive50-de21-khoa-hoc",
+ "examId": "drive50de21khoahoc",
+ "code": "DRIVE50DE21KHOAHOC",
+ "name": "Drive TSA ĐỀ 21 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 26,
+  "tf": 8,
+  "drag": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào mô tả chính xác nhất lợi thế của pin cát đối với hoạt động sấy nông sản?",
+   "code": "DRIVE50DE21KHOAHOC-Q01",
+   "passage": "PIN CÁT VÀ GIẢI PHÁP TÍCH TRỮ NHIỆT CHO NÔNG NGHIỆP Trong sản xuất nông nghiệp, quá trình sấy giúp giảm độ ẩm của nông sản, hạn chế sự phát triển của vi sinh vật và kéo dài thời gian bảo quản. Tuy nhiên, việc cung cấp nhiệt liên tục cho hệ thống sấy có thể tiêu thụ nhiều điện năng. Một giải pháp được doanh nghiệp Alternō phát triển là sử dụng cát làm vật liệu tích trữ nhiệt, cho phép tách thời điểm thu nhận năng lượng khỏi thời điểm sử dụng năng lượng.\nPin cát gồm một khoang chứa cát được bao bọc bởi các lớp cách nhiệt. Khi nạp năng lượng, dòng điện chạy qua bộ phận gia nhiệt, chuyển điện năng thành nhiệt năng và làm tăng nhiệt độ của cát. Khi cần sử dụng, không khí được dẫn qua hệ thống trao đổi nhiệt để tiếp nhận năng lượng từ khối cát rồi chuyển tới buồng sấy. Khác với pin điện hóa, thiết bị này ưu tiên cung cấp nhiệt trực tiếp thay vì chuyển nhiệt năng trở lại thành điện năng.\nTrong một mô hình khảo sát, cát có nhiệt dung riêng không đổi là 𝑐. Khi nhiệt độ tăng từ 𝑇0 đến 𝑇max , nhiệt lượng tích trữ trong cát được xác định theo công thức:\n𝑄=𝑚𝑐(𝑇max −𝑇0 ). Do hệ thống sấy yêu cầu nhiệt độ tối thiểu 𝑇min , chỉ phần nhiệt năng tương ứng với khoảng nhiệt độ từ 𝑇max đến 𝑇min được xem là nhiệt năng có khả năng khai thác ban đầu, kí hiệu là 𝑄𝑘 . Sau thời gian lưu trữ, phần nhiệt năng này còn lại theo tỉ lệ 𝑟. Hệ thống trao đổi nhiệt tiếp tục chuyển một phần năng lượng còn lại thành nhiệt hữu ích với hiệu suất 𝜂𝑥 .\n𝑄𝑘 =𝑚𝑐(𝑇max −𝑇min ), 𝑄ℎ =𝑟𝜂𝑥 𝑄𝑘 .\nHiệu suất nạp 𝜂𝑛 là tỉ số giữa nhiệt lượng cát nhận được trong quá trình gia nhiệt và điện năng cung cấp. Các thông số của ba mẫu pin cát được trình bày trong bảng sau. Bỏ qua nhiệt\ndung của vỏ thiết bị và điện năng tiêu thụ của quạt. Hiệu suất toàn chu trình được xác định bằng tỉ số giữa nhiệt hữu ích cung cấp cho buồng sấy và điện năng dùng để nạp pin.\nNội dung được biên tập theo bài báo. Số liệu bảng, các thông số hiệu suất và mô hình tính toán do người biên soạn giả định, không phải thông số thương mại của thiết bị Alternō.\n[Bảng 1: Thông số giả định của ba mẫu pin cát — Mẫu A: khối lượng cát m = 600 kg, nhiệt dung riêng c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 430 °C, Tmin = 130 °C, hiệu suất nạp ηn = 90%, tỉ lệ nhiệt còn lại r = 80%, hiệu suất trao đổi nhiệt ηx = 75%. Mẫu B: m = 800 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 330 °C, Tmin = 130 °C, ηn = 80%, r = 90%, ηx = 80%. Mẫu C: m = 500 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 530 °C, Tmin = 130 °C, ηn = 95%, r = 75%, ηx = 90%.] Nguồn tham khảo: Tia Sáng: “Pin cát Alternō: Hệ thống sấy nông sản không phát thải carbon” (3/2/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cho phép tích trữ nhiệt để sử dụng vào thời điểm cần thiết mà không bắt buộc chuyển nhiệt năng trở lại thành điện năng."
+    },
+    {
+     "label": "B",
+     "text": "Cho phép chuyển toàn bộ điện năng thành nhiệt hữu ích mà không xảy ra tổn thất năng lượng."
+    },
+    {
+     "label": "C",
+     "text": "Có thể khai thác toàn bộ nhiệt năng tích trữ bất kể yêu cầu về nhiệt độ của buồng sấy."
+    },
+    {
+     "label": "D",
+     "text": "Có khả năng tự sinh thêm năng lượng trong thời gian lưu trữ nhờ đặc tính nhiệt dung riêng của cát."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Điện năng cần cung cấp để nạp mẫu A từ nhiệt độ ban đầu đến nhiệt độ cực đại gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q02",
+   "passage": "PIN CÁT VÀ GIẢI PHÁP TÍCH TRỮ NHIỆT CHO NÔNG NGHIỆP Trong sản xuất nông nghiệp, quá trình sấy giúp giảm độ ẩm của nông sản, hạn chế sự phát triển của vi sinh vật và kéo dài thời gian bảo quản. Tuy nhiên, việc cung cấp nhiệt liên tục cho hệ thống sấy có thể tiêu thụ nhiều điện năng. Một giải pháp được doanh nghiệp Alternō phát triển là sử dụng cát làm vật liệu tích trữ nhiệt, cho phép tách thời điểm thu nhận năng lượng khỏi thời điểm sử dụng năng lượng.\nPin cát gồm một khoang chứa cát được bao bọc bởi các lớp cách nhiệt. Khi nạp năng lượng, dòng điện chạy qua bộ phận gia nhiệt, chuyển điện năng thành nhiệt năng và làm tăng nhiệt độ của cát. Khi cần sử dụng, không khí được dẫn qua hệ thống trao đổi nhiệt để tiếp nhận năng lượng từ khối cát rồi chuyển tới buồng sấy. Khác với pin điện hóa, thiết bị này ưu tiên cung cấp nhiệt trực tiếp thay vì chuyển nhiệt năng trở lại thành điện năng.\nTrong một mô hình khảo sát, cát có nhiệt dung riêng không đổi là 𝑐. Khi nhiệt độ tăng từ 𝑇0 đến 𝑇max , nhiệt lượng tích trữ trong cát được xác định theo công thức:\n𝑄=𝑚𝑐(𝑇max −𝑇0 ). Do hệ thống sấy yêu cầu nhiệt độ tối thiểu 𝑇min , chỉ phần nhiệt năng tương ứng với khoảng nhiệt độ từ 𝑇max đến 𝑇min được xem là nhiệt năng có khả năng khai thác ban đầu, kí hiệu là 𝑄𝑘 . Sau thời gian lưu trữ, phần nhiệt năng này còn lại theo tỉ lệ 𝑟. Hệ thống trao đổi nhiệt tiếp tục chuyển một phần năng lượng còn lại thành nhiệt hữu ích với hiệu suất 𝜂𝑥 .\n𝑄𝑘 =𝑚𝑐(𝑇max −𝑇min ), 𝑄ℎ =𝑟𝜂𝑥 𝑄𝑘 .\nHiệu suất nạp 𝜂𝑛 là tỉ số giữa nhiệt lượng cát nhận được trong quá trình gia nhiệt và điện năng cung cấp. Các thông số của ba mẫu pin cát được trình bày trong bảng sau. Bỏ qua nhiệt\ndung của vỏ thiết bị và điện năng tiêu thụ của quạt. Hiệu suất toàn chu trình được xác định bằng tỉ số giữa nhiệt hữu ích cung cấp cho buồng sấy và điện năng dùng để nạp pin.\nNội dung được biên tập theo bài báo. Số liệu bảng, các thông số hiệu suất và mô hình tính toán do người biên soạn giả định, không phải thông số thương mại của thiết bị Alternō.\n[Bảng 1: Thông số giả định của ba mẫu pin cát — Mẫu A: khối lượng cát m = 600 kg, nhiệt dung riêng c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 430 °C, Tmin = 130 °C, hiệu suất nạp ηn = 90%, tỉ lệ nhiệt còn lại r = 80%, hiệu suất trao đổi nhiệt ηx = 75%. Mẫu B: m = 800 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 330 °C, Tmin = 130 °C, ηn = 80%, r = 90%, ηx = 80%. Mẫu C: m = 500 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 530 °C, Tmin = 130 °C, ηn = 95%, r = 75%, ηx = 90%.] Nguồn tham khảo: Tia Sáng: “Pin cát Alternō: Hệ thống sấy nông sản không phát thải carbon” (3/2/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "53,33 kWh"
+    },
+    {
+     "label": "B",
+     "text": "59,26 kWh"
+    },
+    {
+     "label": "C",
+     "text": "48,00 kWh"
+    },
+    {
+     "label": "D",
+     "text": "40,00 kWh"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các nhận định sau về khả năng tích trữ và khai thác nhiệt năng của ba mẫu pin cát.",
+   "code": "DRIVE50DE21KHOAHOC-Q03",
+   "passage": "PIN CÁT VÀ GIẢI PHÁP TÍCH TRỮ NHIỆT CHO NÔNG NGHIỆP Trong sản xuất nông nghiệp, quá trình sấy giúp giảm độ ẩm của nông sản, hạn chế sự phát triển của vi sinh vật và kéo dài thời gian bảo quản. Tuy nhiên, việc cung cấp nhiệt liên tục cho hệ thống sấy có thể tiêu thụ nhiều điện năng. Một giải pháp được doanh nghiệp Alternō phát triển là sử dụng cát làm vật liệu tích trữ nhiệt, cho phép tách thời điểm thu nhận năng lượng khỏi thời điểm sử dụng năng lượng.\nPin cát gồm một khoang chứa cát được bao bọc bởi các lớp cách nhiệt. Khi nạp năng lượng, dòng điện chạy qua bộ phận gia nhiệt, chuyển điện năng thành nhiệt năng và làm tăng nhiệt độ của cát. Khi cần sử dụng, không khí được dẫn qua hệ thống trao đổi nhiệt để tiếp nhận năng lượng từ khối cát rồi chuyển tới buồng sấy. Khác với pin điện hóa, thiết bị này ưu tiên cung cấp nhiệt trực tiếp thay vì chuyển nhiệt năng trở lại thành điện năng.\nTrong một mô hình khảo sát, cát có nhiệt dung riêng không đổi là 𝑐. Khi nhiệt độ tăng từ 𝑇0 đến 𝑇max , nhiệt lượng tích trữ trong cát được xác định theo công thức:\n𝑄=𝑚𝑐(𝑇max −𝑇0 ). Do hệ thống sấy yêu cầu nhiệt độ tối thiểu 𝑇min , chỉ phần nhiệt năng tương ứng với khoảng nhiệt độ từ 𝑇max đến 𝑇min được xem là nhiệt năng có khả năng khai thác ban đầu, kí hiệu là 𝑄𝑘 . Sau thời gian lưu trữ, phần nhiệt năng này còn lại theo tỉ lệ 𝑟. Hệ thống trao đổi nhiệt tiếp tục chuyển một phần năng lượng còn lại thành nhiệt hữu ích với hiệu suất 𝜂𝑥 .\n𝑄𝑘 =𝑚𝑐(𝑇max −𝑇min ), 𝑄ℎ =𝑟𝜂𝑥 𝑄𝑘 .\nHiệu suất nạp 𝜂𝑛 là tỉ số giữa nhiệt lượng cát nhận được trong quá trình gia nhiệt và điện năng cung cấp. Các thông số của ba mẫu pin cát được trình bày trong bảng sau. Bỏ qua nhiệt\ndung của vỏ thiết bị và điện năng tiêu thụ của quạt. Hiệu suất toàn chu trình được xác định bằng tỉ số giữa nhiệt hữu ích cung cấp cho buồng sấy và điện năng dùng để nạp pin.\nNội dung được biên tập theo bài báo. Số liệu bảng, các thông số hiệu suất và mô hình tính toán do người biên soạn giả định, không phải thông số thương mại của thiết bị Alternō.\n[Bảng 1: Thông số giả định của ba mẫu pin cát — Mẫu A: khối lượng cát m = 600 kg, nhiệt dung riêng c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 430 °C, Tmin = 130 °C, hiệu suất nạp ηn = 90%, tỉ lệ nhiệt còn lại r = 80%, hiệu suất trao đổi nhiệt ηx = 75%. Mẫu B: m = 800 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 330 °C, Tmin = 130 °C, ηn = 80%, r = 90%, ηx = 80%. Mẫu C: m = 500 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 530 °C, Tmin = 130 °C, ηn = 95%, r = 75%, ηx = 90%.] Nguồn tham khảo: Tia Sáng: “Pin cát Alternō: Hệ thống sấy nông sản không phát thải carbon” (3/2/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khi được nạp đến nhiệt độ cực đại, mẫu A và mẫu B nhận được nhiệt lượng bằng nhau.",
+    "Mẫu C có tỉ lệ nhiệt còn lại thấp nhất nên chắc chắn cung cấp nhiệt hữu ích ít nhất.",
+    "Nhiệt hữu ích do mẫu B cung cấp sau quá trình lưu trữ và trao đổi nhiệt là 25,6 kWh.",
+    "Nhiệt năng có khả năng khai thác ban đầu của mẫu A lớn hơn mẫu C."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nĐối với mẫu A, nhiệt năng có khả năng khai thác ban đầu là [[1]]. Sau giai đoạn lưu trữ nhưng trước khi trao đổi nhiệt, phần nhiệt năng này còn [[2]]. Nhiệt hữu ích cuối cùng cung cấp cho buồng sấy là [[3]].",
+   "code": "DRIVE50DE21KHOAHOC-Q04",
+   "passage": "PIN CÁT VÀ GIẢI PHÁP TÍCH TRỮ NHIỆT CHO NÔNG NGHIỆP Trong sản xuất nông nghiệp, quá trình sấy giúp giảm độ ẩm của nông sản, hạn chế sự phát triển của vi sinh vật và kéo dài thời gian bảo quản. Tuy nhiên, việc cung cấp nhiệt liên tục cho hệ thống sấy có thể tiêu thụ nhiều điện năng. Một giải pháp được doanh nghiệp Alternō phát triển là sử dụng cát làm vật liệu tích trữ nhiệt, cho phép tách thời điểm thu nhận năng lượng khỏi thời điểm sử dụng năng lượng.\nPin cát gồm một khoang chứa cát được bao bọc bởi các lớp cách nhiệt. Khi nạp năng lượng, dòng điện chạy qua bộ phận gia nhiệt, chuyển điện năng thành nhiệt năng và làm tăng nhiệt độ của cát. Khi cần sử dụng, không khí được dẫn qua hệ thống trao đổi nhiệt để tiếp nhận năng lượng từ khối cát rồi chuyển tới buồng sấy. Khác với pin điện hóa, thiết bị này ưu tiên cung cấp nhiệt trực tiếp thay vì chuyển nhiệt năng trở lại thành điện năng.\nTrong một mô hình khảo sát, cát có nhiệt dung riêng không đổi là 𝑐. Khi nhiệt độ tăng từ 𝑇0 đến 𝑇max , nhiệt lượng tích trữ trong cát được xác định theo công thức:\n𝑄=𝑚𝑐(𝑇max −𝑇0 ). Do hệ thống sấy yêu cầu nhiệt độ tối thiểu 𝑇min , chỉ phần nhiệt năng tương ứng với khoảng nhiệt độ từ 𝑇max đến 𝑇min được xem là nhiệt năng có khả năng khai thác ban đầu, kí hiệu là 𝑄𝑘 . Sau thời gian lưu trữ, phần nhiệt năng này còn lại theo tỉ lệ 𝑟. Hệ thống trao đổi nhiệt tiếp tục chuyển một phần năng lượng còn lại thành nhiệt hữu ích với hiệu suất 𝜂𝑥 .\n𝑄𝑘 =𝑚𝑐(𝑇max −𝑇min ), 𝑄ℎ =𝑟𝜂𝑥 𝑄𝑘 .\nHiệu suất nạp 𝜂𝑛 là tỉ số giữa nhiệt lượng cát nhận được trong quá trình gia nhiệt và điện năng cung cấp. Các thông số của ba mẫu pin cát được trình bày trong bảng sau. Bỏ qua nhiệt\ndung của vỏ thiết bị và điện năng tiêu thụ của quạt. Hiệu suất toàn chu trình được xác định bằng tỉ số giữa nhiệt hữu ích cung cấp cho buồng sấy và điện năng dùng để nạp pin.\nNội dung được biên tập theo bài báo. Số liệu bảng, các thông số hiệu suất và mô hình tính toán do người biên soạn giả định, không phải thông số thương mại của thiết bị Alternō.\n[Bảng 1: Thông số giả định của ba mẫu pin cát — Mẫu A: khối lượng cát m = 600 kg, nhiệt dung riêng c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 430 °C, Tmin = 130 °C, hiệu suất nạp ηn = 90%, tỉ lệ nhiệt còn lại r = 80%, hiệu suất trao đổi nhiệt ηx = 75%. Mẫu B: m = 800 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 330 °C, Tmin = 130 °C, ηn = 80%, r = 90%, ηx = 80%. Mẫu C: m = 500 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 530 °C, Tmin = 130 °C, ηn = 95%, r = 75%, ηx = 90%.] Nguồn tham khảo: Tia Sáng: “Pin cát Alternō: Hệ thống sấy nông sản không phát thải carbon” (3/2/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "40 kWh",
+    "32 kWh",
+    "24 kWh",
+    "30 kWh",
+    "53,33 kWh"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu cơ sở sản xuất ưu tiên mẫu pin có hiệu suất toàn chu trình cao nhất thì nên lựa chọn mẫu nào? Hiệu suất tương ứng bằng bao nhiêu?",
+   "code": "DRIVE50DE21KHOAHOC-Q05",
+   "passage": "PIN CÁT VÀ GIẢI PHÁP TÍCH TRỮ NHIỆT CHO NÔNG NGHIỆP Trong sản xuất nông nghiệp, quá trình sấy giúp giảm độ ẩm của nông sản, hạn chế sự phát triển của vi sinh vật và kéo dài thời gian bảo quản. Tuy nhiên, việc cung cấp nhiệt liên tục cho hệ thống sấy có thể tiêu thụ nhiều điện năng. Một giải pháp được doanh nghiệp Alternō phát triển là sử dụng cát làm vật liệu tích trữ nhiệt, cho phép tách thời điểm thu nhận năng lượng khỏi thời điểm sử dụng năng lượng.\nPin cát gồm một khoang chứa cát được bao bọc bởi các lớp cách nhiệt. Khi nạp năng lượng, dòng điện chạy qua bộ phận gia nhiệt, chuyển điện năng thành nhiệt năng và làm tăng nhiệt độ của cát. Khi cần sử dụng, không khí được dẫn qua hệ thống trao đổi nhiệt để tiếp nhận năng lượng từ khối cát rồi chuyển tới buồng sấy. Khác với pin điện hóa, thiết bị này ưu tiên cung cấp nhiệt trực tiếp thay vì chuyển nhiệt năng trở lại thành điện năng.\nTrong một mô hình khảo sát, cát có nhiệt dung riêng không đổi là 𝑐. Khi nhiệt độ tăng từ 𝑇0 đến 𝑇max , nhiệt lượng tích trữ trong cát được xác định theo công thức:\n𝑄=𝑚𝑐(𝑇max −𝑇0 ). Do hệ thống sấy yêu cầu nhiệt độ tối thiểu 𝑇min , chỉ phần nhiệt năng tương ứng với khoảng nhiệt độ từ 𝑇max đến 𝑇min được xem là nhiệt năng có khả năng khai thác ban đầu, kí hiệu là 𝑄𝑘 . Sau thời gian lưu trữ, phần nhiệt năng này còn lại theo tỉ lệ 𝑟. Hệ thống trao đổi nhiệt tiếp tục chuyển một phần năng lượng còn lại thành nhiệt hữu ích với hiệu suất 𝜂𝑥 .\n𝑄𝑘 =𝑚𝑐(𝑇max −𝑇min ), 𝑄ℎ =𝑟𝜂𝑥 𝑄𝑘 .\nHiệu suất nạp 𝜂𝑛 là tỉ số giữa nhiệt lượng cát nhận được trong quá trình gia nhiệt và điện năng cung cấp. Các thông số của ba mẫu pin cát được trình bày trong bảng sau. Bỏ qua nhiệt\ndung của vỏ thiết bị và điện năng tiêu thụ của quạt. Hiệu suất toàn chu trình được xác định bằng tỉ số giữa nhiệt hữu ích cung cấp cho buồng sấy và điện năng dùng để nạp pin.\nNội dung được biên tập theo bài báo. Số liệu bảng, các thông số hiệu suất và mô hình tính toán do người biên soạn giả định, không phải thông số thương mại của thiết bị Alternō.\n[Bảng 1: Thông số giả định của ba mẫu pin cát — Mẫu A: khối lượng cát m = 600 kg, nhiệt dung riêng c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 430 °C, Tmin = 130 °C, hiệu suất nạp ηn = 90%, tỉ lệ nhiệt còn lại r = 80%, hiệu suất trao đổi nhiệt ηx = 75%. Mẫu B: m = 800 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 330 °C, Tmin = 130 °C, ηn = 80%, r = 90%, ηx = 80%. Mẫu C: m = 500 kg, c = 0,8 kJ/(kg·K), T0 = 30 °C, Tmax = 530 °C, Tmin = 130 °C, ηn = 95%, r = 75%, ηx = 90%.] Nguồn tham khảo: Tia Sáng: “Pin cát Alternō: Hệ thống sấy nông sản không phát thải carbon” (3/2/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A, 54,0%."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B, 57,6%."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu C, 64,1%."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu C, 51,3%."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, đặc điểm nào của chu trình nhị phân cho phép khai thác điện từ những nguồn địa nhiệt có nhiệt độ tương đối thấp?",
+   "code": "DRIVE50DE21KHOAHOC-Q06",
+   "passage": "KHAI THÁC ĐIỆN ĐỊA NHIỆT BẰNG CHU TRÌNH NHỊ PHÂN Bên dưới bề mặt Trái Đất tồn tại những nguồn nhiệt có thể được khai thác để cung cấp năng lượng cho con người. Tại các khu vực có điều kiện địa chất thích hợp, nước nóng dưới lòng đất được đưa lên bề mặt để phục vụ sản xuất hoặc phát điện. Tuy nhiên, khả năng xây dựng một nhà máy điện địa nhiệt không chỉ phụ thuộc vào nhiệt độ của nguồn nước mà còn phụ thuộc vào lưu lượng khai thác, đặc điểm địa chất và chi phí vận hành.\nĐối với những nguồn địa nhiệt có nhiệt độ chưa đủ cao để sử dụng công nghệ hơi nước trực tiếp một cách hiệu quả, chu trình nhị phân là một hướng tiếp cận phù hợp. Trong chu trình này, nước địa nhiệt truyền nhiệt cho một môi chất thứ cấp có nhiệt độ sôi thấp. Hơi của môi chất làm quay tuabin nối với máy phát điện. Sau khi đi qua tuabin, môi chất được làm lạnh để ngưng tụ và tiếp tục thực hiện chu trình.\nNước địa nhiệt sau khi truyền nhiệt có thể được đưa trở lại lòng đất. Việc hoàn trả nước góp phần duy trì nguồn tài nguyên và hạn chế suy giảm áp suất của bồn địa nhiệt. Trong thực tế, các máy bơm và thiết bị phụ trợ cũng tiêu thụ điện, vì vậy công suất điện đưa ra lưới nhỏ hơn công suất điện do máy phát tạo ra.\nGọi 𝑚̇ là lưu lượng khối lượng của nước địa nhiệt, 𝑐 là nhiệt dung riêng của nước, 𝑇1 và 𝑇2 lần lượt là nhiệt độ trước và sau bộ trao đổi nhiệt. Công suất nhiệt được lấy từ dòng nước là:\n𝑃𝑛 =𝑚̇ 𝑐(𝑇1 −𝑇2 ). Nếu hiệu suất chuyển đổi nhiệt năng thu được thành điện năng tại máy phát là 𝜂, công suất điện của máy phát bằng 𝜂𝑃𝑛 . Gọi 𝑃𝑝 là tổng công suất điện tiêu thụ của các thiết bị phụ trợ, công suất điện thực đưa ra lưới được xác định theo công thức:\n𝑃𝑙 =𝜂𝑃𝑛 −𝑃𝑝 .\nMột nhóm kĩ sư khảo sát ba phương án khai thác địa nhiệt với các thông số giả định trong bảng. Mọi thông số được xem là không đổi trong thời gian vận hành mỗi ngày. Ngoài thời gian vận hành, hệ thống không phát điện và không tiêu thụ điện phụ trợ. Bỏ qua tổn thất điện năng trên đường truyền từ nhà máy đến điểm đấu nối.\nSố liệu bảng và các điều kiện vận hành do người biên soạn giả định. Các phương án A, B, C không đại diện cho những dự án địa nhiệt cụ thể tại Việt Nam.\n[Bảng 2: Các thông số giả định của ba phương án phát điện địa nhiệt — Phương án A: lưu lượng ṁ = 12 kg/s, c = 4,0 kJ/(kg·K), T1 = 150 °C, T2 = 90 °C, hiệu suất phát điện η = 12%, công suất phụ trợ Pp = 40 kW, thời gian vận hành mỗi ngày t = 20 h. Phương án B: ṁ = 16 kg/s, c = 4,0 kJ/(kg·K), T1 = 140 °C, T2 = 95 °C, η = 14%, Pp = 55 kW, t = 18 h. Phương án C: ṁ = 10 kg/s, c = 4,0 kJ/(kg·K), T1 = 170 °C, T2 = 95 °C, η = 15%, Pp = 65 kW, t = 16 h.] Nguồn tham khảo: Tia Sáng: “Năng lượng địa nhiệt: Lựa chọn của Việt Nam?” (3/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nước địa nhiệt được chuyển toàn bộ thành hơi rồi trực tiếp đưa vào tuabin."
+    },
+    {
+     "label": "B",
+     "text": "Máy bơm làm tăng nhiệt lượng của nước mà không cần tiêu thụ năng lượng."
+    },
+    {
+     "label": "C",
+     "text": "Môi chất thứ cấp có nhiệt độ sôi thấp tiếp nhận nhiệt từ nước địa nhiệt để tạo hơi làm quay tuabin."
+    },
+    {
+     "label": "D",
+     "text": "Nước địa nhiệt được sử dụng một lần rồi loại bỏ hoàn toàn khỏi hệ thống."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Công suất điện thực đưa ra lưới của phương án B bằng bao nhiêu?",
+   "code": "DRIVE50DE21KHOAHOC-Q07",
+   "passage": "KHAI THÁC ĐIỆN ĐỊA NHIỆT BẰNG CHU TRÌNH NHỊ PHÂN Bên dưới bề mặt Trái Đất tồn tại những nguồn nhiệt có thể được khai thác để cung cấp năng lượng cho con người. Tại các khu vực có điều kiện địa chất thích hợp, nước nóng dưới lòng đất được đưa lên bề mặt để phục vụ sản xuất hoặc phát điện. Tuy nhiên, khả năng xây dựng một nhà máy điện địa nhiệt không chỉ phụ thuộc vào nhiệt độ của nguồn nước mà còn phụ thuộc vào lưu lượng khai thác, đặc điểm địa chất và chi phí vận hành.\nĐối với những nguồn địa nhiệt có nhiệt độ chưa đủ cao để sử dụng công nghệ hơi nước trực tiếp một cách hiệu quả, chu trình nhị phân là một hướng tiếp cận phù hợp. Trong chu trình này, nước địa nhiệt truyền nhiệt cho một môi chất thứ cấp có nhiệt độ sôi thấp. Hơi của môi chất làm quay tuabin nối với máy phát điện. Sau khi đi qua tuabin, môi chất được làm lạnh để ngưng tụ và tiếp tục thực hiện chu trình.\nNước địa nhiệt sau khi truyền nhiệt có thể được đưa trở lại lòng đất. Việc hoàn trả nước góp phần duy trì nguồn tài nguyên và hạn chế suy giảm áp suất của bồn địa nhiệt. Trong thực tế, các máy bơm và thiết bị phụ trợ cũng tiêu thụ điện, vì vậy công suất điện đưa ra lưới nhỏ hơn công suất điện do máy phát tạo ra.\nGọi 𝑚̇ là lưu lượng khối lượng của nước địa nhiệt, 𝑐 là nhiệt dung riêng của nước, 𝑇1 và 𝑇2 lần lượt là nhiệt độ trước và sau bộ trao đổi nhiệt. Công suất nhiệt được lấy từ dòng nước là:\n𝑃𝑛 =𝑚̇ 𝑐(𝑇1 −𝑇2 ). Nếu hiệu suất chuyển đổi nhiệt năng thu được thành điện năng tại máy phát là 𝜂, công suất điện của máy phát bằng 𝜂𝑃𝑛 . Gọi 𝑃𝑝 là tổng công suất điện tiêu thụ của các thiết bị phụ trợ, công suất điện thực đưa ra lưới được xác định theo công thức:\n𝑃𝑙 =𝜂𝑃𝑛 −𝑃𝑝 .\nMột nhóm kĩ sư khảo sát ba phương án khai thác địa nhiệt với các thông số giả định trong bảng. Mọi thông số được xem là không đổi trong thời gian vận hành mỗi ngày. Ngoài thời gian vận hành, hệ thống không phát điện và không tiêu thụ điện phụ trợ. Bỏ qua tổn thất điện năng trên đường truyền từ nhà máy đến điểm đấu nối.\nSố liệu bảng và các điều kiện vận hành do người biên soạn giả định. Các phương án A, B, C không đại diện cho những dự án địa nhiệt cụ thể tại Việt Nam.\n[Bảng 2: Các thông số giả định của ba phương án phát điện địa nhiệt — Phương án A: lưu lượng ṁ = 12 kg/s, c = 4,0 kJ/(kg·K), T1 = 150 °C, T2 = 90 °C, hiệu suất phát điện η = 12%, công suất phụ trợ Pp = 40 kW, thời gian vận hành mỗi ngày t = 20 h. Phương án B: ṁ = 16 kg/s, c = 4,0 kJ/(kg·K), T1 = 140 °C, T2 = 95 °C, η = 14%, Pp = 55 kW, t = 18 h. Phương án C: ṁ = 10 kg/s, c = 4,0 kJ/(kg·K), T1 = 170 °C, T2 = 95 °C, η = 15%, Pp = 65 kW, t = 16 h.] Nguồn tham khảo: Tia Sáng: “Năng lượng địa nhiệt: Lựa chọn của Việt Nam?” (3/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "348,2 kW"
+    },
+    {
+     "label": "B",
+     "text": "403,2 kW"
+    },
+    {
+     "label": "C",
+     "text": "458,2 kW"
+    },
+    {
+     "label": "D",
+     "text": "2880 kW"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào bảng số liệu và mô hình phát điện địa nhiệt, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE21KHOAHOC-Q08",
+   "passage": "KHAI THÁC ĐIỆN ĐỊA NHIỆT BẰNG CHU TRÌNH NHỊ PHÂN Bên dưới bề mặt Trái Đất tồn tại những nguồn nhiệt có thể được khai thác để cung cấp năng lượng cho con người. Tại các khu vực có điều kiện địa chất thích hợp, nước nóng dưới lòng đất được đưa lên bề mặt để phục vụ sản xuất hoặc phát điện. Tuy nhiên, khả năng xây dựng một nhà máy điện địa nhiệt không chỉ phụ thuộc vào nhiệt độ của nguồn nước mà còn phụ thuộc vào lưu lượng khai thác, đặc điểm địa chất và chi phí vận hành.\nĐối với những nguồn địa nhiệt có nhiệt độ chưa đủ cao để sử dụng công nghệ hơi nước trực tiếp một cách hiệu quả, chu trình nhị phân là một hướng tiếp cận phù hợp. Trong chu trình này, nước địa nhiệt truyền nhiệt cho một môi chất thứ cấp có nhiệt độ sôi thấp. Hơi của môi chất làm quay tuabin nối với máy phát điện. Sau khi đi qua tuabin, môi chất được làm lạnh để ngưng tụ và tiếp tục thực hiện chu trình.\nNước địa nhiệt sau khi truyền nhiệt có thể được đưa trở lại lòng đất. Việc hoàn trả nước góp phần duy trì nguồn tài nguyên và hạn chế suy giảm áp suất của bồn địa nhiệt. Trong thực tế, các máy bơm và thiết bị phụ trợ cũng tiêu thụ điện, vì vậy công suất điện đưa ra lưới nhỏ hơn công suất điện do máy phát tạo ra.\nGọi 𝑚̇ là lưu lượng khối lượng của nước địa nhiệt, 𝑐 là nhiệt dung riêng của nước, 𝑇1 và 𝑇2 lần lượt là nhiệt độ trước và sau bộ trao đổi nhiệt. Công suất nhiệt được lấy từ dòng nước là:\n𝑃𝑛 =𝑚̇ 𝑐(𝑇1 −𝑇2 ). Nếu hiệu suất chuyển đổi nhiệt năng thu được thành điện năng tại máy phát là 𝜂, công suất điện của máy phát bằng 𝜂𝑃𝑛 . Gọi 𝑃𝑝 là tổng công suất điện tiêu thụ của các thiết bị phụ trợ, công suất điện thực đưa ra lưới được xác định theo công thức:\n𝑃𝑙 =𝜂𝑃𝑛 −𝑃𝑝 .\nMột nhóm kĩ sư khảo sát ba phương án khai thác địa nhiệt với các thông số giả định trong bảng. Mọi thông số được xem là không đổi trong thời gian vận hành mỗi ngày. Ngoài thời gian vận hành, hệ thống không phát điện và không tiêu thụ điện phụ trợ. Bỏ qua tổn thất điện năng trên đường truyền từ nhà máy đến điểm đấu nối.\nSố liệu bảng và các điều kiện vận hành do người biên soạn giả định. Các phương án A, B, C không đại diện cho những dự án địa nhiệt cụ thể tại Việt Nam.\n[Bảng 2: Các thông số giả định của ba phương án phát điện địa nhiệt — Phương án A: lưu lượng ṁ = 12 kg/s, c = 4,0 kJ/(kg·K), T1 = 150 °C, T2 = 90 °C, hiệu suất phát điện η = 12%, công suất phụ trợ Pp = 40 kW, thời gian vận hành mỗi ngày t = 20 h. Phương án B: ṁ = 16 kg/s, c = 4,0 kJ/(kg·K), T1 = 140 °C, T2 = 95 °C, η = 14%, Pp = 55 kW, t = 18 h. Phương án C: ṁ = 10 kg/s, c = 4,0 kJ/(kg·K), T1 = 170 °C, T2 = 95 °C, η = 15%, Pp = 65 kW, t = 16 h.] Nguồn tham khảo: Tia Sáng: “Năng lượng địa nhiệt: Lựa chọn của Việt Nam?” (3/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Phương án C có nhiệt độ nước đầu vào cao nhất nhưng lưu lượng khai thác thấp nhất.",
+    "Công suất nhiệt thu được của phương án B lớn hơn phương án A.",
+    "Công suất điện của máy phát trong phương án C là 450 kW.",
+    "Hiệu suất chuyển đổi từ nhiệt năng thu được thành điện năng thực đưa ra lưới của phương án C bằng đúng 15%."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành kết luận về sản lượng điện của các phương án.\nPhương án có công suất điện thực đưa ra lưới lớn nhất là [[1]]. Tuy nhiên, khi xét điện năng thực đưa ra lưới trong một ngày vận hành, phương án đạt sản lượng cao nhất lại là [[2]].",
+   "code": "DRIVE50DE21KHOAHOC-Q09",
+   "passage": "KHAI THÁC ĐIỆN ĐỊA NHIỆT BẰNG CHU TRÌNH NHỊ PHÂN Bên dưới bề mặt Trái Đất tồn tại những nguồn nhiệt có thể được khai thác để cung cấp năng lượng cho con người. Tại các khu vực có điều kiện địa chất thích hợp, nước nóng dưới lòng đất được đưa lên bề mặt để phục vụ sản xuất hoặc phát điện. Tuy nhiên, khả năng xây dựng một nhà máy điện địa nhiệt không chỉ phụ thuộc vào nhiệt độ của nguồn nước mà còn phụ thuộc vào lưu lượng khai thác, đặc điểm địa chất và chi phí vận hành.\nĐối với những nguồn địa nhiệt có nhiệt độ chưa đủ cao để sử dụng công nghệ hơi nước trực tiếp một cách hiệu quả, chu trình nhị phân là một hướng tiếp cận phù hợp. Trong chu trình này, nước địa nhiệt truyền nhiệt cho một môi chất thứ cấp có nhiệt độ sôi thấp. Hơi của môi chất làm quay tuabin nối với máy phát điện. Sau khi đi qua tuabin, môi chất được làm lạnh để ngưng tụ và tiếp tục thực hiện chu trình.\nNước địa nhiệt sau khi truyền nhiệt có thể được đưa trở lại lòng đất. Việc hoàn trả nước góp phần duy trì nguồn tài nguyên và hạn chế suy giảm áp suất của bồn địa nhiệt. Trong thực tế, các máy bơm và thiết bị phụ trợ cũng tiêu thụ điện, vì vậy công suất điện đưa ra lưới nhỏ hơn công suất điện do máy phát tạo ra.\nGọi 𝑚̇ là lưu lượng khối lượng của nước địa nhiệt, 𝑐 là nhiệt dung riêng của nước, 𝑇1 và 𝑇2 lần lượt là nhiệt độ trước và sau bộ trao đổi nhiệt. Công suất nhiệt được lấy từ dòng nước là:\n𝑃𝑛 =𝑚̇ 𝑐(𝑇1 −𝑇2 ). Nếu hiệu suất chuyển đổi nhiệt năng thu được thành điện năng tại máy phát là 𝜂, công suất điện của máy phát bằng 𝜂𝑃𝑛 . Gọi 𝑃𝑝 là tổng công suất điện tiêu thụ của các thiết bị phụ trợ, công suất điện thực đưa ra lưới được xác định theo công thức:\n𝑃𝑙 =𝜂𝑃𝑛 −𝑃𝑝 .\nMột nhóm kĩ sư khảo sát ba phương án khai thác địa nhiệt với các thông số giả định trong bảng. Mọi thông số được xem là không đổi trong thời gian vận hành mỗi ngày. Ngoài thời gian vận hành, hệ thống không phát điện và không tiêu thụ điện phụ trợ. Bỏ qua tổn thất điện năng trên đường truyền từ nhà máy đến điểm đấu nối.\nSố liệu bảng và các điều kiện vận hành do người biên soạn giả định. Các phương án A, B, C không đại diện cho những dự án địa nhiệt cụ thể tại Việt Nam.\n[Bảng 2: Các thông số giả định của ba phương án phát điện địa nhiệt — Phương án A: lưu lượng ṁ = 12 kg/s, c = 4,0 kJ/(kg·K), T1 = 150 °C, T2 = 90 °C, hiệu suất phát điện η = 12%, công suất phụ trợ Pp = 40 kW, thời gian vận hành mỗi ngày t = 20 h. Phương án B: ṁ = 16 kg/s, c = 4,0 kJ/(kg·K), T1 = 140 °C, T2 = 95 °C, η = 14%, Pp = 55 kW, t = 18 h. Phương án C: ṁ = 10 kg/s, c = 4,0 kJ/(kg·K), T1 = 170 °C, T2 = 95 °C, η = 15%, Pp = 65 kW, t = 16 h.] Nguồn tham khảo: Tia Sáng: “Năng lượng địa nhiệt: Lựa chọn của Việt Nam?” (3/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "Phương án A",
+    "Phương án B",
+    "Phương án C",
+    "Cả ba phương án bằng nhau"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét lượng điện năng thực đưa ra lưới tính trên mỗi tấn nước địa nhiệt được đưa qua bộ trao đổi nhiệt. Phương án có giá trị lớn nhất cung cấp lượng điện trên mỗi tấn nước cao hơn phương án có giá trị nhỏ nhất khoảng bao nhiêu phần trăm?",
+   "code": "DRIVE50DE21KHOAHOC-Q10",
+   "passage": "KHAI THÁC ĐIỆN ĐỊA NHIỆT BẰNG CHU TRÌNH NHỊ PHÂN Bên dưới bề mặt Trái Đất tồn tại những nguồn nhiệt có thể được khai thác để cung cấp năng lượng cho con người. Tại các khu vực có điều kiện địa chất thích hợp, nước nóng dưới lòng đất được đưa lên bề mặt để phục vụ sản xuất hoặc phát điện. Tuy nhiên, khả năng xây dựng một nhà máy điện địa nhiệt không chỉ phụ thuộc vào nhiệt độ của nguồn nước mà còn phụ thuộc vào lưu lượng khai thác, đặc điểm địa chất và chi phí vận hành.\nĐối với những nguồn địa nhiệt có nhiệt độ chưa đủ cao để sử dụng công nghệ hơi nước trực tiếp một cách hiệu quả, chu trình nhị phân là một hướng tiếp cận phù hợp. Trong chu trình này, nước địa nhiệt truyền nhiệt cho một môi chất thứ cấp có nhiệt độ sôi thấp. Hơi của môi chất làm quay tuabin nối với máy phát điện. Sau khi đi qua tuabin, môi chất được làm lạnh để ngưng tụ và tiếp tục thực hiện chu trình.\nNước địa nhiệt sau khi truyền nhiệt có thể được đưa trở lại lòng đất. Việc hoàn trả nước góp phần duy trì nguồn tài nguyên và hạn chế suy giảm áp suất của bồn địa nhiệt. Trong thực tế, các máy bơm và thiết bị phụ trợ cũng tiêu thụ điện, vì vậy công suất điện đưa ra lưới nhỏ hơn công suất điện do máy phát tạo ra.\nGọi 𝑚̇ là lưu lượng khối lượng của nước địa nhiệt, 𝑐 là nhiệt dung riêng của nước, 𝑇1 và 𝑇2 lần lượt là nhiệt độ trước và sau bộ trao đổi nhiệt. Công suất nhiệt được lấy từ dòng nước là:\n𝑃𝑛 =𝑚̇ 𝑐(𝑇1 −𝑇2 ). Nếu hiệu suất chuyển đổi nhiệt năng thu được thành điện năng tại máy phát là 𝜂, công suất điện của máy phát bằng 𝜂𝑃𝑛 . Gọi 𝑃𝑝 là tổng công suất điện tiêu thụ của các thiết bị phụ trợ, công suất điện thực đưa ra lưới được xác định theo công thức:\n𝑃𝑙 =𝜂𝑃𝑛 −𝑃𝑝 .\nMột nhóm kĩ sư khảo sát ba phương án khai thác địa nhiệt với các thông số giả định trong bảng. Mọi thông số được xem là không đổi trong thời gian vận hành mỗi ngày. Ngoài thời gian vận hành, hệ thống không phát điện và không tiêu thụ điện phụ trợ. Bỏ qua tổn thất điện năng trên đường truyền từ nhà máy đến điểm đấu nối.\nSố liệu bảng và các điều kiện vận hành do người biên soạn giả định. Các phương án A, B, C không đại diện cho những dự án địa nhiệt cụ thể tại Việt Nam.\n[Bảng 2: Các thông số giả định của ba phương án phát điện địa nhiệt — Phương án A: lưu lượng ṁ = 12 kg/s, c = 4,0 kJ/(kg·K), T1 = 150 °C, T2 = 90 °C, hiệu suất phát điện η = 12%, công suất phụ trợ Pp = 40 kW, thời gian vận hành mỗi ngày t = 20 h. Phương án B: ṁ = 16 kg/s, c = 4,0 kJ/(kg·K), T1 = 140 °C, T2 = 95 °C, η = 14%, Pp = 55 kW, t = 18 h. Phương án C: ṁ = 10 kg/s, c = 4,0 kJ/(kg·K), T1 = 170 °C, T2 = 95 °C, η = 15%, Pp = 65 kW, t = 16 h.] Nguồn tham khảo: Tia Sáng: “Năng lượng địa nhiệt: Lựa chọn của Việt Nam?” (3/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "43,3%"
+    },
+    {
+     "label": "B",
+     "text": "76,9%"
+    },
+    {
+     "label": "C",
+     "text": "56,8%"
+    },
+    {
+     "label": "D",
+     "text": "25,0%"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nhận định nào sau đây phản ánh chính xác nhất ý nghĩa của việc duy trì plasma ở nhiệt độ cao trong thời gian dài?",
+   "code": "DRIVE50DE21KHOAHOC-Q11",
+   "passage": "DUY TRÌ PLASMA NHIỆT ĐỘ CAO VÀ CÂN BẰNG NĂNG LƯỢNG TRONG THIẾT BỊ NHIỆT HẠCH Tháng 5 năm 2024, thiết bị nghiên cứu nhiệt hạch WEST tại Pháp đã duy trì plasma ở nhiệt độ khoảng năm mươi triệu độ C trong sáu phút. Thành tựu này có ý nghĩa đối với nghiên cứu khả năng vận hành plasma trong thời gian dài và đánh giá độ bền của các vật liệu tiếp xúc với môi trường nhiệt độ cao.\nTrong thiết bị dạng tokamak, plasma được kiểm soát bằng từ trường nhằm hạn chế tiếp xúc trực tiếp với thành buồng. Tuy nhiên, một phần năng lượng vẫn truyền từ plasma tới các bộ phận xung quanh. Vật liệu vonfram được sử dụng tại WEST để nghiên cứu khả năng chịu tải nhiệt. Việc duy trì plasma lâu hơn không đồng nghĩa thiết bị đã tạo ra điện năng thương mại hoặc đạt cân bằng năng lượng có lợi.\nXét một thiết bị nghiên cứu giả định chỉ khảo sát quá trình gia nhiệt và duy trì plasma, không tính năng lượng giải phóng từ phản ứng nhiệt hạch. Hệ thống gia nhiệt tiêu thụ công suất điện 𝑃𝑔 . Một phần điện năng được plasma hấp thụ với hiệu suất 𝜂𝑔 . Trong giai đoạn\nduy trì ổn định, tỉ lệ 𝑓 của công suất plasma hấp thụ được truyền tới hệ thống nước làm mát.\n𝑃𝑛 =𝑓𝜂𝑔 𝑃𝑔 .\nGọi 𝑚̇ là lưu lượng khối lượng nước làm mát và 𝑐 là nhiệt dung riêng của nước. Khi nhiệt độ nước đầu ra ổn định, độ tăng nhiệt độ của nước được xác định từ phương trình cân bằng nhiệt: 𝑃𝑛 𝛥𝑇= . 𝑚̇𝑐 Mỗi chu trình gồm một giai đoạn duy trì plasma kéo dài 𝑡𝑝 và một giai đoạn nghỉ bắt buộc kéo dài 𝑡𝑟 . Công suất điện phụ trợ trong giai đoạn duy trì là 𝑃𝑎 , còn công suất điện trong giai đoạn nghỉ là 𝑃𝑟 . Tổng điện năng tiêu thụ trong một chu trình bằng:\n𝐸=(𝑃𝑔 +𝑃𝑎 )𝑡𝑝 +𝑃𝑟 𝑡𝑟 . Trong mô hình, nước chỉ nhận nhiệt trong giai đoạn duy trì plasma; toàn bộ nhiệt lượng còn lại được thải qua những đường khác. Ba chế độ vận hành được khảo sát với các thông số không đổi trong từng giai đoạn. Các chu trình có thể nối tiếp nhau và được xem là độc lập. Khi so sánh hoặc phối hợp các chế độ, chỉ sử dụng chu trình hoàn chỉnh, bao gồm cả thời gian nghỉ cuối cùng.\nTên bài, ngày đăng và đường dẫn đã được đối chiếu trực tiếp với bài báo Tia Sáng. Toàn bộ số liệu bảng, mô hình cân bằng nhiệt, công suất điện và các điều kiện tối ưu do người biên soạn giả định. Đây không phải thông số vận hành thực tế của WEST và không mô tả quá trình phát điện từ phản ứng nhiệt hạch.\n[Bảng 3: Các thông số giả định của thiết bị nghiên cứu plasma và hệ thống nước làm mát — Chế độ A: công suất điện gia nhiệt Pg = 5 MW, hiệu suất gia nhiệt ηg = 80%, tỉ lệ nhiệt truyền tới nước f = 75%, công suất điện phụ trợ Pa = 2 MW, công suất điện trong giai đoạn nghỉ Pr = 0,5 MW, thời gian duy trì plasma tp = 5 min, thời gian nghỉ tr = 1 min, lưu lượng nước làm mát ṁ = 45 kg/s, c = 4 kJ/(kg·K), độ tăng nhiệt độ nước tối đa cho phép 20 K, thời gian khảo sát liên tục ở câu 13 là 24 min, lưu lượng nước thay thế khi khảo sát chế độ C: không áp dụng, số chu trình trong bài toán tối ưu 3, tổng thời gian duy trì plasma tối thiểu khi tối ưu 15 min, tổng nhiệt lượng nước cần tiếp nhận tối thiểu khi tối ưu 3400 MJ. Chế độ B: Pg = 8 MW, ηg = 75%, f = 80%, Pa = 1 MW, Pr = 0,5 MW, tp = 6 min, tr = 2 min, ṁ = 65 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng thay thế: không áp dụng, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ. Chế độ C: Pg = 6 MW, ηg = 75%, f = 80%, Pa = 1,5 MW, Pr = 0,5 MW, tp = 4 min, tr = 1 min, ṁ = 50 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng nước thay thế khi khảo sát chế độ C là 40 kg/s, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ.] Nguồn tham khảo: Tia Sáng: “Lò phản ứng nhiệt hạch tại Pháp thiết lập kỷ lục mới” (11/5/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thời gian duy trì plasma càng dài thì thiết bị chắc chắn càng tạo ra nhiều điện năng thương mại."
+    },
+    {
+     "label": "B",
+     "text": "Khi sử dụng từ trường để kiểm soát plasma, mọi quá trình truyền nhiệt tới thành buồng đều bị loại bỏ."
+    },
+    {
+     "label": "C",
+     "text": "Duy trì plasma lâu hơn giúp nghiên cứu khả năng vận hành và độ bền vật liệu, nhưng chưa đủ để kết luận thiết bị đạt cân bằng năng lượng có lợi."
+    },
+    {
+     "label": "D",
+     "text": "Việc sử dụng vonfram giúp thiết bị không cần hệ thống làm mát trong quá trình duy trì plasma."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong giai đoạn duy trì plasma ở chế độ B, độ tăng nhiệt độ của nước khi đi qua hệ thống làm mát gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q12",
+   "passage": "DUY TRÌ PLASMA NHIỆT ĐỘ CAO VÀ CÂN BẰNG NĂNG LƯỢNG TRONG THIẾT BỊ NHIỆT HẠCH Tháng 5 năm 2024, thiết bị nghiên cứu nhiệt hạch WEST tại Pháp đã duy trì plasma ở nhiệt độ khoảng năm mươi triệu độ C trong sáu phút. Thành tựu này có ý nghĩa đối với nghiên cứu khả năng vận hành plasma trong thời gian dài và đánh giá độ bền của các vật liệu tiếp xúc với môi trường nhiệt độ cao.\nTrong thiết bị dạng tokamak, plasma được kiểm soát bằng từ trường nhằm hạn chế tiếp xúc trực tiếp với thành buồng. Tuy nhiên, một phần năng lượng vẫn truyền từ plasma tới các bộ phận xung quanh. Vật liệu vonfram được sử dụng tại WEST để nghiên cứu khả năng chịu tải nhiệt. Việc duy trì plasma lâu hơn không đồng nghĩa thiết bị đã tạo ra điện năng thương mại hoặc đạt cân bằng năng lượng có lợi.\nXét một thiết bị nghiên cứu giả định chỉ khảo sát quá trình gia nhiệt và duy trì plasma, không tính năng lượng giải phóng từ phản ứng nhiệt hạch. Hệ thống gia nhiệt tiêu thụ công suất điện 𝑃𝑔 . Một phần điện năng được plasma hấp thụ với hiệu suất 𝜂𝑔 . Trong giai đoạn\nduy trì ổn định, tỉ lệ 𝑓 của công suất plasma hấp thụ được truyền tới hệ thống nước làm mát.\n𝑃𝑛 =𝑓𝜂𝑔 𝑃𝑔 .\nGọi 𝑚̇ là lưu lượng khối lượng nước làm mát và 𝑐 là nhiệt dung riêng của nước. Khi nhiệt độ nước đầu ra ổn định, độ tăng nhiệt độ của nước được xác định từ phương trình cân bằng nhiệt: 𝑃𝑛 𝛥𝑇= . 𝑚̇𝑐 Mỗi chu trình gồm một giai đoạn duy trì plasma kéo dài 𝑡𝑝 và một giai đoạn nghỉ bắt buộc kéo dài 𝑡𝑟 . Công suất điện phụ trợ trong giai đoạn duy trì là 𝑃𝑎 , còn công suất điện trong giai đoạn nghỉ là 𝑃𝑟 . Tổng điện năng tiêu thụ trong một chu trình bằng:\n𝐸=(𝑃𝑔 +𝑃𝑎 )𝑡𝑝 +𝑃𝑟 𝑡𝑟 . Trong mô hình, nước chỉ nhận nhiệt trong giai đoạn duy trì plasma; toàn bộ nhiệt lượng còn lại được thải qua những đường khác. Ba chế độ vận hành được khảo sát với các thông số không đổi trong từng giai đoạn. Các chu trình có thể nối tiếp nhau và được xem là độc lập. Khi so sánh hoặc phối hợp các chế độ, chỉ sử dụng chu trình hoàn chỉnh, bao gồm cả thời gian nghỉ cuối cùng.\nTên bài, ngày đăng và đường dẫn đã được đối chiếu trực tiếp với bài báo Tia Sáng. Toàn bộ số liệu bảng, mô hình cân bằng nhiệt, công suất điện và các điều kiện tối ưu do người biên soạn giả định. Đây không phải thông số vận hành thực tế của WEST và không mô tả quá trình phát điện từ phản ứng nhiệt hạch.\n[Bảng 3: Các thông số giả định của thiết bị nghiên cứu plasma và hệ thống nước làm mát — Chế độ A: công suất điện gia nhiệt Pg = 5 MW, hiệu suất gia nhiệt ηg = 80%, tỉ lệ nhiệt truyền tới nước f = 75%, công suất điện phụ trợ Pa = 2 MW, công suất điện trong giai đoạn nghỉ Pr = 0,5 MW, thời gian duy trì plasma tp = 5 min, thời gian nghỉ tr = 1 min, lưu lượng nước làm mát ṁ = 45 kg/s, c = 4 kJ/(kg·K), độ tăng nhiệt độ nước tối đa cho phép 20 K, thời gian khảo sát liên tục ở câu 13 là 24 min, lưu lượng nước thay thế khi khảo sát chế độ C: không áp dụng, số chu trình trong bài toán tối ưu 3, tổng thời gian duy trì plasma tối thiểu khi tối ưu 15 min, tổng nhiệt lượng nước cần tiếp nhận tối thiểu khi tối ưu 3400 MJ. Chế độ B: Pg = 8 MW, ηg = 75%, f = 80%, Pa = 1 MW, Pr = 0,5 MW, tp = 6 min, tr = 2 min, ṁ = 65 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng thay thế: không áp dụng, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ. Chế độ C: Pg = 6 MW, ηg = 75%, f = 80%, Pa = 1,5 MW, Pr = 0,5 MW, tp = 4 min, tr = 1 min, ṁ = 50 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng nước thay thế khi khảo sát chế độ C là 40 kg/s, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ.] Nguồn tham khảo: Tia Sáng: “Lò phản ứng nhiệt hạch tại Pháp thiết lập kỷ lục mới” (11/5/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "23,08 K"
+    },
+    {
+     "label": "B",
+     "text": "24,62 K"
+    },
+    {
+     "label": "C",
+     "text": "30,77 K"
+    },
+    {
+     "label": "D",
+     "text": "18,46 K"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong hai đợt khảo sát riêng biệt có cùng tổng thời gian quy định ở bảng, thiết bị lần lượt chỉ vận hành theo chế độ A hoặc chỉ vận hành theo chế độ B.\nĐịnh nghĩa chỉ số thu nhận nhiệt K là tỉ số giữa tổng nhiệt lượng nước làm mát tiếp nhận và tổng điện năng thiết bị tiêu thụ trong toàn bộ đợt khảo sát, khi hai đại lượng năng lượng được biểu diễn cùng đơn vị.\nSo với chế độ A, chỉ số K của chế độ B lớn hơn khoảng bao nhiêu phần trăm? Làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE21KHOAHOC-Q13",
+   "passage": "DUY TRÌ PLASMA NHIỆT ĐỘ CAO VÀ CÂN BẰNG NĂNG LƯỢNG TRONG THIẾT BỊ NHIỆT HẠCH Tháng 5 năm 2024, thiết bị nghiên cứu nhiệt hạch WEST tại Pháp đã duy trì plasma ở nhiệt độ khoảng năm mươi triệu độ C trong sáu phút. Thành tựu này có ý nghĩa đối với nghiên cứu khả năng vận hành plasma trong thời gian dài và đánh giá độ bền của các vật liệu tiếp xúc với môi trường nhiệt độ cao.\nTrong thiết bị dạng tokamak, plasma được kiểm soát bằng từ trường nhằm hạn chế tiếp xúc trực tiếp với thành buồng. Tuy nhiên, một phần năng lượng vẫn truyền từ plasma tới các bộ phận xung quanh. Vật liệu vonfram được sử dụng tại WEST để nghiên cứu khả năng chịu tải nhiệt. Việc duy trì plasma lâu hơn không đồng nghĩa thiết bị đã tạo ra điện năng thương mại hoặc đạt cân bằng năng lượng có lợi.\nXét một thiết bị nghiên cứu giả định chỉ khảo sát quá trình gia nhiệt và duy trì plasma, không tính năng lượng giải phóng từ phản ứng nhiệt hạch. Hệ thống gia nhiệt tiêu thụ công suất điện 𝑃𝑔 . Một phần điện năng được plasma hấp thụ với hiệu suất 𝜂𝑔 . Trong giai đoạn\nduy trì ổn định, tỉ lệ 𝑓 của công suất plasma hấp thụ được truyền tới hệ thống nước làm mát.\n𝑃𝑛 =𝑓𝜂𝑔 𝑃𝑔 .\nGọi 𝑚̇ là lưu lượng khối lượng nước làm mát và 𝑐 là nhiệt dung riêng của nước. Khi nhiệt độ nước đầu ra ổn định, độ tăng nhiệt độ của nước được xác định từ phương trình cân bằng nhiệt: 𝑃𝑛 𝛥𝑇= . 𝑚̇𝑐 Mỗi chu trình gồm một giai đoạn duy trì plasma kéo dài 𝑡𝑝 và một giai đoạn nghỉ bắt buộc kéo dài 𝑡𝑟 . Công suất điện phụ trợ trong giai đoạn duy trì là 𝑃𝑎 , còn công suất điện trong giai đoạn nghỉ là 𝑃𝑟 . Tổng điện năng tiêu thụ trong một chu trình bằng:\n𝐸=(𝑃𝑔 +𝑃𝑎 )𝑡𝑝 +𝑃𝑟 𝑡𝑟 . Trong mô hình, nước chỉ nhận nhiệt trong giai đoạn duy trì plasma; toàn bộ nhiệt lượng còn lại được thải qua những đường khác. Ba chế độ vận hành được khảo sát với các thông số không đổi trong từng giai đoạn. Các chu trình có thể nối tiếp nhau và được xem là độc lập. Khi so sánh hoặc phối hợp các chế độ, chỉ sử dụng chu trình hoàn chỉnh, bao gồm cả thời gian nghỉ cuối cùng.\nTên bài, ngày đăng và đường dẫn đã được đối chiếu trực tiếp với bài báo Tia Sáng. Toàn bộ số liệu bảng, mô hình cân bằng nhiệt, công suất điện và các điều kiện tối ưu do người biên soạn giả định. Đây không phải thông số vận hành thực tế của WEST và không mô tả quá trình phát điện từ phản ứng nhiệt hạch.\n[Bảng 3: Các thông số giả định của thiết bị nghiên cứu plasma và hệ thống nước làm mát — Chế độ A: công suất điện gia nhiệt Pg = 5 MW, hiệu suất gia nhiệt ηg = 80%, tỉ lệ nhiệt truyền tới nước f = 75%, công suất điện phụ trợ Pa = 2 MW, công suất điện trong giai đoạn nghỉ Pr = 0,5 MW, thời gian duy trì plasma tp = 5 min, thời gian nghỉ tr = 1 min, lưu lượng nước làm mát ṁ = 45 kg/s, c = 4 kJ/(kg·K), độ tăng nhiệt độ nước tối đa cho phép 20 K, thời gian khảo sát liên tục ở câu 13 là 24 min, lưu lượng nước thay thế khi khảo sát chế độ C: không áp dụng, số chu trình trong bài toán tối ưu 3, tổng thời gian duy trì plasma tối thiểu khi tối ưu 15 min, tổng nhiệt lượng nước cần tiếp nhận tối thiểu khi tối ưu 3400 MJ. Chế độ B: Pg = 8 MW, ηg = 75%, f = 80%, Pa = 1 MW, Pr = 0,5 MW, tp = 6 min, tr = 2 min, ṁ = 65 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng thay thế: không áp dụng, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ. Chế độ C: Pg = 6 MW, ηg = 75%, f = 80%, Pa = 1,5 MW, Pr = 0,5 MW, tp = 4 min, tr = 1 min, ṁ = 50 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng nước thay thế khi khảo sát chế độ C là 40 kg/s, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ.] Nguồn tham khảo: Tia Sáng: “Lò phản ứng nhiệt hạch tại Pháp thiết lập kỷ lục mới” (11/5/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "23,93%"
+    },
+    {
+     "label": "B",
+     "text": "44,00%"
+    },
+    {
+     "label": "C",
+     "text": "16,20%"
+    },
+    {
+     "label": "D",
+     "text": "15,98%"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhóm nghiên cứu đánh giá tải nhiệt của hệ thống làm mát và khả năng điều chỉnh lưu lượng nước ở các chế độ vận hành. Mọi thông số không được nêu là thay đổi đều giữ nguyên theo bảng.\nHãy xác định tính đúng hoặc sai của các nhận định sau. Không làm tròn các kết quả trung gian.",
+   "code": "DRIVE50DE21KHOAHOC-Q14",
+   "passage": "DUY TRÌ PLASMA NHIỆT ĐỘ CAO VÀ CÂN BẰNG NĂNG LƯỢNG TRONG THIẾT BỊ NHIỆT HẠCH Tháng 5 năm 2024, thiết bị nghiên cứu nhiệt hạch WEST tại Pháp đã duy trì plasma ở nhiệt độ khoảng năm mươi triệu độ C trong sáu phút. Thành tựu này có ý nghĩa đối với nghiên cứu khả năng vận hành plasma trong thời gian dài và đánh giá độ bền của các vật liệu tiếp xúc với môi trường nhiệt độ cao.\nTrong thiết bị dạng tokamak, plasma được kiểm soát bằng từ trường nhằm hạn chế tiếp xúc trực tiếp với thành buồng. Tuy nhiên, một phần năng lượng vẫn truyền từ plasma tới các bộ phận xung quanh. Vật liệu vonfram được sử dụng tại WEST để nghiên cứu khả năng chịu tải nhiệt. Việc duy trì plasma lâu hơn không đồng nghĩa thiết bị đã tạo ra điện năng thương mại hoặc đạt cân bằng năng lượng có lợi.\nXét một thiết bị nghiên cứu giả định chỉ khảo sát quá trình gia nhiệt và duy trì plasma, không tính năng lượng giải phóng từ phản ứng nhiệt hạch. Hệ thống gia nhiệt tiêu thụ công suất điện 𝑃𝑔 . Một phần điện năng được plasma hấp thụ với hiệu suất 𝜂𝑔 . Trong giai đoạn\nduy trì ổn định, tỉ lệ 𝑓 của công suất plasma hấp thụ được truyền tới hệ thống nước làm mát.\n𝑃𝑛 =𝑓𝜂𝑔 𝑃𝑔 .\nGọi 𝑚̇ là lưu lượng khối lượng nước làm mát và 𝑐 là nhiệt dung riêng của nước. Khi nhiệt độ nước đầu ra ổn định, độ tăng nhiệt độ của nước được xác định từ phương trình cân bằng nhiệt: 𝑃𝑛 𝛥𝑇= . 𝑚̇𝑐 Mỗi chu trình gồm một giai đoạn duy trì plasma kéo dài 𝑡𝑝 và một giai đoạn nghỉ bắt buộc kéo dài 𝑡𝑟 . Công suất điện phụ trợ trong giai đoạn duy trì là 𝑃𝑎 , còn công suất điện trong giai đoạn nghỉ là 𝑃𝑟 . Tổng điện năng tiêu thụ trong một chu trình bằng:\n𝐸=(𝑃𝑔 +𝑃𝑎 )𝑡𝑝 +𝑃𝑟 𝑡𝑟 . Trong mô hình, nước chỉ nhận nhiệt trong giai đoạn duy trì plasma; toàn bộ nhiệt lượng còn lại được thải qua những đường khác. Ba chế độ vận hành được khảo sát với các thông số không đổi trong từng giai đoạn. Các chu trình có thể nối tiếp nhau và được xem là độc lập. Khi so sánh hoặc phối hợp các chế độ, chỉ sử dụng chu trình hoàn chỉnh, bao gồm cả thời gian nghỉ cuối cùng.\nTên bài, ngày đăng và đường dẫn đã được đối chiếu trực tiếp với bài báo Tia Sáng. Toàn bộ số liệu bảng, mô hình cân bằng nhiệt, công suất điện và các điều kiện tối ưu do người biên soạn giả định. Đây không phải thông số vận hành thực tế của WEST và không mô tả quá trình phát điện từ phản ứng nhiệt hạch.\n[Bảng 3: Các thông số giả định của thiết bị nghiên cứu plasma và hệ thống nước làm mát — Chế độ A: công suất điện gia nhiệt Pg = 5 MW, hiệu suất gia nhiệt ηg = 80%, tỉ lệ nhiệt truyền tới nước f = 75%, công suất điện phụ trợ Pa = 2 MW, công suất điện trong giai đoạn nghỉ Pr = 0,5 MW, thời gian duy trì plasma tp = 5 min, thời gian nghỉ tr = 1 min, lưu lượng nước làm mát ṁ = 45 kg/s, c = 4 kJ/(kg·K), độ tăng nhiệt độ nước tối đa cho phép 20 K, thời gian khảo sát liên tục ở câu 13 là 24 min, lưu lượng nước thay thế khi khảo sát chế độ C: không áp dụng, số chu trình trong bài toán tối ưu 3, tổng thời gian duy trì plasma tối thiểu khi tối ưu 15 min, tổng nhiệt lượng nước cần tiếp nhận tối thiểu khi tối ưu 3400 MJ. Chế độ B: Pg = 8 MW, ηg = 75%, f = 80%, Pa = 1 MW, Pr = 0,5 MW, tp = 6 min, tr = 2 min, ṁ = 65 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng thay thế: không áp dụng, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ. Chế độ C: Pg = 6 MW, ηg = 75%, f = 80%, Pa = 1,5 MW, Pr = 0,5 MW, tp = 4 min, tr = 1 min, ṁ = 50 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng nước thay thế khi khảo sát chế độ C là 40 kg/s, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ.] Nguồn tham khảo: Tia Sáng: “Lò phản ứng nhiệt hạch tại Pháp thiết lập kỷ lục mới” (11/5/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong một chu trình hoàn chỉnh của chế độ B, khối lượng nước đi qua vùng tiếp nhận nhiệt trong giai đoạn duy trì plasma là 23400 kg và nhiệt lượng nước tiếp nhận bằng 1728 MJ.",
+    "Khi giảm lưu lượng nước của chế độ C xuống mức thay thế trong bảng, độ tăng nhiệt độ của nước vẫn không vượt quá giới hạn cho phép.",
+    "Để chế độ C không vượt quá giới hạn tăng nhiệt độ của nước, lưu lượng nước tối thiểu cần thiết bằng 45 kg/s, tương ứng giảm tối đa 10% so với lưu lượng ban đầu.",
+    "Nếu giữ nguyên lưu lượng nước ban đầu của chế độ A và tăng công suất điện gia nhiệt tới mức lớn nhất mà hệ thống làm mát cho phép, đồng thời giữ nguyên các hiệu suất và công suất phụ trợ, chỉ số thu nhận nhiệt của chế độ A đạt đúng 50%."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu cần thực hiện đúng số chu trình quy định trong bài toán tối ưu ở bảng. Mỗi chu trình có thể lựa chọn độc lập một trong ba chế độ A, B hoặc C và phải bao gồm đầy đủ giai đoạn duy trì plasma và giai đoạn nghỉ.\nTổng thời gian duy trì plasma và tổng nhiệt lượng nước tiếp nhận phải đồng thời đạt ít nhất các mức yêu cầu trong bảng. Mọi chu trình đều sử dụng lưu lượng nước ban đầu của chế độ tương ứng và phải bảo đảm giới hạn tăng nhiệt độ của nước.\nPhương án nào đáp ứng đầy đủ các yêu cầu và có tổng điện năng tiêu thụ nhỏ nhất? Làm tròn điện năng đến ba chữ số thập phân theo đơn vị megawatt giờ.",
+   "code": "DRIVE50DE21KHOAHOC-Q15",
+   "passage": "DUY TRÌ PLASMA NHIỆT ĐỘ CAO VÀ CÂN BẰNG NĂNG LƯỢNG TRONG THIẾT BỊ NHIỆT HẠCH Tháng 5 năm 2024, thiết bị nghiên cứu nhiệt hạch WEST tại Pháp đã duy trì plasma ở nhiệt độ khoảng năm mươi triệu độ C trong sáu phút. Thành tựu này có ý nghĩa đối với nghiên cứu khả năng vận hành plasma trong thời gian dài và đánh giá độ bền của các vật liệu tiếp xúc với môi trường nhiệt độ cao.\nTrong thiết bị dạng tokamak, plasma được kiểm soát bằng từ trường nhằm hạn chế tiếp xúc trực tiếp với thành buồng. Tuy nhiên, một phần năng lượng vẫn truyền từ plasma tới các bộ phận xung quanh. Vật liệu vonfram được sử dụng tại WEST để nghiên cứu khả năng chịu tải nhiệt. Việc duy trì plasma lâu hơn không đồng nghĩa thiết bị đã tạo ra điện năng thương mại hoặc đạt cân bằng năng lượng có lợi.\nXét một thiết bị nghiên cứu giả định chỉ khảo sát quá trình gia nhiệt và duy trì plasma, không tính năng lượng giải phóng từ phản ứng nhiệt hạch. Hệ thống gia nhiệt tiêu thụ công suất điện 𝑃𝑔 . Một phần điện năng được plasma hấp thụ với hiệu suất 𝜂𝑔 . Trong giai đoạn\nduy trì ổn định, tỉ lệ 𝑓 của công suất plasma hấp thụ được truyền tới hệ thống nước làm mát.\n𝑃𝑛 =𝑓𝜂𝑔 𝑃𝑔 .\nGọi 𝑚̇ là lưu lượng khối lượng nước làm mát và 𝑐 là nhiệt dung riêng của nước. Khi nhiệt độ nước đầu ra ổn định, độ tăng nhiệt độ của nước được xác định từ phương trình cân bằng nhiệt: 𝑃𝑛 𝛥𝑇= . 𝑚̇𝑐 Mỗi chu trình gồm một giai đoạn duy trì plasma kéo dài 𝑡𝑝 và một giai đoạn nghỉ bắt buộc kéo dài 𝑡𝑟 . Công suất điện phụ trợ trong giai đoạn duy trì là 𝑃𝑎 , còn công suất điện trong giai đoạn nghỉ là 𝑃𝑟 . Tổng điện năng tiêu thụ trong một chu trình bằng:\n𝐸=(𝑃𝑔 +𝑃𝑎 )𝑡𝑝 +𝑃𝑟 𝑡𝑟 . Trong mô hình, nước chỉ nhận nhiệt trong giai đoạn duy trì plasma; toàn bộ nhiệt lượng còn lại được thải qua những đường khác. Ba chế độ vận hành được khảo sát với các thông số không đổi trong từng giai đoạn. Các chu trình có thể nối tiếp nhau và được xem là độc lập. Khi so sánh hoặc phối hợp các chế độ, chỉ sử dụng chu trình hoàn chỉnh, bao gồm cả thời gian nghỉ cuối cùng.\nTên bài, ngày đăng và đường dẫn đã được đối chiếu trực tiếp với bài báo Tia Sáng. Toàn bộ số liệu bảng, mô hình cân bằng nhiệt, công suất điện và các điều kiện tối ưu do người biên soạn giả định. Đây không phải thông số vận hành thực tế của WEST và không mô tả quá trình phát điện từ phản ứng nhiệt hạch.\n[Bảng 3: Các thông số giả định của thiết bị nghiên cứu plasma và hệ thống nước làm mát — Chế độ A: công suất điện gia nhiệt Pg = 5 MW, hiệu suất gia nhiệt ηg = 80%, tỉ lệ nhiệt truyền tới nước f = 75%, công suất điện phụ trợ Pa = 2 MW, công suất điện trong giai đoạn nghỉ Pr = 0,5 MW, thời gian duy trì plasma tp = 5 min, thời gian nghỉ tr = 1 min, lưu lượng nước làm mát ṁ = 45 kg/s, c = 4 kJ/(kg·K), độ tăng nhiệt độ nước tối đa cho phép 20 K, thời gian khảo sát liên tục ở câu 13 là 24 min, lưu lượng nước thay thế khi khảo sát chế độ C: không áp dụng, số chu trình trong bài toán tối ưu 3, tổng thời gian duy trì plasma tối thiểu khi tối ưu 15 min, tổng nhiệt lượng nước cần tiếp nhận tối thiểu khi tối ưu 3400 MJ. Chế độ B: Pg = 8 MW, ηg = 75%, f = 80%, Pa = 1 MW, Pr = 0,5 MW, tp = 6 min, tr = 2 min, ṁ = 65 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng thay thế: không áp dụng, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ. Chế độ C: Pg = 6 MW, ηg = 75%, f = 80%, Pa = 1,5 MW, Pr = 0,5 MW, tp = 4 min, tr = 1 min, ṁ = 50 kg/s, c = 4 kJ/(kg·K), giới hạn tăng nhiệt độ 20 K, thời gian khảo sát 24 min, lưu lượng nước thay thế khi khảo sát chế độ C là 40 kg/s, số chu trình tối ưu 3, duy trì tối thiểu 15 min, nhiệt lượng tối thiểu 3400 MJ.] Nguồn tham khảo: Tia Sáng: “Lò phản ứng nhiệt hạch tại Pháp thiết lập kỷ lục mới” (11/5/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ba chu trình A, tiêu thụ 1,775 MWh."
+    },
+    {
+     "label": "B",
+     "text": "Một chu trình B và hai chu trình A, tiêu thụ 2,100 MWh."
+    },
+    {
+     "label": "C",
+     "text": "Một chu trình B và hai chu trình C, tiêu thụ 1,933 MWh."
+    },
+    {
+     "label": "D",
+     "text": "Một chu trình A, một chu trình B và một chu trình C, tiêu thụ 2,017 MWh."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào Bảng 1, mẫu nào có tổng nồng độ ba nguyên tố vi lượng Cu, Zn và Mo lớn nhất?",
+   "code": "DRIVE50DE21KHOAHOC-Q16",
+   "passage": "LÀM CHỦ CÔNG NGHỆ SẢN XUẤT PHÂN BÓN LÁ HỮU CƠ ĐẤT HIẾM BỔ SUNG NANO VI LƯỢNG Phân bón lá là loại phân bón được cung cấp trực tiếp cho cây trồng thông qua bề mặt lá. So với việc chỉ bổ sung chất dinh dưỡng qua đất, phương pháp này có thể giúp cây hấp thụ một số nguyên tố vi lượng thuận lợi hơn trong những điều kiện canh tác nhất định. Tuy nhiên, nếu sử dụng không phù hợp, phân bón có thể gây dư thừa nguyên tố dinh dưỡng hoặc làm tăng chi phí sản xuất.\nTheo bài viết trên Tia Sáng ngày 19/09/2024, các nhà khoa học thuộc Viện Khoa học Vật liệu, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã hoàn thiện quy trình sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng, có tên gọi Nano-REM. Công nghệ này là kết quả của đề tài nghiên cứu do ThS. Nguyễn Thị Hà Chi làm chủ nhiệm.\nSản phẩm Nano-REM có dạng lỏng, kết hợp các phức chất hữu cơ của nguyên tố đất hiếm với một số nguyên tố vi lượng được đưa vào dưới dạng nano. Các nguyên tố vi lượng được đề cập gồm đồng (Cu), bạc (Ag), kẽm (Zn), calcium (Ca), molybdenum (Mo), boron (B) và silicon (Si). Việc sử dụng các nguyên tố ở dạng nano được kỳ vọng giúp giảm lượng phân bón cần thiết mà vẫn hỗ trợ sự phát triển của cây trồng.\nNhóm nghiên cứu đã chế tạo thành công thiết bị sản xuất có quy mô 250 L mỗi mẻ và đưa vào sản xuất thử nghiệm tổng cộng 5.025 L phân bón Nano-REM. Quy trình được đánh giá có độ ổn định cao và sẵn sàng cho sản xuất công nghiệp, chuyển giao và thương mại hóa.\nĐể xây dựng một mô hình tính toán đơn giản về khả năng tạo phức của nguyên tố đất hiếm, giả sử ion đất hiếm có điện tích 3+ kết hợp với một phối tử hữu cơ đơn hóa trị mang điện tích 1−. Phản ứng tạo phức được biểu diễn như sau:\nLn3+ +3L− ⇌LnL3 Mô hình này chỉ nhằm minh họa nguyên tắc trung hòa điện tích khi tạo phức, không khẳng định công thức hóa học cụ thể của phức chất trong sản phẩm Nano-REM.\nHàm lượng đất hiếm được tính theo phần trăm khối lượng phức chất hữu cơ. Khối lượng nguyên tố vi lượng được tính bằng nồng độ nhân với thể tích dung dịch.\n[Bảng 1: Thành phần và nồng độ các mẫu phân bón giả định — Mẫu P: thể tích dung dịch 250 L, nồng độ phức chất hữu cơ 3,5 g/L, Cu 120 mg/L, Zn 80 mg/L, Mo 20 mg/L, hàm lượng đất hiếm trong phức chất 20%. Mẫu Q: 250 L, 3,5 g/L, Cu 100 mg/L, Zn 100 mg/L, Mo 25 mg/L, đất hiếm 20%. Mẫu R: 250 L, 4,0 g/L, Cu 90 mg/L, Zn 60 mg/L, Mo 30 mg/L, đất hiếm 18%. Mẫu S: 250 L, 3,0 g/L, Cu 150 mg/L, Zn 50 mg/L, Mo 10 mg/L, đất hiếm 22%.] [Hình 1: biểu đồ cột so sánh hàm lượng đất hiếm trong phức chất của các mẫu: P = 20%, Q = 20%, R = 18%, S = 22%.] Nguồn tham khảo: Tia Sáng: Làm chủ công nghệ sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng – Minh Tú (19/09/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu P"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu Q"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu R"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu S"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa vào mô hình tạo phức trong ngữ liệu, kéo thả các phương án thích hợp vào chỗ trống.\nMột ion Ln3+ cần [[1]] phối tử L− để trung hòa điện tích. Công thức sản phẩm trung hòa là [[2]]; quá trình tạo sản phẩm này được gọi là [[3]].",
+   "code": "DRIVE50DE21KHOAHOC-Q17",
+   "passage": "LÀM CHỦ CÔNG NGHỆ SẢN XUẤT PHÂN BÓN LÁ HỮU CƠ ĐẤT HIẾM BỔ SUNG NANO VI LƯỢNG Phân bón lá là loại phân bón được cung cấp trực tiếp cho cây trồng thông qua bề mặt lá. So với việc chỉ bổ sung chất dinh dưỡng qua đất, phương pháp này có thể giúp cây hấp thụ một số nguyên tố vi lượng thuận lợi hơn trong những điều kiện canh tác nhất định. Tuy nhiên, nếu sử dụng không phù hợp, phân bón có thể gây dư thừa nguyên tố dinh dưỡng hoặc làm tăng chi phí sản xuất.\nTheo bài viết trên Tia Sáng ngày 19/09/2024, các nhà khoa học thuộc Viện Khoa học Vật liệu, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã hoàn thiện quy trình sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng, có tên gọi Nano-REM. Công nghệ này là kết quả của đề tài nghiên cứu do ThS. Nguyễn Thị Hà Chi làm chủ nhiệm.\nSản phẩm Nano-REM có dạng lỏng, kết hợp các phức chất hữu cơ của nguyên tố đất hiếm với một số nguyên tố vi lượng được đưa vào dưới dạng nano. Các nguyên tố vi lượng được đề cập gồm đồng (Cu), bạc (Ag), kẽm (Zn), calcium (Ca), molybdenum (Mo), boron (B) và silicon (Si). Việc sử dụng các nguyên tố ở dạng nano được kỳ vọng giúp giảm lượng phân bón cần thiết mà vẫn hỗ trợ sự phát triển của cây trồng.\nNhóm nghiên cứu đã chế tạo thành công thiết bị sản xuất có quy mô 250 L mỗi mẻ và đưa vào sản xuất thử nghiệm tổng cộng 5.025 L phân bón Nano-REM. Quy trình được đánh giá có độ ổn định cao và sẵn sàng cho sản xuất công nghiệp, chuyển giao và thương mại hóa.\nĐể xây dựng một mô hình tính toán đơn giản về khả năng tạo phức của nguyên tố đất hiếm, giả sử ion đất hiếm có điện tích 3+ kết hợp với một phối tử hữu cơ đơn hóa trị mang điện tích 1−. Phản ứng tạo phức được biểu diễn như sau:\nLn3+ +3L− ⇌LnL3 Mô hình này chỉ nhằm minh họa nguyên tắc trung hòa điện tích khi tạo phức, không khẳng định công thức hóa học cụ thể của phức chất trong sản phẩm Nano-REM.\nHàm lượng đất hiếm được tính theo phần trăm khối lượng phức chất hữu cơ. Khối lượng nguyên tố vi lượng được tính bằng nồng độ nhân với thể tích dung dịch.\n[Bảng 1: Thành phần và nồng độ các mẫu phân bón giả định — Mẫu P: thể tích dung dịch 250 L, nồng độ phức chất hữu cơ 3,5 g/L, Cu 120 mg/L, Zn 80 mg/L, Mo 20 mg/L, hàm lượng đất hiếm trong phức chất 20%. Mẫu Q: 250 L, 3,5 g/L, Cu 100 mg/L, Zn 100 mg/L, Mo 25 mg/L, đất hiếm 20%. Mẫu R: 250 L, 4,0 g/L, Cu 90 mg/L, Zn 60 mg/L, Mo 30 mg/L, đất hiếm 18%. Mẫu S: 250 L, 3,0 g/L, Cu 150 mg/L, Zn 50 mg/L, Mo 10 mg/L, đất hiếm 22%.] [Hình 1: biểu đồ cột so sánh hàm lượng đất hiếm trong phức chất của các mẫu: P = 20%, Q = 20%, R = 18%, S = 22%.] Nguồn tham khảo: Tia Sáng: Làm chủ công nghệ sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng – Minh Tú (19/09/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1",
+    "2",
+    "3",
+    "LnL2",
+    "LnL3",
+    "LnL4",
+    "tạo phức",
+    "oxi hóa"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 1, một mẻ mẫu P có thể tích 250 L. Tổng khối lượng Cu, Zn và Mo trong toàn bộ mẻ gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q18",
+   "passage": "LÀM CHỦ CÔNG NGHỆ SẢN XUẤT PHÂN BÓN LÁ HỮU CƠ ĐẤT HIẾM BỔ SUNG NANO VI LƯỢNG Phân bón lá là loại phân bón được cung cấp trực tiếp cho cây trồng thông qua bề mặt lá. So với việc chỉ bổ sung chất dinh dưỡng qua đất, phương pháp này có thể giúp cây hấp thụ một số nguyên tố vi lượng thuận lợi hơn trong những điều kiện canh tác nhất định. Tuy nhiên, nếu sử dụng không phù hợp, phân bón có thể gây dư thừa nguyên tố dinh dưỡng hoặc làm tăng chi phí sản xuất.\nTheo bài viết trên Tia Sáng ngày 19/09/2024, các nhà khoa học thuộc Viện Khoa học Vật liệu, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã hoàn thiện quy trình sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng, có tên gọi Nano-REM. Công nghệ này là kết quả của đề tài nghiên cứu do ThS. Nguyễn Thị Hà Chi làm chủ nhiệm.\nSản phẩm Nano-REM có dạng lỏng, kết hợp các phức chất hữu cơ của nguyên tố đất hiếm với một số nguyên tố vi lượng được đưa vào dưới dạng nano. Các nguyên tố vi lượng được đề cập gồm đồng (Cu), bạc (Ag), kẽm (Zn), calcium (Ca), molybdenum (Mo), boron (B) và silicon (Si). Việc sử dụng các nguyên tố ở dạng nano được kỳ vọng giúp giảm lượng phân bón cần thiết mà vẫn hỗ trợ sự phát triển của cây trồng.\nNhóm nghiên cứu đã chế tạo thành công thiết bị sản xuất có quy mô 250 L mỗi mẻ và đưa vào sản xuất thử nghiệm tổng cộng 5.025 L phân bón Nano-REM. Quy trình được đánh giá có độ ổn định cao và sẵn sàng cho sản xuất công nghiệp, chuyển giao và thương mại hóa.\nĐể xây dựng một mô hình tính toán đơn giản về khả năng tạo phức của nguyên tố đất hiếm, giả sử ion đất hiếm có điện tích 3+ kết hợp với một phối tử hữu cơ đơn hóa trị mang điện tích 1−. Phản ứng tạo phức được biểu diễn như sau:\nLn3+ +3L− ⇌LnL3 Mô hình này chỉ nhằm minh họa nguyên tắc trung hòa điện tích khi tạo phức, không khẳng định công thức hóa học cụ thể của phức chất trong sản phẩm Nano-REM.\nHàm lượng đất hiếm được tính theo phần trăm khối lượng phức chất hữu cơ. Khối lượng nguyên tố vi lượng được tính bằng nồng độ nhân với thể tích dung dịch.\n[Bảng 1: Thành phần và nồng độ các mẫu phân bón giả định — Mẫu P: thể tích dung dịch 250 L, nồng độ phức chất hữu cơ 3,5 g/L, Cu 120 mg/L, Zn 80 mg/L, Mo 20 mg/L, hàm lượng đất hiếm trong phức chất 20%. Mẫu Q: 250 L, 3,5 g/L, Cu 100 mg/L, Zn 100 mg/L, Mo 25 mg/L, đất hiếm 20%. Mẫu R: 250 L, 4,0 g/L, Cu 90 mg/L, Zn 60 mg/L, Mo 30 mg/L, đất hiếm 18%. Mẫu S: 250 L, 3,0 g/L, Cu 150 mg/L, Zn 50 mg/L, Mo 10 mg/L, đất hiếm 22%.] [Hình 1: biểu đồ cột so sánh hàm lượng đất hiếm trong phức chất của các mẫu: P = 20%, Q = 20%, R = 18%, S = 22%.] Nguồn tham khảo: Tia Sáng: Làm chủ công nghệ sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng – Minh Tú (19/09/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "45,0 g"
+    },
+    {
+     "label": "B",
+     "text": "50,0 g"
+    },
+    {
+     "label": "C",
+     "text": "55,0 g"
+    },
+    {
+     "label": "D",
+     "text": "65,0 g"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE21KHOAHOC-Q19",
+   "passage": "LÀM CHỦ CÔNG NGHỆ SẢN XUẤT PHÂN BÓN LÁ HỮU CƠ ĐẤT HIẾM BỔ SUNG NANO VI LƯỢNG Phân bón lá là loại phân bón được cung cấp trực tiếp cho cây trồng thông qua bề mặt lá. So với việc chỉ bổ sung chất dinh dưỡng qua đất, phương pháp này có thể giúp cây hấp thụ một số nguyên tố vi lượng thuận lợi hơn trong những điều kiện canh tác nhất định. Tuy nhiên, nếu sử dụng không phù hợp, phân bón có thể gây dư thừa nguyên tố dinh dưỡng hoặc làm tăng chi phí sản xuất.\nTheo bài viết trên Tia Sáng ngày 19/09/2024, các nhà khoa học thuộc Viện Khoa học Vật liệu, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã hoàn thiện quy trình sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng, có tên gọi Nano-REM. Công nghệ này là kết quả của đề tài nghiên cứu do ThS. Nguyễn Thị Hà Chi làm chủ nhiệm.\nSản phẩm Nano-REM có dạng lỏng, kết hợp các phức chất hữu cơ của nguyên tố đất hiếm với một số nguyên tố vi lượng được đưa vào dưới dạng nano. Các nguyên tố vi lượng được đề cập gồm đồng (Cu), bạc (Ag), kẽm (Zn), calcium (Ca), molybdenum (Mo), boron (B) và silicon (Si). Việc sử dụng các nguyên tố ở dạng nano được kỳ vọng giúp giảm lượng phân bón cần thiết mà vẫn hỗ trợ sự phát triển của cây trồng.\nNhóm nghiên cứu đã chế tạo thành công thiết bị sản xuất có quy mô 250 L mỗi mẻ và đưa vào sản xuất thử nghiệm tổng cộng 5.025 L phân bón Nano-REM. Quy trình được đánh giá có độ ổn định cao và sẵn sàng cho sản xuất công nghiệp, chuyển giao và thương mại hóa.\nĐể xây dựng một mô hình tính toán đơn giản về khả năng tạo phức của nguyên tố đất hiếm, giả sử ion đất hiếm có điện tích 3+ kết hợp với một phối tử hữu cơ đơn hóa trị mang điện tích 1−. Phản ứng tạo phức được biểu diễn như sau:\nLn3+ +3L− ⇌LnL3 Mô hình này chỉ nhằm minh họa nguyên tắc trung hòa điện tích khi tạo phức, không khẳng định công thức hóa học cụ thể của phức chất trong sản phẩm Nano-REM.\nHàm lượng đất hiếm được tính theo phần trăm khối lượng phức chất hữu cơ. Khối lượng nguyên tố vi lượng được tính bằng nồng độ nhân với thể tích dung dịch.\n[Bảng 1: Thành phần và nồng độ các mẫu phân bón giả định — Mẫu P: thể tích dung dịch 250 L, nồng độ phức chất hữu cơ 3,5 g/L, Cu 120 mg/L, Zn 80 mg/L, Mo 20 mg/L, hàm lượng đất hiếm trong phức chất 20%. Mẫu Q: 250 L, 3,5 g/L, Cu 100 mg/L, Zn 100 mg/L, Mo 25 mg/L, đất hiếm 20%. Mẫu R: 250 L, 4,0 g/L, Cu 90 mg/L, Zn 60 mg/L, Mo 30 mg/L, đất hiếm 18%. Mẫu S: 250 L, 3,0 g/L, Cu 150 mg/L, Zn 50 mg/L, Mo 10 mg/L, đất hiếm 22%.] [Hình 1: biểu đồ cột so sánh hàm lượng đất hiếm trong phức chất của các mẫu: P = 20%, Q = 20%, R = 18%, S = 22%.] Nguồn tham khảo: Tia Sáng: Làm chủ công nghệ sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng – Minh Tú (19/09/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Tổng nồng độ Cu, Zn và Mo trong mẫu P là 220 mg/L.",
+    "Tổng khối lượng Cu, Zn và Mo trong mẫu Q là 56,25 g.",
+    "Khối lượng đất hiếm trong phức chất hữu cơ của mẫu R là 180 g.",
+    "Tổng khối lượng Cu, Zn và Mo trong mẫu S là 50,0 g."
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Lấy 5,00 L dung dịch mẫu P trong Bảng 1. Cần pha loãng dung dịch để nồng độ Cu, Zn và Mo lần lượt còn 12 mg/L, 8 mg/L và 2 mg/L. Thể tích dung dịch sau pha loãng cần đạt là bao nhiêu?",
+   "code": "DRIVE50DE21KHOAHOC-Q20",
+   "passage": "LÀM CHỦ CÔNG NGHỆ SẢN XUẤT PHÂN BÓN LÁ HỮU CƠ ĐẤT HIẾM BỔ SUNG NANO VI LƯỢNG Phân bón lá là loại phân bón được cung cấp trực tiếp cho cây trồng thông qua bề mặt lá. So với việc chỉ bổ sung chất dinh dưỡng qua đất, phương pháp này có thể giúp cây hấp thụ một số nguyên tố vi lượng thuận lợi hơn trong những điều kiện canh tác nhất định. Tuy nhiên, nếu sử dụng không phù hợp, phân bón có thể gây dư thừa nguyên tố dinh dưỡng hoặc làm tăng chi phí sản xuất.\nTheo bài viết trên Tia Sáng ngày 19/09/2024, các nhà khoa học thuộc Viện Khoa học Vật liệu, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã hoàn thiện quy trình sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng, có tên gọi Nano-REM. Công nghệ này là kết quả của đề tài nghiên cứu do ThS. Nguyễn Thị Hà Chi làm chủ nhiệm.\nSản phẩm Nano-REM có dạng lỏng, kết hợp các phức chất hữu cơ của nguyên tố đất hiếm với một số nguyên tố vi lượng được đưa vào dưới dạng nano. Các nguyên tố vi lượng được đề cập gồm đồng (Cu), bạc (Ag), kẽm (Zn), calcium (Ca), molybdenum (Mo), boron (B) và silicon (Si). Việc sử dụng các nguyên tố ở dạng nano được kỳ vọng giúp giảm lượng phân bón cần thiết mà vẫn hỗ trợ sự phát triển của cây trồng.\nNhóm nghiên cứu đã chế tạo thành công thiết bị sản xuất có quy mô 250 L mỗi mẻ và đưa vào sản xuất thử nghiệm tổng cộng 5.025 L phân bón Nano-REM. Quy trình được đánh giá có độ ổn định cao và sẵn sàng cho sản xuất công nghiệp, chuyển giao và thương mại hóa.\nĐể xây dựng một mô hình tính toán đơn giản về khả năng tạo phức của nguyên tố đất hiếm, giả sử ion đất hiếm có điện tích 3+ kết hợp với một phối tử hữu cơ đơn hóa trị mang điện tích 1−. Phản ứng tạo phức được biểu diễn như sau:\nLn3+ +3L− ⇌LnL3 Mô hình này chỉ nhằm minh họa nguyên tắc trung hòa điện tích khi tạo phức, không khẳng định công thức hóa học cụ thể của phức chất trong sản phẩm Nano-REM.\nHàm lượng đất hiếm được tính theo phần trăm khối lượng phức chất hữu cơ. Khối lượng nguyên tố vi lượng được tính bằng nồng độ nhân với thể tích dung dịch.\n[Bảng 1: Thành phần và nồng độ các mẫu phân bón giả định — Mẫu P: thể tích dung dịch 250 L, nồng độ phức chất hữu cơ 3,5 g/L, Cu 120 mg/L, Zn 80 mg/L, Mo 20 mg/L, hàm lượng đất hiếm trong phức chất 20%. Mẫu Q: 250 L, 3,5 g/L, Cu 100 mg/L, Zn 100 mg/L, Mo 25 mg/L, đất hiếm 20%. Mẫu R: 250 L, 4,0 g/L, Cu 90 mg/L, Zn 60 mg/L, Mo 30 mg/L, đất hiếm 18%. Mẫu S: 250 L, 3,0 g/L, Cu 150 mg/L, Zn 50 mg/L, Mo 10 mg/L, đất hiếm 22%.] [Hình 1: biểu đồ cột so sánh hàm lượng đất hiếm trong phức chất của các mẫu: P = 20%, Q = 20%, R = 18%, S = 22%.] Nguồn tham khảo: Tia Sáng: Làm chủ công nghệ sản xuất phân bón lá hữu cơ đất hiếm bổ sung nano vi lượng – Minh Tú (19/09/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "50,0 L"
+    },
+    {
+     "label": "B",
+     "text": "40,0 L"
+    },
+    {
+     "label": "C",
+     "text": "60,0 L"
+    },
+    {
+     "label": "D",
+     "text": "25,0 L"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thiết bị sấy kết hợp trích ly hỗ trợ vi sóng, hỗn hợp hơi nước và các cấu tử dễ bay hơi được dẫn tới bộ phận ngưng tụ. Chức năng trực tiếp của bộ phận này là gì?",
+   "code": "DRIVE50DE21KHOAHOC-Q21",
+   "passage": "CÔNG NGHỆ SẤY KẾT HỢP TRÍCH LY HỖ TRỢ VI SÓNG: GIẢI PHÁP CHẾ BIẾN BA TRONG MỘT Trong quá trình chế biến nông sản và dược liệu, các phương pháp sấy thông thường có thể làm thất thoát những thành phần có hoạt tính sinh học hoặc dễ bay hơi. Trong khi đó, phương pháp chưng cất lôi cuốn hơi nước để thu tinh dầu có thể làm giảm chất lượng một số cấu tử dễ bị thủy phân và không phù hợp với mọi loại nguyên liệu.\nTheo bài viết trên Tia Sáng ngày 12/06/2021, nhóm nghiên cứu của TS. Phạm Thị Thùy Phương thuộc Viện Công nghệ hóa học, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã phát triển công nghệ kết hợp quá trình sấy với trích ly hỗ trợ vi sóng. Mục tiêu là thu được đồng thời ba nhóm sản phẩm: nông sản hoặc dược liệu khô, dịch chiết và tinh dầu.\nThiết bị sử dụng lò vi sóng kết hợp buồng sấy, hệ thống tạo chân không và bộ phận ngưng tụ hơi. Nguyên liệu sau khi sơ chế được đưa vào buồng sấy, sau đó được gia nhiệt bằng vi sóng trong điều kiện chân không. Hơi nước và các thành phần dễ bay hơi thoát ra khỏi buồng sấy, được dẫn đến thiết bị ngưng tụ để thu hồi dịch chiết. Nếu dịch chiết chứa tinh dầu, tinh dầu sẽ tiếp tục được tách ra khỏi dịch.\nTrong một thử nghiệm, nhóm nghiên cứu sử dụng gừng tươi từ Hậu Giang. Sản phẩm thu được gồm gừng khô, tinh dầu gừng và nước gừng giàu các thành phần chống oxy hóa. Gừng khô có chất lượng đồng đều, hàm lượng tinh dầu lớn hơn 0,33% và độ ẩm nhỏ hơn 10%. Tinh dầu thu được bằng phương pháp mới có hoạt tính kháng khuẩn cao hơn so với tinh dầu thu bằng phương pháp chưng cất lôi cuốn hơi nước, mặc dù tính chất vật lý của hai sản phẩm tương tự nhau.\nLượng tinh dầu thu trực tiếp từ dịch ngưng tụ bằng phương pháp mới chỉ bằng khoảng một nửa lượng tinh dầu thu được từ chưng cất lôi cuốn hơi nước. Tuy nhiên, phần tinh dầu còn lại vẫn được giữ trong sản phẩm gừng khô, thay vì bị mất đi hoàn toàn. Bên cạnh đó, năng lượng cần thiết để sản xuất một kilôgam tinh dầu bằng phương pháp mới thấp hơn khoảng bốn lần so với phương pháp chưng cất.\nĐể minh họa việc xác định thành phần nguyên tố của một cấu tử hydrocarbon giả định trong mẫu tinh dầu thông qua phản ứng đốt cháy hoàn toàn, sử dụng mô hình phân tử C15 H24 . Phương trình phản ứng được cân bằng như sau:\nC15 H24 +21O2 →15CO2 +12H2 O\nCông thức C15 H24 chỉ là cấu tử hydrocarbon mô hình được đưa vào để xây dựng bài tập tính toán, không phải thành phần định lượng đã được xác định trong bài báo. Phản ứng đốt cháy cũng không phải là công đoạn thực tế của thiết bị trích ly.\nĐộ ẩm tính theo phần trăm khối lượng của sản phẩm sấy trên cơ sở ướt. Năng lượng riêng bằng năng lượng tiêu thụ chia cho khối lượng tinh dầu thu trực tiếp. Khi so sánh, năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước được giả định cao gấp bốn lần phương pháp vi sóng, phù hợp với tỷ lệ mô tả trong bài báo. Khi tính toán phản ứng cháy, sử dụng M(C) = 12,01 g/mol; M(H) = 1,008 g/mol; M(CO2 ) = 44,01 g/mol.\n[Bảng 2: Kết quả chế biến các mẫu gừng giả định — Mẫu A: khối lượng gừng tươi 40 kg, khối lượng sản phẩm khô 11,2 kg, độ ẩm sản phẩm 8,5%, tinh dầu thu trực tiếp 0,120 kg, năng lượng vi sóng 3,60 MJ. Mẫu B: 45 kg, 12,6 kg, 9,0%, 0,135 kg, 3,78 MJ. Mẫu C: 50 kg, 14,0 kg, 8,0%, 0,150 kg, 4,20 MJ. Mẫu D: 60 kg, 14,4 kg, 8,5%, 0,210 kg, 6,30 MJ.] [Hình 2: biểu đồ cột so sánh độ ẩm sản phẩm của các mẫu: A = 8,5%, B = 9,0%, C = 8,0%, D = 8,5%.] Nguồn tham khảo: Tia Sáng: Công nghệ sấy kết hợp trích ly hỗ trợ vi sóng: Giải pháp chế biến ba trong một – Anh Thư (12/06/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng nhiệt độ nguyên liệu để thúc đẩy phản ứng cháy."
+    },
+    {
+     "label": "B",
+     "text": "Tạo môi trường yếm khí cho quá trình nhiệt phân."
+    },
+    {
+     "label": "C",
+     "text": "Phân hủy hoàn toàn các cấu tử hữu cơ trong hơi."
+    },
+    {
+     "label": "D",
+     "text": "Làm lạnh hỗn hợp hơi để thu dịch ngưng tụ chứa các cấu tử được trích ly."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào hàng mẫu D trong Bảng 2, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE21KHOAHOC-Q22",
+   "passage": "CÔNG NGHỆ SẤY KẾT HỢP TRÍCH LY HỖ TRỢ VI SÓNG: GIẢI PHÁP CHẾ BIẾN BA TRONG MỘT Trong quá trình chế biến nông sản và dược liệu, các phương pháp sấy thông thường có thể làm thất thoát những thành phần có hoạt tính sinh học hoặc dễ bay hơi. Trong khi đó, phương pháp chưng cất lôi cuốn hơi nước để thu tinh dầu có thể làm giảm chất lượng một số cấu tử dễ bị thủy phân và không phù hợp với mọi loại nguyên liệu.\nTheo bài viết trên Tia Sáng ngày 12/06/2021, nhóm nghiên cứu của TS. Phạm Thị Thùy Phương thuộc Viện Công nghệ hóa học, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã phát triển công nghệ kết hợp quá trình sấy với trích ly hỗ trợ vi sóng. Mục tiêu là thu được đồng thời ba nhóm sản phẩm: nông sản hoặc dược liệu khô, dịch chiết và tinh dầu.\nThiết bị sử dụng lò vi sóng kết hợp buồng sấy, hệ thống tạo chân không và bộ phận ngưng tụ hơi. Nguyên liệu sau khi sơ chế được đưa vào buồng sấy, sau đó được gia nhiệt bằng vi sóng trong điều kiện chân không. Hơi nước và các thành phần dễ bay hơi thoát ra khỏi buồng sấy, được dẫn đến thiết bị ngưng tụ để thu hồi dịch chiết. Nếu dịch chiết chứa tinh dầu, tinh dầu sẽ tiếp tục được tách ra khỏi dịch.\nTrong một thử nghiệm, nhóm nghiên cứu sử dụng gừng tươi từ Hậu Giang. Sản phẩm thu được gồm gừng khô, tinh dầu gừng và nước gừng giàu các thành phần chống oxy hóa. Gừng khô có chất lượng đồng đều, hàm lượng tinh dầu lớn hơn 0,33% và độ ẩm nhỏ hơn 10%. Tinh dầu thu được bằng phương pháp mới có hoạt tính kháng khuẩn cao hơn so với tinh dầu thu bằng phương pháp chưng cất lôi cuốn hơi nước, mặc dù tính chất vật lý của hai sản phẩm tương tự nhau.\nLượng tinh dầu thu trực tiếp từ dịch ngưng tụ bằng phương pháp mới chỉ bằng khoảng một nửa lượng tinh dầu thu được từ chưng cất lôi cuốn hơi nước. Tuy nhiên, phần tinh dầu còn lại vẫn được giữ trong sản phẩm gừng khô, thay vì bị mất đi hoàn toàn. Bên cạnh đó, năng lượng cần thiết để sản xuất một kilôgam tinh dầu bằng phương pháp mới thấp hơn khoảng bốn lần so với phương pháp chưng cất.\nĐể minh họa việc xác định thành phần nguyên tố của một cấu tử hydrocarbon giả định trong mẫu tinh dầu thông qua phản ứng đốt cháy hoàn toàn, sử dụng mô hình phân tử C15 H24 . Phương trình phản ứng được cân bằng như sau:\nC15 H24 +21O2 →15CO2 +12H2 O\nCông thức C15 H24 chỉ là cấu tử hydrocarbon mô hình được đưa vào để xây dựng bài tập tính toán, không phải thành phần định lượng đã được xác định trong bài báo. Phản ứng đốt cháy cũng không phải là công đoạn thực tế của thiết bị trích ly.\nĐộ ẩm tính theo phần trăm khối lượng của sản phẩm sấy trên cơ sở ướt. Năng lượng riêng bằng năng lượng tiêu thụ chia cho khối lượng tinh dầu thu trực tiếp. Khi so sánh, năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước được giả định cao gấp bốn lần phương pháp vi sóng, phù hợp với tỷ lệ mô tả trong bài báo. Khi tính toán phản ứng cháy, sử dụng M(C) = 12,01 g/mol; M(H) = 1,008 g/mol; M(CO2 ) = 44,01 g/mol.\n[Bảng 2: Kết quả chế biến các mẫu gừng giả định — Mẫu A: khối lượng gừng tươi 40 kg, khối lượng sản phẩm khô 11,2 kg, độ ẩm sản phẩm 8,5%, tinh dầu thu trực tiếp 0,120 kg, năng lượng vi sóng 3,60 MJ. Mẫu B: 45 kg, 12,6 kg, 9,0%, 0,135 kg, 3,78 MJ. Mẫu C: 50 kg, 14,0 kg, 8,0%, 0,150 kg, 4,20 MJ. Mẫu D: 60 kg, 14,4 kg, 8,5%, 0,210 kg, 6,30 MJ.] [Hình 2: biểu đồ cột so sánh độ ẩm sản phẩm của các mẫu: A = 8,5%, B = 9,0%, C = 8,0%, D = 8,5%.] Nguồn tham khảo: Tia Sáng: Công nghệ sấy kết hợp trích ly hỗ trợ vi sóng: Giải pháp chế biến ba trong một – Anh Thư (12/06/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng nước còn lại trong sản phẩm khô là 1,224 kg.",
+    "Khối lượng chất khô thực sự trong sản phẩm là 13,176 kg.",
+    "Năng lượng riêng của phương pháp vi sóng là 30 MJ/kg tinh dầu thu trực tiếp.",
+    "Nếu năng lượng riêng của phương pháp chưng cất gấp bốn lần thì giá trị của nó là 90 MJ/kg tinh dầu."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Đốt cháy hoàn toàn 2,50 g hydrocarbon mô hình C15H24 theo phương trình:\nC15H24 + 21O2 → 15CO2 + 12H2O\nKhối lượng khí CO2 thu được gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q23",
+   "passage": "CÔNG NGHỆ SẤY KẾT HỢP TRÍCH LY HỖ TRỢ VI SÓNG: GIẢI PHÁP CHẾ BIẾN BA TRONG MỘT Trong quá trình chế biến nông sản và dược liệu, các phương pháp sấy thông thường có thể làm thất thoát những thành phần có hoạt tính sinh học hoặc dễ bay hơi. Trong khi đó, phương pháp chưng cất lôi cuốn hơi nước để thu tinh dầu có thể làm giảm chất lượng một số cấu tử dễ bị thủy phân và không phù hợp với mọi loại nguyên liệu.\nTheo bài viết trên Tia Sáng ngày 12/06/2021, nhóm nghiên cứu của TS. Phạm Thị Thùy Phương thuộc Viện Công nghệ hóa học, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã phát triển công nghệ kết hợp quá trình sấy với trích ly hỗ trợ vi sóng. Mục tiêu là thu được đồng thời ba nhóm sản phẩm: nông sản hoặc dược liệu khô, dịch chiết và tinh dầu.\nThiết bị sử dụng lò vi sóng kết hợp buồng sấy, hệ thống tạo chân không và bộ phận ngưng tụ hơi. Nguyên liệu sau khi sơ chế được đưa vào buồng sấy, sau đó được gia nhiệt bằng vi sóng trong điều kiện chân không. Hơi nước và các thành phần dễ bay hơi thoát ra khỏi buồng sấy, được dẫn đến thiết bị ngưng tụ để thu hồi dịch chiết. Nếu dịch chiết chứa tinh dầu, tinh dầu sẽ tiếp tục được tách ra khỏi dịch.\nTrong một thử nghiệm, nhóm nghiên cứu sử dụng gừng tươi từ Hậu Giang. Sản phẩm thu được gồm gừng khô, tinh dầu gừng và nước gừng giàu các thành phần chống oxy hóa. Gừng khô có chất lượng đồng đều, hàm lượng tinh dầu lớn hơn 0,33% và độ ẩm nhỏ hơn 10%. Tinh dầu thu được bằng phương pháp mới có hoạt tính kháng khuẩn cao hơn so với tinh dầu thu bằng phương pháp chưng cất lôi cuốn hơi nước, mặc dù tính chất vật lý của hai sản phẩm tương tự nhau.\nLượng tinh dầu thu trực tiếp từ dịch ngưng tụ bằng phương pháp mới chỉ bằng khoảng một nửa lượng tinh dầu thu được từ chưng cất lôi cuốn hơi nước. Tuy nhiên, phần tinh dầu còn lại vẫn được giữ trong sản phẩm gừng khô, thay vì bị mất đi hoàn toàn. Bên cạnh đó, năng lượng cần thiết để sản xuất một kilôgam tinh dầu bằng phương pháp mới thấp hơn khoảng bốn lần so với phương pháp chưng cất.\nĐể minh họa việc xác định thành phần nguyên tố của một cấu tử hydrocarbon giả định trong mẫu tinh dầu thông qua phản ứng đốt cháy hoàn toàn, sử dụng mô hình phân tử C15 H24 . Phương trình phản ứng được cân bằng như sau:\nC15 H24 +21O2 →15CO2 +12H2 O\nCông thức C15 H24 chỉ là cấu tử hydrocarbon mô hình được đưa vào để xây dựng bài tập tính toán, không phải thành phần định lượng đã được xác định trong bài báo. Phản ứng đốt cháy cũng không phải là công đoạn thực tế của thiết bị trích ly.\nĐộ ẩm tính theo phần trăm khối lượng của sản phẩm sấy trên cơ sở ướt. Năng lượng riêng bằng năng lượng tiêu thụ chia cho khối lượng tinh dầu thu trực tiếp. Khi so sánh, năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước được giả định cao gấp bốn lần phương pháp vi sóng, phù hợp với tỷ lệ mô tả trong bài báo. Khi tính toán phản ứng cháy, sử dụng M(C) = 12,01 g/mol; M(H) = 1,008 g/mol; M(CO2 ) = 44,01 g/mol.\n[Bảng 2: Kết quả chế biến các mẫu gừng giả định — Mẫu A: khối lượng gừng tươi 40 kg, khối lượng sản phẩm khô 11,2 kg, độ ẩm sản phẩm 8,5%, tinh dầu thu trực tiếp 0,120 kg, năng lượng vi sóng 3,60 MJ. Mẫu B: 45 kg, 12,6 kg, 9,0%, 0,135 kg, 3,78 MJ. Mẫu C: 50 kg, 14,0 kg, 8,0%, 0,150 kg, 4,20 MJ. Mẫu D: 60 kg, 14,4 kg, 8,5%, 0,210 kg, 6,30 MJ.] [Hình 2: biểu đồ cột so sánh độ ẩm sản phẩm của các mẫu: A = 8,5%, B = 9,0%, C = 8,0%, D = 8,5%.] Nguồn tham khảo: Tia Sáng: Công nghệ sấy kết hợp trích ly hỗ trợ vi sóng: Giải pháp chế biến ba trong một – Anh Thư (12/06/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,12 g"
+    },
+    {
+     "label": "B",
+     "text": "9,69 g"
+    },
+    {
+     "label": "C",
+     "text": "8,08 g"
+    },
+    {
+     "label": "D",
+     "text": "6,37 g"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẫu C trong Bảng 2. Một cơ sở mở rộng quy mô, sử dụng 500 kg gừng tươi có cùng đặc tính với mẫu C. Giả sử năng lượng và lượng tinh dầu thu được tỉ lệ thuận với khối lượng nguyên liệu. Biết năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước cao gấp bốn lần phương pháp vi sóng. Năng lượng tiết kiệm được khi dùng phương pháp vi sóng thay cho chưng cất để thu cùng khối lượng tinh dầu gần nhất với giá trị nào?",
+   "code": "DRIVE50DE21KHOAHOC-Q24",
+   "passage": "CÔNG NGHỆ SẤY KẾT HỢP TRÍCH LY HỖ TRỢ VI SÓNG: GIẢI PHÁP CHẾ BIẾN BA TRONG MỘT Trong quá trình chế biến nông sản và dược liệu, các phương pháp sấy thông thường có thể làm thất thoát những thành phần có hoạt tính sinh học hoặc dễ bay hơi. Trong khi đó, phương pháp chưng cất lôi cuốn hơi nước để thu tinh dầu có thể làm giảm chất lượng một số cấu tử dễ bị thủy phân và không phù hợp với mọi loại nguyên liệu.\nTheo bài viết trên Tia Sáng ngày 12/06/2021, nhóm nghiên cứu của TS. Phạm Thị Thùy Phương thuộc Viện Công nghệ hóa học, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã phát triển công nghệ kết hợp quá trình sấy với trích ly hỗ trợ vi sóng. Mục tiêu là thu được đồng thời ba nhóm sản phẩm: nông sản hoặc dược liệu khô, dịch chiết và tinh dầu.\nThiết bị sử dụng lò vi sóng kết hợp buồng sấy, hệ thống tạo chân không và bộ phận ngưng tụ hơi. Nguyên liệu sau khi sơ chế được đưa vào buồng sấy, sau đó được gia nhiệt bằng vi sóng trong điều kiện chân không. Hơi nước và các thành phần dễ bay hơi thoát ra khỏi buồng sấy, được dẫn đến thiết bị ngưng tụ để thu hồi dịch chiết. Nếu dịch chiết chứa tinh dầu, tinh dầu sẽ tiếp tục được tách ra khỏi dịch.\nTrong một thử nghiệm, nhóm nghiên cứu sử dụng gừng tươi từ Hậu Giang. Sản phẩm thu được gồm gừng khô, tinh dầu gừng và nước gừng giàu các thành phần chống oxy hóa. Gừng khô có chất lượng đồng đều, hàm lượng tinh dầu lớn hơn 0,33% và độ ẩm nhỏ hơn 10%. Tinh dầu thu được bằng phương pháp mới có hoạt tính kháng khuẩn cao hơn so với tinh dầu thu bằng phương pháp chưng cất lôi cuốn hơi nước, mặc dù tính chất vật lý của hai sản phẩm tương tự nhau.\nLượng tinh dầu thu trực tiếp từ dịch ngưng tụ bằng phương pháp mới chỉ bằng khoảng một nửa lượng tinh dầu thu được từ chưng cất lôi cuốn hơi nước. Tuy nhiên, phần tinh dầu còn lại vẫn được giữ trong sản phẩm gừng khô, thay vì bị mất đi hoàn toàn. Bên cạnh đó, năng lượng cần thiết để sản xuất một kilôgam tinh dầu bằng phương pháp mới thấp hơn khoảng bốn lần so với phương pháp chưng cất.\nĐể minh họa việc xác định thành phần nguyên tố của một cấu tử hydrocarbon giả định trong mẫu tinh dầu thông qua phản ứng đốt cháy hoàn toàn, sử dụng mô hình phân tử C15 H24 . Phương trình phản ứng được cân bằng như sau:\nC15 H24 +21O2 →15CO2 +12H2 O\nCông thức C15 H24 chỉ là cấu tử hydrocarbon mô hình được đưa vào để xây dựng bài tập tính toán, không phải thành phần định lượng đã được xác định trong bài báo. Phản ứng đốt cháy cũng không phải là công đoạn thực tế của thiết bị trích ly.\nĐộ ẩm tính theo phần trăm khối lượng của sản phẩm sấy trên cơ sở ướt. Năng lượng riêng bằng năng lượng tiêu thụ chia cho khối lượng tinh dầu thu trực tiếp. Khi so sánh, năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước được giả định cao gấp bốn lần phương pháp vi sóng, phù hợp với tỷ lệ mô tả trong bài báo. Khi tính toán phản ứng cháy, sử dụng M(C) = 12,01 g/mol; M(H) = 1,008 g/mol; M(CO2 ) = 44,01 g/mol.\n[Bảng 2: Kết quả chế biến các mẫu gừng giả định — Mẫu A: khối lượng gừng tươi 40 kg, khối lượng sản phẩm khô 11,2 kg, độ ẩm sản phẩm 8,5%, tinh dầu thu trực tiếp 0,120 kg, năng lượng vi sóng 3,60 MJ. Mẫu B: 45 kg, 12,6 kg, 9,0%, 0,135 kg, 3,78 MJ. Mẫu C: 50 kg, 14,0 kg, 8,0%, 0,150 kg, 4,20 MJ. Mẫu D: 60 kg, 14,4 kg, 8,5%, 0,210 kg, 6,30 MJ.] [Hình 2: biểu đồ cột so sánh độ ẩm sản phẩm của các mẫu: A = 8,5%, B = 9,0%, C = 8,0%, D = 8,5%.] Nguồn tham khảo: Tia Sáng: Công nghệ sấy kết hợp trích ly hỗ trợ vi sóng: Giải pháp chế biến ba trong một – Anh Thư (12/06/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "126 MJ"
+    },
+    {
+     "label": "B",
+     "text": "168 MJ"
+    },
+    {
+     "label": "C",
+     "text": "42 MJ"
+    },
+    {
+     "label": "D",
+     "text": "84 MJ"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa vào quy trình sấy kết hợp trích ly vi sóng được mô tả trong ngữ liệu, kéo thả các công đoạn vào đúng vị trí.\nQuy trình bắt đầu bằng việc [[1]]. Tiếp theo, nguyên liệu được [[2]] và thực hiện quá trình [[3]]. Hỗn hợp hơi thoát ra được dẫn đến thiết bị để [[4]]. Cuối cùng, nếu dịch chiết có chứa tinh dầu thì tiến hành [[5]].",
+   "code": "DRIVE50DE21KHOAHOC-Q25",
+   "passage": "CÔNG NGHỆ SẤY KẾT HỢP TRÍCH LY HỖ TRỢ VI SÓNG: GIẢI PHÁP CHẾ BIẾN BA TRONG MỘT Trong quá trình chế biến nông sản và dược liệu, các phương pháp sấy thông thường có thể làm thất thoát những thành phần có hoạt tính sinh học hoặc dễ bay hơi. Trong khi đó, phương pháp chưng cất lôi cuốn hơi nước để thu tinh dầu có thể làm giảm chất lượng một số cấu tử dễ bị thủy phân và không phù hợp với mọi loại nguyên liệu.\nTheo bài viết trên Tia Sáng ngày 12/06/2021, nhóm nghiên cứu của TS. Phạm Thị Thùy Phương thuộc Viện Công nghệ hóa học, Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã phát triển công nghệ kết hợp quá trình sấy với trích ly hỗ trợ vi sóng. Mục tiêu là thu được đồng thời ba nhóm sản phẩm: nông sản hoặc dược liệu khô, dịch chiết và tinh dầu.\nThiết bị sử dụng lò vi sóng kết hợp buồng sấy, hệ thống tạo chân không và bộ phận ngưng tụ hơi. Nguyên liệu sau khi sơ chế được đưa vào buồng sấy, sau đó được gia nhiệt bằng vi sóng trong điều kiện chân không. Hơi nước và các thành phần dễ bay hơi thoát ra khỏi buồng sấy, được dẫn đến thiết bị ngưng tụ để thu hồi dịch chiết. Nếu dịch chiết chứa tinh dầu, tinh dầu sẽ tiếp tục được tách ra khỏi dịch.\nTrong một thử nghiệm, nhóm nghiên cứu sử dụng gừng tươi từ Hậu Giang. Sản phẩm thu được gồm gừng khô, tinh dầu gừng và nước gừng giàu các thành phần chống oxy hóa. Gừng khô có chất lượng đồng đều, hàm lượng tinh dầu lớn hơn 0,33% và độ ẩm nhỏ hơn 10%. Tinh dầu thu được bằng phương pháp mới có hoạt tính kháng khuẩn cao hơn so với tinh dầu thu bằng phương pháp chưng cất lôi cuốn hơi nước, mặc dù tính chất vật lý của hai sản phẩm tương tự nhau.\nLượng tinh dầu thu trực tiếp từ dịch ngưng tụ bằng phương pháp mới chỉ bằng khoảng một nửa lượng tinh dầu thu được từ chưng cất lôi cuốn hơi nước. Tuy nhiên, phần tinh dầu còn lại vẫn được giữ trong sản phẩm gừng khô, thay vì bị mất đi hoàn toàn. Bên cạnh đó, năng lượng cần thiết để sản xuất một kilôgam tinh dầu bằng phương pháp mới thấp hơn khoảng bốn lần so với phương pháp chưng cất.\nĐể minh họa việc xác định thành phần nguyên tố của một cấu tử hydrocarbon giả định trong mẫu tinh dầu thông qua phản ứng đốt cháy hoàn toàn, sử dụng mô hình phân tử C15 H24 . Phương trình phản ứng được cân bằng như sau:\nC15 H24 +21O2 →15CO2 +12H2 O\nCông thức C15 H24 chỉ là cấu tử hydrocarbon mô hình được đưa vào để xây dựng bài tập tính toán, không phải thành phần định lượng đã được xác định trong bài báo. Phản ứng đốt cháy cũng không phải là công đoạn thực tế của thiết bị trích ly.\nĐộ ẩm tính theo phần trăm khối lượng của sản phẩm sấy trên cơ sở ướt. Năng lượng riêng bằng năng lượng tiêu thụ chia cho khối lượng tinh dầu thu trực tiếp. Khi so sánh, năng lượng riêng của phương pháp chưng cất lôi cuốn hơi nước được giả định cao gấp bốn lần phương pháp vi sóng, phù hợp với tỷ lệ mô tả trong bài báo. Khi tính toán phản ứng cháy, sử dụng M(C) = 12,01 g/mol; M(H) = 1,008 g/mol; M(CO2 ) = 44,01 g/mol.\n[Bảng 2: Kết quả chế biến các mẫu gừng giả định — Mẫu A: khối lượng gừng tươi 40 kg, khối lượng sản phẩm khô 11,2 kg, độ ẩm sản phẩm 8,5%, tinh dầu thu trực tiếp 0,120 kg, năng lượng vi sóng 3,60 MJ. Mẫu B: 45 kg, 12,6 kg, 9,0%, 0,135 kg, 3,78 MJ. Mẫu C: 50 kg, 14,0 kg, 8,0%, 0,150 kg, 4,20 MJ. Mẫu D: 60 kg, 14,4 kg, 8,5%, 0,210 kg, 6,30 MJ.] [Hình 2: biểu đồ cột so sánh độ ẩm sản phẩm của các mẫu: A = 8,5%, B = 9,0%, C = 8,0%, D = 8,5%.] Nguồn tham khảo: Tia Sáng: Công nghệ sấy kết hợp trích ly hỗ trợ vi sóng: Giải pháp chế biến ba trong một – Anh Thư (12/06/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "sơ chế nguyên liệu",
+    "đưa nguyên liệu vào buồng sấy",
+    "gia nhiệt bằng vi sóng trong điều kiện chân không",
+    "ngưng tụ hỗn hợp hơi thoát ra",
+    "đốt nguyên liệu trong môi trường giàu oxygen",
+    "tách tinh dầu khỏi dịch chiết",
+    "bổ sung dung môi hữu cơ vào buồng sấy"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    },
+    {
+     "id": "b5",
+     "label": "(5)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào Bảng 3, mẫu than sinh học nào có dung lượng hấp phụ xanh methylene lớn nhất?",
+   "code": "DRIVE50DE21KHOAHOC-Q26",
+   "passage": "KHAI THÁC “VÀNG ĐEN” TỪ PHẾ PHẨM NÔNG NGHIỆP Phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long, rơm rạ và xương động vật thường phát sinh với khối lượng lớn sau quá trình thu hoạch và chế biến. Nếu không được tận dụng hợp lý, các loại vật liệu này có thể trở thành nguồn gây ô nhiễm môi trường. Một hướng xử lý là chuyển hóa chúng thành than sinh học (biochar) để sử dụng trong nông nghiệp và công nghiệp.\nTheo bài viết trên Tia Sáng ngày 24/11/2024, TS. Võ Thành Công và các cộng sự thuộc Trường Đại học Công nghiệp TP.HCM đã nghiên cứu chế tạo than sinh học từ nhiều loại phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long và xương bò. Một trong những ứng dụng được đề cập là sử dụng than sinh học từ vỏ sắn làm chất hấp phụ màu hữu cơ xanh methylene trong xử lý nước thải.\nThan sinh học là vật liệu rắn giàu carbon, được tạo ra thông qua quá trình nhiệt phân nguyên liệu hữu cơ trong môi trường yếm khí hoặc nghèo oxygen. Ngoài ứng dụng xử lý ô nhiễm, vật liệu này còn có thể cải tạo đất, làm phân bón, lưu trữ carbon hoặc làm chất mang trong sản xuất xúc tác.\nChất lượng than sinh học phụ thuộc đáng kể vào điều kiện nhiệt phân, đặc biệt là lượng oxygen và nhiệt độ. Khi lượng oxygen đi vào lò quá lớn, carbon trong nguyên liệu có thể bị oxi hóa thành carbon dioxide và thoát khỏi sản phẩm rắn. Điều này làm giảm hàm lượng carbon, ảnh hưởng đến cấu trúc và khả năng hấp phụ của than sinh học.\nNhóm nghiên cứu đã phát triển các quy trình khác nhau tùy theo đặc điểm của nguyên liệu. Với phế phẩm thực vật có khả năng tự cháy, có thể đưa nguyên liệu vào thiết bị nhiệt phân và tận dụng nguồn nhiệt sinh ra. Ngược lại, những vật liệu không có khả năng tự cháy như xương động vật hoặc vật liệu ẩm cần được cấp nhiệt từ bên ngoài.\nCác thử nghiệm bước đầu cho thấy than sinh học từ vỏ cà phê có thể được sử dụng làm phân bón hữu cơ, trong khi than từ vỏ sắn có khả năng hấp phụ chất màu hữu cơ. Đặc biệt, than xương được ghi nhận có khả năng hấp phụ mạnh hơn than sinh học thông thường.\nTuy nhiên, bài viết cũng nhấn mạnh rằng các kết quả nghiên cứu mới ở quy mô phòng thí nghiệm. Để mở rộng sản xuất và thương mại hóa, cần tiếp tục tính toán dựa trên đặc điểm nguồn nguyên liệu, điều kiện sản xuất và nhu cầu ứng dụng của từng địa phương.\nĐể mô hình hóa sự hao hụt carbon khi oxygen xâm nhập vào lò nhiệt phân, xét phản ứng oxi hóa hoàn toàn carbon:\nC+O2 →CO2 Giả sử phần carbon bị oxi hóa hoàn toàn chuyển thành khí carbon dioxide và thoát khỏi sản phẩm rắn. Mô hình này không mô tả toàn bộ các phản ứng phức tạp diễn ra trong quá trình nhiệt phân sinh khối. Dung lượng hấp phụ q được xác định bằng khối lượng chất màu bị hấp phụ chia cho khối lượng than sử dụng.\nHiệu suất tạo than bằng khối lượng than thu được chia cho khối lượng nguyên liệu khô ban đầu. Hàm lượng carbon tính theo phần trăm khối lượng của than sinh học. Khi tính phản ứng, sử dụng M(C) = 12,00 kg/kmol; tỷ lệ mol C:CO2 = 1:1 và thể tích mol khí bằng 24,79 m3/kmol.\n[Bảng 3: Đặc tính các mẫu than sinh học giả định — Mẫu A: khối lượng nguyên liệu khô 100 kg, hiệu suất tạo than 30%, hàm lượng carbon trong than 72%, dung lượng hấp phụ xanh methylene 95 mg/g. Mẫu B: 500 kg, 32%, 68%, 110 mg/g. Mẫu C: 250 kg, 28%, 70%, 100 mg/g. Mẫu D: 400 kg, 35%, 65%, 120 mg/g.] [Hình 3: biểu đồ cột so sánh hiệu suất tạo than của các mẫu: A = 30%, B = 32%, C = 28%, D = 35%.] Nguồn tham khảo: Tia Sáng: Khai thác “vàng đen” từ phế phẩm nông nghiệp – Thanh An (24/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A"
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B"
+    },
+    {
+     "label": "C",
+     "text": "Mẫu C"
+    },
+    {
+     "label": "D",
+     "text": "Mẫu D"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, sử dụng 100 kg vỏ sắn khô mẫu A để sản xuất than sinh học. Giả sử toàn bộ carbon có trong lượng than thu được bị oxi hóa hoàn toàn theo phản ứng:\nC + O2 → CO2\nKhối lượng khí CO2 tạo thành gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q27",
+   "passage": "KHAI THÁC “VÀNG ĐEN” TỪ PHẾ PHẨM NÔNG NGHIỆP Phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long, rơm rạ và xương động vật thường phát sinh với khối lượng lớn sau quá trình thu hoạch và chế biến. Nếu không được tận dụng hợp lý, các loại vật liệu này có thể trở thành nguồn gây ô nhiễm môi trường. Một hướng xử lý là chuyển hóa chúng thành than sinh học (biochar) để sử dụng trong nông nghiệp và công nghiệp.\nTheo bài viết trên Tia Sáng ngày 24/11/2024, TS. Võ Thành Công và các cộng sự thuộc Trường Đại học Công nghiệp TP.HCM đã nghiên cứu chế tạo than sinh học từ nhiều loại phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long và xương bò. Một trong những ứng dụng được đề cập là sử dụng than sinh học từ vỏ sắn làm chất hấp phụ màu hữu cơ xanh methylene trong xử lý nước thải.\nThan sinh học là vật liệu rắn giàu carbon, được tạo ra thông qua quá trình nhiệt phân nguyên liệu hữu cơ trong môi trường yếm khí hoặc nghèo oxygen. Ngoài ứng dụng xử lý ô nhiễm, vật liệu này còn có thể cải tạo đất, làm phân bón, lưu trữ carbon hoặc làm chất mang trong sản xuất xúc tác.\nChất lượng than sinh học phụ thuộc đáng kể vào điều kiện nhiệt phân, đặc biệt là lượng oxygen và nhiệt độ. Khi lượng oxygen đi vào lò quá lớn, carbon trong nguyên liệu có thể bị oxi hóa thành carbon dioxide và thoát khỏi sản phẩm rắn. Điều này làm giảm hàm lượng carbon, ảnh hưởng đến cấu trúc và khả năng hấp phụ của than sinh học.\nNhóm nghiên cứu đã phát triển các quy trình khác nhau tùy theo đặc điểm của nguyên liệu. Với phế phẩm thực vật có khả năng tự cháy, có thể đưa nguyên liệu vào thiết bị nhiệt phân và tận dụng nguồn nhiệt sinh ra. Ngược lại, những vật liệu không có khả năng tự cháy như xương động vật hoặc vật liệu ẩm cần được cấp nhiệt từ bên ngoài.\nCác thử nghiệm bước đầu cho thấy than sinh học từ vỏ cà phê có thể được sử dụng làm phân bón hữu cơ, trong khi than từ vỏ sắn có khả năng hấp phụ chất màu hữu cơ. Đặc biệt, than xương được ghi nhận có khả năng hấp phụ mạnh hơn than sinh học thông thường.\nTuy nhiên, bài viết cũng nhấn mạnh rằng các kết quả nghiên cứu mới ở quy mô phòng thí nghiệm. Để mở rộng sản xuất và thương mại hóa, cần tiếp tục tính toán dựa trên đặc điểm nguồn nguyên liệu, điều kiện sản xuất và nhu cầu ứng dụng của từng địa phương.\nĐể mô hình hóa sự hao hụt carbon khi oxygen xâm nhập vào lò nhiệt phân, xét phản ứng oxi hóa hoàn toàn carbon:\nC+O2 →CO2 Giả sử phần carbon bị oxi hóa hoàn toàn chuyển thành khí carbon dioxide và thoát khỏi sản phẩm rắn. Mô hình này không mô tả toàn bộ các phản ứng phức tạp diễn ra trong quá trình nhiệt phân sinh khối. Dung lượng hấp phụ q được xác định bằng khối lượng chất màu bị hấp phụ chia cho khối lượng than sử dụng.\nHiệu suất tạo than bằng khối lượng than thu được chia cho khối lượng nguyên liệu khô ban đầu. Hàm lượng carbon tính theo phần trăm khối lượng của than sinh học. Khi tính phản ứng, sử dụng M(C) = 12,00 kg/kmol; tỷ lệ mol C:CO2 = 1:1 và thể tích mol khí bằng 24,79 m3/kmol.\n[Bảng 3: Đặc tính các mẫu than sinh học giả định — Mẫu A: khối lượng nguyên liệu khô 100 kg, hiệu suất tạo than 30%, hàm lượng carbon trong than 72%, dung lượng hấp phụ xanh methylene 95 mg/g. Mẫu B: 500 kg, 32%, 68%, 110 mg/g. Mẫu C: 250 kg, 28%, 70%, 100 mg/g. Mẫu D: 400 kg, 35%, 65%, 120 mg/g.] [Hình 3: biểu đồ cột so sánh hiệu suất tạo than của các mẫu: A = 30%, B = 32%, C = 28%, D = 35%.] Nguồn tham khảo: Tia Sáng: Khai thác “vàng đen” từ phế phẩm nông nghiệp – Thanh An (24/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "43,2 kg"
+    },
+    {
+     "label": "B",
+     "text": "79,2 kg"
+    },
+    {
+     "label": "C",
+     "text": "30,0 kg"
+    },
+    {
+     "label": "D",
+     "text": "108,0 kg"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sử dụng 500 kg nguyên liệu khô mẫu B trong Bảng 3. Trong quá trình nhiệt phân, oxygen xâm nhập làm 10% lượng carbon lẽ ra được giữ lại trong than bị oxi hóa hoàn toàn theo phản ứng:\nC + O2 → CO2\nHệ thống cấp không khí có hiệu suất sử dụng oxygen là 80%; không khí chứa 21% oxygen theo thể tích. Lấy thể tích mol khí bằng 24,79 m³/kmol. Thể tích không khí tối thiểu cần cấp gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE21KHOAHOC-Q28",
+   "passage": "KHAI THÁC “VÀNG ĐEN” TỪ PHẾ PHẨM NÔNG NGHIỆP Phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long, rơm rạ và xương động vật thường phát sinh với khối lượng lớn sau quá trình thu hoạch và chế biến. Nếu không được tận dụng hợp lý, các loại vật liệu này có thể trở thành nguồn gây ô nhiễm môi trường. Một hướng xử lý là chuyển hóa chúng thành than sinh học (biochar) để sử dụng trong nông nghiệp và công nghiệp.\nTheo bài viết trên Tia Sáng ngày 24/11/2024, TS. Võ Thành Công và các cộng sự thuộc Trường Đại học Công nghiệp TP.HCM đã nghiên cứu chế tạo than sinh học từ nhiều loại phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long và xương bò. Một trong những ứng dụng được đề cập là sử dụng than sinh học từ vỏ sắn làm chất hấp phụ màu hữu cơ xanh methylene trong xử lý nước thải.\nThan sinh học là vật liệu rắn giàu carbon, được tạo ra thông qua quá trình nhiệt phân nguyên liệu hữu cơ trong môi trường yếm khí hoặc nghèo oxygen. Ngoài ứng dụng xử lý ô nhiễm, vật liệu này còn có thể cải tạo đất, làm phân bón, lưu trữ carbon hoặc làm chất mang trong sản xuất xúc tác.\nChất lượng than sinh học phụ thuộc đáng kể vào điều kiện nhiệt phân, đặc biệt là lượng oxygen và nhiệt độ. Khi lượng oxygen đi vào lò quá lớn, carbon trong nguyên liệu có thể bị oxi hóa thành carbon dioxide và thoát khỏi sản phẩm rắn. Điều này làm giảm hàm lượng carbon, ảnh hưởng đến cấu trúc và khả năng hấp phụ của than sinh học.\nNhóm nghiên cứu đã phát triển các quy trình khác nhau tùy theo đặc điểm của nguyên liệu. Với phế phẩm thực vật có khả năng tự cháy, có thể đưa nguyên liệu vào thiết bị nhiệt phân và tận dụng nguồn nhiệt sinh ra. Ngược lại, những vật liệu không có khả năng tự cháy như xương động vật hoặc vật liệu ẩm cần được cấp nhiệt từ bên ngoài.\nCác thử nghiệm bước đầu cho thấy than sinh học từ vỏ cà phê có thể được sử dụng làm phân bón hữu cơ, trong khi than từ vỏ sắn có khả năng hấp phụ chất màu hữu cơ. Đặc biệt, than xương được ghi nhận có khả năng hấp phụ mạnh hơn than sinh học thông thường.\nTuy nhiên, bài viết cũng nhấn mạnh rằng các kết quả nghiên cứu mới ở quy mô phòng thí nghiệm. Để mở rộng sản xuất và thương mại hóa, cần tiếp tục tính toán dựa trên đặc điểm nguồn nguyên liệu, điều kiện sản xuất và nhu cầu ứng dụng của từng địa phương.\nĐể mô hình hóa sự hao hụt carbon khi oxygen xâm nhập vào lò nhiệt phân, xét phản ứng oxi hóa hoàn toàn carbon:\nC+O2 →CO2 Giả sử phần carbon bị oxi hóa hoàn toàn chuyển thành khí carbon dioxide và thoát khỏi sản phẩm rắn. Mô hình này không mô tả toàn bộ các phản ứng phức tạp diễn ra trong quá trình nhiệt phân sinh khối. Dung lượng hấp phụ q được xác định bằng khối lượng chất màu bị hấp phụ chia cho khối lượng than sử dụng.\nHiệu suất tạo than bằng khối lượng than thu được chia cho khối lượng nguyên liệu khô ban đầu. Hàm lượng carbon tính theo phần trăm khối lượng của than sinh học. Khi tính phản ứng, sử dụng M(C) = 12,00 kg/kmol; tỷ lệ mol C:CO2 = 1:1 và thể tích mol khí bằng 24,79 m3/kmol.\n[Bảng 3: Đặc tính các mẫu than sinh học giả định — Mẫu A: khối lượng nguyên liệu khô 100 kg, hiệu suất tạo than 30%, hàm lượng carbon trong than 72%, dung lượng hấp phụ xanh methylene 95 mg/g. Mẫu B: 500 kg, 32%, 68%, 110 mg/g. Mẫu C: 250 kg, 28%, 70%, 100 mg/g. Mẫu D: 400 kg, 35%, 65%, 120 mg/g.] [Hình 3: biểu đồ cột so sánh hiệu suất tạo than của các mẫu: A = 30%, B = 32%, C = 28%, D = 35%.] Nguồn tham khảo: Tia Sáng: Khai thác “vàng đen” từ phế phẩm nông nghiệp – Thanh An (24/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "106,99 m³"
+    },
+    {
+     "label": "B",
+     "text": "167,23 m³"
+    },
+    {
+     "label": "C",
+     "text": "133,79 m³"
+    },
+    {
+     "label": "D",
+     "text": "79,87 m³"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một cơ sở dùng than sinh học mẫu B trong Bảng 3 để xử lý 2,50 m³ nước thải chứa xanh methylene. Nồng độ ban đầu là 80 mg/L và yêu cầu sau xử lý không vượt quá 10 mg/L. Trong điều kiện vận hành, than chỉ sử dụng được 75% dung lượng hấp phụ trong bảng. Sản phẩm than thương mại chứa 80% khối lượng than hoạt tính. Cơ sở đang có 2,50 kg sản phẩm. Kéo thả kết quả thích hợp vào chỗ trống.\nKhối lượng xanh methylene cần loại bỏ là [[1]]. Dung lượng hấp phụ thực tế của than mẫu B là [[2]]. Khối lượng sản phẩm than thương mại tối thiểu cần sử dụng là [[3]]. Khả năng hấp phụ tối đa của 2,50 kg sản phẩm hiện có là [[4]].",
+   "code": "DRIVE50DE21KHOAHOC-Q29",
+   "passage": "KHAI THÁC “VÀNG ĐEN” TỪ PHẾ PHẨM NÔNG NGHIỆP Phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long, rơm rạ và xương động vật thường phát sinh với khối lượng lớn sau quá trình thu hoạch và chế biến. Nếu không được tận dụng hợp lý, các loại vật liệu này có thể trở thành nguồn gây ô nhiễm môi trường. Một hướng xử lý là chuyển hóa chúng thành than sinh học (biochar) để sử dụng trong nông nghiệp và công nghiệp.\nTheo bài viết trên Tia Sáng ngày 24/11/2024, TS. Võ Thành Công và các cộng sự thuộc Trường Đại học Công nghiệp TP.HCM đã nghiên cứu chế tạo than sinh học từ nhiều loại phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long và xương bò. Một trong những ứng dụng được đề cập là sử dụng than sinh học từ vỏ sắn làm chất hấp phụ màu hữu cơ xanh methylene trong xử lý nước thải.\nThan sinh học là vật liệu rắn giàu carbon, được tạo ra thông qua quá trình nhiệt phân nguyên liệu hữu cơ trong môi trường yếm khí hoặc nghèo oxygen. Ngoài ứng dụng xử lý ô nhiễm, vật liệu này còn có thể cải tạo đất, làm phân bón, lưu trữ carbon hoặc làm chất mang trong sản xuất xúc tác.\nChất lượng than sinh học phụ thuộc đáng kể vào điều kiện nhiệt phân, đặc biệt là lượng oxygen và nhiệt độ. Khi lượng oxygen đi vào lò quá lớn, carbon trong nguyên liệu có thể bị oxi hóa thành carbon dioxide và thoát khỏi sản phẩm rắn. Điều này làm giảm hàm lượng carbon, ảnh hưởng đến cấu trúc và khả năng hấp phụ của than sinh học.\nNhóm nghiên cứu đã phát triển các quy trình khác nhau tùy theo đặc điểm của nguyên liệu. Với phế phẩm thực vật có khả năng tự cháy, có thể đưa nguyên liệu vào thiết bị nhiệt phân và tận dụng nguồn nhiệt sinh ra. Ngược lại, những vật liệu không có khả năng tự cháy như xương động vật hoặc vật liệu ẩm cần được cấp nhiệt từ bên ngoài.\nCác thử nghiệm bước đầu cho thấy than sinh học từ vỏ cà phê có thể được sử dụng làm phân bón hữu cơ, trong khi than từ vỏ sắn có khả năng hấp phụ chất màu hữu cơ. Đặc biệt, than xương được ghi nhận có khả năng hấp phụ mạnh hơn than sinh học thông thường.\nTuy nhiên, bài viết cũng nhấn mạnh rằng các kết quả nghiên cứu mới ở quy mô phòng thí nghiệm. Để mở rộng sản xuất và thương mại hóa, cần tiếp tục tính toán dựa trên đặc điểm nguồn nguyên liệu, điều kiện sản xuất và nhu cầu ứng dụng của từng địa phương.\nĐể mô hình hóa sự hao hụt carbon khi oxygen xâm nhập vào lò nhiệt phân, xét phản ứng oxi hóa hoàn toàn carbon:\nC+O2 →CO2 Giả sử phần carbon bị oxi hóa hoàn toàn chuyển thành khí carbon dioxide và thoát khỏi sản phẩm rắn. Mô hình này không mô tả toàn bộ các phản ứng phức tạp diễn ra trong quá trình nhiệt phân sinh khối. Dung lượng hấp phụ q được xác định bằng khối lượng chất màu bị hấp phụ chia cho khối lượng than sử dụng.\nHiệu suất tạo than bằng khối lượng than thu được chia cho khối lượng nguyên liệu khô ban đầu. Hàm lượng carbon tính theo phần trăm khối lượng của than sinh học. Khi tính phản ứng, sử dụng M(C) = 12,00 kg/kmol; tỷ lệ mol C:CO2 = 1:1 và thể tích mol khí bằng 24,79 m3/kmol.\n[Bảng 3: Đặc tính các mẫu than sinh học giả định — Mẫu A: khối lượng nguyên liệu khô 100 kg, hiệu suất tạo than 30%, hàm lượng carbon trong than 72%, dung lượng hấp phụ xanh methylene 95 mg/g. Mẫu B: 500 kg, 32%, 68%, 110 mg/g. Mẫu C: 250 kg, 28%, 70%, 100 mg/g. Mẫu D: 400 kg, 35%, 65%, 120 mg/g.] [Hình 3: biểu đồ cột so sánh hiệu suất tạo than của các mẫu: A = 30%, B = 32%, C = 28%, D = 35%.] Nguồn tham khảo: Tia Sáng: Khai thác “vàng đen” từ phế phẩm nông nghiệp – Thanh An (24/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "175 g",
+    "82,5 mg/g",
+    "2,65 kg",
+    "165 g",
+    "110 mg/g",
+    "2,12 kg",
+    "2,50 kg",
+    "187,5 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "tf",
+   "text": "Theo Bảng 3, một cơ sở sử dụng 400 kg nguyên liệu khô mẫu D. Giả sử 8% lượng carbon có trong than sinh học thu được bị oxygen xâm nhập và oxi hóa hoàn toàn thành CO2 theo phản ứng:\nC + O2 → CO2\nLấy M(C) = 12 kg/kmol và thể tích mol khí bằng 24,79 m³/kmol. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE21KHOAHOC-Q30",
+   "passage": "KHAI THÁC “VÀNG ĐEN” TỪ PHẾ PHẨM NÔNG NGHIỆP Phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long, rơm rạ và xương động vật thường phát sinh với khối lượng lớn sau quá trình thu hoạch và chế biến. Nếu không được tận dụng hợp lý, các loại vật liệu này có thể trở thành nguồn gây ô nhiễm môi trường. Một hướng xử lý là chuyển hóa chúng thành than sinh học (biochar) để sử dụng trong nông nghiệp và công nghiệp.\nTheo bài viết trên Tia Sáng ngày 24/11/2024, TS. Võ Thành Công và các cộng sự thuộc Trường Đại học Công nghiệp TP.HCM đã nghiên cứu chế tạo than sinh học từ nhiều loại phế phẩm nông nghiệp như vỏ sắn, vỏ cà phê, vỏ thanh long và xương bò. Một trong những ứng dụng được đề cập là sử dụng than sinh học từ vỏ sắn làm chất hấp phụ màu hữu cơ xanh methylene trong xử lý nước thải.\nThan sinh học là vật liệu rắn giàu carbon, được tạo ra thông qua quá trình nhiệt phân nguyên liệu hữu cơ trong môi trường yếm khí hoặc nghèo oxygen. Ngoài ứng dụng xử lý ô nhiễm, vật liệu này còn có thể cải tạo đất, làm phân bón, lưu trữ carbon hoặc làm chất mang trong sản xuất xúc tác.\nChất lượng than sinh học phụ thuộc đáng kể vào điều kiện nhiệt phân, đặc biệt là lượng oxygen và nhiệt độ. Khi lượng oxygen đi vào lò quá lớn, carbon trong nguyên liệu có thể bị oxi hóa thành carbon dioxide và thoát khỏi sản phẩm rắn. Điều này làm giảm hàm lượng carbon, ảnh hưởng đến cấu trúc và khả năng hấp phụ của than sinh học.\nNhóm nghiên cứu đã phát triển các quy trình khác nhau tùy theo đặc điểm của nguyên liệu. Với phế phẩm thực vật có khả năng tự cháy, có thể đưa nguyên liệu vào thiết bị nhiệt phân và tận dụng nguồn nhiệt sinh ra. Ngược lại, những vật liệu không có khả năng tự cháy như xương động vật hoặc vật liệu ẩm cần được cấp nhiệt từ bên ngoài.\nCác thử nghiệm bước đầu cho thấy than sinh học từ vỏ cà phê có thể được sử dụng làm phân bón hữu cơ, trong khi than từ vỏ sắn có khả năng hấp phụ chất màu hữu cơ. Đặc biệt, than xương được ghi nhận có khả năng hấp phụ mạnh hơn than sinh học thông thường.\nTuy nhiên, bài viết cũng nhấn mạnh rằng các kết quả nghiên cứu mới ở quy mô phòng thí nghiệm. Để mở rộng sản xuất và thương mại hóa, cần tiếp tục tính toán dựa trên đặc điểm nguồn nguyên liệu, điều kiện sản xuất và nhu cầu ứng dụng của từng địa phương.\nĐể mô hình hóa sự hao hụt carbon khi oxygen xâm nhập vào lò nhiệt phân, xét phản ứng oxi hóa hoàn toàn carbon:\nC+O2 →CO2 Giả sử phần carbon bị oxi hóa hoàn toàn chuyển thành khí carbon dioxide và thoát khỏi sản phẩm rắn. Mô hình này không mô tả toàn bộ các phản ứng phức tạp diễn ra trong quá trình nhiệt phân sinh khối. Dung lượng hấp phụ q được xác định bằng khối lượng chất màu bị hấp phụ chia cho khối lượng than sử dụng.\nHiệu suất tạo than bằng khối lượng than thu được chia cho khối lượng nguyên liệu khô ban đầu. Hàm lượng carbon tính theo phần trăm khối lượng của than sinh học. Khi tính phản ứng, sử dụng M(C) = 12,00 kg/kmol; tỷ lệ mol C:CO2 = 1:1 và thể tích mol khí bằng 24,79 m3/kmol.\n[Bảng 3: Đặc tính các mẫu than sinh học giả định — Mẫu A: khối lượng nguyên liệu khô 100 kg, hiệu suất tạo than 30%, hàm lượng carbon trong than 72%, dung lượng hấp phụ xanh methylene 95 mg/g. Mẫu B: 500 kg, 32%, 68%, 110 mg/g. Mẫu C: 250 kg, 28%, 70%, 100 mg/g. Mẫu D: 400 kg, 35%, 65%, 120 mg/g.] [Hình 3: biểu đồ cột so sánh hiệu suất tạo than của các mẫu: A = 30%, B = 32%, C = 28%, D = 35%.] Nguồn tham khảo: Tia Sáng: Khai thác “vàng đen” từ phế phẩm nông nghiệp – Thanh An (24/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Khối lượng than sinh học thu được trước khi xảy ra sự cố là 140 kg.",
+    "Khối lượng carbon ban đầu có trong than sinh học là 91 kg.",
+    "Khối lượng carbon bị oxi hóa trong sự cố là 7,28 kg.",
+    "Thể tích CO2 tạo thành trong sự cố là 16,50 m³."
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu số lượt côn trùng ghé thăm hoa giảm mạnh trong một khu vườn phụ thuộc vào côn trùng thụ phấn, quá trình nào sau đây có nguy cơ bị ảnh hưởng trực tiếp nhất?",
+   "code": "DRIVE50DE21KHOAHOC-Q31",
+   "passage": "Ô NHIỄM KHÔNG KHÍ VÀ SỰ SUY GIẢM KHẢ NĂNG THỤ PHẤN CỦA CÔN TRÙNG\nThụ phấn là quá trình chuyển hạt phấn từ bao phấn đến đầu nhụy, tạo điều kiện cho quá trình thụ tinh và hình thành hạt ở thực vật có hoa. Nhiều loài thực vật phụ thuộc vào côn trùng để thực hiện quá trình này. Ong, bướm và một số loài ruồi có thể nhận biết vị trí của hoa thông qua màu sắc và các hợp chất tạo mùi do hoa giải phóng. Khi côn trùng tiếp xúc với hoa để tìm kiếm thức ăn, hạt phấn có thể bám lên cơ thể chúng và được vận chuyển đến những bông hoa khác.\nTheo bài viết \"Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn\" đăng trên Tia Sáng ngày 12/05/2022, nhóm nghiên cứu tại Đại học Reading, Anh, đã khảo sát ảnh hưởng của ozone và khí thải động cơ diesel đối với hoạt động tìm kiếm hoa của côn trùng. Thí nghiệm ngoài trời trên cây cải mù tạt cho thấy số côn trùng đậu xuống hoa giảm đáng kể trong các khu vực tiếp xúc với chất ô nhiễm. So với đối chứng, số lượt hoa được côn trùng ghé thăm giảm 89% trong điều kiện có khí thải diesel, 83% trong điều kiện có ozone và 90% khi kết hợp hai nguồn ô nhiễm.\nMột cơ chế được đề xuất là các chất ô nhiễm có thể làm biến đổi những hợp chất tạo mùi của hoa, khiến côn trùng khó nhận biết nguồn thức ăn. Nhóm nghiên cứu còn sử dụng bẫy màu vàng để khảo sát số côn trùng đi vào khu vực thí nghiệm. Số cá thể thu được từ các bẫy tương đối giống nhau giữa các nhóm, mặc dù số lượt ghé thăm hoa khác biệt rõ rệt. Kết quả này hỗ trợ giả thuyết rằng chất ô nhiễm có thể cản trở quá trình định vị hoa, nhưng chưa loại trừ hoàn toàn những cơ chế tác động khác.\nILP xây dựng mô hình giả định trên bốn nhóm cây trồng P, Q, R và S có cùng giống, số lượng hoa, điều kiện dinh dưỡng và thời gian khảo sát. Hai yếu tố được thay đổi là mức độ ô nhiễm không khí và biện pháp bổ sung tín hiệu thị giác để thu hút côn trùng. Tỉ lệ chuyển phấn thành công được tính trên tổng số lượt côn trùng ghé thăm hoa. Trong mô hình, mỗi lượt chuyển phấn thành công được giả định xảy ra trên một bông hoa khác nhau và đủ để bông hoa đó được thụ phấn. Tỉ lệ đậu quả được tính riêng trên số hoa đã thụ phấn và số hoa chưa thụ phấn. Số quả thu được trong các bài toán được biểu diễn bằng giá trị kì vọng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các giả thiết tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Ảnh hưởng của ô nhiễm không khí và tín hiệu thị giác đến hoạt động thụ phấn trong mô hình giả định — Nhóm P: mức ô nhiễm thấp, không bổ sung tín hiệu thị giác, số lượt ghé thăm hoa/1000 hoa = 800, tỉ lệ chuyển phấn thành công 75%, tỉ lệ đậu quả của hoa đã thụ phấn 90%, của hoa chưa thụ phấn 10%, chi phí 4 đơn vị/1000 hoa. Nhóm Q: ô nhiễm thấp, có bổ sung tín hiệu thị giác, 950 lượt, chuyển phấn thành công 80%, đậu quả hoa đã thụ phấn 90%, hoa chưa thụ phấn 10%, chi phí 9. Nhóm R: ô nhiễm cao, không bổ sung, 300 lượt, chuyển phấn thành công 60%, đậu quả 90%/10%, chi phí 0. Nhóm S: ô nhiễm cao, có bổ sung, 600 lượt, chuyển phấn thành công 70%, đậu quả 90%/10%, chi phí 5.] [Hình 1: biểu đồ cột số lượt ghé thăm hoa/1000 hoa của các nhóm: P = 800, Q = 950, R = 300, S = 600.] Nguồn tham khảo: Tia Sáng: “Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn” (12/05/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vận chuyển hạt phấn đến đầu nhụy."
+    },
+    {
+     "label": "B",
+     "text": "Hấp thụ ion khoáng qua rễ."
+    },
+    {
+     "label": "C",
+     "text": "Vận chuyển nước trong mạch gỗ."
+    },
+    {
+     "label": "D",
+     "text": "Phân giải chất hữu cơ trong đất."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu muốn kiểm tra khả năng sử dụng tín hiệu thị giác để thu hút côn trùng trong điều kiện ô nhiễm không khí cao. Cặp nhóm nào trong Bảng 1 phù hợp nhất với mục tiêu này?",
+   "code": "DRIVE50DE21KHOAHOC-Q32",
+   "passage": "Ô NHIỄM KHÔNG KHÍ VÀ SỰ SUY GIẢM KHẢ NĂNG THỤ PHẤN CỦA CÔN TRÙNG\nThụ phấn là quá trình chuyển hạt phấn từ bao phấn đến đầu nhụy, tạo điều kiện cho quá trình thụ tinh và hình thành hạt ở thực vật có hoa. Nhiều loài thực vật phụ thuộc vào côn trùng để thực hiện quá trình này. Ong, bướm và một số loài ruồi có thể nhận biết vị trí của hoa thông qua màu sắc và các hợp chất tạo mùi do hoa giải phóng. Khi côn trùng tiếp xúc với hoa để tìm kiếm thức ăn, hạt phấn có thể bám lên cơ thể chúng và được vận chuyển đến những bông hoa khác.\nTheo bài viết \"Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn\" đăng trên Tia Sáng ngày 12/05/2022, nhóm nghiên cứu tại Đại học Reading, Anh, đã khảo sát ảnh hưởng của ozone và khí thải động cơ diesel đối với hoạt động tìm kiếm hoa của côn trùng. Thí nghiệm ngoài trời trên cây cải mù tạt cho thấy số côn trùng đậu xuống hoa giảm đáng kể trong các khu vực tiếp xúc với chất ô nhiễm. So với đối chứng, số lượt hoa được côn trùng ghé thăm giảm 89% trong điều kiện có khí thải diesel, 83% trong điều kiện có ozone và 90% khi kết hợp hai nguồn ô nhiễm.\nMột cơ chế được đề xuất là các chất ô nhiễm có thể làm biến đổi những hợp chất tạo mùi của hoa, khiến côn trùng khó nhận biết nguồn thức ăn. Nhóm nghiên cứu còn sử dụng bẫy màu vàng để khảo sát số côn trùng đi vào khu vực thí nghiệm. Số cá thể thu được từ các bẫy tương đối giống nhau giữa các nhóm, mặc dù số lượt ghé thăm hoa khác biệt rõ rệt. Kết quả này hỗ trợ giả thuyết rằng chất ô nhiễm có thể cản trở quá trình định vị hoa, nhưng chưa loại trừ hoàn toàn những cơ chế tác động khác.\nILP xây dựng mô hình giả định trên bốn nhóm cây trồng P, Q, R và S có cùng giống, số lượng hoa, điều kiện dinh dưỡng và thời gian khảo sát. Hai yếu tố được thay đổi là mức độ ô nhiễm không khí và biện pháp bổ sung tín hiệu thị giác để thu hút côn trùng. Tỉ lệ chuyển phấn thành công được tính trên tổng số lượt côn trùng ghé thăm hoa. Trong mô hình, mỗi lượt chuyển phấn thành công được giả định xảy ra trên một bông hoa khác nhau và đủ để bông hoa đó được thụ phấn. Tỉ lệ đậu quả được tính riêng trên số hoa đã thụ phấn và số hoa chưa thụ phấn. Số quả thu được trong các bài toán được biểu diễn bằng giá trị kì vọng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các giả thiết tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Ảnh hưởng của ô nhiễm không khí và tín hiệu thị giác đến hoạt động thụ phấn trong mô hình giả định — Nhóm P: mức ô nhiễm thấp, không bổ sung tín hiệu thị giác, số lượt ghé thăm hoa/1000 hoa = 800, tỉ lệ chuyển phấn thành công 75%, tỉ lệ đậu quả của hoa đã thụ phấn 90%, của hoa chưa thụ phấn 10%, chi phí 4 đơn vị/1000 hoa. Nhóm Q: ô nhiễm thấp, có bổ sung tín hiệu thị giác, 950 lượt, chuyển phấn thành công 80%, đậu quả hoa đã thụ phấn 90%, hoa chưa thụ phấn 10%, chi phí 9. Nhóm R: ô nhiễm cao, không bổ sung, 300 lượt, chuyển phấn thành công 60%, đậu quả 90%/10%, chi phí 0. Nhóm S: ô nhiễm cao, có bổ sung, 600 lượt, chuyển phấn thành công 70%, đậu quả 90%/10%, chi phí 5.] [Hình 1: biểu đồ cột số lượt ghé thăm hoa/1000 hoa của các nhóm: P = 800, Q = 950, R = 300, S = 600.] Nguồn tham khảo: Tia Sáng: “Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn” (12/05/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhóm P và nhóm Q."
+    },
+    {
+     "label": "B",
+     "text": "Nhóm R và nhóm S."
+    },
+    {
+     "label": "C",
+     "text": "Nhóm Q và nhóm R."
+    },
+    {
+     "label": "D",
+     "text": "Nhóm P và nhóm S."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE21KHOAHOC-Q33",
+   "passage": "Ô NHIỄM KHÔNG KHÍ VÀ SỰ SUY GIẢM KHẢ NĂNG THỤ PHẤN CỦA CÔN TRÙNG\nThụ phấn là quá trình chuyển hạt phấn từ bao phấn đến đầu nhụy, tạo điều kiện cho quá trình thụ tinh và hình thành hạt ở thực vật có hoa. Nhiều loài thực vật phụ thuộc vào côn trùng để thực hiện quá trình này. Ong, bướm và một số loài ruồi có thể nhận biết vị trí của hoa thông qua màu sắc và các hợp chất tạo mùi do hoa giải phóng. Khi côn trùng tiếp xúc với hoa để tìm kiếm thức ăn, hạt phấn có thể bám lên cơ thể chúng và được vận chuyển đến những bông hoa khác.\nTheo bài viết \"Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn\" đăng trên Tia Sáng ngày 12/05/2022, nhóm nghiên cứu tại Đại học Reading, Anh, đã khảo sát ảnh hưởng của ozone và khí thải động cơ diesel đối với hoạt động tìm kiếm hoa của côn trùng. Thí nghiệm ngoài trời trên cây cải mù tạt cho thấy số côn trùng đậu xuống hoa giảm đáng kể trong các khu vực tiếp xúc với chất ô nhiễm. So với đối chứng, số lượt hoa được côn trùng ghé thăm giảm 89% trong điều kiện có khí thải diesel, 83% trong điều kiện có ozone và 90% khi kết hợp hai nguồn ô nhiễm.\nMột cơ chế được đề xuất là các chất ô nhiễm có thể làm biến đổi những hợp chất tạo mùi của hoa, khiến côn trùng khó nhận biết nguồn thức ăn. Nhóm nghiên cứu còn sử dụng bẫy màu vàng để khảo sát số côn trùng đi vào khu vực thí nghiệm. Số cá thể thu được từ các bẫy tương đối giống nhau giữa các nhóm, mặc dù số lượt ghé thăm hoa khác biệt rõ rệt. Kết quả này hỗ trợ giả thuyết rằng chất ô nhiễm có thể cản trở quá trình định vị hoa, nhưng chưa loại trừ hoàn toàn những cơ chế tác động khác.\nILP xây dựng mô hình giả định trên bốn nhóm cây trồng P, Q, R và S có cùng giống, số lượng hoa, điều kiện dinh dưỡng và thời gian khảo sát. Hai yếu tố được thay đổi là mức độ ô nhiễm không khí và biện pháp bổ sung tín hiệu thị giác để thu hút côn trùng. Tỉ lệ chuyển phấn thành công được tính trên tổng số lượt côn trùng ghé thăm hoa. Trong mô hình, mỗi lượt chuyển phấn thành công được giả định xảy ra trên một bông hoa khác nhau và đủ để bông hoa đó được thụ phấn. Tỉ lệ đậu quả được tính riêng trên số hoa đã thụ phấn và số hoa chưa thụ phấn. Số quả thu được trong các bài toán được biểu diễn bằng giá trị kì vọng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các giả thiết tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Ảnh hưởng của ô nhiễm không khí và tín hiệu thị giác đến hoạt động thụ phấn trong mô hình giả định — Nhóm P: mức ô nhiễm thấp, không bổ sung tín hiệu thị giác, số lượt ghé thăm hoa/1000 hoa = 800, tỉ lệ chuyển phấn thành công 75%, tỉ lệ đậu quả của hoa đã thụ phấn 90%, của hoa chưa thụ phấn 10%, chi phí 4 đơn vị/1000 hoa. Nhóm Q: ô nhiễm thấp, có bổ sung tín hiệu thị giác, 950 lượt, chuyển phấn thành công 80%, đậu quả hoa đã thụ phấn 90%, hoa chưa thụ phấn 10%, chi phí 9. Nhóm R: ô nhiễm cao, không bổ sung, 300 lượt, chuyển phấn thành công 60%, đậu quả 90%/10%, chi phí 0. Nhóm S: ô nhiễm cao, có bổ sung, 600 lượt, chuyển phấn thành công 70%, đậu quả 90%/10%, chi phí 5.] [Hình 1: biểu đồ cột số lượt ghé thăm hoa/1000 hoa của các nhóm: P = 800, Q = 950, R = 300, S = 600.] Nguồn tham khảo: Tia Sáng: “Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn” (12/05/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Số côn trùng đi vào khu vực khảo sát tương đương nhau không nhất thiết dẫn đến số lượt ghé thăm hoa tương đương nhau.",
+    "Ô nhiễm không khí chỉ có thể làm giảm khả năng thụ phấn bằng cách tiêu diệt côn trùng.",
+    "Số lượt ghé thăm hoa của nhóm S bằng 75% số lượt ghé thăm của nhóm P.",
+    "Tỉ lệ đậu quả của hoa đã thụ phấn trong mô hình giảm từ 90% xuống 10% khi mức ô nhiễm tăng."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong nhóm S, không phải mọi lượt côn trùng ghé thăm hoa đều dẫn đến chuyển phấn thành công. Trên mỗi 1000 hoa, số lượt ghé thăm không chuyển phấn thành công nhiều hơn hay ít hơn nhóm R bao nhiêu?",
+   "code": "DRIVE50DE21KHOAHOC-Q34",
+   "passage": "Ô NHIỄM KHÔNG KHÍ VÀ SỰ SUY GIẢM KHẢ NĂNG THỤ PHẤN CỦA CÔN TRÙNG\nThụ phấn là quá trình chuyển hạt phấn từ bao phấn đến đầu nhụy, tạo điều kiện cho quá trình thụ tinh và hình thành hạt ở thực vật có hoa. Nhiều loài thực vật phụ thuộc vào côn trùng để thực hiện quá trình này. Ong, bướm và một số loài ruồi có thể nhận biết vị trí của hoa thông qua màu sắc và các hợp chất tạo mùi do hoa giải phóng. Khi côn trùng tiếp xúc với hoa để tìm kiếm thức ăn, hạt phấn có thể bám lên cơ thể chúng và được vận chuyển đến những bông hoa khác.\nTheo bài viết \"Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn\" đăng trên Tia Sáng ngày 12/05/2022, nhóm nghiên cứu tại Đại học Reading, Anh, đã khảo sát ảnh hưởng của ozone và khí thải động cơ diesel đối với hoạt động tìm kiếm hoa của côn trùng. Thí nghiệm ngoài trời trên cây cải mù tạt cho thấy số côn trùng đậu xuống hoa giảm đáng kể trong các khu vực tiếp xúc với chất ô nhiễm. So với đối chứng, số lượt hoa được côn trùng ghé thăm giảm 89% trong điều kiện có khí thải diesel, 83% trong điều kiện có ozone và 90% khi kết hợp hai nguồn ô nhiễm.\nMột cơ chế được đề xuất là các chất ô nhiễm có thể làm biến đổi những hợp chất tạo mùi của hoa, khiến côn trùng khó nhận biết nguồn thức ăn. Nhóm nghiên cứu còn sử dụng bẫy màu vàng để khảo sát số côn trùng đi vào khu vực thí nghiệm. Số cá thể thu được từ các bẫy tương đối giống nhau giữa các nhóm, mặc dù số lượt ghé thăm hoa khác biệt rõ rệt. Kết quả này hỗ trợ giả thuyết rằng chất ô nhiễm có thể cản trở quá trình định vị hoa, nhưng chưa loại trừ hoàn toàn những cơ chế tác động khác.\nILP xây dựng mô hình giả định trên bốn nhóm cây trồng P, Q, R và S có cùng giống, số lượng hoa, điều kiện dinh dưỡng và thời gian khảo sát. Hai yếu tố được thay đổi là mức độ ô nhiễm không khí và biện pháp bổ sung tín hiệu thị giác để thu hút côn trùng. Tỉ lệ chuyển phấn thành công được tính trên tổng số lượt côn trùng ghé thăm hoa. Trong mô hình, mỗi lượt chuyển phấn thành công được giả định xảy ra trên một bông hoa khác nhau và đủ để bông hoa đó được thụ phấn. Tỉ lệ đậu quả được tính riêng trên số hoa đã thụ phấn và số hoa chưa thụ phấn. Số quả thu được trong các bài toán được biểu diễn bằng giá trị kì vọng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các giả thiết tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Ảnh hưởng của ô nhiễm không khí và tín hiệu thị giác đến hoạt động thụ phấn trong mô hình giả định — Nhóm P: mức ô nhiễm thấp, không bổ sung tín hiệu thị giác, số lượt ghé thăm hoa/1000 hoa = 800, tỉ lệ chuyển phấn thành công 75%, tỉ lệ đậu quả của hoa đã thụ phấn 90%, của hoa chưa thụ phấn 10%, chi phí 4 đơn vị/1000 hoa. Nhóm Q: ô nhiễm thấp, có bổ sung tín hiệu thị giác, 950 lượt, chuyển phấn thành công 80%, đậu quả hoa đã thụ phấn 90%, hoa chưa thụ phấn 10%, chi phí 9. Nhóm R: ô nhiễm cao, không bổ sung, 300 lượt, chuyển phấn thành công 60%, đậu quả 90%/10%, chi phí 0. Nhóm S: ô nhiễm cao, có bổ sung, 600 lượt, chuyển phấn thành công 70%, đậu quả 90%/10%, chi phí 5.] [Hình 1: biểu đồ cột số lượt ghé thăm hoa/1000 hoa của các nhóm: P = 800, Q = 950, R = 300, S = 600.] Nguồn tham khảo: Tia Sáng: “Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn” (12/05/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ít hơn 60 lượt."
+    },
+    {
+     "label": "B",
+     "text": "Nhiều hơn 120 lượt."
+    },
+    {
+     "label": "C",
+     "text": "Nhiều hơn 60 lượt."
+    },
+    {
+     "label": "D",
+     "text": "Ít hơn 120 lượt."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một khu vườn có 1000 hoa trong điều kiện tương ứng với nhóm S. Một biện pháp bổ sung giúp tăng số hoa được thụ phấn thành công thêm 100 hoa mà không làm thay đổi tổng số hoa và tỉ lệ đậu quả của từng nhóm hoa. Theo mô hình giả định, số quả kì vọng của khu vườn tăng thêm bao nhiêu?",
+   "code": "DRIVE50DE21KHOAHOC-Q35",
+   "passage": "Ô NHIỄM KHÔNG KHÍ VÀ SỰ SUY GIẢM KHẢ NĂNG THỤ PHẤN CỦA CÔN TRÙNG\nThụ phấn là quá trình chuyển hạt phấn từ bao phấn đến đầu nhụy, tạo điều kiện cho quá trình thụ tinh và hình thành hạt ở thực vật có hoa. Nhiều loài thực vật phụ thuộc vào côn trùng để thực hiện quá trình này. Ong, bướm và một số loài ruồi có thể nhận biết vị trí của hoa thông qua màu sắc và các hợp chất tạo mùi do hoa giải phóng. Khi côn trùng tiếp xúc với hoa để tìm kiếm thức ăn, hạt phấn có thể bám lên cơ thể chúng và được vận chuyển đến những bông hoa khác.\nTheo bài viết \"Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn\" đăng trên Tia Sáng ngày 12/05/2022, nhóm nghiên cứu tại Đại học Reading, Anh, đã khảo sát ảnh hưởng của ozone và khí thải động cơ diesel đối với hoạt động tìm kiếm hoa của côn trùng. Thí nghiệm ngoài trời trên cây cải mù tạt cho thấy số côn trùng đậu xuống hoa giảm đáng kể trong các khu vực tiếp xúc với chất ô nhiễm. So với đối chứng, số lượt hoa được côn trùng ghé thăm giảm 89% trong điều kiện có khí thải diesel, 83% trong điều kiện có ozone và 90% khi kết hợp hai nguồn ô nhiễm.\nMột cơ chế được đề xuất là các chất ô nhiễm có thể làm biến đổi những hợp chất tạo mùi của hoa, khiến côn trùng khó nhận biết nguồn thức ăn. Nhóm nghiên cứu còn sử dụng bẫy màu vàng để khảo sát số côn trùng đi vào khu vực thí nghiệm. Số cá thể thu được từ các bẫy tương đối giống nhau giữa các nhóm, mặc dù số lượt ghé thăm hoa khác biệt rõ rệt. Kết quả này hỗ trợ giả thuyết rằng chất ô nhiễm có thể cản trở quá trình định vị hoa, nhưng chưa loại trừ hoàn toàn những cơ chế tác động khác.\nILP xây dựng mô hình giả định trên bốn nhóm cây trồng P, Q, R và S có cùng giống, số lượng hoa, điều kiện dinh dưỡng và thời gian khảo sát. Hai yếu tố được thay đổi là mức độ ô nhiễm không khí và biện pháp bổ sung tín hiệu thị giác để thu hút côn trùng. Tỉ lệ chuyển phấn thành công được tính trên tổng số lượt côn trùng ghé thăm hoa. Trong mô hình, mỗi lượt chuyển phấn thành công được giả định xảy ra trên một bông hoa khác nhau và đủ để bông hoa đó được thụ phấn. Tỉ lệ đậu quả được tính riêng trên số hoa đã thụ phấn và số hoa chưa thụ phấn. Số quả thu được trong các bài toán được biểu diễn bằng giá trị kì vọng. Toàn bộ số liệu trong bảng, biểu đồ, chi phí và các giả thiết tính toán dưới đây là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\n[Bảng 1: Ảnh hưởng của ô nhiễm không khí và tín hiệu thị giác đến hoạt động thụ phấn trong mô hình giả định — Nhóm P: mức ô nhiễm thấp, không bổ sung tín hiệu thị giác, số lượt ghé thăm hoa/1000 hoa = 800, tỉ lệ chuyển phấn thành công 75%, tỉ lệ đậu quả của hoa đã thụ phấn 90%, của hoa chưa thụ phấn 10%, chi phí 4 đơn vị/1000 hoa. Nhóm Q: ô nhiễm thấp, có bổ sung tín hiệu thị giác, 950 lượt, chuyển phấn thành công 80%, đậu quả hoa đã thụ phấn 90%, hoa chưa thụ phấn 10%, chi phí 9. Nhóm R: ô nhiễm cao, không bổ sung, 300 lượt, chuyển phấn thành công 60%, đậu quả 90%/10%, chi phí 0. Nhóm S: ô nhiễm cao, có bổ sung, 600 lượt, chuyển phấn thành công 70%, đậu quả 90%/10%, chi phí 5.] [Hình 1: biểu đồ cột số lượt ghé thăm hoa/1000 hoa của các nhóm: P = 800, Q = 950, R = 300, S = 600.] Nguồn tham khảo: Tia Sáng: “Ô nhiễm không khí có thể cản trở quá trình côn trùng thụ phấn” (12/05/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "100 quả."
+    },
+    {
+     "label": "B",
+     "text": "90 quả."
+    },
+    {
+     "label": "C",
+     "text": "10 quả."
+    },
+    {
+     "label": "D",
+     "text": "80 quả."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi hoạt tính enzyme lactase trong ruột non suy giảm, hiện tượng nào sau đây có thể xảy ra?",
+   "code": "DRIVE50DE21KHOAHOC-Q36",
+   "passage": "ENZYME LACTASE, KHẢ NĂNG TIÊU HÓA LACTOSE VÀ SỰ THÍCH NGHI CỦA CON NGƯỜI VỚI VIỆC SỬ DỤNG SỮA\nLactose là một loại đường đôi có trong sữa động vật, được cấu tạo từ một phân tử glucose liên kết với một phân tử galactose. Ở người, enzyme lactase nằm trên bề mặt tế bào biểu mô ruột non có chức năng xúc tác quá trình thủy phân lactose thành glucose và galactose. Hai loại đường đơn này có thể được hấp thụ qua biểu mô ruột. Khi hoạt tính lactase thấp, một phần lactose không được tiêu hóa có thể đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men, tạo khí và các sản phẩm chuyển hóa khác.\nTheo bài viết \"Tại sao con người bắt đầu uống sữa bò?\" đăng trên Tia Sáng năm 2023, các bằng chứng khảo cổ cho thấy con người đã sử dụng sữa động vật từ khoảng 9000 năm trước. Việc sử dụng sữa xuất hiện trước khi những biến thể di truyền giúp duy trì khả năng tiêu hóa lactose ở tuổi trưởng thành trở nên phổ biến trong một số quần thể. Sự phát triển của các tập quán chăn nuôi và chế biến sữa có mối liên hệ với quá trình thích nghi sinh học và văn hóa của con người.\nBài báo còn đề cập khả năng các cộng đồng người chăn nuôi tại Mông Cổ sử dụng sản phẩm từ sữa mặc dù những biến thể di truyền duy trì hoạt tính lactase ở tuổi trưởng thành không phổ biến tại đây. Một giả thuyết được đưa ra là hệ vi sinh vật đường ruột có thể góp phần tạo nên sự khác biệt về khả năng dung nạp sữa. Bên cạnh đó, quá trình lên men để sản xuất sữa chua hoặc các sản phẩm sữa khác có thể làm giảm lượng lactose còn lại. Vì vậy, khả năng sử dụng sữa không chỉ phụ thuộc vào yếu tố di truyền mà còn liên quan đến cách chế biến thực phẩm và đặc điểm sinh lí của từng cá thể.\nILP xây dựng mô hình giả định về bốn quy trình xử lí sữa P, Q, R và S. Mỗi lít sữa nguyên liệu chứa 48 g lactose. Giai đoạn thứ nhất sử dụng enzyme lactase để thủy phân một phần lactose. Giai đoạn thứ hai sử dụng vi sinh vật để tiêu thụ một phần lượng lactose còn lại sau giai đoạn thứ nhất. Trong mô hình đơn giản hóa, vi sinh vật chỉ tiêu thụ lactose còn lại mà không tiêu thụ glucose và galactose được tạo ra ở giai đoạn thứ nhất. Hiệu suất thu hồi sản phẩm biểu thị phần thể tích sữa được giữ lại sau hai giai đoạn; lượng các chất hòa tan bị mất tỉ lệ thuận với phần thể tích bị mất. Coi sự thay đổi thể tích do các phản ứng sinh hóa là không đáng kể. Phương trình thủy phân lactose: C12 H22 O11 + H2 O → C6 H12 O6 (glucose) +C6 H12 O6 (galactose). Cho khối lượng mol của lactose bằng 342 g/mol, glucose và galactose đều bằng 180 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí và tình huống tính\ntoán là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn dinh dưỡng dành cho người.\n[Bảng 2: Các thông số của bốn quy trình xử lí lactose giả định — Quy trình P: lactose được thủy phân ở giai đoạn 1 là 70%, lactose còn lại được vi sinh vật tiêu thụ ở giai đoạn 2 là 50%, hiệu suất thu hồi thể tích sản phẩm 98%, chi phí 5 đơn vị/L sữa nguyên liệu. Quy trình Q: 90%, 50%, 90%, 6 đơn vị/L. Quy trình R: 80%, 75%, 96%, 8 đơn vị/L. Quy trình S: 85%, 80%, 96%, 11 đơn vị/L.] [Hình 2: biểu đồ so sánh tỉ lệ thủy phân lactose giai đoạn 1 và tỉ lệ tiêu thụ lactose còn lại giai đoạn 2: P = 70%/50%, Q = 90%/50%, R = 80%/75%, S = 85%/80%.] Nguồn tham khảo: Tia Sáng: “Tại sao con người bắt đầu uống sữa bò?” (2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Toàn bộ lactose được hấp thụ trực tiếp mà không cần thủy phân."
+    },
+    {
+     "label": "B",
+     "text": "Nhiều lactose chưa được tiêu hóa đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men."
+    },
+    {
+     "label": "C",
+     "text": "Lactose được chuyển trực tiếp thành protein trong ruột non."
+    },
+    {
+     "label": "D",
+     "text": "Vi sinh vật đường ruột mất hoàn toàn khả năng chuyển hóa chất hữu cơ."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở nhận thấy sữa sau khi lên men chứa ít lactose hơn sữa nguyên liệu. Thiết kế thí nghiệm nào phù hợp nhất để kiểm tra vai trò của vi sinh vật trong sự thay đổi này?",
+   "code": "DRIVE50DE21KHOAHOC-Q37",
+   "passage": "ENZYME LACTASE, KHẢ NĂNG TIÊU HÓA LACTOSE VÀ SỰ THÍCH NGHI CỦA CON NGƯỜI VỚI VIỆC SỬ DỤNG SỮA\nLactose là một loại đường đôi có trong sữa động vật, được cấu tạo từ một phân tử glucose liên kết với một phân tử galactose. Ở người, enzyme lactase nằm trên bề mặt tế bào biểu mô ruột non có chức năng xúc tác quá trình thủy phân lactose thành glucose và galactose. Hai loại đường đơn này có thể được hấp thụ qua biểu mô ruột. Khi hoạt tính lactase thấp, một phần lactose không được tiêu hóa có thể đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men, tạo khí và các sản phẩm chuyển hóa khác.\nTheo bài viết \"Tại sao con người bắt đầu uống sữa bò?\" đăng trên Tia Sáng năm 2023, các bằng chứng khảo cổ cho thấy con người đã sử dụng sữa động vật từ khoảng 9000 năm trước. Việc sử dụng sữa xuất hiện trước khi những biến thể di truyền giúp duy trì khả năng tiêu hóa lactose ở tuổi trưởng thành trở nên phổ biến trong một số quần thể. Sự phát triển của các tập quán chăn nuôi và chế biến sữa có mối liên hệ với quá trình thích nghi sinh học và văn hóa của con người.\nBài báo còn đề cập khả năng các cộng đồng người chăn nuôi tại Mông Cổ sử dụng sản phẩm từ sữa mặc dù những biến thể di truyền duy trì hoạt tính lactase ở tuổi trưởng thành không phổ biến tại đây. Một giả thuyết được đưa ra là hệ vi sinh vật đường ruột có thể góp phần tạo nên sự khác biệt về khả năng dung nạp sữa. Bên cạnh đó, quá trình lên men để sản xuất sữa chua hoặc các sản phẩm sữa khác có thể làm giảm lượng lactose còn lại. Vì vậy, khả năng sử dụng sữa không chỉ phụ thuộc vào yếu tố di truyền mà còn liên quan đến cách chế biến thực phẩm và đặc điểm sinh lí của từng cá thể.\nILP xây dựng mô hình giả định về bốn quy trình xử lí sữa P, Q, R và S. Mỗi lít sữa nguyên liệu chứa 48 g lactose. Giai đoạn thứ nhất sử dụng enzyme lactase để thủy phân một phần lactose. Giai đoạn thứ hai sử dụng vi sinh vật để tiêu thụ một phần lượng lactose còn lại sau giai đoạn thứ nhất. Trong mô hình đơn giản hóa, vi sinh vật chỉ tiêu thụ lactose còn lại mà không tiêu thụ glucose và galactose được tạo ra ở giai đoạn thứ nhất. Hiệu suất thu hồi sản phẩm biểu thị phần thể tích sữa được giữ lại sau hai giai đoạn; lượng các chất hòa tan bị mất tỉ lệ thuận với phần thể tích bị mất. Coi sự thay đổi thể tích do các phản ứng sinh hóa là không đáng kể. Phương trình thủy phân lactose: C12 H22 O11 + H2 O → C6 H12 O6 (glucose) +C6 H12 O6 (galactose). Cho khối lượng mol của lactose bằng 342 g/mol, glucose và galactose đều bằng 180 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí và tình huống tính\ntoán là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn dinh dưỡng dành cho người.\n[Bảng 2: Các thông số của bốn quy trình xử lí lactose giả định — Quy trình P: lactose được thủy phân ở giai đoạn 1 là 70%, lactose còn lại được vi sinh vật tiêu thụ ở giai đoạn 2 là 50%, hiệu suất thu hồi thể tích sản phẩm 98%, chi phí 5 đơn vị/L sữa nguyên liệu. Quy trình Q: 90%, 50%, 90%, 6 đơn vị/L. Quy trình R: 80%, 75%, 96%, 8 đơn vị/L. Quy trình S: 85%, 80%, 96%, 11 đơn vị/L.] [Hình 2: biểu đồ so sánh tỉ lệ thủy phân lactose giai đoạn 1 và tỉ lệ tiêu thụ lactose còn lại giai đoạn 2: P = 70%/50%, Q = 90%/50%, R = 80%/75%, S = 85%/80%.] Nguồn tham khảo: Tia Sáng: “Tại sao con người bắt đầu uống sữa bò?” (2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh hai loại sữa có nguồn gốc khác nhau và không đo lượng lactose ban đầu."
+    },
+    {
+     "label": "B",
+     "text": "Thay đổi đồng thời nhiệt độ, lượng enzyme lactase và loại sữa nguyên liệu."
+    },
+    {
+     "label": "C",
+     "text": "Chia cùng một lượng sữa thành hai mẫu có điều kiện tương đương, chỉ bổ sung vi sinh vật lên men vào một mẫu rồi so sánh lượng lactose trước và sau xử lí."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ đo thể tích sữa sau khi lên men mà không xác định lượng lactose."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một cơ sở sử dụng quy trình R để xử lí 10 L sữa nguyên liệu. Căn cứ vào Bảng 2, hãy kéo các thẻ thích hợp vào ba chỗ trống để hoàn thành quá trình xác định lượng lactose còn lại trước công đoạn thu hồi sản phẩm. Mỗi thẻ chỉ được sử dụng một lần và có một thẻ nhiễu.\n(1) Khối lượng lactose bị thủy phân ở giai đoạn thứ nhất là [[1]].\n(2) Khối lượng lactose được vi sinh vật tiêu thụ ở giai đoạn thứ hai là [[2]].\n(3) Khối lượng lactose còn lại sau hai giai đoạn, trước khi thu hồi sản phẩm, là [[3]].",
+   "code": "DRIVE50DE21KHOAHOC-Q38",
+   "passage": "ENZYME LACTASE, KHẢ NĂNG TIÊU HÓA LACTOSE VÀ SỰ THÍCH NGHI CỦA CON NGƯỜI VỚI VIỆC SỬ DỤNG SỮA\nLactose là một loại đường đôi có trong sữa động vật, được cấu tạo từ một phân tử glucose liên kết với một phân tử galactose. Ở người, enzyme lactase nằm trên bề mặt tế bào biểu mô ruột non có chức năng xúc tác quá trình thủy phân lactose thành glucose và galactose. Hai loại đường đơn này có thể được hấp thụ qua biểu mô ruột. Khi hoạt tính lactase thấp, một phần lactose không được tiêu hóa có thể đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men, tạo khí và các sản phẩm chuyển hóa khác.\nTheo bài viết \"Tại sao con người bắt đầu uống sữa bò?\" đăng trên Tia Sáng năm 2023, các bằng chứng khảo cổ cho thấy con người đã sử dụng sữa động vật từ khoảng 9000 năm trước. Việc sử dụng sữa xuất hiện trước khi những biến thể di truyền giúp duy trì khả năng tiêu hóa lactose ở tuổi trưởng thành trở nên phổ biến trong một số quần thể. Sự phát triển của các tập quán chăn nuôi và chế biến sữa có mối liên hệ với quá trình thích nghi sinh học và văn hóa của con người.\nBài báo còn đề cập khả năng các cộng đồng người chăn nuôi tại Mông Cổ sử dụng sản phẩm từ sữa mặc dù những biến thể di truyền duy trì hoạt tính lactase ở tuổi trưởng thành không phổ biến tại đây. Một giả thuyết được đưa ra là hệ vi sinh vật đường ruột có thể góp phần tạo nên sự khác biệt về khả năng dung nạp sữa. Bên cạnh đó, quá trình lên men để sản xuất sữa chua hoặc các sản phẩm sữa khác có thể làm giảm lượng lactose còn lại. Vì vậy, khả năng sử dụng sữa không chỉ phụ thuộc vào yếu tố di truyền mà còn liên quan đến cách chế biến thực phẩm và đặc điểm sinh lí của từng cá thể.\nILP xây dựng mô hình giả định về bốn quy trình xử lí sữa P, Q, R và S. Mỗi lít sữa nguyên liệu chứa 48 g lactose. Giai đoạn thứ nhất sử dụng enzyme lactase để thủy phân một phần lactose. Giai đoạn thứ hai sử dụng vi sinh vật để tiêu thụ một phần lượng lactose còn lại sau giai đoạn thứ nhất. Trong mô hình đơn giản hóa, vi sinh vật chỉ tiêu thụ lactose còn lại mà không tiêu thụ glucose và galactose được tạo ra ở giai đoạn thứ nhất. Hiệu suất thu hồi sản phẩm biểu thị phần thể tích sữa được giữ lại sau hai giai đoạn; lượng các chất hòa tan bị mất tỉ lệ thuận với phần thể tích bị mất. Coi sự thay đổi thể tích do các phản ứng sinh hóa là không đáng kể. Phương trình thủy phân lactose: C12 H22 O11 + H2 O → C6 H12 O6 (glucose) +C6 H12 O6 (galactose). Cho khối lượng mol của lactose bằng 342 g/mol, glucose và galactose đều bằng 180 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí và tình huống tính\ntoán là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn dinh dưỡng dành cho người.\n[Bảng 2: Các thông số của bốn quy trình xử lí lactose giả định — Quy trình P: lactose được thủy phân ở giai đoạn 1 là 70%, lactose còn lại được vi sinh vật tiêu thụ ở giai đoạn 2 là 50%, hiệu suất thu hồi thể tích sản phẩm 98%, chi phí 5 đơn vị/L sữa nguyên liệu. Quy trình Q: 90%, 50%, 90%, 6 đơn vị/L. Quy trình R: 80%, 75%, 96%, 8 đơn vị/L. Quy trình S: 85%, 80%, 96%, 11 đơn vị/L.] [Hình 2: biểu đồ so sánh tỉ lệ thủy phân lactose giai đoạn 1 và tỉ lệ tiêu thụ lactose còn lại giai đoạn 2: P = 70%/50%, Q = 90%/50%, R = 80%/75%, S = 85%/80%.] Nguồn tham khảo: Tia Sáng: “Tại sao con người bắt đầu uống sữa bò?” (2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "24 g",
+    "96 g",
+    "72 g",
+    "384 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một cơ sở xử lí hai lô sữa nguyên liệu có cùng thể tích 100 L bằng quy trình P và quy trình S. Căn cứ vào ngữ liệu và Bảng 2, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE21KHOAHOC-Q39",
+   "passage": "ENZYME LACTASE, KHẢ NĂNG TIÊU HÓA LACTOSE VÀ SỰ THÍCH NGHI CỦA CON NGƯỜI VỚI VIỆC SỬ DỤNG SỮA\nLactose là một loại đường đôi có trong sữa động vật, được cấu tạo từ một phân tử glucose liên kết với một phân tử galactose. Ở người, enzyme lactase nằm trên bề mặt tế bào biểu mô ruột non có chức năng xúc tác quá trình thủy phân lactose thành glucose và galactose. Hai loại đường đơn này có thể được hấp thụ qua biểu mô ruột. Khi hoạt tính lactase thấp, một phần lactose không được tiêu hóa có thể đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men, tạo khí và các sản phẩm chuyển hóa khác.\nTheo bài viết \"Tại sao con người bắt đầu uống sữa bò?\" đăng trên Tia Sáng năm 2023, các bằng chứng khảo cổ cho thấy con người đã sử dụng sữa động vật từ khoảng 9000 năm trước. Việc sử dụng sữa xuất hiện trước khi những biến thể di truyền giúp duy trì khả năng tiêu hóa lactose ở tuổi trưởng thành trở nên phổ biến trong một số quần thể. Sự phát triển của các tập quán chăn nuôi và chế biến sữa có mối liên hệ với quá trình thích nghi sinh học và văn hóa của con người.\nBài báo còn đề cập khả năng các cộng đồng người chăn nuôi tại Mông Cổ sử dụng sản phẩm từ sữa mặc dù những biến thể di truyền duy trì hoạt tính lactase ở tuổi trưởng thành không phổ biến tại đây. Một giả thuyết được đưa ra là hệ vi sinh vật đường ruột có thể góp phần tạo nên sự khác biệt về khả năng dung nạp sữa. Bên cạnh đó, quá trình lên men để sản xuất sữa chua hoặc các sản phẩm sữa khác có thể làm giảm lượng lactose còn lại. Vì vậy, khả năng sử dụng sữa không chỉ phụ thuộc vào yếu tố di truyền mà còn liên quan đến cách chế biến thực phẩm và đặc điểm sinh lí của từng cá thể.\nILP xây dựng mô hình giả định về bốn quy trình xử lí sữa P, Q, R và S. Mỗi lít sữa nguyên liệu chứa 48 g lactose. Giai đoạn thứ nhất sử dụng enzyme lactase để thủy phân một phần lactose. Giai đoạn thứ hai sử dụng vi sinh vật để tiêu thụ một phần lượng lactose còn lại sau giai đoạn thứ nhất. Trong mô hình đơn giản hóa, vi sinh vật chỉ tiêu thụ lactose còn lại mà không tiêu thụ glucose và galactose được tạo ra ở giai đoạn thứ nhất. Hiệu suất thu hồi sản phẩm biểu thị phần thể tích sữa được giữ lại sau hai giai đoạn; lượng các chất hòa tan bị mất tỉ lệ thuận với phần thể tích bị mất. Coi sự thay đổi thể tích do các phản ứng sinh hóa là không đáng kể. Phương trình thủy phân lactose: C12 H22 O11 + H2 O → C6 H12 O6 (glucose) +C6 H12 O6 (galactose). Cho khối lượng mol của lactose bằng 342 g/mol, glucose và galactose đều bằng 180 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí và tình huống tính\ntoán là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn dinh dưỡng dành cho người.\n[Bảng 2: Các thông số của bốn quy trình xử lí lactose giả định — Quy trình P: lactose được thủy phân ở giai đoạn 1 là 70%, lactose còn lại được vi sinh vật tiêu thụ ở giai đoạn 2 là 50%, hiệu suất thu hồi thể tích sản phẩm 98%, chi phí 5 đơn vị/L sữa nguyên liệu. Quy trình Q: 90%, 50%, 90%, 6 đơn vị/L. Quy trình R: 80%, 75%, 96%, 8 đơn vị/L. Quy trình S: 85%, 80%, 96%, 11 đơn vị/L.] [Hình 2: biểu đồ so sánh tỉ lệ thủy phân lactose giai đoạn 1 và tỉ lệ tiêu thụ lactose còn lại giai đoạn 2: P = 70%/50%, Q = 90%/50%, R = 80%/75%, S = 85%/80%.] Nguồn tham khảo: Tia Sáng: “Tại sao con người bắt đầu uống sữa bò?” (2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Quy trình P loại bỏ được 85% lượng lactose ban đầu thông qua hai giai đoạn xử lí sinh học, trước khi thu hồi sản phẩm.",
+    "Quy trình S loại bỏ được 97% lượng lactose ban đầu thông qua hai giai đoạn xử lí sinh học, trước khi thu hồi sản phẩm.",
+    "Công đoạn thu hồi làm giảm nồng độ lactose trong sản phẩm vì một phần thể tích sữa bị mất.",
+    "Nếu chuyển từ quy trình P sang quy trình S, cơ sở vừa giảm được lượng lactose còn lại vừa tăng thể tích sản phẩm thu hồi."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn quy trình P, Q, R và S để xử lí 100 L sữa nguyên liệu. Quy trình được chọn phải đồng thời đáp ứng ba điều kiện: (1) lượng lactose còn lại sau hai giai đoạn xử lí sinh học không vượt quá 5% lượng ban đầu; (2) thể tích sản phẩm thu hồi không thấp hơn 95 L; (3) tổng chi phí xử lí không vượt quá 900 đơn vị. Các tỉ lệ và chi phí được áp dụng đúng như Bảng 2. Quy trình nào đáp ứng đầy đủ cả ba điều kiện?",
+   "code": "DRIVE50DE21KHOAHOC-Q40",
+   "passage": "ENZYME LACTASE, KHẢ NĂNG TIÊU HÓA LACTOSE VÀ SỰ THÍCH NGHI CỦA CON NGƯỜI VỚI VIỆC SỬ DỤNG SỮA\nLactose là một loại đường đôi có trong sữa động vật, được cấu tạo từ một phân tử glucose liên kết với một phân tử galactose. Ở người, enzyme lactase nằm trên bề mặt tế bào biểu mô ruột non có chức năng xúc tác quá trình thủy phân lactose thành glucose và galactose. Hai loại đường đơn này có thể được hấp thụ qua biểu mô ruột. Khi hoạt tính lactase thấp, một phần lactose không được tiêu hóa có thể đi xuống ruột già và trở thành cơ chất cho vi sinh vật lên men, tạo khí và các sản phẩm chuyển hóa khác.\nTheo bài viết \"Tại sao con người bắt đầu uống sữa bò?\" đăng trên Tia Sáng năm 2023, các bằng chứng khảo cổ cho thấy con người đã sử dụng sữa động vật từ khoảng 9000 năm trước. Việc sử dụng sữa xuất hiện trước khi những biến thể di truyền giúp duy trì khả năng tiêu hóa lactose ở tuổi trưởng thành trở nên phổ biến trong một số quần thể. Sự phát triển của các tập quán chăn nuôi và chế biến sữa có mối liên hệ với quá trình thích nghi sinh học và văn hóa của con người.\nBài báo còn đề cập khả năng các cộng đồng người chăn nuôi tại Mông Cổ sử dụng sản phẩm từ sữa mặc dù những biến thể di truyền duy trì hoạt tính lactase ở tuổi trưởng thành không phổ biến tại đây. Một giả thuyết được đưa ra là hệ vi sinh vật đường ruột có thể góp phần tạo nên sự khác biệt về khả năng dung nạp sữa. Bên cạnh đó, quá trình lên men để sản xuất sữa chua hoặc các sản phẩm sữa khác có thể làm giảm lượng lactose còn lại. Vì vậy, khả năng sử dụng sữa không chỉ phụ thuộc vào yếu tố di truyền mà còn liên quan đến cách chế biến thực phẩm và đặc điểm sinh lí của từng cá thể.\nILP xây dựng mô hình giả định về bốn quy trình xử lí sữa P, Q, R và S. Mỗi lít sữa nguyên liệu chứa 48 g lactose. Giai đoạn thứ nhất sử dụng enzyme lactase để thủy phân một phần lactose. Giai đoạn thứ hai sử dụng vi sinh vật để tiêu thụ một phần lượng lactose còn lại sau giai đoạn thứ nhất. Trong mô hình đơn giản hóa, vi sinh vật chỉ tiêu thụ lactose còn lại mà không tiêu thụ glucose và galactose được tạo ra ở giai đoạn thứ nhất. Hiệu suất thu hồi sản phẩm biểu thị phần thể tích sữa được giữ lại sau hai giai đoạn; lượng các chất hòa tan bị mất tỉ lệ thuận với phần thể tích bị mất. Coi sự thay đổi thể tích do các phản ứng sinh hóa là không đáng kể. Phương trình thủy phân lactose: C12 H22 O11 + H2 O → C6 H12 O6 (glucose) +C6 H12 O6 (galactose). Cho khối lượng mol của lactose bằng 342 g/mol, glucose và galactose đều bằng 180 g/mol. Toàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí và tình huống tính\ntoán là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn dinh dưỡng dành cho người.\n[Bảng 2: Các thông số của bốn quy trình xử lí lactose giả định — Quy trình P: lactose được thủy phân ở giai đoạn 1 là 70%, lactose còn lại được vi sinh vật tiêu thụ ở giai đoạn 2 là 50%, hiệu suất thu hồi thể tích sản phẩm 98%, chi phí 5 đơn vị/L sữa nguyên liệu. Quy trình Q: 90%, 50%, 90%, 6 đơn vị/L. Quy trình R: 80%, 75%, 96%, 8 đơn vị/L. Quy trình S: 85%, 80%, 96%, 11 đơn vị/L.] [Hình 2: biểu đồ so sánh tỉ lệ thủy phân lactose giai đoạn 1 và tỉ lệ tiêu thụ lactose còn lại giai đoạn 2: P = 70%/50%, Q = 90%/50%, R = 80%/75%, S = 85%/80%.] Nguồn tham khảo: Tia Sáng: “Tại sao con người bắt đầu uống sữa bò?” (2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Quy trình R."
+    },
+    {
+     "label": "B",
+     "text": "Quy trình P."
+    },
+    {
+     "label": "C",
+     "text": "Quy trình S."
+    },
+    {
+     "label": "D",
+     "text": "Quy trình Q."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de21khoahoc",
+  "short_code": "DRIVE50DE21KHOAHOC",
+  "title": "Drive TSA ĐỀ 21 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "40 kWh",
+     "32 kWh",
+     "24 kWh"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "Phương án C",
+     "Phương án B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "drag",
+    "correct": [
+     "3",
+     "LnL3",
+     "tạo phức"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "sơ chế nguyên liệu",
+     "đưa nguyên liệu vào buồng sấy",
+     "gia nhiệt bằng vi sóng trong điều kiện chân không",
+     "ngưng tụ hỗn hợp hơi thoát ra",
+     "tách tinh dầu khỏi dịch chiết"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "drag",
+    "correct": [
+     "175 g",
+     "82,5 mg/g",
+     "2,65 kg",
+     "165 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "384 g",
+     "72 g",
+     "24 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Pin cát tách thời điểm nạp năng lượng khỏi thời điểm sử dụng và cung cấp nhiệt trực tiếp cho sấy; hệ thống vẫn có tổn thất và giới hạn nhiệt độ khai thác Tmin. Chọn A.",
+  "2": "Nhiệt lượng cát nhận: Q = 600·0,8·(430 − 30) = 192 000 kJ. Điện năng cần cấp E = 192000/(0,9·3600) ≈ 59,26 kWh. Chọn B.",
+  "3": "a) Đúng: A nhận 600·0,8·400 = 192 000 kJ, B nhận 800·0,8·300 = 192 000 kJ. b) Sai: nhiệt hữu ích của C là 500·0,8·400·0,75·0,9/3600 = 30 kWh, lớn nhất. c) Đúng: 800·0,8·200·0,9·0,8/3600 = 25,6 kWh. d) Sai: Qk của A là 144 000 kJ, của C là 160 000 kJ.",
+  "4": "Qk = 600·0,8·(430 − 130)/3600 = 40 kWh; sau lưu trữ còn 40·0,8 = 32 kWh; nhiệt hữu ích 32·0,75 = 24 kWh.",
+  "5": "Hiệu suất toàn chu trình = nhiệt hữu ích/điện năng nạp = ηn·r·ηx·(Tmax − Tmin)/(Tmax − T0). Mẫu A: 0,9·0,8·0,75·300/400 = 40,5%; mẫu B: 0,8·0,9·0,8·200/300 = 38,4%; mẫu C: 0,95·0,75·0,9·400/500 = 51,3%, cao nhất. Chọn D.",
+  "6": "Chu trình nhị phân dùng môi chất thứ cấp có nhiệt độ sôi thấp nhận nhiệt từ nước địa nhiệt để tạo hơi quay tuabin. Chọn C.",
+  "7": "Pn = 16·4·(140 − 95) = 2880 kW; công suất máy phát 2880·0,14 = 403,2 kW; công suất thực đưa ra lưới 403,2 − 55 = 348,2 kW. Chọn A.",
+  "8": "a) Đúng: C có T1 = 170 °C cao nhất, ṁ = 10 kg/s thấp nhất. b) Sai: Pn,A = 12·4·60 = 2880 kW bằng Pn,B = 16·4·45 = 2880 kW. c) Đúng: 10·4·75·0,15 = 450 kW. d) Sai: công suất thực của C là 450 − 65 = 385 kW, hiệu suất thực 385/3000 ≈ 12,83%.",
+  "9": "Công suất thực: A = 305,6 kW, B = 348,2 kW, C = 385 kW nên C lớn nhất. Điện năng một ngày: A = 305,6·20 = 6112 kWh, B = 348,2·18 = 6267,6 kWh, C = 385·16 = 6160 kWh nên B cao nhất.",
+  "10": "Điện năng trên mỗi tấn nước tỉ lệ với Pl/ṁ: A = 305,6/12 ≈ 25,47; B = 348,2/16 = 21,7625; C = 385/10 = 38,5 (kWh/tấn). Lớn nhất là C, nhỏ nhất là B; mức cao hơn (38,5 − 21,7625)/21,7625 ≈ 76,9%. Chọn B.",
+  "11": "Duy trì plasma lâu giúp khảo sát tính ổn định và khả năng chịu tải nhiệt của vật liệu; để kết luận về cân bằng năng lượng cần số liệu năng lượng vào/ra. Chọn C.",
+  "12": "Pn = f·ηg·Pg = 0,8·0,75·8 = 4,8 MW = 4800 kJ/s. ΔT = 4800/(65·4) ≈ 18,46 K. Chọn D.",
+  "13": "Trong 24 min: chế độ A chạy 4 chu trình (mỗi chu trình 6 min), nhiệt nước nhận 4·3,0 MW·300 s = 3600 MJ, điện tiêu thụ 4·[(5+2)·5 + 0,5·1]·60 = 8520 MJ, KA = 3600/8520 = 30/71. Chế độ B chạy 3 chu trình (mỗi chu trình 8 min), nhiệt nhận 3·4,8·360 = 5184 MJ, điện tiêu thụ 3·[(8+1)·6 + 0,5·2]·60 = 9900 MJ, KB = 5184/9900 = 144/275. KB/KA − 1 ≈ 23,93%. Chọn A.",
+  "14": "a) Đúng: 65 kg/s × 360 s = 23 400 kg; nhiệt nhận 4,8 MW × 360 s = 1728 MJ. b) Sai: chế độ C có Pn = 0,8·0,75·6 = 3,6 MW; với ṁ = 40 kg/s, ΔT = 3600/(40·4) = 22,5 K > 20 K. c) Đúng: ṁ tối thiểu = 3600/(4·20) = 45 kg/s, giảm (50−45)/50 = 10%. d) Sai: giới hạn làm mát cho Pn tối đa 45·4·20 = 3,6 MW, Pg tối đa 3,6/(0,8·0,75) = 6 MW; K = (3,6·300)/([(6+2)·5 + 0,5]·60) = 1080/2430 ≈ 44,44%, không phải 50%.",
+  "15": "Mỗi chu trình: A duy trì 5 min, nhiệt nhận 900 MJ, điện 2130 MJ; B duy trì 6 min, nhiệt 1728 MJ, điện 3300 MJ; C duy trì 4 min, nhiệt 864 MJ, điện 1830 MJ. Ba chu trình A: nhiệt 2700 MJ < 3400 MJ, loại. B + 2C: duy trì 14 min < 15 min, loại. B + 2A: duy trì 16 min, nhiệt 3528 MJ, điện 7560 MJ = 2,100 MWh. A + B + C: duy trì 15 min, nhiệt 3492 MJ, điện 7260 MJ = 2,017 MWh, nhỏ hơn. Chọn D.",
+  "16": "Tổng nồng độ Cu + Zn + Mo: P = 220, Q = 225, R = 180, S = 210 mg/L; lớn nhất là mẫu Q. Chọn B.",
+  "17": "Ion Ln3+ mang điện tích +3, mỗi phối tử L− mang −1 nên cần 3 phối tử; sản phẩm trung hòa LnL3, quá trình gọi là tạo phức.",
+  "18": "Tổng nồng độ mẫu P là 220 mg/L; khối lượng = 220 × 250 = 55 000 mg = 55,0 g. Chọn C.",
+  "19": "a) Đúng: 120 + 80 + 20 = 220 mg/L. b) Đúng: 225 × 250 = 56 250 mg = 56,25 g. c) Đúng: 4,0 × 250 × 18% = 180 g. d) Sai: 210 × 250 = 52,5 g, không phải 50,0 g.",
+  "20": "Nồng độ mỗi nguyên tố giảm đúng 10 lần (120 → 12, 80 → 8, 20 → 2 mg/L) nên thể tích tăng 10 lần: 5,00 × 10 = 50,0 L. Chọn A.",
+  "21": "Bộ phận ngưng tụ làm lạnh hỗn hợp hơi, chuyển các cấu tử ngưng tụ được về pha lỏng để thu dịch chiết. Chọn D.",
+  "22": "a) Đúng: 14,4 × 8,5% = 1,224 kg. b) Đúng: 14,4 − 1,224 = 13,176 kg. c) Đúng: 6,30/0,210 = 30 MJ/kg. d) Sai: 4 × 30 = 120 MJ/kg, không phải 90 MJ/kg.",
+  "23": "M(C15H24) = 15×12,01 + 24×1,008 = 204,342 g/mol; n = 2,50/204,342 ≈ 0,012234 mol; n(CO2) = 15n ≈ 0,18352 mol; m(CO2) ≈ 0,18352 × 44,01 ≈ 8,08 g. Chọn C.",
+  "24": "Hệ số tăng quy mô 500/50 = 10: năng lượng vi sóng 42 MJ, tinh dầu 1,50 kg. Năng lượng riêng vi sóng 28 MJ/kg, chưng cất 112 MJ/kg, năng lượng chưng cất 168 MJ. Tiết kiệm 168 − 42 = 126 MJ. Chọn A.",
+  "25": "Ngữ liệu mô tả: nguyên liệu sau sơ chế đưa vào buồng sấy, gia nhiệt vi sóng trong chân không, hơi dẫn đến thiết bị ngưng tụ thu dịch chiết, rồi tách tinh dầu khỏi dịch nếu có.",
+  "26": "Dung lượng hấp phụ của A, B, C, D lần lượt 95, 110, 100, 120 mg/g; lớn nhất là mẫu D. Chọn D.",
+  "27": "Khối lượng than 100 × 30% = 30 kg; carbon 30 × 72% = 21,6 kg; m(CO2) = 21,6 × 44/12 = 79,2 kg. Chọn B.",
+  "28": "Than thu được 160 kg, carbon 108,8 kg, carbon bị oxi hóa 10,88 kg = 0,90667 kmol. O2 cần cấp 0,90667/0,80 = 1,13333 kmol; không khí 1,13333/0,21 = 5,39683 kmol; thể tích 5,39683 × 24,79 ≈ 133,79 m³. Chọn C.",
+  "29": "Chất màu cần loại bỏ: (80 − 10) mg/L × 2500 L = 175 g. Dung lượng thực tế 110 × 75% = 82,5 mg/g. Than hoạt tính cần 175000/82,5 ≈ 2121 g, sản phẩm thương mại tối thiểu 2121/0,80 ≈ 2,65 kg. Với 2,50 kg sản phẩm (2000 g than hoạt tính), khả năng hấp phụ tối đa 2000 × 82,5 = 165 g.",
+  "30": "a) Đúng: 400 × 35% = 140 kg. b) Đúng: 140 × 65% = 91 kg. c) Đúng: 91 × 8% = 7,28 kg. d) Sai: n(CO2) = 7,28/12 ≈ 0,60667 kmol, V ≈ 0,60667 × 24,79 ≈ 15,04 m³, không phải 16,50 m³.",
+  "31": "Côn trùng mang hạt phấn từ bao phấn đến đầu nhụy khi ghé thăm hoa; lượt ghé thăm giảm làm giảm cơ hội chuyển phấn thành công. Chọn A.",
+  "32": "R và S cùng ở mức ô nhiễm cao, chỉ khác nhau ở việc bổ sung tín hiệu thị giác, nên so sánh hai nhóm đánh giá được tác động của tín hiệu thị giác. Chọn B.",
+  "33": "a) Đúng: bẫy màu vàng thu số cá thể tương đối giống nhau nhưng lượt ghé thăm hoa khác biệt rõ rệt. b) Sai: chất ô nhiễm có thể biến đổi hợp chất tạo mùi, cản trở định vị hoa. c) Đúng: 600/800 = 75%. d) Sai: tỉ lệ đậu quả của hoa đã thụ phấn ở cả bốn nhóm đều 90%; 10% là của hoa chưa thụ phấn.",
+  "34": "Nhóm S: 600 × 30% = 180 lượt không thành công; nhóm R: 300 × 40% = 120 lượt. S nhiều hơn R 60 lượt. Chọn C.",
+  "35": "100 hoa chuyển từ chưa thụ phấn (đậu quả 10%) sang đã thụ phấn (đậu quả 90%): số quả kì vọng tăng 100 × (90% − 10%) = 80 quả. Chọn D.",
+  "36": "Lactase thấp khiến nhiều lactose chưa thủy phân đi xuống ruột già, trở thành cơ chất cho vi sinh vật lên men tạo khí và sản phẩm chuyển hóa. Chọn B.",
+  "37": "Thiết kế đối chứng chỉ thay đổi một yếu tố (bổ sung vi sinh vật) trên cùng lượng sữa và đo lactose trước/sau giúp đánh giá riêng vai trò của vi sinh vật. Chọn C.",
+  "38": "Lactose ban đầu 10 × 48 = 480 g. Giai đoạn 1 thủy phân 480 × 80% = 384 g, còn 96 g. Giai đoạn 2 vi sinh vật tiêu thụ 96 × 75% = 72 g, còn lại 24 g.",
+  "39": "a) Đúng: P còn lại 30% × 50% = 15% nên loại bỏ 85%. b) Đúng: S còn lại 15% × 20% = 3% nên loại bỏ 97%. c) Sai: chất hòa tan mất tỉ lệ thuận với thể tích nên nồng độ không đổi khi thu hồi. d) Sai: S thu hồi 96 L, ít hơn 98 L của P.",
+  "40": "P: còn 15% lactose (loại điều kiện 1). Q: còn 5%, thu hồi 90 L (loại điều kiện 2). R: còn 5%, thu hồi 96 L, chi phí 800 (đạt cả ba). S: còn 3%, thu hồi 96 L, chi phí 1100 (loại điều kiện 3). Chọn A."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 21 (ILP, mã dự thi ILPer TSA)",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf), đã kiểm nhất quán với phương án/bank và kết luận lời giải; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "file_goc": {
+   "vat-ly": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/vat-ly/de.pdf",
+    "de_md5": "22f01cb6d9db03ca7ab91ac1ec7d36ec",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/vat-ly/loi-giai.pdf",
+    "loi_giai_md5": "160855eaf9d64d572bf02a5387798a4c"
+   },
+   "hoa-hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/hoa-hoc/de.pdf",
+    "de_md5": "990692a1d523f1b991c5fb433ff1dc76",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/hoa-hoc/loi-giai.pdf",
+    "loi_giai_md5": "7c2044e07c9c3ee6458bd39b49f0f4d9"
+   },
+   "sinh-hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/sinh-hoc/de.pdf",
+    "de_md5": "3954092f660d9c9b0ea015137042bed5",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-21/sinh-hoc/loi-giai.pdf",
+    "loi_giai_md5": "6e9432e2c0291b3192fc4b3286558fd3"
+   }
+  },
+  "ghep_mon": "Vật lí Câu 1–15 (nguồn vat-ly Câu 01–15) + Hóa học Câu 16–30 (nguồn hoa-hoc Câu 01–15) + Sinh học Câu 31–40 (nguồn sinh-hoc Câu 01–10), đánh số lại 1–40",
+  "ghi_chu": [
+   "Bảng số liệu và biểu đồ trong ngữ liệu mô tả bằng chữ đầy đủ số liệu trong [Bảng: ...]/[Hình: ...] kèm passage từng câu.",
+   "Chưa phản biện độc lập."
+  ],
+  "dedupe": {
+   "phuong_phap": "doi-chieu-trung.py (norm/strings/item/ratio/compare) vs pool live ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/",
+   "pool_so_cau": 1511,
+   "nguong": "body_ratio >= 0.6",
+   "so_cap_trung": 0,
+   "so_cau_trung": 0
+  },
+  "trung_lap": []
+ }
+}
