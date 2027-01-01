@@ -220,6 +220,27 @@
       }
       .btn-exit-exam.show { display: inline-flex; }
       .btn-exit-exam:hover { border-color: var(--blue); color: var(--blue); }
+      /* Nút điều hướng trên header ở màn kết quả/xem lại (mọi khối):
+         gương đúng cặp nút ở cuối trang (quay lại + về trang chọn đề)
+         để khỏi cuộn xuống cuối mới thấy; header đã sticky nên luôn
+         thấy khi cuộn. Chỉ hiện ở các màn đó, ẩn ô tìm kiếm trang chủ
+         để lấy chỗ. Điện thoại: hai nút xuống hàng riêng, chia đều
+         chiều ngang, không tràn/vỡ header. */
+      .topbar-nav { display: none; flex: none; align-items: center; gap: 8px; }
+      .topbar-nav.show { display: inline-flex; }
+      .topbar-nav button {
+        flex: none; white-space: nowrap; border: 1px solid var(--line);
+        background: var(--surface); color: var(--blue-dark);
+        font: inherit; font-weight: 700; font-size: 14px;
+        border-radius: 999px; padding: 9px 15px; cursor: pointer;
+      }
+      .topbar-nav button:hover { border-color: var(--blue); color: var(--blue); }
+      .topbar.has-topbar-nav .topbar-search { display: none; }
+      @media (max-width: 700px) {
+        .topbar-inner { flex-wrap: wrap; }
+        .topbar-nav.show { display: flex; flex: 1 1 100%; order: 5; }
+        .topbar-nav button { flex: 1 1 0; min-width: 0; padding: 9px 8px; font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; }
+      }
 
       /* ---------- Nút bấm ---------- */
       .btn {
@@ -995,6 +1016,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
           <div class="t2" id="topbar-sub">Hệ thống luyện thi trực tuyến</div>
         </div>
         <button class="btn-exit-exam" id="btn-exit-exam" type="button" hidden>← Trang chủ</button>
+        <nav class="topbar-nav" id="topbar-nav" aria-label="Điều hướng kết quả và xem lại" hidden>
+          <button id="btn-topbar-back" type="button">← Quay lại lịch sử</button>
+          <button id="btn-topbar-home" type="button">Về trang chọn đề</button>
+        </nav>
         <label class="topbar-search"><input id="home-search" type="search" placeholder="Tìm đề theo tên, mã đề…" aria-label="Tìm đề theo tên hoặc mã đề" /></label>
         <button class="btn-login-top" id="btn-login-top" type="button">Đăng nhập</button>
         <span class="topbar-timer hidden" id="topbar-timer" role="timer" aria-label="Thời gian còn lại">
@@ -2448,7 +2473,10 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         if (radSc) return radSc;
         return null;
       }
-      var m = s.slice(j).match(/^[+\-]?[A-Za-z0-9\u03B1-\u03C9\u0391-\u03A9\u221E]+/);
+      // Token gồm cả chữ tiếng Việt có dấu: _chiết, _tảo, _đá đọc trọn
+      // từ làm chỉ số, không cắt tại dấu (trước đây _chiết -> chỉ số
+      // "chi" bị đổi thành χ rồi thừa "ết" ngoài). Trừ dấu × ÷.
+      var m = s.slice(j).match(/^[+\-]?[A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF\u03B1-\u03C9\u0391-\u03A9\u221E]+/);
       if (!m) {
         // Script chỉ gồm đúng 1 dấu (điện tích ion H^+, H^-): nhận dấu làm mũ/chỉ số.
         if (c === "+" || c === "-") return { html: fmtMath(c === "-" ? "\u2212" : c), next: j + 1 };
@@ -3140,9 +3168,46 @@ body.tsa-locked>*:not(#tsa-login-wall){ display:none !important; }
         }
         if (s.charAt(i) === "\u20D7") { i++; continue; }
         // Tên chữ Hy Lạp viết bằng chữ Latin: alpha, beta, pi, Delta…
+        // Chỉ khớp khi đứng riêng như từ toán: ký tự kề hai bên không
+        // được là chữ cái (kể cả chữ tiếng Việt có dấu) — trước đây chỉ
+        // chặn [A-Za-z] ở phía sau nên "chiến" -> "χến" (chi + ế),
+        // "xiên" -> "ξên", "phiên", "muốn", "nuôi", "chiếc" đều vỡ chữ.
+        // Ngoại lệ hệ số biến đơn đứng trước: kpi, xpi (chữ đơn + pi).
+        // Tên ngắn trùng từ tiếng Việt (chi phí, xi măng, cá rô phi,
+        // phi đội, xà nu, lông mu, Phi đội…) còn phải có ngữ cảnh toán
+        // kề bên (toán tử/chỉ số/mũ/độ/góc/biến/hàm… hoặc "là/bằng"
+        // với xi/mu/nu/phi/Phi) mới chuyển; văn xuôi giữ nguyên chữ.
         var greekHit = null;
-        for (var gw in MATH_GREEK) {
-          if (wordAt(gw) && !/[A-Za-z]/.test(chAt(i + gw.length))) { greekHit = gw; break; }
+        var gPrevCh = i > 0 ? s.charAt(i - 1) : "";
+        var gPrevIsLetter = /[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF\u0370-\u03FF]/.test(gPrevCh);
+        var gPrevSingleVar = gPrevIsLetter && /[A-Za-z]/.test(gPrevCh)
+          && !/[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF\u0370-\u03FF]/.test(i > 1 ? s.charAt(i - 2) : "");
+        if (!gPrevIsLetter || gPrevSingleVar) {
+          for (var gw in MATH_GREEK) {
+            if (gPrevIsLetter && gw !== "pi") continue;
+            if (wordAt(gw) && !/[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF\u0370-\u03FF]/.test(chAt(i + gw.length))) { greekHit = gw; break; }
+          }
+        }
+        if (greekHit && /^(chi|phi|xi|tau|mu|nu|Phi)$/.test(greekHit)) {
+          var gRest = s.slice(i + greekHit.length), gBefore = s.slice(0, i);
+          var gWhole = s.trim() === greekHit;
+          var gPrevMath = /(?:[=<>≤≥≈≠+−*\/×·^_(\[{]|\b(?:sin|cos|tan|cot|log|ln)|góc|biến|hàm|tham số|hệ số|hằng số|vĩ độ|kinh độ|từ thông|kí hiệu|ký hiệu)\s*$/i.test(gBefore);
+          var gNextWord = gRest.match(/^\s+([A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF]+)/);
+          var gMath = false;
+          if (gWhole) gMath = true;
+          else if (gNextWord) {
+            // "xi là…", "phi bằng…", "mu thỏa…" là ký hiệu; còn lại
+            // (chi phí, xi măng, phi đội, xà nu…) là văn xuôi.
+            gMath = /^(xi|mu|nu|phi|Phi)$/.test(greekHit)
+              && /^(là|bằng|thỏa)$/.test(gNextWord[1].toLowerCase());
+          } else if (/^\s*[_^=<>\u2264\u2265\u2248\u2260°(\/'\u2032*×·|\u2208\u22090-9]/.test(gRest)
+            || /^\s*[+\u2212-](?![A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF])/.test(gRest)
+            || /^\.[A-Za-z0-9]/.test(gRest)) {
+            gMath = true; // phi°, mu =, xi_1, mu.N, tau2, phi(x), phi'…
+          } else if (/^\s*[.,;:)\]}”"]/.test(gRest) || gRest.trim() === "") {
+            gMath = gPrevMath; // sin(phi), (mu), góc phi. — nhưng "cá rô phi." giữ nguyên
+          }
+          if (!gMath) greekHit = null;
         }
         if (greekHit) {
           out += '<span class="math">' + MATH_GREEK[greekHit] + "</span>";
@@ -16332,19 +16397,93 @@ var EXAM_COUNTDOWN_CONFIG = { tsa: "2027-01-16T07:00:00+07:00", thpt: "2027-06-1
       if (examInProgress()) shellConfirmExit(); else shellExitExam();
     };
   }
+  /* Nút điều hướng trên header ở màn kết quả/xem lại mọi khối: gương
+     đúng cặp nút ở cuối trang của màn đang mở (nhãn lấy nguyên văn từ
+     nút gốc — vd "← Quay lại lịch sử" khi xem lại từ Lịch sử, "← Quay
+     lại kết quả" sau khi nộp, "Xem lại toàn bộ bài làm" ở màn kết
+     quả — và bấm hộ đúng nút gốc nên chức năng/đích đến giữ nguyên).
+     Nút gốc ở cuối trang giữ nguyên. Khi cặp nút này hiện thì ẩn nút
+     "← Trang chủ" cũ trên header để không trùng đường về trang chủ. */
+  var TOPBAR_NAV = {
+    "view-result": ["btn-review", "btn-result-home"],
+    "view-review": ["btn-review-back", "btn-review-home"],
+    "view-history-review": ["btn-hist-review-back", "btn-hist-review-home"],
+    "view-thpt-result": ["thpt-btn-review", "thpt-btn-result-home"],
+    "view-thpt-review": ["thpt-btn-review-back", "thpt-btn-review-home"],
+    "view-hsa-result": ["hsa-btn-review", "hsa-btn-result-home"],
+    "view-hsa-review": ["hsa-btn-review-back", "hsa-btn-review-home"],
+    "view-vact-result": ["vact-btn-review", "vact-btn-result-home"],
+    "view-vact-review": ["vact-btn-review-back", "vact-btn-review-home"]
+  };
+  var topbarNav = document.getElementById("topbar-nav");
+  var topbarBack = document.getElementById("btn-topbar-back");
+  var topbarHome = document.getElementById("btn-topbar-home");
+  var topbarTargets = [null, null];
+  function syncTopbarNav() {
+    var pair = null;
+    for (var viewId in TOPBAR_NAV) {
+      if (visX(viewId)) { pair = TOPBAR_NAV[viewId]; break; }
+    }
+    topbarTargets = pair
+      ? [document.getElementById(pair[0]), document.getElementById(pair[1])]
+      : [null, null];
+    var on = !!(pair && topbarTargets[0] && topbarTargets[1] && topbarNav);
+    if (topbarNav) {
+      topbarNav.hidden = !on;
+      topbarNav.classList.toggle("show", on);
+      var header = topbarNav.closest ? topbarNav.closest(".topbar") : null;
+      if (header) header.classList.toggle("has-topbar-nav", on);
+    }
+    if (on) {
+      topbarBack.textContent = topbarTargets[0].textContent.trim();
+      topbarHome.textContent = topbarTargets[1].textContent.trim();
+    }
+    return on;
+  }
+  if (topbarBack) topbarBack.addEventListener("click", function () {
+    syncTopbarNav();
+    if (topbarTargets[0]) topbarTargets[0].click();
+  });
+  if (topbarHome) topbarHome.addEventListener("click", function () {
+    syncTopbarNav();
+    if (topbarTargets[1]) topbarTargets[1].click();
+  });
   var exitBtn = document.getElementById("btn-exit-exam");
   function syncExitBtn() {
+    var navOn = syncTopbarNav();
     if (!exitBtn) return;
-    var on = EXAM_VIEWS.some(visX);
+    var on = EXAM_VIEWS.some(visX) && !navOn;
     exitBtn.hidden = !on;
     exitBtn.classList.toggle("show", on);
   }
   if (exitBtn) {
     exitBtn.addEventListener("click", function () { if (typeof window.TSA_GO_HOME === "function") window.TSA_GO_HOME(); });
-    syncExitBtn();
-    if (window.MutationObserver) {
-      var eo = new MutationObserver(syncExitBtn);
-      ALL_VIEWS_X.forEach(function (id) { var el = document.getElementById(id); if (el) eo.observe(el, { attributes: true, attributeFilter: ["class"] }); });
+  }
+  syncExitBtn();
+  if (window.MutationObserver) {
+    var eo = new MutationObserver(syncExitBtn);
+    var observed = {};
+    // Màn V-ACT nằm sau khối script này trong DOM nên lúc chạy lần đầu
+    // chưa gắn observer được — gắn lại khi DOM sẵn sàng (observed
+    // chống gắn trùng các màn còn lại).
+    var observeTopbar = function () {
+      ALL_VIEWS_X.concat(Object.keys(TOPBAR_NAV)).forEach(function (id) {
+        if (observed[id]) return;
+        var el = document.getElementById(id);
+        if (el) { observed[id] = true; eo.observe(el, { attributes: true, attributeFilter: ["class"] }); }
+      });
+      // Nhãn nút gốc đổi theo ngữ cảnh (kết quả/lịch sử) -> gương lại.
+      Object.keys(TOPBAR_NAV).forEach(function (viewId) {
+        var btnId = TOPBAR_NAV[viewId][0];
+        if (observed["btn:" + btnId]) return;
+        var btn = document.getElementById(btnId);
+        if (btn) { observed["btn:" + btnId] = true; eo.observe(btn, { characterData: true, childList: true, subtree: true }); }
+      });
+      syncExitBtn();
+    };
+    observeTopbar();
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", observeTopbar);
     }
   }
 })();
