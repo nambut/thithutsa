@@ -1,0 +1,1362 @@
+{
+ "id": "drive50-de01-khoa-hoc",
+ "examId": "drive50de01khoahoc",
+ "code": "DRIVE50DE01KHOAHOC",
+ "name": "Drive TSA Đề 01 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 31,
+  "input": 0,
+  "tf": 6,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong giai đoạn robot giảm tốc trên mặt sàn nằm ngang, nhận định nào sau đây đúng?",
+   "code": "DRIVE50DE01KHOAHOC-Q01",
+   "passage": "[Vật lí — Ngữ liệu 01] CHUYỂN ĐỘNG VÀ TIÊU THỤ NĂNG LƯỢNG CỦA ROBOT TỰ HÀNH\nRobot tự hành đang được nghiên cứu và triển khai trong nhiều lĩnh vực dịch vụ, đặc biệt tại nhà hàng, khách sạn và bệnh viện. Một nhóm nghiên cứu thuộc Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh đã chế tạo robot có khả năng tự xác định vị trí, lập bản đồ môi trường và vận chuyển hàng hóa. Các cảm biến giúp robot phát hiện vật cản, từ đó lựa chọn đường đi phù hợp và điều chỉnh vận tốc trong quá trình di chuyển.\nBên cạnh khả năng định vị, một vấn đề quan trọng khi thiết kế robot là cân bằng giữa thời gian vận chuyển và năng lượng tiêu thụ. Robot chuyển động nhanh có thể rút ngắn thời gian giao hàng nhưng cần nhiều năng lượng hơn để tăng tốc. Ngoài động cơ, hệ thống cảm biến, bộ xử lý và thiết bị điều khiển cũng tiêu thụ điện trong suốt hành trình.\nTrong một thí nghiệm mô phỏng, robot chở hàng chuyển động trên mặt sàn nằm ngang theo các phương án A, B và C. Mỗi hành trình gồm giai đoạn tăng tốc đều từ trạng thái nghỉ đến tốc độ cực đại v, chuyển động đều với tốc độ này, sau đó giảm tốc đều đến khi dừng hẳn. Độ lớn gia tốc trong giai đoạn tăng tốc và giảm tốc đều bằng a. Lực cản chuyển động Fc có độ lớn không đổi trong từng hành trình.\nTrong giai đoạn tăng tốc và chuyển động đều, động cơ sinh công kéo robot. Khi giảm tốc, động cơ ngừng kéo và hệ thống phanh cơ học hoạt động; năng lượng phanh không được thu hồi. Điện năng tiêu thụ của động cơ được xác định bằng công cơ học do động cơ thực hiện chia cho hiệu suất η. Công suất điện của hệ thống phụ trợ là P0 và được duy trì trong toàn bộ hành trình.\nAk = (1/2)mv² + Fc·sk; E = Ak/η + P0·t.\nTrong đó, sk là tổng quãng đường tăng tốc và chuyển động đều, còn t là thời gian của toàn bộ hành trình. Bỏ qua thời gian chuyển tiếp giữa các giai đoạn, năng lượng của robot khi đứng yên trước và sau hành trình. Số liệu trong bảng, mô hình chuyển động, hiệu suất và các giới hạn vận hành do người biên soạn giả định, không phải thông số thực nghiệm của robot trong bài báo.\n[Bảng 1. Thông số chuyển động và giới hạn vận hành của robot theo các phương án giả định: Phương án A / B / C — Khối lượng toàn bộ m (kg): 40 / 40 / 40; Quãng đường s (m): 24 / 27 / 39,6; Tốc độ cực đại v (m/s): 1,2 / 1,5 / 1,8; Độ lớn gia tốc a (m/s²): 0,6 / 0,75 / 0,9; Lực cản Fc (N): 10 / 8 / 6; Hiệu suất động cơ η (%): 80 / 75 / 90; Công suất phụ trợ P0 (W): 12 / 12 / 12; Thời gian cho phép tối đa (s): 22 / 22 / 22; Điện năng cho phép tối đa (J): 580 / 580 / 580.]\nNguồn tham khảo: Tia Sáng: “Robot tự hành trong nhà hàng, bệnh viện” (8/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hợp lực tác dụng lên robot có hướng ngược chiều vận tốc."
+    },
+    {
+     "label": "B",
+     "text": "Hợp lực tác dụng lên robot bằng không."
+    },
+    {
+     "label": "C",
+     "text": "Động năng của robot tăng dần."
+    },
+    {
+     "label": "D",
+     "text": "Gia tốc của robot cùng hướng với vận tốc."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo phương án B, thời gian để robot hoàn thành toàn bộ hành trình là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q02",
+   "passage": "[Vật lí — Ngữ liệu 01] CHUYỂN ĐỘNG VÀ TIÊU THỤ NĂNG LƯỢNG CỦA ROBOT TỰ HÀNH\nRobot tự hành đang được nghiên cứu và triển khai trong nhiều lĩnh vực dịch vụ, đặc biệt tại nhà hàng, khách sạn và bệnh viện. Một nhóm nghiên cứu thuộc Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh đã chế tạo robot có khả năng tự xác định vị trí, lập bản đồ môi trường và vận chuyển hàng hóa. Các cảm biến giúp robot phát hiện vật cản, từ đó lựa chọn đường đi phù hợp và điều chỉnh vận tốc trong quá trình di chuyển.\nBên cạnh khả năng định vị, một vấn đề quan trọng khi thiết kế robot là cân bằng giữa thời gian vận chuyển và năng lượng tiêu thụ. Robot chuyển động nhanh có thể rút ngắn thời gian giao hàng nhưng cần nhiều năng lượng hơn để tăng tốc. Ngoài động cơ, hệ thống cảm biến, bộ xử lý và thiết bị điều khiển cũng tiêu thụ điện trong suốt hành trình.\nTrong một thí nghiệm mô phỏng, robot chở hàng chuyển động trên mặt sàn nằm ngang theo các phương án A, B và C. Mỗi hành trình gồm giai đoạn tăng tốc đều từ trạng thái nghỉ đến tốc độ cực đại v, chuyển động đều với tốc độ này, sau đó giảm tốc đều đến khi dừng hẳn. Độ lớn gia tốc trong giai đoạn tăng tốc và giảm tốc đều bằng a. Lực cản chuyển động Fc có độ lớn không đổi trong từng hành trình.\nTrong giai đoạn tăng tốc và chuyển động đều, động cơ sinh công kéo robot. Khi giảm tốc, động cơ ngừng kéo và hệ thống phanh cơ học hoạt động; năng lượng phanh không được thu hồi. Điện năng tiêu thụ của động cơ được xác định bằng công cơ học do động cơ thực hiện chia cho hiệu suất η. Công suất điện của hệ thống phụ trợ là P0 và được duy trì trong toàn bộ hành trình.\nAk = (1/2)mv² + Fc·sk; E = Ak/η + P0·t.\nTrong đó, sk là tổng quãng đường tăng tốc và chuyển động đều, còn t là thời gian của toàn bộ hành trình. Bỏ qua thời gian chuyển tiếp giữa các giai đoạn, năng lượng của robot khi đứng yên trước và sau hành trình. Số liệu trong bảng, mô hình chuyển động, hiệu suất và các giới hạn vận hành do người biên soạn giả định, không phải thông số thực nghiệm của robot trong bài báo.\n[Bảng 1. Thông số chuyển động và giới hạn vận hành của robot theo các phương án giả định: Phương án A / B / C — Khối lượng toàn bộ m (kg): 40 / 40 / 40; Quãng đường s (m): 24 / 27 / 39,6; Tốc độ cực đại v (m/s): 1,2 / 1,5 / 1,8; Độ lớn gia tốc a (m/s²): 0,6 / 0,75 / 0,9; Lực cản Fc (N): 10 / 8 / 6; Hiệu suất động cơ η (%): 80 / 75 / 90; Công suất phụ trợ P0 (W): 12 / 12 / 12; Thời gian cho phép tối đa (s): 22 / 22 / 22; Điện năng cho phép tối đa (J): 580 / 580 / 580.]\nNguồn tham khảo: Tia Sáng: “Robot tự hành trong nhà hàng, bệnh viện” (8/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "18 s"
+    },
+    {
+     "label": "B",
+     "text": "20 s"
+    },
+    {
+     "label": "C",
+     "text": "22 s"
+    },
+    {
+     "label": "D",
+     "text": "24 s"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Tổng điện năng mà robot tiêu thụ khi hoàn thành hành trình theo phương án A bằng bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q03",
+   "passage": "[Vật lí — Ngữ liệu 01] CHUYỂN ĐỘNG VÀ TIÊU THỤ NĂNG LƯỢNG CỦA ROBOT TỰ HÀNH\nRobot tự hành đang được nghiên cứu và triển khai trong nhiều lĩnh vực dịch vụ, đặc biệt tại nhà hàng, khách sạn và bệnh viện. Một nhóm nghiên cứu thuộc Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh đã chế tạo robot có khả năng tự xác định vị trí, lập bản đồ môi trường và vận chuyển hàng hóa. Các cảm biến giúp robot phát hiện vật cản, từ đó lựa chọn đường đi phù hợp và điều chỉnh vận tốc trong quá trình di chuyển.\nBên cạnh khả năng định vị, một vấn đề quan trọng khi thiết kế robot là cân bằng giữa thời gian vận chuyển và năng lượng tiêu thụ. Robot chuyển động nhanh có thể rút ngắn thời gian giao hàng nhưng cần nhiều năng lượng hơn để tăng tốc. Ngoài động cơ, hệ thống cảm biến, bộ xử lý và thiết bị điều khiển cũng tiêu thụ điện trong suốt hành trình.\nTrong một thí nghiệm mô phỏng, robot chở hàng chuyển động trên mặt sàn nằm ngang theo các phương án A, B và C. Mỗi hành trình gồm giai đoạn tăng tốc đều từ trạng thái nghỉ đến tốc độ cực đại v, chuyển động đều với tốc độ này, sau đó giảm tốc đều đến khi dừng hẳn. Độ lớn gia tốc trong giai đoạn tăng tốc và giảm tốc đều bằng a. Lực cản chuyển động Fc có độ lớn không đổi trong từng hành trình.\nTrong giai đoạn tăng tốc và chuyển động đều, động cơ sinh công kéo robot. Khi giảm tốc, động cơ ngừng kéo và hệ thống phanh cơ học hoạt động; năng lượng phanh không được thu hồi. Điện năng tiêu thụ của động cơ được xác định bằng công cơ học do động cơ thực hiện chia cho hiệu suất η. Công suất điện của hệ thống phụ trợ là P0 và được duy trì trong toàn bộ hành trình.\nAk = (1/2)mv² + Fc·sk; E = Ak/η + P0·t.\nTrong đó, sk là tổng quãng đường tăng tốc và chuyển động đều, còn t là thời gian của toàn bộ hành trình. Bỏ qua thời gian chuyển tiếp giữa các giai đoạn, năng lượng của robot khi đứng yên trước và sau hành trình. Số liệu trong bảng, mô hình chuyển động, hiệu suất và các giới hạn vận hành do người biên soạn giả định, không phải thông số thực nghiệm của robot trong bài báo.\n[Bảng 1. Thông số chuyển động và giới hạn vận hành của robot theo các phương án giả định: Phương án A / B / C — Khối lượng toàn bộ m (kg): 40 / 40 / 40; Quãng đường s (m): 24 / 27 / 39,6; Tốc độ cực đại v (m/s): 1,2 / 1,5 / 1,8; Độ lớn gia tốc a (m/s²): 0,6 / 0,75 / 0,9; Lực cản Fc (N): 10 / 8 / 6; Hiệu suất động cơ η (%): 80 / 75 / 90; Công suất phụ trợ P0 (W): 12 / 12 / 12; Thời gian cho phép tối đa (s): 22 / 22 / 22; Điện năng cho phép tối đa (J): 580 / 580 / 580.]\nNguồn tham khảo: Tia Sáng: “Robot tự hành trong nhà hàng, bệnh viện” (8/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "321 J"
+    },
+    {
+     "label": "B",
+     "text": "264 J"
+    },
+    {
+     "label": "C",
+     "text": "585 J"
+    },
+    {
+     "label": "D",
+     "text": "597 J"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào mô hình chuyển động và các thông số trong Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE01KHOAHOC-Q04",
+   "passage": "[Vật lí — Ngữ liệu 01] CHUYỂN ĐỘNG VÀ TIÊU THỤ NĂNG LƯỢNG CỦA ROBOT TỰ HÀNH\nRobot tự hành đang được nghiên cứu và triển khai trong nhiều lĩnh vực dịch vụ, đặc biệt tại nhà hàng, khách sạn và bệnh viện. Một nhóm nghiên cứu thuộc Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh đã chế tạo robot có khả năng tự xác định vị trí, lập bản đồ môi trường và vận chuyển hàng hóa. Các cảm biến giúp robot phát hiện vật cản, từ đó lựa chọn đường đi phù hợp và điều chỉnh vận tốc trong quá trình di chuyển.\nBên cạnh khả năng định vị, một vấn đề quan trọng khi thiết kế robot là cân bằng giữa thời gian vận chuyển và năng lượng tiêu thụ. Robot chuyển động nhanh có thể rút ngắn thời gian giao hàng nhưng cần nhiều năng lượng hơn để tăng tốc. Ngoài động cơ, hệ thống cảm biến, bộ xử lý và thiết bị điều khiển cũng tiêu thụ điện trong suốt hành trình.\nTrong một thí nghiệm mô phỏng, robot chở hàng chuyển động trên mặt sàn nằm ngang theo các phương án A, B và C. Mỗi hành trình gồm giai đoạn tăng tốc đều từ trạng thái nghỉ đến tốc độ cực đại v, chuyển động đều với tốc độ này, sau đó giảm tốc đều đến khi dừng hẳn. Độ lớn gia tốc trong giai đoạn tăng tốc và giảm tốc đều bằng a. Lực cản chuyển động Fc có độ lớn không đổi trong từng hành trình.\nTrong giai đoạn tăng tốc và chuyển động đều, động cơ sinh công kéo robot. Khi giảm tốc, động cơ ngừng kéo và hệ thống phanh cơ học hoạt động; năng lượng phanh không được thu hồi. Điện năng tiêu thụ của động cơ được xác định bằng công cơ học do động cơ thực hiện chia cho hiệu suất η. Công suất điện của hệ thống phụ trợ là P0 và được duy trì trong toàn bộ hành trình.\nAk = (1/2)mv² + Fc·sk; E = Ak/η + P0·t.\nTrong đó, sk là tổng quãng đường tăng tốc và chuyển động đều, còn t là thời gian của toàn bộ hành trình. Bỏ qua thời gian chuyển tiếp giữa các giai đoạn, năng lượng của robot khi đứng yên trước và sau hành trình. Số liệu trong bảng, mô hình chuyển động, hiệu suất và các giới hạn vận hành do người biên soạn giả định, không phải thông số thực nghiệm của robot trong bài báo.\n[Bảng 1. Thông số chuyển động và giới hạn vận hành của robot theo các phương án giả định: Phương án A / B / C — Khối lượng toàn bộ m (kg): 40 / 40 / 40; Quãng đường s (m): 24 / 27 / 39,6; Tốc độ cực đại v (m/s): 1,2 / 1,5 / 1,8; Độ lớn gia tốc a (m/s²): 0,6 / 0,75 / 0,9; Lực cản Fc (N): 10 / 8 / 6; Hiệu suất động cơ η (%): 80 / 75 / 90; Công suất phụ trợ P0 (W): 12 / 12 / 12; Thời gian cho phép tối đa (s): 22 / 22 / 22; Điện năng cho phép tối đa (J): 580 / 580 / 580.]\nNguồn tham khảo: Tia Sáng: “Robot tự hành trong nhà hàng, bệnh viện” (8/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Ở phương án A, quãng đường tăng tốc và quãng đường giảm tốc đều bằng 1,2 m.",
+    "b) Ở phương án C, lực do hệ thống phanh cơ học tác dụng lên robot có độ lớn 36 N.",
+    "c) Ở phương án B, công suất điện trung bình của toàn bộ robot trong hành trình bằng 28,6 W.",
+    "d) Phương án C đáp ứng giới hạn thời gian vận hành trong bảng."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Robot phải đồng thời đáp ứng giới hạn thời gian và giới hạn điện năng trong Bảng 1. Kết luận nào sau đây đúng?",
+   "code": "DRIVE50DE01KHOAHOC-Q05",
+   "passage": "[Vật lí — Ngữ liệu 01] CHUYỂN ĐỘNG VÀ TIÊU THỤ NĂNG LƯỢNG CỦA ROBOT TỰ HÀNH\nRobot tự hành đang được nghiên cứu và triển khai trong nhiều lĩnh vực dịch vụ, đặc biệt tại nhà hàng, khách sạn và bệnh viện. Một nhóm nghiên cứu thuộc Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh đã chế tạo robot có khả năng tự xác định vị trí, lập bản đồ môi trường và vận chuyển hàng hóa. Các cảm biến giúp robot phát hiện vật cản, từ đó lựa chọn đường đi phù hợp và điều chỉnh vận tốc trong quá trình di chuyển.\nBên cạnh khả năng định vị, một vấn đề quan trọng khi thiết kế robot là cân bằng giữa thời gian vận chuyển và năng lượng tiêu thụ. Robot chuyển động nhanh có thể rút ngắn thời gian giao hàng nhưng cần nhiều năng lượng hơn để tăng tốc. Ngoài động cơ, hệ thống cảm biến, bộ xử lý và thiết bị điều khiển cũng tiêu thụ điện trong suốt hành trình.\nTrong một thí nghiệm mô phỏng, robot chở hàng chuyển động trên mặt sàn nằm ngang theo các phương án A, B và C. Mỗi hành trình gồm giai đoạn tăng tốc đều từ trạng thái nghỉ đến tốc độ cực đại v, chuyển động đều với tốc độ này, sau đó giảm tốc đều đến khi dừng hẳn. Độ lớn gia tốc trong giai đoạn tăng tốc và giảm tốc đều bằng a. Lực cản chuyển động Fc có độ lớn không đổi trong từng hành trình.\nTrong giai đoạn tăng tốc và chuyển động đều, động cơ sinh công kéo robot. Khi giảm tốc, động cơ ngừng kéo và hệ thống phanh cơ học hoạt động; năng lượng phanh không được thu hồi. Điện năng tiêu thụ của động cơ được xác định bằng công cơ học do động cơ thực hiện chia cho hiệu suất η. Công suất điện của hệ thống phụ trợ là P0 và được duy trì trong toàn bộ hành trình.\nAk = (1/2)mv² + Fc·sk; E = Ak/η + P0·t.\nTrong đó, sk là tổng quãng đường tăng tốc và chuyển động đều, còn t là thời gian của toàn bộ hành trình. Bỏ qua thời gian chuyển tiếp giữa các giai đoạn, năng lượng của robot khi đứng yên trước và sau hành trình. Số liệu trong bảng, mô hình chuyển động, hiệu suất và các giới hạn vận hành do người biên soạn giả định, không phải thông số thực nghiệm của robot trong bài báo.\n[Bảng 1. Thông số chuyển động và giới hạn vận hành của robot theo các phương án giả định: Phương án A / B / C — Khối lượng toàn bộ m (kg): 40 / 40 / 40; Quãng đường s (m): 24 / 27 / 39,6; Tốc độ cực đại v (m/s): 1,2 / 1,5 / 1,8; Độ lớn gia tốc a (m/s²): 0,6 / 0,75 / 0,9; Lực cản Fc (N): 10 / 8 / 6; Hiệu suất động cơ η (%): 80 / 75 / 90; Công suất phụ trợ P0 (W): 12 / 12 / 12; Thời gian cho phép tối đa (s): 22 / 22 / 22; Điện năng cho phép tối đa (J): 580 / 580 / 580.]\nNguồn tham khảo: Tia Sáng: “Robot tự hành trong nhà hàng, bệnh viện” (8/11/2024). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ phương án A đáp ứng cả hai giới hạn."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ phương án C đáp ứng cả hai giới hạn."
+    },
+    {
+     "label": "C",
+     "text": "Cả ba phương án đều không đáp ứng đồng thời hai giới hạn."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ phương án B đáp ứng cả hai giới hạn."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình lí tưởng trong ngữ liệu, khi PCM đang nóng chảy, điều gì xảy ra?",
+   "code": "DRIVE50DE01KHOAHOC-Q06",
+   "passage": "[Vật lí — Ngữ liệu 02] TÍCH TRỮ NHIỆT BẰNG VẬT LIỆU CHUYỂN PHA TRONG VẬN CHUYỂN LẠNH\nViệc duy trì nhiệt độ thích hợp trong quá trình vận chuyển thực phẩm, dược phẩm và các sản phẩm dễ hư hỏng đòi hỏi hệ thống làm lạnh hoạt động ổn định. Tuy nhiên, các thiết bị làm lạnh thông thường cần được cung cấp năng lượng trong suốt hành trình. Một hướng giải quyết đang được phát triển là sử dụng vật liệu chuyển pha, gọi tắt là PCM, để tích trữ khả năng làm lạnh trước khi vận chuyển.\nVật liệu PCM có thể hấp thụ một lượng nhiệt đáng kể khi chuyển từ trạng thái rắn sang trạng thái lỏng. Đối với vật liệu tinh khiết trong mô hình lí tưởng, nhiệt độ gần như không thay đổi trong suốt quá trình nóng chảy. Nhờ đặc điểm này, các hộp chứa PCM có thể hỗ trợ duy trì môi trường bảo quản ở nhiệt độ thích hợp mà không cần máy nén hoạt động liên tục.\nTrong một mô hình thử nghiệm, các thùng bảo quản được lắp những loại PCM khác nhau. Ban đầu, toàn bộ PCM ở trạng thái rắn, có nhiệt độ T0 thấp hơn nhiệt độ nóng chảy Tm. Nhiệt từ môi trường truyền vào thùng với công suất không đổi P. Ngoài ra, việc mở cửa thùng trong quá trình vận chuyển làm phát sinh một lượng nhiệt bổ sung Q0. Toàn bộ nhiệt lượng bổ sung này đã truyền vào PCM trước thời điểm kiểm tra trung gian.\nTrong mô hình, toàn bộ nhiệt truyền vào được PCM hấp thụ. Bỏ qua nhiệt dung của vỏ thùng, hàng hóa và các bộ phận khác. Nhiệt dung riêng của PCM ở trạng thái rắn là cr, nhiệt nóng chảy riêng là λ. Hệ thống được xem là hết khả năng làm lạnh tại thời điểm toàn bộ PCM vừa nóng chảy.\nQ1 = m·cr·(Tm − T0); Q2 = mλ; Qmax = Q1 + Q2.\nTrong đó, Q1 là nhiệt lượng cần để PCM rắn đạt nhiệt độ nóng chảy, còn Q2 là nhiệt lượng cần để toàn bộ PCM nóng chảy. Khi thay đổi khối lượng PCM, giả sử công suất nhiệt truyền qua vỏ thùng và nhiệt lượng bổ sung do mở cửa không thay đổi.\n[Bảng 2. Thông số nhiệt học và điều kiện vận hành giả định của các thùng sử dụng vật liệu PCM: PCM A / B / C — Khối lượng ban đầu m (kg): 12 / 10 / 15; Nhiệt độ ban đầu T0 (°C): 0 / 1 / 2; Nhiệt độ nóng chảy Tm (°C): 5 / 5 / 5; Nhiệt dung riêng chất rắn cr (kJ/(kg·K)): 2,0 / 2,4 / 1,8; Nhiệt nóng chảy riêng λ (kJ/kg): 180 / 210 / 160; Công suất nhiệt truyền vào P (W): 70 / 60 / 80; Nhiệt lượng bổ sung Q0 (kJ): 180 / 120 / 240; Thời điểm kiểm tra trung gian (h): 6 / 6 / 6; Thời gian bảo quản yêu cầu (h): 9 / 9 / 9; Bước tăng khối lượng PCM (kg): 0,1 / 0,1 / 0,1.]\nNguồn tham khảo: Tia Sáng: “Giải pháp mới cho chuỗi cung ứng lạnh” (23/5/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "PCM tỏa nhiệt và nhiệt độ tăng liên tục."
+    },
+    {
+     "label": "B",
+     "text": "PCM hấp thụ nhiệt nhưng nhiệt độ không đổi."
+    },
+    {
+     "label": "C",
+     "text": "PCM không trao đổi nhiệt với môi trường."
+    },
+    {
+     "label": "D",
+     "text": "PCM hấp thụ nhiệt và nhiệt độ giảm liên tục."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhiệt lượng tối đa mà lượng PCM B ban đầu có thể hấp thụ trước khi toàn bộ vật liệu vừa nóng chảy là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q07",
+   "passage": "[Vật lí — Ngữ liệu 02] TÍCH TRỮ NHIỆT BẰNG VẬT LIỆU CHUYỂN PHA TRONG VẬN CHUYỂN LẠNH\nViệc duy trì nhiệt độ thích hợp trong quá trình vận chuyển thực phẩm, dược phẩm và các sản phẩm dễ hư hỏng đòi hỏi hệ thống làm lạnh hoạt động ổn định. Tuy nhiên, các thiết bị làm lạnh thông thường cần được cung cấp năng lượng trong suốt hành trình. Một hướng giải quyết đang được phát triển là sử dụng vật liệu chuyển pha, gọi tắt là PCM, để tích trữ khả năng làm lạnh trước khi vận chuyển.\nVật liệu PCM có thể hấp thụ một lượng nhiệt đáng kể khi chuyển từ trạng thái rắn sang trạng thái lỏng. Đối với vật liệu tinh khiết trong mô hình lí tưởng, nhiệt độ gần như không thay đổi trong suốt quá trình nóng chảy. Nhờ đặc điểm này, các hộp chứa PCM có thể hỗ trợ duy trì môi trường bảo quản ở nhiệt độ thích hợp mà không cần máy nén hoạt động liên tục.\nTrong một mô hình thử nghiệm, các thùng bảo quản được lắp những loại PCM khác nhau. Ban đầu, toàn bộ PCM ở trạng thái rắn, có nhiệt độ T0 thấp hơn nhiệt độ nóng chảy Tm. Nhiệt từ môi trường truyền vào thùng với công suất không đổi P. Ngoài ra, việc mở cửa thùng trong quá trình vận chuyển làm phát sinh một lượng nhiệt bổ sung Q0. Toàn bộ nhiệt lượng bổ sung này đã truyền vào PCM trước thời điểm kiểm tra trung gian.\nTrong mô hình, toàn bộ nhiệt truyền vào được PCM hấp thụ. Bỏ qua nhiệt dung của vỏ thùng, hàng hóa và các bộ phận khác. Nhiệt dung riêng của PCM ở trạng thái rắn là cr, nhiệt nóng chảy riêng là λ. Hệ thống được xem là hết khả năng làm lạnh tại thời điểm toàn bộ PCM vừa nóng chảy.\nQ1 = m·cr·(Tm − T0); Q2 = mλ; Qmax = Q1 + Q2.\nTrong đó, Q1 là nhiệt lượng cần để PCM rắn đạt nhiệt độ nóng chảy, còn Q2 là nhiệt lượng cần để toàn bộ PCM nóng chảy. Khi thay đổi khối lượng PCM, giả sử công suất nhiệt truyền qua vỏ thùng và nhiệt lượng bổ sung do mở cửa không thay đổi.\n[Bảng 2. Thông số nhiệt học và điều kiện vận hành giả định của các thùng sử dụng vật liệu PCM: PCM A / B / C — Khối lượng ban đầu m (kg): 12 / 10 / 15; Nhiệt độ ban đầu T0 (°C): 0 / 1 / 2; Nhiệt độ nóng chảy Tm (°C): 5 / 5 / 5; Nhiệt dung riêng chất rắn cr (kJ/(kg·K)): 2,0 / 2,4 / 1,8; Nhiệt nóng chảy riêng λ (kJ/kg): 180 / 210 / 160; Công suất nhiệt truyền vào P (W): 70 / 60 / 80; Nhiệt lượng bổ sung Q0 (kJ): 180 / 120 / 240; Thời điểm kiểm tra trung gian (h): 6 / 6 / 6; Thời gian bảo quản yêu cầu (h): 9 / 9 / 9; Bước tăng khối lượng PCM (kg): 0,1 / 0,1 / 0,1.]\nNguồn tham khảo: Tia Sáng: “Giải pháp mới cho chuỗi cung ứng lạnh” (23/5/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2100 kJ"
+    },
+    {
+     "label": "B",
+     "text": "2096 kJ"
+    },
+    {
+     "label": "C",
+     "text": "2196 kJ"
+    },
+    {
+     "label": "D",
+     "text": "2316 kJ"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu sử dụng lượng PCM A ban đầu và thùng nhận đầy đủ nhiệt lượng bổ sung do mở cửa, thời gian tối đa kể từ khi bắt đầu vận chuyển đến khi PCM vừa nóng chảy hoàn toàn là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q08",
+   "passage": "[Vật lí — Ngữ liệu 02] TÍCH TRỮ NHIỆT BẰNG VẬT LIỆU CHUYỂN PHA TRONG VẬN CHUYỂN LẠNH\nViệc duy trì nhiệt độ thích hợp trong quá trình vận chuyển thực phẩm, dược phẩm và các sản phẩm dễ hư hỏng đòi hỏi hệ thống làm lạnh hoạt động ổn định. Tuy nhiên, các thiết bị làm lạnh thông thường cần được cung cấp năng lượng trong suốt hành trình. Một hướng giải quyết đang được phát triển là sử dụng vật liệu chuyển pha, gọi tắt là PCM, để tích trữ khả năng làm lạnh trước khi vận chuyển.\nVật liệu PCM có thể hấp thụ một lượng nhiệt đáng kể khi chuyển từ trạng thái rắn sang trạng thái lỏng. Đối với vật liệu tinh khiết trong mô hình lí tưởng, nhiệt độ gần như không thay đổi trong suốt quá trình nóng chảy. Nhờ đặc điểm này, các hộp chứa PCM có thể hỗ trợ duy trì môi trường bảo quản ở nhiệt độ thích hợp mà không cần máy nén hoạt động liên tục.\nTrong một mô hình thử nghiệm, các thùng bảo quản được lắp những loại PCM khác nhau. Ban đầu, toàn bộ PCM ở trạng thái rắn, có nhiệt độ T0 thấp hơn nhiệt độ nóng chảy Tm. Nhiệt từ môi trường truyền vào thùng với công suất không đổi P. Ngoài ra, việc mở cửa thùng trong quá trình vận chuyển làm phát sinh một lượng nhiệt bổ sung Q0. Toàn bộ nhiệt lượng bổ sung này đã truyền vào PCM trước thời điểm kiểm tra trung gian.\nTrong mô hình, toàn bộ nhiệt truyền vào được PCM hấp thụ. Bỏ qua nhiệt dung của vỏ thùng, hàng hóa và các bộ phận khác. Nhiệt dung riêng của PCM ở trạng thái rắn là cr, nhiệt nóng chảy riêng là λ. Hệ thống được xem là hết khả năng làm lạnh tại thời điểm toàn bộ PCM vừa nóng chảy.\nQ1 = m·cr·(Tm − T0); Q2 = mλ; Qmax = Q1 + Q2.\nTrong đó, Q1 là nhiệt lượng cần để PCM rắn đạt nhiệt độ nóng chảy, còn Q2 là nhiệt lượng cần để toàn bộ PCM nóng chảy. Khi thay đổi khối lượng PCM, giả sử công suất nhiệt truyền qua vỏ thùng và nhiệt lượng bổ sung do mở cửa không thay đổi.\n[Bảng 2. Thông số nhiệt học và điều kiện vận hành giả định của các thùng sử dụng vật liệu PCM: PCM A / B / C — Khối lượng ban đầu m (kg): 12 / 10 / 15; Nhiệt độ ban đầu T0 (°C): 0 / 1 / 2; Nhiệt độ nóng chảy Tm (°C): 5 / 5 / 5; Nhiệt dung riêng chất rắn cr (kJ/(kg·K)): 2,0 / 2,4 / 1,8; Nhiệt nóng chảy riêng λ (kJ/kg): 180 / 210 / 160; Công suất nhiệt truyền vào P (W): 70 / 60 / 80; Nhiệt lượng bổ sung Q0 (kJ): 180 / 120 / 240; Thời điểm kiểm tra trung gian (h): 6 / 6 / 6; Thời gian bảo quản yêu cầu (h): 9 / 9 / 9; Bước tăng khối lượng PCM (kg): 0,1 / 0,1 / 0,1.]\nNguồn tham khảo: Tia Sáng: “Giải pháp mới cho chuỗi cung ứng lạnh” (23/5/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7 giờ 30 phút."
+    },
+    {
+     "label": "B",
+     "text": "8 giờ."
+    },
+    {
+     "label": "C",
+     "text": "9 giờ."
+    },
+    {
+     "label": "D",
+     "text": "8 giờ 20 phút."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào những chỗ trống sau để hoàn thành nhận định về PCM C tại thời điểm kiểm tra trung gian trong Bảng 2.\nLàm tròn khối lượng đến hai chữ số sau dấu phẩy.\nTại thời điểm kiểm tra, khối lượng PCM C đã nóng chảy là [[1]], còn khối lượng PCM C chưa nóng chảy là [[2]].",
+   "code": "DRIVE50DE01KHOAHOC-Q09",
+   "passage": "[Vật lí — Ngữ liệu 02] TÍCH TRỮ NHIỆT BẰNG VẬT LIỆU CHUYỂN PHA TRONG VẬN CHUYỂN LẠNH\nViệc duy trì nhiệt độ thích hợp trong quá trình vận chuyển thực phẩm, dược phẩm và các sản phẩm dễ hư hỏng đòi hỏi hệ thống làm lạnh hoạt động ổn định. Tuy nhiên, các thiết bị làm lạnh thông thường cần được cung cấp năng lượng trong suốt hành trình. Một hướng giải quyết đang được phát triển là sử dụng vật liệu chuyển pha, gọi tắt là PCM, để tích trữ khả năng làm lạnh trước khi vận chuyển.\nVật liệu PCM có thể hấp thụ một lượng nhiệt đáng kể khi chuyển từ trạng thái rắn sang trạng thái lỏng. Đối với vật liệu tinh khiết trong mô hình lí tưởng, nhiệt độ gần như không thay đổi trong suốt quá trình nóng chảy. Nhờ đặc điểm này, các hộp chứa PCM có thể hỗ trợ duy trì môi trường bảo quản ở nhiệt độ thích hợp mà không cần máy nén hoạt động liên tục.\nTrong một mô hình thử nghiệm, các thùng bảo quản được lắp những loại PCM khác nhau. Ban đầu, toàn bộ PCM ở trạng thái rắn, có nhiệt độ T0 thấp hơn nhiệt độ nóng chảy Tm. Nhiệt từ môi trường truyền vào thùng với công suất không đổi P. Ngoài ra, việc mở cửa thùng trong quá trình vận chuyển làm phát sinh một lượng nhiệt bổ sung Q0. Toàn bộ nhiệt lượng bổ sung này đã truyền vào PCM trước thời điểm kiểm tra trung gian.\nTrong mô hình, toàn bộ nhiệt truyền vào được PCM hấp thụ. Bỏ qua nhiệt dung của vỏ thùng, hàng hóa và các bộ phận khác. Nhiệt dung riêng của PCM ở trạng thái rắn là cr, nhiệt nóng chảy riêng là λ. Hệ thống được xem là hết khả năng làm lạnh tại thời điểm toàn bộ PCM vừa nóng chảy.\nQ1 = m·cr·(Tm − T0); Q2 = mλ; Qmax = Q1 + Q2.\nTrong đó, Q1 là nhiệt lượng cần để PCM rắn đạt nhiệt độ nóng chảy, còn Q2 là nhiệt lượng cần để toàn bộ PCM nóng chảy. Khi thay đổi khối lượng PCM, giả sử công suất nhiệt truyền qua vỏ thùng và nhiệt lượng bổ sung do mở cửa không thay đổi.\n[Bảng 2. Thông số nhiệt học và điều kiện vận hành giả định của các thùng sử dụng vật liệu PCM: PCM A / B / C — Khối lượng ban đầu m (kg): 12 / 10 / 15; Nhiệt độ ban đầu T0 (°C): 0 / 1 / 2; Nhiệt độ nóng chảy Tm (°C): 5 / 5 / 5; Nhiệt dung riêng chất rắn cr (kJ/(kg·K)): 2,0 / 2,4 / 1,8; Nhiệt nóng chảy riêng λ (kJ/kg): 180 / 210 / 160; Công suất nhiệt truyền vào P (W): 70 / 60 / 80; Nhiệt lượng bổ sung Q0 (kJ): 180 / 120 / 240; Thời điểm kiểm tra trung gian (h): 6 / 6 / 6; Thời gian bảo quản yêu cầu (h): 9 / 9 / 9; Bước tăng khối lượng PCM (kg): 0,1 / 0,1 / 0,1.]\nNguồn tham khảo: Tia Sáng: “Giải pháp mới cho chuỗi cung ứng lạnh” (23/5/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "11,79 kg",
+    "3,21 kg",
+    "12,30 kg",
+    "2,70 kg"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Người vận hành muốn tiếp tục sử dụng PCM A nhưng phải bảo đảm vật liệu không nóng chảy hoàn toàn trước khi kết thúc thời gian bảo quản yêu cầu trong Bảng 2.\nNếu chỉ được bổ sung PCM A theo bước tăng khối lượng quy định trong bảng, khối lượng cần bổ sung ít nhất là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q10",
+   "passage": "[Vật lí — Ngữ liệu 02] TÍCH TRỮ NHIỆT BẰNG VẬT LIỆU CHUYỂN PHA TRONG VẬN CHUYỂN LẠNH\nViệc duy trì nhiệt độ thích hợp trong quá trình vận chuyển thực phẩm, dược phẩm và các sản phẩm dễ hư hỏng đòi hỏi hệ thống làm lạnh hoạt động ổn định. Tuy nhiên, các thiết bị làm lạnh thông thường cần được cung cấp năng lượng trong suốt hành trình. Một hướng giải quyết đang được phát triển là sử dụng vật liệu chuyển pha, gọi tắt là PCM, để tích trữ khả năng làm lạnh trước khi vận chuyển.\nVật liệu PCM có thể hấp thụ một lượng nhiệt đáng kể khi chuyển từ trạng thái rắn sang trạng thái lỏng. Đối với vật liệu tinh khiết trong mô hình lí tưởng, nhiệt độ gần như không thay đổi trong suốt quá trình nóng chảy. Nhờ đặc điểm này, các hộp chứa PCM có thể hỗ trợ duy trì môi trường bảo quản ở nhiệt độ thích hợp mà không cần máy nén hoạt động liên tục.\nTrong một mô hình thử nghiệm, các thùng bảo quản được lắp những loại PCM khác nhau. Ban đầu, toàn bộ PCM ở trạng thái rắn, có nhiệt độ T0 thấp hơn nhiệt độ nóng chảy Tm. Nhiệt từ môi trường truyền vào thùng với công suất không đổi P. Ngoài ra, việc mở cửa thùng trong quá trình vận chuyển làm phát sinh một lượng nhiệt bổ sung Q0. Toàn bộ nhiệt lượng bổ sung này đã truyền vào PCM trước thời điểm kiểm tra trung gian.\nTrong mô hình, toàn bộ nhiệt truyền vào được PCM hấp thụ. Bỏ qua nhiệt dung của vỏ thùng, hàng hóa và các bộ phận khác. Nhiệt dung riêng của PCM ở trạng thái rắn là cr, nhiệt nóng chảy riêng là λ. Hệ thống được xem là hết khả năng làm lạnh tại thời điểm toàn bộ PCM vừa nóng chảy.\nQ1 = m·cr·(Tm − T0); Q2 = mλ; Qmax = Q1 + Q2.\nTrong đó, Q1 là nhiệt lượng cần để PCM rắn đạt nhiệt độ nóng chảy, còn Q2 là nhiệt lượng cần để toàn bộ PCM nóng chảy. Khi thay đổi khối lượng PCM, giả sử công suất nhiệt truyền qua vỏ thùng và nhiệt lượng bổ sung do mở cửa không thay đổi.\n[Bảng 2. Thông số nhiệt học và điều kiện vận hành giả định của các thùng sử dụng vật liệu PCM: PCM A / B / C — Khối lượng ban đầu m (kg): 12 / 10 / 15; Nhiệt độ ban đầu T0 (°C): 0 / 1 / 2; Nhiệt độ nóng chảy Tm (°C): 5 / 5 / 5; Nhiệt dung riêng chất rắn cr (kJ/(kg·K)): 2,0 / 2,4 / 1,8; Nhiệt nóng chảy riêng λ (kJ/kg): 180 / 210 / 160; Công suất nhiệt truyền vào P (W): 70 / 60 / 80; Nhiệt lượng bổ sung Q0 (kJ): 180 / 120 / 240; Thời điểm kiểm tra trung gian (h): 6 / 6 / 6; Thời gian bảo quản yêu cầu (h): 9 / 9 / 9; Bước tăng khối lượng PCM (kg): 0,1 / 0,1 / 0,1.]\nNguồn tham khảo: Tia Sáng: “Giải pháp mới cho chuỗi cung ứng lạnh” (23/5/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,9 kg"
+    },
+    {
+     "label": "B",
+     "text": "0,8 kg"
+    },
+    {
+     "label": "C",
+     "text": "1,0 kg"
+    },
+    {
+     "label": "D",
+     "text": "1,8 kg"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, chức năng chính của tụ điện tích trữ trong hệ thống thu hồi năng lượng từ bước chân là gì?",
+   "code": "DRIVE50DE01KHOAHOC-Q11",
+   "passage": "[Vật lí — Ngữ liệu 03] THU HỒI ĐIỆN NĂNG TỪ BƯỚC CHÂN BẰNG HIỆN TƯỢNG MA SÁT ĐIỆN\nTại những khu vực có mật độ người qua lại lớn như trường học, nhà ga và trung tâm thương mại, một phần cơ năng từ chuyển động của con người có thể được thu hồi để tạo điện năng. Một nhóm sinh viên Trường Đại học Bách khoa Thành phố Hồ Chí Minh đã nghiên cứu thiết bị thu điện từ bước chân dựa trên nguyên lí của máy phát điện nano ma sát, thường được gọi là TENG.\nKhi những bề mặt vật liệu thích hợp tiếp xúc rồi tách khỏi nhau, sự chuyển dịch điện tích có thể làm xuất hiện hiệu điện thế giữa các điện cực. Việc lặp lại quá trình tiếp xúc và tách tạo ra dòng điện trong mạch ngoài. Sau khi qua bộ chỉnh lưu, điện năng có thể được tích trữ hoặc sử dụng để cấp nguồn cho các cảm biến công suất thấp.\nĐể đánh giá khả năng thu hồi năng lượng, một nhóm học sinh xây dựng mô hình gồm các tấm phát điện A, B và C. Trong mỗi lần hiệu chuẩn, điện năng thu được từ số bước chân quy định được nạp vào cùng loại tụ điện thử nghiệm, ban đầu chưa tích điện. Giả sử không có thất thoát năng lượng trong mạch hiệu chuẩn ngoài những tổn hao đã phản ánh trong kết quả đo.\nW = (1/2)CU², trong đó C là điện dung của tụ điện và U là hiệu điện thế giữa hai bản tụ. Điện năng trung bình thu được trên mỗi bước chân bằng năng lượng cuối cùng của tụ thử nghiệm chia cho số bước chân hiệu chuẩn. Công cơ học đầu vào của một bước chân được mô hình hóa bằng tích của lực trung bình theo phương nén và độ dịch chuyển theo phương này: A = Fd.\nKhi vận hành thực tế, chỉ một phần điện năng xác định từ phép hiệu chuẩn được chuyển đến hệ thống sử dụng và tích trữ. Hệ thống cấp nguồn cho cảm biến có công suất nền không đổi; mỗi lần truyền dữ liệu tiêu thụ thêm một lượng điện năng xác định. Tụ tích trữ chỉ được vận hành trong khoảng hiệu điện thế cho phép.\nGiả sử năng lượng thu được từ các bước chân có thể cộng trực tiếp, không phụ thuộc thứ tự tác động. Năng lượng được phân phối lí tưởng giữa cảm biến và tụ tích trữ; các bước chân và lần truyền dữ liệu có thể được bố trí thích hợp để tụ không vượt giới hạn hiệu điện thế. Không xét dòng điện rò và các tổn hao khác ngoài phần đã quy định trong bảng.\n[Bảng 3. Thông số giả định của các tấm thu điện, hệ thống cảm biến và điều kiện phối hợp vận hành: Tấm A / B / C — Điện dung tụ hiệu chuẩn (μF): 1000 / 1000 / 1000; Số bước chân khi hiệu chuẩn: 100 / 100 / 100; Hiệu điện thế ban đầu của tụ hiệu chuẩn (V): 0 / 0 / 0; Hiệu điện thế cuối khi hiệu chuẩn (V): 10 / 12 / 14; Lực nén trung bình F (N): 400 / 500 / 600; Độ dịch chuyển khi nén d (mm): 3 / 4 / 5; Tỉ lệ điện năng được chuyển đến hệ thống (%): 80 / 75 / 50; Số bước chân trong chu kì vận hành thông thường: 80 / 60 / 100; Thời gian một chu kì vận hành (s): 60 / 60 / 60; Công suất nền của cảm biến (mW): 0,10 / 0,10 / 0,10; Điện năng bổ sung mỗi lần truyền dữ liệu (mJ): 12 / 12 / 12; Điện dung tụ tích trữ (mF): 10 / 10 / 10; Hiệu điện thế tích trữ tối thiểu (V): 2 / 2 / 2; Hiệu điện thế tích trữ tối đa (V): 3 / 3 / 3; Số lần truyền dữ liệu theo yêu cầu trong một chu kì: 3 / 3 / 3; Tổng số bước chân khi phối hợp cả ba tấm: 140 / 140 / 140; Số bước chân tối thiểu khi phối hợp: 40 / 0 / 0; Số bước chân tối đa khi phối hợp: 140 / 60 / 70.]\nNguồn tham khảo: Tia Sáng: “Thiết bị thu hồi điện từ bước chân” (14/1/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tạo thêm cơ năng cho mỗi bước chân."
+    },
+    {
+     "label": "B",
+     "text": "Làm cho hiệu suất chuyển đổi năng lượng luôn đạt 100%."
+    },
+    {
+     "label": "C",
+     "text": "Tích trữ điện năng dưới dạng năng lượng điện trường."
+    },
+    {
+     "label": "D",
+     "text": "Chuyển toàn bộ điện năng thành nhiệt năng trước khi cấp cho cảm biến."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo kết quả hiệu chuẩn, điện năng trung bình thu được trên mỗi bước chân của tấm C, trước khi xét tỉ lệ chuyển điện năng đến hệ thống sử dụng, bằng bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q12",
+   "passage": "[Vật lí — Ngữ liệu 03] THU HỒI ĐIỆN NĂNG TỪ BƯỚC CHÂN BẰNG HIỆN TƯỢNG MA SÁT ĐIỆN\nTại những khu vực có mật độ người qua lại lớn như trường học, nhà ga và trung tâm thương mại, một phần cơ năng từ chuyển động của con người có thể được thu hồi để tạo điện năng. Một nhóm sinh viên Trường Đại học Bách khoa Thành phố Hồ Chí Minh đã nghiên cứu thiết bị thu điện từ bước chân dựa trên nguyên lí của máy phát điện nano ma sát, thường được gọi là TENG.\nKhi những bề mặt vật liệu thích hợp tiếp xúc rồi tách khỏi nhau, sự chuyển dịch điện tích có thể làm xuất hiện hiệu điện thế giữa các điện cực. Việc lặp lại quá trình tiếp xúc và tách tạo ra dòng điện trong mạch ngoài. Sau khi qua bộ chỉnh lưu, điện năng có thể được tích trữ hoặc sử dụng để cấp nguồn cho các cảm biến công suất thấp.\nĐể đánh giá khả năng thu hồi năng lượng, một nhóm học sinh xây dựng mô hình gồm các tấm phát điện A, B và C. Trong mỗi lần hiệu chuẩn, điện năng thu được từ số bước chân quy định được nạp vào cùng loại tụ điện thử nghiệm, ban đầu chưa tích điện. Giả sử không có thất thoát năng lượng trong mạch hiệu chuẩn ngoài những tổn hao đã phản ánh trong kết quả đo.\nW = (1/2)CU², trong đó C là điện dung của tụ điện và U là hiệu điện thế giữa hai bản tụ. Điện năng trung bình thu được trên mỗi bước chân bằng năng lượng cuối cùng của tụ thử nghiệm chia cho số bước chân hiệu chuẩn. Công cơ học đầu vào của một bước chân được mô hình hóa bằng tích của lực trung bình theo phương nén và độ dịch chuyển theo phương này: A = Fd.\nKhi vận hành thực tế, chỉ một phần điện năng xác định từ phép hiệu chuẩn được chuyển đến hệ thống sử dụng và tích trữ. Hệ thống cấp nguồn cho cảm biến có công suất nền không đổi; mỗi lần truyền dữ liệu tiêu thụ thêm một lượng điện năng xác định. Tụ tích trữ chỉ được vận hành trong khoảng hiệu điện thế cho phép.\nGiả sử năng lượng thu được từ các bước chân có thể cộng trực tiếp, không phụ thuộc thứ tự tác động. Năng lượng được phân phối lí tưởng giữa cảm biến và tụ tích trữ; các bước chân và lần truyền dữ liệu có thể được bố trí thích hợp để tụ không vượt giới hạn hiệu điện thế. Không xét dòng điện rò và các tổn hao khác ngoài phần đã quy định trong bảng.\n[Bảng 3. Thông số giả định của các tấm thu điện, hệ thống cảm biến và điều kiện phối hợp vận hành: Tấm A / B / C — Điện dung tụ hiệu chuẩn (μF): 1000 / 1000 / 1000; Số bước chân khi hiệu chuẩn: 100 / 100 / 100; Hiệu điện thế ban đầu của tụ hiệu chuẩn (V): 0 / 0 / 0; Hiệu điện thế cuối khi hiệu chuẩn (V): 10 / 12 / 14; Lực nén trung bình F (N): 400 / 500 / 600; Độ dịch chuyển khi nén d (mm): 3 / 4 / 5; Tỉ lệ điện năng được chuyển đến hệ thống (%): 80 / 75 / 50; Số bước chân trong chu kì vận hành thông thường: 80 / 60 / 100; Thời gian một chu kì vận hành (s): 60 / 60 / 60; Công suất nền của cảm biến (mW): 0,10 / 0,10 / 0,10; Điện năng bổ sung mỗi lần truyền dữ liệu (mJ): 12 / 12 / 12; Điện dung tụ tích trữ (mF): 10 / 10 / 10; Hiệu điện thế tích trữ tối thiểu (V): 2 / 2 / 2; Hiệu điện thế tích trữ tối đa (V): 3 / 3 / 3; Số lần truyền dữ liệu theo yêu cầu trong một chu kì: 3 / 3 / 3; Tổng số bước chân khi phối hợp cả ba tấm: 140 / 140 / 140; Số bước chân tối thiểu khi phối hợp: 40 / 0 / 0; Số bước chân tối đa khi phối hợp: 140 / 60 / 70.]\nNguồn tham khảo: Tia Sáng: “Thiết bị thu hồi điện từ bước chân” (14/1/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,49 mJ"
+    },
+    {
+     "label": "B",
+     "text": "9,8 mJ"
+    },
+    {
+     "label": "C",
+     "text": "98 mJ"
+    },
+    {
+     "label": "D",
+     "text": "0,98 mJ"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một chu kì vận hành, hệ thống chỉ sử dụng tấm B. Ban đầu, tụ tích trữ có hiệu điện thế bằng mức tối thiểu cho phép.\nCảm biến phải hoạt động liên tục, thực hiện đủ số lần truyền dữ liệu theo yêu cầu và kết thúc chu kì với tụ tích trữ đạt hiệu điện thế tối đa cho phép.\nSố bước chân ít nhất cần tác động lên tấm B trong chu kì này là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q13",
+   "passage": "[Vật lí — Ngữ liệu 03] THU HỒI ĐIỆN NĂNG TỪ BƯỚC CHÂN BẰNG HIỆN TƯỢNG MA SÁT ĐIỆN\nTại những khu vực có mật độ người qua lại lớn như trường học, nhà ga và trung tâm thương mại, một phần cơ năng từ chuyển động của con người có thể được thu hồi để tạo điện năng. Một nhóm sinh viên Trường Đại học Bách khoa Thành phố Hồ Chí Minh đã nghiên cứu thiết bị thu điện từ bước chân dựa trên nguyên lí của máy phát điện nano ma sát, thường được gọi là TENG.\nKhi những bề mặt vật liệu thích hợp tiếp xúc rồi tách khỏi nhau, sự chuyển dịch điện tích có thể làm xuất hiện hiệu điện thế giữa các điện cực. Việc lặp lại quá trình tiếp xúc và tách tạo ra dòng điện trong mạch ngoài. Sau khi qua bộ chỉnh lưu, điện năng có thể được tích trữ hoặc sử dụng để cấp nguồn cho các cảm biến công suất thấp.\nĐể đánh giá khả năng thu hồi năng lượng, một nhóm học sinh xây dựng mô hình gồm các tấm phát điện A, B và C. Trong mỗi lần hiệu chuẩn, điện năng thu được từ số bước chân quy định được nạp vào cùng loại tụ điện thử nghiệm, ban đầu chưa tích điện. Giả sử không có thất thoát năng lượng trong mạch hiệu chuẩn ngoài những tổn hao đã phản ánh trong kết quả đo.\nW = (1/2)CU², trong đó C là điện dung của tụ điện và U là hiệu điện thế giữa hai bản tụ. Điện năng trung bình thu được trên mỗi bước chân bằng năng lượng cuối cùng của tụ thử nghiệm chia cho số bước chân hiệu chuẩn. Công cơ học đầu vào của một bước chân được mô hình hóa bằng tích của lực trung bình theo phương nén và độ dịch chuyển theo phương này: A = Fd.\nKhi vận hành thực tế, chỉ một phần điện năng xác định từ phép hiệu chuẩn được chuyển đến hệ thống sử dụng và tích trữ. Hệ thống cấp nguồn cho cảm biến có công suất nền không đổi; mỗi lần truyền dữ liệu tiêu thụ thêm một lượng điện năng xác định. Tụ tích trữ chỉ được vận hành trong khoảng hiệu điện thế cho phép.\nGiả sử năng lượng thu được từ các bước chân có thể cộng trực tiếp, không phụ thuộc thứ tự tác động. Năng lượng được phân phối lí tưởng giữa cảm biến và tụ tích trữ; các bước chân và lần truyền dữ liệu có thể được bố trí thích hợp để tụ không vượt giới hạn hiệu điện thế. Không xét dòng điện rò và các tổn hao khác ngoài phần đã quy định trong bảng.\n[Bảng 3. Thông số giả định của các tấm thu điện, hệ thống cảm biến và điều kiện phối hợp vận hành: Tấm A / B / C — Điện dung tụ hiệu chuẩn (μF): 1000 / 1000 / 1000; Số bước chân khi hiệu chuẩn: 100 / 100 / 100; Hiệu điện thế ban đầu của tụ hiệu chuẩn (V): 0 / 0 / 0; Hiệu điện thế cuối khi hiệu chuẩn (V): 10 / 12 / 14; Lực nén trung bình F (N): 400 / 500 / 600; Độ dịch chuyển khi nén d (mm): 3 / 4 / 5; Tỉ lệ điện năng được chuyển đến hệ thống (%): 80 / 75 / 50; Số bước chân trong chu kì vận hành thông thường: 80 / 60 / 100; Thời gian một chu kì vận hành (s): 60 / 60 / 60; Công suất nền của cảm biến (mW): 0,10 / 0,10 / 0,10; Điện năng bổ sung mỗi lần truyền dữ liệu (mJ): 12 / 12 / 12; Điện dung tụ tích trữ (mF): 10 / 10 / 10; Hiệu điện thế tích trữ tối thiểu (V): 2 / 2 / 2; Hiệu điện thế tích trữ tối đa (V): 3 / 3 / 3; Số lần truyền dữ liệu theo yêu cầu trong một chu kì: 3 / 3 / 3; Tổng số bước chân khi phối hợp cả ba tấm: 140 / 140 / 140; Số bước chân tối thiểu khi phối hợp: 40 / 0 / 0; Số bước chân tối đa khi phối hợp: 140 / 60 / 70.]\nNguồn tham khảo: Tia Sáng: “Thiết bị thu hồi điện từ bước chân” (14/1/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "125 bước."
+    },
+    {
+     "label": "B",
+     "text": "124 bước."
+    },
+    {
+     "label": "C",
+     "text": "94 bước."
+    },
+    {
+     "label": "D",
+     "text": "114 bước."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét các tấm phát điện hoạt động riêng biệt theo số bước chân trong chu kì vận hành thông thường được ghi trong Bảng 3.\nHiệu suất thu hồi điện năng của một tấm được xác định bằng điện năng trung bình thu được trên mỗi bước chân trong phép hiệu chuẩn chia cho công cơ học của bước chân, chưa xét tổn hao khi chuyển điện năng đến hệ thống sử dụng.\nHãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE01KHOAHOC-Q14",
+   "passage": "[Vật lí — Ngữ liệu 03] THU HỒI ĐIỆN NĂNG TỪ BƯỚC CHÂN BẰNG HIỆN TƯỢNG MA SÁT ĐIỆN\nTại những khu vực có mật độ người qua lại lớn như trường học, nhà ga và trung tâm thương mại, một phần cơ năng từ chuyển động của con người có thể được thu hồi để tạo điện năng. Một nhóm sinh viên Trường Đại học Bách khoa Thành phố Hồ Chí Minh đã nghiên cứu thiết bị thu điện từ bước chân dựa trên nguyên lí của máy phát điện nano ma sát, thường được gọi là TENG.\nKhi những bề mặt vật liệu thích hợp tiếp xúc rồi tách khỏi nhau, sự chuyển dịch điện tích có thể làm xuất hiện hiệu điện thế giữa các điện cực. Việc lặp lại quá trình tiếp xúc và tách tạo ra dòng điện trong mạch ngoài. Sau khi qua bộ chỉnh lưu, điện năng có thể được tích trữ hoặc sử dụng để cấp nguồn cho các cảm biến công suất thấp.\nĐể đánh giá khả năng thu hồi năng lượng, một nhóm học sinh xây dựng mô hình gồm các tấm phát điện A, B và C. Trong mỗi lần hiệu chuẩn, điện năng thu được từ số bước chân quy định được nạp vào cùng loại tụ điện thử nghiệm, ban đầu chưa tích điện. Giả sử không có thất thoát năng lượng trong mạch hiệu chuẩn ngoài những tổn hao đã phản ánh trong kết quả đo.\nW = (1/2)CU², trong đó C là điện dung của tụ điện và U là hiệu điện thế giữa hai bản tụ. Điện năng trung bình thu được trên mỗi bước chân bằng năng lượng cuối cùng của tụ thử nghiệm chia cho số bước chân hiệu chuẩn. Công cơ học đầu vào của một bước chân được mô hình hóa bằng tích của lực trung bình theo phương nén và độ dịch chuyển theo phương này: A = Fd.\nKhi vận hành thực tế, chỉ một phần điện năng xác định từ phép hiệu chuẩn được chuyển đến hệ thống sử dụng và tích trữ. Hệ thống cấp nguồn cho cảm biến có công suất nền không đổi; mỗi lần truyền dữ liệu tiêu thụ thêm một lượng điện năng xác định. Tụ tích trữ chỉ được vận hành trong khoảng hiệu điện thế cho phép.\nGiả sử năng lượng thu được từ các bước chân có thể cộng trực tiếp, không phụ thuộc thứ tự tác động. Năng lượng được phân phối lí tưởng giữa cảm biến và tụ tích trữ; các bước chân và lần truyền dữ liệu có thể được bố trí thích hợp để tụ không vượt giới hạn hiệu điện thế. Không xét dòng điện rò và các tổn hao khác ngoài phần đã quy định trong bảng.\n[Bảng 3. Thông số giả định của các tấm thu điện, hệ thống cảm biến và điều kiện phối hợp vận hành: Tấm A / B / C — Điện dung tụ hiệu chuẩn (μF): 1000 / 1000 / 1000; Số bước chân khi hiệu chuẩn: 100 / 100 / 100; Hiệu điện thế ban đầu của tụ hiệu chuẩn (V): 0 / 0 / 0; Hiệu điện thế cuối khi hiệu chuẩn (V): 10 / 12 / 14; Lực nén trung bình F (N): 400 / 500 / 600; Độ dịch chuyển khi nén d (mm): 3 / 4 / 5; Tỉ lệ điện năng được chuyển đến hệ thống (%): 80 / 75 / 50; Số bước chân trong chu kì vận hành thông thường: 80 / 60 / 100; Thời gian một chu kì vận hành (s): 60 / 60 / 60; Công suất nền của cảm biến (mW): 0,10 / 0,10 / 0,10; Điện năng bổ sung mỗi lần truyền dữ liệu (mJ): 12 / 12 / 12; Điện dung tụ tích trữ (mF): 10 / 10 / 10; Hiệu điện thế tích trữ tối thiểu (V): 2 / 2 / 2; Hiệu điện thế tích trữ tối đa (V): 3 / 3 / 3; Số lần truyền dữ liệu theo yêu cầu trong một chu kì: 3 / 3 / 3; Tổng số bước chân khi phối hợp cả ba tấm: 140 / 140 / 140; Số bước chân tối thiểu khi phối hợp: 40 / 0 / 0; Số bước chân tối đa khi phối hợp: 140 / 60 / 70.]\nNguồn tham khảo: Tia Sáng: “Thiết bị thu hồi điện từ bước chân” (14/1/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Mặc dù tấm C thu được nhiều điện năng hơn trên mỗi bước chân khi hiệu chuẩn, hiệu suất thu hồi điện năng của tấm A vẫn lớn hơn của tấm C.",
+    "b) Nếu tụ tích trữ ban đầu đạt hiệu điện thế tối đa, tấm B có thể duy trì công suất nền của cảm biến và thực hiện tối đa năm lần truyền dữ liệu trong chu kì, đồng thời không để hiệu điện thế cuối thấp hơn mức tối thiểu.",
+    "c) Nếu sử dụng tấm C, tụ tích trữ ban đầu ở hiệu điện thế tối thiểu, cảm biến hoạt động liên tục và thực hiện đủ số lần truyền dữ liệu theo yêu cầu thì hiệu điện thế cuối của tụ xấp xỉ 2,32 V.",
+    "d) Trong một chu kì vận hành thông thường, điện năng hữu ích do tấm B cung cấp lớn hơn điện năng hữu ích do tấm A cung cấp đúng 4 mJ."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một chu kì vận hành, người ta phối hợp cả ba tấm phát điện để cấp nguồn cho cùng một hệ thống cảm biến. Tổng số bước chân và giới hạn số bước chân trên mỗi tấm phải tuân theo Bảng 3.\nBan đầu, tụ tích trữ có hiệu điện thế bằng mức tối thiểu cho phép. Cuối chu kì, tụ phải đạt hiệu điện thế tối đa cho phép. Trong suốt chu kì, cảm biến phải hoạt động liên tục và thực hiện đủ số lần truyền dữ liệu theo yêu cầu.\nĐể giảm mức độ sử dụng tấm B, người vận hành muốn số bước chân tác động lên tấm này nhỏ nhất. Phương án phân bố số bước chân nào sau đây đáp ứng đầy đủ yêu cầu và đạt mục tiêu tối ưu?",
+   "code": "DRIVE50DE01KHOAHOC-Q15",
+   "passage": "[Vật lí — Ngữ liệu 03] THU HỒI ĐIỆN NĂNG TỪ BƯỚC CHÂN BẰNG HIỆN TƯỢNG MA SÁT ĐIỆN\nTại những khu vực có mật độ người qua lại lớn như trường học, nhà ga và trung tâm thương mại, một phần cơ năng từ chuyển động của con người có thể được thu hồi để tạo điện năng. Một nhóm sinh viên Trường Đại học Bách khoa Thành phố Hồ Chí Minh đã nghiên cứu thiết bị thu điện từ bước chân dựa trên nguyên lí của máy phát điện nano ma sát, thường được gọi là TENG.\nKhi những bề mặt vật liệu thích hợp tiếp xúc rồi tách khỏi nhau, sự chuyển dịch điện tích có thể làm xuất hiện hiệu điện thế giữa các điện cực. Việc lặp lại quá trình tiếp xúc và tách tạo ra dòng điện trong mạch ngoài. Sau khi qua bộ chỉnh lưu, điện năng có thể được tích trữ hoặc sử dụng để cấp nguồn cho các cảm biến công suất thấp.\nĐể đánh giá khả năng thu hồi năng lượng, một nhóm học sinh xây dựng mô hình gồm các tấm phát điện A, B và C. Trong mỗi lần hiệu chuẩn, điện năng thu được từ số bước chân quy định được nạp vào cùng loại tụ điện thử nghiệm, ban đầu chưa tích điện. Giả sử không có thất thoát năng lượng trong mạch hiệu chuẩn ngoài những tổn hao đã phản ánh trong kết quả đo.\nW = (1/2)CU², trong đó C là điện dung của tụ điện và U là hiệu điện thế giữa hai bản tụ. Điện năng trung bình thu được trên mỗi bước chân bằng năng lượng cuối cùng của tụ thử nghiệm chia cho số bước chân hiệu chuẩn. Công cơ học đầu vào của một bước chân được mô hình hóa bằng tích của lực trung bình theo phương nén và độ dịch chuyển theo phương này: A = Fd.\nKhi vận hành thực tế, chỉ một phần điện năng xác định từ phép hiệu chuẩn được chuyển đến hệ thống sử dụng và tích trữ. Hệ thống cấp nguồn cho cảm biến có công suất nền không đổi; mỗi lần truyền dữ liệu tiêu thụ thêm một lượng điện năng xác định. Tụ tích trữ chỉ được vận hành trong khoảng hiệu điện thế cho phép.\nGiả sử năng lượng thu được từ các bước chân có thể cộng trực tiếp, không phụ thuộc thứ tự tác động. Năng lượng được phân phối lí tưởng giữa cảm biến và tụ tích trữ; các bước chân và lần truyền dữ liệu có thể được bố trí thích hợp để tụ không vượt giới hạn hiệu điện thế. Không xét dòng điện rò và các tổn hao khác ngoài phần đã quy định trong bảng.\n[Bảng 3. Thông số giả định của các tấm thu điện, hệ thống cảm biến và điều kiện phối hợp vận hành: Tấm A / B / C — Điện dung tụ hiệu chuẩn (μF): 1000 / 1000 / 1000; Số bước chân khi hiệu chuẩn: 100 / 100 / 100; Hiệu điện thế ban đầu của tụ hiệu chuẩn (V): 0 / 0 / 0; Hiệu điện thế cuối khi hiệu chuẩn (V): 10 / 12 / 14; Lực nén trung bình F (N): 400 / 500 / 600; Độ dịch chuyển khi nén d (mm): 3 / 4 / 5; Tỉ lệ điện năng được chuyển đến hệ thống (%): 80 / 75 / 50; Số bước chân trong chu kì vận hành thông thường: 80 / 60 / 100; Thời gian một chu kì vận hành (s): 60 / 60 / 60; Công suất nền của cảm biến (mW): 0,10 / 0,10 / 0,10; Điện năng bổ sung mỗi lần truyền dữ liệu (mJ): 12 / 12 / 12; Điện dung tụ tích trữ (mF): 10 / 10 / 10; Hiệu điện thế tích trữ tối thiểu (V): 2 / 2 / 2; Hiệu điện thế tích trữ tối đa (V): 3 / 3 / 3; Số lần truyền dữ liệu theo yêu cầu trong một chu kì: 3 / 3 / 3; Tổng số bước chân khi phối hợp cả ba tấm: 140 / 140 / 140; Số bước chân tối thiểu khi phối hợp: 40 / 0 / 0; Số bước chân tối đa khi phối hợp: 140 / 60 / 70.]\nNguồn tham khảo: Tia Sáng: “Thiết bị thu hồi điện từ bước chân” (14/1/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tấm A: 40 bước; tấm B: 30 bước; tấm C: 70 bước."
+    },
+    {
+     "label": "B",
+     "text": "Tấm A: 40 bước; tấm B: 40 bước; tấm C: 60 bước."
+    },
+    {
+     "label": "C",
+     "text": "Tấm A: 40 bước; tấm B: 50 bước; tấm C: 50 bước."
+    },
+    {
+     "label": "D",
+     "text": "Tấm A: 30 bước; tấm B: 30 bước; tấm C: 80 bước."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào công thức phân tử và đặc điểm cấu tạo của ethylene được trình bày trong ngữ liệu, công thức cấu tạo nào sau đây phù hợp với ethylene?",
+   "code": "DRIVE50DE01KHOAHOC-Q16",
+   "passage": "[Hóa học — Ngữ liệu 01] ETHYLENE VÀ PHƯƠNG PHÁP GIẤM CHÍN TRÁI CÂY\nEthylene (C2H4) là một hydrocarbon không no, có một liên kết đôi giữa hai nguyên tử carbon. Ở điều kiện thường, ethylene là chất khí không màu, có độc tính thấp nhưng có thể gây nguy hiểm khi sử dụng không đúng cách. Ethylene có khả năng tạo hỗn hợp cháy với không khí khi nồng độ đạt giới hạn cháy thích hợp. Giới hạn cháy dưới của ethylene trong không khí vào khoảng 2,7% theo thể tích.\nEthylene còn là một hormone thực vật dạng khí, được hình thành tự nhiên trong cây và có tác dụng kích thích quá trình chín của các loại quả có hô hấp đột biến như chuối, xoài, đu đủ, hồng và cà chua. Những loại quả này có thể tiếp tục chín sau khi được thu hoạch. Việc giấm chín bằng ethylene trong điều kiện được kiểm soát giúp quả chín nhanh và đồng đều hơn. Thời gian chín phụ thuộc vào loại quả, độ chín ban đầu, nhiệt độ và nồng độ ethylene.\nMột thí nghiệm khảo sát ảnh hưởng của nhiệt độ và nồng độ ethylene đến quá trình chín của cà chua sau một tuần. Các quả được lựa chọn có độ chín ban đầu tương đương. Màu sắc quan sát được được phân thành ba mức quy ước: mức 1 tương ứng với màu vàng; mức 2 tương ứng với màu vàng cam hoặc cam đỏ; mức 3 tương ứng với màu đỏ. Bảng 1 được xây dựng bằng cách mã hóa định tính hình ảnh trong ngữ liệu gốc, không phải kết quả đo màu định lượng. Tổ hợp 10 ppm ethylene và 20 °C không có hình ảnh nên không được gán giá trị.\n[Bảng 1. Mức độ chuyển màu của cà chua sau một tuần trong các điều kiện khảo sát (0 °C / 10 °C / 20 °C): Không khí, không bổ sung ethylene: 1 / 2 / 2; Bổ sung ethylene 1 ppm: 1 / 2 / 3; Bổ sung ethylene 10 ppm: 1 / 3 / Không có dữ liệu.]\nTrong công nghiệp hóa học, ethylene có thể được điều chế bằng phản ứng tách nước từ ethanol: C2H5OH → C2H4 + H2O. Phản ứng được thực hiện với xúc tác H2SO4 đặc ở nhiệt độ thích hợp. Việc sử dụng ethylene trong bảo quản nông sản phải được thực hiện bằng hệ thống chuyên dụng có khả năng kiểm soát nồng độ khí và điều kiện môi trường.\nMột nhóm học sinh khảo sát tình hình tiêu thụ trái cây tại một chợ dân sinh trong một ngày. Khối lượng trái cây tiêu thụ và khối lượng trái cây được giấm chín bằng hóa chất được trình bày trong Bảng 2. Đây là số liệu khảo sát mô phỏng phục vụ bài toán, không đại diện cho tình hình sử dụng hóa chất tại các chợ dân sinh nói chung.\n[Bảng 2. Khối lượng trái cây tiêu thụ và khối lượng được giấm chín bằng hóa chất trong mô hình khảo sát (loại trái cây: khối lượng tiêu thụ kg / khối lượng giấm chín bằng hóa chất kg): Chuối: 205 / 75; Táo: 95 / 0; Thanh long: 113 / 0; Cam: 140 / 0; Xoài: 148 / 95; Ổi: 200 / 0; Nho: 75 / 0; Đu đủ: 130 / 50.]\n[Hình 1. Biểu đồ cột so sánh khối lượng trái cây tiêu thụ (cột đỏ) và khối lượng trái cây được giấm chín bằng hóa chất (cột xanh) của 8 loại trái cây, trục tung khối lượng (kg) 0–250; số liệu trùng Bảng 2.]\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "CH₃–CH₃."
+    },
+    {
+     "label": "B",
+     "text": "CH2 = CH2."
+    },
+    {
+     "label": "C",
+     "text": "HC≡CH."
+    },
+    {
+     "label": "D",
+     "text": "CH₃–CH₂–OH."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu và Bảng 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE01KHOAHOC-Q17",
+   "passage": "[Hóa học — Ngữ liệu 01] ETHYLENE VÀ PHƯƠNG PHÁP GIẤM CHÍN TRÁI CÂY\nEthylene (C2H4) là một hydrocarbon không no, có một liên kết đôi giữa hai nguyên tử carbon. Ở điều kiện thường, ethylene là chất khí không màu, có độc tính thấp nhưng có thể gây nguy hiểm khi sử dụng không đúng cách. Ethylene có khả năng tạo hỗn hợp cháy với không khí khi nồng độ đạt giới hạn cháy thích hợp. Giới hạn cháy dưới của ethylene trong không khí vào khoảng 2,7% theo thể tích.\nEthylene còn là một hormone thực vật dạng khí, được hình thành tự nhiên trong cây và có tác dụng kích thích quá trình chín của các loại quả có hô hấp đột biến như chuối, xoài, đu đủ, hồng và cà chua. Những loại quả này có thể tiếp tục chín sau khi được thu hoạch. Việc giấm chín bằng ethylene trong điều kiện được kiểm soát giúp quả chín nhanh và đồng đều hơn. Thời gian chín phụ thuộc vào loại quả, độ chín ban đầu, nhiệt độ và nồng độ ethylene.\nMột thí nghiệm khảo sát ảnh hưởng của nhiệt độ và nồng độ ethylene đến quá trình chín của cà chua sau một tuần. Các quả được lựa chọn có độ chín ban đầu tương đương. Màu sắc quan sát được được phân thành ba mức quy ước: mức 1 tương ứng với màu vàng; mức 2 tương ứng với màu vàng cam hoặc cam đỏ; mức 3 tương ứng với màu đỏ. Bảng 1 được xây dựng bằng cách mã hóa định tính hình ảnh trong ngữ liệu gốc, không phải kết quả đo màu định lượng. Tổ hợp 10 ppm ethylene và 20 °C không có hình ảnh nên không được gán giá trị.\n[Bảng 1. Mức độ chuyển màu của cà chua sau một tuần trong các điều kiện khảo sát (0 °C / 10 °C / 20 °C): Không khí, không bổ sung ethylene: 1 / 2 / 2; Bổ sung ethylene 1 ppm: 1 / 2 / 3; Bổ sung ethylene 10 ppm: 1 / 3 / Không có dữ liệu.]\nTrong công nghiệp hóa học, ethylene có thể được điều chế bằng phản ứng tách nước từ ethanol: C2H5OH → C2H4 + H2O. Phản ứng được thực hiện với xúc tác H2SO4 đặc ở nhiệt độ thích hợp. Việc sử dụng ethylene trong bảo quản nông sản phải được thực hiện bằng hệ thống chuyên dụng có khả năng kiểm soát nồng độ khí và điều kiện môi trường.\nMột nhóm học sinh khảo sát tình hình tiêu thụ trái cây tại một chợ dân sinh trong một ngày. Khối lượng trái cây tiêu thụ và khối lượng trái cây được giấm chín bằng hóa chất được trình bày trong Bảng 2. Đây là số liệu khảo sát mô phỏng phục vụ bài toán, không đại diện cho tình hình sử dụng hóa chất tại các chợ dân sinh nói chung.\n[Bảng 2. Khối lượng trái cây tiêu thụ và khối lượng được giấm chín bằng hóa chất trong mô hình khảo sát (loại trái cây: khối lượng tiêu thụ kg / khối lượng giấm chín bằng hóa chất kg): Chuối: 205 / 75; Táo: 95 / 0; Thanh long: 113 / 0; Cam: 140 / 0; Xoài: 148 / 95; Ổi: 200 / 0; Nho: 75 / 0; Đu đủ: 130 / 50.]\n[Hình 1. Biểu đồ cột so sánh khối lượng trái cây tiêu thụ (cột đỏ) và khối lượng trái cây được giấm chín bằng hóa chất (cột xanh) của 8 loại trái cây, trục tung khối lượng (kg) 0–250; số liệu trùng Bảng 2.]\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Ethylene là hormone thực vật có khả năng kích thích quá trình chín của một số loại quả sau thu hoạch.",
+    "b) Có thể sử dụng ethylene từ bình chứa khí mà không cần kiểm soát nồng độ vì ethylene không có khả năng gây cháy.",
+    "c) Tại 10 °C, cà chua được bổ sung ethylene 10 ppm đạt mức chuyển màu cao hơn cà chua không được bổ sung ethylene.",
+    "d) Bảng 1 chứng minh rằng cà chua được bổ sung ethylene 10 ppm tại 20 °C đạt mức chuyển màu 3."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một mô hình sản xuất giả định, người ta sử dụng 103,5 g ethanol để điều chế ethylene theo phương trình C2H5OH → C2H4 + H2O. Hiệu suất tạo ethylene bằng 80%, toàn bộ ethylene tạo thành được thu hồi. Giả sử ở cùng điều kiện nhiệt độ và áp suất, 32 L ethylene đủ để xử lý 20 tấn xoài và lượng khí cần dùng tỉ lệ thuận với khối lượng xoài.\nCho thể tích mol khí tại điều kiện khảo sát bằng 22,4 L/mol; C = 12; H = 1; O = 16. Lượng ethylene thu được đủ để xử lý bao nhiêu tấn xoài theo mô hình giả định?",
+   "code": "DRIVE50DE01KHOAHOC-Q18",
+   "passage": "[Hóa học — Ngữ liệu 01] ETHYLENE VÀ PHƯƠNG PHÁP GIẤM CHÍN TRÁI CÂY\nEthylene (C2H4) là một hydrocarbon không no, có một liên kết đôi giữa hai nguyên tử carbon. Ở điều kiện thường, ethylene là chất khí không màu, có độc tính thấp nhưng có thể gây nguy hiểm khi sử dụng không đúng cách. Ethylene có khả năng tạo hỗn hợp cháy với không khí khi nồng độ đạt giới hạn cháy thích hợp. Giới hạn cháy dưới của ethylene trong không khí vào khoảng 2,7% theo thể tích.\nEthylene còn là một hormone thực vật dạng khí, được hình thành tự nhiên trong cây và có tác dụng kích thích quá trình chín của các loại quả có hô hấp đột biến như chuối, xoài, đu đủ, hồng và cà chua. Những loại quả này có thể tiếp tục chín sau khi được thu hoạch. Việc giấm chín bằng ethylene trong điều kiện được kiểm soát giúp quả chín nhanh và đồng đều hơn. Thời gian chín phụ thuộc vào loại quả, độ chín ban đầu, nhiệt độ và nồng độ ethylene.\nMột thí nghiệm khảo sát ảnh hưởng của nhiệt độ và nồng độ ethylene đến quá trình chín của cà chua sau một tuần. Các quả được lựa chọn có độ chín ban đầu tương đương. Màu sắc quan sát được được phân thành ba mức quy ước: mức 1 tương ứng với màu vàng; mức 2 tương ứng với màu vàng cam hoặc cam đỏ; mức 3 tương ứng với màu đỏ. Bảng 1 được xây dựng bằng cách mã hóa định tính hình ảnh trong ngữ liệu gốc, không phải kết quả đo màu định lượng. Tổ hợp 10 ppm ethylene và 20 °C không có hình ảnh nên không được gán giá trị.\n[Bảng 1. Mức độ chuyển màu của cà chua sau một tuần trong các điều kiện khảo sát (0 °C / 10 °C / 20 °C): Không khí, không bổ sung ethylene: 1 / 2 / 2; Bổ sung ethylene 1 ppm: 1 / 2 / 3; Bổ sung ethylene 10 ppm: 1 / 3 / Không có dữ liệu.]\nTrong công nghiệp hóa học, ethylene có thể được điều chế bằng phản ứng tách nước từ ethanol: C2H5OH → C2H4 + H2O. Phản ứng được thực hiện với xúc tác H2SO4 đặc ở nhiệt độ thích hợp. Việc sử dụng ethylene trong bảo quản nông sản phải được thực hiện bằng hệ thống chuyên dụng có khả năng kiểm soát nồng độ khí và điều kiện môi trường.\nMột nhóm học sinh khảo sát tình hình tiêu thụ trái cây tại một chợ dân sinh trong một ngày. Khối lượng trái cây tiêu thụ và khối lượng trái cây được giấm chín bằng hóa chất được trình bày trong Bảng 2. Đây là số liệu khảo sát mô phỏng phục vụ bài toán, không đại diện cho tình hình sử dụng hóa chất tại các chợ dân sinh nói chung.\n[Bảng 2. Khối lượng trái cây tiêu thụ và khối lượng được giấm chín bằng hóa chất trong mô hình khảo sát (loại trái cây: khối lượng tiêu thụ kg / khối lượng giấm chín bằng hóa chất kg): Chuối: 205 / 75; Táo: 95 / 0; Thanh long: 113 / 0; Cam: 140 / 0; Xoài: 148 / 95; Ổi: 200 / 0; Nho: 75 / 0; Đu đủ: 130 / 50.]\n[Hình 1. Biểu đồ cột so sánh khối lượng trái cây tiêu thụ (cột đỏ) và khối lượng trái cây được giấm chín bằng hóa chất (cột xanh) của 8 loại trái cây, trục tung khối lượng (kg) 0–250; số liệu trùng Bảng 2.]\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "25,2 tấn."
+    },
+    {
+     "label": "B",
+     "text": "31,5 tấn."
+    },
+    {
+     "label": "C",
+     "text": "39,375 tấn."
+    },
+    {
+     "label": "D",
+     "text": "40,32 tấn."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm học sinh muốn kiểm tra riêng ảnh hưởng của nồng độ ethylene đến mức độ chuyển màu của cà chua tại nhiệt độ 10 °C, đồng thời sử dụng đầy đủ các dữ liệu hiện có trong Bảng 1 tại nhiệt độ này. Phương án phân tích nào phù hợp nhất?",
+   "code": "DRIVE50DE01KHOAHOC-Q19",
+   "passage": "[Hóa học — Ngữ liệu 01] ETHYLENE VÀ PHƯƠNG PHÁP GIẤM CHÍN TRÁI CÂY\nEthylene (C2H4) là một hydrocarbon không no, có một liên kết đôi giữa hai nguyên tử carbon. Ở điều kiện thường, ethylene là chất khí không màu, có độc tính thấp nhưng có thể gây nguy hiểm khi sử dụng không đúng cách. Ethylene có khả năng tạo hỗn hợp cháy với không khí khi nồng độ đạt giới hạn cháy thích hợp. Giới hạn cháy dưới của ethylene trong không khí vào khoảng 2,7% theo thể tích.\nEthylene còn là một hormone thực vật dạng khí, được hình thành tự nhiên trong cây và có tác dụng kích thích quá trình chín của các loại quả có hô hấp đột biến như chuối, xoài, đu đủ, hồng và cà chua. Những loại quả này có thể tiếp tục chín sau khi được thu hoạch. Việc giấm chín bằng ethylene trong điều kiện được kiểm soát giúp quả chín nhanh và đồng đều hơn. Thời gian chín phụ thuộc vào loại quả, độ chín ban đầu, nhiệt độ và nồng độ ethylene.\nMột thí nghiệm khảo sát ảnh hưởng của nhiệt độ và nồng độ ethylene đến quá trình chín của cà chua sau một tuần. Các quả được lựa chọn có độ chín ban đầu tương đương. Màu sắc quan sát được được phân thành ba mức quy ước: mức 1 tương ứng với màu vàng; mức 2 tương ứng với màu vàng cam hoặc cam đỏ; mức 3 tương ứng với màu đỏ. Bảng 1 được xây dựng bằng cách mã hóa định tính hình ảnh trong ngữ liệu gốc, không phải kết quả đo màu định lượng. Tổ hợp 10 ppm ethylene và 20 °C không có hình ảnh nên không được gán giá trị.\n[Bảng 1. Mức độ chuyển màu của cà chua sau một tuần trong các điều kiện khảo sát (0 °C / 10 °C / 20 °C): Không khí, không bổ sung ethylene: 1 / 2 / 2; Bổ sung ethylene 1 ppm: 1 / 2 / 3; Bổ sung ethylene 10 ppm: 1 / 3 / Không có dữ liệu.]\nTrong công nghiệp hóa học, ethylene có thể được điều chế bằng phản ứng tách nước từ ethanol: C2H5OH → C2H4 + H2O. Phản ứng được thực hiện với xúc tác H2SO4 đặc ở nhiệt độ thích hợp. Việc sử dụng ethylene trong bảo quản nông sản phải được thực hiện bằng hệ thống chuyên dụng có khả năng kiểm soát nồng độ khí và điều kiện môi trường.\nMột nhóm học sinh khảo sát tình hình tiêu thụ trái cây tại một chợ dân sinh trong một ngày. Khối lượng trái cây tiêu thụ và khối lượng trái cây được giấm chín bằng hóa chất được trình bày trong Bảng 2. Đây là số liệu khảo sát mô phỏng phục vụ bài toán, không đại diện cho tình hình sử dụng hóa chất tại các chợ dân sinh nói chung.\n[Bảng 2. Khối lượng trái cây tiêu thụ và khối lượng được giấm chín bằng hóa chất trong mô hình khảo sát (loại trái cây: khối lượng tiêu thụ kg / khối lượng giấm chín bằng hóa chất kg): Chuối: 205 / 75; Táo: 95 / 0; Thanh long: 113 / 0; Cam: 140 / 0; Xoài: 148 / 95; Ổi: 200 / 0; Nho: 75 / 0; Đu đủ: 130 / 50.]\n[Hình 1. Biểu đồ cột so sánh khối lượng trái cây tiêu thụ (cột đỏ) và khối lượng trái cây được giấm chín bằng hóa chất (cột xanh) của 8 loại trái cây, trục tung khối lượng (kg) 0–250; số liệu trùng Bảng 2.]\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh cà chua không bổ sung ethylene tại 0 °C với cà chua bổ sung ethylene 10 ppm tại 10 °C."
+    },
+    {
+     "label": "B",
+     "text": "So sánh cà chua bổ sung ethylene 1 ppm tại 10 °C và 20 °C."
+    },
+    {
+     "label": "C",
+     "text": "So sánh cà chua bổ sung ethylene 10 ppm tại 10 °C với cà chua bổ sung ethylene 10 ppm tại 20 °C."
+    },
+    {
+     "label": "D",
+     "text": "So sánh ba nhóm cà chua không bổ sung ethylene, bổ sung ethylene 1 ppm và bổ sung ethylene 10 ppm tại cùng nhiệt độ 10 °C."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình khảo sát tại Bảng 2, một nhóm nghiên cứu muốn xác định đồng thời tỉ lệ khối lượng trái cây được giấm chín bằng hóa chất trên tổng khối lượng trái cây tiêu thụ và loại trái cây có tỉ lệ giấm chín bằng hóa chất cao nhất trong chính loại đó. Cặp kết quả nào sau đây chính xác? Làm tròn tỉ lệ chung đến hai chữ số thập phân.",
+   "code": "DRIVE50DE01KHOAHOC-Q20",
+   "passage": "[Hóa học — Ngữ liệu 01] ETHYLENE VÀ PHƯƠNG PHÁP GIẤM CHÍN TRÁI CÂY\nEthylene (C2H4) là một hydrocarbon không no, có một liên kết đôi giữa hai nguyên tử carbon. Ở điều kiện thường, ethylene là chất khí không màu, có độc tính thấp nhưng có thể gây nguy hiểm khi sử dụng không đúng cách. Ethylene có khả năng tạo hỗn hợp cháy với không khí khi nồng độ đạt giới hạn cháy thích hợp. Giới hạn cháy dưới của ethylene trong không khí vào khoảng 2,7% theo thể tích.\nEthylene còn là một hormone thực vật dạng khí, được hình thành tự nhiên trong cây và có tác dụng kích thích quá trình chín của các loại quả có hô hấp đột biến như chuối, xoài, đu đủ, hồng và cà chua. Những loại quả này có thể tiếp tục chín sau khi được thu hoạch. Việc giấm chín bằng ethylene trong điều kiện được kiểm soát giúp quả chín nhanh và đồng đều hơn. Thời gian chín phụ thuộc vào loại quả, độ chín ban đầu, nhiệt độ và nồng độ ethylene.\nMột thí nghiệm khảo sát ảnh hưởng của nhiệt độ và nồng độ ethylene đến quá trình chín của cà chua sau một tuần. Các quả được lựa chọn có độ chín ban đầu tương đương. Màu sắc quan sát được được phân thành ba mức quy ước: mức 1 tương ứng với màu vàng; mức 2 tương ứng với màu vàng cam hoặc cam đỏ; mức 3 tương ứng với màu đỏ. Bảng 1 được xây dựng bằng cách mã hóa định tính hình ảnh trong ngữ liệu gốc, không phải kết quả đo màu định lượng. Tổ hợp 10 ppm ethylene và 20 °C không có hình ảnh nên không được gán giá trị.\n[Bảng 1. Mức độ chuyển màu của cà chua sau một tuần trong các điều kiện khảo sát (0 °C / 10 °C / 20 °C): Không khí, không bổ sung ethylene: 1 / 2 / 2; Bổ sung ethylene 1 ppm: 1 / 2 / 3; Bổ sung ethylene 10 ppm: 1 / 3 / Không có dữ liệu.]\nTrong công nghiệp hóa học, ethylene có thể được điều chế bằng phản ứng tách nước từ ethanol: C2H5OH → C2H4 + H2O. Phản ứng được thực hiện với xúc tác H2SO4 đặc ở nhiệt độ thích hợp. Việc sử dụng ethylene trong bảo quản nông sản phải được thực hiện bằng hệ thống chuyên dụng có khả năng kiểm soát nồng độ khí và điều kiện môi trường.\nMột nhóm học sinh khảo sát tình hình tiêu thụ trái cây tại một chợ dân sinh trong một ngày. Khối lượng trái cây tiêu thụ và khối lượng trái cây được giấm chín bằng hóa chất được trình bày trong Bảng 2. Đây là số liệu khảo sát mô phỏng phục vụ bài toán, không đại diện cho tình hình sử dụng hóa chất tại các chợ dân sinh nói chung.\n[Bảng 2. Khối lượng trái cây tiêu thụ và khối lượng được giấm chín bằng hóa chất trong mô hình khảo sát (loại trái cây: khối lượng tiêu thụ kg / khối lượng giấm chín bằng hóa chất kg): Chuối: 205 / 75; Táo: 95 / 0; Thanh long: 113 / 0; Cam: 140 / 0; Xoài: 148 / 95; Ổi: 200 / 0; Nho: 75 / 0; Đu đủ: 130 / 50.]\n[Hình 1. Biểu đồ cột so sánh khối lượng trái cây tiêu thụ (cột đỏ) và khối lượng trái cây được giấm chín bằng hóa chất (cột xanh) của 8 loại trái cây, trục tung khối lượng (kg) 0–250; số liệu trùng Bảng 2.]\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "19,89% và chuối."
+    },
+    {
+     "label": "B",
+     "text": "43,75% và xoài."
+    },
+    {
+     "label": "C",
+     "text": "19,89% và xoài."
+    },
+    {
+     "label": "D",
+     "text": "64,19% và đu đủ."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào các giả thuyết trong ngữ liệu, hai học sinh nào cùng cho rằng khí còn lại sau phản ứng chủ yếu là oxygen, mặc dù đưa ra cách giải thích khác nhau về khí đã phản ứng với len thép?",
+   "code": "DRIVE50DE01KHOAHOC-Q21",
+   "passage": "[Hóa học — Ngữ liệu 02] XÁC ĐỊNH HÀM LƯỢNG OXYGEN TRONG KHÔNG KHÍ BẰNG LEN THÉP\nTrong một lớp học Hóa học, giáo viên thực hiện thí nghiệm xác định hàm lượng khí oxygen trong không khí bằng len thép. Đây là một phương pháp thực nghiệm minh họa khả năng sử dụng phản ứng oxi hóa kim loại để xác định thành phần của hỗn hợp khí.\nGiáo viên đặt 0,28 g len thép có thành phần chủ yếu là iron (Fe) vào một ống thạch anh chịu nhiệt. Hai đầu ống thạch anh được nối với hai ống bơm khí bằng thủy tinh, mỗi ống có dung tích 20 mL, thông qua các ống silicone. Một lượng nhỏ nước màu được sử dụng trong hệ thống để hỗ trợ làm kín và quan sát thể tích khí. Ban đầu, thể tích không khí trong ống bơm bên trái là 10 mL, trong ống bơm bên phải là 15 mL, trong các ống nối và ống thạch anh là 4 mL.\nGiáo viên gia nhiệt len thép trong hai phút và di chuyển piston để không khí tiếp xúc với len thép. Sau khi hệ thống trở về nhiệt độ phòng, tổng thể tích khí còn lại là 23 mL. Giả sử thiết bị không rò rỉ, thể tích khí trước và sau thí nghiệm được đo ở cùng nhiệt độ và áp suất; bỏ qua ảnh hưởng của hơi nước và sự hòa tan khí vào nước màu.\n[Bảng 3. Các thông số của thí nghiệm xác định hàm lượng oxygen: Khối lượng len thép ban đầu 0,28 g; Thể tích khí trong ống bơm bên trái ban đầu 10 mL; Thể tích khí trong ống bơm bên phải ban đầu 15 mL; Thể tích khí trong ống nối và ống thạch anh ban đầu 4 mL; Tổng thể tích khí ban đầu 29 mL; Tổng thể tích khí sau phản ứng 23 mL; Thời gian gia nhiệt 2 phút.]\n[Hình 2. Biểu đồ cột tổng thể tích khí (mL): trước phản ứng 29 mL, sau phản ứng 23 mL.]\nSau khi quan sát thí nghiệm, bốn học sinh đưa ra các giả thuyết khác nhau nhằm giải thích sự suy giảm thể tích khí. Các phát biểu dưới đây là giả thuyết của học sinh, không phải tất cả đều là kết luận khoa học chính xác.\nHọc sinh 1: Fe đã phản ứng với toàn bộ nitrogen (N2) trong không khí để tạo thành FeN. Học sinh này cho rằng không khí chứa khoảng 20,7% N2 theo thể tích và khí còn lại sau phản ứng chủ yếu là O2.\nHọc sinh 2: Fe đã phản ứng với một phần oxygen (O2) trong không khí để tạo thành Fe2O3. Học sinh này cho rằng không khí ban đầu chứa khoảng 79,3% O2 theo thể tích, do đó sau phản ứng vẫn còn một lượng lớn O2.\nHọc sinh 3: Đồng ý rằng Fe phản ứng với O2 để tạo thành Fe2O3 nhưng cho rằng gần như toàn bộ O2 đã phản ứng. Không khí ban đầu chứa khoảng 20,7% O2 theo thể tích và phần khí còn lại chủ yếu là N2.\nHọc sinh 4: Fe đã phản ứng với toàn bộ carbon dioxide (CO2) trong không khí để tạo thành FeCO3. Học sinh này cho rằng không khí chứa khoảng 20,7% CO2 theo thể tích và khí còn lại chủ yếu là O2.\nĐể đánh giá các giả thuyết, cần kết hợp dữ liệu thể tích với kiến thức về thành phần không khí và khả năng phản ứng của iron. Chỉ riêng sự giảm thể tích khí chưa đủ để xác định chắc chắn thành phần hóa học của khí đã phản ứng hoặc sản phẩm rắn tạo thành.\nNguồn tham khảo: Rodrigo Rivera (2011), “A Simple Experiment to Measure the Content of Oxygen in the Air Using Heated Steel Wool”, Journal of Chemical Education. Ngữ liệu được biên soạn lại từ đề gốc; bảng và biểu đồ tổng hợp các số liệu thí nghiệm đã cung cấp. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Học sinh 1 và học sinh 4."
+    },
+    {
+     "label": "B",
+     "text": "Học sinh 1 và học sinh 3."
+    },
+    {
+     "label": "C",
+     "text": "Học sinh 2 và học sinh 3."
+    },
+    {
+     "label": "D",
+     "text": "Học sinh 3 và học sinh 4."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào nội dung các giả thuyết của bốn học sinh, hãy xác định các phát biểu sau đúng hay sai. Chỉ xét những điều được nêu trong từng giả thuyết, không mặc định rằng mọi giả thuyết đều đúng về mặt khoa học.",
+   "code": "DRIVE50DE01KHOAHOC-Q22",
+   "passage": "[Hóa học — Ngữ liệu 02] XÁC ĐỊNH HÀM LƯỢNG OXYGEN TRONG KHÔNG KHÍ BẰNG LEN THÉP\nTrong một lớp học Hóa học, giáo viên thực hiện thí nghiệm xác định hàm lượng khí oxygen trong không khí bằng len thép. Đây là một phương pháp thực nghiệm minh họa khả năng sử dụng phản ứng oxi hóa kim loại để xác định thành phần của hỗn hợp khí.\nGiáo viên đặt 0,28 g len thép có thành phần chủ yếu là iron (Fe) vào một ống thạch anh chịu nhiệt. Hai đầu ống thạch anh được nối với hai ống bơm khí bằng thủy tinh, mỗi ống có dung tích 20 mL, thông qua các ống silicone. Một lượng nhỏ nước màu được sử dụng trong hệ thống để hỗ trợ làm kín và quan sát thể tích khí. Ban đầu, thể tích không khí trong ống bơm bên trái là 10 mL, trong ống bơm bên phải là 15 mL, trong các ống nối và ống thạch anh là 4 mL.\nGiáo viên gia nhiệt len thép trong hai phút và di chuyển piston để không khí tiếp xúc với len thép. Sau khi hệ thống trở về nhiệt độ phòng, tổng thể tích khí còn lại là 23 mL. Giả sử thiết bị không rò rỉ, thể tích khí trước và sau thí nghiệm được đo ở cùng nhiệt độ và áp suất; bỏ qua ảnh hưởng của hơi nước và sự hòa tan khí vào nước màu.\n[Bảng 3. Các thông số của thí nghiệm xác định hàm lượng oxygen: Khối lượng len thép ban đầu 0,28 g; Thể tích khí trong ống bơm bên trái ban đầu 10 mL; Thể tích khí trong ống bơm bên phải ban đầu 15 mL; Thể tích khí trong ống nối và ống thạch anh ban đầu 4 mL; Tổng thể tích khí ban đầu 29 mL; Tổng thể tích khí sau phản ứng 23 mL; Thời gian gia nhiệt 2 phút.]\n[Hình 2. Biểu đồ cột tổng thể tích khí (mL): trước phản ứng 29 mL, sau phản ứng 23 mL.]\nSau khi quan sát thí nghiệm, bốn học sinh đưa ra các giả thuyết khác nhau nhằm giải thích sự suy giảm thể tích khí. Các phát biểu dưới đây là giả thuyết của học sinh, không phải tất cả đều là kết luận khoa học chính xác.\nHọc sinh 1: Fe đã phản ứng với toàn bộ nitrogen (N2) trong không khí để tạo thành FeN. Học sinh này cho rằng không khí chứa khoảng 20,7% N2 theo thể tích và khí còn lại sau phản ứng chủ yếu là O2.\nHọc sinh 2: Fe đã phản ứng với một phần oxygen (O2) trong không khí để tạo thành Fe2O3. Học sinh này cho rằng không khí ban đầu chứa khoảng 79,3% O2 theo thể tích, do đó sau phản ứng vẫn còn một lượng lớn O2.\nHọc sinh 3: Đồng ý rằng Fe phản ứng với O2 để tạo thành Fe2O3 nhưng cho rằng gần như toàn bộ O2 đã phản ứng. Không khí ban đầu chứa khoảng 20,7% O2 theo thể tích và phần khí còn lại chủ yếu là N2.\nHọc sinh 4: Fe đã phản ứng với toàn bộ carbon dioxide (CO2) trong không khí để tạo thành FeCO3. Học sinh này cho rằng không khí chứa khoảng 20,7% CO2 theo thể tích và khí còn lại chủ yếu là O2.\nĐể đánh giá các giả thuyết, cần kết hợp dữ liệu thể tích với kiến thức về thành phần không khí và khả năng phản ứng của iron. Chỉ riêng sự giảm thể tích khí chưa đủ để xác định chắc chắn thành phần hóa học của khí đã phản ứng hoặc sản phẩm rắn tạo thành.\nNguồn tham khảo: Rodrigo Rivera (2011), “A Simple Experiment to Measure the Content of Oxygen in the Air Using Heated Steel Wool”, Journal of Chemical Education. Ngữ liệu được biên soạn lại từ đề gốc; bảng và biểu đồ tổng hợp các số liệu thí nghiệm đã cung cấp. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Học sinh 1 cho rằng sự giảm thể tích khí xuất phát từ phản ứng giữa Fe và N2.",
+    "b) Học sinh 2 và học sinh 3 đều cho rằng toàn bộ O2 ban đầu đã phản ứng với Fe.",
+    "c) Theo giả thuyết của học sinh 4, cả CO2 và O2 đều bị tiêu thụ trong quá trình phản ứng.",
+    "d) Học sinh 2 và học sinh 3 cùng cho rằng sản phẩm của phản ứng giữa Fe và O2 là Fe2O3."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, sau khi thiết bị trở về nhiệt độ phòng, tổng thể tích khí trong hệ thống giảm khoảng bao nhiêu phần trăm so với thể tích ban đầu? Làm tròn đến một chữ số thập phân.",
+   "code": "DRIVE50DE01KHOAHOC-Q23",
+   "passage": "[Hóa học — Ngữ liệu 02] XÁC ĐỊNH HÀM LƯỢNG OXYGEN TRONG KHÔNG KHÍ BẰNG LEN THÉP\nTrong một lớp học Hóa học, giáo viên thực hiện thí nghiệm xác định hàm lượng khí oxygen trong không khí bằng len thép. Đây là một phương pháp thực nghiệm minh họa khả năng sử dụng phản ứng oxi hóa kim loại để xác định thành phần của hỗn hợp khí.\nGiáo viên đặt 0,28 g len thép có thành phần chủ yếu là iron (Fe) vào một ống thạch anh chịu nhiệt. Hai đầu ống thạch anh được nối với hai ống bơm khí bằng thủy tinh, mỗi ống có dung tích 20 mL, thông qua các ống silicone. Một lượng nhỏ nước màu được sử dụng trong hệ thống để hỗ trợ làm kín và quan sát thể tích khí. Ban đầu, thể tích không khí trong ống bơm bên trái là 10 mL, trong ống bơm bên phải là 15 mL, trong các ống nối và ống thạch anh là 4 mL.\nGiáo viên gia nhiệt len thép trong hai phút và di chuyển piston để không khí tiếp xúc với len thép. Sau khi hệ thống trở về nhiệt độ phòng, tổng thể tích khí còn lại là 23 mL. Giả sử thiết bị không rò rỉ, thể tích khí trước và sau thí nghiệm được đo ở cùng nhiệt độ và áp suất; bỏ qua ảnh hưởng của hơi nước và sự hòa tan khí vào nước màu.\n[Bảng 3. Các thông số của thí nghiệm xác định hàm lượng oxygen: Khối lượng len thép ban đầu 0,28 g; Thể tích khí trong ống bơm bên trái ban đầu 10 mL; Thể tích khí trong ống bơm bên phải ban đầu 15 mL; Thể tích khí trong ống nối và ống thạch anh ban đầu 4 mL; Tổng thể tích khí ban đầu 29 mL; Tổng thể tích khí sau phản ứng 23 mL; Thời gian gia nhiệt 2 phút.]\n[Hình 2. Biểu đồ cột tổng thể tích khí (mL): trước phản ứng 29 mL, sau phản ứng 23 mL.]\nSau khi quan sát thí nghiệm, bốn học sinh đưa ra các giả thuyết khác nhau nhằm giải thích sự suy giảm thể tích khí. Các phát biểu dưới đây là giả thuyết của học sinh, không phải tất cả đều là kết luận khoa học chính xác.\nHọc sinh 1: Fe đã phản ứng với toàn bộ nitrogen (N2) trong không khí để tạo thành FeN. Học sinh này cho rằng không khí chứa khoảng 20,7% N2 theo thể tích và khí còn lại sau phản ứng chủ yếu là O2.\nHọc sinh 2: Fe đã phản ứng với một phần oxygen (O2) trong không khí để tạo thành Fe2O3. Học sinh này cho rằng không khí ban đầu chứa khoảng 79,3% O2 theo thể tích, do đó sau phản ứng vẫn còn một lượng lớn O2.\nHọc sinh 3: Đồng ý rằng Fe phản ứng với O2 để tạo thành Fe2O3 nhưng cho rằng gần như toàn bộ O2 đã phản ứng. Không khí ban đầu chứa khoảng 20,7% O2 theo thể tích và phần khí còn lại chủ yếu là N2.\nHọc sinh 4: Fe đã phản ứng với toàn bộ carbon dioxide (CO2) trong không khí để tạo thành FeCO3. Học sinh này cho rằng không khí chứa khoảng 20,7% CO2 theo thể tích và khí còn lại chủ yếu là O2.\nĐể đánh giá các giả thuyết, cần kết hợp dữ liệu thể tích với kiến thức về thành phần không khí và khả năng phản ứng của iron. Chỉ riêng sự giảm thể tích khí chưa đủ để xác định chắc chắn thành phần hóa học của khí đã phản ứng hoặc sản phẩm rắn tạo thành.\nNguồn tham khảo: Rodrigo Rivera (2011), “A Simple Experiment to Measure the Content of Oxygen in the Air Using Heated Steel Wool”, Journal of Chemical Education. Ngữ liệu được biên soạn lại từ đề gốc; bảng và biểu đồ tổng hợp các số liệu thí nghiệm đã cung cấp. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "6,0%."
+    },
+    {
+     "label": "B",
+     "text": "26,1%."
+    },
+    {
+     "label": "C",
+     "text": "79,3%."
+    },
+    {
+     "label": "D",
+     "text": "20,7%."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Phương trình hóa học nào sau đây vừa phù hợp với giả thuyết của học sinh 3 về chất phản ứng và sản phẩm, vừa bảo toàn số nguyên tử của mỗi nguyên tố?",
+   "code": "DRIVE50DE01KHOAHOC-Q24",
+   "passage": "[Hóa học — Ngữ liệu 02] XÁC ĐỊNH HÀM LƯỢNG OXYGEN TRONG KHÔNG KHÍ BẰNG LEN THÉP\nTrong một lớp học Hóa học, giáo viên thực hiện thí nghiệm xác định hàm lượng khí oxygen trong không khí bằng len thép. Đây là một phương pháp thực nghiệm minh họa khả năng sử dụng phản ứng oxi hóa kim loại để xác định thành phần của hỗn hợp khí.\nGiáo viên đặt 0,28 g len thép có thành phần chủ yếu là iron (Fe) vào một ống thạch anh chịu nhiệt. Hai đầu ống thạch anh được nối với hai ống bơm khí bằng thủy tinh, mỗi ống có dung tích 20 mL, thông qua các ống silicone. Một lượng nhỏ nước màu được sử dụng trong hệ thống để hỗ trợ làm kín và quan sát thể tích khí. Ban đầu, thể tích không khí trong ống bơm bên trái là 10 mL, trong ống bơm bên phải là 15 mL, trong các ống nối và ống thạch anh là 4 mL.\nGiáo viên gia nhiệt len thép trong hai phút và di chuyển piston để không khí tiếp xúc với len thép. Sau khi hệ thống trở về nhiệt độ phòng, tổng thể tích khí còn lại là 23 mL. Giả sử thiết bị không rò rỉ, thể tích khí trước và sau thí nghiệm được đo ở cùng nhiệt độ và áp suất; bỏ qua ảnh hưởng của hơi nước và sự hòa tan khí vào nước màu.\n[Bảng 3. Các thông số của thí nghiệm xác định hàm lượng oxygen: Khối lượng len thép ban đầu 0,28 g; Thể tích khí trong ống bơm bên trái ban đầu 10 mL; Thể tích khí trong ống bơm bên phải ban đầu 15 mL; Thể tích khí trong ống nối và ống thạch anh ban đầu 4 mL; Tổng thể tích khí ban đầu 29 mL; Tổng thể tích khí sau phản ứng 23 mL; Thời gian gia nhiệt 2 phút.]\n[Hình 2. Biểu đồ cột tổng thể tích khí (mL): trước phản ứng 29 mL, sau phản ứng 23 mL.]\nSau khi quan sát thí nghiệm, bốn học sinh đưa ra các giả thuyết khác nhau nhằm giải thích sự suy giảm thể tích khí. Các phát biểu dưới đây là giả thuyết của học sinh, không phải tất cả đều là kết luận khoa học chính xác.\nHọc sinh 1: Fe đã phản ứng với toàn bộ nitrogen (N2) trong không khí để tạo thành FeN. Học sinh này cho rằng không khí chứa khoảng 20,7% N2 theo thể tích và khí còn lại sau phản ứng chủ yếu là O2.\nHọc sinh 2: Fe đã phản ứng với một phần oxygen (O2) trong không khí để tạo thành Fe2O3. Học sinh này cho rằng không khí ban đầu chứa khoảng 79,3% O2 theo thể tích, do đó sau phản ứng vẫn còn một lượng lớn O2.\nHọc sinh 3: Đồng ý rằng Fe phản ứng với O2 để tạo thành Fe2O3 nhưng cho rằng gần như toàn bộ O2 đã phản ứng. Không khí ban đầu chứa khoảng 20,7% O2 theo thể tích và phần khí còn lại chủ yếu là N2.\nHọc sinh 4: Fe đã phản ứng với toàn bộ carbon dioxide (CO2) trong không khí để tạo thành FeCO3. Học sinh này cho rằng không khí chứa khoảng 20,7% CO2 theo thể tích và khí còn lại chủ yếu là O2.\nĐể đánh giá các giả thuyết, cần kết hợp dữ liệu thể tích với kiến thức về thành phần không khí và khả năng phản ứng của iron. Chỉ riêng sự giảm thể tích khí chưa đủ để xác định chắc chắn thành phần hóa học của khí đã phản ứng hoặc sản phẩm rắn tạo thành.\nNguồn tham khảo: Rodrigo Rivera (2011), “A Simple Experiment to Measure the Content of Oxygen in the Air Using Heated Steel Wool”, Journal of Chemical Education. Ngữ liệu được biên soạn lại từ đề gốc; bảng và biểu đồ tổng hợp các số liệu thí nghiệm đã cung cấp. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2Fe + N2 → 2FeN."
+    },
+    {
+     "label": "B",
+     "text": "4Fe + 3O2 → 2Fe2O3."
+    },
+    {
+     "label": "C",
+     "text": "2Fe + O2 → 2FeO."
+    },
+    {
+     "label": "D",
+     "text": "3Fe + 2O2 → Fe3O4."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một thí nghiệm đối chứng được thực hiện trong cùng điều kiện với thí nghiệm ở Bảng 3 nhưng không sử dụng len thép. Giả sử do sai số hệ thống, thể tích khí trong thí nghiệm đối chứng giảm từ 29 mL xuống 28,5 mL. Nhóm nghiên cứu coi phần giảm thể tích này là sai lệch nền cần trừ khỏi độ giảm thể tích của thí nghiệm có len thép. Giả sử sau hiệu chỉnh, toàn bộ phần khí bị tiêu thụ là O2 và O2 đã phản ứng hoàn toàn. Hàm lượng oxygen theo thể tích được xác định sau hiệu chỉnh xấp xỉ bằng bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q25",
+   "passage": "[Hóa học — Ngữ liệu 02] XÁC ĐỊNH HÀM LƯỢNG OXYGEN TRONG KHÔNG KHÍ BẰNG LEN THÉP\nTrong một lớp học Hóa học, giáo viên thực hiện thí nghiệm xác định hàm lượng khí oxygen trong không khí bằng len thép. Đây là một phương pháp thực nghiệm minh họa khả năng sử dụng phản ứng oxi hóa kim loại để xác định thành phần của hỗn hợp khí.\nGiáo viên đặt 0,28 g len thép có thành phần chủ yếu là iron (Fe) vào một ống thạch anh chịu nhiệt. Hai đầu ống thạch anh được nối với hai ống bơm khí bằng thủy tinh, mỗi ống có dung tích 20 mL, thông qua các ống silicone. Một lượng nhỏ nước màu được sử dụng trong hệ thống để hỗ trợ làm kín và quan sát thể tích khí. Ban đầu, thể tích không khí trong ống bơm bên trái là 10 mL, trong ống bơm bên phải là 15 mL, trong các ống nối và ống thạch anh là 4 mL.\nGiáo viên gia nhiệt len thép trong hai phút và di chuyển piston để không khí tiếp xúc với len thép. Sau khi hệ thống trở về nhiệt độ phòng, tổng thể tích khí còn lại là 23 mL. Giả sử thiết bị không rò rỉ, thể tích khí trước và sau thí nghiệm được đo ở cùng nhiệt độ và áp suất; bỏ qua ảnh hưởng của hơi nước và sự hòa tan khí vào nước màu.\n[Bảng 3. Các thông số của thí nghiệm xác định hàm lượng oxygen: Khối lượng len thép ban đầu 0,28 g; Thể tích khí trong ống bơm bên trái ban đầu 10 mL; Thể tích khí trong ống bơm bên phải ban đầu 15 mL; Thể tích khí trong ống nối và ống thạch anh ban đầu 4 mL; Tổng thể tích khí ban đầu 29 mL; Tổng thể tích khí sau phản ứng 23 mL; Thời gian gia nhiệt 2 phút.]\n[Hình 2. Biểu đồ cột tổng thể tích khí (mL): trước phản ứng 29 mL, sau phản ứng 23 mL.]\nSau khi quan sát thí nghiệm, bốn học sinh đưa ra các giả thuyết khác nhau nhằm giải thích sự suy giảm thể tích khí. Các phát biểu dưới đây là giả thuyết của học sinh, không phải tất cả đều là kết luận khoa học chính xác.\nHọc sinh 1: Fe đã phản ứng với toàn bộ nitrogen (N2) trong không khí để tạo thành FeN. Học sinh này cho rằng không khí chứa khoảng 20,7% N2 theo thể tích và khí còn lại sau phản ứng chủ yếu là O2.\nHọc sinh 2: Fe đã phản ứng với một phần oxygen (O2) trong không khí để tạo thành Fe2O3. Học sinh này cho rằng không khí ban đầu chứa khoảng 79,3% O2 theo thể tích, do đó sau phản ứng vẫn còn một lượng lớn O2.\nHọc sinh 3: Đồng ý rằng Fe phản ứng với O2 để tạo thành Fe2O3 nhưng cho rằng gần như toàn bộ O2 đã phản ứng. Không khí ban đầu chứa khoảng 20,7% O2 theo thể tích và phần khí còn lại chủ yếu là N2.\nHọc sinh 4: Fe đã phản ứng với toàn bộ carbon dioxide (CO2) trong không khí để tạo thành FeCO3. Học sinh này cho rằng không khí chứa khoảng 20,7% CO2 theo thể tích và khí còn lại chủ yếu là O2.\nĐể đánh giá các giả thuyết, cần kết hợp dữ liệu thể tích với kiến thức về thành phần không khí và khả năng phản ứng của iron. Chỉ riêng sự giảm thể tích khí chưa đủ để xác định chắc chắn thành phần hóa học của khí đã phản ứng hoặc sản phẩm rắn tạo thành.\nNguồn tham khảo: Rodrigo Rivera (2011), “A Simple Experiment to Measure the Content of Oxygen in the Air Using Heated Steel Wool”, Journal of Chemical Education. Ngữ liệu được biên soạn lại từ đề gốc; bảng và biểu đồ tổng hợp các số liệu thí nghiệm đã cung cấp. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20,69%."
+    },
+    {
+     "label": "B",
+     "text": "22,41%."
+    },
+    {
+     "label": "C",
+     "text": "18,97%."
+    },
+    {
+     "label": "D",
+     "text": "1,72%."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu về nguyên tắc chưng cất và ứng dụng trong đời sống, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE01KHOAHOC-Q26",
+   "passage": "[Hóa học — Ngữ liệu 03] CHƯNG CẤT VÀ ỨNG DỤNG TRONG TÁCH, TINH CHẾ HỢP CHẤT HỮU CƠ\nCác hợp chất hữu cơ thu được từ tự nhiên hoặc bằng phương pháp tổng hợp thường tồn tại dưới dạng hỗn hợp chứa nhiều tạp chất. Để thu được sản phẩm có độ tinh khiết phù hợp, người ta sử dụng các phương pháp tách và tinh chế như chưng cất, chiết, lọc và kết tinh.\nChưng cất là phương pháp tách chất dựa trên sự khác biệt về khả năng bay hơi của các thành phần trong hỗn hợp tại một áp suất xác định. Trong quá trình chưng cất, hỗn hợp được gia nhiệt để tạo hơi. Hơi đi qua bộ phận làm lạnh, ngưng tụ thành chất lỏng và được thu tại bình hứng. Chưng cất có thể làm tăng hàm lượng của thành phần dễ bay hơi trong sản phẩm nhưng không tạo thêm lượng chất đó.\nChưng cất đơn thường được sử dụng khi các thành phần có độ bay hơi khác biệt đáng kể. Chưng cất phân đoạn sử dụng cột phân đoạn để tăng khả năng phân tách các chất lỏng có nhiệt độ sôi gần nhau. Chưng cất lôi cuốn hơi nước thích hợp với một số hợp chất hữu cơ dễ bay hơi theo hơi nước, ít tan trong nước và có nguy cơ bị phân hủy khi đun trực tiếp ở nhiệt độ cao. Hỗn hợp hơi nước và hơi chất hữu cơ được làm lạnh trong ống sinh hàn rồi thu vào bình hứng.\nTrong sản xuất rượu gạo truyền thống, hỗn hợp sau lên men chứa nước, ethanol (C2H5OH), acid acetic (CH3COOH) và các thành phần khác. Ở áp suất khí quyển, nhiệt độ sôi của ethanol nguyên chất khoảng 78,3 °C, của nước khoảng 100 °C và của acid acetic nguyên chất khoảng 117,9 °C. Khi chưng cất dung dịch ethanol loãng, sản phẩm thu được trong giai đoạn đầu thường có hàm lượng ethanol cao hơn dung dịch ban đầu. Trong quá trình chưng cất tiếp theo, lượng ethanol còn lại trong bình đun giảm dần.\n[Bảng 4. Nhiệt độ sôi gần đúng của một số chất nguyên chất ở áp suất khí quyển: Ethanol (C2H5OH) 78,3 °C; Nước (H2O) 100 °C; Acid acetic (CH3COOH) 117,9 °C.]\nMột nhóm học sinh xây dựng mô hình chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Độ cồn được hiểu là số mililít ethanol nguyên chất có trong 100 mL dung dịch ở nhiệt độ quy ước. Giả sử thể tích ethanol và nước có tính cộng được, không xảy ra phản ứng hóa học và mọi thể tích được quy về cùng nhiệt độ.\nBốn chế độ thu sản phẩm P, Q, R và S được khảo sát trong mô hình giả định. Hiệu suất thu hồi ethanol được tính bằng thể tích ethanol thu được trong sản phẩm chia cho thể tích ethanol ban đầu, nhân 100%. Độ cồn của sản phẩm được tính bằng thể tích ethanol nguyên chất trong sản phẩm chia cho tổng thể tích sản phẩm, nhân 100%.\n[Bảng 5. Kết quả danh định của bốn chế độ chưng cất dung dịch ethanol (chế độ: thể tích sản phẩm thu được mL / hiệu suất thu hồi ethanol %): P: 10 / 50; Q: 15 / 75; R: 18 / 90; S: 24 / 95.]\n[Hình 3. Biểu đồ cột hiệu suất thu hồi ethanol (%) của bốn chế độ P, Q, R, S lần lượt 50%, 75%, 90%, 95%, trùng Bảng 5.]\nTrong công nghiệp lọc dầu, chưng cất phân đoạn được sử dụng để tách dầu thô thành các phân đoạn có khoảng nhiệt độ sôi khác nhau. Tháp chưng cất có nhiệt độ giảm dần từ dưới lên trên. Các phân đoạn dễ bay hơi thường được thu ở vị trí cao hơn, trong khi các phân đoạn khó bay hơi được thu ở vị trí thấp hơn. Trên thực tế, khoảng nhiệt độ sôi của các phân đoạn dầu mỏ có thể chồng lấn. Để thuận tiện cho việc tính toán, Bảng 6 sử dụng các khoảng nhiệt độ sôi quy ước không chồng lấn trong một mô hình phân đoạn dầu thô.\n[Bảng 6. Dữ liệu giả định về các phân đoạn thu được khi chưng cất 1000 kg dầu thô (phân đoạn: khoảng nhiệt độ sôi quy ước °C / tỉ lệ khối lượng trong dầu thô % / hiệu suất thu hồi %): Khí dầu mỏ: Dưới 30 / 5 / 90; Xăng: Từ 30 đến dưới 180 / 25 / 92; Dầu hỏa: Từ 180 đến dưới 250 / 15 / 88; Dầu diesel: Từ 250 đến dưới 350 / 30 / 95; Phần cặn nặng: Từ 350 trở lên / 25 / 96.]\nChưng cất lôi cuốn hơi nước còn được ứng dụng trong sản xuất tinh dầu từ thực vật, chẳng hạn tinh dầu sả chanh. Tinh dầu sả chanh ít tan trong nước và có thể được tách khỏi hỗn hợp nước sau khi hơi ngưng tụ. Một cơ sở sản xuất thử nghiệm sử dụng các chế độ vận hành khác nhau nhằm cân bằng hiệu suất thu hồi, chất lượng tinh dầu, năng lượng tiêu thụ và chi phí sản xuất.\n[Bảng 7. Thông số danh định của bốn chế độ chưng cất tinh dầu sả chanh trong mô hình giả định (chế độ: khối lượng sả kg / hàm lượng tinh dầu trong nguyên liệu % / hiệu suất thu hồi % / năng lượng tiêu thụ kWh / chi phí đơn vị): A: 80 / 1,2 / 85 / 16 / 5; B: 100 / 1,5 / 80 / 20 / 6; C: 120 / 1,5 / 85 / 27 / 7; D: 100 / 1,8 / 85 / 24 / 8.]\n[Hình 4. Biểu đồ cột khối lượng tinh dầu thu hồi danh định (kg) theo chế độ A, B, C, D: A khoảng 0,82 kg, B khoảng 1,20 kg, C khoảng 1,53 kg, D khoảng 1,53 kg (tính từ Bảng 7).]\nToàn bộ thông số vận hành trong Bảng 5, Bảng 6 và Bảng 7 là giả định của ILP nhằm minh họa các bài toán cân bằng vật chất, đánh giá hiệu suất và lựa chọn phương án sản xuất; không phải tiêu chuẩn kỹ thuật của các quy trình công nghiệp thực tế.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Chưng cất sử dụng sự khác biệt về khả năng bay hơi của các thành phần để tách chúng khỏi hỗn hợp.",
+    "b) Quá trình ngưng tụ hơi trong ống sinh hàn làm tăng tổng lượng ethanol có trong hệ thống.",
+    "c) Khi chưng cất dung dịch ethanol loãng, sản phẩm thu ở giai đoạn đầu có thể chứa ethanol với hàm lượng cao hơn dung dịch ban đầu.",
+    "d) Chưng cất phân đoạn thích hợp để tách hoàn toàn mọi hỗn hợp chất lỏng, kể cả những hỗn hợp có thành phần không thể phân tách hoàn toàn bằng chưng cất thông thường."
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mô hình đơn giản hóa trong đó dung dịch rượu ban đầu chỉ chứa ethanol và nước, có hàm lượng ethanol thấp hơn thành phần đẳng phí và được chưng cất ở áp suất khí quyển. Giả sử nhiệt độ sôi ban đầu của dung dịch nằm giữa nhiệt độ sôi của ethanol nguyên chất và nước nguyên chất. Căn cứ vào Bảng 4, giá trị nào sau đây có thể là nhiệt độ sôi ban đầu của dung dịch?",
+   "code": "DRIVE50DE01KHOAHOC-Q27",
+   "passage": "[Hóa học — Ngữ liệu 03] CHƯNG CẤT VÀ ỨNG DỤNG TRONG TÁCH, TINH CHẾ HỢP CHẤT HỮU CƠ\nCác hợp chất hữu cơ thu được từ tự nhiên hoặc bằng phương pháp tổng hợp thường tồn tại dưới dạng hỗn hợp chứa nhiều tạp chất. Để thu được sản phẩm có độ tinh khiết phù hợp, người ta sử dụng các phương pháp tách và tinh chế như chưng cất, chiết, lọc và kết tinh.\nChưng cất là phương pháp tách chất dựa trên sự khác biệt về khả năng bay hơi của các thành phần trong hỗn hợp tại một áp suất xác định. Trong quá trình chưng cất, hỗn hợp được gia nhiệt để tạo hơi. Hơi đi qua bộ phận làm lạnh, ngưng tụ thành chất lỏng và được thu tại bình hứng. Chưng cất có thể làm tăng hàm lượng của thành phần dễ bay hơi trong sản phẩm nhưng không tạo thêm lượng chất đó.\nChưng cất đơn thường được sử dụng khi các thành phần có độ bay hơi khác biệt đáng kể. Chưng cất phân đoạn sử dụng cột phân đoạn để tăng khả năng phân tách các chất lỏng có nhiệt độ sôi gần nhau. Chưng cất lôi cuốn hơi nước thích hợp với một số hợp chất hữu cơ dễ bay hơi theo hơi nước, ít tan trong nước và có nguy cơ bị phân hủy khi đun trực tiếp ở nhiệt độ cao. Hỗn hợp hơi nước và hơi chất hữu cơ được làm lạnh trong ống sinh hàn rồi thu vào bình hứng.\nTrong sản xuất rượu gạo truyền thống, hỗn hợp sau lên men chứa nước, ethanol (C2H5OH), acid acetic (CH3COOH) và các thành phần khác. Ở áp suất khí quyển, nhiệt độ sôi của ethanol nguyên chất khoảng 78,3 °C, của nước khoảng 100 °C và của acid acetic nguyên chất khoảng 117,9 °C. Khi chưng cất dung dịch ethanol loãng, sản phẩm thu được trong giai đoạn đầu thường có hàm lượng ethanol cao hơn dung dịch ban đầu. Trong quá trình chưng cất tiếp theo, lượng ethanol còn lại trong bình đun giảm dần.\n[Bảng 4. Nhiệt độ sôi gần đúng của một số chất nguyên chất ở áp suất khí quyển: Ethanol (C2H5OH) 78,3 °C; Nước (H2O) 100 °C; Acid acetic (CH3COOH) 117,9 °C.]\nMột nhóm học sinh xây dựng mô hình chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Độ cồn được hiểu là số mililít ethanol nguyên chất có trong 100 mL dung dịch ở nhiệt độ quy ước. Giả sử thể tích ethanol và nước có tính cộng được, không xảy ra phản ứng hóa học và mọi thể tích được quy về cùng nhiệt độ.\nBốn chế độ thu sản phẩm P, Q, R và S được khảo sát trong mô hình giả định. Hiệu suất thu hồi ethanol được tính bằng thể tích ethanol thu được trong sản phẩm chia cho thể tích ethanol ban đầu, nhân 100%. Độ cồn của sản phẩm được tính bằng thể tích ethanol nguyên chất trong sản phẩm chia cho tổng thể tích sản phẩm, nhân 100%.\n[Bảng 5. Kết quả danh định của bốn chế độ chưng cất dung dịch ethanol (chế độ: thể tích sản phẩm thu được mL / hiệu suất thu hồi ethanol %): P: 10 / 50; Q: 15 / 75; R: 18 / 90; S: 24 / 95.]\n[Hình 3. Biểu đồ cột hiệu suất thu hồi ethanol (%) của bốn chế độ P, Q, R, S lần lượt 50%, 75%, 90%, 95%, trùng Bảng 5.]\nTrong công nghiệp lọc dầu, chưng cất phân đoạn được sử dụng để tách dầu thô thành các phân đoạn có khoảng nhiệt độ sôi khác nhau. Tháp chưng cất có nhiệt độ giảm dần từ dưới lên trên. Các phân đoạn dễ bay hơi thường được thu ở vị trí cao hơn, trong khi các phân đoạn khó bay hơi được thu ở vị trí thấp hơn. Trên thực tế, khoảng nhiệt độ sôi của các phân đoạn dầu mỏ có thể chồng lấn. Để thuận tiện cho việc tính toán, Bảng 6 sử dụng các khoảng nhiệt độ sôi quy ước không chồng lấn trong một mô hình phân đoạn dầu thô.\n[Bảng 6. Dữ liệu giả định về các phân đoạn thu được khi chưng cất 1000 kg dầu thô (phân đoạn: khoảng nhiệt độ sôi quy ước °C / tỉ lệ khối lượng trong dầu thô % / hiệu suất thu hồi %): Khí dầu mỏ: Dưới 30 / 5 / 90; Xăng: Từ 30 đến dưới 180 / 25 / 92; Dầu hỏa: Từ 180 đến dưới 250 / 15 / 88; Dầu diesel: Từ 250 đến dưới 350 / 30 / 95; Phần cặn nặng: Từ 350 trở lên / 25 / 96.]\nChưng cất lôi cuốn hơi nước còn được ứng dụng trong sản xuất tinh dầu từ thực vật, chẳng hạn tinh dầu sả chanh. Tinh dầu sả chanh ít tan trong nước và có thể được tách khỏi hỗn hợp nước sau khi hơi ngưng tụ. Một cơ sở sản xuất thử nghiệm sử dụng các chế độ vận hành khác nhau nhằm cân bằng hiệu suất thu hồi, chất lượng tinh dầu, năng lượng tiêu thụ và chi phí sản xuất.\n[Bảng 7. Thông số danh định của bốn chế độ chưng cất tinh dầu sả chanh trong mô hình giả định (chế độ: khối lượng sả kg / hàm lượng tinh dầu trong nguyên liệu % / hiệu suất thu hồi % / năng lượng tiêu thụ kWh / chi phí đơn vị): A: 80 / 1,2 / 85 / 16 / 5; B: 100 / 1,5 / 80 / 20 / 6; C: 120 / 1,5 / 85 / 27 / 7; D: 100 / 1,8 / 85 / 24 / 8.]\n[Hình 4. Biểu đồ cột khối lượng tinh dầu thu hồi danh định (kg) theo chế độ A, B, C, D: A khoảng 0,82 kg, B khoảng 1,20 kg, C khoảng 1,53 kg, D khoảng 1,53 kg (tính từ Bảng 7).]\nToàn bộ thông số vận hành trong Bảng 5, Bảng 6 và Bảng 7 là giả định của ILP nhằm minh họa các bài toán cân bằng vật chất, đánh giá hiệu suất và lựa chọn phương án sản xuất; không phải tiêu chuẩn kỹ thuật của các quy trình công nghiệp thực tế.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "75 °C."
+    },
+    {
+     "label": "B",
+     "text": "113 °C."
+    },
+    {
+     "label": "C",
+     "text": "85 °C."
+    },
+    {
+     "label": "D",
+     "text": "101 °C."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "drag",
+   "text": "Nhóm học sinh sử dụng chế độ Q trong Bảng 5 để chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Do sai số đo và tổn thất trong quá trình vận hành, hiệu suất thu hồi ethanol thực tế có thể thấp hơn giá trị danh định tối đa 5 điểm phần trăm, còn thể tích sản phẩm có thể lớn hơn giá trị danh định tối đa 1 mL. Các sai số được xét độc lập. Giả sử không xảy ra phản ứng hóa học và mọi thể tích đều được đo ở cùng nhiệt độ. Hãy kéo các thẻ giá trị số thích hợp vào ba chỗ trống để hoàn thành kết quả đánh giá trong trường hợp bất lợi nhất. Mỗi thẻ chỉ được sử dụng một lần, có một thẻ nhiễu không được sử dụng.\n(1) Thể tích ethanol nguyên chất nhỏ nhất có trong sản phẩm thu được: [[1]]\n(2) Độ cồn nhỏ nhất của sản phẩm khi xét đồng thời cả hai sai số: [[2]]\n(3) Thể tích ethanol lớn nhất không được thu hồi vào sản phẩm: [[3]]",
+   "code": "DRIVE50DE01KHOAHOC-Q28",
+   "passage": "[Hóa học — Ngữ liệu 03] CHƯNG CẤT VÀ ỨNG DỤNG TRONG TÁCH, TINH CHẾ HỢP CHẤT HỮU CƠ\nCác hợp chất hữu cơ thu được từ tự nhiên hoặc bằng phương pháp tổng hợp thường tồn tại dưới dạng hỗn hợp chứa nhiều tạp chất. Để thu được sản phẩm có độ tinh khiết phù hợp, người ta sử dụng các phương pháp tách và tinh chế như chưng cất, chiết, lọc và kết tinh.\nChưng cất là phương pháp tách chất dựa trên sự khác biệt về khả năng bay hơi của các thành phần trong hỗn hợp tại một áp suất xác định. Trong quá trình chưng cất, hỗn hợp được gia nhiệt để tạo hơi. Hơi đi qua bộ phận làm lạnh, ngưng tụ thành chất lỏng và được thu tại bình hứng. Chưng cất có thể làm tăng hàm lượng của thành phần dễ bay hơi trong sản phẩm nhưng không tạo thêm lượng chất đó.\nChưng cất đơn thường được sử dụng khi các thành phần có độ bay hơi khác biệt đáng kể. Chưng cất phân đoạn sử dụng cột phân đoạn để tăng khả năng phân tách các chất lỏng có nhiệt độ sôi gần nhau. Chưng cất lôi cuốn hơi nước thích hợp với một số hợp chất hữu cơ dễ bay hơi theo hơi nước, ít tan trong nước và có nguy cơ bị phân hủy khi đun trực tiếp ở nhiệt độ cao. Hỗn hợp hơi nước và hơi chất hữu cơ được làm lạnh trong ống sinh hàn rồi thu vào bình hứng.\nTrong sản xuất rượu gạo truyền thống, hỗn hợp sau lên men chứa nước, ethanol (C2H5OH), acid acetic (CH3COOH) và các thành phần khác. Ở áp suất khí quyển, nhiệt độ sôi của ethanol nguyên chất khoảng 78,3 °C, của nước khoảng 100 °C và của acid acetic nguyên chất khoảng 117,9 °C. Khi chưng cất dung dịch ethanol loãng, sản phẩm thu được trong giai đoạn đầu thường có hàm lượng ethanol cao hơn dung dịch ban đầu. Trong quá trình chưng cất tiếp theo, lượng ethanol còn lại trong bình đun giảm dần.\n[Bảng 4. Nhiệt độ sôi gần đúng của một số chất nguyên chất ở áp suất khí quyển: Ethanol (C2H5OH) 78,3 °C; Nước (H2O) 100 °C; Acid acetic (CH3COOH) 117,9 °C.]\nMột nhóm học sinh xây dựng mô hình chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Độ cồn được hiểu là số mililít ethanol nguyên chất có trong 100 mL dung dịch ở nhiệt độ quy ước. Giả sử thể tích ethanol và nước có tính cộng được, không xảy ra phản ứng hóa học và mọi thể tích được quy về cùng nhiệt độ.\nBốn chế độ thu sản phẩm P, Q, R và S được khảo sát trong mô hình giả định. Hiệu suất thu hồi ethanol được tính bằng thể tích ethanol thu được trong sản phẩm chia cho thể tích ethanol ban đầu, nhân 100%. Độ cồn của sản phẩm được tính bằng thể tích ethanol nguyên chất trong sản phẩm chia cho tổng thể tích sản phẩm, nhân 100%.\n[Bảng 5. Kết quả danh định của bốn chế độ chưng cất dung dịch ethanol (chế độ: thể tích sản phẩm thu được mL / hiệu suất thu hồi ethanol %): P: 10 / 50; Q: 15 / 75; R: 18 / 90; S: 24 / 95.]\n[Hình 3. Biểu đồ cột hiệu suất thu hồi ethanol (%) của bốn chế độ P, Q, R, S lần lượt 50%, 75%, 90%, 95%, trùng Bảng 5.]\nTrong công nghiệp lọc dầu, chưng cất phân đoạn được sử dụng để tách dầu thô thành các phân đoạn có khoảng nhiệt độ sôi khác nhau. Tháp chưng cất có nhiệt độ giảm dần từ dưới lên trên. Các phân đoạn dễ bay hơi thường được thu ở vị trí cao hơn, trong khi các phân đoạn khó bay hơi được thu ở vị trí thấp hơn. Trên thực tế, khoảng nhiệt độ sôi của các phân đoạn dầu mỏ có thể chồng lấn. Để thuận tiện cho việc tính toán, Bảng 6 sử dụng các khoảng nhiệt độ sôi quy ước không chồng lấn trong một mô hình phân đoạn dầu thô.\n[Bảng 6. Dữ liệu giả định về các phân đoạn thu được khi chưng cất 1000 kg dầu thô (phân đoạn: khoảng nhiệt độ sôi quy ước °C / tỉ lệ khối lượng trong dầu thô % / hiệu suất thu hồi %): Khí dầu mỏ: Dưới 30 / 5 / 90; Xăng: Từ 30 đến dưới 180 / 25 / 92; Dầu hỏa: Từ 180 đến dưới 250 / 15 / 88; Dầu diesel: Từ 250 đến dưới 350 / 30 / 95; Phần cặn nặng: Từ 350 trở lên / 25 / 96.]\nChưng cất lôi cuốn hơi nước còn được ứng dụng trong sản xuất tinh dầu từ thực vật, chẳng hạn tinh dầu sả chanh. Tinh dầu sả chanh ít tan trong nước và có thể được tách khỏi hỗn hợp nước sau khi hơi ngưng tụ. Một cơ sở sản xuất thử nghiệm sử dụng các chế độ vận hành khác nhau nhằm cân bằng hiệu suất thu hồi, chất lượng tinh dầu, năng lượng tiêu thụ và chi phí sản xuất.\n[Bảng 7. Thông số danh định của bốn chế độ chưng cất tinh dầu sả chanh trong mô hình giả định (chế độ: khối lượng sả kg / hàm lượng tinh dầu trong nguyên liệu % / hiệu suất thu hồi % / năng lượng tiêu thụ kWh / chi phí đơn vị): A: 80 / 1,2 / 85 / 16 / 5; B: 100 / 1,5 / 80 / 20 / 6; C: 120 / 1,5 / 85 / 27 / 7; D: 100 / 1,8 / 85 / 24 / 8.]\n[Hình 4. Biểu đồ cột khối lượng tinh dầu thu hồi danh định (kg) theo chế độ A, B, C, D: A khoảng 0,82 kg, B khoảng 1,20 kg, C khoảng 1,53 kg, D khoảng 1,53 kg (tính từ Bảng 7).]\nToàn bộ thông số vận hành trong Bảng 5, Bảng 6 và Bảng 7 là giả định của ILP nhằm minh họa các bài toán cân bằng vật chất, đánh giá hiệu suất và lựa chọn phương án sản xuất; không phải tiêu chuẩn kỹ thuật của các quy trình công nghiệp thực tế.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "8,4 mL",
+    "52,5%",
+    "3,6 mL",
+    "56,0%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sử dụng mô hình phân đoạn dầu thô trong Bảng 6 để xử lý 1000 kg nguyên liệu. Trong quá trình vận hành, hiệu suất thu hồi thực tế của phân đoạn xăng có thể thấp hơn giá trị danh định tối đa 4 điểm phần trăm; hiệu suất thu hồi dầu hỏa và dầu diesel có thể thấp hơn tối đa 3 điểm phần trăm đối với mỗi phân đoạn. Hiệu suất thu hồi của khí dầu mỏ và phần cặn nặng được coi là chính xác. Sau khi chưng cất, toàn bộ xăng, dầu hỏa và dầu diesel thu hồi được đưa qua công đoạn kiểm tra chất lượng. Công đoạn này loại bỏ lần lượt 5%, 4% và 2% khối lượng thu hồi của ba phân đoạn tương ứng. Giả sử không xảy ra phản ứng hóa học và mọi sai số có thể đồng thời đạt mức bất lợi lớn nhất. Trong trường hợp bất lợi nhất, tổng khối lượng xăng, dầu hỏa và dầu diesel đạt yêu cầu chất lượng chiếm khoảng bao nhiêu phần trăm tổng khối lượng của cả năm phân đoạn thu hồi ngay sau chưng cất, trước khi kiểm tra chất lượng? Làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE01KHOAHOC-Q29",
+   "passage": "[Hóa học — Ngữ liệu 03] CHƯNG CẤT VÀ ỨNG DỤNG TRONG TÁCH, TINH CHẾ HỢP CHẤT HỮU CƠ\nCác hợp chất hữu cơ thu được từ tự nhiên hoặc bằng phương pháp tổng hợp thường tồn tại dưới dạng hỗn hợp chứa nhiều tạp chất. Để thu được sản phẩm có độ tinh khiết phù hợp, người ta sử dụng các phương pháp tách và tinh chế như chưng cất, chiết, lọc và kết tinh.\nChưng cất là phương pháp tách chất dựa trên sự khác biệt về khả năng bay hơi của các thành phần trong hỗn hợp tại một áp suất xác định. Trong quá trình chưng cất, hỗn hợp được gia nhiệt để tạo hơi. Hơi đi qua bộ phận làm lạnh, ngưng tụ thành chất lỏng và được thu tại bình hứng. Chưng cất có thể làm tăng hàm lượng của thành phần dễ bay hơi trong sản phẩm nhưng không tạo thêm lượng chất đó.\nChưng cất đơn thường được sử dụng khi các thành phần có độ bay hơi khác biệt đáng kể. Chưng cất phân đoạn sử dụng cột phân đoạn để tăng khả năng phân tách các chất lỏng có nhiệt độ sôi gần nhau. Chưng cất lôi cuốn hơi nước thích hợp với một số hợp chất hữu cơ dễ bay hơi theo hơi nước, ít tan trong nước và có nguy cơ bị phân hủy khi đun trực tiếp ở nhiệt độ cao. Hỗn hợp hơi nước và hơi chất hữu cơ được làm lạnh trong ống sinh hàn rồi thu vào bình hứng.\nTrong sản xuất rượu gạo truyền thống, hỗn hợp sau lên men chứa nước, ethanol (C2H5OH), acid acetic (CH3COOH) và các thành phần khác. Ở áp suất khí quyển, nhiệt độ sôi của ethanol nguyên chất khoảng 78,3 °C, của nước khoảng 100 °C và của acid acetic nguyên chất khoảng 117,9 °C. Khi chưng cất dung dịch ethanol loãng, sản phẩm thu được trong giai đoạn đầu thường có hàm lượng ethanol cao hơn dung dịch ban đầu. Trong quá trình chưng cất tiếp theo, lượng ethanol còn lại trong bình đun giảm dần.\n[Bảng 4. Nhiệt độ sôi gần đúng của một số chất nguyên chất ở áp suất khí quyển: Ethanol (C2H5OH) 78,3 °C; Nước (H2O) 100 °C; Acid acetic (CH3COOH) 117,9 °C.]\nMột nhóm học sinh xây dựng mô hình chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Độ cồn được hiểu là số mililít ethanol nguyên chất có trong 100 mL dung dịch ở nhiệt độ quy ước. Giả sử thể tích ethanol và nước có tính cộng được, không xảy ra phản ứng hóa học và mọi thể tích được quy về cùng nhiệt độ.\nBốn chế độ thu sản phẩm P, Q, R và S được khảo sát trong mô hình giả định. Hiệu suất thu hồi ethanol được tính bằng thể tích ethanol thu được trong sản phẩm chia cho thể tích ethanol ban đầu, nhân 100%. Độ cồn của sản phẩm được tính bằng thể tích ethanol nguyên chất trong sản phẩm chia cho tổng thể tích sản phẩm, nhân 100%.\n[Bảng 5. Kết quả danh định của bốn chế độ chưng cất dung dịch ethanol (chế độ: thể tích sản phẩm thu được mL / hiệu suất thu hồi ethanol %): P: 10 / 50; Q: 15 / 75; R: 18 / 90; S: 24 / 95.]\n[Hình 3. Biểu đồ cột hiệu suất thu hồi ethanol (%) của bốn chế độ P, Q, R, S lần lượt 50%, 75%, 90%, 95%, trùng Bảng 5.]\nTrong công nghiệp lọc dầu, chưng cất phân đoạn được sử dụng để tách dầu thô thành các phân đoạn có khoảng nhiệt độ sôi khác nhau. Tháp chưng cất có nhiệt độ giảm dần từ dưới lên trên. Các phân đoạn dễ bay hơi thường được thu ở vị trí cao hơn, trong khi các phân đoạn khó bay hơi được thu ở vị trí thấp hơn. Trên thực tế, khoảng nhiệt độ sôi của các phân đoạn dầu mỏ có thể chồng lấn. Để thuận tiện cho việc tính toán, Bảng 6 sử dụng các khoảng nhiệt độ sôi quy ước không chồng lấn trong một mô hình phân đoạn dầu thô.\n[Bảng 6. Dữ liệu giả định về các phân đoạn thu được khi chưng cất 1000 kg dầu thô (phân đoạn: khoảng nhiệt độ sôi quy ước °C / tỉ lệ khối lượng trong dầu thô % / hiệu suất thu hồi %): Khí dầu mỏ: Dưới 30 / 5 / 90; Xăng: Từ 30 đến dưới 180 / 25 / 92; Dầu hỏa: Từ 180 đến dưới 250 / 15 / 88; Dầu diesel: Từ 250 đến dưới 350 / 30 / 95; Phần cặn nặng: Từ 350 trở lên / 25 / 96.]\nChưng cất lôi cuốn hơi nước còn được ứng dụng trong sản xuất tinh dầu từ thực vật, chẳng hạn tinh dầu sả chanh. Tinh dầu sả chanh ít tan trong nước và có thể được tách khỏi hỗn hợp nước sau khi hơi ngưng tụ. Một cơ sở sản xuất thử nghiệm sử dụng các chế độ vận hành khác nhau nhằm cân bằng hiệu suất thu hồi, chất lượng tinh dầu, năng lượng tiêu thụ và chi phí sản xuất.\n[Bảng 7. Thông số danh định của bốn chế độ chưng cất tinh dầu sả chanh trong mô hình giả định (chế độ: khối lượng sả kg / hàm lượng tinh dầu trong nguyên liệu % / hiệu suất thu hồi % / năng lượng tiêu thụ kWh / chi phí đơn vị): A: 80 / 1,2 / 85 / 16 / 5; B: 100 / 1,5 / 80 / 20 / 6; C: 120 / 1,5 / 85 / 27 / 7; D: 100 / 1,8 / 85 / 24 / 8.]\n[Hình 4. Biểu đồ cột khối lượng tinh dầu thu hồi danh định (kg) theo chế độ A, B, C, D: A khoảng 0,82 kg, B khoảng 1,20 kg, C khoảng 1,53 kg, D khoảng 1,53 kg (tính từ Bảng 7).]\nToàn bộ thông số vận hành trong Bảng 5, Bảng 6 và Bảng 7 là giả định của ILP nhằm minh họa các bài toán cân bằng vật chất, đánh giá hiệu suất và lựa chọn phương án sản xuất; không phải tiêu chuẩn kỹ thuật của các quy trình công nghiệp thực tế.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "66,53%."
+    },
+    {
+     "label": "B",
+     "text": "64,24%."
+    },
+    {
+     "label": "C",
+     "text": "60,19%."
+    },
+    {
+     "label": "D",
+     "text": "68,62%."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sản xuất cần lựa chọn một trong bốn chế độ chưng cất lôi cuốn hơi nước A, B, C và D ở Bảng 7 để thu hồi tinh dầu sả chanh. Trong điều kiện bất lợi, hàm lượng tinh dầu trong nguyên liệu có thể thấp hơn giá trị danh định tối đa 0,1 điểm phần trăm; hiệu suất thu hồi có thể thấp hơn tối đa 5 điểm phần trăm; năng lượng tiêu thụ có thể cao hơn tối đa 10%. Các sai số độc lập và có thể đồng thời đạt mức bất lợi lớn nhất. Sau công đoạn chưng cất, quá trình tách nước và tinh chế giữ lại 95% khối lượng tinh dầu thu hồi. Cơ sở yêu cầu chế độ được lựa chọn phải đồng thời bảo đảm trong mọi trường hợp sai số cho phép: (1) khối lượng sả sử dụng không vượt quá 110 kg; (2) khối lượng tinh dầu thành phẩm không nhỏ hơn 0,95 kg; (3) năng lượng tiêu thụ không vượt quá 25 kWh; (4) chi phí không vượt quá 7 đơn vị; (5) hiệu quả năng lượng, tính bằng khối lượng tinh dầu thành phẩm chia cho năng lượng tiêu thụ, không nhỏ hơn 0,045 kg/kWh. Không làm tròn kết quả trung gian. Chế độ nào đáp ứng đầy đủ cả năm yêu cầu?",
+   "code": "DRIVE50DE01KHOAHOC-Q30",
+   "passage": "[Hóa học — Ngữ liệu 03] CHƯNG CẤT VÀ ỨNG DỤNG TRONG TÁCH, TINH CHẾ HỢP CHẤT HỮU CƠ\nCác hợp chất hữu cơ thu được từ tự nhiên hoặc bằng phương pháp tổng hợp thường tồn tại dưới dạng hỗn hợp chứa nhiều tạp chất. Để thu được sản phẩm có độ tinh khiết phù hợp, người ta sử dụng các phương pháp tách và tinh chế như chưng cất, chiết, lọc và kết tinh.\nChưng cất là phương pháp tách chất dựa trên sự khác biệt về khả năng bay hơi của các thành phần trong hỗn hợp tại một áp suất xác định. Trong quá trình chưng cất, hỗn hợp được gia nhiệt để tạo hơi. Hơi đi qua bộ phận làm lạnh, ngưng tụ thành chất lỏng và được thu tại bình hứng. Chưng cất có thể làm tăng hàm lượng của thành phần dễ bay hơi trong sản phẩm nhưng không tạo thêm lượng chất đó.\nChưng cất đơn thường được sử dụng khi các thành phần có độ bay hơi khác biệt đáng kể. Chưng cất phân đoạn sử dụng cột phân đoạn để tăng khả năng phân tách các chất lỏng có nhiệt độ sôi gần nhau. Chưng cất lôi cuốn hơi nước thích hợp với một số hợp chất hữu cơ dễ bay hơi theo hơi nước, ít tan trong nước và có nguy cơ bị phân hủy khi đun trực tiếp ở nhiệt độ cao. Hỗn hợp hơi nước và hơi chất hữu cơ được làm lạnh trong ống sinh hàn rồi thu vào bình hứng.\nTrong sản xuất rượu gạo truyền thống, hỗn hợp sau lên men chứa nước, ethanol (C2H5OH), acid acetic (CH3COOH) và các thành phần khác. Ở áp suất khí quyển, nhiệt độ sôi của ethanol nguyên chất khoảng 78,3 °C, của nước khoảng 100 °C và của acid acetic nguyên chất khoảng 117,9 °C. Khi chưng cất dung dịch ethanol loãng, sản phẩm thu được trong giai đoạn đầu thường có hàm lượng ethanol cao hơn dung dịch ban đầu. Trong quá trình chưng cất tiếp theo, lượng ethanol còn lại trong bình đun giảm dần.\n[Bảng 4. Nhiệt độ sôi gần đúng của một số chất nguyên chất ở áp suất khí quyển: Ethanol (C2H5OH) 78,3 °C; Nước (H2O) 100 °C; Acid acetic (CH3COOH) 117,9 °C.]\nMột nhóm học sinh xây dựng mô hình chưng cất 60 mL dung dịch ethanol có độ cồn 20%. Độ cồn được hiểu là số mililít ethanol nguyên chất có trong 100 mL dung dịch ở nhiệt độ quy ước. Giả sử thể tích ethanol và nước có tính cộng được, không xảy ra phản ứng hóa học và mọi thể tích được quy về cùng nhiệt độ.\nBốn chế độ thu sản phẩm P, Q, R và S được khảo sát trong mô hình giả định. Hiệu suất thu hồi ethanol được tính bằng thể tích ethanol thu được trong sản phẩm chia cho thể tích ethanol ban đầu, nhân 100%. Độ cồn của sản phẩm được tính bằng thể tích ethanol nguyên chất trong sản phẩm chia cho tổng thể tích sản phẩm, nhân 100%.\n[Bảng 5. Kết quả danh định của bốn chế độ chưng cất dung dịch ethanol (chế độ: thể tích sản phẩm thu được mL / hiệu suất thu hồi ethanol %): P: 10 / 50; Q: 15 / 75; R: 18 / 90; S: 24 / 95.]\n[Hình 3. Biểu đồ cột hiệu suất thu hồi ethanol (%) của bốn chế độ P, Q, R, S lần lượt 50%, 75%, 90%, 95%, trùng Bảng 5.]\nTrong công nghiệp lọc dầu, chưng cất phân đoạn được sử dụng để tách dầu thô thành các phân đoạn có khoảng nhiệt độ sôi khác nhau. Tháp chưng cất có nhiệt độ giảm dần từ dưới lên trên. Các phân đoạn dễ bay hơi thường được thu ở vị trí cao hơn, trong khi các phân đoạn khó bay hơi được thu ở vị trí thấp hơn. Trên thực tế, khoảng nhiệt độ sôi của các phân đoạn dầu mỏ có thể chồng lấn. Để thuận tiện cho việc tính toán, Bảng 6 sử dụng các khoảng nhiệt độ sôi quy ước không chồng lấn trong một mô hình phân đoạn dầu thô.\n[Bảng 6. Dữ liệu giả định về các phân đoạn thu được khi chưng cất 1000 kg dầu thô (phân đoạn: khoảng nhiệt độ sôi quy ước °C / tỉ lệ khối lượng trong dầu thô % / hiệu suất thu hồi %): Khí dầu mỏ: Dưới 30 / 5 / 90; Xăng: Từ 30 đến dưới 180 / 25 / 92; Dầu hỏa: Từ 180 đến dưới 250 / 15 / 88; Dầu diesel: Từ 250 đến dưới 350 / 30 / 95; Phần cặn nặng: Từ 350 trở lên / 25 / 96.]\nChưng cất lôi cuốn hơi nước còn được ứng dụng trong sản xuất tinh dầu từ thực vật, chẳng hạn tinh dầu sả chanh. Tinh dầu sả chanh ít tan trong nước và có thể được tách khỏi hỗn hợp nước sau khi hơi ngưng tụ. Một cơ sở sản xuất thử nghiệm sử dụng các chế độ vận hành khác nhau nhằm cân bằng hiệu suất thu hồi, chất lượng tinh dầu, năng lượng tiêu thụ và chi phí sản xuất.\n[Bảng 7. Thông số danh định của bốn chế độ chưng cất tinh dầu sả chanh trong mô hình giả định (chế độ: khối lượng sả kg / hàm lượng tinh dầu trong nguyên liệu % / hiệu suất thu hồi % / năng lượng tiêu thụ kWh / chi phí đơn vị): A: 80 / 1,2 / 85 / 16 / 5; B: 100 / 1,5 / 80 / 20 / 6; C: 120 / 1,5 / 85 / 27 / 7; D: 100 / 1,8 / 85 / 24 / 8.]\n[Hình 4. Biểu đồ cột khối lượng tinh dầu thu hồi danh định (kg) theo chế độ A, B, C, D: A khoảng 0,82 kg, B khoảng 1,20 kg, C khoảng 1,53 kg, D khoảng 1,53 kg (tính từ Bảng 7).]\nToàn bộ thông số vận hành trong Bảng 5, Bảng 6 và Bảng 7 là giả định của ILP nhằm minh họa các bài toán cân bằng vật chất, đánh giá hiệu suất và lựa chọn phương án sản xuất; không phải tiêu chuẩn kỹ thuật của các quy trình công nghiệp thực tế.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chế độ A."
+    },
+    {
+     "label": "B",
+     "text": "Chế độ B."
+    },
+    {
+     "label": "C",
+     "text": "Chế độ C."
+    },
+    {
+     "label": "D",
+     "text": "Chế độ D."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Một đoạn DNA có trình tự gần như giống nhau ở nhiều loài động vật có vú có tổ tiên chung cách nhau hàng triệu năm. Nhận định nào sau đây phù hợp nhất với ý nghĩa tiến hóa của hiện tượng này?",
+   "code": "DRIVE50DE01KHOAHOC-Q31",
+   "passage": "[Sinh học — Ngữ liệu 01] DỰ ÁN ZOONOMIA VÀ NHỮNG DẤU VẾT TIẾN HÓA TRONG HỆ GEN ĐỘNG VẬT CÓ VÚ\nTrong nghiên cứu tiến hóa, việc so sánh hệ gene của nhiều loài sinh vật giúp các nhà khoa học nhận diện những vùng DNA được duy trì tương đối ổn định qua hàng triệu năm. Nếu một đoạn DNA có trình tự gần như giống nhau ở nhiều loài có quan hệ tiến hóa xa, điều đó có thể cho thấy đoạn DNA này đảm nhiệm một chức năng quan trọng. Những biến đổi bất lợi tại các vùng như vậy có thể bị loại bỏ qua chọn lọc tự nhiên, khiến trình tự của chúng được bảo tồn qua nhiều thế hệ. Tuy nhiên, sự bảo tồn không đồng nghĩa với việc các nhà khoa học đã xác định được đầy đủ chức năng của đoạn DNA đó.\nDự án Zoonomia là một nỗ lực nghiên cứu quốc tế nhằm giải mã và so sánh hệ gene của các loài động vật có vú. Dự án quy tụ hơn 150 nhà khoa học thuộc 30 nhóm nghiên cứu, xây dựng cơ sở dữ liệu gồm hệ gene của 240 loài động vật có vú. Khi so sánh các trình tự này, các nhà nghiên cứu nhận thấy ít nhất 10,7% hệ gene người có trình tự giống hệt ở hầu hết các loài được khảo sát. Phần lớn những vùng được bảo tồn thuộc nhóm gene điều hòa, có chức năng kiểm soát thời điểm và mức độ biểu hiện của các gene khác. Đáng chú ý, chức năng của gần một nửa số gene được bảo tồn này chưa từng được xác định trước đó.\nViệc so sánh hệ gene giữa các loài còn giúp tìm kiếm những gene có liên quan đến các đặc điểm sinh học như khứu giác, khả năng ngủ đông và kích thước não. Khi kết hợp dữ liệu tiến hóa với các nghiên cứu liên kết toàn bộ hệ gene, các nhà khoa học có thể thu hẹp phạm vi tìm kiếm những gene ứng viên liên quan đến bệnh tật. Tuy nhiên, mối liên hệ thống kê giữa một biến thể gene và một đặc điểm sinh học chưa đủ chứng minh quan hệ nhân quả. Các nhà nghiên cứu còn sử dụng dữ liệu di truyền để xây dựng cây phát sinh loài, qua đó ước tính thời điểm các nhóm động vật có vú phân tách từ tổ tiên chung. Những kết quả này ủng hộ giả thuyết quá trình phân hóa của động vật có vú đã bắt đầu trước sự kiện thiên thạch va chạm với Trái đất và diễn ra nhanh hơn sau đó. Dù vậy, dữ liệu hiện tại vẫn thiên về các loài có kích thước lớn và không sống ở vùng nhiệt đới, vì vậy cần mở rộng phạm vi lấy mẫu để tăng độ tin cậy của các kết luận.\nĐể khảo sát cách phân tích dữ liệu bảo tồn gene, xét một bộ dữ liệu giả định gồm ba nhóm trình tự DNA. Một locus được xem là bảo tồn cao nếu trình tự của nó được duy trì tương đối ổn định ở ít nhất 90% số loài trong mẫu nghiên cứu. Trong số các locus bảo tồn cao, một số được ghi nhận có liên quan đến hoạt động biểu hiện gene ở mô não. Đây chỉ là thông tin về sự liên quan, không khẳng định các locus đó trực tiếp quyết định kích thước não. Các số liệu được thiết kế để phục vụ việc tính toán xác suất và suy luận về sự bảo tồn trình tự DNA.\n[Bảng 1. Dữ liệu giả định về mức độ bảo tồn của các nhóm trình tự DNA và mối liên quan với biểu hiện gene ở mô não (nhóm trình tự: số locus khảo sát / số locus bảo tồn cao / số locus bảo tồn cao liên quan biểu hiện gene ở mô não): Vùng điều hòa: 400 / 300 / 60; Vùng mã hóa: 400 / 280 / 42; Vùng không mã hóa khác: 400 / 80 / 8.]\nNguồn tham khảo: Tia Sáng: “Hiểu biết mới về tiến hóa của con người từ dự án Zoonomia” (17/5/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đoạn DNA có thể đảm nhiệm chức năng quan trọng nên chịu áp lực chọn lọc duy trì tính ổn định."
+    },
+    {
+     "label": "B",
+     "text": "Đoạn DNA chắc chắn mã hóa một loại protein có cấu trúc giống hệt ở tất cả các loài."
+    },
+    {
+     "label": "C",
+     "text": "Đoạn DNA không thể xuất hiện bất kỳ đột biến nào trong quá trình tiến hóa."
+    },
+    {
+     "label": "D",
+     "text": "Các loài có đoạn DNA giống nhau chắc chắn có cùng kiểu hình ở mọi đặc điểm sinh học."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào Bảng 1, tỉ lệ locus được xếp vào nhóm bảo tồn cao trong toàn bộ số locus khảo sát là bao nhiêu?",
+   "code": "DRIVE50DE01KHOAHOC-Q32",
+   "passage": "[Sinh học — Ngữ liệu 01] DỰ ÁN ZOONOMIA VÀ NHỮNG DẤU VẾT TIẾN HÓA TRONG HỆ GEN ĐỘNG VẬT CÓ VÚ\nTrong nghiên cứu tiến hóa, việc so sánh hệ gene của nhiều loài sinh vật giúp các nhà khoa học nhận diện những vùng DNA được duy trì tương đối ổn định qua hàng triệu năm. Nếu một đoạn DNA có trình tự gần như giống nhau ở nhiều loài có quan hệ tiến hóa xa, điều đó có thể cho thấy đoạn DNA này đảm nhiệm một chức năng quan trọng. Những biến đổi bất lợi tại các vùng như vậy có thể bị loại bỏ qua chọn lọc tự nhiên, khiến trình tự của chúng được bảo tồn qua nhiều thế hệ. Tuy nhiên, sự bảo tồn không đồng nghĩa với việc các nhà khoa học đã xác định được đầy đủ chức năng của đoạn DNA đó.\nDự án Zoonomia là một nỗ lực nghiên cứu quốc tế nhằm giải mã và so sánh hệ gene của các loài động vật có vú. Dự án quy tụ hơn 150 nhà khoa học thuộc 30 nhóm nghiên cứu, xây dựng cơ sở dữ liệu gồm hệ gene của 240 loài động vật có vú. Khi so sánh các trình tự này, các nhà nghiên cứu nhận thấy ít nhất 10,7% hệ gene người có trình tự giống hệt ở hầu hết các loài được khảo sát. Phần lớn những vùng được bảo tồn thuộc nhóm gene điều hòa, có chức năng kiểm soát thời điểm và mức độ biểu hiện của các gene khác. Đáng chú ý, chức năng của gần một nửa số gene được bảo tồn này chưa từng được xác định trước đó.\nViệc so sánh hệ gene giữa các loài còn giúp tìm kiếm những gene có liên quan đến các đặc điểm sinh học như khứu giác, khả năng ngủ đông và kích thước não. Khi kết hợp dữ liệu tiến hóa với các nghiên cứu liên kết toàn bộ hệ gene, các nhà khoa học có thể thu hẹp phạm vi tìm kiếm những gene ứng viên liên quan đến bệnh tật. Tuy nhiên, mối liên hệ thống kê giữa một biến thể gene và một đặc điểm sinh học chưa đủ chứng minh quan hệ nhân quả. Các nhà nghiên cứu còn sử dụng dữ liệu di truyền để xây dựng cây phát sinh loài, qua đó ước tính thời điểm các nhóm động vật có vú phân tách từ tổ tiên chung. Những kết quả này ủng hộ giả thuyết quá trình phân hóa của động vật có vú đã bắt đầu trước sự kiện thiên thạch va chạm với Trái đất và diễn ra nhanh hơn sau đó. Dù vậy, dữ liệu hiện tại vẫn thiên về các loài có kích thước lớn và không sống ở vùng nhiệt đới, vì vậy cần mở rộng phạm vi lấy mẫu để tăng độ tin cậy của các kết luận.\nĐể khảo sát cách phân tích dữ liệu bảo tồn gene, xét một bộ dữ liệu giả định gồm ba nhóm trình tự DNA. Một locus được xem là bảo tồn cao nếu trình tự của nó được duy trì tương đối ổn định ở ít nhất 90% số loài trong mẫu nghiên cứu. Trong số các locus bảo tồn cao, một số được ghi nhận có liên quan đến hoạt động biểu hiện gene ở mô não. Đây chỉ là thông tin về sự liên quan, không khẳng định các locus đó trực tiếp quyết định kích thước não. Các số liệu được thiết kế để phục vụ việc tính toán xác suất và suy luận về sự bảo tồn trình tự DNA.\n[Bảng 1. Dữ liệu giả định về mức độ bảo tồn của các nhóm trình tự DNA và mối liên quan với biểu hiện gene ở mô não (nhóm trình tự: số locus khảo sát / số locus bảo tồn cao / số locus bảo tồn cao liên quan biểu hiện gene ở mô não): Vùng điều hòa: 400 / 300 / 60; Vùng mã hóa: 400 / 280 / 42; Vùng không mã hóa khác: 400 / 80 / 8.]\nNguồn tham khảo: Tia Sáng: “Hiểu biết mới về tiến hóa của con người từ dự án Zoonomia” (17/5/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "45%."
+    },
+    {
+     "label": "B",
+     "text": "55%."
+    },
+    {
+     "label": "C",
+     "text": "60%."
+    },
+    {
+     "label": "D",
+     "text": "66%."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào Bảng 1, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE01KHOAHOC-Q33",
+   "passage": "[Sinh học — Ngữ liệu 01] DỰ ÁN ZOONOMIA VÀ NHỮNG DẤU VẾT TIẾN HÓA TRONG HỆ GEN ĐỘNG VẬT CÓ VÚ\nTrong nghiên cứu tiến hóa, việc so sánh hệ gene của nhiều loài sinh vật giúp các nhà khoa học nhận diện những vùng DNA được duy trì tương đối ổn định qua hàng triệu năm. Nếu một đoạn DNA có trình tự gần như giống nhau ở nhiều loài có quan hệ tiến hóa xa, điều đó có thể cho thấy đoạn DNA này đảm nhiệm một chức năng quan trọng. Những biến đổi bất lợi tại các vùng như vậy có thể bị loại bỏ qua chọn lọc tự nhiên, khiến trình tự của chúng được bảo tồn qua nhiều thế hệ. Tuy nhiên, sự bảo tồn không đồng nghĩa với việc các nhà khoa học đã xác định được đầy đủ chức năng của đoạn DNA đó.\nDự án Zoonomia là một nỗ lực nghiên cứu quốc tế nhằm giải mã và so sánh hệ gene của các loài động vật có vú. Dự án quy tụ hơn 150 nhà khoa học thuộc 30 nhóm nghiên cứu, xây dựng cơ sở dữ liệu gồm hệ gene của 240 loài động vật có vú. Khi so sánh các trình tự này, các nhà nghiên cứu nhận thấy ít nhất 10,7% hệ gene người có trình tự giống hệt ở hầu hết các loài được khảo sát. Phần lớn những vùng được bảo tồn thuộc nhóm gene điều hòa, có chức năng kiểm soát thời điểm và mức độ biểu hiện của các gene khác. Đáng chú ý, chức năng của gần một nửa số gene được bảo tồn này chưa từng được xác định trước đó.\nViệc so sánh hệ gene giữa các loài còn giúp tìm kiếm những gene có liên quan đến các đặc điểm sinh học như khứu giác, khả năng ngủ đông và kích thước não. Khi kết hợp dữ liệu tiến hóa với các nghiên cứu liên kết toàn bộ hệ gene, các nhà khoa học có thể thu hẹp phạm vi tìm kiếm những gene ứng viên liên quan đến bệnh tật. Tuy nhiên, mối liên hệ thống kê giữa một biến thể gene và một đặc điểm sinh học chưa đủ chứng minh quan hệ nhân quả. Các nhà nghiên cứu còn sử dụng dữ liệu di truyền để xây dựng cây phát sinh loài, qua đó ước tính thời điểm các nhóm động vật có vú phân tách từ tổ tiên chung. Những kết quả này ủng hộ giả thuyết quá trình phân hóa của động vật có vú đã bắt đầu trước sự kiện thiên thạch va chạm với Trái đất và diễn ra nhanh hơn sau đó. Dù vậy, dữ liệu hiện tại vẫn thiên về các loài có kích thước lớn và không sống ở vùng nhiệt đới, vì vậy cần mở rộng phạm vi lấy mẫu để tăng độ tin cậy của các kết luận.\nĐể khảo sát cách phân tích dữ liệu bảo tồn gene, xét một bộ dữ liệu giả định gồm ba nhóm trình tự DNA. Một locus được xem là bảo tồn cao nếu trình tự của nó được duy trì tương đối ổn định ở ít nhất 90% số loài trong mẫu nghiên cứu. Trong số các locus bảo tồn cao, một số được ghi nhận có liên quan đến hoạt động biểu hiện gene ở mô não. Đây chỉ là thông tin về sự liên quan, không khẳng định các locus đó trực tiếp quyết định kích thước não. Các số liệu được thiết kế để phục vụ việc tính toán xác suất và suy luận về sự bảo tồn trình tự DNA.\n[Bảng 1. Dữ liệu giả định về mức độ bảo tồn của các nhóm trình tự DNA và mối liên quan với biểu hiện gene ở mô não (nhóm trình tự: số locus khảo sát / số locus bảo tồn cao / số locus bảo tồn cao liên quan biểu hiện gene ở mô não): Vùng điều hòa: 400 / 300 / 60; Vùng mã hóa: 400 / 280 / 42; Vùng không mã hóa khác: 400 / 80 / 8.]\nNguồn tham khảo: Tia Sáng: “Hiểu biết mới về tiến hóa của con người từ dự án Zoonomia” (17/5/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "a) Tỉ lệ locus bảo tồn cao trong nhóm vùng điều hòa là 75%.",
+    "b) Số locus bảo tồn cao thuộc nhóm vùng mã hóa lớn hơn số locus bảo tồn cao thuộc nhóm vùng điều hòa.",
+    "c) Trong số các locus bảo tồn cao thuộc nhóm vùng điều hòa, có 20% liên quan đến biểu hiện gene ở mô não.",
+    "d) Dữ liệu chứng minh tất cả các locus bảo tồn cao liên quan đến biểu hiện gene ở mô não đều trực tiếp quyết định kích thước não."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Chọn ngẫu nhiên một locus trong toàn bộ các locus bảo tồn cao ở Bảng 1. Xác suất để locus được chọn thuộc nhóm có liên quan đến biểu hiện gene ở mô não gần nhất với giá trị nào?",
+   "code": "DRIVE50DE01KHOAHOC-Q34",
+   "passage": "[Sinh học — Ngữ liệu 01] DỰ ÁN ZOONOMIA VÀ NHỮNG DẤU VẾT TIẾN HÓA TRONG HỆ GEN ĐỘNG VẬT CÓ VÚ\nTrong nghiên cứu tiến hóa, việc so sánh hệ gene của nhiều loài sinh vật giúp các nhà khoa học nhận diện những vùng DNA được duy trì tương đối ổn định qua hàng triệu năm. Nếu một đoạn DNA có trình tự gần như giống nhau ở nhiều loài có quan hệ tiến hóa xa, điều đó có thể cho thấy đoạn DNA này đảm nhiệm một chức năng quan trọng. Những biến đổi bất lợi tại các vùng như vậy có thể bị loại bỏ qua chọn lọc tự nhiên, khiến trình tự của chúng được bảo tồn qua nhiều thế hệ. Tuy nhiên, sự bảo tồn không đồng nghĩa với việc các nhà khoa học đã xác định được đầy đủ chức năng của đoạn DNA đó.\nDự án Zoonomia là một nỗ lực nghiên cứu quốc tế nhằm giải mã và so sánh hệ gene của các loài động vật có vú. Dự án quy tụ hơn 150 nhà khoa học thuộc 30 nhóm nghiên cứu, xây dựng cơ sở dữ liệu gồm hệ gene của 240 loài động vật có vú. Khi so sánh các trình tự này, các nhà nghiên cứu nhận thấy ít nhất 10,7% hệ gene người có trình tự giống hệt ở hầu hết các loài được khảo sát. Phần lớn những vùng được bảo tồn thuộc nhóm gene điều hòa, có chức năng kiểm soát thời điểm và mức độ biểu hiện của các gene khác. Đáng chú ý, chức năng của gần một nửa số gene được bảo tồn này chưa từng được xác định trước đó.\nViệc so sánh hệ gene giữa các loài còn giúp tìm kiếm những gene có liên quan đến các đặc điểm sinh học như khứu giác, khả năng ngủ đông và kích thước não. Khi kết hợp dữ liệu tiến hóa với các nghiên cứu liên kết toàn bộ hệ gene, các nhà khoa học có thể thu hẹp phạm vi tìm kiếm những gene ứng viên liên quan đến bệnh tật. Tuy nhiên, mối liên hệ thống kê giữa một biến thể gene và một đặc điểm sinh học chưa đủ chứng minh quan hệ nhân quả. Các nhà nghiên cứu còn sử dụng dữ liệu di truyền để xây dựng cây phát sinh loài, qua đó ước tính thời điểm các nhóm động vật có vú phân tách từ tổ tiên chung. Những kết quả này ủng hộ giả thuyết quá trình phân hóa của động vật có vú đã bắt đầu trước sự kiện thiên thạch va chạm với Trái đất và diễn ra nhanh hơn sau đó. Dù vậy, dữ liệu hiện tại vẫn thiên về các loài có kích thước lớn và không sống ở vùng nhiệt đới, vì vậy cần mở rộng phạm vi lấy mẫu để tăng độ tin cậy của các kết luận.\nĐể khảo sát cách phân tích dữ liệu bảo tồn gene, xét một bộ dữ liệu giả định gồm ba nhóm trình tự DNA. Một locus được xem là bảo tồn cao nếu trình tự của nó được duy trì tương đối ổn định ở ít nhất 90% số loài trong mẫu nghiên cứu. Trong số các locus bảo tồn cao, một số được ghi nhận có liên quan đến hoạt động biểu hiện gene ở mô não. Đây chỉ là thông tin về sự liên quan, không khẳng định các locus đó trực tiếp quyết định kích thước não. Các số liệu được thiết kế để phục vụ việc tính toán xác suất và suy luận về sự bảo tồn trình tự DNA.\n[Bảng 1. Dữ liệu giả định về mức độ bảo tồn của các nhóm trình tự DNA và mối liên quan với biểu hiện gene ở mô não (nhóm trình tự: số locus khảo sát / số locus bảo tồn cao / số locus bảo tồn cao liên quan biểu hiện gene ở mô não): Vùng điều hòa: 400 / 300 / 60; Vùng mã hóa: 400 / 280 / 42; Vùng không mã hóa khác: 400 / 80 / 8.]\nNguồn tham khảo: Tia Sáng: “Hiểu biết mới về tiến hóa của con người từ dự án Zoonomia” (17/5/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9,2%."
+    },
+    {
+     "label": "B",
+     "text": "20%."
+    },
+    {
+     "label": "C",
+     "text": "16,7%."
+    },
+    {
+     "label": "D",
+     "text": "33,3%."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà nghiên cứu chỉ lựa chọn các locus vừa bảo tồn cao vừa có liên quan đến biểu hiện gene ở mô não. Nhà nghiên cứu chọn ngẫu nhiên một locus trong tập hợp này. Xác suất để locus được chọn thuộc nhóm vùng điều hòa gần nhất với giá trị nào?",
+   "code": "DRIVE50DE01KHOAHOC-Q35",
+   "passage": "[Sinh học — Ngữ liệu 01] DỰ ÁN ZOONOMIA VÀ NHỮNG DẤU VẾT TIẾN HÓA TRONG HỆ GEN ĐỘNG VẬT CÓ VÚ\nTrong nghiên cứu tiến hóa, việc so sánh hệ gene của nhiều loài sinh vật giúp các nhà khoa học nhận diện những vùng DNA được duy trì tương đối ổn định qua hàng triệu năm. Nếu một đoạn DNA có trình tự gần như giống nhau ở nhiều loài có quan hệ tiến hóa xa, điều đó có thể cho thấy đoạn DNA này đảm nhiệm một chức năng quan trọng. Những biến đổi bất lợi tại các vùng như vậy có thể bị loại bỏ qua chọn lọc tự nhiên, khiến trình tự của chúng được bảo tồn qua nhiều thế hệ. Tuy nhiên, sự bảo tồn không đồng nghĩa với việc các nhà khoa học đã xác định được đầy đủ chức năng của đoạn DNA đó.\nDự án Zoonomia là một nỗ lực nghiên cứu quốc tế nhằm giải mã và so sánh hệ gene của các loài động vật có vú. Dự án quy tụ hơn 150 nhà khoa học thuộc 30 nhóm nghiên cứu, xây dựng cơ sở dữ liệu gồm hệ gene của 240 loài động vật có vú. Khi so sánh các trình tự này, các nhà nghiên cứu nhận thấy ít nhất 10,7% hệ gene người có trình tự giống hệt ở hầu hết các loài được khảo sát. Phần lớn những vùng được bảo tồn thuộc nhóm gene điều hòa, có chức năng kiểm soát thời điểm và mức độ biểu hiện của các gene khác. Đáng chú ý, chức năng của gần một nửa số gene được bảo tồn này chưa từng được xác định trước đó.\nViệc so sánh hệ gene giữa các loài còn giúp tìm kiếm những gene có liên quan đến các đặc điểm sinh học như khứu giác, khả năng ngủ đông và kích thước não. Khi kết hợp dữ liệu tiến hóa với các nghiên cứu liên kết toàn bộ hệ gene, các nhà khoa học có thể thu hẹp phạm vi tìm kiếm những gene ứng viên liên quan đến bệnh tật. Tuy nhiên, mối liên hệ thống kê giữa một biến thể gene và một đặc điểm sinh học chưa đủ chứng minh quan hệ nhân quả. Các nhà nghiên cứu còn sử dụng dữ liệu di truyền để xây dựng cây phát sinh loài, qua đó ước tính thời điểm các nhóm động vật có vú phân tách từ tổ tiên chung. Những kết quả này ủng hộ giả thuyết quá trình phân hóa của động vật có vú đã bắt đầu trước sự kiện thiên thạch va chạm với Trái đất và diễn ra nhanh hơn sau đó. Dù vậy, dữ liệu hiện tại vẫn thiên về các loài có kích thước lớn và không sống ở vùng nhiệt đới, vì vậy cần mở rộng phạm vi lấy mẫu để tăng độ tin cậy của các kết luận.\nĐể khảo sát cách phân tích dữ liệu bảo tồn gene, xét một bộ dữ liệu giả định gồm ba nhóm trình tự DNA. Một locus được xem là bảo tồn cao nếu trình tự của nó được duy trì tương đối ổn định ở ít nhất 90% số loài trong mẫu nghiên cứu. Trong số các locus bảo tồn cao, một số được ghi nhận có liên quan đến hoạt động biểu hiện gene ở mô não. Đây chỉ là thông tin về sự liên quan, không khẳng định các locus đó trực tiếp quyết định kích thước não. Các số liệu được thiết kế để phục vụ việc tính toán xác suất và suy luận về sự bảo tồn trình tự DNA.\n[Bảng 1. Dữ liệu giả định về mức độ bảo tồn của các nhóm trình tự DNA và mối liên quan với biểu hiện gene ở mô não (nhóm trình tự: số locus khảo sát / số locus bảo tồn cao / số locus bảo tồn cao liên quan biểu hiện gene ở mô não): Vùng điều hòa: 400 / 300 / 60; Vùng mã hóa: 400 / 280 / 42; Vùng không mã hóa khác: 400 / 80 / 8.]\nNguồn tham khảo: Tia Sáng: “Hiểu biết mới về tiến hóa của con người từ dự án Zoonomia” (17/5/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "20%."
+    },
+    {
+     "label": "B",
+     "text": "16,7%."
+    },
+    {
+     "label": "C",
+     "text": "75%."
+    },
+    {
+     "label": "D",
+     "text": "54,5%."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại khu rừng ít chịu tác động của con người, nồng độ coliform ban đầu trong mùa mưa thấp hơn mùa khô bao nhiêu phần trăm so với nồng độ ban đầu trong mùa khô?",
+   "code": "DRIVE50DE01KHOAHOC-Q36",
+   "passage": "[Sinh học — Ngữ liệu 02] Ô NHIỄM THEO MÙA VÀ SỰ SUY GIẢM VI KHUẨN CHỈ THỊ TRONG HỆ SINH THÁI RỪNG NGẬP MẶN XUÂN THỦY\nRừng ngập mặn là hệ sinh thái chuyển tiếp giữa môi trường nước ngọt và nước biển, có vai trò quan trọng trong việc duy trì đa dạng sinh học, bảo vệ bờ biển và cung cấp nơi cư trú cho nhiều loài sinh vật. Tuy nhiên, hệ sinh thái này có thể tiếp nhận chất ô nhiễm từ hoạt động sinh hoạt, trồng trọt, chăn nuôi, nuôi trồng thủy sản và các nguồn nước từ thượng nguồn. Tại Vườn quốc gia Xuân Thủy, ảnh hưởng của các nguồn ô nhiễm có thể thay đổi theo mùa, do sự biến động của lượng nước, thủy triều và hoạt động của con người.\nMột nghiên cứu được công bố trên tạp chí Journal of Water and Health đã sử dụng nhóm vi khuẩn chỉ thị ô nhiễm có nguồn gốc từ phân, gọi chung là FIB, để đánh giá chất lượng nước tại khu vực rừng ngập mặn Xuân Thủy. Những chỉ thị được xem xét bao gồm coliform, trực khuẩn đường ruột và Escherichia coli. Đây là các chỉ số giúp nhận diện nguy cơ ô nhiễm phân trong môi trường thủy sinh, nhưng không đồng nghĩa với việc tất cả các vi khuẩn được phát hiện đều là tác nhân gây bệnh.\nTrong nghiên cứu, các nhà khoa học lấy mẫu tại ba dạng khu vực rừng ngập mặn: khu rừng phát triển tốt và ít chịu tác động của con người, khu rừng đã bị chặt phá và khu rừng trồng còn tương đối trẻ. Việc lấy mẫu được thực hiện trong cả mùa khô và mùa mưa. Kết quả cho thấy mức độ xuất hiện của các nhóm vi khuẩn chỉ thị không khác biệt rõ rệt giữa các vị trí, nhưng nồng độ coliform có sự thay đổi theo mùa. Nồng độ thường cao hơn trong mùa khô và thấp hơn trong mùa mưa. Một cách giải thích hợp lí là lượng nước tăng lên trong mùa mưa làm pha loãng vi sinh vật có trong môi trường.\nCác nhà nghiên cứu còn sử dụng tỉ lệ FC/FS, tức tỉ lệ giữa vi khuẩn coliform trong phân và vi khuẩn liên cầu trong phân, để hỗ trợ nhận diện nguồn ô nhiễm. Tỉ lệ này cao nhất tại khu rừng trồng trong mùa khô, gợi ý sự tích lũy nguồn ô nhiễm có liên quan đến con người. Trong mùa mưa, nguồn chỉ thị tự nhiên từ chim di cư có vai trò đáng chú ý; số lượng chim tại khu vực có thể lên tới hàng chục nghìn cá thể. Tại các khu rừng bị chặt phá, chất thải từ gia cầm, vật nuôi và hoạt động nuôi trồng thủy sản cũng là những nguồn ô nhiễm cần được xem xét.\nMột phát hiện quan trọng khác là số lượng coliform giảm trong cả hai mùa sau thời gian tồn tại trong nước biển, nhưng tốc độ suy giảm trong mùa khô nhanh hơn mùa mưa. Điều này cho thấy nồng độ ban đầu và khả năng tồn tại của vi sinh vật là hai yếu tố khác nhau. Việc nồng độ thấp tại một thời điểm không nhất thiết chứng minh nguồn phát thải đã giảm. Để kiểm tra cách diễn giải dữ liệu, xét một bộ số liệu mô phỏng dưới đây, trong đó nồng độ được đo ngay thời điểm ban đầu và sau năm ngày theo dõi tại ba dạng rừng. Các giá trị được thiết kế để minh họa sự khác biệt giữa nồng độ ban đầu, tỉ lệ vi khuẩn còn lại, tốc độ suy giảm và chỉ thị nguồn ô nhiễm. Không được suy luận quan hệ nhân quả chỉ từ sự khác biệt giữa hai mùa.\n[Bảng 2. Dữ liệu giả định về nồng độ coliform và tỉ lệ FC/FS tại ba dạng rừng ngập mặn trong hai mùa (trạng thái rừng — mùa: nồng độ ban đầu C0 (10³ CFU/100 mL) / nồng độ sau 5 ngày C5 (10³ CFU/100 mL) / tỉ lệ FC/FS): Rừng ít tác động — Khô: 120 / 12 / 1,1; Rừng ít tác động — Mưa: 60 / 18 / 0,6; Rừng bị chặt phá — Khô: 150 / 30 / 1,3; Rừng bị chặt phá — Mưa: 75 / 30 / 0,7; Rừng trồng — Khô: 130 / 13 / 2,0; Rừng trồng — Mưa: 65 / 26 / 0,8.]\nS = (C5/C0) × 100%, trong đó S là tỉ lệ nồng độ vi khuẩn còn lại sau năm ngày so với thời điểm ban đầu. Khi so sánh trung bình giữa các dạng rừng, mỗi dạng rừng được tính trọng số như nhau.\nNguồn tham khảo: Tia Sáng: “Ô nhiễm tác động đến rừng ngập mặn vườn quốc gia Xuân Thủy theo mùa” (25/7/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "50%."
+    },
+    {
+     "label": "B",
+     "text": "25%."
+    },
+    {
+     "label": "C",
+     "text": "100%."
+    },
+    {
+     "label": "D",
+     "text": "60%."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại khu rừng ít chịu tác động của con người, xét tỉ lệ coliform còn lại sau năm ngày so với nồng độ ban đầu. Tỉ lệ còn lại trong mùa khô bằng bao nhiêu lần tỉ lệ còn lại trong mùa mưa?",
+   "code": "DRIVE50DE01KHOAHOC-Q37",
+   "passage": "[Sinh học — Ngữ liệu 02] Ô NHIỄM THEO MÙA VÀ SỰ SUY GIẢM VI KHUẨN CHỈ THỊ TRONG HỆ SINH THÁI RỪNG NGẬP MẶN XUÂN THỦY\nRừng ngập mặn là hệ sinh thái chuyển tiếp giữa môi trường nước ngọt và nước biển, có vai trò quan trọng trong việc duy trì đa dạng sinh học, bảo vệ bờ biển và cung cấp nơi cư trú cho nhiều loài sinh vật. Tuy nhiên, hệ sinh thái này có thể tiếp nhận chất ô nhiễm từ hoạt động sinh hoạt, trồng trọt, chăn nuôi, nuôi trồng thủy sản và các nguồn nước từ thượng nguồn. Tại Vườn quốc gia Xuân Thủy, ảnh hưởng của các nguồn ô nhiễm có thể thay đổi theo mùa, do sự biến động của lượng nước, thủy triều và hoạt động của con người.\nMột nghiên cứu được công bố trên tạp chí Journal of Water and Health đã sử dụng nhóm vi khuẩn chỉ thị ô nhiễm có nguồn gốc từ phân, gọi chung là FIB, để đánh giá chất lượng nước tại khu vực rừng ngập mặn Xuân Thủy. Những chỉ thị được xem xét bao gồm coliform, trực khuẩn đường ruột và Escherichia coli. Đây là các chỉ số giúp nhận diện nguy cơ ô nhiễm phân trong môi trường thủy sinh, nhưng không đồng nghĩa với việc tất cả các vi khuẩn được phát hiện đều là tác nhân gây bệnh.\nTrong nghiên cứu, các nhà khoa học lấy mẫu tại ba dạng khu vực rừng ngập mặn: khu rừng phát triển tốt và ít chịu tác động của con người, khu rừng đã bị chặt phá và khu rừng trồng còn tương đối trẻ. Việc lấy mẫu được thực hiện trong cả mùa khô và mùa mưa. Kết quả cho thấy mức độ xuất hiện của các nhóm vi khuẩn chỉ thị không khác biệt rõ rệt giữa các vị trí, nhưng nồng độ coliform có sự thay đổi theo mùa. Nồng độ thường cao hơn trong mùa khô và thấp hơn trong mùa mưa. Một cách giải thích hợp lí là lượng nước tăng lên trong mùa mưa làm pha loãng vi sinh vật có trong môi trường.\nCác nhà nghiên cứu còn sử dụng tỉ lệ FC/FS, tức tỉ lệ giữa vi khuẩn coliform trong phân và vi khuẩn liên cầu trong phân, để hỗ trợ nhận diện nguồn ô nhiễm. Tỉ lệ này cao nhất tại khu rừng trồng trong mùa khô, gợi ý sự tích lũy nguồn ô nhiễm có liên quan đến con người. Trong mùa mưa, nguồn chỉ thị tự nhiên từ chim di cư có vai trò đáng chú ý; số lượng chim tại khu vực có thể lên tới hàng chục nghìn cá thể. Tại các khu rừng bị chặt phá, chất thải từ gia cầm, vật nuôi và hoạt động nuôi trồng thủy sản cũng là những nguồn ô nhiễm cần được xem xét.\nMột phát hiện quan trọng khác là số lượng coliform giảm trong cả hai mùa sau thời gian tồn tại trong nước biển, nhưng tốc độ suy giảm trong mùa khô nhanh hơn mùa mưa. Điều này cho thấy nồng độ ban đầu và khả năng tồn tại của vi sinh vật là hai yếu tố khác nhau. Việc nồng độ thấp tại một thời điểm không nhất thiết chứng minh nguồn phát thải đã giảm. Để kiểm tra cách diễn giải dữ liệu, xét một bộ số liệu mô phỏng dưới đây, trong đó nồng độ được đo ngay thời điểm ban đầu và sau năm ngày theo dõi tại ba dạng rừng. Các giá trị được thiết kế để minh họa sự khác biệt giữa nồng độ ban đầu, tỉ lệ vi khuẩn còn lại, tốc độ suy giảm và chỉ thị nguồn ô nhiễm. Không được suy luận quan hệ nhân quả chỉ từ sự khác biệt giữa hai mùa.\n[Bảng 2. Dữ liệu giả định về nồng độ coliform và tỉ lệ FC/FS tại ba dạng rừng ngập mặn trong hai mùa (trạng thái rừng — mùa: nồng độ ban đầu C0 (10³ CFU/100 mL) / nồng độ sau 5 ngày C5 (10³ CFU/100 mL) / tỉ lệ FC/FS): Rừng ít tác động — Khô: 120 / 12 / 1,1; Rừng ít tác động — Mưa: 60 / 18 / 0,6; Rừng bị chặt phá — Khô: 150 / 30 / 1,3; Rừng bị chặt phá — Mưa: 75 / 30 / 0,7; Rừng trồng — Khô: 130 / 13 / 2,0; Rừng trồng — Mưa: 65 / 26 / 0,8.]\nS = (C5/C0) × 100%, trong đó S là tỉ lệ nồng độ vi khuẩn còn lại sau năm ngày so với thời điểm ban đầu. Khi so sánh trung bình giữa các dạng rừng, mỗi dạng rừng được tính trọng số như nhau.\nNguồn tham khảo: Tia Sáng: “Ô nhiễm tác động đến rừng ngập mặn vườn quốc gia Xuân Thủy theo mùa” (25/7/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bằng một nửa."
+    },
+    {
+     "label": "B",
+     "text": "Bằng một phần ba."
+    },
+    {
+     "label": "C",
+     "text": "Bằng hai phần ba."
+    },
+    {
+     "label": "D",
+     "text": "Gấp ba lần."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào cột tỉ lệ FC/FS trong Bảng 2, nhận định nào sau đây phù hợp nhất với cách sử dụng chỉ thị sinh học để đánh giá nguồn ô nhiễm?",
+   "code": "DRIVE50DE01KHOAHOC-Q38",
+   "passage": "[Sinh học — Ngữ liệu 02] Ô NHIỄM THEO MÙA VÀ SỰ SUY GIẢM VI KHUẨN CHỈ THỊ TRONG HỆ SINH THÁI RỪNG NGẬP MẶN XUÂN THỦY\nRừng ngập mặn là hệ sinh thái chuyển tiếp giữa môi trường nước ngọt và nước biển, có vai trò quan trọng trong việc duy trì đa dạng sinh học, bảo vệ bờ biển và cung cấp nơi cư trú cho nhiều loài sinh vật. Tuy nhiên, hệ sinh thái này có thể tiếp nhận chất ô nhiễm từ hoạt động sinh hoạt, trồng trọt, chăn nuôi, nuôi trồng thủy sản và các nguồn nước từ thượng nguồn. Tại Vườn quốc gia Xuân Thủy, ảnh hưởng của các nguồn ô nhiễm có thể thay đổi theo mùa, do sự biến động của lượng nước, thủy triều và hoạt động của con người.\nMột nghiên cứu được công bố trên tạp chí Journal of Water and Health đã sử dụng nhóm vi khuẩn chỉ thị ô nhiễm có nguồn gốc từ phân, gọi chung là FIB, để đánh giá chất lượng nước tại khu vực rừng ngập mặn Xuân Thủy. Những chỉ thị được xem xét bao gồm coliform, trực khuẩn đường ruột và Escherichia coli. Đây là các chỉ số giúp nhận diện nguy cơ ô nhiễm phân trong môi trường thủy sinh, nhưng không đồng nghĩa với việc tất cả các vi khuẩn được phát hiện đều là tác nhân gây bệnh.\nTrong nghiên cứu, các nhà khoa học lấy mẫu tại ba dạng khu vực rừng ngập mặn: khu rừng phát triển tốt và ít chịu tác động của con người, khu rừng đã bị chặt phá và khu rừng trồng còn tương đối trẻ. Việc lấy mẫu được thực hiện trong cả mùa khô và mùa mưa. Kết quả cho thấy mức độ xuất hiện của các nhóm vi khuẩn chỉ thị không khác biệt rõ rệt giữa các vị trí, nhưng nồng độ coliform có sự thay đổi theo mùa. Nồng độ thường cao hơn trong mùa khô và thấp hơn trong mùa mưa. Một cách giải thích hợp lí là lượng nước tăng lên trong mùa mưa làm pha loãng vi sinh vật có trong môi trường.\nCác nhà nghiên cứu còn sử dụng tỉ lệ FC/FS, tức tỉ lệ giữa vi khuẩn coliform trong phân và vi khuẩn liên cầu trong phân, để hỗ trợ nhận diện nguồn ô nhiễm. Tỉ lệ này cao nhất tại khu rừng trồng trong mùa khô, gợi ý sự tích lũy nguồn ô nhiễm có liên quan đến con người. Trong mùa mưa, nguồn chỉ thị tự nhiên từ chim di cư có vai trò đáng chú ý; số lượng chim tại khu vực có thể lên tới hàng chục nghìn cá thể. Tại các khu rừng bị chặt phá, chất thải từ gia cầm, vật nuôi và hoạt động nuôi trồng thủy sản cũng là những nguồn ô nhiễm cần được xem xét.\nMột phát hiện quan trọng khác là số lượng coliform giảm trong cả hai mùa sau thời gian tồn tại trong nước biển, nhưng tốc độ suy giảm trong mùa khô nhanh hơn mùa mưa. Điều này cho thấy nồng độ ban đầu và khả năng tồn tại của vi sinh vật là hai yếu tố khác nhau. Việc nồng độ thấp tại một thời điểm không nhất thiết chứng minh nguồn phát thải đã giảm. Để kiểm tra cách diễn giải dữ liệu, xét một bộ số liệu mô phỏng dưới đây, trong đó nồng độ được đo ngay thời điểm ban đầu và sau năm ngày theo dõi tại ba dạng rừng. Các giá trị được thiết kế để minh họa sự khác biệt giữa nồng độ ban đầu, tỉ lệ vi khuẩn còn lại, tốc độ suy giảm và chỉ thị nguồn ô nhiễm. Không được suy luận quan hệ nhân quả chỉ từ sự khác biệt giữa hai mùa.\n[Bảng 2. Dữ liệu giả định về nồng độ coliform và tỉ lệ FC/FS tại ba dạng rừng ngập mặn trong hai mùa (trạng thái rừng — mùa: nồng độ ban đầu C0 (10³ CFU/100 mL) / nồng độ sau 5 ngày C5 (10³ CFU/100 mL) / tỉ lệ FC/FS): Rừng ít tác động — Khô: 120 / 12 / 1,1; Rừng ít tác động — Mưa: 60 / 18 / 0,6; Rừng bị chặt phá — Khô: 150 / 30 / 1,3; Rừng bị chặt phá — Mưa: 75 / 30 / 0,7; Rừng trồng — Khô: 130 / 13 / 2,0; Rừng trồng — Mưa: 65 / 26 / 0,8.]\nS = (C5/C0) × 100%, trong đó S là tỉ lệ nồng độ vi khuẩn còn lại sau năm ngày so với thời điểm ban đầu. Khi so sánh trung bình giữa các dạng rừng, mỗi dạng rừng được tính trọng số như nhau.\nNguồn tham khảo: Tia Sáng: “Ô nhiễm tác động đến rừng ngập mặn vườn quốc gia Xuân Thủy theo mùa” (25/7/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khu rừng bị chặt phá trong mùa mưa có tín hiệu ô nhiễm từ con người mạnh nhất và chắc chắn chỉ nhận chất thải từ nuôi trồng thủy sản."
+    },
+    {
+     "label": "B",
+     "text": "Tất cả các khu rừng trong cả hai mùa đều chỉ chịu ô nhiễm từ con người vì tỉ lệ FC/FS luôn lớn hơn không."
+    },
+    {
+     "label": "C",
+     "text": "Khu rừng trồng trong mùa khô có tỉ lệ FC/FS cao nhất, phù hợp với khả năng có tín hiệu ô nhiễm từ con người rõ hơn, nhưng chưa đủ để xác định chính xác lượng chất thải hay khẳng định quan hệ nhân quả."
+    },
+    {
+     "label": "D",
+     "text": "Khu rừng ít chịu tác động trong mùa mưa có tỉ lệ FC/FS thấp nhất nên chắc chắn không tồn tại bất kì nguồn ô nhiễm nào."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "drag",
+   "text": "Sử dụng công thức tính tỉ lệ coliform còn lại sau năm ngày trong phần ngữ liệu. Tính tỉ lệ trung bình của ba dạng rừng ở từng mùa, sau đó xác định tỉ số giữa hai giá trị trung bình.\nTỉ lệ coliform còn lại trung bình trong mùa khô là [[1]]; trong mùa mưa là [[2]]. Tỉ số giữa tỉ lệ trung bình mùa mưa và mùa khô xấp xỉ [[3]].",
+   "code": "DRIVE50DE01KHOAHOC-Q39",
+   "passage": "[Sinh học — Ngữ liệu 02] Ô NHIỄM THEO MÙA VÀ SỰ SUY GIẢM VI KHUẨN CHỈ THỊ TRONG HỆ SINH THÁI RỪNG NGẬP MẶN XUÂN THỦY\nRừng ngập mặn là hệ sinh thái chuyển tiếp giữa môi trường nước ngọt và nước biển, có vai trò quan trọng trong việc duy trì đa dạng sinh học, bảo vệ bờ biển và cung cấp nơi cư trú cho nhiều loài sinh vật. Tuy nhiên, hệ sinh thái này có thể tiếp nhận chất ô nhiễm từ hoạt động sinh hoạt, trồng trọt, chăn nuôi, nuôi trồng thủy sản và các nguồn nước từ thượng nguồn. Tại Vườn quốc gia Xuân Thủy, ảnh hưởng của các nguồn ô nhiễm có thể thay đổi theo mùa, do sự biến động của lượng nước, thủy triều và hoạt động của con người.\nMột nghiên cứu được công bố trên tạp chí Journal of Water and Health đã sử dụng nhóm vi khuẩn chỉ thị ô nhiễm có nguồn gốc từ phân, gọi chung là FIB, để đánh giá chất lượng nước tại khu vực rừng ngập mặn Xuân Thủy. Những chỉ thị được xem xét bao gồm coliform, trực khuẩn đường ruột và Escherichia coli. Đây là các chỉ số giúp nhận diện nguy cơ ô nhiễm phân trong môi trường thủy sinh, nhưng không đồng nghĩa với việc tất cả các vi khuẩn được phát hiện đều là tác nhân gây bệnh.\nTrong nghiên cứu, các nhà khoa học lấy mẫu tại ba dạng khu vực rừng ngập mặn: khu rừng phát triển tốt và ít chịu tác động của con người, khu rừng đã bị chặt phá và khu rừng trồng còn tương đối trẻ. Việc lấy mẫu được thực hiện trong cả mùa khô và mùa mưa. Kết quả cho thấy mức độ xuất hiện của các nhóm vi khuẩn chỉ thị không khác biệt rõ rệt giữa các vị trí, nhưng nồng độ coliform có sự thay đổi theo mùa. Nồng độ thường cao hơn trong mùa khô và thấp hơn trong mùa mưa. Một cách giải thích hợp lí là lượng nước tăng lên trong mùa mưa làm pha loãng vi sinh vật có trong môi trường.\nCác nhà nghiên cứu còn sử dụng tỉ lệ FC/FS, tức tỉ lệ giữa vi khuẩn coliform trong phân và vi khuẩn liên cầu trong phân, để hỗ trợ nhận diện nguồn ô nhiễm. Tỉ lệ này cao nhất tại khu rừng trồng trong mùa khô, gợi ý sự tích lũy nguồn ô nhiễm có liên quan đến con người. Trong mùa mưa, nguồn chỉ thị tự nhiên từ chim di cư có vai trò đáng chú ý; số lượng chim tại khu vực có thể lên tới hàng chục nghìn cá thể. Tại các khu rừng bị chặt phá, chất thải từ gia cầm, vật nuôi và hoạt động nuôi trồng thủy sản cũng là những nguồn ô nhiễm cần được xem xét.\nMột phát hiện quan trọng khác là số lượng coliform giảm trong cả hai mùa sau thời gian tồn tại trong nước biển, nhưng tốc độ suy giảm trong mùa khô nhanh hơn mùa mưa. Điều này cho thấy nồng độ ban đầu và khả năng tồn tại của vi sinh vật là hai yếu tố khác nhau. Việc nồng độ thấp tại một thời điểm không nhất thiết chứng minh nguồn phát thải đã giảm. Để kiểm tra cách diễn giải dữ liệu, xét một bộ số liệu mô phỏng dưới đây, trong đó nồng độ được đo ngay thời điểm ban đầu và sau năm ngày theo dõi tại ba dạng rừng. Các giá trị được thiết kế để minh họa sự khác biệt giữa nồng độ ban đầu, tỉ lệ vi khuẩn còn lại, tốc độ suy giảm và chỉ thị nguồn ô nhiễm. Không được suy luận quan hệ nhân quả chỉ từ sự khác biệt giữa hai mùa.\n[Bảng 2. Dữ liệu giả định về nồng độ coliform và tỉ lệ FC/FS tại ba dạng rừng ngập mặn trong hai mùa (trạng thái rừng — mùa: nồng độ ban đầu C0 (10³ CFU/100 mL) / nồng độ sau 5 ngày C5 (10³ CFU/100 mL) / tỉ lệ FC/FS): Rừng ít tác động — Khô: 120 / 12 / 1,1; Rừng ít tác động — Mưa: 60 / 18 / 0,6; Rừng bị chặt phá — Khô: 150 / 30 / 1,3; Rừng bị chặt phá — Mưa: 75 / 30 / 0,7; Rừng trồng — Khô: 130 / 13 / 2,0; Rừng trồng — Mưa: 65 / 26 / 0,8.]\nS = (C5/C0) × 100%, trong đó S là tỉ lệ nồng độ vi khuẩn còn lại sau năm ngày so với thời điểm ban đầu. Khi so sánh trung bình giữa các dạng rừng, mỗi dạng rừng được tính trọng số như nhau.\nNguồn tham khảo: Tia Sáng: “Ô nhiễm tác động đến rừng ngập mặn vườn quốc gia Xuân Thủy theo mùa” (25/7/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "13,3%",
+    "36,7%",
+    "2,75",
+    "23,3%",
+    "0,36",
+    "3,00"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà nghiên cứu muốn so sánh tổng nồng độ coliform còn lại sau năm ngày tại ba dạng rừng giữa hai mùa. Nhà nghiên cứu cộng các giá trị C5 của ba dạng rừng trong từng mùa, đồng thời cộng các giá trị C0 tương ứng để kiểm tra ảnh hưởng của sự khác biệt về nồng độ ban đầu. Kết luận nào sau đây chính xác nhất?",
+   "code": "DRIVE50DE01KHOAHOC-Q40",
+   "passage": "[Sinh học — Ngữ liệu 02] Ô NHIỄM THEO MÙA VÀ SỰ SUY GIẢM VI KHUẨN CHỈ THỊ TRONG HỆ SINH THÁI RỪNG NGẬP MẶN XUÂN THỦY\nRừng ngập mặn là hệ sinh thái chuyển tiếp giữa môi trường nước ngọt và nước biển, có vai trò quan trọng trong việc duy trì đa dạng sinh học, bảo vệ bờ biển và cung cấp nơi cư trú cho nhiều loài sinh vật. Tuy nhiên, hệ sinh thái này có thể tiếp nhận chất ô nhiễm từ hoạt động sinh hoạt, trồng trọt, chăn nuôi, nuôi trồng thủy sản và các nguồn nước từ thượng nguồn. Tại Vườn quốc gia Xuân Thủy, ảnh hưởng của các nguồn ô nhiễm có thể thay đổi theo mùa, do sự biến động của lượng nước, thủy triều và hoạt động của con người.\nMột nghiên cứu được công bố trên tạp chí Journal of Water and Health đã sử dụng nhóm vi khuẩn chỉ thị ô nhiễm có nguồn gốc từ phân, gọi chung là FIB, để đánh giá chất lượng nước tại khu vực rừng ngập mặn Xuân Thủy. Những chỉ thị được xem xét bao gồm coliform, trực khuẩn đường ruột và Escherichia coli. Đây là các chỉ số giúp nhận diện nguy cơ ô nhiễm phân trong môi trường thủy sinh, nhưng không đồng nghĩa với việc tất cả các vi khuẩn được phát hiện đều là tác nhân gây bệnh.\nTrong nghiên cứu, các nhà khoa học lấy mẫu tại ba dạng khu vực rừng ngập mặn: khu rừng phát triển tốt và ít chịu tác động của con người, khu rừng đã bị chặt phá và khu rừng trồng còn tương đối trẻ. Việc lấy mẫu được thực hiện trong cả mùa khô và mùa mưa. Kết quả cho thấy mức độ xuất hiện của các nhóm vi khuẩn chỉ thị không khác biệt rõ rệt giữa các vị trí, nhưng nồng độ coliform có sự thay đổi theo mùa. Nồng độ thường cao hơn trong mùa khô và thấp hơn trong mùa mưa. Một cách giải thích hợp lí là lượng nước tăng lên trong mùa mưa làm pha loãng vi sinh vật có trong môi trường.\nCác nhà nghiên cứu còn sử dụng tỉ lệ FC/FS, tức tỉ lệ giữa vi khuẩn coliform trong phân và vi khuẩn liên cầu trong phân, để hỗ trợ nhận diện nguồn ô nhiễm. Tỉ lệ này cao nhất tại khu rừng trồng trong mùa khô, gợi ý sự tích lũy nguồn ô nhiễm có liên quan đến con người. Trong mùa mưa, nguồn chỉ thị tự nhiên từ chim di cư có vai trò đáng chú ý; số lượng chim tại khu vực có thể lên tới hàng chục nghìn cá thể. Tại các khu rừng bị chặt phá, chất thải từ gia cầm, vật nuôi và hoạt động nuôi trồng thủy sản cũng là những nguồn ô nhiễm cần được xem xét.\nMột phát hiện quan trọng khác là số lượng coliform giảm trong cả hai mùa sau thời gian tồn tại trong nước biển, nhưng tốc độ suy giảm trong mùa khô nhanh hơn mùa mưa. Điều này cho thấy nồng độ ban đầu và khả năng tồn tại của vi sinh vật là hai yếu tố khác nhau. Việc nồng độ thấp tại một thời điểm không nhất thiết chứng minh nguồn phát thải đã giảm. Để kiểm tra cách diễn giải dữ liệu, xét một bộ số liệu mô phỏng dưới đây, trong đó nồng độ được đo ngay thời điểm ban đầu và sau năm ngày theo dõi tại ba dạng rừng. Các giá trị được thiết kế để minh họa sự khác biệt giữa nồng độ ban đầu, tỉ lệ vi khuẩn còn lại, tốc độ suy giảm và chỉ thị nguồn ô nhiễm. Không được suy luận quan hệ nhân quả chỉ từ sự khác biệt giữa hai mùa.\n[Bảng 2. Dữ liệu giả định về nồng độ coliform và tỉ lệ FC/FS tại ba dạng rừng ngập mặn trong hai mùa (trạng thái rừng — mùa: nồng độ ban đầu C0 (10³ CFU/100 mL) / nồng độ sau 5 ngày C5 (10³ CFU/100 mL) / tỉ lệ FC/FS): Rừng ít tác động — Khô: 120 / 12 / 1,1; Rừng ít tác động — Mưa: 60 / 18 / 0,6; Rừng bị chặt phá — Khô: 150 / 30 / 1,3; Rừng bị chặt phá — Mưa: 75 / 30 / 0,7; Rừng trồng — Khô: 130 / 13 / 2,0; Rừng trồng — Mưa: 65 / 26 / 0,8.]\nS = (C5/C0) × 100%, trong đó S là tỉ lệ nồng độ vi khuẩn còn lại sau năm ngày so với thời điểm ban đầu. Khi so sánh trung bình giữa các dạng rừng, mỗi dạng rừng được tính trọng số như nhau.\nNguồn tham khảo: Tia Sáng: “Ô nhiễm tác động đến rừng ngập mặn vườn quốc gia Xuân Thủy theo mùa” (25/7/2022). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tổng C5 mùa khô là 55, mùa mưa là 74; tuy nhiên, mùa khô vẫn có lượng coliform còn lại cao hơn vì tổng C0 ban đầu lớn gấp đôi."
+    },
+    {
+     "label": "B",
+     "text": "Tổng C5 mùa mưa là 74, mùa khô là 55; mức chênh lệch là 19% vì hiệu số giữa hai tổng bằng 19."
+    },
+    {
+     "label": "C",
+     "text": "Tổng C5 mùa khô là 74, mùa mưa là 55; điều này chứng minh lượng mưa làm tăng khả năng sống sót của coliform."
+    },
+    {
+     "label": "D",
+     "text": "Tổng C5 mùa khô là 55, mùa mưa là 74; tổng mùa mưa cao hơn khoảng 34,5% so với mùa khô, mặc dù tổng C0 ban đầu chỉ bằng một nửa. Kết quả phù hợp với hiện tượng coliform suy giảm chậm hơn trong mùa mưa nhưng chưa đủ để xác định nguyên nhân."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de01khoahoc",
+  "short_code": "DRIVE50DE01KHOAHOC",
+  "title": "Drive TSA Đề 01 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "drag",
+    "correct": [
+     "11,79 kg",
+     "3,21 kg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "drag",
+    "correct": [
+     "8,4 mL",
+     "52,5%",
+     "3,6 mL"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": null,
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "drag",
+    "correct": [
+     "13,3%",
+     "36,7%",
+     "2,75"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Khi robot giảm tốc, gia tốc ngược hướng với vận tốc. Theo định luật II Newton, hợp lực cùng hướng với gia tốc nên ngược hướng với vận tốc. Động năng giảm và hợp lực khác không. Chọn A.",
+  "2": "Thời gian tăng tốc và giảm tốc bằng nhau: t1 = t3 = 1,5/0,75 = 2 s. Quãng đường mỗi giai đoạn này: s1 = s3 = (1/2)·1,5·2 = 1,5 m. Thời gian chuyển động đều: t2 = (27 − 2·1,5)/1,5 = 16 s. Tổng thời gian t = 2 + 16 + 2 = 20 s. Không thể lấy toàn bộ quãng đường chia cho tốc độ cực đại vì robot không chuyển động đều trong cả hành trình. Chọn B.",
+  "3": "Thời gian tăng tốc và giảm tốc đều bằng 1,2/0,6 = 2 s. Quãng đường giảm tốc s3 = 1,2²/(2·0,6) = 1,2 m. Quãng đường có lực kéo của động cơ sk = 24 − 1,2 = 22,8 m. Công cơ học của động cơ Ak = (1/2)·40·1,2² + 10·22,8 = 256,8 J. Thời gian toàn hành trình t = 2 + (24 − 2·1,2)/1,2 + 2 = 22 s. Tổng điện năng E = 256,8/0,8 + 12·22 = 585 J. Hai giá trị 321 J và 264 J chỉ tương ứng với điện năng động cơ và điện năng phụ trợ. Chọn C.",
+  "4": "a) Đúng: s1 = s3 = 1,2²/(2·0,6) = 1,2 m. b) Sai: trong giai đoạn phanh, lực cản và lực phanh cùng ngược hướng chuyển động nên Fphanh = ma − Fc = 40·0,9 − 6 = 30 N; giá trị 36 N là độ lớn hợp lực. c) Đúng: quãng đường có lực kéo là 27 − 1,5 = 25,5 m; EB = [(1/2)·40·1,5² + 8·25,5]/0,75 + 12·20 = 572 J; Ptb = 572/20 = 28,6 W. d) Sai: thời gian tăng/giảm tốc đều 2 s, quãng đường mỗi giai đoạn 1,8 m; tC = 2 + (39,6 − 3,6)/1,8 + 2 = 24 s, vượt giới hạn 22 s. Đáp án: Đ | S | Đ | S.",
+  "5": "Công thức tổng quát: t = s/v + v/a; E = [(1/2)mv² + Fc(s − v²/(2a))]/η + P0·t. Phương án A: tA = 22 s, EA = 585 J. Phương án B: tB = 20 s, EB = 572 J. Phương án C: tC = 24 s, EC = [(1/2)·40·1,8² + 6·(39,6 − 1,8)]/0,9 + 12·24 = 612 J. Phương án A vượt giới hạn điện năng; phương án C vượt cả hai giới hạn. Chỉ phương án B có thời gian không vượt 22 s và điện năng không vượt 580 J. Chọn D.",
+  "6": "Trong quá trình nóng chảy, PCM hấp thụ nhiệt để chuyển từ thể rắn sang thể lỏng. Nhiệt độ của PCM trong mô hình không đổi và bằng nhiệt độ nóng chảy. Chọn B.",
+  "7": "Nhiệt lượng làm tăng nhiệt độ PCM rắn Q1 = 10·2,4·(5 − 1) = 96 kJ. Nhiệt lượng nóng chảy hoàn toàn Q2 = 10·210 = 2100 kJ. Qmax = 96 + 2100 = 2196 kJ. Nhiệt lượng bổ sung do mở cửa là một phần nhiệt PCM phải hấp thụ, không làm tăng khả năng hấp thụ nhiệt tối đa của vật liệu. Chọn C.",
+  "8": "Nhiệt lượng PCM A có thể hấp thụ Qmax = 12·[2·(5 − 0) + 180] = 2280 kJ. Nhiệt lượng có thể tiếp nhận qua vỏ thùng Q = 2280 − 180 = 2100 kJ. Thời gian tối đa t = 2100·1000/70 = 30000 s = 8 giờ 20 phút. Cần đổi nhiệt lượng từ kilôjun sang jun và tính cả nhiệt lượng bổ sung do mở cửa. Chọn D.",
+  "9": "Thời gian kiểm tra t = 6·3600 = 21600 s. Tổng nhiệt lượng PCM hấp thụ Q = 80·21600/1000 + 240 = 1968 kJ. Nhiệt lượng cần để toàn bộ PCM rắn đạt nhiệt độ nóng chảy Q1 = 15·1,8·(5 − 2) = 81 kJ. Nhiệt lượng dùng cho nóng chảy Qnc = 1968 − 81 = 1887 kJ. Khối lượng đã nóng chảy ml = 1887/160 = 11,79375 kg ≈ 11,79 kg. Khối lượng chưa nóng chảy mr = 15 − 11,79375 ≈ 3,21 kg. Hai phương án nhiễu xuất hiện khi bỏ qua nhiệt lượng làm tăng nhiệt độ PCM rắn.",
+  "10": "Nhiệt lượng truyền qua vỏ thùng trong thời gian yêu cầu QP = 70·9·3600/1000 = 2268 kJ. Tổng nhiệt lượng PCM phải hấp thụ Q = 2268 + 180 = 2448 kJ. Khả năng hấp thụ của mỗi kilôgam PCM A q = 2·(5 − 0) + 180 = 190 kJ/kg. Gọi Δm là khối lượng cần bổ sung: 190(12 + Δm) ≥ 2448 nên Δm ≥ 2448/190 − 12 ≈ 0,8842 kg. Do khối lượng bổ sung phải là bội nguyên không âm của 0,1 kg, giá trị nhỏ nhất thỏa mãn là 0,9 kg. Chọn A.",
+  "11": "Khi tụ điện được tích điện, điện trường giữa hai bản tụ mang năng lượng. Năng lượng này có thể được giải phóng để cấp điện cho thiết bị sử dụng. Tụ điện không tự tạo năng lượng và không bảo đảm hiệu suất chuyển đổi đạt tuyệt đối. Chọn C.",
+  "12": "Điện dung tụ hiệu chuẩn C = 1000·10⁻⁶ = 10⁻³ F. Năng lượng của tụ sau hiệu chuẩn tấm C: W = (1/2)·10⁻³·14² = 0,098 J. Điện năng trung bình trên mỗi bước chân wC = 0,098/100 = 0,00098 J = 0,98 mJ. Giá trị 0,49 mJ là điện năng hữu ích trên mỗi bước chân sau khi xét tỉ lệ chuyển năng lượng. Chọn D.",
+  "13": "Năng lượng tụ hiệu chuẩn khi dùng tấm B: WB = (1/2)·10⁻³·12² = 0,072 J = 72 mJ. Điện năng hữu ích trên mỗi bước chân eB = (72/100)·0,75 = 0,54 mJ. Điện năng duy trì hoạt động nền E0 = 0,10·60 = 6 mJ. Điện năng truyền dữ liệu Etr = 3·12 = 36 mJ. Độ tăng năng lượng của tụ tích trữ ΔW = (1/2)·10·10⁻³·(3² − 2²) = 0,025 J = 25 mJ. Tổng điện năng cần Eyc = 6 + 36 + 25 = 67 mJ. Số bước chân N ≥ 67/0,54 ≈ 124,074 nên cần ít nhất 125 bước; 124 bước chỉ cho 66,96 mJ, chưa đủ. Chọn A.",
+  "14": "a) Đúng: điện năng trung bình mỗi bước chân của tấm A wA = [(1/2)·10⁻³·10²]/100 = 0,0005 J; công cơ học AA = 400·0,003 = 1,2 J, AC = 600·0,005 = 3 J; ηA = 0,0005/1,2 ≈ 0,0417%, ηC = 0,00098/3 ≈ 0,0327% nên hiệu suất tấm A lớn hơn. b) Sai: điện năng hữu ích tấm B EB = 60·0,54 = 32,4 mJ; năng lượng tối đa lấy thêm từ tụ ΔW = (1/2)·0,01·(9 − 4) = 25 mJ; sau hoạt động nền, năng lượng truyền dữ liệu là 32,4 + 25 − 6 = 51,4 mJ, 51,4/12 ≈ 4,283 nên tối đa bốn lần truyền. c) Đúng: eC = 0,98·0,5 = 0,49 mJ; EC = 100·0,49 = 49 mJ; W0 = (1/2)·0,01·2² = 20 mJ; Wf = 20 + 49 − 6 − 3·12 = 27 mJ; Uf = √(2·0,027/0,01) = √5,4 ≈ 2,32 V. d) Sai: EA = 80·0,5·0,8 = 32 mJ, EB = 32,4 mJ, chênh lệch chỉ 0,4 mJ. Đáp án: Đ | S | Đ | S.",
+  "15": "Điện năng hữu ích mỗi bước chân: eA = 0,40 mJ, eB = 0,54 mJ, eC = 0,49 mJ. Điện năng cảm biến và truyền dữ liệu Ecb = 0,1·60 + 3·12 = 42 mJ; độ tăng năng lượng tụ ΔW = 25 mJ; tổng yêu cầu Eyc = 67 mJ. Gọi x, y, z là số bước chân trên tấm A, B, C: x + y + z = 140; 40 ≤ x ≤ 140, 0 ≤ y ≤ 60, 0 ≤ z ≤ 70; 0,40x + 0,54y + 0,49z ≥ 67. Thay z = 140 − x − y được E = 68,6 − 0,09x + 0,05y ≤ 65 + 0,05y (vì x ≥ 40) nên cần y ≥ 40. Với y = 40, x = 40 thì z = 60, thỏa mãn mọi giới hạn và E = 40·0,40 + 40·0,54 + 60·0,49 = 67 mJ. Phương án 40/30/70 chỉ cho 66,5 mJ; 40/50/50 dùng tấm B nhiều hơn tối ưu; 30/30/80 vi phạm giới hạn tấm A và C. Chọn B.",
+  "16": "Ethylene có công thức phân tử C2H4 và chứa một liên kết đôi giữa hai nguyên tử carbon nên công thức cấu tạo phù hợp là CH2 = CH2. A sai vì CH₃–CH₃ là ethane (C2H6); C sai vì HC≡CH là acetylene (C2H2); D sai vì CH₃–CH₂–OH là ethanol, có chứa nguyên tử oxygen. Chọn B.",
+  "17": "a) Đúng: ethylene là hormone thực vật kích thích chín của quả có hô hấp đột biến. b) Sai: ethylene có khả năng cháy nên cần hệ thống chuyên dụng kiểm soát nồng độ. c) Đúng: tại 10 °C, mức chuyển màu khi không bổ sung ethylene là 2, khi bổ sung 10 ppm là 3. d) Sai: Bảng 1 không có dữ liệu tổ hợp ethylene 10 ppm tại 20 °C. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "18": "M(C2H5OH) = 46 g/mol; số mol ethanol ban đầu = 103,5/46 = 2,25 mol. Với hiệu suất 80%, số mol ethylene thực tế = 2,25 × 0,80 = 1,80 mol; thể tích = 1,80 × 22,4 = 40,32 L. Khối lượng xoài xử lý được = 40,32 × 20/32 = 25,2 tấn. B bỏ qua hiệu suất; C chia cho hiệu suất thay vì nhân; D dùng thể tích ethylene làm khối lượng xoài. Chọn A.",
+  "19": "Để đánh giá riêng ảnh hưởng của nồng độ ethylene cần giữ nhiệt độ không đổi. Tại 10 °C, ba mức chuyển màu tương ứng ba điều kiện ethylene là 2, 2 và 3. A thay đổi cả nhiệt độ và nồng độ; B giữ nồng độ, đổi nhiệt độ; C không có dữ liệu tổ hợp 10 ppm tại 20 °C và không thay đổi nồng độ. Chọn D.",
+  "20": "Tổng khối lượng tiêu thụ = 205 + 95 + 113 + 140 + 148 + 200 + 75 + 130 = 1106 kg. Tổng khối lượng giấm chín bằng hóa chất = 75 + 95 + 50 = 220 kg. Tỉ lệ chung = 220/1106 × 100% ≈ 19,89%. Tỉ lệ riêng: chuối 75/205 ≈ 36,59%; xoài 95/148 ≈ 64,19%; đu đủ 50/130 ≈ 38,46%; các loại còn lại 0%. Xoài cao nhất. Chọn C.",
+  "21": "Học sinh 1 cho rằng N2 phản ứng hoàn toàn với Fe, khí còn lại chủ yếu là O2. Học sinh 4 cho rằng CO2 phản ứng hoàn toàn với Fe, khí còn lại chủ yếu là O2. Học sinh 3 cho rằng khí còn lại chủ yếu là N2 nên B, C, D sai. Chọn A.",
+  "22": "a) Đúng: học sinh 1 cho rằng Fe phản ứng với N2 tạo FeN. b) Sai: học sinh 2 cho rằng chỉ một phần O2 phản ứng, học sinh 3 cho rằng gần như toàn bộ O2 phản ứng. c) Sai: học sinh 4 chỉ quy giảm thể tích cho phản ứng tiêu thụ CO2. d) Đúng: cả hai cùng cho rằng Fe phản ứng với O2 tạo Fe2O3. Kết luận: a) Đúng; b) Sai; c) Sai; d) Đúng.",
+  "23": "Thể tích ban đầu 29 mL, sau phản ứng 23 mL, độ giảm 6 mL. Phần trăm giảm = 6/29 × 100% ≈ 20,7%. A nhầm 6 mL thành phần trăm; B lấy thể tích sau phản ứng làm mẫu số (6/23 ≈ 26,1%); C là phần trăm thể tích còn lại. Chọn D.",
+  "24": "Theo học sinh 3, Fe phản ứng với O2 tạo Fe2O3: 4Fe + 3O2 → 2Fe2O3 (mỗi vế 4 nguyên tử Fe, 6 nguyên tử O). A phù hợp giả thuyết học sinh 1; C tạo FeO; D tạo Fe3O4. Chọn B.",
+  "25": "Độ giảm thể tích thí nghiệm có len thép = 29 − 23 = 6 mL; thí nghiệm đối chứng giảm 0,5 mL. Thể tích O2 tiêu thụ sau hiệu chỉnh = 6 − 0,5 = 5,5 mL. Hàm lượng oxygen = 5,5/29 × 100% ≈ 18,97%. A chưa hiệu chỉnh; B cộng sai lệch nền (6,5/29 ≈ 22,41%); D chỉ tính tỉ lệ sai lệch nền. Chọn C.",
+  "26": "a) Đúng: chưng cất khai thác khác biệt khả năng bay hơi tại áp suất xác định. b) Sai: ngưng tụ là chuyển thể hơi sang lỏng, không tạo thêm ethanol. c) Đúng: ethanol dễ bay hơi hơn nước nên sản phẩm đầu có thể giàu ethanol hơn. d) Sai: một số hỗn hợp tạo đẳng phí nên không tách hoàn toàn bằng chưng cất thông thường. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "27": "Theo Bảng 4, nhiệt độ sôi ethanol nguyên chất 78,3 °C, nước 100 °C. Nhiệt độ sôi ban đầu của dung dịch nằm trong khoảng 78,3–100 °C nên 85 °C phù hợp; 75 °C thấp hơn 78,3 °C, 113 °C và 101 °C cao hơn 100 °C. Chọn C.",
+  "28": "Thể tích ethanol nguyên chất ban đầu = 60 × 20% = 12 mL. Chế độ Q: hiệu suất danh định 75%, thể tích sản phẩm danh định 15 mL. Hiệu suất nhỏ nhất = 70% nên thể tích ethanol nhỏ nhất trong sản phẩm = 12 × 70% = 8,4 mL (1). Thể tích sản phẩm lớn nhất = 16 mL; độ cồn nhỏ nhất = 8,4/16 × 100% = 52,5% (2). Lượng ethanol lớn nhất không thu hồi = 12 − 8,4 = 3,6 mL (3). Thẻ 56,0% là độ cồn khi bỏ qua sai số thể tích sản phẩm (8,4/15).",
+  "29": "Khối lượng lý thuyết khí dầu mỏ, xăng, dầu hỏa, dầu diesel, cặn nặng lần lượt 50, 250, 150, 300, 250 kg. Hiệu suất nhỏ nhất: xăng 88%, dầu hỏa 85%, dầu diesel 92%. Khối lượng thu hồi: khí dầu mỏ 45 kg, xăng 220 kg, dầu hỏa 127,5 kg, dầu diesel 276 kg, cặn nặng 240 kg; tổng 908,5 kg. Sau kiểm tra chất lượng: xăng 209 kg, dầu hỏa 122,4 kg, dầu diesel 270,48 kg; tổng 601,88 kg. Tỉ lệ = 601,88/908,5 × 100% ≈ 66,25%. Cả bốn phương án A–D đều không bằng kết quả tính toán chính xác nên câu này chưa có đáp án (correct = null).",
+  "30": "Khối lượng tinh dầu thành phẩm nhỏ nhất = m × (p − 0,001) × (H − 0,05) × 0,95; năng lượng lớn nhất = 1,10W. Chế độ A: thành phẩm 80 × 0,011 × 0,80 × 0,95 = 0,6688 kg, năng lượng 17,6 kWh, hiệu quả 0,038 kg/kWh — không đạt (2), (5). Chế độ B: thành phẩm 100 × 0,014 × 0,75 × 0,95 = 0,9975 kg, năng lượng 22 kWh, hiệu quả ≈ 0,04534 kg/kWh, sả 100 kg, chi phí 6 — đạt cả năm điều kiện. Chế độ C: thành phẩm 1,2768 kg, năng lượng 29,7 kWh, hiệu quả ≈ 0,04299 — không đạt (1), (3), (5). Chế độ D: thành phẩm 1,292 kg, năng lượng 26,4 kWh, hiệu quả ≈ 0,04894 — không đạt (3), (4). Chỉ chế độ B thỏa mãn. Chọn B.",
+  "31": "Trình tự được bảo tồn ở nhiều loài có thể chịu áp lực chọn lọc thanh lọc vì biến đổi tại đó thường gây bất lợi cho chức năng sinh học. Sự bảo tồn không chứng minh trình tự nhất thiết mã hóa protein, không có đột biến hay tạo kiểu hình giống hệt. Chọn A.",
+  "32": "Tổng số locus bảo tồn cao = 300 + 280 + 80 = 660; tổng số locus khảo sát = 1200. Tỉ lệ = 660/1200 × 100% = 55%. Chọn B.",
+  "33": "a) Đúng: 300/400 × 100% = 75%. b) Sai: vùng mã hóa có 280 locus bảo tồn cao, ít hơn 300 của vùng điều hòa. c) Đúng: 60/300 × 100% = 20%. d) Sai: dữ liệu chỉ thể hiện mối liên quan, không chứng minh trực tiếp quyết định kích thước não. Đáp án: Đ – S – Đ – S.",
+  "34": "Tổng số locus bảo tồn cao liên quan biểu hiện gene ở mô não = 60 + 42 + 8 = 110; tổng số locus bảo tồn cao = 660. Xác suất = 110/660 × 100% ≈ 16,7%. Phương án 9,2% chia cho toàn bộ locus khảo sát; 20% chỉ là tỉ lệ trong nhóm vùng điều hòa. Chọn C.",
+  "35": "Tập hợp gồm 60 locus vùng điều hòa, 42 vùng mã hóa, 8 vùng không mã hóa khác; tổng 110. Xác suất thuộc vùng điều hòa = 60/110 × 100% ≈ 54,5%. Không dùng 300 hoặc 660 làm mẫu số vì tập hợp đã giới hạn bởi điều kiện liên quan biểu hiện gene ở mô não. Chọn D.",
+  "36": "Nồng độ ban đầu mùa khô 120, mùa mưa 60; mức giảm 60. Tỉ lệ giảm = (120 − 60)/120 × 100% = 50%. Chọn A.",
+  "37": "Mùa khô: tỉ lệ còn lại = 12/120 × 100% = 10%. Mùa mưa: 18/60 × 100% = 30%. Tỉ số = 10/30 = 1/3. Chọn B.",
+  "38": "FC/FS lớn nhất là 2,0 tại khu rừng trồng mùa khô, phù hợp tín hiệu ô nhiễm từ con người nổi bật hơn. Tuy nhiên tỉ lệ chỉ là chỉ thị gián tiếp, không xác định chính xác tổng lượng chất thải hay chứng minh nguồn duy nhất; A, B, D đều kết luận tuyệt đối vượt quá dữ liệu. Chọn C.",
+  "39": "Mùa khô: rừng ít tác động 12/120 = 10%, rừng bị chặt phá 30/150 = 20%, rừng trồng 13/130 = 10%; trung bình (10 + 20 + 10)/3 ≈ 13,3%. Mùa mưa: 18/60 = 30%, 30/75 = 40%, 26/65 = 40%; trung bình (30 + 40 + 40)/3 ≈ 36,7%. Tỉ số mùa mưa/mùa khô ≈ 36,7/13,3 ≈ 2,75. Đáp án lần lượt: 13,3%; 36,7%; 2,75.",
+  "40": "Tổng C0 mùa khô = 120 + 150 + 130 = 400, mùa mưa = 60 + 75 + 65 = 200. Tổng C5 mùa khô = 12 + 30 + 13 = 55, mùa mưa = 18 + 30 + 26 = 74. Tỉ lệ tăng mùa mưa so với mùa khô = (74 − 55)/55 × 100% ≈ 34,5% dù tổng C0 mùa mưa chỉ bằng một nửa. Điều này phù hợp coliform suy giảm chậm hơn trong mùa mưa nhưng chưa chứng minh nguyên nhân duy nhất. Chọn D."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 01 (ILP) phần Khoa học: Vật lí 15 câu + Hóa học 15 câu + Sinh học 10 câu = 40 câu, đánh số lại 1–40",
+  "khoang_cau_theo_mon": {
+   "vat_li": "Câu 1–15 (nguồn vat-ly Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn hoa-hoc Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn sinh-hoc Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/sinh-hoc/de.pdf"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_md5": {
+   "vat-ly/de.pdf": "625dc8e7fe99581c2137c23d2f56f32d",
+   "vat-ly/loi-giai.pdf": "3dc344a3f8d8c52d390fc2527b142b35",
+   "hoa-hoc/de.pdf": "2d9e22b76b7400890e545699e949475d",
+   "hoa-hoc/loi-giai.pdf": "999f2a1b9742cacf4a29e5b24431c321",
+   "sinh-hoc/de.pdf": "f458091ee4b6fb1f98b71f951aa9427a",
+   "sinh-hoc/loi-giai.pdf": "06d0321acce579a5705be1abbe83b3cc"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán đáp án với phương án/lời giải; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "cau_null": [
+   {
+    "cau": 29,
+    "mon": "Hóa học (nguồn Câu 14)",
+    "ly_do": "Lời giải nguồn tính tỉ lệ ≈ 66,25% (601,88/908,5) và ghi rõ cả bốn phương án A–D (66,53%; 64,24%; 60,19%; 68,62%) đều không bằng kết quả chính xác; không có phương án đúng nên correct = null, không bịa đáp án."
+   }
+  ],
+  "trung_lap": [],
+  "dedupe": "Đối chiếu body_ratio ≥ 0,6 với pool Khoa học 1511 câu (section=sci/kh-*) trong assets/data/tsa/ theo logic doi-chieu-trung.py: 0 câu trùng (body_ratio cao nhất 0.45: Q21 vs kh-27 Q26).",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage ([Bảng ...]/[Hình ...]); biểu đồ cột Hóa học Hình 1–4 đã render kiểm chứng, số liệu trùng các bảng tương ứng (Hình 4 giá trị danh định tính từ Bảng 7).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ loi-giai.pdf của nguồn, đã kiểm nhất quán với phương án (39/40 khớp; Câu 29 null như trên).",
+   "Ngữ liệu cụm lặp nguyên văn vào passage từng câu; đầu passage ghi môn + số ngữ liệu nguồn."
+  ]
+ }
+}

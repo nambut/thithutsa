@@ -1,0 +1,1337 @@
+{
+ "id": "drive50-de07-khoa-hoc",
+ "examId": "drive50de07khoahoc",
+ "code": "DRIVE50DE07KHOAHOC",
+ "name": "Drive TSA Đề 07 — Tư duy Khoa học (Vật lý + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 26,
+  "input": 2,
+  "tf": 6,
+  "drag": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ chế nào cho phép thiết bị đánh dấu UBL truyền thông tin mà không cần chủ động phát một sóng âm mạnh?",
+   "code": "DRIVE50DE07KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 (Vật lý) — ĐỊNH VỊ DƯỚI NƯỚC BẰNG TÁN XẠ NGƯỢC\nĐịnh vị dưới nước khó hơn nhiều so với định vị trên mặt đất vì sóng vô tuyến suy giảm mạnh khi đi qua nước. Bài báo trên Tia Sáng giới thiệu ý tưởng UBL (Underwater Backscatter Localization): trạm quan sát phát sóng âm, thiết bị đánh dấu mang vật liệu áp điện nhận năng lượng của sóng và điều chế tín hiệu phản xạ trở lại. Nhờ đó, thiết bị đánh dấu không cần tự phát âm với công suất lớn và có thể tiết kiệm năng lượng pin. Chuỗi phản xạ được mã hóa thành các tín hiệu 0 và 1 để truyền thông tin.\nTrong một hệ thống xác định cự li, trạm phát nhận lại xung phản xạ và đo tổng thời gian t. Nếu xung đi thẳng từ trạm đến vật rồi quay lại, cự li d được mô hình hóa bằng t = 2d/v + τ, với v là tốc độ âm trong nước và τ là độ trễ xử lí của hệ thống. Mô hình chỉ đáng tin cậy khi biết đúng tốc độ âm và chọn được đỉnh tín hiệu tương ứng với đường truyền trực tiếp. Sóng phản xạ thêm từ mặt nước hoặc đáy biển có thể tạo đỉnh về muộn, đôi khi mạnh hơn đỉnh trực tiếp.\nNhóm học sinh xây dựng một bộ dữ liệu mô phỏng: lấy v = 1500 m/s, đặt các mốc phản xạ cố định ở những cự li đã biết và ghi thời điểm của đỉnh về sớm nhất (Bảng 1). Ở phép đo với mốc cách trạm 90 m, máy còn nhận đỉnh thứ hai sau đỉnh đầu 32 ms. Khi suy ra vị trí từ hai trạm, hai khoảng cách đến trạm được xác định độc lập; riêng hoành độ của vật trên hệ trục đi qua hai trạm có thể xác định dù vật ở phía nào của trục.\n[Bảng 1. Dữ liệu hiệu chuẩn mô phỏng tại tốc độ âm không đổi — Cự li mốc d (m): 30; 60; 90; 120. Thời điểm đỉnh trực tiếp t (ms): 44; 84; 124; 164. Đỉnh vọng thứ hai t_v (ms): 76; 116; 156; 196.]\n[Hình 1. Đồ thị thời gian ghi nhận (ms) theo cự li mốc (m): đường đỉnh trực tiếp qua các điểm (30; 44), (60; 84), (90; 124), (120; 164); đường đỉnh vọng đến muộn qua (30; 76), (60; 116), (90; 156), (120; 196).]\nDữ liệu trong Bảng 1 và Hình 1 do tác giả đề xây dựng; không phải kết quả đo được công bố trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phát xạ sóng vô tuyến xuyên qua nước."
+    },
+    {
+     "label": "B",
+     "text": "Điều khiển sự phản xạ của sóng âm do trạm phát gửi tới."
+    },
+    {
+     "label": "C",
+     "text": "Tăng tốc độ truyền âm bằng cách nén nước."
+    },
+    {
+     "label": "D",
+     "text": "Biến sóng âm thành ánh sáng để truyền về trạm."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Độ trễ xử lí τ của hệ thống bằng bao nhiêu theo Bảng 1?",
+   "code": "DRIVE50DE07KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 (Vật lý) — ĐỊNH VỊ DƯỚI NƯỚC BẰNG TÁN XẠ NGƯỢC\nĐịnh vị dưới nước khó hơn nhiều so với định vị trên mặt đất vì sóng vô tuyến suy giảm mạnh khi đi qua nước. Bài báo trên Tia Sáng giới thiệu ý tưởng UBL (Underwater Backscatter Localization): trạm quan sát phát sóng âm, thiết bị đánh dấu mang vật liệu áp điện nhận năng lượng của sóng và điều chế tín hiệu phản xạ trở lại. Nhờ đó, thiết bị đánh dấu không cần tự phát âm với công suất lớn và có thể tiết kiệm năng lượng pin. Chuỗi phản xạ được mã hóa thành các tín hiệu 0 và 1 để truyền thông tin.\nTrong một hệ thống xác định cự li, trạm phát nhận lại xung phản xạ và đo tổng thời gian t. Nếu xung đi thẳng từ trạm đến vật rồi quay lại, cự li d được mô hình hóa bằng t = 2d/v + τ, với v là tốc độ âm trong nước và τ là độ trễ xử lí của hệ thống. Mô hình chỉ đáng tin cậy khi biết đúng tốc độ âm và chọn được đỉnh tín hiệu tương ứng với đường truyền trực tiếp. Sóng phản xạ thêm từ mặt nước hoặc đáy biển có thể tạo đỉnh về muộn, đôi khi mạnh hơn đỉnh trực tiếp.\nNhóm học sinh xây dựng một bộ dữ liệu mô phỏng: lấy v = 1500 m/s, đặt các mốc phản xạ cố định ở những cự li đã biết và ghi thời điểm của đỉnh về sớm nhất (Bảng 1). Ở phép đo với mốc cách trạm 90 m, máy còn nhận đỉnh thứ hai sau đỉnh đầu 32 ms. Khi suy ra vị trí từ hai trạm, hai khoảng cách đến trạm được xác định độc lập; riêng hoành độ của vật trên hệ trục đi qua hai trạm có thể xác định dù vật ở phía nào của trục.\n[Bảng 1. Dữ liệu hiệu chuẩn mô phỏng tại tốc độ âm không đổi — Cự li mốc d (m): 30; 60; 90; 120. Thời điểm đỉnh trực tiếp t (ms): 44; 84; 124; 164. Đỉnh vọng thứ hai t_v (ms): 76; 116; 156; 196.]\n[Hình 1. Đồ thị thời gian ghi nhận (ms) theo cự li mốc (m): đường đỉnh trực tiếp qua các điểm (30; 44), (60; 84), (90; 124), (120; 164); đường đỉnh vọng đến muộn qua (30; 76), (60; 116), (90; 156), (120; 196).]\nDữ liệu trong Bảng 1 và Hình 1 do tác giả đề xây dựng; không phải kết quả đo được công bố trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0 ms."
+    },
+    {
+     "label": "B",
+     "text": "4 ms."
+    },
+    {
+     "label": "C",
+     "text": "20 ms."
+    },
+    {
+     "label": "D",
+     "text": "44 ms."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "input",
+   "text": "Trong một phép đo khác, trạm nhận đỉnh trực tiếp sau 104 ms. Giữ nguyên giá trị v và τ đã hiệu chuẩn. Điền cự li của thiết bị đánh dấu theo mét.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE07KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 (Vật lý) — ĐỊNH VỊ DƯỚI NƯỚC BẰNG TÁN XẠ NGƯỢC\nĐịnh vị dưới nước khó hơn nhiều so với định vị trên mặt đất vì sóng vô tuyến suy giảm mạnh khi đi qua nước. Bài báo trên Tia Sáng giới thiệu ý tưởng UBL (Underwater Backscatter Localization): trạm quan sát phát sóng âm, thiết bị đánh dấu mang vật liệu áp điện nhận năng lượng của sóng và điều chế tín hiệu phản xạ trở lại. Nhờ đó, thiết bị đánh dấu không cần tự phát âm với công suất lớn và có thể tiết kiệm năng lượng pin. Chuỗi phản xạ được mã hóa thành các tín hiệu 0 và 1 để truyền thông tin.\nTrong một hệ thống xác định cự li, trạm phát nhận lại xung phản xạ và đo tổng thời gian t. Nếu xung đi thẳng từ trạm đến vật rồi quay lại, cự li d được mô hình hóa bằng t = 2d/v + τ, với v là tốc độ âm trong nước và τ là độ trễ xử lí của hệ thống. Mô hình chỉ đáng tin cậy khi biết đúng tốc độ âm và chọn được đỉnh tín hiệu tương ứng với đường truyền trực tiếp. Sóng phản xạ thêm từ mặt nước hoặc đáy biển có thể tạo đỉnh về muộn, đôi khi mạnh hơn đỉnh trực tiếp.\nNhóm học sinh xây dựng một bộ dữ liệu mô phỏng: lấy v = 1500 m/s, đặt các mốc phản xạ cố định ở những cự li đã biết và ghi thời điểm của đỉnh về sớm nhất (Bảng 1). Ở phép đo với mốc cách trạm 90 m, máy còn nhận đỉnh thứ hai sau đỉnh đầu 32 ms. Khi suy ra vị trí từ hai trạm, hai khoảng cách đến trạm được xác định độc lập; riêng hoành độ của vật trên hệ trục đi qua hai trạm có thể xác định dù vật ở phía nào của trục.\n[Bảng 1. Dữ liệu hiệu chuẩn mô phỏng tại tốc độ âm không đổi — Cự li mốc d (m): 30; 60; 90; 120. Thời điểm đỉnh trực tiếp t (ms): 44; 84; 124; 164. Đỉnh vọng thứ hai t_v (ms): 76; 116; 156; 196.]\n[Hình 1. Đồ thị thời gian ghi nhận (ms) theo cự li mốc (m): đường đỉnh trực tiếp qua các điểm (30; 44), (60; 84), (90; 124), (120; 164); đường đỉnh vọng đến muộn qua (30; 76), (60; 116), (90; 156), (120; 196).]\nDữ liệu trong Bảng 1 và Hình 1 do tác giả đề xây dựng; không phải kết quả đo được công bố trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "tf",
+   "text": "Đánh giá tính đúng/sai của từng nhận định sau trong phạm vi mô hình và Bảng 1:",
+   "code": "DRIVE50DE07KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 (Vật lý) — ĐỊNH VỊ DƯỚI NƯỚC BẰNG TÁN XẠ NGƯỢC\nĐịnh vị dưới nước khó hơn nhiều so với định vị trên mặt đất vì sóng vô tuyến suy giảm mạnh khi đi qua nước. Bài báo trên Tia Sáng giới thiệu ý tưởng UBL (Underwater Backscatter Localization): trạm quan sát phát sóng âm, thiết bị đánh dấu mang vật liệu áp điện nhận năng lượng của sóng và điều chế tín hiệu phản xạ trở lại. Nhờ đó, thiết bị đánh dấu không cần tự phát âm với công suất lớn và có thể tiết kiệm năng lượng pin. Chuỗi phản xạ được mã hóa thành các tín hiệu 0 và 1 để truyền thông tin.\nTrong một hệ thống xác định cự li, trạm phát nhận lại xung phản xạ và đo tổng thời gian t. Nếu xung đi thẳng từ trạm đến vật rồi quay lại, cự li d được mô hình hóa bằng t = 2d/v + τ, với v là tốc độ âm trong nước và τ là độ trễ xử lí của hệ thống. Mô hình chỉ đáng tin cậy khi biết đúng tốc độ âm và chọn được đỉnh tín hiệu tương ứng với đường truyền trực tiếp. Sóng phản xạ thêm từ mặt nước hoặc đáy biển có thể tạo đỉnh về muộn, đôi khi mạnh hơn đỉnh trực tiếp.\nNhóm học sinh xây dựng một bộ dữ liệu mô phỏng: lấy v = 1500 m/s, đặt các mốc phản xạ cố định ở những cự li đã biết và ghi thời điểm của đỉnh về sớm nhất (Bảng 1). Ở phép đo với mốc cách trạm 90 m, máy còn nhận đỉnh thứ hai sau đỉnh đầu 32 ms. Khi suy ra vị trí từ hai trạm, hai khoảng cách đến trạm được xác định độc lập; riêng hoành độ của vật trên hệ trục đi qua hai trạm có thể xác định dù vật ở phía nào của trục.\n[Bảng 1. Dữ liệu hiệu chuẩn mô phỏng tại tốc độ âm không đổi — Cự li mốc d (m): 30; 60; 90; 120. Thời điểm đỉnh trực tiếp t (ms): 44; 84; 124; 164. Đỉnh vọng thứ hai t_v (ms): 76; 116; 156; 196.]\n[Hình 1. Đồ thị thời gian ghi nhận (ms) theo cự li mốc (m): đường đỉnh trực tiếp qua các điểm (30; 44), (60; 84), (90; 124), (120; 164); đường đỉnh vọng đến muộn qua (30; 76), (60; 116), (90; 156), (120; 196).]\nDữ liệu trong Bảng 1 và Hình 1 do tác giả đề xây dựng; không phải kết quả đo được công bố trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Nếu bỏ qua τ, cự li tính từ đỉnh trực tiếp 124 ms sẽ lớn hơn cự li thật 3 m."
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai trạm A và B nằm trên trục Ox, với A(0; 0) và B(120; 0) (đơn vị mét). Trong cùng lần đo, đỉnh trực tiếp tại A và B lần lượt tới sau 124 ms và 84 ms. Lấy v = 1500 m/s, τ = 4 ms. Hoành độ x của thiết bị đánh dấu là bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 (Vật lý) — ĐỊNH VỊ DƯỚI NƯỚC BẰNG TÁN XẠ NGƯỢC\nĐịnh vị dưới nước khó hơn nhiều so với định vị trên mặt đất vì sóng vô tuyến suy giảm mạnh khi đi qua nước. Bài báo trên Tia Sáng giới thiệu ý tưởng UBL (Underwater Backscatter Localization): trạm quan sát phát sóng âm, thiết bị đánh dấu mang vật liệu áp điện nhận năng lượng của sóng và điều chế tín hiệu phản xạ trở lại. Nhờ đó, thiết bị đánh dấu không cần tự phát âm với công suất lớn và có thể tiết kiệm năng lượng pin. Chuỗi phản xạ được mã hóa thành các tín hiệu 0 và 1 để truyền thông tin.\nTrong một hệ thống xác định cự li, trạm phát nhận lại xung phản xạ và đo tổng thời gian t. Nếu xung đi thẳng từ trạm đến vật rồi quay lại, cự li d được mô hình hóa bằng t = 2d/v + τ, với v là tốc độ âm trong nước và τ là độ trễ xử lí của hệ thống. Mô hình chỉ đáng tin cậy khi biết đúng tốc độ âm và chọn được đỉnh tín hiệu tương ứng với đường truyền trực tiếp. Sóng phản xạ thêm từ mặt nước hoặc đáy biển có thể tạo đỉnh về muộn, đôi khi mạnh hơn đỉnh trực tiếp.\nNhóm học sinh xây dựng một bộ dữ liệu mô phỏng: lấy v = 1500 m/s, đặt các mốc phản xạ cố định ở những cự li đã biết và ghi thời điểm của đỉnh về sớm nhất (Bảng 1). Ở phép đo với mốc cách trạm 90 m, máy còn nhận đỉnh thứ hai sau đỉnh đầu 32 ms. Khi suy ra vị trí từ hai trạm, hai khoảng cách đến trạm được xác định độc lập; riêng hoành độ của vật trên hệ trục đi qua hai trạm có thể xác định dù vật ở phía nào của trục.\n[Bảng 1. Dữ liệu hiệu chuẩn mô phỏng tại tốc độ âm không đổi — Cự li mốc d (m): 30; 60; 90; 120. Thời điểm đỉnh trực tiếp t (ms): 44; 84; 124; 164. Đỉnh vọng thứ hai t_v (ms): 76; 116; 156; 196.]\n[Hình 1. Đồ thị thời gian ghi nhận (ms) theo cự li mốc (m): đường đỉnh trực tiếp qua các điểm (30; 44), (60; 84), (90; 124), (120; 164); đường đỉnh vọng đến muộn qua (30; 76), (60; 116), (90; 156), (120; 196).]\nDữ liệu trong Bảng 1 và Hình 1 do tác giả đề xây dựng; không phải kết quả đo được công bố trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "60 m."
+    },
+    {
+     "label": "B",
+     "text": "78,75 m."
+    },
+    {
+     "label": "C",
+     "text": "90 m."
+    },
+    {
+     "label": "D",
+     "text": "101,25 m."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Đối với hai tấm đồng nhất có cùng diện tích, bề dày và chênh lệch nhiệt độ, điều kiện nào giúp công suất nhiệt truyền qua tấm nhỏ hơn?",
+   "code": "DRIVE50DE07KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 (Vật lý) — VẬT LIỆU AEROGEL TỪ TRO BAY: CÁCH NHIỆT VÀ TIÊU ÂM\nTro bay là một dạng chất thải hạt mịn từ quá trình đốt than. Bài báo của Tia Sáng giới thiệu nghiên cứu sử dụng tro bay và sợi PET tái chế để chế tạo vật liệu aerogel composite rất nhẹ, có nhiều lỗ rỗng và có khả năng cách nhiệt, hấp thụ âm. Theo bài báo, các mẫu vật liệu thử nghiệm có độ dẫn nhiệt tương đối thấp, khoảng 0,034 đến 0,039 W/(m·K); khả năng hấp thụ âm thay đổi theo tần số. Kết quả này gợi mở ứng dụng trong các tấm ốp tường hoặc trần, nhưng việc lựa chọn vật liệu phải xét nhiều chỉ tiêu cùng lúc.\nĐể học sinh đánh giá một thiết kế, nhóm xây dựng một nghiên cứu mô phỏng với bốn mẫu A, B, C, D, thay đổi tỉ lệ chất gia cường. Mỗi mẫu có độ dẫn nhiệt k, hệ số hấp thụ âm α tại cùng tần số và giới hạn chịu nén σ như Bảng 2. Hệ số α cho biết tỉ phần năng lượng âm tới bị hấp thụ trong phép thử đã quy ước, với 0 ≤ α ≤ 1. Trong điều kiện ổn định, công suất nhiệt truyền qua một tấm đồng nhất được xấp xỉ bằng P = kAΔT/L; ở đây A là diện tích, L là bề dày và ΔT là độ chênh nhiệt độ hai mặt.\nNếu ghép hai lớp có diện tích bằng nhau và tiếp xúc nhiệt hoàn hảo, điện trở nhiệt các lớp cộng lại: L/k_eq = L1/k1 + L2/k2, với L = L1 + L2. Riêng với âm, đề giả định một mô hình tối giản: tỉ lệ năng lượng âm còn lại sau lớp thứ nhất tiếp tục đi qua lớp thứ hai, bỏ qua phản xạ qua lại; khi ấy α_ghép = 1 − (1 − α1)(1 − α2). Hai công thức này không cho biết độ bền chịu nén của tấm ghép, vì tính chất cơ học còn phụ thuộc liên kết giữa các lớp.\n[Bảng 2. Số liệu thí nghiệm mô phỏng với bốn mẫu aerogel — Mẫu A: tỉ lệ gia cường 0%, k = 0,034 W/(m·K), α = 0,45, σ = 80 kPa. Mẫu B: 5%, k = 0,036, α = 0,70, σ = 130 kPa. Mẫu C: 10%, k = 0,039, α = 0,85, σ = 200 kPa. Mẫu D: 15%, k = 0,045, α = 0,92, σ = 250 kPa.]\n[Hình 2. Hai biểu đồ cột theo mẫu A–D: độ dẫn nhiệt k (W/(m·K)) tăng dần 0,034; 0,036; 0,039; 0,045 và hệ số hấp thụ âm tăng dần 0,45; 0,70; 0,85; 0,92.]\nCác giá trị A–D trong Bảng 2 và Hình 2 là số liệu mô phỏng để luyện tư duy; không phải bảng số liệu nguyên bản trong bài Tia Sáng.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Độ dẫn nhiệt k lớn hơn."
+    },
+    {
+     "label": "B",
+     "text": "Độ dẫn nhiệt k nhỏ hơn."
+    },
+    {
+     "label": "C",
+     "text": "Hệ số hấp thụ âm α lớn hơn."
+    },
+    {
+     "label": "D",
+     "text": "Giới hạn chịu nén σ lớn hơn."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả ba thẻ công thức/đại lượng phù hợp vào các chỗ trống (mỗi thẻ chỉ dùng một lần):\n1. Công suất nhiệt qua một lớp tấm đồng nhất: [[1]]\n2. Tỉ phần năng lượng âm tới bị hấp thụ: [[2]]\n3. Chỉ tiêu đánh giá khả năng chịu tải nén: [[3]]",
+   "code": "DRIVE50DE07KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 (Vật lý) — VẬT LIỆU AEROGEL TỪ TRO BAY: CÁCH NHIỆT VÀ TIÊU ÂM\nTro bay là một dạng chất thải hạt mịn từ quá trình đốt than. Bài báo của Tia Sáng giới thiệu nghiên cứu sử dụng tro bay và sợi PET tái chế để chế tạo vật liệu aerogel composite rất nhẹ, có nhiều lỗ rỗng và có khả năng cách nhiệt, hấp thụ âm. Theo bài báo, các mẫu vật liệu thử nghiệm có độ dẫn nhiệt tương đối thấp, khoảng 0,034 đến 0,039 W/(m·K); khả năng hấp thụ âm thay đổi theo tần số. Kết quả này gợi mở ứng dụng trong các tấm ốp tường hoặc trần, nhưng việc lựa chọn vật liệu phải xét nhiều chỉ tiêu cùng lúc.\nĐể học sinh đánh giá một thiết kế, nhóm xây dựng một nghiên cứu mô phỏng với bốn mẫu A, B, C, D, thay đổi tỉ lệ chất gia cường. Mỗi mẫu có độ dẫn nhiệt k, hệ số hấp thụ âm α tại cùng tần số và giới hạn chịu nén σ như Bảng 2. Hệ số α cho biết tỉ phần năng lượng âm tới bị hấp thụ trong phép thử đã quy ước, với 0 ≤ α ≤ 1. Trong điều kiện ổn định, công suất nhiệt truyền qua một tấm đồng nhất được xấp xỉ bằng P = kAΔT/L; ở đây A là diện tích, L là bề dày và ΔT là độ chênh nhiệt độ hai mặt.\nNếu ghép hai lớp có diện tích bằng nhau và tiếp xúc nhiệt hoàn hảo, điện trở nhiệt các lớp cộng lại: L/k_eq = L1/k1 + L2/k2, với L = L1 + L2. Riêng với âm, đề giả định một mô hình tối giản: tỉ lệ năng lượng âm còn lại sau lớp thứ nhất tiếp tục đi qua lớp thứ hai, bỏ qua phản xạ qua lại; khi ấy α_ghép = 1 − (1 − α1)(1 − α2). Hai công thức này không cho biết độ bền chịu nén của tấm ghép, vì tính chất cơ học còn phụ thuộc liên kết giữa các lớp.\n[Bảng 2. Số liệu thí nghiệm mô phỏng với bốn mẫu aerogel — Mẫu A: tỉ lệ gia cường 0%, k = 0,034 W/(m·K), α = 0,45, σ = 80 kPa. Mẫu B: 5%, k = 0,036, α = 0,70, σ = 130 kPa. Mẫu C: 10%, k = 0,039, α = 0,85, σ = 200 kPa. Mẫu D: 15%, k = 0,045, α = 0,92, σ = 250 kPa.]\n[Hình 2. Hai biểu đồ cột theo mẫu A–D: độ dẫn nhiệt k (W/(m·K)) tăng dần 0,034; 0,036; 0,039; 0,045 và hệ số hấp thụ âm tăng dần 0,45; 0,70; 0,85; 0,92.]\nCác giá trị A–D trong Bảng 2 và Hình 2 là số liệu mô phỏng để luyện tư duy; không phải bảng số liệu nguyên bản trong bài Tia Sáng.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "A. P = kAΔT/L",
+    "B. α",
+    "C. σ",
+    "D. Q = It"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Một tấm mẫu B có diện tích 0,50 m², bề dày 2,0 cm. Giữ độ chênh nhiệt độ hai mặt bằng 20 K. Công suất nhiệt truyền qua tấm bằng bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 (Vật lý) — VẬT LIỆU AEROGEL TỪ TRO BAY: CÁCH NHIỆT VÀ TIÊU ÂM\nTro bay là một dạng chất thải hạt mịn từ quá trình đốt than. Bài báo của Tia Sáng giới thiệu nghiên cứu sử dụng tro bay và sợi PET tái chế để chế tạo vật liệu aerogel composite rất nhẹ, có nhiều lỗ rỗng và có khả năng cách nhiệt, hấp thụ âm. Theo bài báo, các mẫu vật liệu thử nghiệm có độ dẫn nhiệt tương đối thấp, khoảng 0,034 đến 0,039 W/(m·K); khả năng hấp thụ âm thay đổi theo tần số. Kết quả này gợi mở ứng dụng trong các tấm ốp tường hoặc trần, nhưng việc lựa chọn vật liệu phải xét nhiều chỉ tiêu cùng lúc.\nĐể học sinh đánh giá một thiết kế, nhóm xây dựng một nghiên cứu mô phỏng với bốn mẫu A, B, C, D, thay đổi tỉ lệ chất gia cường. Mỗi mẫu có độ dẫn nhiệt k, hệ số hấp thụ âm α tại cùng tần số và giới hạn chịu nén σ như Bảng 2. Hệ số α cho biết tỉ phần năng lượng âm tới bị hấp thụ trong phép thử đã quy ước, với 0 ≤ α ≤ 1. Trong điều kiện ổn định, công suất nhiệt truyền qua một tấm đồng nhất được xấp xỉ bằng P = kAΔT/L; ở đây A là diện tích, L là bề dày và ΔT là độ chênh nhiệt độ hai mặt.\nNếu ghép hai lớp có diện tích bằng nhau và tiếp xúc nhiệt hoàn hảo, điện trở nhiệt các lớp cộng lại: L/k_eq = L1/k1 + L2/k2, với L = L1 + L2. Riêng với âm, đề giả định một mô hình tối giản: tỉ lệ năng lượng âm còn lại sau lớp thứ nhất tiếp tục đi qua lớp thứ hai, bỏ qua phản xạ qua lại; khi ấy α_ghép = 1 − (1 − α1)(1 − α2). Hai công thức này không cho biết độ bền chịu nén của tấm ghép, vì tính chất cơ học còn phụ thuộc liên kết giữa các lớp.\n[Bảng 2. Số liệu thí nghiệm mô phỏng với bốn mẫu aerogel — Mẫu A: tỉ lệ gia cường 0%, k = 0,034 W/(m·K), α = 0,45, σ = 80 kPa. Mẫu B: 5%, k = 0,036, α = 0,70, σ = 130 kPa. Mẫu C: 10%, k = 0,039, α = 0,85, σ = 200 kPa. Mẫu D: 15%, k = 0,045, α = 0,92, σ = 250 kPa.]\n[Hình 2. Hai biểu đồ cột theo mẫu A–D: độ dẫn nhiệt k (W/(m·K)) tăng dần 0,034; 0,036; 0,039; 0,045 và hệ số hấp thụ âm tăng dần 0,45; 0,70; 0,85; 0,92.]\nCác giá trị A–D trong Bảng 2 và Hình 2 là số liệu mô phỏng để luyện tư duy; không phải bảng số liệu nguyên bản trong bài Tia Sáng.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "9 W."
+    },
+    {
+     "label": "B",
+     "text": "18 W."
+    },
+    {
+     "label": "C",
+     "text": "36 W."
+    },
+    {
+     "label": "D",
+     "text": "180 W."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Ghép một lớp A dày 1,0 cm với một lớp D dày 1,0 cm theo đúng các mô hình đã cho. Cặp giá trị gần đúng (k_eq, α_ghép) nào là đúng?",
+   "code": "DRIVE50DE07KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 (Vật lý) — VẬT LIỆU AEROGEL TỪ TRO BAY: CÁCH NHIỆT VÀ TIÊU ÂM\nTro bay là một dạng chất thải hạt mịn từ quá trình đốt than. Bài báo của Tia Sáng giới thiệu nghiên cứu sử dụng tro bay và sợi PET tái chế để chế tạo vật liệu aerogel composite rất nhẹ, có nhiều lỗ rỗng và có khả năng cách nhiệt, hấp thụ âm. Theo bài báo, các mẫu vật liệu thử nghiệm có độ dẫn nhiệt tương đối thấp, khoảng 0,034 đến 0,039 W/(m·K); khả năng hấp thụ âm thay đổi theo tần số. Kết quả này gợi mở ứng dụng trong các tấm ốp tường hoặc trần, nhưng việc lựa chọn vật liệu phải xét nhiều chỉ tiêu cùng lúc.\nĐể học sinh đánh giá một thiết kế, nhóm xây dựng một nghiên cứu mô phỏng với bốn mẫu A, B, C, D, thay đổi tỉ lệ chất gia cường. Mỗi mẫu có độ dẫn nhiệt k, hệ số hấp thụ âm α tại cùng tần số và giới hạn chịu nén σ như Bảng 2. Hệ số α cho biết tỉ phần năng lượng âm tới bị hấp thụ trong phép thử đã quy ước, với 0 ≤ α ≤ 1. Trong điều kiện ổn định, công suất nhiệt truyền qua một tấm đồng nhất được xấp xỉ bằng P = kAΔT/L; ở đây A là diện tích, L là bề dày và ΔT là độ chênh nhiệt độ hai mặt.\nNếu ghép hai lớp có diện tích bằng nhau và tiếp xúc nhiệt hoàn hảo, điện trở nhiệt các lớp cộng lại: L/k_eq = L1/k1 + L2/k2, với L = L1 + L2. Riêng với âm, đề giả định một mô hình tối giản: tỉ lệ năng lượng âm còn lại sau lớp thứ nhất tiếp tục đi qua lớp thứ hai, bỏ qua phản xạ qua lại; khi ấy α_ghép = 1 − (1 − α1)(1 − α2). Hai công thức này không cho biết độ bền chịu nén của tấm ghép, vì tính chất cơ học còn phụ thuộc liên kết giữa các lớp.\n[Bảng 2. Số liệu thí nghiệm mô phỏng với bốn mẫu aerogel — Mẫu A: tỉ lệ gia cường 0%, k = 0,034 W/(m·K), α = 0,45, σ = 80 kPa. Mẫu B: 5%, k = 0,036, α = 0,70, σ = 130 kPa. Mẫu C: 10%, k = 0,039, α = 0,85, σ = 200 kPa. Mẫu D: 15%, k = 0,045, α = 0,92, σ = 250 kPa.]\n[Hình 2. Hai biểu đồ cột theo mẫu A–D: độ dẫn nhiệt k (W/(m·K)) tăng dần 0,034; 0,036; 0,039; 0,045 và hệ số hấp thụ âm tăng dần 0,45; 0,70; 0,85; 0,92.]\nCác giá trị A–D trong Bảng 2 và Hình 2 là số liệu mô phỏng để luyện tư duy; không phải bảng số liệu nguyên bản trong bài Tia Sáng.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "(0,0340; 0,956)."
+    },
+    {
+     "label": "B",
+     "text": "(0,0390; 0,850)."
+    },
+    {
+     "label": "C",
+     "text": "(0,0387; 0,956)."
+    },
+    {
+     "label": "D",
+     "text": "(0,0450; 0,920)."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh kết luận: “Tấm ghép A+D chắc chắn tốt hơn mẫu C về cả ba tiêu chí cách nhiệt, hấp thụ âm và chịu nén.” Thí nghiệm bổ sung nào là cần thiết nhất để kiểm chứng kết luận đó?",
+   "code": "DRIVE50DE07KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 (Vật lý) — VẬT LIỆU AEROGEL TỪ TRO BAY: CÁCH NHIỆT VÀ TIÊU ÂM\nTro bay là một dạng chất thải hạt mịn từ quá trình đốt than. Bài báo của Tia Sáng giới thiệu nghiên cứu sử dụng tro bay và sợi PET tái chế để chế tạo vật liệu aerogel composite rất nhẹ, có nhiều lỗ rỗng và có khả năng cách nhiệt, hấp thụ âm. Theo bài báo, các mẫu vật liệu thử nghiệm có độ dẫn nhiệt tương đối thấp, khoảng 0,034 đến 0,039 W/(m·K); khả năng hấp thụ âm thay đổi theo tần số. Kết quả này gợi mở ứng dụng trong các tấm ốp tường hoặc trần, nhưng việc lựa chọn vật liệu phải xét nhiều chỉ tiêu cùng lúc.\nĐể học sinh đánh giá một thiết kế, nhóm xây dựng một nghiên cứu mô phỏng với bốn mẫu A, B, C, D, thay đổi tỉ lệ chất gia cường. Mỗi mẫu có độ dẫn nhiệt k, hệ số hấp thụ âm α tại cùng tần số và giới hạn chịu nén σ như Bảng 2. Hệ số α cho biết tỉ phần năng lượng âm tới bị hấp thụ trong phép thử đã quy ước, với 0 ≤ α ≤ 1. Trong điều kiện ổn định, công suất nhiệt truyền qua một tấm đồng nhất được xấp xỉ bằng P = kAΔT/L; ở đây A là diện tích, L là bề dày và ΔT là độ chênh nhiệt độ hai mặt.\nNếu ghép hai lớp có diện tích bằng nhau và tiếp xúc nhiệt hoàn hảo, điện trở nhiệt các lớp cộng lại: L/k_eq = L1/k1 + L2/k2, với L = L1 + L2. Riêng với âm, đề giả định một mô hình tối giản: tỉ lệ năng lượng âm còn lại sau lớp thứ nhất tiếp tục đi qua lớp thứ hai, bỏ qua phản xạ qua lại; khi ấy α_ghép = 1 − (1 − α1)(1 − α2). Hai công thức này không cho biết độ bền chịu nén của tấm ghép, vì tính chất cơ học còn phụ thuộc liên kết giữa các lớp.\n[Bảng 2. Số liệu thí nghiệm mô phỏng với bốn mẫu aerogel — Mẫu A: tỉ lệ gia cường 0%, k = 0,034 W/(m·K), α = 0,45, σ = 80 kPa. Mẫu B: 5%, k = 0,036, α = 0,70, σ = 130 kPa. Mẫu C: 10%, k = 0,039, α = 0,85, σ = 200 kPa. Mẫu D: 15%, k = 0,045, α = 0,92, σ = 250 kPa.]\n[Hình 2. Hai biểu đồ cột theo mẫu A–D: độ dẫn nhiệt k (W/(m·K)) tăng dần 0,034; 0,036; 0,039; 0,045 và hệ số hấp thụ âm tăng dần 0,45; 0,70; 0,85; 0,92.]\nCác giá trị A–D trong Bảng 2 và Hình 2 là số liệu mô phỏng để luyện tư duy; không phải bảng số liệu nguyên bản trong bài Tia Sáng.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ đo lại nhiệt độ môi trường trong ngày."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ tăng tần số âm đến khi hệ số hấp thụ đạt cực đại."
+    },
+    {
+     "label": "C",
+     "text": "Tính trung bình cộng hai giá trị chịu nén của A và D rồi coi là độ bền tấm ghép."
+    },
+    {
+     "label": "D",
+     "text": "Đo độ bền chịu nén của tấm ghép A+D và mẫu C trong cùng điều kiện hình học, liên kết và tải."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình điện phân nêu trong ngữ liệu, khí hydro được tạo thành tại điện cực nào?",
+   "code": "DRIVE50DE07KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN PHÂN NƯỚC BIỂN: NĂNG SUẤT HAY HIỆU QUẢ?\nBài báo trên Tia Sáng giới thiệu nỗ lực tạo khí hydro từ nước biển bằng điện phân và những vấn đề xảy ra ở các điện cực. Khi dòng điện chạy qua bình điện phân thích hợp, hydro có thể hình thành ở cực âm, còn quá trình ở cực dương phải được kiểm soát để hạn chế tác dụng phụ. Một thách thức là các ion clorua trong nước biển có thể gây ăn mòn điện cực, làm giảm độ bền thiết bị. Nhóm nghiên cứu được bài báo nhắc tới sử dụng cấu trúc lớp phủ bảo vệ điện cực nhằm hạn chế tác động bất lợi này.\nGiả sử hai nhóm học sinh đánh giá hai cấu hình ở một mô hình thí nghiệm đơn giản. Mẫu A dùng điện cực không phủ, mẫu B có phủ bảo vệ. Với nguồn điện một chiều, năng lượng điện tiêu thụ trong thời gian t là E = UIt, điện lượng đi qua thiết bị là Q = It. Để không phải sử dụng công thức hóa học chuyên sâu, đề cho hằng số quy đổi lí tưởng q0 = 96500 C/g: muốn tạo 1 g hydro trong giới hạn lí tưởng cần điện lượng q0. Nếu hiệu suất Faraday là η thì khối lượng hydro thực thu được được mô hình hóa bởi m = ηIt/q0. Đây là hiệu suất sử dụng điện lượng, không đồng nhất với hiệu suất năng lượng.\nQuan điểm A cho rằng nên ưu tiên cấu hình có cường độ dòng điện lớn, vì điều đó có thể làm tăng tốc độ tạo hydro. Quan điểm B cho rằng cần đồng thời xét hiệu suất tạo hydro, năng lượng tiêu thụ và khả năng duy trì hoạt động khi điện cực tiếp xúc nước biển lâu ngày. Để phân tích, một phép thử mô phỏng kéo dài đúng một giờ được xây dựng với các đại lượng trong Bảng 3. Số liệu này chỉ phản ánh điều kiện thử nghiệm ngắn hạn; muốn kết luận cấu hình nào bền hơn trong vận hành nhiều ngày thì cần thêm dữ liệu về sự suy giảm dòng điện, hiệu suất và mức ăn mòn theo thời gian.\n[Bảng 3. Thông số mô phỏng trong thử nghiệm điện phân kéo dài một giờ — Cấu hình A (không phủ): U = 3,0 V, I = 5,0 A, η = 0,80, t = 3600 s. Cấu hình B (có phủ): U = 3,2 V, I = 4,5 A, η = 0,95, t = 3600 s.]\n[Hình 3. Biểu đồ cột kết quả suy ra từ mô hình một giờ: khối lượng hydro A = 0,149 g, B = 0,159 g; điện năng tiêu thụ A = 54,00 kJ, B = 51,84 kJ.]\nThông số A–B trong Bảng 3 và Hình 3 là số liệu giả định cho bài tập; không phải kết quả đo của nhóm nghiên cứu trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cực dương (anôt)."
+    },
+    {
+     "label": "B",
+     "text": "Cực âm (catôt)."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai điện cực với khối lượng bằng nhau."
+    },
+    {
+     "label": "D",
+     "text": "Bên ngoài bình điện phân."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "tf",
+   "text": "Cho rằng các đại lượng điện được giữ không đổi trong khoảng thời gian đang xét. Đánh giá từng nhận định:",
+   "code": "DRIVE50DE07KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN PHÂN NƯỚC BIỂN: NĂNG SUẤT HAY HIỆU QUẢ?\nBài báo trên Tia Sáng giới thiệu nỗ lực tạo khí hydro từ nước biển bằng điện phân và những vấn đề xảy ra ở các điện cực. Khi dòng điện chạy qua bình điện phân thích hợp, hydro có thể hình thành ở cực âm, còn quá trình ở cực dương phải được kiểm soát để hạn chế tác dụng phụ. Một thách thức là các ion clorua trong nước biển có thể gây ăn mòn điện cực, làm giảm độ bền thiết bị. Nhóm nghiên cứu được bài báo nhắc tới sử dụng cấu trúc lớp phủ bảo vệ điện cực nhằm hạn chế tác động bất lợi này.\nGiả sử hai nhóm học sinh đánh giá hai cấu hình ở một mô hình thí nghiệm đơn giản. Mẫu A dùng điện cực không phủ, mẫu B có phủ bảo vệ. Với nguồn điện một chiều, năng lượng điện tiêu thụ trong thời gian t là E = UIt, điện lượng đi qua thiết bị là Q = It. Để không phải sử dụng công thức hóa học chuyên sâu, đề cho hằng số quy đổi lí tưởng q0 = 96500 C/g: muốn tạo 1 g hydro trong giới hạn lí tưởng cần điện lượng q0. Nếu hiệu suất Faraday là η thì khối lượng hydro thực thu được được mô hình hóa bởi m = ηIt/q0. Đây là hiệu suất sử dụng điện lượng, không đồng nhất với hiệu suất năng lượng.\nQuan điểm A cho rằng nên ưu tiên cấu hình có cường độ dòng điện lớn, vì điều đó có thể làm tăng tốc độ tạo hydro. Quan điểm B cho rằng cần đồng thời xét hiệu suất tạo hydro, năng lượng tiêu thụ và khả năng duy trì hoạt động khi điện cực tiếp xúc nước biển lâu ngày. Để phân tích, một phép thử mô phỏng kéo dài đúng một giờ được xây dựng với các đại lượng trong Bảng 3. Số liệu này chỉ phản ánh điều kiện thử nghiệm ngắn hạn; muốn kết luận cấu hình nào bền hơn trong vận hành nhiều ngày thì cần thêm dữ liệu về sự suy giảm dòng điện, hiệu suất và mức ăn mòn theo thời gian.\n[Bảng 3. Thông số mô phỏng trong thử nghiệm điện phân kéo dài một giờ — Cấu hình A (không phủ): U = 3,0 V, I = 5,0 A, η = 0,80, t = 3600 s. Cấu hình B (có phủ): U = 3,2 V, I = 4,5 A, η = 0,95, t = 3600 s.]\n[Hình 3. Biểu đồ cột kết quả suy ra từ mô hình một giờ: khối lượng hydro A = 0,149 g, B = 0,159 g; điện năng tiêu thụ A = 54,00 kJ, B = 51,84 kJ.]\nThông số A–B trong Bảng 3 và Hình 3 là số liệu giả định cho bài tập; không phải kết quả đo của nhóm nghiên cứu trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Nếu tăng thời gian điện phân gấp đôi thì điện lượng qua thiết bị tăng gấp đôi."
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các thẻ biểu thức vào đúng đại lượng; mỗi thẻ chỉ được sử dụng một lần:\n1. Điện lượng đã đi qua bình điện phân: [[1]]\n2. Điện năng điện nguồn cung cấp: [[2]]\n3. Khối lượng hydro theo mô hình hiệu suất Faraday: [[3]]",
+   "code": "DRIVE50DE07KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN PHÂN NƯỚC BIỂN: NĂNG SUẤT HAY HIỆU QUẢ?\nBài báo trên Tia Sáng giới thiệu nỗ lực tạo khí hydro từ nước biển bằng điện phân và những vấn đề xảy ra ở các điện cực. Khi dòng điện chạy qua bình điện phân thích hợp, hydro có thể hình thành ở cực âm, còn quá trình ở cực dương phải được kiểm soát để hạn chế tác dụng phụ. Một thách thức là các ion clorua trong nước biển có thể gây ăn mòn điện cực, làm giảm độ bền thiết bị. Nhóm nghiên cứu được bài báo nhắc tới sử dụng cấu trúc lớp phủ bảo vệ điện cực nhằm hạn chế tác động bất lợi này.\nGiả sử hai nhóm học sinh đánh giá hai cấu hình ở một mô hình thí nghiệm đơn giản. Mẫu A dùng điện cực không phủ, mẫu B có phủ bảo vệ. Với nguồn điện một chiều, năng lượng điện tiêu thụ trong thời gian t là E = UIt, điện lượng đi qua thiết bị là Q = It. Để không phải sử dụng công thức hóa học chuyên sâu, đề cho hằng số quy đổi lí tưởng q0 = 96500 C/g: muốn tạo 1 g hydro trong giới hạn lí tưởng cần điện lượng q0. Nếu hiệu suất Faraday là η thì khối lượng hydro thực thu được được mô hình hóa bởi m = ηIt/q0. Đây là hiệu suất sử dụng điện lượng, không đồng nhất với hiệu suất năng lượng.\nQuan điểm A cho rằng nên ưu tiên cấu hình có cường độ dòng điện lớn, vì điều đó có thể làm tăng tốc độ tạo hydro. Quan điểm B cho rằng cần đồng thời xét hiệu suất tạo hydro, năng lượng tiêu thụ và khả năng duy trì hoạt động khi điện cực tiếp xúc nước biển lâu ngày. Để phân tích, một phép thử mô phỏng kéo dài đúng một giờ được xây dựng với các đại lượng trong Bảng 3. Số liệu này chỉ phản ánh điều kiện thử nghiệm ngắn hạn; muốn kết luận cấu hình nào bền hơn trong vận hành nhiều ngày thì cần thêm dữ liệu về sự suy giảm dòng điện, hiệu suất và mức ăn mòn theo thời gian.\n[Bảng 3. Thông số mô phỏng trong thử nghiệm điện phân kéo dài một giờ — Cấu hình A (không phủ): U = 3,0 V, I = 5,0 A, η = 0,80, t = 3600 s. Cấu hình B (có phủ): U = 3,2 V, I = 4,5 A, η = 0,95, t = 3600 s.]\n[Hình 3. Biểu đồ cột kết quả suy ra từ mô hình một giờ: khối lượng hydro A = 0,149 g, B = 0,159 g; điện năng tiêu thụ A = 54,00 kJ, B = 51,84 kJ.]\nThông số A–B trong Bảng 3 và Hình 3 là số liệu giả định cho bài tập; không phải kết quả đo của nhóm nghiên cứu trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "A. Q = It",
+    "B. E = UIt",
+    "C. m = ηIt/q0",
+    "D. P = E/t²"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "input",
+   "text": "Với cấu hình B, tính điện năng tiêu thụ riêng cho mỗi gam hydro thực tế thu được trong phép thử một giờ. Điền kết quả theo đơn vị kJ/g, làm tròn đến hàng đơn vị.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE07KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN PHÂN NƯỚC BIỂN: NĂNG SUẤT HAY HIỆU QUẢ?\nBài báo trên Tia Sáng giới thiệu nỗ lực tạo khí hydro từ nước biển bằng điện phân và những vấn đề xảy ra ở các điện cực. Khi dòng điện chạy qua bình điện phân thích hợp, hydro có thể hình thành ở cực âm, còn quá trình ở cực dương phải được kiểm soát để hạn chế tác dụng phụ. Một thách thức là các ion clorua trong nước biển có thể gây ăn mòn điện cực, làm giảm độ bền thiết bị. Nhóm nghiên cứu được bài báo nhắc tới sử dụng cấu trúc lớp phủ bảo vệ điện cực nhằm hạn chế tác động bất lợi này.\nGiả sử hai nhóm học sinh đánh giá hai cấu hình ở một mô hình thí nghiệm đơn giản. Mẫu A dùng điện cực không phủ, mẫu B có phủ bảo vệ. Với nguồn điện một chiều, năng lượng điện tiêu thụ trong thời gian t là E = UIt, điện lượng đi qua thiết bị là Q = It. Để không phải sử dụng công thức hóa học chuyên sâu, đề cho hằng số quy đổi lí tưởng q0 = 96500 C/g: muốn tạo 1 g hydro trong giới hạn lí tưởng cần điện lượng q0. Nếu hiệu suất Faraday là η thì khối lượng hydro thực thu được được mô hình hóa bởi m = ηIt/q0. Đây là hiệu suất sử dụng điện lượng, không đồng nhất với hiệu suất năng lượng.\nQuan điểm A cho rằng nên ưu tiên cấu hình có cường độ dòng điện lớn, vì điều đó có thể làm tăng tốc độ tạo hydro. Quan điểm B cho rằng cần đồng thời xét hiệu suất tạo hydro, năng lượng tiêu thụ và khả năng duy trì hoạt động khi điện cực tiếp xúc nước biển lâu ngày. Để phân tích, một phép thử mô phỏng kéo dài đúng một giờ được xây dựng với các đại lượng trong Bảng 3. Số liệu này chỉ phản ánh điều kiện thử nghiệm ngắn hạn; muốn kết luận cấu hình nào bền hơn trong vận hành nhiều ngày thì cần thêm dữ liệu về sự suy giảm dòng điện, hiệu suất và mức ăn mòn theo thời gian.\n[Bảng 3. Thông số mô phỏng trong thử nghiệm điện phân kéo dài một giờ — Cấu hình A (không phủ): U = 3,0 V, I = 5,0 A, η = 0,80, t = 3600 s. Cấu hình B (có phủ): U = 3,2 V, I = 4,5 A, η = 0,95, t = 3600 s.]\n[Hình 3. Biểu đồ cột kết quả suy ra từ mô hình một giờ: khối lượng hydro A = 0,149 g, B = 0,159 g; điện năng tiêu thụ A = 54,00 kJ, B = 51,84 kJ.]\nThông số A–B trong Bảng 3 và Hình 3 là số liệu giả định cho bài tập; không phải kết quả đo của nhóm nghiên cứu trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ dữ kiện Bảng 3 và quan điểm A, B, phát biểu nào là kết luận khoa học chặt chẽ nhất?",
+   "code": "DRIVE50DE07KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 (Vật lý) — ĐIỆN PHÂN NƯỚC BIỂN: NĂNG SUẤT HAY HIỆU QUẢ?\nBài báo trên Tia Sáng giới thiệu nỗ lực tạo khí hydro từ nước biển bằng điện phân và những vấn đề xảy ra ở các điện cực. Khi dòng điện chạy qua bình điện phân thích hợp, hydro có thể hình thành ở cực âm, còn quá trình ở cực dương phải được kiểm soát để hạn chế tác dụng phụ. Một thách thức là các ion clorua trong nước biển có thể gây ăn mòn điện cực, làm giảm độ bền thiết bị. Nhóm nghiên cứu được bài báo nhắc tới sử dụng cấu trúc lớp phủ bảo vệ điện cực nhằm hạn chế tác động bất lợi này.\nGiả sử hai nhóm học sinh đánh giá hai cấu hình ở một mô hình thí nghiệm đơn giản. Mẫu A dùng điện cực không phủ, mẫu B có phủ bảo vệ. Với nguồn điện một chiều, năng lượng điện tiêu thụ trong thời gian t là E = UIt, điện lượng đi qua thiết bị là Q = It. Để không phải sử dụng công thức hóa học chuyên sâu, đề cho hằng số quy đổi lí tưởng q0 = 96500 C/g: muốn tạo 1 g hydro trong giới hạn lí tưởng cần điện lượng q0. Nếu hiệu suất Faraday là η thì khối lượng hydro thực thu được được mô hình hóa bởi m = ηIt/q0. Đây là hiệu suất sử dụng điện lượng, không đồng nhất với hiệu suất năng lượng.\nQuan điểm A cho rằng nên ưu tiên cấu hình có cường độ dòng điện lớn, vì điều đó có thể làm tăng tốc độ tạo hydro. Quan điểm B cho rằng cần đồng thời xét hiệu suất tạo hydro, năng lượng tiêu thụ và khả năng duy trì hoạt động khi điện cực tiếp xúc nước biển lâu ngày. Để phân tích, một phép thử mô phỏng kéo dài đúng một giờ được xây dựng với các đại lượng trong Bảng 3. Số liệu này chỉ phản ánh điều kiện thử nghiệm ngắn hạn; muốn kết luận cấu hình nào bền hơn trong vận hành nhiều ngày thì cần thêm dữ liệu về sự suy giảm dòng điện, hiệu suất và mức ăn mòn theo thời gian.\n[Bảng 3. Thông số mô phỏng trong thử nghiệm điện phân kéo dài một giờ — Cấu hình A (không phủ): U = 3,0 V, I = 5,0 A, η = 0,80, t = 3600 s. Cấu hình B (có phủ): U = 3,2 V, I = 4,5 A, η = 0,95, t = 3600 s.]\n[Hình 3. Biểu đồ cột kết quả suy ra từ mô hình một giờ: khối lượng hydro A = 0,149 g, B = 0,159 g; điện năng tiêu thụ A = 54,00 kJ, B = 51,84 kJ.]\nThông số A–B trong Bảng 3 và Hình 3 là số liệu giả định cho bài tập; không phải kết quả đo của nhóm nghiên cứu trong bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A tạo nhiều hydro hơn do có dòng điện lớn hơn."
+    },
+    {
+     "label": "B",
+     "text": "Trong một giờ, mẫu B tạo nhiều hydro hơn và dùng ít điện năng hơn mẫu A; chưa đủ dữ liệu để kết luận tuổi thọ dài hạn."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu B tạo nhiều hydro hơn nhưng nhất thiết dùng nhiều điện năng hơn do điện áp lớn hơn."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu B có lớp phủ nên hiệu suất của nó chắc chắn không suy giảm trong mọi điều kiện vận hành."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nguyên nhân chính khiến nhóm nghiên cứu lựa chọn silica từ vỏ trấu để chế tạo vật liệu điện cực âm là gì?",
+   "code": "DRIVE50DE07KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 (Hóa học) — TẬN DỤNG SILICA TỪ VỎ TRẤU ĐỂ CHẾ TẠO VẬT LIỆU ĐIỆN CỰC PIN LITHIUM-ION\nPin lithium-ion (Li-ion) là nguồn cung cấp điện năng quan trọng trong các thiết bị điện tử và phương tiện giao thông sử dụng động cơ điện. Một bộ phận quyết định khả năng tích trữ năng lượng của pin là điện cực âm. Graphite (than chì) hiện được sử dụng phổ biến để chế tạo điện cực này. Tuy nhiên, graphite có giá thành cao do phải khai thác và tinh chế từ quặng mỏ, đồng thời quá trình khai thác có thể gây ô nhiễm môi trường.\nTheo bài viết trên Tia Sáng, nhóm nghiên cứu thuộc Phòng thí nghiệm Hóa Lý ứng dụng, Trường Đại học Khoa học tự nhiên TP.HCM đã nghiên cứu công nghệ chế tạo vật liệu điện cực âm từ silica có nguồn gốc vỏ trấu. Vỏ trấu chứa trung bình khoảng 10,6% silica theo khối lượng. Đây là nguồn nguyên liệu phụ phẩm nông nghiệp có tiềm năng tận dụng trong sản xuất pin.\nQuy trình nghiên cứu sử dụng phương pháp nung vỏ trấu trong môi trường khí trơ để tạo thành vật liệu silica phủ carbon có cấu trúc xốp. Carbon hình thành trong quá trình nhiệt phân kết hợp với silica ở kích thước nano, giúp cải thiện cấu trúc vật liệu. Silica có khả năng tạo điều kiện cho ion lithium di chuyển và đan cài trong quá trình sạc pin. Tuy nhiên, vật liệu này có thể giãn nở khi sạc và co lại khi phóng điện, gây ảnh hưởng đến độ ổn định của điện cực. Việc sử dụng silica kích thước nano kết hợp với carbon giúp hạn chế nhược điểm đó.\nTrong quá trình hoạt động, silica có thể tham gia phản ứng chuyển hóa với lithium, sau đó silicon tiếp tục tạo hợp kim với lithium. Để mô hình hóa quá trình này trong bài toán định lượng, giả sử sản phẩm cuối cùng của quá trình hợp kim hóa là Li22Si5:\n5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O\nPhương trình trên là mô hình giản lược cho quá trình chuyển hóa và hợp kim hóa, không phải phương trình được trích nguyên văn từ bài báo. Theo Tia Sáng, nhóm nghiên cứu đã chế tạo được pin cúc áo và pin túi hoàn chỉnh sử dụng vật liệu silica từ vỏ trấu. Dung lượng pin được công bố cao hơn 5 lần so với vật liệu carbon graphite.\nHàm lượng silica trong vỏ trấu là 10,6% theo bài báo. Giả sử composite silica/carbon có 50% khối lượng là silica. Các khối lượng mol: SiO2 = 60,08 g/mol; Li22Si5 = 293,1 g/mol. Hằng số Faraday F = 96500 C/mol; 1 Ah = 3600 C.\n[Bảng 1. Kết quả của bốn mẻ xử lý vỏ trấu trong điều kiện nghiên cứu giả định — Mẻ A: khối lượng vỏ trấu 500 g, hiệu suất thu hồi silica 70%, dung lượng riêng composite 1450 mAh/g. Mẻ B: 800 g, 80%, 1650 mAh/g. Mẻ C: 1000 g, 85%, 1750 mAh/g. Mẻ D: 1200 g, 90%, 1600 mAh/g.]\n[Hình 1. Biểu đồ cột hiệu suất thu hồi silica (%) của các mẻ: A = 70, B = 80, C = 85, D = 90.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất pin sạc Li-ion sử dụng vật liệu silica từ vỏ trấu” (23/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Silica có khả năng hòa tan hoàn toàn chất điện phân, giúp pin không cần sử dụng màng ngăn."
+    },
+    {
+     "label": "B",
+     "text": "Vỏ trấu chứa silica, có thể tận dụng làm nguyên liệu chế tạo vật liệu điện cực âm có cấu trúc xốp."
+    },
+    {
+     "label": "C",
+     "text": "Silica có khả năng ngăn cản sự di chuyển của ion lithium, giúp pin không bị phóng điện."
+    },
+    {
+     "label": "D",
+     "text": "Silica có thể thay thế đồng thời điện cực dương, điện cực âm và chất điện phân trong pin."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở thu gom 500 kg vỏ trấu khô để sản xuất silica. Biết hàm lượng SiO2 trong vỏ trấu là 10,6% và hiệu suất thu hồi silica của mẻ A trong bảng là 70%. Khối lượng SiO2 thực tế thu được là bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 (Hóa học) — TẬN DỤNG SILICA TỪ VỎ TRẤU ĐỂ CHẾ TẠO VẬT LIỆU ĐIỆN CỰC PIN LITHIUM-ION\nPin lithium-ion (Li-ion) là nguồn cung cấp điện năng quan trọng trong các thiết bị điện tử và phương tiện giao thông sử dụng động cơ điện. Một bộ phận quyết định khả năng tích trữ năng lượng của pin là điện cực âm. Graphite (than chì) hiện được sử dụng phổ biến để chế tạo điện cực này. Tuy nhiên, graphite có giá thành cao do phải khai thác và tinh chế từ quặng mỏ, đồng thời quá trình khai thác có thể gây ô nhiễm môi trường.\nTheo bài viết trên Tia Sáng, nhóm nghiên cứu thuộc Phòng thí nghiệm Hóa Lý ứng dụng, Trường Đại học Khoa học tự nhiên TP.HCM đã nghiên cứu công nghệ chế tạo vật liệu điện cực âm từ silica có nguồn gốc vỏ trấu. Vỏ trấu chứa trung bình khoảng 10,6% silica theo khối lượng. Đây là nguồn nguyên liệu phụ phẩm nông nghiệp có tiềm năng tận dụng trong sản xuất pin.\nQuy trình nghiên cứu sử dụng phương pháp nung vỏ trấu trong môi trường khí trơ để tạo thành vật liệu silica phủ carbon có cấu trúc xốp. Carbon hình thành trong quá trình nhiệt phân kết hợp với silica ở kích thước nano, giúp cải thiện cấu trúc vật liệu. Silica có khả năng tạo điều kiện cho ion lithium di chuyển và đan cài trong quá trình sạc pin. Tuy nhiên, vật liệu này có thể giãn nở khi sạc và co lại khi phóng điện, gây ảnh hưởng đến độ ổn định của điện cực. Việc sử dụng silica kích thước nano kết hợp với carbon giúp hạn chế nhược điểm đó.\nTrong quá trình hoạt động, silica có thể tham gia phản ứng chuyển hóa với lithium, sau đó silicon tiếp tục tạo hợp kim với lithium. Để mô hình hóa quá trình này trong bài toán định lượng, giả sử sản phẩm cuối cùng của quá trình hợp kim hóa là Li22Si5:\n5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O\nPhương trình trên là mô hình giản lược cho quá trình chuyển hóa và hợp kim hóa, không phải phương trình được trích nguyên văn từ bài báo. Theo Tia Sáng, nhóm nghiên cứu đã chế tạo được pin cúc áo và pin túi hoàn chỉnh sử dụng vật liệu silica từ vỏ trấu. Dung lượng pin được công bố cao hơn 5 lần so với vật liệu carbon graphite.\nHàm lượng silica trong vỏ trấu là 10,6% theo bài báo. Giả sử composite silica/carbon có 50% khối lượng là silica. Các khối lượng mol: SiO2 = 60,08 g/mol; Li22Si5 = 293,1 g/mol. Hằng số Faraday F = 96500 C/mol; 1 Ah = 3600 C.\n[Bảng 1. Kết quả của bốn mẻ xử lý vỏ trấu trong điều kiện nghiên cứu giả định — Mẻ A: khối lượng vỏ trấu 500 g, hiệu suất thu hồi silica 70%, dung lượng riêng composite 1450 mAh/g. Mẻ B: 800 g, 80%, 1650 mAh/g. Mẻ C: 1000 g, 85%, 1750 mAh/g. Mẻ D: 1200 g, 90%, 1600 mAh/g.]\n[Hình 1. Biểu đồ cột hiệu suất thu hồi silica (%) của các mẻ: A = 70, B = 80, C = 85, D = 90.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất pin sạc Li-ion sử dụng vật liệu silica từ vỏ trấu” (23/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "35,0 kg."
+    },
+    {
+     "label": "B",
+     "text": "53,0 kg."
+    },
+    {
+     "label": "C",
+     "text": "74,2 kg."
+    },
+    {
+     "label": "D",
+     "text": "37,1 kg."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình phản ứng tổng quát: 5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O. Một mẫu vật liệu chứa 0,150 mol SiO2 được đưa vào quá trình chuyển hóa. Biết hiệu suất chuyển hóa SiO2 thành Li22Si5 đạt 80%. Khối lượng Li22Si5 thu được gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE07KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 (Hóa học) — TẬN DỤNG SILICA TỪ VỎ TRẤU ĐỂ CHẾ TẠO VẬT LIỆU ĐIỆN CỰC PIN LITHIUM-ION\nPin lithium-ion (Li-ion) là nguồn cung cấp điện năng quan trọng trong các thiết bị điện tử và phương tiện giao thông sử dụng động cơ điện. Một bộ phận quyết định khả năng tích trữ năng lượng của pin là điện cực âm. Graphite (than chì) hiện được sử dụng phổ biến để chế tạo điện cực này. Tuy nhiên, graphite có giá thành cao do phải khai thác và tinh chế từ quặng mỏ, đồng thời quá trình khai thác có thể gây ô nhiễm môi trường.\nTheo bài viết trên Tia Sáng, nhóm nghiên cứu thuộc Phòng thí nghiệm Hóa Lý ứng dụng, Trường Đại học Khoa học tự nhiên TP.HCM đã nghiên cứu công nghệ chế tạo vật liệu điện cực âm từ silica có nguồn gốc vỏ trấu. Vỏ trấu chứa trung bình khoảng 10,6% silica theo khối lượng. Đây là nguồn nguyên liệu phụ phẩm nông nghiệp có tiềm năng tận dụng trong sản xuất pin.\nQuy trình nghiên cứu sử dụng phương pháp nung vỏ trấu trong môi trường khí trơ để tạo thành vật liệu silica phủ carbon có cấu trúc xốp. Carbon hình thành trong quá trình nhiệt phân kết hợp với silica ở kích thước nano, giúp cải thiện cấu trúc vật liệu. Silica có khả năng tạo điều kiện cho ion lithium di chuyển và đan cài trong quá trình sạc pin. Tuy nhiên, vật liệu này có thể giãn nở khi sạc và co lại khi phóng điện, gây ảnh hưởng đến độ ổn định của điện cực. Việc sử dụng silica kích thước nano kết hợp với carbon giúp hạn chế nhược điểm đó.\nTrong quá trình hoạt động, silica có thể tham gia phản ứng chuyển hóa với lithium, sau đó silicon tiếp tục tạo hợp kim với lithium. Để mô hình hóa quá trình này trong bài toán định lượng, giả sử sản phẩm cuối cùng của quá trình hợp kim hóa là Li22Si5:\n5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O\nPhương trình trên là mô hình giản lược cho quá trình chuyển hóa và hợp kim hóa, không phải phương trình được trích nguyên văn từ bài báo. Theo Tia Sáng, nhóm nghiên cứu đã chế tạo được pin cúc áo và pin túi hoàn chỉnh sử dụng vật liệu silica từ vỏ trấu. Dung lượng pin được công bố cao hơn 5 lần so với vật liệu carbon graphite.\nHàm lượng silica trong vỏ trấu là 10,6% theo bài báo. Giả sử composite silica/carbon có 50% khối lượng là silica. Các khối lượng mol: SiO2 = 60,08 g/mol; Li22Si5 = 293,1 g/mol. Hằng số Faraday F = 96500 C/mol; 1 Ah = 3600 C.\n[Bảng 1. Kết quả của bốn mẻ xử lý vỏ trấu trong điều kiện nghiên cứu giả định — Mẻ A: khối lượng vỏ trấu 500 g, hiệu suất thu hồi silica 70%, dung lượng riêng composite 1450 mAh/g. Mẻ B: 800 g, 80%, 1650 mAh/g. Mẻ C: 1000 g, 85%, 1750 mAh/g. Mẻ D: 1200 g, 90%, 1600 mAh/g.]\n[Hình 1. Biểu đồ cột hiệu suất thu hồi silica (%) của các mẻ: A = 70, B = 80, C = 85, D = 90.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất pin sạc Li-ion sử dụng vật liệu silica từ vỏ trấu” (23/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "5,86 g."
+    },
+    {
+     "label": "B",
+     "text": "8,79 g."
+    },
+    {
+     "label": "C",
+     "text": "7,03 g."
+    },
+    {
+     "label": "D",
+     "text": "14,06 g."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong phản ứng tổng quát chế tạo hợp kim lithium-silicon, nguyên tố silicon có số oxi hóa +4 trong SiO2 và chuyển thành silicon trong hợp kim Li22Si5 nên silicon (1) [[1]]. Theo phương trình, cứ 5 mol SiO2 tham gia phản ứng thì có (2) [[2]] mol electron được trao đổi.",
+   "code": "DRIVE50DE07KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 (Hóa học) — TẬN DỤNG SILICA TỪ VỎ TRẤU ĐỂ CHẾ TẠO VẬT LIỆU ĐIỆN CỰC PIN LITHIUM-ION\nPin lithium-ion (Li-ion) là nguồn cung cấp điện năng quan trọng trong các thiết bị điện tử và phương tiện giao thông sử dụng động cơ điện. Một bộ phận quyết định khả năng tích trữ năng lượng của pin là điện cực âm. Graphite (than chì) hiện được sử dụng phổ biến để chế tạo điện cực này. Tuy nhiên, graphite có giá thành cao do phải khai thác và tinh chế từ quặng mỏ, đồng thời quá trình khai thác có thể gây ô nhiễm môi trường.\nTheo bài viết trên Tia Sáng, nhóm nghiên cứu thuộc Phòng thí nghiệm Hóa Lý ứng dụng, Trường Đại học Khoa học tự nhiên TP.HCM đã nghiên cứu công nghệ chế tạo vật liệu điện cực âm từ silica có nguồn gốc vỏ trấu. Vỏ trấu chứa trung bình khoảng 10,6% silica theo khối lượng. Đây là nguồn nguyên liệu phụ phẩm nông nghiệp có tiềm năng tận dụng trong sản xuất pin.\nQuy trình nghiên cứu sử dụng phương pháp nung vỏ trấu trong môi trường khí trơ để tạo thành vật liệu silica phủ carbon có cấu trúc xốp. Carbon hình thành trong quá trình nhiệt phân kết hợp với silica ở kích thước nano, giúp cải thiện cấu trúc vật liệu. Silica có khả năng tạo điều kiện cho ion lithium di chuyển và đan cài trong quá trình sạc pin. Tuy nhiên, vật liệu này có thể giãn nở khi sạc và co lại khi phóng điện, gây ảnh hưởng đến độ ổn định của điện cực. Việc sử dụng silica kích thước nano kết hợp với carbon giúp hạn chế nhược điểm đó.\nTrong quá trình hoạt động, silica có thể tham gia phản ứng chuyển hóa với lithium, sau đó silicon tiếp tục tạo hợp kim với lithium. Để mô hình hóa quá trình này trong bài toán định lượng, giả sử sản phẩm cuối cùng của quá trình hợp kim hóa là Li22Si5:\n5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O\nPhương trình trên là mô hình giản lược cho quá trình chuyển hóa và hợp kim hóa, không phải phương trình được trích nguyên văn từ bài báo. Theo Tia Sáng, nhóm nghiên cứu đã chế tạo được pin cúc áo và pin túi hoàn chỉnh sử dụng vật liệu silica từ vỏ trấu. Dung lượng pin được công bố cao hơn 5 lần so với vật liệu carbon graphite.\nHàm lượng silica trong vỏ trấu là 10,6% theo bài báo. Giả sử composite silica/carbon có 50% khối lượng là silica. Các khối lượng mol: SiO2 = 60,08 g/mol; Li22Si5 = 293,1 g/mol. Hằng số Faraday F = 96500 C/mol; 1 Ah = 3600 C.\n[Bảng 1. Kết quả của bốn mẻ xử lý vỏ trấu trong điều kiện nghiên cứu giả định — Mẻ A: khối lượng vỏ trấu 500 g, hiệu suất thu hồi silica 70%, dung lượng riêng composite 1450 mAh/g. Mẻ B: 800 g, 80%, 1650 mAh/g. Mẻ C: 1000 g, 85%, 1750 mAh/g. Mẻ D: 1200 g, 90%, 1600 mAh/g.]\n[Hình 1. Biểu đồ cột hiệu suất thu hồi silica (%) của các mẻ: A = 70, B = 80, C = 85, D = 90.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất pin sạc Li-ion sử dụng vật liệu silica từ vỏ trấu” (23/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "bị khử",
+    "bị oxi hóa",
+    "42",
+    "22"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét mẻ B trong bảng số liệu minh họa 1. Mẻ này sử dụng 800 g vỏ trấu, hiệu suất thu hồi silica là 80%, dung lượng riêng composite là 1650 mAh/g. Giả sử hàm lượng silica trong vỏ trấu là 10,6%; composite có 50% khối lượng là SiO2; toàn bộ silica thu hồi được tham gia phản ứng theo phương trình tổng quát đã cho; dung lượng riêng trong bảng được tính trên khối lượng composite. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE07KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 (Hóa học) — TẬN DỤNG SILICA TỪ VỎ TRẤU ĐỂ CHẾ TẠO VẬT LIỆU ĐIỆN CỰC PIN LITHIUM-ION\nPin lithium-ion (Li-ion) là nguồn cung cấp điện năng quan trọng trong các thiết bị điện tử và phương tiện giao thông sử dụng động cơ điện. Một bộ phận quyết định khả năng tích trữ năng lượng của pin là điện cực âm. Graphite (than chì) hiện được sử dụng phổ biến để chế tạo điện cực này. Tuy nhiên, graphite có giá thành cao do phải khai thác và tinh chế từ quặng mỏ, đồng thời quá trình khai thác có thể gây ô nhiễm môi trường.\nTheo bài viết trên Tia Sáng, nhóm nghiên cứu thuộc Phòng thí nghiệm Hóa Lý ứng dụng, Trường Đại học Khoa học tự nhiên TP.HCM đã nghiên cứu công nghệ chế tạo vật liệu điện cực âm từ silica có nguồn gốc vỏ trấu. Vỏ trấu chứa trung bình khoảng 10,6% silica theo khối lượng. Đây là nguồn nguyên liệu phụ phẩm nông nghiệp có tiềm năng tận dụng trong sản xuất pin.\nQuy trình nghiên cứu sử dụng phương pháp nung vỏ trấu trong môi trường khí trơ để tạo thành vật liệu silica phủ carbon có cấu trúc xốp. Carbon hình thành trong quá trình nhiệt phân kết hợp với silica ở kích thước nano, giúp cải thiện cấu trúc vật liệu. Silica có khả năng tạo điều kiện cho ion lithium di chuyển và đan cài trong quá trình sạc pin. Tuy nhiên, vật liệu này có thể giãn nở khi sạc và co lại khi phóng điện, gây ảnh hưởng đến độ ổn định của điện cực. Việc sử dụng silica kích thước nano kết hợp với carbon giúp hạn chế nhược điểm đó.\nTrong quá trình hoạt động, silica có thể tham gia phản ứng chuyển hóa với lithium, sau đó silicon tiếp tục tạo hợp kim với lithium. Để mô hình hóa quá trình này trong bài toán định lượng, giả sử sản phẩm cuối cùng của quá trình hợp kim hóa là Li22Si5:\n5SiO2 + 42Li+ + 42e− → Li22Si5 + 10Li2O\nPhương trình trên là mô hình giản lược cho quá trình chuyển hóa và hợp kim hóa, không phải phương trình được trích nguyên văn từ bài báo. Theo Tia Sáng, nhóm nghiên cứu đã chế tạo được pin cúc áo và pin túi hoàn chỉnh sử dụng vật liệu silica từ vỏ trấu. Dung lượng pin được công bố cao hơn 5 lần so với vật liệu carbon graphite.\nHàm lượng silica trong vỏ trấu là 10,6% theo bài báo. Giả sử composite silica/carbon có 50% khối lượng là silica. Các khối lượng mol: SiO2 = 60,08 g/mol; Li22Si5 = 293,1 g/mol. Hằng số Faraday F = 96500 C/mol; 1 Ah = 3600 C.\n[Bảng 1. Kết quả của bốn mẻ xử lý vỏ trấu trong điều kiện nghiên cứu giả định — Mẻ A: khối lượng vỏ trấu 500 g, hiệu suất thu hồi silica 70%, dung lượng riêng composite 1450 mAh/g. Mẻ B: 800 g, 80%, 1650 mAh/g. Mẻ C: 1000 g, 85%, 1750 mAh/g. Mẻ D: 1200 g, 90%, 1600 mAh/g.]\n[Hình 1. Biểu đồ cột hiệu suất thu hồi silica (%) của các mẻ: A = 70, B = 80, C = 85, D = 90.]\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất pin sạc Li-ion sử dụng vật liệu silica từ vỏ trấu” (23/8/2023). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Khối lượng SiO2 thu hồi được từ mẻ B là 67,84 g.",
+    "Khối lượng composite thu được tương ứng với lượng silica trên là 135,68 g.",
+    "Điện lượng thực tế tương ứng với dung lượng riêng trong bảng là 223,872 Ah.",
+    "Điện lượng lý thuyết theo phương trình phản ứng chỉ khoảng 223,9 Ah, do đó vật liệu đạt hiệu suất sử dụng điện lượng 100%."
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, cơ chế chính giúp giải phóng vàng khỏi bề mặt bo mạch điện tử trong công nghệ được nghiên cứu là gì?",
+   "code": "DRIVE50DE07KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 (Hóa học) — CÔNG NGHỆ TÁCH VÀNG TRỰC TIẾP TỪ BO MẠCH ĐIỆN TỬ\nRác thải điện tử chứa nhiều vật liệu có giá trị như đồng, sắt, niken, nhôm và các kim loại quý như vàng, palladium. Tuy nhiên, việc thu hồi các kim loại này còn gặp nhiều khó khăn do chúng tồn tại đồng thời trong những cấu trúc vật liệu phức tạp. Nếu không được xử lý đúng cách, rác thải điện tử có thể gây ô nhiễm môi trường và làm thất thoát nguồn tài nguyên có giá trị.\nTheo bài viết trên Tia Sáng, TS Triệu Quốc An và cộng sự thuộc Trường Đại học Nguyễn Tất Thành đã nghiên cứu công nghệ bóc tách vàng trực tiếp từ bo mạch điện tử bằng hỗn hợp persulfate và hydrogen peroxide. Phương pháp này tận dụng đặc tính oxi hóa mạnh của hỗn hợp để hòa tan một phần các kim loại cơ bản như Fe, Ni, Al và Cu. Lớp vàng được giải phóng khỏi bề mặt bo mạch mà không cần trải qua các bước tiền xử lý như cắt hoặc nghiền thành bột.\nĐể minh họa bản chất phản ứng oxi hóa - khử, xét riêng quá trình hòa tan đồng bằng ion persulfate theo phương trình giản lược:\nCu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻\nTrong phản ứng này, đồng nhường electron và bị oxi hóa thành ion Cu²⁺, còn ion persulfate nhận electron và bị khử thành ion sulfate. Quá trình thực tế còn có sự tham gia của hydrogen peroxide và nhiều phản ứng khác, vì vậy phương trình trên chỉ được sử dụng để tính lượng persulfate tương đương trong bài tập.\nBài viết cho biết công nghệ bóc tách trực tiếp có hiệu suất thu hồi vàng lên đến 98%, độ tinh khiết của vàng trên 95%. Đây là những thông số đáng chú ý so với một số công nghệ thu hồi truyền thống có hiệu suất khoảng 90–95% và thường phải sử dụng các hóa chất có độc tính cao.\nNgoài phương pháp bóc tách trực tiếp, nhóm nghiên cứu còn khảo sát vật liệu hấp phụ zirconia oxit (ZrO2) biến tính bề mặt bằng acid thioctic để phân tách chọn lọc ion vàng (III) từ dung dịch chứa nhiều ion kim loại khác. Sau khi được phân tách, ion vàng (III) có thể nhận electron để tạo thành vàng kim loại:\nAu³⁺ + 3e− → Au\nVật liệu hấp phụ ZrO2 biến tính có khả năng tái sử dụng, góp phần giảm chi phí và hạn chế phát sinh chất thải thứ cấp trong quá trình xử lý rác thải điện tử.\nM(Cu) = 63,5 g/mol; M(Na2S2O8) = 238,1 g/mol. Giả sử Na2S2O8 là nguồn cung cấp ion persulfate và phản ứng hòa tan đồng tuân theo tỉ lệ mol 1:1. Hiệu suất thu hồi và độ tinh khiết của mẻ B được giả định lần lượt là 98% và 95,5%.\n[Bảng 2. Kết quả mô phỏng của bốn mẻ xử lý bo mạch điện tử — Mẻ A: khối lượng Cu hòa tan 6,35 g, khối lượng Au ban đầu 0,180 g, hiệu suất thu hồi Au 98%, độ tinh khiết sản phẩm 96,0%. Mẻ B: 12,70 g, 0,250 g, 98%, 95,5%. Mẻ C: 19,05 g, 0,300 g, 97%, 96,0%. Mẻ D: 25,40 g, 0,400 g, 97%, 96,5%.]\n[Hình 2. Biểu đồ cột hiệu suất thu hồi Au (%) của các mẻ: A = 98, B = 98, C = 97, D = 97.]\nNguồn tham khảo: Tia Sáng: “Công nghệ tách vàng trực tiếp từ bo mạch điện tử” (27/10/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hỗn hợp chất oxi hóa làm hòa tan một phần kim loại cơ bản, nhờ đó lớp vàng được giải phóng."
+    },
+    {
+     "label": "B",
+     "text": "Vàng bị hòa tan hoàn toàn trước, sau đó các kim loại cơ bản được kết tủa."
+    },
+    {
+     "label": "C",
+     "text": "Dùng nhiệt độ cao để làm bay hơi đồng, sắt, niken và nhôm."
+    },
+    {
+     "label": "D",
+     "text": "Dùng dung dịch kiềm để chuyển toàn bộ vàng thành hợp chất tan."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẻ B trong bảng số liệu minh họa 2. Khối lượng đồng hòa tan là 12,70 g. Giả sử toàn bộ đồng hòa tan theo phương trình: Cu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻. Khối lượng Na2S2O8 tối thiểu cần thiết theo tỉ lượng phản ứng là bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 (Hóa học) — CÔNG NGHỆ TÁCH VÀNG TRỰC TIẾP TỪ BO MẠCH ĐIỆN TỬ\nRác thải điện tử chứa nhiều vật liệu có giá trị như đồng, sắt, niken, nhôm và các kim loại quý như vàng, palladium. Tuy nhiên, việc thu hồi các kim loại này còn gặp nhiều khó khăn do chúng tồn tại đồng thời trong những cấu trúc vật liệu phức tạp. Nếu không được xử lý đúng cách, rác thải điện tử có thể gây ô nhiễm môi trường và làm thất thoát nguồn tài nguyên có giá trị.\nTheo bài viết trên Tia Sáng, TS Triệu Quốc An và cộng sự thuộc Trường Đại học Nguyễn Tất Thành đã nghiên cứu công nghệ bóc tách vàng trực tiếp từ bo mạch điện tử bằng hỗn hợp persulfate và hydrogen peroxide. Phương pháp này tận dụng đặc tính oxi hóa mạnh của hỗn hợp để hòa tan một phần các kim loại cơ bản như Fe, Ni, Al và Cu. Lớp vàng được giải phóng khỏi bề mặt bo mạch mà không cần trải qua các bước tiền xử lý như cắt hoặc nghiền thành bột.\nĐể minh họa bản chất phản ứng oxi hóa - khử, xét riêng quá trình hòa tan đồng bằng ion persulfate theo phương trình giản lược:\nCu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻\nTrong phản ứng này, đồng nhường electron và bị oxi hóa thành ion Cu²⁺, còn ion persulfate nhận electron và bị khử thành ion sulfate. Quá trình thực tế còn có sự tham gia của hydrogen peroxide và nhiều phản ứng khác, vì vậy phương trình trên chỉ được sử dụng để tính lượng persulfate tương đương trong bài tập.\nBài viết cho biết công nghệ bóc tách trực tiếp có hiệu suất thu hồi vàng lên đến 98%, độ tinh khiết của vàng trên 95%. Đây là những thông số đáng chú ý so với một số công nghệ thu hồi truyền thống có hiệu suất khoảng 90–95% và thường phải sử dụng các hóa chất có độc tính cao.\nNgoài phương pháp bóc tách trực tiếp, nhóm nghiên cứu còn khảo sát vật liệu hấp phụ zirconia oxit (ZrO2) biến tính bề mặt bằng acid thioctic để phân tách chọn lọc ion vàng (III) từ dung dịch chứa nhiều ion kim loại khác. Sau khi được phân tách, ion vàng (III) có thể nhận electron để tạo thành vàng kim loại:\nAu³⁺ + 3e− → Au\nVật liệu hấp phụ ZrO2 biến tính có khả năng tái sử dụng, góp phần giảm chi phí và hạn chế phát sinh chất thải thứ cấp trong quá trình xử lý rác thải điện tử.\nM(Cu) = 63,5 g/mol; M(Na2S2O8) = 238,1 g/mol. Giả sử Na2S2O8 là nguồn cung cấp ion persulfate và phản ứng hòa tan đồng tuân theo tỉ lệ mol 1:1. Hiệu suất thu hồi và độ tinh khiết của mẻ B được giả định lần lượt là 98% và 95,5%.\n[Bảng 2. Kết quả mô phỏng của bốn mẻ xử lý bo mạch điện tử — Mẻ A: khối lượng Cu hòa tan 6,35 g, khối lượng Au ban đầu 0,180 g, hiệu suất thu hồi Au 98%, độ tinh khiết sản phẩm 96,0%. Mẻ B: 12,70 g, 0,250 g, 98%, 95,5%. Mẻ C: 19,05 g, 0,300 g, 97%, 96,0%. Mẻ D: 25,40 g, 0,400 g, 97%, 96,5%.]\n[Hình 2. Biểu đồ cột hiệu suất thu hồi Au (%) của các mẻ: A = 98, B = 98, C = 97, D = 97.]\nNguồn tham khảo: Tia Sáng: “Công nghệ tách vàng trực tiếp từ bo mạch điện tử” (27/10/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "23,81 g."
+    },
+    {
+     "label": "B",
+     "text": "47,62 g."
+    },
+    {
+     "label": "C",
+     "text": "71,43 g."
+    },
+    {
+     "label": "D",
+     "text": "95,24 g."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nTrong phản ứng Cu → Cu²⁺ + 2e−, đồng nhường electron nên xảy ra quá trình (1) [[1]]. Trong phản ứng S2O8²⁻ + 2e− → 2SO4²⁻, ion persulfate nhận electron nên xảy ra quá trình (2) [[2]]. Trong công nghệ bóc tách trực tiếp được mô tả trong bài báo, vàng được giải phóng và tồn tại ở (3) [[3]].",
+   "code": "DRIVE50DE07KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 (Hóa học) — CÔNG NGHỆ TÁCH VÀNG TRỰC TIẾP TỪ BO MẠCH ĐIỆN TỬ\nRác thải điện tử chứa nhiều vật liệu có giá trị như đồng, sắt, niken, nhôm và các kim loại quý như vàng, palladium. Tuy nhiên, việc thu hồi các kim loại này còn gặp nhiều khó khăn do chúng tồn tại đồng thời trong những cấu trúc vật liệu phức tạp. Nếu không được xử lý đúng cách, rác thải điện tử có thể gây ô nhiễm môi trường và làm thất thoát nguồn tài nguyên có giá trị.\nTheo bài viết trên Tia Sáng, TS Triệu Quốc An và cộng sự thuộc Trường Đại học Nguyễn Tất Thành đã nghiên cứu công nghệ bóc tách vàng trực tiếp từ bo mạch điện tử bằng hỗn hợp persulfate và hydrogen peroxide. Phương pháp này tận dụng đặc tính oxi hóa mạnh của hỗn hợp để hòa tan một phần các kim loại cơ bản như Fe, Ni, Al và Cu. Lớp vàng được giải phóng khỏi bề mặt bo mạch mà không cần trải qua các bước tiền xử lý như cắt hoặc nghiền thành bột.\nĐể minh họa bản chất phản ứng oxi hóa - khử, xét riêng quá trình hòa tan đồng bằng ion persulfate theo phương trình giản lược:\nCu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻\nTrong phản ứng này, đồng nhường electron và bị oxi hóa thành ion Cu²⁺, còn ion persulfate nhận electron và bị khử thành ion sulfate. Quá trình thực tế còn có sự tham gia của hydrogen peroxide và nhiều phản ứng khác, vì vậy phương trình trên chỉ được sử dụng để tính lượng persulfate tương đương trong bài tập.\nBài viết cho biết công nghệ bóc tách trực tiếp có hiệu suất thu hồi vàng lên đến 98%, độ tinh khiết của vàng trên 95%. Đây là những thông số đáng chú ý so với một số công nghệ thu hồi truyền thống có hiệu suất khoảng 90–95% và thường phải sử dụng các hóa chất có độc tính cao.\nNgoài phương pháp bóc tách trực tiếp, nhóm nghiên cứu còn khảo sát vật liệu hấp phụ zirconia oxit (ZrO2) biến tính bề mặt bằng acid thioctic để phân tách chọn lọc ion vàng (III) từ dung dịch chứa nhiều ion kim loại khác. Sau khi được phân tách, ion vàng (III) có thể nhận electron để tạo thành vàng kim loại:\nAu³⁺ + 3e− → Au\nVật liệu hấp phụ ZrO2 biến tính có khả năng tái sử dụng, góp phần giảm chi phí và hạn chế phát sinh chất thải thứ cấp trong quá trình xử lý rác thải điện tử.\nM(Cu) = 63,5 g/mol; M(Na2S2O8) = 238,1 g/mol. Giả sử Na2S2O8 là nguồn cung cấp ion persulfate và phản ứng hòa tan đồng tuân theo tỉ lệ mol 1:1. Hiệu suất thu hồi và độ tinh khiết của mẻ B được giả định lần lượt là 98% và 95,5%.\n[Bảng 2. Kết quả mô phỏng của bốn mẻ xử lý bo mạch điện tử — Mẻ A: khối lượng Cu hòa tan 6,35 g, khối lượng Au ban đầu 0,180 g, hiệu suất thu hồi Au 98%, độ tinh khiết sản phẩm 96,0%. Mẻ B: 12,70 g, 0,250 g, 98%, 95,5%. Mẻ C: 19,05 g, 0,300 g, 97%, 96,0%. Mẻ D: 25,40 g, 0,400 g, 97%, 96,5%.]\n[Hình 2. Biểu đồ cột hiệu suất thu hồi Au (%) của các mẻ: A = 98, B = 98, C = 97, D = 97.]\nNguồn tham khảo: Tia Sáng: “Công nghệ tách vàng trực tiếp từ bo mạch điện tử” (27/10/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "oxi hóa",
+    "khử",
+    "dạng kim loại",
+    "ion Au3+"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào ngữ liệu và các phương trình phản ứng, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE07KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 (Hóa học) — CÔNG NGHỆ TÁCH VÀNG TRỰC TIẾP TỪ BO MẠCH ĐIỆN TỬ\nRác thải điện tử chứa nhiều vật liệu có giá trị như đồng, sắt, niken, nhôm và các kim loại quý như vàng, palladium. Tuy nhiên, việc thu hồi các kim loại này còn gặp nhiều khó khăn do chúng tồn tại đồng thời trong những cấu trúc vật liệu phức tạp. Nếu không được xử lý đúng cách, rác thải điện tử có thể gây ô nhiễm môi trường và làm thất thoát nguồn tài nguyên có giá trị.\nTheo bài viết trên Tia Sáng, TS Triệu Quốc An và cộng sự thuộc Trường Đại học Nguyễn Tất Thành đã nghiên cứu công nghệ bóc tách vàng trực tiếp từ bo mạch điện tử bằng hỗn hợp persulfate và hydrogen peroxide. Phương pháp này tận dụng đặc tính oxi hóa mạnh của hỗn hợp để hòa tan một phần các kim loại cơ bản như Fe, Ni, Al và Cu. Lớp vàng được giải phóng khỏi bề mặt bo mạch mà không cần trải qua các bước tiền xử lý như cắt hoặc nghiền thành bột.\nĐể minh họa bản chất phản ứng oxi hóa - khử, xét riêng quá trình hòa tan đồng bằng ion persulfate theo phương trình giản lược:\nCu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻\nTrong phản ứng này, đồng nhường electron và bị oxi hóa thành ion Cu²⁺, còn ion persulfate nhận electron và bị khử thành ion sulfate. Quá trình thực tế còn có sự tham gia của hydrogen peroxide và nhiều phản ứng khác, vì vậy phương trình trên chỉ được sử dụng để tính lượng persulfate tương đương trong bài tập.\nBài viết cho biết công nghệ bóc tách trực tiếp có hiệu suất thu hồi vàng lên đến 98%, độ tinh khiết của vàng trên 95%. Đây là những thông số đáng chú ý so với một số công nghệ thu hồi truyền thống có hiệu suất khoảng 90–95% và thường phải sử dụng các hóa chất có độc tính cao.\nNgoài phương pháp bóc tách trực tiếp, nhóm nghiên cứu còn khảo sát vật liệu hấp phụ zirconia oxit (ZrO2) biến tính bề mặt bằng acid thioctic để phân tách chọn lọc ion vàng (III) từ dung dịch chứa nhiều ion kim loại khác. Sau khi được phân tách, ion vàng (III) có thể nhận electron để tạo thành vàng kim loại:\nAu³⁺ + 3e− → Au\nVật liệu hấp phụ ZrO2 biến tính có khả năng tái sử dụng, góp phần giảm chi phí và hạn chế phát sinh chất thải thứ cấp trong quá trình xử lý rác thải điện tử.\nM(Cu) = 63,5 g/mol; M(Na2S2O8) = 238,1 g/mol. Giả sử Na2S2O8 là nguồn cung cấp ion persulfate và phản ứng hòa tan đồng tuân theo tỉ lệ mol 1:1. Hiệu suất thu hồi và độ tinh khiết của mẻ B được giả định lần lượt là 98% và 95,5%.\n[Bảng 2. Kết quả mô phỏng của bốn mẻ xử lý bo mạch điện tử — Mẻ A: khối lượng Cu hòa tan 6,35 g, khối lượng Au ban đầu 0,180 g, hiệu suất thu hồi Au 98%, độ tinh khiết sản phẩm 96,0%. Mẻ B: 12,70 g, 0,250 g, 98%, 95,5%. Mẻ C: 19,05 g, 0,300 g, 97%, 96,0%. Mẻ D: 25,40 g, 0,400 g, 97%, 96,5%.]\n[Hình 2. Biểu đồ cột hiệu suất thu hồi Au (%) của các mẻ: A = 98, B = 98, C = 97, D = 97.]\nNguồn tham khảo: Tia Sáng: “Công nghệ tách vàng trực tiếp từ bo mạch điện tử” (27/10/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Trong phản ứng hòa tan đồng, số oxi hóa của Cu tăng từ 0 lên +2.",
+    "Ion persulfate nhận electron và bị khử thành ion sulfate.",
+    "Theo phương trình phản ứng, cứ 1 mol Cu hòa tan cần 2 mol ion S2O8²⁻.",
+    "Trong phương pháp bóc tách vàng trực tiếp, vàng bị oxi hóa thành Au3+, còn các kim loại cơ bản được giữ nguyên ở trạng thái kim loại."
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẻ B trong bảng số liệu minh họa 2. Mẫu bo mạch chứa 12,70 g Cu và 0,250 g Au ban đầu. Giả sử lượng Na2S2O8 được cấp là 50,0 g; toàn bộ Cu hòa tan theo phương trình đã cho; hiệu suất thu hồi vàng đạt 98%; độ tinh khiết của sản phẩm vàng thu được là 95,5%; không xét các phản ứng phụ của persulfate và hydrogen peroxide. Kết luận nào sau đây đúng?",
+   "code": "DRIVE50DE07KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 (Hóa học) — CÔNG NGHỆ TÁCH VÀNG TRỰC TIẾP TỪ BO MẠCH ĐIỆN TỬ\nRác thải điện tử chứa nhiều vật liệu có giá trị như đồng, sắt, niken, nhôm và các kim loại quý như vàng, palladium. Tuy nhiên, việc thu hồi các kim loại này còn gặp nhiều khó khăn do chúng tồn tại đồng thời trong những cấu trúc vật liệu phức tạp. Nếu không được xử lý đúng cách, rác thải điện tử có thể gây ô nhiễm môi trường và làm thất thoát nguồn tài nguyên có giá trị.\nTheo bài viết trên Tia Sáng, TS Triệu Quốc An và cộng sự thuộc Trường Đại học Nguyễn Tất Thành đã nghiên cứu công nghệ bóc tách vàng trực tiếp từ bo mạch điện tử bằng hỗn hợp persulfate và hydrogen peroxide. Phương pháp này tận dụng đặc tính oxi hóa mạnh của hỗn hợp để hòa tan một phần các kim loại cơ bản như Fe, Ni, Al và Cu. Lớp vàng được giải phóng khỏi bề mặt bo mạch mà không cần trải qua các bước tiền xử lý như cắt hoặc nghiền thành bột.\nĐể minh họa bản chất phản ứng oxi hóa - khử, xét riêng quá trình hòa tan đồng bằng ion persulfate theo phương trình giản lược:\nCu + S2O8²⁻ → Cu²⁺ + 2SO4²⁻\nTrong phản ứng này, đồng nhường electron và bị oxi hóa thành ion Cu²⁺, còn ion persulfate nhận electron và bị khử thành ion sulfate. Quá trình thực tế còn có sự tham gia của hydrogen peroxide và nhiều phản ứng khác, vì vậy phương trình trên chỉ được sử dụng để tính lượng persulfate tương đương trong bài tập.\nBài viết cho biết công nghệ bóc tách trực tiếp có hiệu suất thu hồi vàng lên đến 98%, độ tinh khiết của vàng trên 95%. Đây là những thông số đáng chú ý so với một số công nghệ thu hồi truyền thống có hiệu suất khoảng 90–95% và thường phải sử dụng các hóa chất có độc tính cao.\nNgoài phương pháp bóc tách trực tiếp, nhóm nghiên cứu còn khảo sát vật liệu hấp phụ zirconia oxit (ZrO2) biến tính bề mặt bằng acid thioctic để phân tách chọn lọc ion vàng (III) từ dung dịch chứa nhiều ion kim loại khác. Sau khi được phân tách, ion vàng (III) có thể nhận electron để tạo thành vàng kim loại:\nAu³⁺ + 3e− → Au\nVật liệu hấp phụ ZrO2 biến tính có khả năng tái sử dụng, góp phần giảm chi phí và hạn chế phát sinh chất thải thứ cấp trong quá trình xử lý rác thải điện tử.\nM(Cu) = 63,5 g/mol; M(Na2S2O8) = 238,1 g/mol. Giả sử Na2S2O8 là nguồn cung cấp ion persulfate và phản ứng hòa tan đồng tuân theo tỉ lệ mol 1:1. Hiệu suất thu hồi và độ tinh khiết của mẻ B được giả định lần lượt là 98% và 95,5%.\n[Bảng 2. Kết quả mô phỏng của bốn mẻ xử lý bo mạch điện tử — Mẻ A: khối lượng Cu hòa tan 6,35 g, khối lượng Au ban đầu 0,180 g, hiệu suất thu hồi Au 98%, độ tinh khiết sản phẩm 96,0%. Mẻ B: 12,70 g, 0,250 g, 98%, 95,5%. Mẻ C: 19,05 g, 0,300 g, 97%, 96,0%. Mẻ D: 25,40 g, 0,400 g, 97%, 96,5%.]\n[Hình 2. Biểu đồ cột hiệu suất thu hồi Au (%) của các mẻ: A = 98, B = 98, C = 97, D = 97.]\nNguồn tham khảo: Tia Sáng: “Công nghệ tách vàng trực tiếp từ bo mạch điện tử” (27/10/2021). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lượng Na2S2O8 đủ để hòa tan Cu, còn dư khoảng 0,010 mol; khối lượng sản phẩm vàng chưa tinh chế khoảng 0,257 g."
+    },
+    {
+     "label": "B",
+     "text": "Lượng Na2S2O8 không đủ để hòa tan Cu vì cần 0,400 mol; khối lượng sản phẩm vàng chưa tinh chế khoảng 0,245 g."
+    },
+    {
+     "label": "C",
+     "text": "Lượng Na2S2O8 đủ để hòa tan Cu, còn dư khoảng 0,010 mol; khối lượng sản phẩm vàng chưa tinh chế là 0,245 g."
+    },
+    {
+     "label": "D",
+     "text": "Lượng Na2S2O8 đủ để hòa tan Cu, còn dư khoảng 0,010 mol; khối lượng sản phẩm vàng chưa tinh chế khoảng 0,234 g."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, phạm vi ứng dụng ban đầu của ba chế phẩm sinh học được nghiên cứu là gì?",
+   "code": "DRIVE50DE07KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 (Hóa học) — NHÀ KHOA HỌC VIỆT CÔNG BỐ 3 CHẾ PHẨM SINH HỌC XỬ LÝ RÁC THẢI NHỰA\nRác thải nhựa là một trong những vấn đề môi trường đáng quan tâm bởi nhiều loại polymer có khả năng tồn tại lâu trong tự nhiên. Việc nghiên cứu các tác nhân sinh học giúp phân hủy một số loại polymer có ý nghĩa trong xử lý chất thải và phát triển các giải pháp bảo vệ môi trường.\nTheo bài viết trên Tia Sáng, các nhà khoa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã công bố ba chế phẩm sinh học có khả năng thúc đẩy quá trình phân hủy một số loại túi và rác thải nhựa. Các chế phẩm này được tạo ra từ nguồn tài nguyên di truyền của Việt Nam. Trong đó, một chế phẩm sử dụng tổ hợp bốn chủng nấm đảm; hai chế phẩm còn lại sử dụng các chủng xạ khuẩn chịu nhiệt được phân lập từ đống ủ compost rác thải sinh hoạt.\nCác chế phẩm đã được thử nghiệm trên nhiều nhóm túi polymer khác nhau, bao gồm túi có chứng nhận phân hủy sinh học của EU, túi nghiên cứu của Viện Hóa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam và các loại túi được sản xuất bằng công nghệ nhập khẩu tại Việt Nam. Sau 30 ngày thử nghiệm, enzyme ngoại bào do nấm đảm tạo ra giúp phân hủy túi có chứng nhận của EU với mức giảm khối lượng khoảng 34%. Với các chủng xạ khuẩn ưa nhiệt hoạt động ở 55 độ C, mức giảm khối lượng của loại túi này đạt khoảng 34–37%. Đáng chú ý, xử lý bằng chủng Streptomyces sp. XKBD21 làm khối lượng phân tử trung bình của một loại túi do Viện Hóa học nghiên cứu giảm tới 91%.\nBài viết cũng cho thấy không phải mọi sản phẩm được quảng cáo là thân thiện môi trường đều có khả năng phân hủy tốt. Trong một nhóm thử nghiệm khác, các loại túi được gắn nhãn thân thiện môi trường hoặc phân hủy sinh học tại Việt Nam chỉ mất nhiều nhất khoảng 5% khối lượng sau 30 ngày xử lý, trong khi túi có chứng nhận EU có mức giảm cao hơn đáng kể.\nĐể xây dựng bài toán hóa học, xét một polymer phân hủy sinh học đại diện là poly(lactic acid) (PLA), có mắt xích lặp lại C3H4O2. Quá trình thủy phân PLA được mô hình hóa bằng phương trình:\n(C3H4O2)n + nH2O → nC3H6O3\nSản phẩm C3H6O3 là acid lactic. Khi được phân hủy hoàn toàn trong điều kiện hiếu khí, acid lactic có thể tiếp tục bị oxi hóa:\nC3H6O3 + 3O2 → 3CO2 + 3H2O\nCác phương trình trên là mô hình hóa học minh họa, không khẳng định mọi loại túi được nghiên cứu trong bài báo đều có thành phần PLA. Đồng thời, sự giảm khối lượng hoặc giảm khối lượng phân tử chưa đủ để kết luận toàn bộ polymer đã khoáng hóa hoàn toàn thành CO2 và H2O.\nCác tỷ lệ 34%, 34–37%, 91% và 5% được tổng hợp từ bài báo Tia Sáng. Khi tính toán, giả sử khối lượng ban đầu của mẫu PLA đại diện là 20,0 g, trừ khi câu hỏi quy định khác. M(C3H4O2) = 72,06 g/mol; M(C3H6O3) = 90,08 g/mol. Thể tích mol khí ở điều kiện chuẩn sử dụng trong đề là 24,79 L/mol.\n[Bảng 3. Kết quả khảo sát các mẫu polymer sau 30 ngày xử lý — Túi EU có chứng nhận, enzyme ngoại bào từ nấm đảm: giảm 34% khối lượng. Túi EU có chứng nhận, xạ khuẩn ưa nhiệt: giảm 34–37% khối lượng. Túi nghiên cứu VHL, Streptomyces sp. XKBD21: khối lượng phân tử trung bình giảm 91%. Túi gắn nhãn thân thiện môi trường tại Việt Nam, các tác nhân sinh học: giảm tối đa 5% khối lượng.]\nNguồn tham khảo: Tia Sáng: “Nhà khoa học Việt công bố 3 chế phẩm sinh học xử lý rác thải nhựa” (09/08/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phân hủy hoàn toàn mọi loại nhựa, kể cả những polymer không có khả năng phân hủy sinh học."
+    },
+    {
+     "label": "B",
+     "text": "Phân hủy kim loại nặng và các hợp chất vô cơ trong nước thải."
+    },
+    {
+     "label": "C",
+     "text": "Thay thế hoàn toàn các phương pháp phân loại rác thải và tái chế cơ học."
+    },
+    {
+     "label": "D",
+     "text": "Thúc đẩy phân hủy một số loại túi và rác thải nhựa có khả năng phân hủy sinh học hoặc có thể ủ compost."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Một mẫu PLA có khối lượng ban đầu 20,0 g được xử lý bằng xạ khuẩn ưa nhiệt. Giả sử mẫu giảm 37% khối lượng sau 30 ngày và toàn bộ phần PLA bị mất đi đã trải qua phản ứng thủy phân hoàn toàn theo phương trình: (C3H4O2)n + nH2O → nC3H6O3. Khối lượng acid lactic lý thuyết tạo thành là bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 (Hóa học) — NHÀ KHOA HỌC VIỆT CÔNG BỐ 3 CHẾ PHẨM SINH HỌC XỬ LÝ RÁC THẢI NHỰA\nRác thải nhựa là một trong những vấn đề môi trường đáng quan tâm bởi nhiều loại polymer có khả năng tồn tại lâu trong tự nhiên. Việc nghiên cứu các tác nhân sinh học giúp phân hủy một số loại polymer có ý nghĩa trong xử lý chất thải và phát triển các giải pháp bảo vệ môi trường.\nTheo bài viết trên Tia Sáng, các nhà khoa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã công bố ba chế phẩm sinh học có khả năng thúc đẩy quá trình phân hủy một số loại túi và rác thải nhựa. Các chế phẩm này được tạo ra từ nguồn tài nguyên di truyền của Việt Nam. Trong đó, một chế phẩm sử dụng tổ hợp bốn chủng nấm đảm; hai chế phẩm còn lại sử dụng các chủng xạ khuẩn chịu nhiệt được phân lập từ đống ủ compost rác thải sinh hoạt.\nCác chế phẩm đã được thử nghiệm trên nhiều nhóm túi polymer khác nhau, bao gồm túi có chứng nhận phân hủy sinh học của EU, túi nghiên cứu của Viện Hóa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam và các loại túi được sản xuất bằng công nghệ nhập khẩu tại Việt Nam. Sau 30 ngày thử nghiệm, enzyme ngoại bào do nấm đảm tạo ra giúp phân hủy túi có chứng nhận của EU với mức giảm khối lượng khoảng 34%. Với các chủng xạ khuẩn ưa nhiệt hoạt động ở 55 độ C, mức giảm khối lượng của loại túi này đạt khoảng 34–37%. Đáng chú ý, xử lý bằng chủng Streptomyces sp. XKBD21 làm khối lượng phân tử trung bình của một loại túi do Viện Hóa học nghiên cứu giảm tới 91%.\nBài viết cũng cho thấy không phải mọi sản phẩm được quảng cáo là thân thiện môi trường đều có khả năng phân hủy tốt. Trong một nhóm thử nghiệm khác, các loại túi được gắn nhãn thân thiện môi trường hoặc phân hủy sinh học tại Việt Nam chỉ mất nhiều nhất khoảng 5% khối lượng sau 30 ngày xử lý, trong khi túi có chứng nhận EU có mức giảm cao hơn đáng kể.\nĐể xây dựng bài toán hóa học, xét một polymer phân hủy sinh học đại diện là poly(lactic acid) (PLA), có mắt xích lặp lại C3H4O2. Quá trình thủy phân PLA được mô hình hóa bằng phương trình:\n(C3H4O2)n + nH2O → nC3H6O3\nSản phẩm C3H6O3 là acid lactic. Khi được phân hủy hoàn toàn trong điều kiện hiếu khí, acid lactic có thể tiếp tục bị oxi hóa:\nC3H6O3 + 3O2 → 3CO2 + 3H2O\nCác phương trình trên là mô hình hóa học minh họa, không khẳng định mọi loại túi được nghiên cứu trong bài báo đều có thành phần PLA. Đồng thời, sự giảm khối lượng hoặc giảm khối lượng phân tử chưa đủ để kết luận toàn bộ polymer đã khoáng hóa hoàn toàn thành CO2 và H2O.\nCác tỷ lệ 34%, 34–37%, 91% và 5% được tổng hợp từ bài báo Tia Sáng. Khi tính toán, giả sử khối lượng ban đầu của mẫu PLA đại diện là 20,0 g, trừ khi câu hỏi quy định khác. M(C3H4O2) = 72,06 g/mol; M(C3H6O3) = 90,08 g/mol. Thể tích mol khí ở điều kiện chuẩn sử dụng trong đề là 24,79 L/mol.\n[Bảng 3. Kết quả khảo sát các mẫu polymer sau 30 ngày xử lý — Túi EU có chứng nhận, enzyme ngoại bào từ nấm đảm: giảm 34% khối lượng. Túi EU có chứng nhận, xạ khuẩn ưa nhiệt: giảm 34–37% khối lượng. Túi nghiên cứu VHL, Streptomyces sp. XKBD21: khối lượng phân tử trung bình giảm 91%. Túi gắn nhãn thân thiện môi trường tại Việt Nam, các tác nhân sinh học: giảm tối đa 5% khối lượng.]\nNguồn tham khảo: Tia Sáng: “Nhà khoa học Việt công bố 3 chế phẩm sinh học xử lý rác thải nhựa” (09/08/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,40 g."
+    },
+    {
+     "label": "B",
+     "text": "8,50 g."
+    },
+    {
+     "label": "C",
+     "text": "9,25 g."
+    },
+    {
+     "label": "D",
+     "text": "10,25 g."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét mẫu PLA có khối lượng ban đầu 20,0 g được xử lý bằng xạ khuẩn ưa nhiệt. Theo bảng số liệu, sau 30 ngày, mẫu có mức giảm khối lượng 37%. Giả sử toàn bộ phần polymer mất đi được thủy phân thành acid lactic; chỉ có 80% lượng acid lactic tạo thành tiếp tục bị khoáng hóa hoàn toàn theo phản ứng hiếu khí; phần acid lactic còn lại chưa bị khoáng hóa. Thể tích mol khí ở điều kiện chuẩn là 24,79 L/mol. Thể tích CO2 tạo thành sau 30 ngày gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE07KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 (Hóa học) — NHÀ KHOA HỌC VIỆT CÔNG BỐ 3 CHẾ PHẨM SINH HỌC XỬ LÝ RÁC THẢI NHỰA\nRác thải nhựa là một trong những vấn đề môi trường đáng quan tâm bởi nhiều loại polymer có khả năng tồn tại lâu trong tự nhiên. Việc nghiên cứu các tác nhân sinh học giúp phân hủy một số loại polymer có ý nghĩa trong xử lý chất thải và phát triển các giải pháp bảo vệ môi trường.\nTheo bài viết trên Tia Sáng, các nhà khoa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã công bố ba chế phẩm sinh học có khả năng thúc đẩy quá trình phân hủy một số loại túi và rác thải nhựa. Các chế phẩm này được tạo ra từ nguồn tài nguyên di truyền của Việt Nam. Trong đó, một chế phẩm sử dụng tổ hợp bốn chủng nấm đảm; hai chế phẩm còn lại sử dụng các chủng xạ khuẩn chịu nhiệt được phân lập từ đống ủ compost rác thải sinh hoạt.\nCác chế phẩm đã được thử nghiệm trên nhiều nhóm túi polymer khác nhau, bao gồm túi có chứng nhận phân hủy sinh học của EU, túi nghiên cứu của Viện Hóa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam và các loại túi được sản xuất bằng công nghệ nhập khẩu tại Việt Nam. Sau 30 ngày thử nghiệm, enzyme ngoại bào do nấm đảm tạo ra giúp phân hủy túi có chứng nhận của EU với mức giảm khối lượng khoảng 34%. Với các chủng xạ khuẩn ưa nhiệt hoạt động ở 55 độ C, mức giảm khối lượng của loại túi này đạt khoảng 34–37%. Đáng chú ý, xử lý bằng chủng Streptomyces sp. XKBD21 làm khối lượng phân tử trung bình của một loại túi do Viện Hóa học nghiên cứu giảm tới 91%.\nBài viết cũng cho thấy không phải mọi sản phẩm được quảng cáo là thân thiện môi trường đều có khả năng phân hủy tốt. Trong một nhóm thử nghiệm khác, các loại túi được gắn nhãn thân thiện môi trường hoặc phân hủy sinh học tại Việt Nam chỉ mất nhiều nhất khoảng 5% khối lượng sau 30 ngày xử lý, trong khi túi có chứng nhận EU có mức giảm cao hơn đáng kể.\nĐể xây dựng bài toán hóa học, xét một polymer phân hủy sinh học đại diện là poly(lactic acid) (PLA), có mắt xích lặp lại C3H4O2. Quá trình thủy phân PLA được mô hình hóa bằng phương trình:\n(C3H4O2)n + nH2O → nC3H6O3\nSản phẩm C3H6O3 là acid lactic. Khi được phân hủy hoàn toàn trong điều kiện hiếu khí, acid lactic có thể tiếp tục bị oxi hóa:\nC3H6O3 + 3O2 → 3CO2 + 3H2O\nCác phương trình trên là mô hình hóa học minh họa, không khẳng định mọi loại túi được nghiên cứu trong bài báo đều có thành phần PLA. Đồng thời, sự giảm khối lượng hoặc giảm khối lượng phân tử chưa đủ để kết luận toàn bộ polymer đã khoáng hóa hoàn toàn thành CO2 và H2O.\nCác tỷ lệ 34%, 34–37%, 91% và 5% được tổng hợp từ bài báo Tia Sáng. Khi tính toán, giả sử khối lượng ban đầu của mẫu PLA đại diện là 20,0 g, trừ khi câu hỏi quy định khác. M(C3H4O2) = 72,06 g/mol; M(C3H6O3) = 90,08 g/mol. Thể tích mol khí ở điều kiện chuẩn sử dụng trong đề là 24,79 L/mol.\n[Bảng 3. Kết quả khảo sát các mẫu polymer sau 30 ngày xử lý — Túi EU có chứng nhận, enzyme ngoại bào từ nấm đảm: giảm 34% khối lượng. Túi EU có chứng nhận, xạ khuẩn ưa nhiệt: giảm 34–37% khối lượng. Túi nghiên cứu VHL, Streptomyces sp. XKBD21: khối lượng phân tử trung bình giảm 91%. Túi gắn nhãn thân thiện môi trường tại Việt Nam, các tác nhân sinh học: giảm tối đa 5% khối lượng.]\nNguồn tham khảo: Tia Sáng: “Nhà khoa học Việt công bố 3 chế phẩm sinh học xử lý rác thải nhựa” (09/08/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,04 L."
+    },
+    {
+     "label": "B",
+     "text": "7,64 L."
+    },
+    {
+     "label": "C",
+     "text": "4,07 L."
+    },
+    {
+     "label": "D",
+     "text": "6,11 L."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một mẫu PLA đại diện có khối lượng ban đầu 20,0 g được xử lý bằng enzyme ngoại bào từ nấm đảm. Theo bảng số liệu, mẫu giảm 34% khối lượng sau 30 ngày. Giả sử toàn bộ phần polymer mất đi được thủy phân hoàn toàn thành acid lactic; acid lactic có thể tiếp tục bị khoáng hóa theo phương trình: C3H6O3 + 3O2 → 3CO2 + 3H2O. Trong một kịch bản tính toán, 75% lượng acid lactic tạo thành được khoáng hóa hoàn toàn. Thể tích mol khí ở điều kiện chuẩn là 24,79 L/mol. Hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE07KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 (Hóa học) — NHÀ KHOA HỌC VIỆT CÔNG BỐ 3 CHẾ PHẨM SINH HỌC XỬ LÝ RÁC THẢI NHỰA\nRác thải nhựa là một trong những vấn đề môi trường đáng quan tâm bởi nhiều loại polymer có khả năng tồn tại lâu trong tự nhiên. Việc nghiên cứu các tác nhân sinh học giúp phân hủy một số loại polymer có ý nghĩa trong xử lý chất thải và phát triển các giải pháp bảo vệ môi trường.\nTheo bài viết trên Tia Sáng, các nhà khoa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã công bố ba chế phẩm sinh học có khả năng thúc đẩy quá trình phân hủy một số loại túi và rác thải nhựa. Các chế phẩm này được tạo ra từ nguồn tài nguyên di truyền của Việt Nam. Trong đó, một chế phẩm sử dụng tổ hợp bốn chủng nấm đảm; hai chế phẩm còn lại sử dụng các chủng xạ khuẩn chịu nhiệt được phân lập từ đống ủ compost rác thải sinh hoạt.\nCác chế phẩm đã được thử nghiệm trên nhiều nhóm túi polymer khác nhau, bao gồm túi có chứng nhận phân hủy sinh học của EU, túi nghiên cứu của Viện Hóa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam và các loại túi được sản xuất bằng công nghệ nhập khẩu tại Việt Nam. Sau 30 ngày thử nghiệm, enzyme ngoại bào do nấm đảm tạo ra giúp phân hủy túi có chứng nhận của EU với mức giảm khối lượng khoảng 34%. Với các chủng xạ khuẩn ưa nhiệt hoạt động ở 55 độ C, mức giảm khối lượng của loại túi này đạt khoảng 34–37%. Đáng chú ý, xử lý bằng chủng Streptomyces sp. XKBD21 làm khối lượng phân tử trung bình của một loại túi do Viện Hóa học nghiên cứu giảm tới 91%.\nBài viết cũng cho thấy không phải mọi sản phẩm được quảng cáo là thân thiện môi trường đều có khả năng phân hủy tốt. Trong một nhóm thử nghiệm khác, các loại túi được gắn nhãn thân thiện môi trường hoặc phân hủy sinh học tại Việt Nam chỉ mất nhiều nhất khoảng 5% khối lượng sau 30 ngày xử lý, trong khi túi có chứng nhận EU có mức giảm cao hơn đáng kể.\nĐể xây dựng bài toán hóa học, xét một polymer phân hủy sinh học đại diện là poly(lactic acid) (PLA), có mắt xích lặp lại C3H4O2. Quá trình thủy phân PLA được mô hình hóa bằng phương trình:\n(C3H4O2)n + nH2O → nC3H6O3\nSản phẩm C3H6O3 là acid lactic. Khi được phân hủy hoàn toàn trong điều kiện hiếu khí, acid lactic có thể tiếp tục bị oxi hóa:\nC3H6O3 + 3O2 → 3CO2 + 3H2O\nCác phương trình trên là mô hình hóa học minh họa, không khẳng định mọi loại túi được nghiên cứu trong bài báo đều có thành phần PLA. Đồng thời, sự giảm khối lượng hoặc giảm khối lượng phân tử chưa đủ để kết luận toàn bộ polymer đã khoáng hóa hoàn toàn thành CO2 và H2O.\nCác tỷ lệ 34%, 34–37%, 91% và 5% được tổng hợp từ bài báo Tia Sáng. Khi tính toán, giả sử khối lượng ban đầu của mẫu PLA đại diện là 20,0 g, trừ khi câu hỏi quy định khác. M(C3H4O2) = 72,06 g/mol; M(C3H6O3) = 90,08 g/mol. Thể tích mol khí ở điều kiện chuẩn sử dụng trong đề là 24,79 L/mol.\n[Bảng 3. Kết quả khảo sát các mẫu polymer sau 30 ngày xử lý — Túi EU có chứng nhận, enzyme ngoại bào từ nấm đảm: giảm 34% khối lượng. Túi EU có chứng nhận, xạ khuẩn ưa nhiệt: giảm 34–37% khối lượng. Túi nghiên cứu VHL, Streptomyces sp. XKBD21: khối lượng phân tử trung bình giảm 91%. Túi gắn nhãn thân thiện môi trường tại Việt Nam, các tác nhân sinh học: giảm tối đa 5% khối lượng.]\nNguồn tham khảo: Tia Sáng: “Nhà khoa học Việt công bố 3 chế phẩm sinh học xử lý rác thải nhựa” (09/08/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Khối lượng PLA bị mất là 6,80 g, tương ứng với khoảng 0,09437 mol mắt xích PLA bị thủy phân.",
+    "Nếu toàn bộ PLA bị mất được thủy phân hoàn toàn, khối lượng acid lactic lý thuyết thu được khoảng 8,50 g.",
+    "Nếu 75% lượng acid lactic tạo thành được khoáng hóa hoàn toàn, thể tích CO2 thu được ở điều kiện chuẩn khoảng 5,26 L.",
+    "Theo bảng số liệu, việc khối lượng phân tử trung bình của túi polymer nghiên cứu tại VHL giảm 91% đồng nghĩa với việc khối lượng toàn bộ mẫu túi đã giảm 91%."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một cơ sở xử lý 100,0 g PLA bằng chế phẩm xạ khuẩn ưa nhiệt. Sau 30 ngày, mẫu giảm 37% khối lượng theo số liệu trong bảng. Giả sử toàn bộ phần PLA bị mất đi được thủy phân thành acid lactic; trong lượng acid lactic tạo thành, 75% tiếp tục bị khoáng hóa hoàn toàn theo phản ứng: C3H6O3 + 3O2 → 3CO2 + 3H2O. 25% lượng acid lactic còn lại chưa bị khoáng hóa; lượng acid này được thu hồi với hiệu suất 80%. Thể tích mol khí ở điều kiện chuẩn là 24,79 L/mol. Kéo thả các phương án thích hợp vào chỗ trống để hoàn thành đoạn mô tả sau.\nSau 30 ngày xử lý, khối lượng polymer còn lại là (1) [[1]]. Thể tích CO2 tạo thành ở điều kiện chuẩn là (2) [[2]]. Khối lượng acid lactic thực tế thu hồi được là (3) [[3]].",
+   "code": "DRIVE50DE07KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 (Hóa học) — NHÀ KHOA HỌC VIỆT CÔNG BỐ 3 CHẾ PHẨM SINH HỌC XỬ LÝ RÁC THẢI NHỰA\nRác thải nhựa là một trong những vấn đề môi trường đáng quan tâm bởi nhiều loại polymer có khả năng tồn tại lâu trong tự nhiên. Việc nghiên cứu các tác nhân sinh học giúp phân hủy một số loại polymer có ý nghĩa trong xử lý chất thải và phát triển các giải pháp bảo vệ môi trường.\nTheo bài viết trên Tia Sáng, các nhà khoa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam đã công bố ba chế phẩm sinh học có khả năng thúc đẩy quá trình phân hủy một số loại túi và rác thải nhựa. Các chế phẩm này được tạo ra từ nguồn tài nguyên di truyền của Việt Nam. Trong đó, một chế phẩm sử dụng tổ hợp bốn chủng nấm đảm; hai chế phẩm còn lại sử dụng các chủng xạ khuẩn chịu nhiệt được phân lập từ đống ủ compost rác thải sinh hoạt.\nCác chế phẩm đã được thử nghiệm trên nhiều nhóm túi polymer khác nhau, bao gồm túi có chứng nhận phân hủy sinh học của EU, túi nghiên cứu của Viện Hóa học thuộc Viện Hàn lâm Khoa học và Công nghệ Việt Nam và các loại túi được sản xuất bằng công nghệ nhập khẩu tại Việt Nam. Sau 30 ngày thử nghiệm, enzyme ngoại bào do nấm đảm tạo ra giúp phân hủy túi có chứng nhận của EU với mức giảm khối lượng khoảng 34%. Với các chủng xạ khuẩn ưa nhiệt hoạt động ở 55 độ C, mức giảm khối lượng của loại túi này đạt khoảng 34–37%. Đáng chú ý, xử lý bằng chủng Streptomyces sp. XKBD21 làm khối lượng phân tử trung bình của một loại túi do Viện Hóa học nghiên cứu giảm tới 91%.\nBài viết cũng cho thấy không phải mọi sản phẩm được quảng cáo là thân thiện môi trường đều có khả năng phân hủy tốt. Trong một nhóm thử nghiệm khác, các loại túi được gắn nhãn thân thiện môi trường hoặc phân hủy sinh học tại Việt Nam chỉ mất nhiều nhất khoảng 5% khối lượng sau 30 ngày xử lý, trong khi túi có chứng nhận EU có mức giảm cao hơn đáng kể.\nĐể xây dựng bài toán hóa học, xét một polymer phân hủy sinh học đại diện là poly(lactic acid) (PLA), có mắt xích lặp lại C3H4O2. Quá trình thủy phân PLA được mô hình hóa bằng phương trình:\n(C3H4O2)n + nH2O → nC3H6O3\nSản phẩm C3H6O3 là acid lactic. Khi được phân hủy hoàn toàn trong điều kiện hiếu khí, acid lactic có thể tiếp tục bị oxi hóa:\nC3H6O3 + 3O2 → 3CO2 + 3H2O\nCác phương trình trên là mô hình hóa học minh họa, không khẳng định mọi loại túi được nghiên cứu trong bài báo đều có thành phần PLA. Đồng thời, sự giảm khối lượng hoặc giảm khối lượng phân tử chưa đủ để kết luận toàn bộ polymer đã khoáng hóa hoàn toàn thành CO2 và H2O.\nCác tỷ lệ 34%, 34–37%, 91% và 5% được tổng hợp từ bài báo Tia Sáng. Khi tính toán, giả sử khối lượng ban đầu của mẫu PLA đại diện là 20,0 g, trừ khi câu hỏi quy định khác. M(C3H4O2) = 72,06 g/mol; M(C3H6O3) = 90,08 g/mol. Thể tích mol khí ở điều kiện chuẩn sử dụng trong đề là 24,79 L/mol.\n[Bảng 3. Kết quả khảo sát các mẫu polymer sau 30 ngày xử lý — Túi EU có chứng nhận, enzyme ngoại bào từ nấm đảm: giảm 34% khối lượng. Túi EU có chứng nhận, xạ khuẩn ưa nhiệt: giảm 34–37% khối lượng. Túi nghiên cứu VHL, Streptomyces sp. XKBD21: khối lượng phân tử trung bình giảm 91%. Túi gắn nhãn thân thiện môi trường tại Việt Nam, các tác nhân sinh học: giảm tối đa 5% khối lượng.]\nNguồn tham khảo: Tia Sáng: “Nhà khoa học Việt công bố 3 chế phẩm sinh học xử lý rác thải nhựa” (09/08/2019). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "63,0 g",
+    "28,64 L",
+    "9,25 g",
+    "37,0 g"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Muốn biết một con bướm có đang nghiêng lưng về phía đèn trong lúc bay vòng hay không, nhóm nghiên cứu cần ghép hai bản ghi nào?",
+   "code": "DRIVE50DE07KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 (Sinh học) — VÌ SAO CÔN TRÙNG BAY VÒNG QUANH ĐÈN?\nBướm đêm bay quanh đèn có thực sự lao về phía ánh sáng? Camera tốc độ cao cho thấy đầu bướm có thể hướng dọc đường bay trong khi lưng quay về phía đèn.\nNgoài tự nhiên, bầu trời thường sáng hơn mặt đất. Phản ứng hướng lưng về vùng sáng giúp côn trùng giữ tư thế khi bay. Nếu nguồn sáng mạnh nhất nằm ngang tầm bay, việc nghiêng thân để hướng lưng về nguồn có thể khiến đường bay liên tục đổi hướng.\nKhi chiếu sáng thân bướm và chụp phơi sáng lâu, ta có thể thấy một vệt cong quanh đèn. Vệt ấy cho biết con vật đã đi qua đâu, nhưng không cho biết nó nghiêng về phía nào. Để phân biệt hai cách giải thích, hãy hình dung ta dừng đoạn phim tại một thời điểm rồi đánh dấu đầu, lưng và vị trí của đèn trên cùng một khung hình.\nQua hai khung hình liên tiếp, ta xác định được hướng dịch chuyển gần đúng. Nếu con vật lao thẳng tới đèn, khoảng cách tới đèn phải giảm dần. Nếu nó bay theo một cung tròn tâm ở đèn, nó có thể dịch chuyển rất nhanh mà khoảng cách ấy gần như không đổi. Trong trường hợp này, một vùng chật hẹp quanh đèn vẫn có thể chứa nhiều vệt bay dù rất ít cá thể thực sự chạm vào bóng đèn.\nCó một sai lệch khác khi đếm côn trùng bằng camera cố định. Một con bay vòng có thể đi qua cùng một điểm nhiều lần. Nếu mỗi lần cắt qua vạch đều được tính là một cá thể mới, chính những cá thể ở lại lâu nhất sẽ đóng góp nhiều nhất vào kết quả. Vì thế, thí nghiệm mô phỏng ở đây lấy một lượt thả làm đơn vị quan sát.\nTrong phòng thử, người quan sát thay đổi vị trí nguồn sáng so với độ cao ban đầu của con vật. Một người chỉ xem tư thế cơ thể, người kia chỉ xem quỹ đạo. Sau khi cả hai hoàn tất việc phân loại, họ ghép các bản ghi theo mã lượt thả. Một mã có thể xuất hiện trong cả hai danh sách hoặc không xuất hiện trong danh sách nào.\nMỗi lượt dùng một cá thể mới. Trong giây đầu, camera ghi hai dấu hiệu có thể cùng xuất hiện. “Hướng lưng” là quay lưng về đèn. “Bay vòng” là bay ít nhất nửa vòng quanh đèn.\n[Bảng 1. Kết quả quan sát 100 lượt ở mỗi vị trí đèn — Đèn phía trên: hướng lưng 90, bay vòng 12, có cả hai 10. Đèn ngang tầm: hướng lưng 80, bay vòng 66, có cả hai 60. Đèn phía dưới: hướng lưng 70, bay vòng 36, có cả hai 30.]\n[Hình 1. Bướm đêm bên nguồn sáng nhân tạo (minh họa bằng AI).]\nKhi đèn đặt ngang tầm, nhóm nghiên cứu ghi nhận 66 lượt bay vòng. Liệu nhiệt từ đèn có góp phần vào hiện tượng này? Để tách ảnh hưởng của ánh sáng và nhiệt độ, nhóm tiến hành một thí nghiệm độc lập, giữ đèn LED ngang tầm bay và dùng bộ điều nhiệt để duy trì hai mức nhiệt.\nNhóm phân ngẫu nhiên 400 cá thể mới vào bốn nhóm, mỗi nhóm 100 cá thể. Ở mỗi mức nhiệt, một nhóm được thử khi đèn tắt, nhóm kia khi đèn bật. Camera hồng ngoại ghi hình cả trong tối. Tiêu chí bay vòng và thời gian quan sát giống thí nghiệm đầu.\n[Bảng 2. Số lượt bay vòng trên 100 lượt thử ở mỗi điều kiện — Nhiệt độ mát: đèn tắt 8, đèn bật 48. Nhiệt độ nóng: đèn tắt 14, đèn bật 66.]\nPhỏng theo Tia Sáng, “Vì sao côn trùng bay quanh bóng đèn?” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tư thế và quỹ đạo của hai cá thể thả ở cùng độ cao."
+    },
+    {
+     "label": "B",
+     "text": "Quỹ đạo của một cá thể trước và sau khi bật đèn."
+    },
+    {
+     "label": "C",
+     "text": "Tư thế và quỹ đạo của cùng cá thể trong cùng giây quan sát."
+    },
+    {
+     "label": "D",
+     "text": "Tư thế của cùng cá thể trong hai lần đổi vị trí đèn."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào mô tả thí nghiệm và Bảng 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE07KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 (Sinh học) — VÌ SAO CÔN TRÙNG BAY VÒNG QUANH ĐÈN?\nBướm đêm bay quanh đèn có thực sự lao về phía ánh sáng? Camera tốc độ cao cho thấy đầu bướm có thể hướng dọc đường bay trong khi lưng quay về phía đèn.\nNgoài tự nhiên, bầu trời thường sáng hơn mặt đất. Phản ứng hướng lưng về vùng sáng giúp côn trùng giữ tư thế khi bay. Nếu nguồn sáng mạnh nhất nằm ngang tầm bay, việc nghiêng thân để hướng lưng về nguồn có thể khiến đường bay liên tục đổi hướng.\nKhi chiếu sáng thân bướm và chụp phơi sáng lâu, ta có thể thấy một vệt cong quanh đèn. Vệt ấy cho biết con vật đã đi qua đâu, nhưng không cho biết nó nghiêng về phía nào. Để phân biệt hai cách giải thích, hãy hình dung ta dừng đoạn phim tại một thời điểm rồi đánh dấu đầu, lưng và vị trí của đèn trên cùng một khung hình.\nQua hai khung hình liên tiếp, ta xác định được hướng dịch chuyển gần đúng. Nếu con vật lao thẳng tới đèn, khoảng cách tới đèn phải giảm dần. Nếu nó bay theo một cung tròn tâm ở đèn, nó có thể dịch chuyển rất nhanh mà khoảng cách ấy gần như không đổi. Trong trường hợp này, một vùng chật hẹp quanh đèn vẫn có thể chứa nhiều vệt bay dù rất ít cá thể thực sự chạm vào bóng đèn.\nCó một sai lệch khác khi đếm côn trùng bằng camera cố định. Một con bay vòng có thể đi qua cùng một điểm nhiều lần. Nếu mỗi lần cắt qua vạch đều được tính là một cá thể mới, chính những cá thể ở lại lâu nhất sẽ đóng góp nhiều nhất vào kết quả. Vì thế, thí nghiệm mô phỏng ở đây lấy một lượt thả làm đơn vị quan sát.\nTrong phòng thử, người quan sát thay đổi vị trí nguồn sáng so với độ cao ban đầu của con vật. Một người chỉ xem tư thế cơ thể, người kia chỉ xem quỹ đạo. Sau khi cả hai hoàn tất việc phân loại, họ ghép các bản ghi theo mã lượt thả. Một mã có thể xuất hiện trong cả hai danh sách hoặc không xuất hiện trong danh sách nào.\nMỗi lượt dùng một cá thể mới. Trong giây đầu, camera ghi hai dấu hiệu có thể cùng xuất hiện. “Hướng lưng” là quay lưng về đèn. “Bay vòng” là bay ít nhất nửa vòng quanh đèn.\n[Bảng 1. Kết quả quan sát 100 lượt ở mỗi vị trí đèn — Đèn phía trên: hướng lưng 90, bay vòng 12, có cả hai 10. Đèn ngang tầm: hướng lưng 80, bay vòng 66, có cả hai 60. Đèn phía dưới: hướng lưng 70, bay vòng 36, có cả hai 30.]\n[Hình 1. Bướm đêm bên nguồn sáng nhân tạo (minh họa bằng AI).]\nKhi đèn đặt ngang tầm, nhóm nghiên cứu ghi nhận 66 lượt bay vòng. Liệu nhiệt từ đèn có góp phần vào hiện tượng này? Để tách ảnh hưởng của ánh sáng và nhiệt độ, nhóm tiến hành một thí nghiệm độc lập, giữ đèn LED ngang tầm bay và dùng bộ điều nhiệt để duy trì hai mức nhiệt.\nNhóm phân ngẫu nhiên 400 cá thể mới vào bốn nhóm, mỗi nhóm 100 cá thể. Ở mỗi mức nhiệt, một nhóm được thử khi đèn tắt, nhóm kia khi đèn bật. Camera hồng ngoại ghi hình cả trong tối. Tiêu chí bay vòng và thời gian quan sát giống thí nghiệm đầu.\n[Bảng 2. Số lượt bay vòng trên 100 lượt thử ở mỗi điều kiện — Nhiệt độ mát: đèn tắt 8, đèn bật 48. Nhiệt độ nóng: đèn tắt 14, đèn bật 66.]\nPhỏng theo Tia Sáng, “Vì sao côn trùng bay quanh bóng đèn?” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "statements": [
+    "Khi đèn ở phía trên, có 80 lượt hướng lưng về đèn nhưng không bay vòng.",
+    "Khi đèn ngang tầm, cả 66 lượt bay vòng đều có dấu hiệu hướng lưng về đèn.",
+    "Khi đèn ở phía dưới, có 24 lượt không xuất hiện dấu hiệu nào trong hai dấu hiệu.",
+    "Ở cả ba vị trí đèn, hơn một nửa số lượt hướng lưng về đèn có kèm theo bay vòng."
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "single",
+   "text": "Chọn ngẫu nhiên một lượt trong số các lượt không hướng lưng khi đèn đặt ngang tầm. Xác suất lượt đó có bay vòng là bao nhiêu?",
+   "code": "DRIVE50DE07KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 (Sinh học) — VÌ SAO CÔN TRÙNG BAY VÒNG QUANH ĐÈN?\nBướm đêm bay quanh đèn có thực sự lao về phía ánh sáng? Camera tốc độ cao cho thấy đầu bướm có thể hướng dọc đường bay trong khi lưng quay về phía đèn.\nNgoài tự nhiên, bầu trời thường sáng hơn mặt đất. Phản ứng hướng lưng về vùng sáng giúp côn trùng giữ tư thế khi bay. Nếu nguồn sáng mạnh nhất nằm ngang tầm bay, việc nghiêng thân để hướng lưng về nguồn có thể khiến đường bay liên tục đổi hướng.\nKhi chiếu sáng thân bướm và chụp phơi sáng lâu, ta có thể thấy một vệt cong quanh đèn. Vệt ấy cho biết con vật đã đi qua đâu, nhưng không cho biết nó nghiêng về phía nào. Để phân biệt hai cách giải thích, hãy hình dung ta dừng đoạn phim tại một thời điểm rồi đánh dấu đầu, lưng và vị trí của đèn trên cùng một khung hình.\nQua hai khung hình liên tiếp, ta xác định được hướng dịch chuyển gần đúng. Nếu con vật lao thẳng tới đèn, khoảng cách tới đèn phải giảm dần. Nếu nó bay theo một cung tròn tâm ở đèn, nó có thể dịch chuyển rất nhanh mà khoảng cách ấy gần như không đổi. Trong trường hợp này, một vùng chật hẹp quanh đèn vẫn có thể chứa nhiều vệt bay dù rất ít cá thể thực sự chạm vào bóng đèn.\nCó một sai lệch khác khi đếm côn trùng bằng camera cố định. Một con bay vòng có thể đi qua cùng một điểm nhiều lần. Nếu mỗi lần cắt qua vạch đều được tính là một cá thể mới, chính những cá thể ở lại lâu nhất sẽ đóng góp nhiều nhất vào kết quả. Vì thế, thí nghiệm mô phỏng ở đây lấy một lượt thả làm đơn vị quan sát.\nTrong phòng thử, người quan sát thay đổi vị trí nguồn sáng so với độ cao ban đầu của con vật. Một người chỉ xem tư thế cơ thể, người kia chỉ xem quỹ đạo. Sau khi cả hai hoàn tất việc phân loại, họ ghép các bản ghi theo mã lượt thả. Một mã có thể xuất hiện trong cả hai danh sách hoặc không xuất hiện trong danh sách nào.\nMỗi lượt dùng một cá thể mới. Trong giây đầu, camera ghi hai dấu hiệu có thể cùng xuất hiện. “Hướng lưng” là quay lưng về đèn. “Bay vòng” là bay ít nhất nửa vòng quanh đèn.\n[Bảng 1. Kết quả quan sát 100 lượt ở mỗi vị trí đèn — Đèn phía trên: hướng lưng 90, bay vòng 12, có cả hai 10. Đèn ngang tầm: hướng lưng 80, bay vòng 66, có cả hai 60. Đèn phía dưới: hướng lưng 70, bay vòng 36, có cả hai 30.]\n[Hình 1. Bướm đêm bên nguồn sáng nhân tạo (minh họa bằng AI).]\nKhi đèn đặt ngang tầm, nhóm nghiên cứu ghi nhận 66 lượt bay vòng. Liệu nhiệt từ đèn có góp phần vào hiện tượng này? Để tách ảnh hưởng của ánh sáng và nhiệt độ, nhóm tiến hành một thí nghiệm độc lập, giữ đèn LED ngang tầm bay và dùng bộ điều nhiệt để duy trì hai mức nhiệt.\nNhóm phân ngẫu nhiên 400 cá thể mới vào bốn nhóm, mỗi nhóm 100 cá thể. Ở mỗi mức nhiệt, một nhóm được thử khi đèn tắt, nhóm kia khi đèn bật. Camera hồng ngoại ghi hình cả trong tối. Tiêu chí bay vòng và thời gian quan sát giống thí nghiệm đầu.\n[Bảng 2. Số lượt bay vòng trên 100 lượt thử ở mỗi điều kiện — Nhiệt độ mát: đèn tắt 8, đèn bật 48. Nhiệt độ nóng: đèn tắt 14, đèn bật 66.]\nPhỏng theo Tia Sáng, “Vì sao côn trùng bay quanh bóng đèn?” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "6%."
+    },
+    {
+     "label": "B",
+     "text": "14%."
+    },
+    {
+     "label": "C",
+     "text": "30%."
+    },
+    {
+     "label": "D",
+     "text": "60%."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Một con bướm đang bay vòng quanh đèn ngang tầm. Người ta tắt đèn này và đồng thời bật một tấm sáng rộng ngay phía trên. Nếu phản ứng hướng lưng về vùng sáng chi phối tư thế, thay đổi nào phù hợp nhất sau khi bướm kịp điều chỉnh?",
+   "code": "DRIVE50DE07KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 (Sinh học) — VÌ SAO CÔN TRÙNG BAY VÒNG QUANH ĐÈN?\nBướm đêm bay quanh đèn có thực sự lao về phía ánh sáng? Camera tốc độ cao cho thấy đầu bướm có thể hướng dọc đường bay trong khi lưng quay về phía đèn.\nNgoài tự nhiên, bầu trời thường sáng hơn mặt đất. Phản ứng hướng lưng về vùng sáng giúp côn trùng giữ tư thế khi bay. Nếu nguồn sáng mạnh nhất nằm ngang tầm bay, việc nghiêng thân để hướng lưng về nguồn có thể khiến đường bay liên tục đổi hướng.\nKhi chiếu sáng thân bướm và chụp phơi sáng lâu, ta có thể thấy một vệt cong quanh đèn. Vệt ấy cho biết con vật đã đi qua đâu, nhưng không cho biết nó nghiêng về phía nào. Để phân biệt hai cách giải thích, hãy hình dung ta dừng đoạn phim tại một thời điểm rồi đánh dấu đầu, lưng và vị trí của đèn trên cùng một khung hình.\nQua hai khung hình liên tiếp, ta xác định được hướng dịch chuyển gần đúng. Nếu con vật lao thẳng tới đèn, khoảng cách tới đèn phải giảm dần. Nếu nó bay theo một cung tròn tâm ở đèn, nó có thể dịch chuyển rất nhanh mà khoảng cách ấy gần như không đổi. Trong trường hợp này, một vùng chật hẹp quanh đèn vẫn có thể chứa nhiều vệt bay dù rất ít cá thể thực sự chạm vào bóng đèn.\nCó một sai lệch khác khi đếm côn trùng bằng camera cố định. Một con bay vòng có thể đi qua cùng một điểm nhiều lần. Nếu mỗi lần cắt qua vạch đều được tính là một cá thể mới, chính những cá thể ở lại lâu nhất sẽ đóng góp nhiều nhất vào kết quả. Vì thế, thí nghiệm mô phỏng ở đây lấy một lượt thả làm đơn vị quan sát.\nTrong phòng thử, người quan sát thay đổi vị trí nguồn sáng so với độ cao ban đầu của con vật. Một người chỉ xem tư thế cơ thể, người kia chỉ xem quỹ đạo. Sau khi cả hai hoàn tất việc phân loại, họ ghép các bản ghi theo mã lượt thả. Một mã có thể xuất hiện trong cả hai danh sách hoặc không xuất hiện trong danh sách nào.\nMỗi lượt dùng một cá thể mới. Trong giây đầu, camera ghi hai dấu hiệu có thể cùng xuất hiện. “Hướng lưng” là quay lưng về đèn. “Bay vòng” là bay ít nhất nửa vòng quanh đèn.\n[Bảng 1. Kết quả quan sát 100 lượt ở mỗi vị trí đèn — Đèn phía trên: hướng lưng 90, bay vòng 12, có cả hai 10. Đèn ngang tầm: hướng lưng 80, bay vòng 66, có cả hai 60. Đèn phía dưới: hướng lưng 70, bay vòng 36, có cả hai 30.]\n[Hình 1. Bướm đêm bên nguồn sáng nhân tạo (minh họa bằng AI).]\nKhi đèn đặt ngang tầm, nhóm nghiên cứu ghi nhận 66 lượt bay vòng. Liệu nhiệt từ đèn có góp phần vào hiện tượng này? Để tách ảnh hưởng của ánh sáng và nhiệt độ, nhóm tiến hành một thí nghiệm độc lập, giữ đèn LED ngang tầm bay và dùng bộ điều nhiệt để duy trì hai mức nhiệt.\nNhóm phân ngẫu nhiên 400 cá thể mới vào bốn nhóm, mỗi nhóm 100 cá thể. Ở mỗi mức nhiệt, một nhóm được thử khi đèn tắt, nhóm kia khi đèn bật. Camera hồng ngoại ghi hình cả trong tối. Tiêu chí bay vòng và thời gian quan sát giống thí nghiệm đầu.\n[Bảng 2. Số lượt bay vòng trên 100 lượt thử ở mỗi điều kiện — Nhiệt độ mát: đèn tắt 8, đèn bật 48. Nhiệt độ nóng: đèn tắt 14, đèn bật 66.]\nPhỏng theo Tia Sáng, “Vì sao côn trùng bay quanh bóng đèn?” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Lưng hướng lên trên, thân bớt nghiêng và đường bay bớt cong."
+    },
+    {
+     "label": "B",
+     "text": "Đầu hướng lên trên, bướm bay thẳng về tâm tấm sáng."
+    },
+    {
+     "label": "C",
+     "text": "Lưng hướng xuống dưới, thân bớt nghiêng và bướm hạ thấp."
+    },
+    {
+     "label": "D",
+     "text": "Lưng vẫn hướng về vị trí đèn cũ, bán kính vòng bay giảm."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào Bảng 2, so với khi tắt đèn, số lượt bay vòng tăng thêm khi bật đèn ở hai mức nhiệt có gì khác nhau?",
+   "code": "DRIVE50DE07KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 (Sinh học) — VÌ SAO CÔN TRÙNG BAY VÒNG QUANH ĐÈN?\nBướm đêm bay quanh đèn có thực sự lao về phía ánh sáng? Camera tốc độ cao cho thấy đầu bướm có thể hướng dọc đường bay trong khi lưng quay về phía đèn.\nNgoài tự nhiên, bầu trời thường sáng hơn mặt đất. Phản ứng hướng lưng về vùng sáng giúp côn trùng giữ tư thế khi bay. Nếu nguồn sáng mạnh nhất nằm ngang tầm bay, việc nghiêng thân để hướng lưng về nguồn có thể khiến đường bay liên tục đổi hướng.\nKhi chiếu sáng thân bướm và chụp phơi sáng lâu, ta có thể thấy một vệt cong quanh đèn. Vệt ấy cho biết con vật đã đi qua đâu, nhưng không cho biết nó nghiêng về phía nào. Để phân biệt hai cách giải thích, hãy hình dung ta dừng đoạn phim tại một thời điểm rồi đánh dấu đầu, lưng và vị trí của đèn trên cùng một khung hình.\nQua hai khung hình liên tiếp, ta xác định được hướng dịch chuyển gần đúng. Nếu con vật lao thẳng tới đèn, khoảng cách tới đèn phải giảm dần. Nếu nó bay theo một cung tròn tâm ở đèn, nó có thể dịch chuyển rất nhanh mà khoảng cách ấy gần như không đổi. Trong trường hợp này, một vùng chật hẹp quanh đèn vẫn có thể chứa nhiều vệt bay dù rất ít cá thể thực sự chạm vào bóng đèn.\nCó một sai lệch khác khi đếm côn trùng bằng camera cố định. Một con bay vòng có thể đi qua cùng một điểm nhiều lần. Nếu mỗi lần cắt qua vạch đều được tính là một cá thể mới, chính những cá thể ở lại lâu nhất sẽ đóng góp nhiều nhất vào kết quả. Vì thế, thí nghiệm mô phỏng ở đây lấy một lượt thả làm đơn vị quan sát.\nTrong phòng thử, người quan sát thay đổi vị trí nguồn sáng so với độ cao ban đầu của con vật. Một người chỉ xem tư thế cơ thể, người kia chỉ xem quỹ đạo. Sau khi cả hai hoàn tất việc phân loại, họ ghép các bản ghi theo mã lượt thả. Một mã có thể xuất hiện trong cả hai danh sách hoặc không xuất hiện trong danh sách nào.\nMỗi lượt dùng một cá thể mới. Trong giây đầu, camera ghi hai dấu hiệu có thể cùng xuất hiện. “Hướng lưng” là quay lưng về đèn. “Bay vòng” là bay ít nhất nửa vòng quanh đèn.\n[Bảng 1. Kết quả quan sát 100 lượt ở mỗi vị trí đèn — Đèn phía trên: hướng lưng 90, bay vòng 12, có cả hai 10. Đèn ngang tầm: hướng lưng 80, bay vòng 66, có cả hai 60. Đèn phía dưới: hướng lưng 70, bay vòng 36, có cả hai 30.]\n[Hình 1. Bướm đêm bên nguồn sáng nhân tạo (minh họa bằng AI).]\nKhi đèn đặt ngang tầm, nhóm nghiên cứu ghi nhận 66 lượt bay vòng. Liệu nhiệt từ đèn có góp phần vào hiện tượng này? Để tách ảnh hưởng của ánh sáng và nhiệt độ, nhóm tiến hành một thí nghiệm độc lập, giữ đèn LED ngang tầm bay và dùng bộ điều nhiệt để duy trì hai mức nhiệt.\nNhóm phân ngẫu nhiên 400 cá thể mới vào bốn nhóm, mỗi nhóm 100 cá thể. Ở mỗi mức nhiệt, một nhóm được thử khi đèn tắt, nhóm kia khi đèn bật. Camera hồng ngoại ghi hình cả trong tối. Tiêu chí bay vòng và thời gian quan sát giống thí nghiệm đầu.\n[Bảng 2. Số lượt bay vòng trên 100 lượt thử ở mỗi điều kiện — Nhiệt độ mát: đèn tắt 8, đèn bật 48. Nhiệt độ nóng: đèn tắt 14, đèn bật 66.]\nPhỏng theo Tia Sáng, “Vì sao côn trùng bay quanh bóng đèn?” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bật sáng luôn làm tăng đúng 40 lượt ở mỗi mức nhiệt."
+    },
+    {
+     "label": "B",
+     "text": "Khi tắt đèn, tăng nhiệt làm tăng 12 lượt."
+    },
+    {
+     "label": "C",
+     "text": "Tác động của ánh sáng yếu đi khi tăng nhiệt."
+    },
+    {
+     "label": "D",
+     "text": "Khi nóng, mức tăng do bật sáng lớn hơn khi mát 12 lượt."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hoa Y chưa có phấn được chạm đúng một lần trong mỗi chuyến. Sau hai chuyến, hoa có 10 hạt phấn bám trên đầu nhụy nhưng chỉ 4 hạt tương thích. Theo Bảng 3, hai lần chạm nào phù hợp với cả hai kết quả? Mỗi phương án ghi nguồn phấn và vị trí chạm của hoa trong từng chuyến.",
+   "code": "DRIVE50DE07KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 (Sinh học) — MỘT LƯỢT GHÉ HOA CÓ ĐỦ ĐỂ THỤ PHẤN?\nTia Sáng giới thiệu một robot bay do nhóm nghiên cứu tại MIT phát triển cho các trang trại nhiều tầng. Robot nặng khoảng 750 mg, đập cánh như côn trùng và có thể bay gần 17 phút. Tuy nhiên, đếm số lượt ghé hoa chưa cho biết có bao nhiêu hoa nhận đủ phấn.\nKích thước nhỏ giúp robot tiếp cận những khoảng hẹp giữa các cành. Để đưa phấn đến đúng hoa, thiết bị còn phải giữ vị trí khi tiếp xúc với hoa rồi rời đi mà không làm hỏng các bộ phận mỏng manh. Đó là mục tiêu ứng dụng.\n[Hình 2. Robot bay của MIT trên lòng bàn tay (MIT News, ảnh của nhóm nghiên cứu).]\nĐiều gì xảy ra nếu robot liên tục ghé những hoa đã nhận đủ phấn? Để khảo sát câu hỏi này, hãy xét mô hình giả định dưới đây. Các số liệu về lượng phấn và tỉ lệ đậu quả đều được mô phỏng.\nVí dụ, nếu cần 6 hạt để đạt ngưỡng, hãy xét hai hoa cùng nhận thêm 4 hạt tương thích. Nếu trước đó một hoa đã có hai hạt tương thích còn hoa kia chưa có hạt nào, lần ghé này chỉ đưa một hoa qua ngưỡng. Vì thế, sổ theo dõi cần ghi lượng phấn đã tích lũy trên từng đầu nhụy. Chỉ cộng số hạt rời khỏi chổi sẽ làm mất thông tin về nơi chúng đến.\nTrong mô hình giả định dưới đây, cây có hai dòng X và Y. Đầu nhụy chỉ tiếp nhận phấn từ dòng kia. Một hoa đạt yêu cầu khi nhận tổng cộng ít nhất 6 hạt phấn tương thích. Các hạt đã nhận được giữ lại đến hết buổi thử.\nMỗi câu xét một lô hoa riêng. Đạt ngưỡng chỉ xác nhận lượng phấn tương thích. Khi nảy mầm trên đầu nhụy, hạt phấn hình thành ống phấn giúp tế bào sinh dục đực đến noãn. Vì thế, đếm hạt chưa đủ để dự đoán số quả.\nMỗi chuyến, robot nạp phấn từ một hoa cho rồi lần lượt chạm ba hoa nhận. Mỗi lần chạm, toàn bộ số hạt rời chổi đều đến đầu nhụy, nhưng chỉ hạt khác dòng mới được tính. Trước chuyến kế tiếp, chổi được làm sạch và nạp lại. Hoa cho không thuộc nhóm hoa nhận.\n[Bảng 3. Số hạt phấn rời chổi trong một chuyến mô phỏng — Nguồn phấn dòng X: lần chạm 1 = 8, lần chạm 2 = 4, lần chạm 3 = 2. Nguồn phấn dòng Y: lần chạm 1 = 6, lần chạm 2 = 3, lần chạm 3 = 1.]\nỞ một khảo sát mô phỏng khác, robot dùng hai cách tiếp xúc là chạm thẳng (M) và lướt nhẹ (N). Mỗi hoa đều nhận 8 hạt tương thích. Người vận hành tự chọn cách tiếp xúc cho từng hoa. Sau hai tuần, nhóm ghi tỉ lệ hoa phát triển thành quả trong từng nhóm tuổi.\nTrong 100 hoa dùng M có 80 hoa mới nở, còn trong 100 hoa dùng N chỉ có 20 hoa mới nở. Những hoa còn lại đã nở từ hôm trước.\n[Hình 3. Biểu đồ cột ngang tỉ lệ đậu quả theo tuổi hoa và cách tiếp xúc (mô phỏng) — Hoa mới nở: M = 80%, N = 90%. Hoa nở từ hôm trước: M = 30%, N = 45%.]\nPhỏng theo Tia Sáng, “Ong robot giúp thụ phấn cho cây trồng trong nhà” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phấn X ở vị trí 1 và phấn X ở vị trí 3."
+    },
+    {
+     "label": "B",
+     "text": "Phấn X ở vị trí 2 và phấn Y ở vị trí 1."
+    },
+    {
+     "label": "C",
+     "text": "Phấn Y ở vị trí 1 và phấn X ở vị trí 3."
+    },
+    {
+     "label": "D",
+     "text": "Phấn X ở vị trí 2 và phấn Y ở vị trí 2."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "drag",
+   "text": "Ba hoa 1, 2, 3 lần lượt thuộc dòng Y, X, Y và ban đầu chưa có phấn. Chuyến mang phấn X chạm theo thứ tự 1, 2, 3. Chuyến mang phấn Y chạm theo thứ tự 3, 1, 2. Kéo thả số hạt tương thích tích lũy trên từng hoa sau cả hai chuyến. Mỗi thẻ chỉ dùng một lần.\n(1) Số hạt phấn tương thích trên hoa 1: [[1]]\n(2) Số hạt phấn tương thích trên hoa 2: [[2]]\n(3) Số hạt phấn tương thích trên hoa 3: [[3]]",
+   "code": "DRIVE50DE07KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 (Sinh học) — MỘT LƯỢT GHÉ HOA CÓ ĐỦ ĐỂ THỤ PHẤN?\nTia Sáng giới thiệu một robot bay do nhóm nghiên cứu tại MIT phát triển cho các trang trại nhiều tầng. Robot nặng khoảng 750 mg, đập cánh như côn trùng và có thể bay gần 17 phút. Tuy nhiên, đếm số lượt ghé hoa chưa cho biết có bao nhiêu hoa nhận đủ phấn.\nKích thước nhỏ giúp robot tiếp cận những khoảng hẹp giữa các cành. Để đưa phấn đến đúng hoa, thiết bị còn phải giữ vị trí khi tiếp xúc với hoa rồi rời đi mà không làm hỏng các bộ phận mỏng manh. Đó là mục tiêu ứng dụng.\n[Hình 2. Robot bay của MIT trên lòng bàn tay (MIT News, ảnh của nhóm nghiên cứu).]\nĐiều gì xảy ra nếu robot liên tục ghé những hoa đã nhận đủ phấn? Để khảo sát câu hỏi này, hãy xét mô hình giả định dưới đây. Các số liệu về lượng phấn và tỉ lệ đậu quả đều được mô phỏng.\nVí dụ, nếu cần 6 hạt để đạt ngưỡng, hãy xét hai hoa cùng nhận thêm 4 hạt tương thích. Nếu trước đó một hoa đã có hai hạt tương thích còn hoa kia chưa có hạt nào, lần ghé này chỉ đưa một hoa qua ngưỡng. Vì thế, sổ theo dõi cần ghi lượng phấn đã tích lũy trên từng đầu nhụy. Chỉ cộng số hạt rời khỏi chổi sẽ làm mất thông tin về nơi chúng đến.\nTrong mô hình giả định dưới đây, cây có hai dòng X và Y. Đầu nhụy chỉ tiếp nhận phấn từ dòng kia. Một hoa đạt yêu cầu khi nhận tổng cộng ít nhất 6 hạt phấn tương thích. Các hạt đã nhận được giữ lại đến hết buổi thử.\nMỗi câu xét một lô hoa riêng. Đạt ngưỡng chỉ xác nhận lượng phấn tương thích. Khi nảy mầm trên đầu nhụy, hạt phấn hình thành ống phấn giúp tế bào sinh dục đực đến noãn. Vì thế, đếm hạt chưa đủ để dự đoán số quả.\nMỗi chuyến, robot nạp phấn từ một hoa cho rồi lần lượt chạm ba hoa nhận. Mỗi lần chạm, toàn bộ số hạt rời chổi đều đến đầu nhụy, nhưng chỉ hạt khác dòng mới được tính. Trước chuyến kế tiếp, chổi được làm sạch và nạp lại. Hoa cho không thuộc nhóm hoa nhận.\n[Bảng 3. Số hạt phấn rời chổi trong một chuyến mô phỏng — Nguồn phấn dòng X: lần chạm 1 = 8, lần chạm 2 = 4, lần chạm 3 = 2. Nguồn phấn dòng Y: lần chạm 1 = 6, lần chạm 2 = 3, lần chạm 3 = 1.]\nỞ một khảo sát mô phỏng khác, robot dùng hai cách tiếp xúc là chạm thẳng (M) và lướt nhẹ (N). Mỗi hoa đều nhận 8 hạt tương thích. Người vận hành tự chọn cách tiếp xúc cho từng hoa. Sau hai tuần, nhóm ghi tỉ lệ hoa phát triển thành quả trong từng nhóm tuổi.\nTrong 100 hoa dùng M có 80 hoa mới nở, còn trong 100 hoa dùng N chỉ có 20 hoa mới nở. Những hoa còn lại đã nở từ hôm trước.\n[Hình 3. Biểu đồ cột ngang tỉ lệ đậu quả theo tuổi hoa và cách tiếp xúc (mô phỏng) — Hoa mới nở: M = 80%, N = 90%. Hoa nở từ hôm trước: M = 30%, N = 45%.]\nPhỏng theo Tia Sáng, “Ong robot giúp thụ phấn cho cây trồng trong nhà” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "bank": [
+    "A. 1 hạt",
+    "B. 2 hạt",
+    "C. 8 hạt",
+    "D. 4 hạt"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau khi gộp số liệu của hai nhóm tuổi, một học sinh đề nghị dùng cách M cho toàn bộ vườn. Nhận xét nào đánh giá đúng nhất đề nghị này?",
+   "code": "DRIVE50DE07KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 (Sinh học) — MỘT LƯỢT GHÉ HOA CÓ ĐỦ ĐỂ THỤ PHẤN?\nTia Sáng giới thiệu một robot bay do nhóm nghiên cứu tại MIT phát triển cho các trang trại nhiều tầng. Robot nặng khoảng 750 mg, đập cánh như côn trùng và có thể bay gần 17 phút. Tuy nhiên, đếm số lượt ghé hoa chưa cho biết có bao nhiêu hoa nhận đủ phấn.\nKích thước nhỏ giúp robot tiếp cận những khoảng hẹp giữa các cành. Để đưa phấn đến đúng hoa, thiết bị còn phải giữ vị trí khi tiếp xúc với hoa rồi rời đi mà không làm hỏng các bộ phận mỏng manh. Đó là mục tiêu ứng dụng.\n[Hình 2. Robot bay của MIT trên lòng bàn tay (MIT News, ảnh của nhóm nghiên cứu).]\nĐiều gì xảy ra nếu robot liên tục ghé những hoa đã nhận đủ phấn? Để khảo sát câu hỏi này, hãy xét mô hình giả định dưới đây. Các số liệu về lượng phấn và tỉ lệ đậu quả đều được mô phỏng.\nVí dụ, nếu cần 6 hạt để đạt ngưỡng, hãy xét hai hoa cùng nhận thêm 4 hạt tương thích. Nếu trước đó một hoa đã có hai hạt tương thích còn hoa kia chưa có hạt nào, lần ghé này chỉ đưa một hoa qua ngưỡng. Vì thế, sổ theo dõi cần ghi lượng phấn đã tích lũy trên từng đầu nhụy. Chỉ cộng số hạt rời khỏi chổi sẽ làm mất thông tin về nơi chúng đến.\nTrong mô hình giả định dưới đây, cây có hai dòng X và Y. Đầu nhụy chỉ tiếp nhận phấn từ dòng kia. Một hoa đạt yêu cầu khi nhận tổng cộng ít nhất 6 hạt phấn tương thích. Các hạt đã nhận được giữ lại đến hết buổi thử.\nMỗi câu xét một lô hoa riêng. Đạt ngưỡng chỉ xác nhận lượng phấn tương thích. Khi nảy mầm trên đầu nhụy, hạt phấn hình thành ống phấn giúp tế bào sinh dục đực đến noãn. Vì thế, đếm hạt chưa đủ để dự đoán số quả.\nMỗi chuyến, robot nạp phấn từ một hoa cho rồi lần lượt chạm ba hoa nhận. Mỗi lần chạm, toàn bộ số hạt rời chổi đều đến đầu nhụy, nhưng chỉ hạt khác dòng mới được tính. Trước chuyến kế tiếp, chổi được làm sạch và nạp lại. Hoa cho không thuộc nhóm hoa nhận.\n[Bảng 3. Số hạt phấn rời chổi trong một chuyến mô phỏng — Nguồn phấn dòng X: lần chạm 1 = 8, lần chạm 2 = 4, lần chạm 3 = 2. Nguồn phấn dòng Y: lần chạm 1 = 6, lần chạm 2 = 3, lần chạm 3 = 1.]\nỞ một khảo sát mô phỏng khác, robot dùng hai cách tiếp xúc là chạm thẳng (M) và lướt nhẹ (N). Mỗi hoa đều nhận 8 hạt tương thích. Người vận hành tự chọn cách tiếp xúc cho từng hoa. Sau hai tuần, nhóm ghi tỉ lệ hoa phát triển thành quả trong từng nhóm tuổi.\nTrong 100 hoa dùng M có 80 hoa mới nở, còn trong 100 hoa dùng N chỉ có 20 hoa mới nở. Những hoa còn lại đã nở từ hôm trước.\n[Hình 3. Biểu đồ cột ngang tỉ lệ đậu quả theo tuổi hoa và cách tiếp xúc (mô phỏng) — Hoa mới nở: M = 80%, N = 90%. Hoa nở từ hôm trước: M = 30%, N = 45%.]\nPhỏng theo Tia Sáng, “Ong robot giúp thụ phấn cho cây trồng trong nhà” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có thể chọn M vì hai cách đều được khảo sát trên 100 hoa."
+    },
+    {
+     "label": "B",
+     "text": "Nên chọn N vì số quả thu được từ hoa mới nở ở N cao hơn ở M."
+    },
+    {
+     "label": "C",
+     "text": "Có thể loại trừ ảnh hưởng của tuổi hoa vì mọi hoa đều nhận đủ phấn."
+    },
+    {
+     "label": "D",
+     "text": "Chưa thể quy ưu thế khi gộp cho M vì M được thử trên nhiều hoa mới nở hơn."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu muốn tách riêng ảnh hưởng của lực tì lên tỉ lệ nảy mầm của phấn, không xét ảnh hưởng lên số hạt được chuyển. Trong từng nhóm tuổi, các hoa được phân ngẫu nhiên cho hai mức lực. Các nhóm dùng cùng một lô phấn tương thích và được đo sau cùng một khoảng thời gian. Phương án nào kiểm tra trực tiếp nhất giả thuyết trên?",
+   "code": "DRIVE50DE07KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 (Sinh học) — MỘT LƯỢT GHÉ HOA CÓ ĐỦ ĐỂ THỤ PHẤN?\nTia Sáng giới thiệu một robot bay do nhóm nghiên cứu tại MIT phát triển cho các trang trại nhiều tầng. Robot nặng khoảng 750 mg, đập cánh như côn trùng và có thể bay gần 17 phút. Tuy nhiên, đếm số lượt ghé hoa chưa cho biết có bao nhiêu hoa nhận đủ phấn.\nKích thước nhỏ giúp robot tiếp cận những khoảng hẹp giữa các cành. Để đưa phấn đến đúng hoa, thiết bị còn phải giữ vị trí khi tiếp xúc với hoa rồi rời đi mà không làm hỏng các bộ phận mỏng manh. Đó là mục tiêu ứng dụng.\n[Hình 2. Robot bay của MIT trên lòng bàn tay (MIT News, ảnh của nhóm nghiên cứu).]\nĐiều gì xảy ra nếu robot liên tục ghé những hoa đã nhận đủ phấn? Để khảo sát câu hỏi này, hãy xét mô hình giả định dưới đây. Các số liệu về lượng phấn và tỉ lệ đậu quả đều được mô phỏng.\nVí dụ, nếu cần 6 hạt để đạt ngưỡng, hãy xét hai hoa cùng nhận thêm 4 hạt tương thích. Nếu trước đó một hoa đã có hai hạt tương thích còn hoa kia chưa có hạt nào, lần ghé này chỉ đưa một hoa qua ngưỡng. Vì thế, sổ theo dõi cần ghi lượng phấn đã tích lũy trên từng đầu nhụy. Chỉ cộng số hạt rời khỏi chổi sẽ làm mất thông tin về nơi chúng đến.\nTrong mô hình giả định dưới đây, cây có hai dòng X và Y. Đầu nhụy chỉ tiếp nhận phấn từ dòng kia. Một hoa đạt yêu cầu khi nhận tổng cộng ít nhất 6 hạt phấn tương thích. Các hạt đã nhận được giữ lại đến hết buổi thử.\nMỗi câu xét một lô hoa riêng. Đạt ngưỡng chỉ xác nhận lượng phấn tương thích. Khi nảy mầm trên đầu nhụy, hạt phấn hình thành ống phấn giúp tế bào sinh dục đực đến noãn. Vì thế, đếm hạt chưa đủ để dự đoán số quả.\nMỗi chuyến, robot nạp phấn từ một hoa cho rồi lần lượt chạm ba hoa nhận. Mỗi lần chạm, toàn bộ số hạt rời chổi đều đến đầu nhụy, nhưng chỉ hạt khác dòng mới được tính. Trước chuyến kế tiếp, chổi được làm sạch và nạp lại. Hoa cho không thuộc nhóm hoa nhận.\n[Bảng 3. Số hạt phấn rời chổi trong một chuyến mô phỏng — Nguồn phấn dòng X: lần chạm 1 = 8, lần chạm 2 = 4, lần chạm 3 = 2. Nguồn phấn dòng Y: lần chạm 1 = 6, lần chạm 2 = 3, lần chạm 3 = 1.]\nỞ một khảo sát mô phỏng khác, robot dùng hai cách tiếp xúc là chạm thẳng (M) và lướt nhẹ (N). Mỗi hoa đều nhận 8 hạt tương thích. Người vận hành tự chọn cách tiếp xúc cho từng hoa. Sau hai tuần, nhóm ghi tỉ lệ hoa phát triển thành quả trong từng nhóm tuổi.\nTrong 100 hoa dùng M có 80 hoa mới nở, còn trong 100 hoa dùng N chỉ có 20 hoa mới nở. Những hoa còn lại đã nở từ hôm trước.\n[Hình 3. Biểu đồ cột ngang tỉ lệ đậu quả theo tuổi hoa và cách tiếp xúc (mô phỏng) — Hoa mới nở: M = 80%, N = 90%. Hoa nở từ hôm trước: M = 30%, N = 45%.]\nPhỏng theo Tia Sáng, “Ong robot giúp thụ phấn cho cây trồng trong nhà” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giữ cách chạm và thời gian tiếp xúc như nhau, chuyển 8 hạt mỗi hoa rồi đo tỉ lệ hạt còn bám trên đầu nhụy."
+    },
+    {
+     "label": "B",
+     "text": "Giữ cách chạm và thời gian tiếp xúc như nhau, chuyển 8 hạt mỗi hoa rồi đo tỉ lệ hạt hình thành ống phấn."
+    },
+    {
+     "label": "C",
+     "text": "Dùng lực nhẹ khi lướt và lực mạnh khi chạm thẳng, chuyển 8 hạt mỗi hoa rồi đo tỉ lệ hạt hình thành ống phấn."
+    },
+    {
+     "label": "D",
+     "text": "Giữ cách chạm và thời gian tiếp xúc như nhau, chuyển 6 hạt khi tì nhẹ và 8 hạt khi tì mạnh rồi đo tỉ lệ nảy mầm."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Ba hoa Y ký hiệu P, Q, R chưa có phấn. Hai chuyến đều mang phấn X và mỗi chuyến ghé đủ ba hoa, mỗi hoa một lần. Chuyến đầu theo thứ tự P, Q, R. Chuyến sau chọn ngẫu nhiên một trong sáu thứ tự với xác suất bằng nhau. Sau đó, một hoa được chọn ngẫu nhiên, độc lập với lịch bay, để loại đi đúng một hạt phấn. Ba hoa có cơ hội bị chọn như nhau. Xác suất để cả ba hoa vẫn đạt ngưỡng 6 hạt tương thích gần nhất với giá trị nào?",
+   "code": "DRIVE50DE07KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 (Sinh học) — MỘT LƯỢT GHÉ HOA CÓ ĐỦ ĐỂ THỤ PHẤN?\nTia Sáng giới thiệu một robot bay do nhóm nghiên cứu tại MIT phát triển cho các trang trại nhiều tầng. Robot nặng khoảng 750 mg, đập cánh như côn trùng và có thể bay gần 17 phút. Tuy nhiên, đếm số lượt ghé hoa chưa cho biết có bao nhiêu hoa nhận đủ phấn.\nKích thước nhỏ giúp robot tiếp cận những khoảng hẹp giữa các cành. Để đưa phấn đến đúng hoa, thiết bị còn phải giữ vị trí khi tiếp xúc với hoa rồi rời đi mà không làm hỏng các bộ phận mỏng manh. Đó là mục tiêu ứng dụng.\n[Hình 2. Robot bay của MIT trên lòng bàn tay (MIT News, ảnh của nhóm nghiên cứu).]\nĐiều gì xảy ra nếu robot liên tục ghé những hoa đã nhận đủ phấn? Để khảo sát câu hỏi này, hãy xét mô hình giả định dưới đây. Các số liệu về lượng phấn và tỉ lệ đậu quả đều được mô phỏng.\nVí dụ, nếu cần 6 hạt để đạt ngưỡng, hãy xét hai hoa cùng nhận thêm 4 hạt tương thích. Nếu trước đó một hoa đã có hai hạt tương thích còn hoa kia chưa có hạt nào, lần ghé này chỉ đưa một hoa qua ngưỡng. Vì thế, sổ theo dõi cần ghi lượng phấn đã tích lũy trên từng đầu nhụy. Chỉ cộng số hạt rời khỏi chổi sẽ làm mất thông tin về nơi chúng đến.\nTrong mô hình giả định dưới đây, cây có hai dòng X và Y. Đầu nhụy chỉ tiếp nhận phấn từ dòng kia. Một hoa đạt yêu cầu khi nhận tổng cộng ít nhất 6 hạt phấn tương thích. Các hạt đã nhận được giữ lại đến hết buổi thử.\nMỗi câu xét một lô hoa riêng. Đạt ngưỡng chỉ xác nhận lượng phấn tương thích. Khi nảy mầm trên đầu nhụy, hạt phấn hình thành ống phấn giúp tế bào sinh dục đực đến noãn. Vì thế, đếm hạt chưa đủ để dự đoán số quả.\nMỗi chuyến, robot nạp phấn từ một hoa cho rồi lần lượt chạm ba hoa nhận. Mỗi lần chạm, toàn bộ số hạt rời chổi đều đến đầu nhụy, nhưng chỉ hạt khác dòng mới được tính. Trước chuyến kế tiếp, chổi được làm sạch và nạp lại. Hoa cho không thuộc nhóm hoa nhận.\n[Bảng 3. Số hạt phấn rời chổi trong một chuyến mô phỏng — Nguồn phấn dòng X: lần chạm 1 = 8, lần chạm 2 = 4, lần chạm 3 = 2. Nguồn phấn dòng Y: lần chạm 1 = 6, lần chạm 2 = 3, lần chạm 3 = 1.]\nỞ một khảo sát mô phỏng khác, robot dùng hai cách tiếp xúc là chạm thẳng (M) và lướt nhẹ (N). Mỗi hoa đều nhận 8 hạt tương thích. Người vận hành tự chọn cách tiếp xúc cho từng hoa. Sau hai tuần, nhóm ghi tỉ lệ hoa phát triển thành quả trong từng nhóm tuổi.\nTrong 100 hoa dùng M có 80 hoa mới nở, còn trong 100 hoa dùng N chỉ có 20 hoa mới nở. Những hoa còn lại đã nở từ hôm trước.\n[Hình 3. Biểu đồ cột ngang tỉ lệ đậu quả theo tuổi hoa và cách tiếp xúc (mô phỏng) — Hoa mới nở: M = 80%, N = 90%. Hoa nở từ hôm trước: M = 30%, N = 45%.]\nPhỏng theo Tia Sáng, “Ong robot giúp thụ phấn cho cây trồng trong nhà” (dữ liệu luyện tập mô phỏng).\nSử dụng các thông tin trên để trả lời các câu hỏi sau.",
+   "options": [
+    {
+     "label": "A",
+     "text": "44,4%."
+    },
+    {
+     "label": "B",
+     "text": "16,7%."
+    },
+    {
+     "label": "C",
+     "text": "55,6%."
+    },
+    {
+     "label": "D",
+     "text": "66,7%."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de07khoahoc",
+  "short_code": "DRIVE50DE07KHOAHOC",
+  "title": "Drive TSA Đề 07 — Tư duy Khoa học (Vật lý + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "fill",
+    "correct": "75",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "drag",
+    "correct": [
+     "A. P = kAΔT/L",
+     "B. α",
+     "C. σ"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "drag",
+    "correct": [
+     "A. Q = It",
+     "B. E = UIt",
+     "C. m = ηIt/q0"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "fill",
+    "correct": "325",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "bị khử",
+     "42"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "drag",
+    "correct": [
+     "oxi hóa",
+     "khử",
+     "dạng kim loại"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "63,0 g",
+     "28,64 L",
+     "9,25 g"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "drag",
+    "correct": [
+     "C. 8 hạt",
+     "A. 1 hạt",
+     "B. 2 hạt"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Trạm quan sát phát sóng âm; thiết bị đánh dấu nhận sóng đến rồi điều chế phần sóng phản xạ để mã hóa thông tin, không cần tự tạo sóng âm công suất lớn. Chọn B.",
+  "2": "Với d = 30 m, thời gian truyền âm đi - về là 2d/v = 60/1500 = 0,040 s = 40 ms. Máy ghi t = 44 ms nên τ = 44 − 40 = 4 ms; các hàng khác cho cùng kết quả. Chọn B.",
+  "3": "Thời gian truyền âm là 104 − 4 = 100 ms = 0,100 s. Cự li d = v(t − τ)/2 = 1500×0,100/2 = 75 m. Điền 75.",
+  "4": "Đúng. Nếu bỏ qua trễ: d' = 1500×0,124/2 = 93 m, lớn hơn cự li thật 90 m đúng 3 m.",
+  "5": "dA = 1500(0,124 − 0,004)/2 = 90 m; dB = 1500(0,084 − 0,004)/2 = 60 m. Với vị trí (x; y): x² + y² = 90² và (x − 120)² + y² = 60². Trừ hai phương trình được 240x − 14400 = 4500 nên x = 18900/240 = 78,75 m. Chọn B.",
+  "6": "Theo P = kAΔT/L, khi A, ΔT, L không đổi thì P tỉ lệ thuận với k; k nhỏ hơn làm công suất nhiệt giảm. Chọn B.",
+  "7": "Đáp án (1) A; (2) B; (3) C. Công suất dẫn nhiệt dùng công thức thẻ A; hệ số hấp thụ âm là α (thẻ B); khả năng chịu nén đánh giá qua σ (thẻ C). Thẻ D là điện lượng, không dùng. Lưu ý: đề in ngân hàng thẻ bị trùng hai thẻ “C. σ” và thiếu thẻ B. α; ngân hàng ở đây khôi phục theo đáp án/lời giải nguồn.",
+  "8": "Mẫu B có k = 0,036 W/(m·K), L = 0,020 m. P = 0,036×0,50×20/0,020 = 18 W. Chọn B.",
+  "9": "Hai lớp dày bằng nhau nên k_eq = 2/(1/0,034 + 1/0,045) ≈ 0,0387 W/(m·K). α_ghép = 1 − (1 − 0,45)(1 − 0,92) = 1 − 0,55×0,08 = 0,956. Chọn C.",
+  "10": "Mô hình cho k_eq ≈ 0,0387 < 0,039 và α_ghép = 0,956 > 0,85 của C, nhưng không xác định độ bền tấm ghép (phụ thuộc liên kết hai lớp, kiểu phá hủy). Phải đo trực tiếp độ bền chịu nén của tấm ghép và mẫu C trong điều kiện đối chứng phù hợp; không lấy trung bình cộng độ bền hai lớp. Chọn D.",
+  "11": "Ngữ liệu cho biết hydro hình thành ở cực âm (catôt) trong thiết bị điện phân. Chọn B.",
+  "12": "Đúng, vì Q = It nên Q tỉ lệ thuận với t khi I không đổi.",
+  "13": "Đáp án (1) A; (2) B; (3) C. Điện lượng Q = It; điện năng E = UIt; khối lượng hydro m = ηIt/q0. Thẻ D không phải công thức công suất điện theo mô hình đã cho, không dùng.",
+  "14": "E/m = UIt/(ηIt/q0) = Uq0/η. Với B: 3,2×96500/0,95 ≈ 325053 J/g = 325,053 kJ/g, làm tròn đến hàng đơn vị là 325 kJ/g. Điền 325.",
+  "15": "Mẫu A: mA = 0,80×5,0×3600/96500 ≈ 0,1492 g, EA = 54000 J. Mẫu B: mB = 0,95×4,5×3600/96500 ≈ 0,1595 g, EB = 51840 J. B tạo nhiều hydro hơn và dùng ít điện năng hơn trong một giờ, nhưng chưa có dữ liệu ăn mòn/suy giảm theo thời gian nên không kết luận được tuổi thọ dài hạn. Chọn B.",
+  "16": "Vỏ trấu chứa khoảng 10,6% SiO2; silica được xử lý thành composite silica/carbon cấu trúc xốp, phù hợp làm điện cực âm pin Li-ion. A, C, D trái ngữ liệu. Chọn B.",
+  "17": "Khối lượng SiO2 trong 500 kg vỏ trấu: 500×10,6% = 53 kg. Thu hồi thực tế: 53×70% = 37,1 kg. Chọn D.",
+  "18": "n(SiO2) chuyển hóa = 0,150×80% = 0,120 mol; n(Li22Si5) = 0,120/5 = 0,024 mol; m = 0,024×293,1 = 7,0344 g ≈ 7,03 g. Chọn C.",
+  "19": "Silicon trong SiO2 có số oxi hóa +4, trong Li22Si5 có số oxi hóa trung bình −4,4; số oxi hóa giảm nên silicon bị khử. Theo phương trình, 5 mol SiO2 tương ứng 42 mol electron.",
+  "20": "a) Đúng: 800×10,6%×80% = 67,84 g. b) Đúng: m_composite = 67,84/0,5 = 135,68 g. c) Đúng: Q = 135,68×1650 = 223872 mAh = 223,872 Ah. d) Sai: n(SiO2) = 67,84/60,08 ≈ 1,1292 mol, n(e−) ≈ 9,485 mol, Q_lý thuyết ≈ 254,25 Ah, hiệu suất ≈ 88,05%, không phải 100%.",
+  "21": "Hỗn hợp chất oxi hóa hòa tan một phần Fe, Ni, Al, Cu, làm lớp vàng được giải phóng khỏi bề mặt bo mạch. Chọn A.",
+  "22": "n(Cu) = 12,70/63,5 = 0,20 mol = n(S2O8²⁻) = n(Na2S2O8). m = 0,20×238,1 = 47,62 g. Chọn B.",
+  "23": "Cu nhường electron nên bị oxi hóa (quá trình oxi hóa); persulfate nhận electron nên bị khử (quá trình khử); vàng được giải phóng tồn tại ở dạng kim loại.",
+  "24": "a) Đúng: Cu 0 → Cu²⁺. b) Đúng: S2O8²⁻ nhận 2e− thành 2SO4²⁻. c) Sai: tỉ lệ mol Cu : S2O8²⁻ là 1:1. d) Sai: kim loại cơ bản bị hòa tan một phần, vàng được giải phóng ở dạng kim loại.",
+  "25": "n(Cu) = 0,200 mol nên cần 0,200 mol persulfate; lượng cấp 50,0/238,1 ≈ 0,2100 mol, dư ≈ 0,0100 mol. Vàng nguyên chất thu hồi 0,250×98% = 0,245 g; sản phẩm chưa tinh chế 0,245/0,955 ≈ 0,257 g. Chọn A.",
+  "26": "Các chế phẩm bước đầu thúc đẩy phân hủy một số loại túi và rác thải nhựa có khả năng phân hủy sinh học hoặc ủ compost. Chọn D.",
+  "27": "PLA mất 20,0×37% = 7,40 g, tương ứng 7,40/72,06 ≈ 0,10269 mol mắt xích, tạo 0,10269 mol acid lactic: m ≈ 0,10269×90,08 ≈ 9,25 g. Chọn C.",
+  "28": "Acid lactic tạo thành ≈ 0,10269 mol; phần khoáng hóa 80% ≈ 0,08215 mol; n(CO2) = 3×0,08215 ≈ 0,24645 mol; V ≈ 0,24645×24,79 ≈ 6,11 L. Chọn D.",
+  "29": "a) Đúng: 20,0×34% = 6,80 g ≈ 0,09437 mol mắt xích. b) Đúng: 0,09437×90,08 ≈ 8,50 g. c) Đúng: n(CO2) = 3×0,09437×75% ≈ 0,21231 mol, V ≈ 5,26 L. d) Sai: giảm khối lượng phân tử trung bình không đồng nghĩa giảm 91% khối lượng toàn mẫu.",
+  "30": "Polymer còn lại 100,0×(1 − 37%) = 63,0 g; phần mất 37,0 g ≈ 0,51346 mol mắt xích. Acid lactic khoáng hóa 75%: n(CO2) = 3×0,51346×75% ≈ 1,15530 mol, V ≈ 28,64 L. Acid còn lại 25% thu hồi 80%: 0,51346×25%×80%×90,08 ≈ 9,25 g.",
+  "31": "Quỹ đạo cho biết bay vòng, tư thế cho biết hướng lưng; hai bản ghi phải trùng cá thể và thời điểm. Chọn C.",
+  "32": "a) Đúng: 90 − 10 = 80. b) Sai: chỉ 60/66 lượt bay vòng có hướng lưng. c) Đúng: 100 − 70 − (36 − 30) = 24. d) Sai: đèn phía trên chỉ 10/90 lượt hướng lưng có bay vòng.",
+  "33": "Có 20 lượt không hướng lưng; trong 66 lượt bay vòng, 60 lượt đã hướng lưng nên còn 6 lượt phù hợp: 6/20 = 30%. Chọn C.",
+  "34": "Vùng sáng chuyển lên cao, bướm hướng lưng lên trên mà không cần nghiêng sang bên nên đường bay bớt cong. Chọn A.",
+  "35": "Mát: tăng 48 − 8 = 40 lượt. Nóng: tăng 66 − 14 = 52 lượt, hơn khi mát 12 lượt. Chọn D.",
+  "36": "Hoa Y có 4 hạt tương thích (phấn X) và 6 hạt không tương thích (phấn Y): đó là lần chạm 2 của chuyến X (4 hạt) và lần chạm 1 của chuyến Y (6 hạt), tổng 10. Chọn B.",
+  "37": "Hoa 1 và hoa 3 chỉ nhận phấn tương thích ở chuyến X, lần lượt 8 và 2 hạt. Hoa 2 chỉ nhận phấn tương thích ở chuyến Y, khi chổi đã chạm hai hoa khác nên chỉ còn 1 hạt. Chỉ hoa 1 đạt ngưỡng 6 hạt.",
+  "38": "Hoa mới nở đậu quả cao hơn ở cả hai cách (M 80%, N 90%; hoa nở hôm trước M 30%, N 45%), trong từng nhóm tuổi N cao hơn M, nhưng M có 80 hoa mới nở còn N chỉ 20 nên số gộp thiên về M. Chọn D.",
+  "39": "Ống phấn là dấu hiệu hạt phấn đã nảy mầm; B đo đúng chỉ tiêu này khi giữ cố định cách chạm, thời gian tiếp xúc và lượng phấn. Chọn B.",
+  "40": "Sau chuyến đầu P, Q, R có 8, 4, 2 hạt. Lịch PQR và QPR (R cuối) thất bại. PRQ cho (16, 6, 6): 1 cách lấy hạt; QRP (10, 12, 6) và RPQ (12, 6, 10): mỗi lịch 2 cách; RQP (10, 8, 10): 3 cách. Tổng 8 trường hợp thuận lợi trong 18 trường hợp đồng khả năng ≈ 44,4%. Chọn A."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 07 (ILP) phần Tư duy Khoa học: Vật lý + Hóa học + Sinh học ghép, đánh số lại 1–40",
+  "phan_bo_mon": {
+   "vat_ly": "Câu 1–15 (nguồn Vật lý Câu 01–15)",
+   "hoa_hoc": "Câu 16–30 (nguồn Hóa học Câu 01–15)",
+   "sinh_hoc": "Câu 31–40 (nguồn Sinh học Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": [
+   "f8d0fc71d936ba66390a95c0d1d0d3f2",
+   "5aff4a722c1a5131e47e927fc1b125f9",
+   "0411863545684fcbd05c881561658a39"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-07/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": [
+   "1d418424fcc5a0ed99e252fdc1d8070c",
+   "ff5e47a97da51e709b5bfe7e07100e46",
+   "a69ecae0d4604f032a0d97d1ca9e3e93"
+  ],
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán khi tách (đáp án có trong phương án/ngân hàng thẻ, lời giải khớp kết luận), chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage (render pdftoppm kiểm tra Hình 1–3 Vật lý, Hình 1–2 Hóa học, Hình 3 Sinh học; Hình 1–2 Sinh học là ảnh minh họa, mô tả chú thích).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy đáp án/lời giải nguồn sau khi kiểm nhất quán, không có câu null.",
+   "Câu 7 (Vật lý 07): ngân hàng thẻ in trong de.pdf bị trùng hai thẻ “C. σ” và thiếu thẻ B. α, trong khi loi-giai.pdf ghi đáp án (1) A; (2) B; (3) C với (2) là α. Ngân hàng thẻ trong file này khôi phục thẻ “B. α” theo lời giải nguồn; cần phản biện xác nhận bản in gốc.",
+   "Dedupe: đối chiếu body_ratio ≥ 0,6 với pool Khoa học 1511 câu trong assets/data/tsa/ theo logic doi-chieu-trung.py; kết quả ở meta.trung_lap (0 câu trùng lẻ, dưới ngưỡng 80%)."
+  ]
+ }
+}

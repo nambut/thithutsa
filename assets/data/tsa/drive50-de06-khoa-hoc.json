@@ -1,0 +1,1347 @@
+{
+ "id": "drive50-de06-khoa-hoc",
+ "examId": "drive50de06khoahoc",
+ "code": "DRIVE50DE06KHOAHOC",
+ "name": "Drive TSA ĐỀ 06 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 30,
+  "tf": 5,
+  "input": 2,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Phát biểu nào mô tả đúng điều kiện để một tia sáng từ lõi đi tới mặt phân cách lõi - vỏ xảy ra phản xạ toàn phần?",
+   "code": "DRIVE50DE06KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — ÁNH SÁNG TRONG SỢI QUANG VÀ BÀI TOÁN SUY HAO TÍN HIỆU\nSự phát triển của Internet tốc độ cao gắn liền với khả năng truyền các xung ánh sáng đi rất xa trong những sợi thủy tinh mảnh. Trong bài viết “Truyền thông cáp quang: Sự khởi đầu”, Tia Sáng giới thiệu hành trình nghiên cứu của Charles K. Kao, người góp phần chỉ ra rằng sợi thủy tinh đủ tinh khiết có thể truyền tín hiệu quang với suy hao thấp. Trong sợi quang thông dụng, một lõi có chiết suất lớn được bao bọc bởi lớp vỏ có chiết suất nhỏ hơn. Khi tia sáng từ lõi gặp mặt phân cách với góc tới đủ lớn so với pháp tuyến, hiện tượng phản xạ toàn phần giúp giữ tia sáng trong lõi. Tuy nhiên, phản xạ toàn phần không có nghĩa là công suất tín hiệu luôn được bảo toàn tuyệt đối.\nTrong mô hình luyện tập này, lõi và vỏ có chiết suất lần lượt là n1 = 1,50 và n2 = 1,45. Góc giới hạn igh của tia đi từ lõi sang vỏ thỏa mãn sin igh = n2/n1. Bên cạnh yêu cầu về góc truyền, các hạt bụi, khuyết tật vật liệu và các mối nối đều có thể làm tín hiệu suy giảm. Kỹ sư thường mô tả suy hao qua đại lượng A = 10log10(Pvào/Pra), tính bằng decibel (dB), với P là công suất quang. Với một đoạn sợi đồng chất dài L, ta giả sử Asợi = αL; suy hao của sợi và của các mối nối được cộng trực tiếp theo đơn vị dB.\nMột nhóm học sinh mô phỏng hai loại sợi F1 và F2 có hệ số suy hao lần lượt 0,20 dB/km và 0,25 dB/km. Nguồn phát có công suất 1,000 mW; các giá trị dưới đây đo trong điều kiện chưa tính mối nối. Để lựa chọn tuyến truyền dẫn thực tế, nhóm còn phải tính chiều dài đường đi, số mối nối, suy hao do đấu nối và ngưỡng công suất tối thiểu tại máy thu. Vì vậy, loại sợi có hệ số suy hao thấp hơn chưa chắc tạo ra tuyến truyền có tín hiệu thu mạnh hơn, nếu tổng chiều dài và các phụ kiện khác nhau. Các kết luận của bài chỉ áp dụng cho mô hình với thông số không đổi, chưa xét tán sắc xung hay ảnh hưởng nhiệt độ.\n[Bảng 1. Công suất thu theo chiều dài – số liệu mô phỏng (mW): Chiều dài L (km): 0 | 10 | 20 | 30 | 40; Sợi F1: 1,000 | 0,631 | 0,398 | 0,251 | 0,158; Sợi F2: 1,000 | 0,562 | 0,316 | 0,178 | 0,100.]\n[Hình 1. Biểu diễn công suất thu của hai sợi quang (dữ liệu mô phỏng): đồ thị đường, trục hoành Chiều dài sợi quang (km) 0–40, trục tung Công suất thu (mW) 0,0–1,0; đường đỏ liền Sợi F1: 0,20 dB/km qua các điểm (0; 1,000), (10; 0,631), (20; 0,398), (30; 0,251), (40; 0,158); đường xanh đứt Sợi F2: 0,25 dB/km qua các điểm (0; 1,000), (10; 0,562), (20; 0,316), (30; 0,178), (40; 0,100).]\nNguồn gợi mở: Tia Sáng, “Truyền thông cáp quang: Sự khởi đầu” (https://tiasang.com.vn/truyen-thong-cap-quang-su-khoi-dau-5029419.html). Bảng 1 và Hình 1 là số liệu mô phỏng phục vụ bài tập.",
+   "options": [
+    {
+     "label": "A",
+     "text": "n1 < n2 và góc tới lớn hơn góc giới hạn."
+    },
+    {
+     "label": "B",
+     "text": "n1 > n2 và góc tới lớn hơn góc giới hạn."
+    },
+    {
+     "label": "C",
+     "text": "n1 > n2 và góc tới nhỏ hơn góc giới hạn."
+    },
+    {
+     "label": "D",
+     "text": "n1 = n2 và góc tới bằng góc giới hạn."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét sợi F1 dài 20 km, chưa tính suy hao mối nối. Độ suy hao công suất quang bằng bao nhiêu?",
+   "code": "DRIVE50DE06KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — ÁNH SÁNG TRONG SỢI QUANG VÀ BÀI TOÁN SUY HAO TÍN HIỆU\nSự phát triển của Internet tốc độ cao gắn liền với khả năng truyền các xung ánh sáng đi rất xa trong những sợi thủy tinh mảnh. Trong bài viết “Truyền thông cáp quang: Sự khởi đầu”, Tia Sáng giới thiệu hành trình nghiên cứu của Charles K. Kao, người góp phần chỉ ra rằng sợi thủy tinh đủ tinh khiết có thể truyền tín hiệu quang với suy hao thấp. Trong sợi quang thông dụng, một lõi có chiết suất lớn được bao bọc bởi lớp vỏ có chiết suất nhỏ hơn. Khi tia sáng từ lõi gặp mặt phân cách với góc tới đủ lớn so với pháp tuyến, hiện tượng phản xạ toàn phần giúp giữ tia sáng trong lõi. Tuy nhiên, phản xạ toàn phần không có nghĩa là công suất tín hiệu luôn được bảo toàn tuyệt đối.\nTrong mô hình luyện tập này, lõi và vỏ có chiết suất lần lượt là n1 = 1,50 và n2 = 1,45. Góc giới hạn igh của tia đi từ lõi sang vỏ thỏa mãn sin igh = n2/n1. Bên cạnh yêu cầu về góc truyền, các hạt bụi, khuyết tật vật liệu và các mối nối đều có thể làm tín hiệu suy giảm. Kỹ sư thường mô tả suy hao qua đại lượng A = 10log10(Pvào/Pra), tính bằng decibel (dB), với P là công suất quang. Với một đoạn sợi đồng chất dài L, ta giả sử Asợi = αL; suy hao của sợi và của các mối nối được cộng trực tiếp theo đơn vị dB.\nMột nhóm học sinh mô phỏng hai loại sợi F1 và F2 có hệ số suy hao lần lượt 0,20 dB/km và 0,25 dB/km. Nguồn phát có công suất 1,000 mW; các giá trị dưới đây đo trong điều kiện chưa tính mối nối. Để lựa chọn tuyến truyền dẫn thực tế, nhóm còn phải tính chiều dài đường đi, số mối nối, suy hao do đấu nối và ngưỡng công suất tối thiểu tại máy thu. Vì vậy, loại sợi có hệ số suy hao thấp hơn chưa chắc tạo ra tuyến truyền có tín hiệu thu mạnh hơn, nếu tổng chiều dài và các phụ kiện khác nhau. Các kết luận của bài chỉ áp dụng cho mô hình với thông số không đổi, chưa xét tán sắc xung hay ảnh hưởng nhiệt độ.\n[Bảng 1. Công suất thu theo chiều dài – số liệu mô phỏng (mW): Chiều dài L (km): 0 | 10 | 20 | 30 | 40; Sợi F1: 1,000 | 0,631 | 0,398 | 0,251 | 0,158; Sợi F2: 1,000 | 0,562 | 0,316 | 0,178 | 0,100.]\n[Hình 1. Biểu diễn công suất thu của hai sợi quang (dữ liệu mô phỏng): đồ thị đường, trục hoành Chiều dài sợi quang (km) 0–40, trục tung Công suất thu (mW) 0,0–1,0; đường đỏ liền Sợi F1: 0,20 dB/km qua các điểm (0; 1,000), (10; 0,631), (20; 0,398), (30; 0,251), (40; 0,158); đường xanh đứt Sợi F2: 0,25 dB/km qua các điểm (0; 1,000), (10; 0,562), (20; 0,316), (30; 0,178), (40; 0,100).]\nNguồn gợi mở: Tia Sáng, “Truyền thông cáp quang: Sự khởi đầu” (https://tiasang.com.vn/truyen-thong-cap-quang-su-khoi-dau-5029419.html). Bảng 1 và Hình 1 là số liệu mô phỏng phục vụ bài tập.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 dB."
+    },
+    {
+     "label": "B",
+     "text": "4 dB."
+    },
+    {
+     "label": "C",
+     "text": "5 dB."
+    },
+    {
+     "label": "D",
+     "text": "8 dB."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "tf",
+   "text": "Đánh giá từng nhận định sau theo mô hình và dữ liệu đã cho.\nỞ 20 km, sợi F1 cho công suất thu lớn hơn sợi F2.",
+   "code": "DRIVE50DE06KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — ÁNH SÁNG TRONG SỢI QUANG VÀ BÀI TOÁN SUY HAO TÍN HIỆU\nSự phát triển của Internet tốc độ cao gắn liền với khả năng truyền các xung ánh sáng đi rất xa trong những sợi thủy tinh mảnh. Trong bài viết “Truyền thông cáp quang: Sự khởi đầu”, Tia Sáng giới thiệu hành trình nghiên cứu của Charles K. Kao, người góp phần chỉ ra rằng sợi thủy tinh đủ tinh khiết có thể truyền tín hiệu quang với suy hao thấp. Trong sợi quang thông dụng, một lõi có chiết suất lớn được bao bọc bởi lớp vỏ có chiết suất nhỏ hơn. Khi tia sáng từ lõi gặp mặt phân cách với góc tới đủ lớn so với pháp tuyến, hiện tượng phản xạ toàn phần giúp giữ tia sáng trong lõi. Tuy nhiên, phản xạ toàn phần không có nghĩa là công suất tín hiệu luôn được bảo toàn tuyệt đối.\nTrong mô hình luyện tập này, lõi và vỏ có chiết suất lần lượt là n1 = 1,50 và n2 = 1,45. Góc giới hạn igh của tia đi từ lõi sang vỏ thỏa mãn sin igh = n2/n1. Bên cạnh yêu cầu về góc truyền, các hạt bụi, khuyết tật vật liệu và các mối nối đều có thể làm tín hiệu suy giảm. Kỹ sư thường mô tả suy hao qua đại lượng A = 10log10(Pvào/Pra), tính bằng decibel (dB), với P là công suất quang. Với một đoạn sợi đồng chất dài L, ta giả sử Asợi = αL; suy hao của sợi và của các mối nối được cộng trực tiếp theo đơn vị dB.\nMột nhóm học sinh mô phỏng hai loại sợi F1 và F2 có hệ số suy hao lần lượt 0,20 dB/km và 0,25 dB/km. Nguồn phát có công suất 1,000 mW; các giá trị dưới đây đo trong điều kiện chưa tính mối nối. Để lựa chọn tuyến truyền dẫn thực tế, nhóm còn phải tính chiều dài đường đi, số mối nối, suy hao do đấu nối và ngưỡng công suất tối thiểu tại máy thu. Vì vậy, loại sợi có hệ số suy hao thấp hơn chưa chắc tạo ra tuyến truyền có tín hiệu thu mạnh hơn, nếu tổng chiều dài và các phụ kiện khác nhau. Các kết luận của bài chỉ áp dụng cho mô hình với thông số không đổi, chưa xét tán sắc xung hay ảnh hưởng nhiệt độ.\n[Bảng 1. Công suất thu theo chiều dài – số liệu mô phỏng (mW): Chiều dài L (km): 0 | 10 | 20 | 30 | 40; Sợi F1: 1,000 | 0,631 | 0,398 | 0,251 | 0,158; Sợi F2: 1,000 | 0,562 | 0,316 | 0,178 | 0,100.]\n[Hình 1. Biểu diễn công suất thu của hai sợi quang (dữ liệu mô phỏng): đồ thị đường, trục hoành Chiều dài sợi quang (km) 0–40, trục tung Công suất thu (mW) 0,0–1,0; đường đỏ liền Sợi F1: 0,20 dB/km qua các điểm (0; 1,000), (10; 0,631), (20; 0,398), (30; 0,251), (40; 0,158); đường xanh đứt Sợi F2: 0,25 dB/km qua các điểm (0; 1,000), (10; 0,562), (20; 0,316), (30; 0,178), (40; 0,100).]\nNguồn gợi mở: Tia Sáng, “Truyền thông cáp quang: Sự khởi đầu” (https://tiasang.com.vn/truyen-thong-cap-quang-su-khoi-dau-5029419.html). Bảng 1 và Hình 1 là số liệu mô phỏng phục vụ bài tập.",
+   "statements": [
+    "Ở 20 km, sợi F1 cho công suất thu lớn hơn sợi F2."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "input",
+   "text": "Một tuyến dùng sợi F1 có hai mối nối, mỗi mối suy hao 1,0 dB. Tổng ngân sách suy hao cho phép không vượt 12,0 dB. Chiều dài sợi lớn nhất có thể sử dụng theo mô hình là bao nhiêu kilômét? Điền một số vào ô trống.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE06KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — ÁNH SÁNG TRONG SỢI QUANG VÀ BÀI TOÁN SUY HAO TÍN HIỆU\nSự phát triển của Internet tốc độ cao gắn liền với khả năng truyền các xung ánh sáng đi rất xa trong những sợi thủy tinh mảnh. Trong bài viết “Truyền thông cáp quang: Sự khởi đầu”, Tia Sáng giới thiệu hành trình nghiên cứu của Charles K. Kao, người góp phần chỉ ra rằng sợi thủy tinh đủ tinh khiết có thể truyền tín hiệu quang với suy hao thấp. Trong sợi quang thông dụng, một lõi có chiết suất lớn được bao bọc bởi lớp vỏ có chiết suất nhỏ hơn. Khi tia sáng từ lõi gặp mặt phân cách với góc tới đủ lớn so với pháp tuyến, hiện tượng phản xạ toàn phần giúp giữ tia sáng trong lõi. Tuy nhiên, phản xạ toàn phần không có nghĩa là công suất tín hiệu luôn được bảo toàn tuyệt đối.\nTrong mô hình luyện tập này, lõi và vỏ có chiết suất lần lượt là n1 = 1,50 và n2 = 1,45. Góc giới hạn igh của tia đi từ lõi sang vỏ thỏa mãn sin igh = n2/n1. Bên cạnh yêu cầu về góc truyền, các hạt bụi, khuyết tật vật liệu và các mối nối đều có thể làm tín hiệu suy giảm. Kỹ sư thường mô tả suy hao qua đại lượng A = 10log10(Pvào/Pra), tính bằng decibel (dB), với P là công suất quang. Với một đoạn sợi đồng chất dài L, ta giả sử Asợi = αL; suy hao của sợi và của các mối nối được cộng trực tiếp theo đơn vị dB.\nMột nhóm học sinh mô phỏng hai loại sợi F1 và F2 có hệ số suy hao lần lượt 0,20 dB/km và 0,25 dB/km. Nguồn phát có công suất 1,000 mW; các giá trị dưới đây đo trong điều kiện chưa tính mối nối. Để lựa chọn tuyến truyền dẫn thực tế, nhóm còn phải tính chiều dài đường đi, số mối nối, suy hao do đấu nối và ngưỡng công suất tối thiểu tại máy thu. Vì vậy, loại sợi có hệ số suy hao thấp hơn chưa chắc tạo ra tuyến truyền có tín hiệu thu mạnh hơn, nếu tổng chiều dài và các phụ kiện khác nhau. Các kết luận của bài chỉ áp dụng cho mô hình với thông số không đổi, chưa xét tán sắc xung hay ảnh hưởng nhiệt độ.\n[Bảng 1. Công suất thu theo chiều dài – số liệu mô phỏng (mW): Chiều dài L (km): 0 | 10 | 20 | 30 | 40; Sợi F1: 1,000 | 0,631 | 0,398 | 0,251 | 0,158; Sợi F2: 1,000 | 0,562 | 0,316 | 0,178 | 0,100.]\n[Hình 1. Biểu diễn công suất thu của hai sợi quang (dữ liệu mô phỏng): đồ thị đường, trục hoành Chiều dài sợi quang (km) 0–40, trục tung Công suất thu (mW) 0,0–1,0; đường đỏ liền Sợi F1: 0,20 dB/km qua các điểm (0; 1,000), (10; 0,631), (20; 0,398), (30; 0,251), (40; 0,158); đường xanh đứt Sợi F2: 0,25 dB/km qua các điểm (0; 1,000), (10; 0,562), (20; 0,316), (30; 0,178), (40; 0,100).]\nNguồn gợi mở: Tia Sáng, “Truyền thông cáp quang: Sự khởi đầu” (https://tiasang.com.vn/truyen-thong-cap-quang-su-khoi-dau-5029419.html). Bảng 1 và Hình 1 là số liệu mô phỏng phục vụ bài tập.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai phương án đều phát từ nguồn 1,000 mW. Tuyến X dùng F1 dài 45 km và có hai mối nối, mỗi mối suy hao 0,5 dB. Tuyến Y dùng F2 dài 32 km và có hai mối nối, mỗi mối suy hao 0,8 dB. Máy thu yêu cầu công suất không nhỏ hơn 0,105 mW. Kết luận nào đúng nhất?",
+   "code": "DRIVE50DE06KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — ÁNH SÁNG TRONG SỢI QUANG VÀ BÀI TOÁN SUY HAO TÍN HIỆU\nSự phát triển của Internet tốc độ cao gắn liền với khả năng truyền các xung ánh sáng đi rất xa trong những sợi thủy tinh mảnh. Trong bài viết “Truyền thông cáp quang: Sự khởi đầu”, Tia Sáng giới thiệu hành trình nghiên cứu của Charles K. Kao, người góp phần chỉ ra rằng sợi thủy tinh đủ tinh khiết có thể truyền tín hiệu quang với suy hao thấp. Trong sợi quang thông dụng, một lõi có chiết suất lớn được bao bọc bởi lớp vỏ có chiết suất nhỏ hơn. Khi tia sáng từ lõi gặp mặt phân cách với góc tới đủ lớn so với pháp tuyến, hiện tượng phản xạ toàn phần giúp giữ tia sáng trong lõi. Tuy nhiên, phản xạ toàn phần không có nghĩa là công suất tín hiệu luôn được bảo toàn tuyệt đối.\nTrong mô hình luyện tập này, lõi và vỏ có chiết suất lần lượt là n1 = 1,50 và n2 = 1,45. Góc giới hạn igh của tia đi từ lõi sang vỏ thỏa mãn sin igh = n2/n1. Bên cạnh yêu cầu về góc truyền, các hạt bụi, khuyết tật vật liệu và các mối nối đều có thể làm tín hiệu suy giảm. Kỹ sư thường mô tả suy hao qua đại lượng A = 10log10(Pvào/Pra), tính bằng decibel (dB), với P là công suất quang. Với một đoạn sợi đồng chất dài L, ta giả sử Asợi = αL; suy hao của sợi và của các mối nối được cộng trực tiếp theo đơn vị dB.\nMột nhóm học sinh mô phỏng hai loại sợi F1 và F2 có hệ số suy hao lần lượt 0,20 dB/km và 0,25 dB/km. Nguồn phát có công suất 1,000 mW; các giá trị dưới đây đo trong điều kiện chưa tính mối nối. Để lựa chọn tuyến truyền dẫn thực tế, nhóm còn phải tính chiều dài đường đi, số mối nối, suy hao do đấu nối và ngưỡng công suất tối thiểu tại máy thu. Vì vậy, loại sợi có hệ số suy hao thấp hơn chưa chắc tạo ra tuyến truyền có tín hiệu thu mạnh hơn, nếu tổng chiều dài và các phụ kiện khác nhau. Các kết luận của bài chỉ áp dụng cho mô hình với thông số không đổi, chưa xét tán sắc xung hay ảnh hưởng nhiệt độ.\n[Bảng 1. Công suất thu theo chiều dài – số liệu mô phỏng (mW): Chiều dài L (km): 0 | 10 | 20 | 30 | 40; Sợi F1: 1,000 | 0,631 | 0,398 | 0,251 | 0,158; Sợi F2: 1,000 | 0,562 | 0,316 | 0,178 | 0,100.]\n[Hình 1. Biểu diễn công suất thu của hai sợi quang (dữ liệu mô phỏng): đồ thị đường, trục hoành Chiều dài sợi quang (km) 0–40, trục tung Công suất thu (mW) 0,0–1,0; đường đỏ liền Sợi F1: 0,20 dB/km qua các điểm (0; 1,000), (10; 0,631), (20; 0,398), (30; 0,251), (40; 0,158); đường xanh đứt Sợi F2: 0,25 dB/km qua các điểm (0; 1,000), (10; 0,562), (20; 0,316), (30; 0,178), (40; 0,100).]\nNguồn gợi mở: Tia Sáng, “Truyền thông cáp quang: Sự khởi đầu” (https://tiasang.com.vn/truyen-thong-cap-quang-su-khoi-dau-5029419.html). Bảng 1 và Hình 1 là số liệu mô phỏng phục vụ bài tập.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ tuyến X đạt vì F1 luôn có suy hao toàn tuyến nhỏ hơn F2."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ tuyến Y đạt vì tổng suy hao của Y nhỏ hơn và công suất thu vượt ngưỡng."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai tuyến đạt vì mỗi tuyến có đúng hai mối nối."
+    },
+    {
+     "label": "D",
+     "text": "Cả hai đều không đạt vì suy hao sợi đều vượt 8 dB."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Bộ phận tách ẩm trong chu trình sấy bơm nhiệt loại nước khỏi không khí chủ yếu bằng hiện tượng nào?",
+   "code": "DRIVE50DE06KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — SẤY NÔNG SẢN BẰNG BƠM NHIỆT: TIẾT KIỆM ĐIỆN HAY GIỮ CHẤT LƯỢNG?\nSấy nông sản là quá trình tách một phần nước ra khỏi sản phẩm để kéo dài thời gian bảo quản. Bài viết “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” trên Tia Sáng giới thiệu phương pháp dùng luồng không khí khô, nhiệt độ phù hợp và một hệ thống thu hồi – tách ẩm. Với các nguyên liệu dễ biến màu, mục tiêu nghiên cứu không chỉ là làm khô nhanh mà còn phải giảm tiêu thụ điện và hạn chế sự biến đổi chất lượng. Bơm nhiệt sử dụng công điện để vận chuyển năng lượng nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao; vì vậy, nhiệt hữu ích cấp cho buồng sấy có thể lớn hơn điện năng trực tiếp cấp cho máy nén.\nỞ giai đoạn tuần hoàn, không khí được gia nhiệt rồi đi qua nông sản, nhận hơi nước bốc ra từ nguyên liệu. Không khí ẩm sau đó được làm lạnh để hơi nước ngưng tụ, trước khi được đưa trở lại chu trình. Trong một mô hình đơn giản, nhiệt cần thiết để hóa hơi một khối lượng nước m là Q = mλ, với λ là nhiệt hóa hơi riêng; còn hệ số hiệu quả của bơm nhiệt khi cấp nhiệt được định nghĩa là COP = Qcấp/Wmáy. Công thức này chỉ phù hợp khi các đại lượng được tính trên cùng một khoảng thời gian và cùng ranh giới hệ thống.\nMột nhóm học sinh khảo sát ba chế độ sấy cùng loại trái cây. Mỗi mẻ ban đầu nặng 6,0 kg, chứa 75% nước theo khối lượng; sản phẩm cuối còn 25% nước. Chất khô được xem là không bị thất thoát. Trong thí nghiệm mô phỏng, độ lệch màu ΔE càng nhỏ biểu thị màu càng ít thay đổi; nhóm giữ khối lượng đầu, tốc độ gió và tiêu chí độ ẩm cuối như nhau. Tuy nhiên, từ ba lần đo riêng lẻ chưa thể khẳng định một công nghệ luôn tốt nhất cho mọi loại nông sản. Để suy luận về khả năng áp dụng thực tế, cần kết hợp các ràng buộc về thời gian, năng lượng và mức chấp nhận được của màu sản phẩm.\n[Bảng 2. Kết quả ba chế độ sấy – số liệu mô phỏng: Chế độ A: Công nghệ Điện trở, Nhiệt độ khí sấy 50 °C, Điện năng 12,0 MJ, Thời gian 7 giờ, ΔE = 5; Chế độ B: Bơm nhiệt, 50 °C, 6,0 MJ, 6 giờ, ΔE = 4; Chế độ C: Bơm nhiệt, 60 °C, 5,0 MJ, 4 giờ, ΔE = 9.]\n[Hình 2. So sánh điện năng tiêu thụ của ba chế độ sấy: biểu đồ cột Điện năng tiêu thụ (MJ): A: điện trở 50 °C = 12,0 MJ; B: bơm nhiệt 50 °C = 6,0 MJ; C: bơm nhiệt 60 °C = 5,0 MJ.]\nCho λ = 2,3 MJ/kg trong các câu tính toán. Nguồn gợi mở: Tia Sáng, “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” (https://tiasang.com.vn/giu-chat-luong-nong-san-bang-cong-nghe-say-bom-nhiet-5019224.html). Bảng 2 và Hình 2 là dữ liệu mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Làm hơi nước ngưng tụ thành nước lỏng."
+    },
+    {
+     "label": "B",
+     "text": "Làm tăng áp suất hơi để tạo thêm hơi nước."
+    },
+    {
+     "label": "C",
+     "text": "Biến hơi nước trực tiếp thành chất rắn."
+    },
+    {
+     "label": "D",
+     "text": "Làm phân hủy phân tử nước thành khí."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Khối lượng nước được loại khỏi mẻ 6,0 kg khi độ ẩm giảm từ 75% xuống 25% khối lượng là bao nhiêu?",
+   "code": "DRIVE50DE06KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — SẤY NÔNG SẢN BẰNG BƠM NHIỆT: TIẾT KIỆM ĐIỆN HAY GIỮ CHẤT LƯỢNG?\nSấy nông sản là quá trình tách một phần nước ra khỏi sản phẩm để kéo dài thời gian bảo quản. Bài viết “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” trên Tia Sáng giới thiệu phương pháp dùng luồng không khí khô, nhiệt độ phù hợp và một hệ thống thu hồi – tách ẩm. Với các nguyên liệu dễ biến màu, mục tiêu nghiên cứu không chỉ là làm khô nhanh mà còn phải giảm tiêu thụ điện và hạn chế sự biến đổi chất lượng. Bơm nhiệt sử dụng công điện để vận chuyển năng lượng nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao; vì vậy, nhiệt hữu ích cấp cho buồng sấy có thể lớn hơn điện năng trực tiếp cấp cho máy nén.\nỞ giai đoạn tuần hoàn, không khí được gia nhiệt rồi đi qua nông sản, nhận hơi nước bốc ra từ nguyên liệu. Không khí ẩm sau đó được làm lạnh để hơi nước ngưng tụ, trước khi được đưa trở lại chu trình. Trong một mô hình đơn giản, nhiệt cần thiết để hóa hơi một khối lượng nước m là Q = mλ, với λ là nhiệt hóa hơi riêng; còn hệ số hiệu quả của bơm nhiệt khi cấp nhiệt được định nghĩa là COP = Qcấp/Wmáy. Công thức này chỉ phù hợp khi các đại lượng được tính trên cùng một khoảng thời gian và cùng ranh giới hệ thống.\nMột nhóm học sinh khảo sát ba chế độ sấy cùng loại trái cây. Mỗi mẻ ban đầu nặng 6,0 kg, chứa 75% nước theo khối lượng; sản phẩm cuối còn 25% nước. Chất khô được xem là không bị thất thoát. Trong thí nghiệm mô phỏng, độ lệch màu ΔE càng nhỏ biểu thị màu càng ít thay đổi; nhóm giữ khối lượng đầu, tốc độ gió và tiêu chí độ ẩm cuối như nhau. Tuy nhiên, từ ba lần đo riêng lẻ chưa thể khẳng định một công nghệ luôn tốt nhất cho mọi loại nông sản. Để suy luận về khả năng áp dụng thực tế, cần kết hợp các ràng buộc về thời gian, năng lượng và mức chấp nhận được của màu sản phẩm.\n[Bảng 2. Kết quả ba chế độ sấy – số liệu mô phỏng: Chế độ A: Công nghệ Điện trở, Nhiệt độ khí sấy 50 °C, Điện năng 12,0 MJ, Thời gian 7 giờ, ΔE = 5; Chế độ B: Bơm nhiệt, 50 °C, 6,0 MJ, 6 giờ, ΔE = 4; Chế độ C: Bơm nhiệt, 60 °C, 5,0 MJ, 4 giờ, ΔE = 9.]\n[Hình 2. So sánh điện năng tiêu thụ của ba chế độ sấy: biểu đồ cột Điện năng tiêu thụ (MJ): A: điện trở 50 °C = 12,0 MJ; B: bơm nhiệt 50 °C = 6,0 MJ; C: bơm nhiệt 60 °C = 5,0 MJ.]\nCho λ = 2,3 MJ/kg trong các câu tính toán. Nguồn gợi mở: Tia Sáng, “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” (https://tiasang.com.vn/giu-chat-luong-nong-san-bang-cong-nghe-say-bom-nhiet-5019224.html). Bảng 2 và Hình 2 là dữ liệu mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,0 kg."
+    },
+    {
+     "label": "B",
+     "text": "3,5 kg."
+    },
+    {
+     "label": "C",
+     "text": "4,0 kg."
+    },
+    {
+     "label": "D",
+     "text": "4,5 kg."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "drag",
+   "text": "Sắp xếp bốn công đoạn thành thứ tự hợp lý cho một vòng sấy tuần hoàn, bắt đầu ở thời điểm không khí sắp được gia nhiệt. Điền mã thẻ vào các ô trống từ (1) đến (4).\nChu trình: (1) [[1]] → (2) [[2]] → (3) [[3]] → (4) [[4]] → lặp lại.",
+   "code": "DRIVE50DE06KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — SẤY NÔNG SẢN BẰNG BƠM NHIỆT: TIẾT KIỆM ĐIỆN HAY GIỮ CHẤT LƯỢNG?\nSấy nông sản là quá trình tách một phần nước ra khỏi sản phẩm để kéo dài thời gian bảo quản. Bài viết “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” trên Tia Sáng giới thiệu phương pháp dùng luồng không khí khô, nhiệt độ phù hợp và một hệ thống thu hồi – tách ẩm. Với các nguyên liệu dễ biến màu, mục tiêu nghiên cứu không chỉ là làm khô nhanh mà còn phải giảm tiêu thụ điện và hạn chế sự biến đổi chất lượng. Bơm nhiệt sử dụng công điện để vận chuyển năng lượng nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao; vì vậy, nhiệt hữu ích cấp cho buồng sấy có thể lớn hơn điện năng trực tiếp cấp cho máy nén.\nỞ giai đoạn tuần hoàn, không khí được gia nhiệt rồi đi qua nông sản, nhận hơi nước bốc ra từ nguyên liệu. Không khí ẩm sau đó được làm lạnh để hơi nước ngưng tụ, trước khi được đưa trở lại chu trình. Trong một mô hình đơn giản, nhiệt cần thiết để hóa hơi một khối lượng nước m là Q = mλ, với λ là nhiệt hóa hơi riêng; còn hệ số hiệu quả của bơm nhiệt khi cấp nhiệt được định nghĩa là COP = Qcấp/Wmáy. Công thức này chỉ phù hợp khi các đại lượng được tính trên cùng một khoảng thời gian và cùng ranh giới hệ thống.\nMột nhóm học sinh khảo sát ba chế độ sấy cùng loại trái cây. Mỗi mẻ ban đầu nặng 6,0 kg, chứa 75% nước theo khối lượng; sản phẩm cuối còn 25% nước. Chất khô được xem là không bị thất thoát. Trong thí nghiệm mô phỏng, độ lệch màu ΔE càng nhỏ biểu thị màu càng ít thay đổi; nhóm giữ khối lượng đầu, tốc độ gió và tiêu chí độ ẩm cuối như nhau. Tuy nhiên, từ ba lần đo riêng lẻ chưa thể khẳng định một công nghệ luôn tốt nhất cho mọi loại nông sản. Để suy luận về khả năng áp dụng thực tế, cần kết hợp các ràng buộc về thời gian, năng lượng và mức chấp nhận được của màu sản phẩm.\n[Bảng 2. Kết quả ba chế độ sấy – số liệu mô phỏng: Chế độ A: Công nghệ Điện trở, Nhiệt độ khí sấy 50 °C, Điện năng 12,0 MJ, Thời gian 7 giờ, ΔE = 5; Chế độ B: Bơm nhiệt, 50 °C, 6,0 MJ, 6 giờ, ΔE = 4; Chế độ C: Bơm nhiệt, 60 °C, 5,0 MJ, 4 giờ, ΔE = 9.]\n[Hình 2. So sánh điện năng tiêu thụ của ba chế độ sấy: biểu đồ cột Điện năng tiêu thụ (MJ): A: điện trở 50 °C = 12,0 MJ; B: bơm nhiệt 50 °C = 6,0 MJ; C: bơm nhiệt 60 °C = 5,0 MJ.]\nCho λ = 2,3 MJ/kg trong các câu tính toán. Nguồn gợi mở: Tia Sáng, “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” (https://tiasang.com.vn/giu-chat-luong-nong-san-bang-cong-nghe-say-bom-nhiet-5019224.html). Bảng 2 và Hình 2 là dữ liệu mô phỏng.",
+   "bank": [
+    "[A] Tách ẩm bằng ngưng tụ",
+    "[B] Thổi qua nguyên liệu",
+    "[C] Gia nhiệt luồng khí",
+    "[D] Hồi lưu không khí đã làm khô",
+    "[E] Tăng độ ẩm bằng phun nước."
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm học sinh đưa ra các kết luận sau từ Bảng 2. Hãy đánh giá đúng/sai với phạm vi dữ liệu ba mẻ thí nghiệm.\nỞ cùng 50 °C, B dùng ít điện năng hơn A đúng 50%.",
+   "code": "DRIVE50DE06KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — SẤY NÔNG SẢN BẰNG BƠM NHIỆT: TIẾT KIỆM ĐIỆN HAY GIỮ CHẤT LƯỢNG?\nSấy nông sản là quá trình tách một phần nước ra khỏi sản phẩm để kéo dài thời gian bảo quản. Bài viết “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” trên Tia Sáng giới thiệu phương pháp dùng luồng không khí khô, nhiệt độ phù hợp và một hệ thống thu hồi – tách ẩm. Với các nguyên liệu dễ biến màu, mục tiêu nghiên cứu không chỉ là làm khô nhanh mà còn phải giảm tiêu thụ điện và hạn chế sự biến đổi chất lượng. Bơm nhiệt sử dụng công điện để vận chuyển năng lượng nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao; vì vậy, nhiệt hữu ích cấp cho buồng sấy có thể lớn hơn điện năng trực tiếp cấp cho máy nén.\nỞ giai đoạn tuần hoàn, không khí được gia nhiệt rồi đi qua nông sản, nhận hơi nước bốc ra từ nguyên liệu. Không khí ẩm sau đó được làm lạnh để hơi nước ngưng tụ, trước khi được đưa trở lại chu trình. Trong một mô hình đơn giản, nhiệt cần thiết để hóa hơi một khối lượng nước m là Q = mλ, với λ là nhiệt hóa hơi riêng; còn hệ số hiệu quả của bơm nhiệt khi cấp nhiệt được định nghĩa là COP = Qcấp/Wmáy. Công thức này chỉ phù hợp khi các đại lượng được tính trên cùng một khoảng thời gian và cùng ranh giới hệ thống.\nMột nhóm học sinh khảo sát ba chế độ sấy cùng loại trái cây. Mỗi mẻ ban đầu nặng 6,0 kg, chứa 75% nước theo khối lượng; sản phẩm cuối còn 25% nước. Chất khô được xem là không bị thất thoát. Trong thí nghiệm mô phỏng, độ lệch màu ΔE càng nhỏ biểu thị màu càng ít thay đổi; nhóm giữ khối lượng đầu, tốc độ gió và tiêu chí độ ẩm cuối như nhau. Tuy nhiên, từ ba lần đo riêng lẻ chưa thể khẳng định một công nghệ luôn tốt nhất cho mọi loại nông sản. Để suy luận về khả năng áp dụng thực tế, cần kết hợp các ràng buộc về thời gian, năng lượng và mức chấp nhận được của màu sản phẩm.\n[Bảng 2. Kết quả ba chế độ sấy – số liệu mô phỏng: Chế độ A: Công nghệ Điện trở, Nhiệt độ khí sấy 50 °C, Điện năng 12,0 MJ, Thời gian 7 giờ, ΔE = 5; Chế độ B: Bơm nhiệt, 50 °C, 6,0 MJ, 6 giờ, ΔE = 4; Chế độ C: Bơm nhiệt, 60 °C, 5,0 MJ, 4 giờ, ΔE = 9.]\n[Hình 2. So sánh điện năng tiêu thụ của ba chế độ sấy: biểu đồ cột Điện năng tiêu thụ (MJ): A: điện trở 50 °C = 12,0 MJ; B: bơm nhiệt 50 °C = 6,0 MJ; C: bơm nhiệt 60 °C = 5,0 MJ.]\nCho λ = 2,3 MJ/kg trong các câu tính toán. Nguồn gợi mở: Tia Sáng, “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” (https://tiasang.com.vn/giu-chat-luong-nong-san-bang-cong-nghe-say-bom-nhiet-5019224.html). Bảng 2 và Hình 2 là dữ liệu mô phỏng.",
+   "statements": [
+    "Ở cùng 50 °C, B dùng ít điện năng hơn A đúng 50%."
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một mô hình lý tưởng riêng, để bốc hơi lượng nước tính ở Câu 07 cần Q = mλ. Một bộ thu hồi nhiệt đáp ứng 20% nhu cầu Q, phần 80% còn lại do bơm nhiệt cấp với COP = 2,5. Quạt tiêu thụ thêm 0,60 MJ điện; bỏ qua mọi hao phí khác. Tổng điện năng cần cấp gần nhất với giá trị nào?",
+   "code": "DRIVE50DE06KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — SẤY NÔNG SẢN BẰNG BƠM NHIỆT: TIẾT KIỆM ĐIỆN HAY GIỮ CHẤT LƯỢNG?\nSấy nông sản là quá trình tách một phần nước ra khỏi sản phẩm để kéo dài thời gian bảo quản. Bài viết “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” trên Tia Sáng giới thiệu phương pháp dùng luồng không khí khô, nhiệt độ phù hợp và một hệ thống thu hồi – tách ẩm. Với các nguyên liệu dễ biến màu, mục tiêu nghiên cứu không chỉ là làm khô nhanh mà còn phải giảm tiêu thụ điện và hạn chế sự biến đổi chất lượng. Bơm nhiệt sử dụng công điện để vận chuyển năng lượng nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao; vì vậy, nhiệt hữu ích cấp cho buồng sấy có thể lớn hơn điện năng trực tiếp cấp cho máy nén.\nỞ giai đoạn tuần hoàn, không khí được gia nhiệt rồi đi qua nông sản, nhận hơi nước bốc ra từ nguyên liệu. Không khí ẩm sau đó được làm lạnh để hơi nước ngưng tụ, trước khi được đưa trở lại chu trình. Trong một mô hình đơn giản, nhiệt cần thiết để hóa hơi một khối lượng nước m là Q = mλ, với λ là nhiệt hóa hơi riêng; còn hệ số hiệu quả của bơm nhiệt khi cấp nhiệt được định nghĩa là COP = Qcấp/Wmáy. Công thức này chỉ phù hợp khi các đại lượng được tính trên cùng một khoảng thời gian và cùng ranh giới hệ thống.\nMột nhóm học sinh khảo sát ba chế độ sấy cùng loại trái cây. Mỗi mẻ ban đầu nặng 6,0 kg, chứa 75% nước theo khối lượng; sản phẩm cuối còn 25% nước. Chất khô được xem là không bị thất thoát. Trong thí nghiệm mô phỏng, độ lệch màu ΔE càng nhỏ biểu thị màu càng ít thay đổi; nhóm giữ khối lượng đầu, tốc độ gió và tiêu chí độ ẩm cuối như nhau. Tuy nhiên, từ ba lần đo riêng lẻ chưa thể khẳng định một công nghệ luôn tốt nhất cho mọi loại nông sản. Để suy luận về khả năng áp dụng thực tế, cần kết hợp các ràng buộc về thời gian, năng lượng và mức chấp nhận được của màu sản phẩm.\n[Bảng 2. Kết quả ba chế độ sấy – số liệu mô phỏng: Chế độ A: Công nghệ Điện trở, Nhiệt độ khí sấy 50 °C, Điện năng 12,0 MJ, Thời gian 7 giờ, ΔE = 5; Chế độ B: Bơm nhiệt, 50 °C, 6,0 MJ, 6 giờ, ΔE = 4; Chế độ C: Bơm nhiệt, 60 °C, 5,0 MJ, 4 giờ, ΔE = 9.]\n[Hình 2. So sánh điện năng tiêu thụ của ba chế độ sấy: biểu đồ cột Điện năng tiêu thụ (MJ): A: điện trở 50 °C = 12,0 MJ; B: bơm nhiệt 50 °C = 6,0 MJ; C: bơm nhiệt 60 °C = 5,0 MJ.]\nCho λ = 2,3 MJ/kg trong các câu tính toán. Nguồn gợi mở: Tia Sáng, “Giữ chất lượng nông sản bằng công nghệ sấy bơm nhiệt” (https://tiasang.com.vn/giu-chat-luong-nong-san-bang-cong-nghe-say-bom-nhiet-5019224.html). Bảng 2 và Hình 2 là dữ liệu mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,94 MJ."
+    },
+    {
+     "label": "B",
+     "text": "3,54 MJ."
+    },
+    {
+     "label": "C",
+     "text": "4,28 MJ."
+    },
+    {
+     "label": "D",
+     "text": "7,36 MJ."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Cảm biến gia tốc trên điện thoại trực tiếp đo đại lượng vật lý nào trong các đại lượng dưới đây?",
+   "code": "DRIVE50DE06KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — PHÁT HIỆN ĐỘNG ĐẤT BẰNG ĐIỆN THOẠI HAY TRẠM ĐỊA CHẤN?\nĐộng đất gây ra các dao động cơ học lan truyền trong lòng đất. Sóng P thường truyền nhanh hơn sóng S, vì thế tín hiệu sóng P có thể đến cảm biến trước khi các dao động mạnh hơn xuất hiện tại một vị trí. Một bài viết trên Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android”, giới thiệu khả năng sử dụng gia tốc kế của điện thoại thông minh để thu nhận rung động và gửi dữ liệu lên hệ thống trung tâm. Tuy vậy, tín hiệu gia tốc do động đất có thể bị lẫn với rung động do xe cộ hoặc hoạt động của người dùng. Hệ thống phải xử lý nhiều nguồn dữ liệu trước khi phát cảnh báo.\nTrong mô hình của đề, vận tốc truyền sóng P và sóng S lần lượt là vP = 6,0 km/s và vS = 3,0 km/s; giả sử cả hai truyền theo đường thẳng trong môi trường đồng nhất. Từ lúc nguồn phát dao động, thời điểm sóng đến vị trí cách tâm chấn một khoảng D được tính bởi t = D/v. Nếu hệ thống nhận biết sóng P tại vùng cần cảnh báo và mất thêm τ giây để xác nhận, truyền tin, thì khoảng thời gian cảnh báo trước khi sóng S đến xấp xỉ Δt = D/vS − D/vP − τ. Khi Δt ≤ 0, thông báo không đến trước sóng S theo mô hình này.\nCó hai quan điểm trong nhóm nghiên cứu. Quan điểm A cho rằng mạng điện thoại chi phí triển khai thấp và mật độ máy lớn ở đô thị giúp phát hiện sớm; tuy nhiên, nhiều thiết bị di động dễ tạo báo động nhầm. Quan điểm B ưu tiên mạng trạm địa chấn cố định đã hiệu chuẩn, vì dữ liệu ổn định hơn và có thể duy trì ở vùng ít dân; đổi lại, việc đặt trạm và vận hành cần chi phí đầu tư riêng. Cả hai nhóm đồng ý rằng một kết quả tốt tại thành phố không thể tự động áp dụng cho vùng nông thôn hoặc ngoài khơi.\nTrong một thí nghiệm giả định, mỗi khu vực được kiểm tra qua 40 tình huống có động đất mô phỏng. Hệ thống điện thoại và trạm cố định được chấm riêng theo số tình huống phát hiện, số cảnh báo nhầm và thời gian báo trước trung bình của các tình huống đã phát hiện. Mẫu nhỏ này dùng để so sánh, chưa đủ chứng minh khả năng vận hành trong mọi trận động đất thật. Học sinh phải phân biệt năng lực phát hiện, thời gian báo trước và tính đáng tin cậy khi đánh giá hai quan điểm.\n[Bảng 3. So sánh hai hệ thống trong phép thử mô phỏng: Đô thị – Điện thoại: Phát hiện 36/40 tình huống, Cảnh báo nhầm 5, Báo trước trung bình 10 s; Đô thị – Trạm cố định: 38/40, 1, 9 s; Nông thôn – Điện thoại: 12/40, 2, 4 s; Nông thôn – Trạm cố định: 36/40, 1, 8 s.]\n[Hình 3. Số tình huống phát hiện được theo khu vực (dữ liệu mô phỏng): biểu đồ cột Số tình huống phát hiện được: Đô thị: Điện thoại 36/40, Trạm địa chấn 38/40; Nông thôn: Điện thoại 12/40, Trạm địa chấn 36/40.]\nNguồn gợi mở: Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android” (https://tiasang.com.vn/phat-hien-va-canh-bao-dong-dat-bang-dien-thoai-android-5028267.html). Bảng 3 và Hình 3 là tình huống mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Gia tốc chuyển động của điện thoại."
+    },
+    {
+     "label": "B",
+     "text": "Áp suất tuyệt đối của không khí."
+    },
+    {
+     "label": "C",
+     "text": "Nhiệt dung riêng của vật liệu."
+    },
+    {
+     "label": "D",
+     "text": "Chiết suất quang học của màn hình."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Với vị trí cách tâm chấn 90 km, theo mô hình trong ngữ liệu, sóng P đến trước sóng S bao lâu?",
+   "code": "DRIVE50DE06KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — PHÁT HIỆN ĐỘNG ĐẤT BẰNG ĐIỆN THOẠI HAY TRẠM ĐỊA CHẤN?\nĐộng đất gây ra các dao động cơ học lan truyền trong lòng đất. Sóng P thường truyền nhanh hơn sóng S, vì thế tín hiệu sóng P có thể đến cảm biến trước khi các dao động mạnh hơn xuất hiện tại một vị trí. Một bài viết trên Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android”, giới thiệu khả năng sử dụng gia tốc kế của điện thoại thông minh để thu nhận rung động và gửi dữ liệu lên hệ thống trung tâm. Tuy vậy, tín hiệu gia tốc do động đất có thể bị lẫn với rung động do xe cộ hoặc hoạt động của người dùng. Hệ thống phải xử lý nhiều nguồn dữ liệu trước khi phát cảnh báo.\nTrong mô hình của đề, vận tốc truyền sóng P và sóng S lần lượt là vP = 6,0 km/s và vS = 3,0 km/s; giả sử cả hai truyền theo đường thẳng trong môi trường đồng nhất. Từ lúc nguồn phát dao động, thời điểm sóng đến vị trí cách tâm chấn một khoảng D được tính bởi t = D/v. Nếu hệ thống nhận biết sóng P tại vùng cần cảnh báo và mất thêm τ giây để xác nhận, truyền tin, thì khoảng thời gian cảnh báo trước khi sóng S đến xấp xỉ Δt = D/vS − D/vP − τ. Khi Δt ≤ 0, thông báo không đến trước sóng S theo mô hình này.\nCó hai quan điểm trong nhóm nghiên cứu. Quan điểm A cho rằng mạng điện thoại chi phí triển khai thấp và mật độ máy lớn ở đô thị giúp phát hiện sớm; tuy nhiên, nhiều thiết bị di động dễ tạo báo động nhầm. Quan điểm B ưu tiên mạng trạm địa chấn cố định đã hiệu chuẩn, vì dữ liệu ổn định hơn và có thể duy trì ở vùng ít dân; đổi lại, việc đặt trạm và vận hành cần chi phí đầu tư riêng. Cả hai nhóm đồng ý rằng một kết quả tốt tại thành phố không thể tự động áp dụng cho vùng nông thôn hoặc ngoài khơi.\nTrong một thí nghiệm giả định, mỗi khu vực được kiểm tra qua 40 tình huống có động đất mô phỏng. Hệ thống điện thoại và trạm cố định được chấm riêng theo số tình huống phát hiện, số cảnh báo nhầm và thời gian báo trước trung bình của các tình huống đã phát hiện. Mẫu nhỏ này dùng để so sánh, chưa đủ chứng minh khả năng vận hành trong mọi trận động đất thật. Học sinh phải phân biệt năng lực phát hiện, thời gian báo trước và tính đáng tin cậy khi đánh giá hai quan điểm.\n[Bảng 3. So sánh hai hệ thống trong phép thử mô phỏng: Đô thị – Điện thoại: Phát hiện 36/40 tình huống, Cảnh báo nhầm 5, Báo trước trung bình 10 s; Đô thị – Trạm cố định: 38/40, 1, 9 s; Nông thôn – Điện thoại: 12/40, 2, 4 s; Nông thôn – Trạm cố định: 36/40, 1, 8 s.]\n[Hình 3. Số tình huống phát hiện được theo khu vực (dữ liệu mô phỏng): biểu đồ cột Số tình huống phát hiện được: Đô thị: Điện thoại 36/40, Trạm địa chấn 38/40; Nông thôn: Điện thoại 12/40, Trạm địa chấn 36/40.]\nNguồn gợi mở: Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android” (https://tiasang.com.vn/phat-hien-va-canh-bao-dong-dat-bang-dien-thoai-android-5028267.html). Bảng 3 và Hình 3 là tình huống mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10 s."
+    },
+    {
+     "label": "B",
+     "text": "15 s."
+    },
+    {
+     "label": "C",
+     "text": "20 s."
+    },
+    {
+     "label": "D",
+     "text": "30 s."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "input",
+   "text": "Ở vị trí cách tâm chấn 90 km, điện thoại phát hiện được sóng P, hệ thống cần thêm 4 s để xác nhận và gửi tin. Nếu bỏ qua các độ trễ khác, cảnh báo đến trước sóng S bao nhiêu giây? Điền một số.\nĐáp án: [[input:ans1]]",
+   "code": "DRIVE50DE06KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — PHÁT HIỆN ĐỘNG ĐẤT BẰNG ĐIỆN THOẠI HAY TRẠM ĐỊA CHẤN?\nĐộng đất gây ra các dao động cơ học lan truyền trong lòng đất. Sóng P thường truyền nhanh hơn sóng S, vì thế tín hiệu sóng P có thể đến cảm biến trước khi các dao động mạnh hơn xuất hiện tại một vị trí. Một bài viết trên Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android”, giới thiệu khả năng sử dụng gia tốc kế của điện thoại thông minh để thu nhận rung động và gửi dữ liệu lên hệ thống trung tâm. Tuy vậy, tín hiệu gia tốc do động đất có thể bị lẫn với rung động do xe cộ hoặc hoạt động của người dùng. Hệ thống phải xử lý nhiều nguồn dữ liệu trước khi phát cảnh báo.\nTrong mô hình của đề, vận tốc truyền sóng P và sóng S lần lượt là vP = 6,0 km/s và vS = 3,0 km/s; giả sử cả hai truyền theo đường thẳng trong môi trường đồng nhất. Từ lúc nguồn phát dao động, thời điểm sóng đến vị trí cách tâm chấn một khoảng D được tính bởi t = D/v. Nếu hệ thống nhận biết sóng P tại vùng cần cảnh báo và mất thêm τ giây để xác nhận, truyền tin, thì khoảng thời gian cảnh báo trước khi sóng S đến xấp xỉ Δt = D/vS − D/vP − τ. Khi Δt ≤ 0, thông báo không đến trước sóng S theo mô hình này.\nCó hai quan điểm trong nhóm nghiên cứu. Quan điểm A cho rằng mạng điện thoại chi phí triển khai thấp và mật độ máy lớn ở đô thị giúp phát hiện sớm; tuy nhiên, nhiều thiết bị di động dễ tạo báo động nhầm. Quan điểm B ưu tiên mạng trạm địa chấn cố định đã hiệu chuẩn, vì dữ liệu ổn định hơn và có thể duy trì ở vùng ít dân; đổi lại, việc đặt trạm và vận hành cần chi phí đầu tư riêng. Cả hai nhóm đồng ý rằng một kết quả tốt tại thành phố không thể tự động áp dụng cho vùng nông thôn hoặc ngoài khơi.\nTrong một thí nghiệm giả định, mỗi khu vực được kiểm tra qua 40 tình huống có động đất mô phỏng. Hệ thống điện thoại và trạm cố định được chấm riêng theo số tình huống phát hiện, số cảnh báo nhầm và thời gian báo trước trung bình của các tình huống đã phát hiện. Mẫu nhỏ này dùng để so sánh, chưa đủ chứng minh khả năng vận hành trong mọi trận động đất thật. Học sinh phải phân biệt năng lực phát hiện, thời gian báo trước và tính đáng tin cậy khi đánh giá hai quan điểm.\n[Bảng 3. So sánh hai hệ thống trong phép thử mô phỏng: Đô thị – Điện thoại: Phát hiện 36/40 tình huống, Cảnh báo nhầm 5, Báo trước trung bình 10 s; Đô thị – Trạm cố định: 38/40, 1, 9 s; Nông thôn – Điện thoại: 12/40, 2, 4 s; Nông thôn – Trạm cố định: 36/40, 1, 8 s.]\n[Hình 3. Số tình huống phát hiện được theo khu vực (dữ liệu mô phỏng): biểu đồ cột Số tình huống phát hiện được: Đô thị: Điện thoại 36/40, Trạm địa chấn 38/40; Nông thôn: Điện thoại 12/40, Trạm địa chấn 36/40.]\nNguồn gợi mở: Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android” (https://tiasang.com.vn/phat-hien-va-canh-bao-dong-dat-bang-dien-thoai-android-5028267.html). Bảng 3 và Hình 3 là tình huống mô phỏng.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo thông tin từ ngữ liệu, nguyên nhân chính khiến sóng P có thể được sử dụng để cảnh báo sớm động đất là gì?",
+   "code": "DRIVE50DE06KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — PHÁT HIỆN ĐỘNG ĐẤT BẰNG ĐIỆN THOẠI HAY TRẠM ĐỊA CHẤN?\nĐộng đất gây ra các dao động cơ học lan truyền trong lòng đất. Sóng P thường truyền nhanh hơn sóng S, vì thế tín hiệu sóng P có thể đến cảm biến trước khi các dao động mạnh hơn xuất hiện tại một vị trí. Một bài viết trên Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android”, giới thiệu khả năng sử dụng gia tốc kế của điện thoại thông minh để thu nhận rung động và gửi dữ liệu lên hệ thống trung tâm. Tuy vậy, tín hiệu gia tốc do động đất có thể bị lẫn với rung động do xe cộ hoặc hoạt động của người dùng. Hệ thống phải xử lý nhiều nguồn dữ liệu trước khi phát cảnh báo.\nTrong mô hình của đề, vận tốc truyền sóng P và sóng S lần lượt là vP = 6,0 km/s và vS = 3,0 km/s; giả sử cả hai truyền theo đường thẳng trong môi trường đồng nhất. Từ lúc nguồn phát dao động, thời điểm sóng đến vị trí cách tâm chấn một khoảng D được tính bởi t = D/v. Nếu hệ thống nhận biết sóng P tại vùng cần cảnh báo và mất thêm τ giây để xác nhận, truyền tin, thì khoảng thời gian cảnh báo trước khi sóng S đến xấp xỉ Δt = D/vS − D/vP − τ. Khi Δt ≤ 0, thông báo không đến trước sóng S theo mô hình này.\nCó hai quan điểm trong nhóm nghiên cứu. Quan điểm A cho rằng mạng điện thoại chi phí triển khai thấp và mật độ máy lớn ở đô thị giúp phát hiện sớm; tuy nhiên, nhiều thiết bị di động dễ tạo báo động nhầm. Quan điểm B ưu tiên mạng trạm địa chấn cố định đã hiệu chuẩn, vì dữ liệu ổn định hơn và có thể duy trì ở vùng ít dân; đổi lại, việc đặt trạm và vận hành cần chi phí đầu tư riêng. Cả hai nhóm đồng ý rằng một kết quả tốt tại thành phố không thể tự động áp dụng cho vùng nông thôn hoặc ngoài khơi.\nTrong một thí nghiệm giả định, mỗi khu vực được kiểm tra qua 40 tình huống có động đất mô phỏng. Hệ thống điện thoại và trạm cố định được chấm riêng theo số tình huống phát hiện, số cảnh báo nhầm và thời gian báo trước trung bình của các tình huống đã phát hiện. Mẫu nhỏ này dùng để so sánh, chưa đủ chứng minh khả năng vận hành trong mọi trận động đất thật. Học sinh phải phân biệt năng lực phát hiện, thời gian báo trước và tính đáng tin cậy khi đánh giá hai quan điểm.\n[Bảng 3. So sánh hai hệ thống trong phép thử mô phỏng: Đô thị – Điện thoại: Phát hiện 36/40 tình huống, Cảnh báo nhầm 5, Báo trước trung bình 10 s; Đô thị – Trạm cố định: 38/40, 1, 9 s; Nông thôn – Điện thoại: 12/40, 2, 4 s; Nông thôn – Trạm cố định: 36/40, 1, 8 s.]\n[Hình 3. Số tình huống phát hiện được theo khu vực (dữ liệu mô phỏng): biểu đồ cột Số tình huống phát hiện được: Đô thị: Điện thoại 36/40, Trạm địa chấn 38/40; Nông thôn: Điện thoại 12/40, Trạm địa chấn 36/40.]\nNguồn gợi mở: Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android” (https://tiasang.com.vn/phat-hien-va-canh-bao-dong-dat-bang-dien-thoai-android-5028267.html). Bảng 3 và Hình 3 là tình huống mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sóng P có biên độ luôn lớn hơn sóng S."
+    },
+    {
+     "label": "B",
+     "text": "Sóng P truyền nhanh hơn sóng S nên đến cảm biến trước."
+    },
+    {
+     "label": "C",
+     "text": "Sóng P chỉ truyền được trong môi trường chất rắn."
+    },
+    {
+     "label": "D",
+     "text": "Sóng P không gây ra dao động cơ học khi truyền qua lòng đất."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ cả Bảng 3 lẫn giới hạn của phép thử, nhận định nào là kết luận khoa học thận trọng nhất để xây dựng mạng cảnh báo trên diện rộng?",
+   "code": "DRIVE50DE06KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — PHÁT HIỆN ĐỘNG ĐẤT BẰNG ĐIỆN THOẠI HAY TRẠM ĐỊA CHẤN?\nĐộng đất gây ra các dao động cơ học lan truyền trong lòng đất. Sóng P thường truyền nhanh hơn sóng S, vì thế tín hiệu sóng P có thể đến cảm biến trước khi các dao động mạnh hơn xuất hiện tại một vị trí. Một bài viết trên Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android”, giới thiệu khả năng sử dụng gia tốc kế của điện thoại thông minh để thu nhận rung động và gửi dữ liệu lên hệ thống trung tâm. Tuy vậy, tín hiệu gia tốc do động đất có thể bị lẫn với rung động do xe cộ hoặc hoạt động của người dùng. Hệ thống phải xử lý nhiều nguồn dữ liệu trước khi phát cảnh báo.\nTrong mô hình của đề, vận tốc truyền sóng P và sóng S lần lượt là vP = 6,0 km/s và vS = 3,0 km/s; giả sử cả hai truyền theo đường thẳng trong môi trường đồng nhất. Từ lúc nguồn phát dao động, thời điểm sóng đến vị trí cách tâm chấn một khoảng D được tính bởi t = D/v. Nếu hệ thống nhận biết sóng P tại vùng cần cảnh báo và mất thêm τ giây để xác nhận, truyền tin, thì khoảng thời gian cảnh báo trước khi sóng S đến xấp xỉ Δt = D/vS − D/vP − τ. Khi Δt ≤ 0, thông báo không đến trước sóng S theo mô hình này.\nCó hai quan điểm trong nhóm nghiên cứu. Quan điểm A cho rằng mạng điện thoại chi phí triển khai thấp và mật độ máy lớn ở đô thị giúp phát hiện sớm; tuy nhiên, nhiều thiết bị di động dễ tạo báo động nhầm. Quan điểm B ưu tiên mạng trạm địa chấn cố định đã hiệu chuẩn, vì dữ liệu ổn định hơn và có thể duy trì ở vùng ít dân; đổi lại, việc đặt trạm và vận hành cần chi phí đầu tư riêng. Cả hai nhóm đồng ý rằng một kết quả tốt tại thành phố không thể tự động áp dụng cho vùng nông thôn hoặc ngoài khơi.\nTrong một thí nghiệm giả định, mỗi khu vực được kiểm tra qua 40 tình huống có động đất mô phỏng. Hệ thống điện thoại và trạm cố định được chấm riêng theo số tình huống phát hiện, số cảnh báo nhầm và thời gian báo trước trung bình của các tình huống đã phát hiện. Mẫu nhỏ này dùng để so sánh, chưa đủ chứng minh khả năng vận hành trong mọi trận động đất thật. Học sinh phải phân biệt năng lực phát hiện, thời gian báo trước và tính đáng tin cậy khi đánh giá hai quan điểm.\n[Bảng 3. So sánh hai hệ thống trong phép thử mô phỏng: Đô thị – Điện thoại: Phát hiện 36/40 tình huống, Cảnh báo nhầm 5, Báo trước trung bình 10 s; Đô thị – Trạm cố định: 38/40, 1, 9 s; Nông thôn – Điện thoại: 12/40, 2, 4 s; Nông thôn – Trạm cố định: 36/40, 1, 8 s.]\n[Hình 3. Số tình huống phát hiện được theo khu vực (dữ liệu mô phỏng): biểu đồ cột Số tình huống phát hiện được: Đô thị: Điện thoại 36/40, Trạm địa chấn 38/40; Nông thôn: Điện thoại 12/40, Trạm địa chấn 36/40.]\nNguồn gợi mở: Tia Sáng, “Phát hiện và cảnh báo động đất bằng điện thoại Android” (https://tiasang.com.vn/phat-hien-va-canh-bao-dong-dat-bang-dien-thoai-android-5028267.html). Bảng 3 và Hình 3 là tình huống mô phỏng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ nên dùng điện thoại ở mọi nơi vì tại đô thị thời gian báo trước của nó dài hơn."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ nên dùng trạm cố định ở mọi nơi vì số cảnh báo nhầm của trạm ít hơn."
+    },
+    {
+     "label": "C",
+     "text": "Cân nhắc mạng kết hợp theo khu vực và tiếp tục kiểm chứng trên các tình huống độc lập."
+    },
+    {
+     "label": "D",
+     "text": "Có thể bỏ qua mật độ điện thoại vì ở mọi khu vực chúng đều phát hiện ít nhất 90% số tình huống."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Đặc điểm nào của COF-999 trong ngữ liệu có liên hệ trực tiếp nhất đến khả năng giữ CO2?",
+   "code": "DRIVE50DE06KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — LIỆU XỐP THU GIỮ CO2 TỪ KHÔNG KHÍ\nKhí CO2 trong khí quyển liên quan đến sự gia tăng hiệu ứng nhà kính. Bài viết “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” trên Tia Sáng giới thiệu COF-999, một vật liệu khung hữu cơ cộng hóa trị có nhiều lỗ rỗng và nhóm chức amin. Những đặc điểm này tạo điều kiện cho CO2 được giữ lại trong vật liệu. Bài báo cho biết vật liệu có thể thu CO2 ở nhiệt độ phòng và sau đó được gia nhiệt khoảng 60 °C để giải phóng khí đã giữ, chuẩn bị cho chu trình sử dụng tiếp theo.\nĐể đánh giá một mẫu hấp phụ, các nhà nghiên cứu không thể chỉ xét lượng khí bắt giữ ở chu trình đầu tiên. Họ còn quan tâm đến khả năng giữ dung lượng qua nhiều lần dùng, tỉ lệ CO2 thực sự được thu hồi khi giải hấp và năng lượng cần cấp để tái sinh. Khí được giữ lại nhưng không thu hồi được sẽ không giúp ích cho một dây chuyền cần CO2 làm nguyên liệu. Tăng dung lượng nhưng tiêu tốn quá nhiều nhiệt cũng có thể làm hiệu quả toàn hệ thống suy giảm.\nNhóm học sinh xây dựng thí nghiệm mô phỏng với bốn vật liệu A–D, mỗi mẫu có khối lượng 5,00 g. Trong mỗi chu trình, dòng khí cấp luôn có dư CO2 so với khả năng hấp phụ tối đa của mẫu. Dung lượng chu trình đầu là q1 (mmol CO2/g); hệ số duy trì r là tỉ số dung lượng ở chu trình thứ hai so với thứ nhất; tỉ lệ giải hấp s là phần CO2 đã hấp phụ được thu về sau tái sinh. Vì vậy, số mol khí thu hồi của cả hai chu trình được tính bằng n = 5q1(1 + r)s (mmol).\nSố liệu trong Bảng 1 và Hình 1 là giả định để luyện tập, không phải kết quả của nghiên cứu COF-999. Đề quy ước năng lượng tái sinh mỗi chu trình là E kJ; tổng năng lượng của hai chu trình bằng 2E. Với phép đo chưa chắc chắn, các đại lượng q1, r, s có thể lệch theo chiều bất lợi lần lượt 0,10 mmol/g, 0,02 và 0,02; các giá trị nhỏ nhất đều vẫn dương. Khi lựa chọn vật liệu, nhóm đặt mục tiêu lượng CO2 thu hồi tối thiểu 16,00 mmol, năng lượng hai chu trình không vượt 10,80 kJ, đồng thời tối đa hóa lượng CO2 thu hồi bảo đảm trên mỗi kJ.\n[Bảng 1. Dung lượng, hệ số lưu giữ, tỉ lệ giải hấp và năng lượng tái sinh trong thí nghiệm mô phỏng: Mẫu A: q1 = 2,00 mmol/g, r = 0,90, s = 0,90, E = 4,20 kJ/chu trình; Mẫu B: q1 = 2,30, r = 0,85, s = 0,88, E = 5,20; Mẫu C: q1 = 2,50, r = 0,80, s = 0,84, E = 6,10; Mẫu D: q1 = 1,95, r = 0,99, s = 0,95, E = 5,30.]\n[Hình 1. CO2 thu hồi danh định trong hai chu trình (dữ liệu mô phỏng): biểu đồ cột CO2 thu hồi (mmol) theo vật liệu mô phỏng A–D, hai cột Chu kỳ 1 và Chu kỳ 2: A: 9,00 và 8,10 mmol; B: 10,12 và 8,60 mmol; C: 10,50 và 8,40 mmol; D: 9,26 và 9,17 mmol (giá trị suy từ 5q1s và 5q1rs của Bảng 1).]\nNguồn cảm hứng: Tia Sáng (31/10/2024): “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có nhiều lỗ rỗng và các nhóm chức amin."
+    },
+    {
+     "label": "B",
+     "text": "Có cấu trúc kim loại đặc, không có lỗ rỗng."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ hấp phụ khi bị nung tới nhiệt độ nóng chảy."
+    },
+    {
+     "label": "D",
+     "text": "Không thể giải hấp sau khi giữ CO2."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở chu trình đầu, mẫu B hấp phụ đủ CO2 theo dung lượng công bố ở Bảng 1. Khối lượng CO2 đã hấp phụ gần nhất với giá trị nào? Cho MCO2 = 44 g/mol.",
+   "code": "DRIVE50DE06KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — LIỆU XỐP THU GIỮ CO2 TỪ KHÔNG KHÍ\nKhí CO2 trong khí quyển liên quan đến sự gia tăng hiệu ứng nhà kính. Bài viết “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” trên Tia Sáng giới thiệu COF-999, một vật liệu khung hữu cơ cộng hóa trị có nhiều lỗ rỗng và nhóm chức amin. Những đặc điểm này tạo điều kiện cho CO2 được giữ lại trong vật liệu. Bài báo cho biết vật liệu có thể thu CO2 ở nhiệt độ phòng và sau đó được gia nhiệt khoảng 60 °C để giải phóng khí đã giữ, chuẩn bị cho chu trình sử dụng tiếp theo.\nĐể đánh giá một mẫu hấp phụ, các nhà nghiên cứu không thể chỉ xét lượng khí bắt giữ ở chu trình đầu tiên. Họ còn quan tâm đến khả năng giữ dung lượng qua nhiều lần dùng, tỉ lệ CO2 thực sự được thu hồi khi giải hấp và năng lượng cần cấp để tái sinh. Khí được giữ lại nhưng không thu hồi được sẽ không giúp ích cho một dây chuyền cần CO2 làm nguyên liệu. Tăng dung lượng nhưng tiêu tốn quá nhiều nhiệt cũng có thể làm hiệu quả toàn hệ thống suy giảm.\nNhóm học sinh xây dựng thí nghiệm mô phỏng với bốn vật liệu A–D, mỗi mẫu có khối lượng 5,00 g. Trong mỗi chu trình, dòng khí cấp luôn có dư CO2 so với khả năng hấp phụ tối đa của mẫu. Dung lượng chu trình đầu là q1 (mmol CO2/g); hệ số duy trì r là tỉ số dung lượng ở chu trình thứ hai so với thứ nhất; tỉ lệ giải hấp s là phần CO2 đã hấp phụ được thu về sau tái sinh. Vì vậy, số mol khí thu hồi của cả hai chu trình được tính bằng n = 5q1(1 + r)s (mmol).\nSố liệu trong Bảng 1 và Hình 1 là giả định để luyện tập, không phải kết quả của nghiên cứu COF-999. Đề quy ước năng lượng tái sinh mỗi chu trình là E kJ; tổng năng lượng của hai chu trình bằng 2E. Với phép đo chưa chắc chắn, các đại lượng q1, r, s có thể lệch theo chiều bất lợi lần lượt 0,10 mmol/g, 0,02 và 0,02; các giá trị nhỏ nhất đều vẫn dương. Khi lựa chọn vật liệu, nhóm đặt mục tiêu lượng CO2 thu hồi tối thiểu 16,00 mmol, năng lượng hai chu trình không vượt 10,80 kJ, đồng thời tối đa hóa lượng CO2 thu hồi bảo đảm trên mỗi kJ.\n[Bảng 1. Dung lượng, hệ số lưu giữ, tỉ lệ giải hấp và năng lượng tái sinh trong thí nghiệm mô phỏng: Mẫu A: q1 = 2,00 mmol/g, r = 0,90, s = 0,90, E = 4,20 kJ/chu trình; Mẫu B: q1 = 2,30, r = 0,85, s = 0,88, E = 5,20; Mẫu C: q1 = 2,50, r = 0,80, s = 0,84, E = 6,10; Mẫu D: q1 = 1,95, r = 0,99, s = 0,95, E = 5,30.]\n[Hình 1. CO2 thu hồi danh định trong hai chu trình (dữ liệu mô phỏng): biểu đồ cột CO2 thu hồi (mmol) theo vật liệu mô phỏng A–D, hai cột Chu kỳ 1 và Chu kỳ 2: A: 9,00 và 8,10 mmol; B: 10,12 và 8,60 mmol; C: 10,50 và 8,40 mmol; D: 9,26 và 9,17 mmol (giá trị suy từ 5q1s và 5q1rs của Bảng 1).]\nNguồn cảm hứng: Tia Sáng (31/10/2024): “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,101 g."
+    },
+    {
+     "label": "B",
+     "text": "0,253 g."
+    },
+    {
+     "label": "C",
+     "text": "0,506 g."
+    },
+    {
+     "label": "D",
+     "text": "5,060 g."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ số r = 0,85 của vật liệu B cho biết điều gì trong mô hình?",
+   "code": "DRIVE50DE06KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — LIỆU XỐP THU GIỮ CO2 TỪ KHÔNG KHÍ\nKhí CO2 trong khí quyển liên quan đến sự gia tăng hiệu ứng nhà kính. Bài viết “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” trên Tia Sáng giới thiệu COF-999, một vật liệu khung hữu cơ cộng hóa trị có nhiều lỗ rỗng và nhóm chức amin. Những đặc điểm này tạo điều kiện cho CO2 được giữ lại trong vật liệu. Bài báo cho biết vật liệu có thể thu CO2 ở nhiệt độ phòng và sau đó được gia nhiệt khoảng 60 °C để giải phóng khí đã giữ, chuẩn bị cho chu trình sử dụng tiếp theo.\nĐể đánh giá một mẫu hấp phụ, các nhà nghiên cứu không thể chỉ xét lượng khí bắt giữ ở chu trình đầu tiên. Họ còn quan tâm đến khả năng giữ dung lượng qua nhiều lần dùng, tỉ lệ CO2 thực sự được thu hồi khi giải hấp và năng lượng cần cấp để tái sinh. Khí được giữ lại nhưng không thu hồi được sẽ không giúp ích cho một dây chuyền cần CO2 làm nguyên liệu. Tăng dung lượng nhưng tiêu tốn quá nhiều nhiệt cũng có thể làm hiệu quả toàn hệ thống suy giảm.\nNhóm học sinh xây dựng thí nghiệm mô phỏng với bốn vật liệu A–D, mỗi mẫu có khối lượng 5,00 g. Trong mỗi chu trình, dòng khí cấp luôn có dư CO2 so với khả năng hấp phụ tối đa của mẫu. Dung lượng chu trình đầu là q1 (mmol CO2/g); hệ số duy trì r là tỉ số dung lượng ở chu trình thứ hai so với thứ nhất; tỉ lệ giải hấp s là phần CO2 đã hấp phụ được thu về sau tái sinh. Vì vậy, số mol khí thu hồi của cả hai chu trình được tính bằng n = 5q1(1 + r)s (mmol).\nSố liệu trong Bảng 1 và Hình 1 là giả định để luyện tập, không phải kết quả của nghiên cứu COF-999. Đề quy ước năng lượng tái sinh mỗi chu trình là E kJ; tổng năng lượng của hai chu trình bằng 2E. Với phép đo chưa chắc chắn, các đại lượng q1, r, s có thể lệch theo chiều bất lợi lần lượt 0,10 mmol/g, 0,02 và 0,02; các giá trị nhỏ nhất đều vẫn dương. Khi lựa chọn vật liệu, nhóm đặt mục tiêu lượng CO2 thu hồi tối thiểu 16,00 mmol, năng lượng hai chu trình không vượt 10,80 kJ, đồng thời tối đa hóa lượng CO2 thu hồi bảo đảm trên mỗi kJ.\n[Bảng 1. Dung lượng, hệ số lưu giữ, tỉ lệ giải hấp và năng lượng tái sinh trong thí nghiệm mô phỏng: Mẫu A: q1 = 2,00 mmol/g, r = 0,90, s = 0,90, E = 4,20 kJ/chu trình; Mẫu B: q1 = 2,30, r = 0,85, s = 0,88, E = 5,20; Mẫu C: q1 = 2,50, r = 0,80, s = 0,84, E = 6,10; Mẫu D: q1 = 1,95, r = 0,99, s = 0,95, E = 5,30.]\n[Hình 1. CO2 thu hồi danh định trong hai chu trình (dữ liệu mô phỏng): biểu đồ cột CO2 thu hồi (mmol) theo vật liệu mô phỏng A–D, hai cột Chu kỳ 1 và Chu kỳ 2: A: 9,00 và 8,10 mmol; B: 10,12 và 8,60 mmol; C: 10,50 và 8,40 mmol; D: 9,26 và 9,17 mmol (giá trị suy từ 5q1s và 5q1rs của Bảng 1).]\nNguồn cảm hứng: Tia Sáng (31/10/2024): “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chu trình thứ hai hấp phụ nhiều hơn chu trình đầu 85%."
+    },
+    {
+     "label": "B",
+     "text": "Dung lượng chu trình thứ hai bằng 85% dung lượng chu trình đầu."
+    },
+    {
+     "label": "C",
+     "text": "Tỉ lệ giải hấp CO2 ở cả hai chu trình là 85%."
+    },
+    {
+     "label": "D",
+     "text": "Năng lượng tái sinh ở chu trình thứ hai bằng 85% chu trình đầu."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu nghi ngờ hơi nước ảnh hưởng đến khả năng bắt giữ CO2. Thiết kế nào kiểm tra trực tiếp giả thuyết này tốt nhất?",
+   "code": "DRIVE50DE06KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — LIỆU XỐP THU GIỮ CO2 TỪ KHÔNG KHÍ\nKhí CO2 trong khí quyển liên quan đến sự gia tăng hiệu ứng nhà kính. Bài viết “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” trên Tia Sáng giới thiệu COF-999, một vật liệu khung hữu cơ cộng hóa trị có nhiều lỗ rỗng và nhóm chức amin. Những đặc điểm này tạo điều kiện cho CO2 được giữ lại trong vật liệu. Bài báo cho biết vật liệu có thể thu CO2 ở nhiệt độ phòng và sau đó được gia nhiệt khoảng 60 °C để giải phóng khí đã giữ, chuẩn bị cho chu trình sử dụng tiếp theo.\nĐể đánh giá một mẫu hấp phụ, các nhà nghiên cứu không thể chỉ xét lượng khí bắt giữ ở chu trình đầu tiên. Họ còn quan tâm đến khả năng giữ dung lượng qua nhiều lần dùng, tỉ lệ CO2 thực sự được thu hồi khi giải hấp và năng lượng cần cấp để tái sinh. Khí được giữ lại nhưng không thu hồi được sẽ không giúp ích cho một dây chuyền cần CO2 làm nguyên liệu. Tăng dung lượng nhưng tiêu tốn quá nhiều nhiệt cũng có thể làm hiệu quả toàn hệ thống suy giảm.\nNhóm học sinh xây dựng thí nghiệm mô phỏng với bốn vật liệu A–D, mỗi mẫu có khối lượng 5,00 g. Trong mỗi chu trình, dòng khí cấp luôn có dư CO2 so với khả năng hấp phụ tối đa của mẫu. Dung lượng chu trình đầu là q1 (mmol CO2/g); hệ số duy trì r là tỉ số dung lượng ở chu trình thứ hai so với thứ nhất; tỉ lệ giải hấp s là phần CO2 đã hấp phụ được thu về sau tái sinh. Vì vậy, số mol khí thu hồi của cả hai chu trình được tính bằng n = 5q1(1 + r)s (mmol).\nSố liệu trong Bảng 1 và Hình 1 là giả định để luyện tập, không phải kết quả của nghiên cứu COF-999. Đề quy ước năng lượng tái sinh mỗi chu trình là E kJ; tổng năng lượng của hai chu trình bằng 2E. Với phép đo chưa chắc chắn, các đại lượng q1, r, s có thể lệch theo chiều bất lợi lần lượt 0,10 mmol/g, 0,02 và 0,02; các giá trị nhỏ nhất đều vẫn dương. Khi lựa chọn vật liệu, nhóm đặt mục tiêu lượng CO2 thu hồi tối thiểu 16,00 mmol, năng lượng hai chu trình không vượt 10,80 kJ, đồng thời tối đa hóa lượng CO2 thu hồi bảo đảm trên mỗi kJ.\n[Bảng 1. Dung lượng, hệ số lưu giữ, tỉ lệ giải hấp và năng lượng tái sinh trong thí nghiệm mô phỏng: Mẫu A: q1 = 2,00 mmol/g, r = 0,90, s = 0,90, E = 4,20 kJ/chu trình; Mẫu B: q1 = 2,30, r = 0,85, s = 0,88, E = 5,20; Mẫu C: q1 = 2,50, r = 0,80, s = 0,84, E = 6,10; Mẫu D: q1 = 1,95, r = 0,99, s = 0,95, E = 5,30.]\n[Hình 1. CO2 thu hồi danh định trong hai chu trình (dữ liệu mô phỏng): biểu đồ cột CO2 thu hồi (mmol) theo vật liệu mô phỏng A–D, hai cột Chu kỳ 1 và Chu kỳ 2: A: 9,00 và 8,10 mmol; B: 10,12 và 8,60 mmol; C: 10,50 và 8,40 mmol; D: 9,26 và 9,17 mmol (giá trị suy từ 5q1s và 5q1rs của Bảng 1).]\nNguồn cảm hứng: Tia Sáng (31/10/2024): “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Đồng thời thay khối lượng vật liệu, nồng độ CO2 và độ ẩm."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ đo khối lượng COF sau tái sinh ở một điều kiện."
+    },
+    {
+     "label": "C",
+     "text": "So sánh hai vật liệu khác nhau trong hai nguồn khí khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Dùng cùng loại và khối lượng COF, cùng nồng độ CO2, nhiệt độ và lưu lượng; chỉ thay độ ẩm khí."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét kịch bản bất lợi đồng thời q1 giảm 0,10 mmol/g, r giảm 0,02 và s giảm 0,02, còn năng lượng giữ nguyên. Chọn vật liệu đạt tối thiểu 16,00 mmol CO2 thu hồi, tổng năng lượng không quá 10,80 kJ và có tỉ số CO2 thu hồi bảo đảm/tổng năng lượng lớn nhất. Vật liệu nào phù hợp?",
+   "code": "DRIVE50DE06KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — LIỆU XỐP THU GIỮ CO2 TỪ KHÔNG KHÍ\nKhí CO2 trong khí quyển liên quan đến sự gia tăng hiệu ứng nhà kính. Bài viết “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” trên Tia Sáng giới thiệu COF-999, một vật liệu khung hữu cơ cộng hóa trị có nhiều lỗ rỗng và nhóm chức amin. Những đặc điểm này tạo điều kiện cho CO2 được giữ lại trong vật liệu. Bài báo cho biết vật liệu có thể thu CO2 ở nhiệt độ phòng và sau đó được gia nhiệt khoảng 60 °C để giải phóng khí đã giữ, chuẩn bị cho chu trình sử dụng tiếp theo.\nĐể đánh giá một mẫu hấp phụ, các nhà nghiên cứu không thể chỉ xét lượng khí bắt giữ ở chu trình đầu tiên. Họ còn quan tâm đến khả năng giữ dung lượng qua nhiều lần dùng, tỉ lệ CO2 thực sự được thu hồi khi giải hấp và năng lượng cần cấp để tái sinh. Khí được giữ lại nhưng không thu hồi được sẽ không giúp ích cho một dây chuyền cần CO2 làm nguyên liệu. Tăng dung lượng nhưng tiêu tốn quá nhiều nhiệt cũng có thể làm hiệu quả toàn hệ thống suy giảm.\nNhóm học sinh xây dựng thí nghiệm mô phỏng với bốn vật liệu A–D, mỗi mẫu có khối lượng 5,00 g. Trong mỗi chu trình, dòng khí cấp luôn có dư CO2 so với khả năng hấp phụ tối đa của mẫu. Dung lượng chu trình đầu là q1 (mmol CO2/g); hệ số duy trì r là tỉ số dung lượng ở chu trình thứ hai so với thứ nhất; tỉ lệ giải hấp s là phần CO2 đã hấp phụ được thu về sau tái sinh. Vì vậy, số mol khí thu hồi của cả hai chu trình được tính bằng n = 5q1(1 + r)s (mmol).\nSố liệu trong Bảng 1 và Hình 1 là giả định để luyện tập, không phải kết quả của nghiên cứu COF-999. Đề quy ước năng lượng tái sinh mỗi chu trình là E kJ; tổng năng lượng của hai chu trình bằng 2E. Với phép đo chưa chắc chắn, các đại lượng q1, r, s có thể lệch theo chiều bất lợi lần lượt 0,10 mmol/g, 0,02 và 0,02; các giá trị nhỏ nhất đều vẫn dương. Khi lựa chọn vật liệu, nhóm đặt mục tiêu lượng CO2 thu hồi tối thiểu 16,00 mmol, năng lượng hai chu trình không vượt 10,80 kJ, đồng thời tối đa hóa lượng CO2 thu hồi bảo đảm trên mỗi kJ.\n[Bảng 1. Dung lượng, hệ số lưu giữ, tỉ lệ giải hấp và năng lượng tái sinh trong thí nghiệm mô phỏng: Mẫu A: q1 = 2,00 mmol/g, r = 0,90, s = 0,90, E = 4,20 kJ/chu trình; Mẫu B: q1 = 2,30, r = 0,85, s = 0,88, E = 5,20; Mẫu C: q1 = 2,50, r = 0,80, s = 0,84, E = 6,10; Mẫu D: q1 = 1,95, r = 0,99, s = 0,95, E = 5,30.]\n[Hình 1. CO2 thu hồi danh định trong hai chu trình (dữ liệu mô phỏng): biểu đồ cột CO2 thu hồi (mmol) theo vật liệu mô phỏng A–D, hai cột Chu kỳ 1 và Chu kỳ 2: A: 9,00 và 8,10 mmol; B: 10,12 và 8,60 mmol; C: 10,50 và 8,40 mmol; D: 9,26 và 9,17 mmol (giá trị suy từ 5q1s và 5q1rs của Bảng 1).]\nNguồn cảm hứng: Tia Sáng (31/10/2024): “Giải pháp mới hấp thụ CO2 hiệu quả từ không khí” https://tiasang.com.vn/giai-phap-moi-hap-thu-co2-hieu-qua-tu-khong-khi-5037370.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mẫu A."
+    },
+    {
+     "label": "B",
+     "text": "Mẫu B."
+    },
+    {
+     "label": "C",
+     "text": "Mẫu C."
+    },
+    {
+     "label": "D",
+     "text": "Mẫu D."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình CDI, khi đặt điện áp thích hợp, ion Na+ trong nước bị hút về phía nào?",
+   "code": "DRIVE50DE06KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — LỌC NƯỚC NHIỄM MẶN BẰNG ĐIỆN DUNG KHỬ ION\nỞ một số vùng ven biển, nước có nồng độ muối cao gây khó khăn cho sinh hoạt và nông nghiệp. Bài báo “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” trên Tia Sáng giới thiệu công nghệ điện dung khử ion (capacitive deionization, viết tắt CDI) do nhóm nghiên cứu trong nước phát triển. Trong thiết bị, dòng nước đi qua vùng điện cực có diện tích bề mặt lớn; điện trường khiến các ion trái dấu tập trung gần các điện cực. Nhờ đó một phần ion hòa tan bị lấy ra khỏi dòng nước.\nKhi điện cực gần đạt giới hạn giữ ion, thiết bị phải được hoàn nguyên để nhả lượng muối đã giữ vào một dòng dung dịch thải đậm đặc. Bài báo đề cập khả năng vận hành theo nhiều chu trình và lợi thế giảm lượng nước thải trong một số điều kiện. Tuy nhiên, hiệu suất thay đổi theo độ mặn đầu vào, cấu hình điện cực, tốc độ dòng và điện áp. Do vậy, một thử nghiệm công bằng cần xác định rõ biến được thay đổi và giữ nguyên những yếu tố còn lại.\nĐề xây dựng mô hình giả định gồm ba môđun A, B, C xử lí nối tiếp nước có nồng độ NaCl ban đầu C0 = 2400 mg/L. Khi nước đi qua một môđun còn đủ dung lượng, môđun đó loại bỏ tỉ lệ f của khối lượng NaCl có trong nước ngay trước nó; thể tích nước được xem như không thay đổi. Nồng độ ở đầu ra môđun là Cra = Cvào(1 − f). Hai môđun giống tên trong một tổ hợp là hai thiết bị độc lập, không phải cùng một điện cực được dùng hai lượt khi chưa hoàn nguyên.\nBảng 2 cho tỉ lệ loại muối danh định và điện năng tiêu thụ của mỗi môđun khi xử lí đúng một mẻ 1,00 L. Dữ liệu do đề giả định để học sinh kiểm chứng kế hoạch xử lí, không phải thông số của thiết bị được báo giới thiệu. Trong thực tế kiểm định, tỉ lệ f có thể thấp hơn trị số ghi bảng tối đa 0,02 (hai điểm phần trăm) ở từng môđun. Nhóm phải chọn một cặp môđun sao cho dù xảy ra bất lợi đồng thời, nước ra không vượt 800 mg/L và tổng năng lượng không vượt 0,80 Wh. Việc chỉ xét mức giảm trung bình hoặc cộng thẳng hai tỉ lệ phần trăm đều có thể dẫn đến kết luận sai.\n[Bảng 2. Đặc tính môđun lọc nước CDI mô phỏng (điện năng cho mẻ 1,00 L): Môđun A: Tỉ lệ muối bị giữ f = 0,30, Điện năng mỗi lượt 0,20 Wh; Môđun B: f = 0,45, 0,35 Wh; Môđun C: f = 0,55, 0,52 Wh.]\n[Hình 2. NaCl đầu ra danh định và khi bất lợi của một số cặp môđun (mô phỏng): biểu đồ cột NaCl đầu ra (mg/L), đường ngưỡng 800 mg/L, hai cột Danh định và Bất lợi cho mỗi cặp: A+A: 1176 và 1244,16 mg/L; A+B: 924 và 984,96 mg/L; A+C: 756 và 812,16 mg/L; B+B: 726 và 779,76 mg/L; B+C: 594 và 642,96 mg/L (giá trị suy từ mô hình 2400(1 − f1)(1 − f2), bất lợi giảm f mỗi môđun 0,02).]\nNguồn cảm hứng: Tia Sáng (18/4/2021): “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” https://tiasang.com.vn/cong-nghe-loc-nuoc-cdi-giai-phap-moi-trong-xu-ly-nuoc-nhiem-man-5028147.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Điện cực mang điện âm."
+    },
+    {
+     "label": "B",
+     "text": "Điện cực mang điện dương."
+    },
+    {
+     "label": "C",
+     "text": "Vùng không có điện trường do Na+ trung hòa điện."
+    },
+    {
+     "label": "D",
+     "text": "Không thể chuyển động vì Na+ là ion hòa tan."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Nước 2400 mg/L NaCl đi qua một môđun A còn đủ dung lượng. Nồng độ đầu ra theo mô hình là bao nhiêu?",
+   "code": "DRIVE50DE06KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — LỌC NƯỚC NHIỄM MẶN BẰNG ĐIỆN DUNG KHỬ ION\nỞ một số vùng ven biển, nước có nồng độ muối cao gây khó khăn cho sinh hoạt và nông nghiệp. Bài báo “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” trên Tia Sáng giới thiệu công nghệ điện dung khử ion (capacitive deionization, viết tắt CDI) do nhóm nghiên cứu trong nước phát triển. Trong thiết bị, dòng nước đi qua vùng điện cực có diện tích bề mặt lớn; điện trường khiến các ion trái dấu tập trung gần các điện cực. Nhờ đó một phần ion hòa tan bị lấy ra khỏi dòng nước.\nKhi điện cực gần đạt giới hạn giữ ion, thiết bị phải được hoàn nguyên để nhả lượng muối đã giữ vào một dòng dung dịch thải đậm đặc. Bài báo đề cập khả năng vận hành theo nhiều chu trình và lợi thế giảm lượng nước thải trong một số điều kiện. Tuy nhiên, hiệu suất thay đổi theo độ mặn đầu vào, cấu hình điện cực, tốc độ dòng và điện áp. Do vậy, một thử nghiệm công bằng cần xác định rõ biến được thay đổi và giữ nguyên những yếu tố còn lại.\nĐề xây dựng mô hình giả định gồm ba môđun A, B, C xử lí nối tiếp nước có nồng độ NaCl ban đầu C0 = 2400 mg/L. Khi nước đi qua một môđun còn đủ dung lượng, môđun đó loại bỏ tỉ lệ f của khối lượng NaCl có trong nước ngay trước nó; thể tích nước được xem như không thay đổi. Nồng độ ở đầu ra môđun là Cra = Cvào(1 − f). Hai môđun giống tên trong một tổ hợp là hai thiết bị độc lập, không phải cùng một điện cực được dùng hai lượt khi chưa hoàn nguyên.\nBảng 2 cho tỉ lệ loại muối danh định và điện năng tiêu thụ của mỗi môđun khi xử lí đúng một mẻ 1,00 L. Dữ liệu do đề giả định để học sinh kiểm chứng kế hoạch xử lí, không phải thông số của thiết bị được báo giới thiệu. Trong thực tế kiểm định, tỉ lệ f có thể thấp hơn trị số ghi bảng tối đa 0,02 (hai điểm phần trăm) ở từng môđun. Nhóm phải chọn một cặp môđun sao cho dù xảy ra bất lợi đồng thời, nước ra không vượt 800 mg/L và tổng năng lượng không vượt 0,80 Wh. Việc chỉ xét mức giảm trung bình hoặc cộng thẳng hai tỉ lệ phần trăm đều có thể dẫn đến kết luận sai.\n[Bảng 2. Đặc tính môđun lọc nước CDI mô phỏng (điện năng cho mẻ 1,00 L): Môđun A: Tỉ lệ muối bị giữ f = 0,30, Điện năng mỗi lượt 0,20 Wh; Môđun B: f = 0,45, 0,35 Wh; Môđun C: f = 0,55, 0,52 Wh.]\n[Hình 2. NaCl đầu ra danh định và khi bất lợi của một số cặp môđun (mô phỏng): biểu đồ cột NaCl đầu ra (mg/L), đường ngưỡng 800 mg/L, hai cột Danh định và Bất lợi cho mỗi cặp: A+A: 1176 và 1244,16 mg/L; A+B: 924 và 984,96 mg/L; A+C: 756 và 812,16 mg/L; B+B: 726 và 779,76 mg/L; B+C: 594 và 642,96 mg/L (giá trị suy từ mô hình 2400(1 − f1)(1 − f2), bất lợi giảm f mỗi môđun 0,02).]\nNguồn cảm hứng: Tia Sáng (18/4/2021): “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” https://tiasang.com.vn/cong-nghe-loc-nuoc-cdi-giai-phap-moi-trong-xu-ly-nuoc-nhiem-man-5028147.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "720 mg/L."
+    },
+    {
+     "label": "B",
+     "text": "1080 mg/L."
+    },
+    {
+     "label": "C",
+     "text": "1680 mg/L."
+    },
+    {
+     "label": "D",
+     "text": "2100 mg/L."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "tf",
+   "text": "Đọc Bảng 2 và xét mô hình lí tưởng. Đánh dấu Đúng hoặc Sai cho từng nhận định.\na) Môđun A nối tiếp B cho nồng độ ra danh định 924 mg/L.\nb) Đổi thứ tự hai môđun A và B không làm thay đổi nồng độ cuối trong mô hình tỉ lệ loại bỏ không đổi.\nc) Hai môđun B nối tiếp loại bỏ được 90% lượng NaCl ban đầu.\nd) Chỉ từ Bảng 2 có thể khẳng định f luôn không đổi khi độ mặn đầu vào tăng gấp đôi trong thực tế.",
+   "code": "DRIVE50DE06KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — LỌC NƯỚC NHIỄM MẶN BẰNG ĐIỆN DUNG KHỬ ION\nỞ một số vùng ven biển, nước có nồng độ muối cao gây khó khăn cho sinh hoạt và nông nghiệp. Bài báo “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” trên Tia Sáng giới thiệu công nghệ điện dung khử ion (capacitive deionization, viết tắt CDI) do nhóm nghiên cứu trong nước phát triển. Trong thiết bị, dòng nước đi qua vùng điện cực có diện tích bề mặt lớn; điện trường khiến các ion trái dấu tập trung gần các điện cực. Nhờ đó một phần ion hòa tan bị lấy ra khỏi dòng nước.\nKhi điện cực gần đạt giới hạn giữ ion, thiết bị phải được hoàn nguyên để nhả lượng muối đã giữ vào một dòng dung dịch thải đậm đặc. Bài báo đề cập khả năng vận hành theo nhiều chu trình và lợi thế giảm lượng nước thải trong một số điều kiện. Tuy nhiên, hiệu suất thay đổi theo độ mặn đầu vào, cấu hình điện cực, tốc độ dòng và điện áp. Do vậy, một thử nghiệm công bằng cần xác định rõ biến được thay đổi và giữ nguyên những yếu tố còn lại.\nĐề xây dựng mô hình giả định gồm ba môđun A, B, C xử lí nối tiếp nước có nồng độ NaCl ban đầu C0 = 2400 mg/L. Khi nước đi qua một môđun còn đủ dung lượng, môđun đó loại bỏ tỉ lệ f của khối lượng NaCl có trong nước ngay trước nó; thể tích nước được xem như không thay đổi. Nồng độ ở đầu ra môđun là Cra = Cvào(1 − f). Hai môđun giống tên trong một tổ hợp là hai thiết bị độc lập, không phải cùng một điện cực được dùng hai lượt khi chưa hoàn nguyên.\nBảng 2 cho tỉ lệ loại muối danh định và điện năng tiêu thụ của mỗi môđun khi xử lí đúng một mẻ 1,00 L. Dữ liệu do đề giả định để học sinh kiểm chứng kế hoạch xử lí, không phải thông số của thiết bị được báo giới thiệu. Trong thực tế kiểm định, tỉ lệ f có thể thấp hơn trị số ghi bảng tối đa 0,02 (hai điểm phần trăm) ở từng môđun. Nhóm phải chọn một cặp môđun sao cho dù xảy ra bất lợi đồng thời, nước ra không vượt 800 mg/L và tổng năng lượng không vượt 0,80 Wh. Việc chỉ xét mức giảm trung bình hoặc cộng thẳng hai tỉ lệ phần trăm đều có thể dẫn đến kết luận sai.\n[Bảng 2. Đặc tính môđun lọc nước CDI mô phỏng (điện năng cho mẻ 1,00 L): Môđun A: Tỉ lệ muối bị giữ f = 0,30, Điện năng mỗi lượt 0,20 Wh; Môđun B: f = 0,45, 0,35 Wh; Môđun C: f = 0,55, 0,52 Wh.]\n[Hình 2. NaCl đầu ra danh định và khi bất lợi của một số cặp môđun (mô phỏng): biểu đồ cột NaCl đầu ra (mg/L), đường ngưỡng 800 mg/L, hai cột Danh định và Bất lợi cho mỗi cặp: A+A: 1176 và 1244,16 mg/L; A+B: 924 và 984,96 mg/L; A+C: 756 và 812,16 mg/L; B+B: 726 và 779,76 mg/L; B+C: 594 và 642,96 mg/L (giá trị suy từ mô hình 2400(1 − f1)(1 − f2), bất lợi giảm f mỗi môđun 0,02).]\nNguồn cảm hứng: Tia Sáng (18/4/2021): “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” https://tiasang.com.vn/cong-nghe-loc-nuoc-cdi-giai-phap-moi-trong-xu-ly-nuoc-nhiem-man-5028147.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "statements": [
+    "a) Môđun A nối tiếp B cho nồng độ ra danh định 924 mg/L.",
+    "b) Đổi thứ tự hai môđun A và B không làm thay đổi nồng độ cuối trong mô hình tỉ lệ loại bỏ không đổi.",
+    "c) Hai môđun B nối tiếp loại bỏ được 90% lượng NaCl ban đầu.",
+    "d) Chỉ từ Bảng 2 có thể khẳng định f luôn không đổi khi độ mặn đầu vào tăng gấp đôi trong thực tế."
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Để kiểm tra ảnh hưởng của điện áp đến tỉ lệ loại muối trong cùng môđun CDI, kế hoạch nào phù hợp nhất?",
+   "code": "DRIVE50DE06KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — LỌC NƯỚC NHIỄM MẶN BẰNG ĐIỆN DUNG KHỬ ION\nỞ một số vùng ven biển, nước có nồng độ muối cao gây khó khăn cho sinh hoạt và nông nghiệp. Bài báo “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” trên Tia Sáng giới thiệu công nghệ điện dung khử ion (capacitive deionization, viết tắt CDI) do nhóm nghiên cứu trong nước phát triển. Trong thiết bị, dòng nước đi qua vùng điện cực có diện tích bề mặt lớn; điện trường khiến các ion trái dấu tập trung gần các điện cực. Nhờ đó một phần ion hòa tan bị lấy ra khỏi dòng nước.\nKhi điện cực gần đạt giới hạn giữ ion, thiết bị phải được hoàn nguyên để nhả lượng muối đã giữ vào một dòng dung dịch thải đậm đặc. Bài báo đề cập khả năng vận hành theo nhiều chu trình và lợi thế giảm lượng nước thải trong một số điều kiện. Tuy nhiên, hiệu suất thay đổi theo độ mặn đầu vào, cấu hình điện cực, tốc độ dòng và điện áp. Do vậy, một thử nghiệm công bằng cần xác định rõ biến được thay đổi và giữ nguyên những yếu tố còn lại.\nĐề xây dựng mô hình giả định gồm ba môđun A, B, C xử lí nối tiếp nước có nồng độ NaCl ban đầu C0 = 2400 mg/L. Khi nước đi qua một môđun còn đủ dung lượng, môđun đó loại bỏ tỉ lệ f của khối lượng NaCl có trong nước ngay trước nó; thể tích nước được xem như không thay đổi. Nồng độ ở đầu ra môđun là Cra = Cvào(1 − f). Hai môđun giống tên trong một tổ hợp là hai thiết bị độc lập, không phải cùng một điện cực được dùng hai lượt khi chưa hoàn nguyên.\nBảng 2 cho tỉ lệ loại muối danh định và điện năng tiêu thụ của mỗi môđun khi xử lí đúng một mẻ 1,00 L. Dữ liệu do đề giả định để học sinh kiểm chứng kế hoạch xử lí, không phải thông số của thiết bị được báo giới thiệu. Trong thực tế kiểm định, tỉ lệ f có thể thấp hơn trị số ghi bảng tối đa 0,02 (hai điểm phần trăm) ở từng môđun. Nhóm phải chọn một cặp môđun sao cho dù xảy ra bất lợi đồng thời, nước ra không vượt 800 mg/L và tổng năng lượng không vượt 0,80 Wh. Việc chỉ xét mức giảm trung bình hoặc cộng thẳng hai tỉ lệ phần trăm đều có thể dẫn đến kết luận sai.\n[Bảng 2. Đặc tính môđun lọc nước CDI mô phỏng (điện năng cho mẻ 1,00 L): Môđun A: Tỉ lệ muối bị giữ f = 0,30, Điện năng mỗi lượt 0,20 Wh; Môđun B: f = 0,45, 0,35 Wh; Môđun C: f = 0,55, 0,52 Wh.]\n[Hình 2. NaCl đầu ra danh định và khi bất lợi của một số cặp môđun (mô phỏng): biểu đồ cột NaCl đầu ra (mg/L), đường ngưỡng 800 mg/L, hai cột Danh định và Bất lợi cho mỗi cặp: A+A: 1176 và 1244,16 mg/L; A+B: 924 và 984,96 mg/L; A+C: 756 và 812,16 mg/L; B+B: 726 và 779,76 mg/L; B+C: 594 và 642,96 mg/L (giá trị suy từ mô hình 2400(1 − f1)(1 − f2), bất lợi giảm f mỗi môđun 0,02).]\nNguồn cảm hứng: Tia Sáng (18/4/2021): “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” https://tiasang.com.vn/cong-nghe-loc-nuoc-cdi-giai-phap-moi-trong-xu-ly-nuoc-nhiem-man-5028147.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng điện áp và đồng thời tăng độ mặn, đổi diện tích điện cực."
+    },
+    {
+     "label": "B",
+     "text": "Giữ cùng môđun, nồng độ đầu vào, thể tích, nhiệt độ và tốc độ dòng; thay điện áp rồi đo f."
+    },
+    {
+     "label": "C",
+     "text": "So sánh nước biển với nước mưa trên hai môđun khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ dùng một phép đo điện áp, không đo nồng độ muối đầu ra."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Mỗi môđun có thể loại muối thấp hơn mức danh định 0,02 và cả hai môđun trong cặp đều có thể giảm như vậy. Dòng nước ra phải không vượt 800 mg/L ngay cả ở tình huống bất lợi; tổng điện năng không quá 0,80 Wh. Trong các cặp sau, cặp nào đạt đồng thời hai điều kiện?",
+   "code": "DRIVE50DE06KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — LỌC NƯỚC NHIỄM MẶN BẰNG ĐIỆN DUNG KHỬ ION\nỞ một số vùng ven biển, nước có nồng độ muối cao gây khó khăn cho sinh hoạt và nông nghiệp. Bài báo “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” trên Tia Sáng giới thiệu công nghệ điện dung khử ion (capacitive deionization, viết tắt CDI) do nhóm nghiên cứu trong nước phát triển. Trong thiết bị, dòng nước đi qua vùng điện cực có diện tích bề mặt lớn; điện trường khiến các ion trái dấu tập trung gần các điện cực. Nhờ đó một phần ion hòa tan bị lấy ra khỏi dòng nước.\nKhi điện cực gần đạt giới hạn giữ ion, thiết bị phải được hoàn nguyên để nhả lượng muối đã giữ vào một dòng dung dịch thải đậm đặc. Bài báo đề cập khả năng vận hành theo nhiều chu trình và lợi thế giảm lượng nước thải trong một số điều kiện. Tuy nhiên, hiệu suất thay đổi theo độ mặn đầu vào, cấu hình điện cực, tốc độ dòng và điện áp. Do vậy, một thử nghiệm công bằng cần xác định rõ biến được thay đổi và giữ nguyên những yếu tố còn lại.\nĐề xây dựng mô hình giả định gồm ba môđun A, B, C xử lí nối tiếp nước có nồng độ NaCl ban đầu C0 = 2400 mg/L. Khi nước đi qua một môđun còn đủ dung lượng, môđun đó loại bỏ tỉ lệ f của khối lượng NaCl có trong nước ngay trước nó; thể tích nước được xem như không thay đổi. Nồng độ ở đầu ra môđun là Cra = Cvào(1 − f). Hai môđun giống tên trong một tổ hợp là hai thiết bị độc lập, không phải cùng một điện cực được dùng hai lượt khi chưa hoàn nguyên.\nBảng 2 cho tỉ lệ loại muối danh định và điện năng tiêu thụ của mỗi môđun khi xử lí đúng một mẻ 1,00 L. Dữ liệu do đề giả định để học sinh kiểm chứng kế hoạch xử lí, không phải thông số của thiết bị được báo giới thiệu. Trong thực tế kiểm định, tỉ lệ f có thể thấp hơn trị số ghi bảng tối đa 0,02 (hai điểm phần trăm) ở từng môđun. Nhóm phải chọn một cặp môđun sao cho dù xảy ra bất lợi đồng thời, nước ra không vượt 800 mg/L và tổng năng lượng không vượt 0,80 Wh. Việc chỉ xét mức giảm trung bình hoặc cộng thẳng hai tỉ lệ phần trăm đều có thể dẫn đến kết luận sai.\n[Bảng 2. Đặc tính môđun lọc nước CDI mô phỏng (điện năng cho mẻ 1,00 L): Môđun A: Tỉ lệ muối bị giữ f = 0,30, Điện năng mỗi lượt 0,20 Wh; Môđun B: f = 0,45, 0,35 Wh; Môđun C: f = 0,55, 0,52 Wh.]\n[Hình 2. NaCl đầu ra danh định và khi bất lợi của một số cặp môđun (mô phỏng): biểu đồ cột NaCl đầu ra (mg/L), đường ngưỡng 800 mg/L, hai cột Danh định và Bất lợi cho mỗi cặp: A+A: 1176 và 1244,16 mg/L; A+B: 924 và 984,96 mg/L; A+C: 756 và 812,16 mg/L; B+B: 726 và 779,76 mg/L; B+C: 594 và 642,96 mg/L (giá trị suy từ mô hình 2400(1 − f1)(1 − f2), bất lợi giảm f mỗi môđun 0,02).]\nNguồn cảm hứng: Tia Sáng (18/4/2021): “Công nghệ lọc nước CDI: Giải pháp mới trong xử lý nước nhiễm mặn” https://tiasang.com.vn/cong-nghe-loc-nuoc-cdi-giai-phap-moi-trong-xu-ly-nuoc-nhiem-man-5028147.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "A nối tiếp B."
+    },
+    {
+     "label": "B",
+     "text": "A nối tiếp C."
+    },
+    {
+     "label": "C",
+     "text": "B nối tiếp B."
+    },
+    {
+     "label": "D",
+     "text": "B nối tiếp C."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Loại liên kết trong mạch PET được xét là có thể bị phân cắt khi thủy phân theo mô hình của đề là liên kết nào?",
+   "code": "DRIVE50DE06KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — TÁI CHẾ NHỰA PET BẰNG CÔNG NGHỆ ĐIỆN HÓA\nNhựa PET có mặt trong chai đồ uống và bao bì polyester. Bài viết “Phương pháp mới để tái chế một số loại nhựa phổ biến” trên Tia Sáng giới thiệu nghiên cứu sử dụng điện và chất trung gian phản ứng hữu cơ để phân cắt mạch polymer, hướng tới thu hồi những đơn vị hóa học có giá trị. Hướng tiếp cận này khác với việc chỉ nghiền hoặc nung chảy nhựa. Tuy nhiên, việc quan sát một sản phẩm xuất hiện chưa đủ để khẳng định toàn bộ polymer đã chuyển hóa, cũng không đủ để kết luận quy trình đã tối ưu về năng lượng.\nVề mặt cấu tạo, mắt xích PET có công thức C10H8O4 và khối lượng mol 192 g/mol. Để làm bài toán phù hợp với Hóa học phổ thông, đề xét một mô hình phân cắt hoàn toàn liên kết este rồi thu axit terephthalic C8H6O4 (M = 166 g/mol) và etylen glicol C2H6O2. Trong mô hình lí tưởng, một mắt xích PET cho một phân tử axit terephthalic; đây là giả định quy đổi sản lượng, không phải mô tả đầy đủ cơ chế điện hóa cụ thể trong bài báo.\nMột mẻ nguyên liệu gồm 5,00 g phế nhựa, trong đó 80,0% khối lượng là PET, phần còn lại được xem là tạp không phản ứng. Nhóm nghiên cứu mô phỏng bốn thí nghiệm A–D và đo khối lượng sản phẩm thô chứa axit terephthalic, độ tinh khiết của sản phẩm đó và năng lượng điện tiêu thụ. Khối lượng axit tinh khiết ở mỗi thí nghiệm bằng khối lượng sản phẩm thô nhân tỉ lệ tinh khiết viết ở dạng số thập phân. Những số liệu trong Bảng 3 và Hình 3 đều do đề thiết kế phục vụ suy luận.\nHai quan điểm được đem ra thảo luận. Quan điểm I cho rằng tăng nhiệt độ sẽ giúp thu hồi được nhiều axit hơn, nên cần chọn thí nghiệm có khối lượng sản phẩm thô lớn nhất. Quan điểm II cho rằng phải xét lượng axit tinh khiết, sai số và năng lượng tiêu thụ trước khi chọn quy trình. Để kiểm định, giả sử mỗi phép đo khối lượng sản phẩm thô có thể giảm 0,05 g và độ tinh khiết có thể giảm 2 điểm phần trăm trong tình huống xấu nhất. Một phương án đạt yêu cầu khi lượng axit tinh khiết được bảo đảm ít nhất bằng 75% khối lượng lí thuyết và năng lượng không quá 0,20 kWh. Các con số là ràng buộc sư phạm, không phải tiêu chuẩn nhà máy.\n[Bảng 3. Sản phẩm thu hồi và năng lượng khi xử lí 5,00 g phế nhựa (số liệu mô phỏng): Mẫu A: Nhiệt độ 40 °C, Chất trung gian Không, SP thô 1,50 g, Độ tinh khiết 95%, Điện năng 0,12 kWh; Mẫu B: 40 °C, Có, 2,85 g, 90%, 0,16 kWh; Mẫu C: 60 °C, Có, 3,10 g, 92%, 0,25 kWh; Mẫu D: 50 °C, Có, 2,95 g, 92%, 0,19 kWh.]\n[Hình 3. Axit tinh khiết danh định và biên dưới sau sai số (mô phỏng): biểu đồ cột Axit tinh khiết (g), đường đứt nét ngưỡng 75% (≈2,59 g), hai cột Danh định và Bảo đảm: A: 1,425 và 1,3485 g; B: 2,565 và 2,464 g; C: 2,852 và 2,745 g; D: 2,714 và 2,61 g (giá trị suy từ Bảng 3 và sai số bất lợi −0,05 g, −2 điểm phần trăm độ tinh khiết).]\nNguồn cảm hứng: Tia Sáng (21/9/2023): “Phương pháp mới để tái chế một số loại nhựa phổ biến” https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien-4967954.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Liên kết peptit."
+    },
+    {
+     "label": "B",
+     "text": "Liên kết este."
+    },
+    {
+     "label": "C",
+     "text": "Liên kết ion Na+–Cl−."
+    },
+    {
+     "label": "D",
+     "text": "Liên kết kim loại."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Tính khối lượng mol mắt xích PET có công thức C10H8O4, với C = 12, H = 1, O = 16.",
+   "code": "DRIVE50DE06KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — TÁI CHẾ NHỰA PET BẰNG CÔNG NGHỆ ĐIỆN HÓA\nNhựa PET có mặt trong chai đồ uống và bao bì polyester. Bài viết “Phương pháp mới để tái chế một số loại nhựa phổ biến” trên Tia Sáng giới thiệu nghiên cứu sử dụng điện và chất trung gian phản ứng hữu cơ để phân cắt mạch polymer, hướng tới thu hồi những đơn vị hóa học có giá trị. Hướng tiếp cận này khác với việc chỉ nghiền hoặc nung chảy nhựa. Tuy nhiên, việc quan sát một sản phẩm xuất hiện chưa đủ để khẳng định toàn bộ polymer đã chuyển hóa, cũng không đủ để kết luận quy trình đã tối ưu về năng lượng.\nVề mặt cấu tạo, mắt xích PET có công thức C10H8O4 và khối lượng mol 192 g/mol. Để làm bài toán phù hợp với Hóa học phổ thông, đề xét một mô hình phân cắt hoàn toàn liên kết este rồi thu axit terephthalic C8H6O4 (M = 166 g/mol) và etylen glicol C2H6O2. Trong mô hình lí tưởng, một mắt xích PET cho một phân tử axit terephthalic; đây là giả định quy đổi sản lượng, không phải mô tả đầy đủ cơ chế điện hóa cụ thể trong bài báo.\nMột mẻ nguyên liệu gồm 5,00 g phế nhựa, trong đó 80,0% khối lượng là PET, phần còn lại được xem là tạp không phản ứng. Nhóm nghiên cứu mô phỏng bốn thí nghiệm A–D và đo khối lượng sản phẩm thô chứa axit terephthalic, độ tinh khiết của sản phẩm đó và năng lượng điện tiêu thụ. Khối lượng axit tinh khiết ở mỗi thí nghiệm bằng khối lượng sản phẩm thô nhân tỉ lệ tinh khiết viết ở dạng số thập phân. Những số liệu trong Bảng 3 và Hình 3 đều do đề thiết kế phục vụ suy luận.\nHai quan điểm được đem ra thảo luận. Quan điểm I cho rằng tăng nhiệt độ sẽ giúp thu hồi được nhiều axit hơn, nên cần chọn thí nghiệm có khối lượng sản phẩm thô lớn nhất. Quan điểm II cho rằng phải xét lượng axit tinh khiết, sai số và năng lượng tiêu thụ trước khi chọn quy trình. Để kiểm định, giả sử mỗi phép đo khối lượng sản phẩm thô có thể giảm 0,05 g và độ tinh khiết có thể giảm 2 điểm phần trăm trong tình huống xấu nhất. Một phương án đạt yêu cầu khi lượng axit tinh khiết được bảo đảm ít nhất bằng 75% khối lượng lí thuyết và năng lượng không quá 0,20 kWh. Các con số là ràng buộc sư phạm, không phải tiêu chuẩn nhà máy.\n[Bảng 3. Sản phẩm thu hồi và năng lượng khi xử lí 5,00 g phế nhựa (số liệu mô phỏng): Mẫu A: Nhiệt độ 40 °C, Chất trung gian Không, SP thô 1,50 g, Độ tinh khiết 95%, Điện năng 0,12 kWh; Mẫu B: 40 °C, Có, 2,85 g, 90%, 0,16 kWh; Mẫu C: 60 °C, Có, 3,10 g, 92%, 0,25 kWh; Mẫu D: 50 °C, Có, 2,95 g, 92%, 0,19 kWh.]\n[Hình 3. Axit tinh khiết danh định và biên dưới sau sai số (mô phỏng): biểu đồ cột Axit tinh khiết (g), đường đứt nét ngưỡng 75% (≈2,59 g), hai cột Danh định và Bảo đảm: A: 1,425 và 1,3485 g; B: 2,565 và 2,464 g; C: 2,852 và 2,745 g; D: 2,714 và 2,61 g (giá trị suy từ Bảng 3 và sai số bất lợi −0,05 g, −2 điểm phần trăm độ tinh khiết).]\nNguồn cảm hứng: Tia Sáng (21/9/2023): “Phương pháp mới để tái chế một số loại nhựa phổ biến” https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien-4967954.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "166 g/mol."
+    },
+    {
+     "label": "B",
+     "text": "176 g/mol."
+    },
+    {
+     "label": "C",
+     "text": "192 g/mol."
+    },
+    {
+     "label": "D",
+     "text": "228 g/mol."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét Bảng 3 và giả định các yếu tố không liệt kê được giữ giống nhau. Hãy đánh dấu Đúng hoặc Sai.\na) So sánh A với B có thể khảo sát ảnh hưởng của việc bổ sung chất trung gian ở cùng nhiệt độ.\nb) Ở thí nghiệm B, khối lượng axit terephthalic tinh khiết danh định là 2,565 g.\nc) Thí nghiệm C tiêu thụ ít điện năng hơn D.\nd) Chỉ cần thấy có sản phẩm axit thu hồi là đủ chứng minh toàn bộ PET trong mẻ đã chuyển hóa hoàn toàn.",
+   "code": "DRIVE50DE06KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — TÁI CHẾ NHỰA PET BẰNG CÔNG NGHỆ ĐIỆN HÓA\nNhựa PET có mặt trong chai đồ uống và bao bì polyester. Bài viết “Phương pháp mới để tái chế một số loại nhựa phổ biến” trên Tia Sáng giới thiệu nghiên cứu sử dụng điện và chất trung gian phản ứng hữu cơ để phân cắt mạch polymer, hướng tới thu hồi những đơn vị hóa học có giá trị. Hướng tiếp cận này khác với việc chỉ nghiền hoặc nung chảy nhựa. Tuy nhiên, việc quan sát một sản phẩm xuất hiện chưa đủ để khẳng định toàn bộ polymer đã chuyển hóa, cũng không đủ để kết luận quy trình đã tối ưu về năng lượng.\nVề mặt cấu tạo, mắt xích PET có công thức C10H8O4 và khối lượng mol 192 g/mol. Để làm bài toán phù hợp với Hóa học phổ thông, đề xét một mô hình phân cắt hoàn toàn liên kết este rồi thu axit terephthalic C8H6O4 (M = 166 g/mol) và etylen glicol C2H6O2. Trong mô hình lí tưởng, một mắt xích PET cho một phân tử axit terephthalic; đây là giả định quy đổi sản lượng, không phải mô tả đầy đủ cơ chế điện hóa cụ thể trong bài báo.\nMột mẻ nguyên liệu gồm 5,00 g phế nhựa, trong đó 80,0% khối lượng là PET, phần còn lại được xem là tạp không phản ứng. Nhóm nghiên cứu mô phỏng bốn thí nghiệm A–D và đo khối lượng sản phẩm thô chứa axit terephthalic, độ tinh khiết của sản phẩm đó và năng lượng điện tiêu thụ. Khối lượng axit tinh khiết ở mỗi thí nghiệm bằng khối lượng sản phẩm thô nhân tỉ lệ tinh khiết viết ở dạng số thập phân. Những số liệu trong Bảng 3 và Hình 3 đều do đề thiết kế phục vụ suy luận.\nHai quan điểm được đem ra thảo luận. Quan điểm I cho rằng tăng nhiệt độ sẽ giúp thu hồi được nhiều axit hơn, nên cần chọn thí nghiệm có khối lượng sản phẩm thô lớn nhất. Quan điểm II cho rằng phải xét lượng axit tinh khiết, sai số và năng lượng tiêu thụ trước khi chọn quy trình. Để kiểm định, giả sử mỗi phép đo khối lượng sản phẩm thô có thể giảm 0,05 g và độ tinh khiết có thể giảm 2 điểm phần trăm trong tình huống xấu nhất. Một phương án đạt yêu cầu khi lượng axit tinh khiết được bảo đảm ít nhất bằng 75% khối lượng lí thuyết và năng lượng không quá 0,20 kWh. Các con số là ràng buộc sư phạm, không phải tiêu chuẩn nhà máy.\n[Bảng 3. Sản phẩm thu hồi và năng lượng khi xử lí 5,00 g phế nhựa (số liệu mô phỏng): Mẫu A: Nhiệt độ 40 °C, Chất trung gian Không, SP thô 1,50 g, Độ tinh khiết 95%, Điện năng 0,12 kWh; Mẫu B: 40 °C, Có, 2,85 g, 90%, 0,16 kWh; Mẫu C: 60 °C, Có, 3,10 g, 92%, 0,25 kWh; Mẫu D: 50 °C, Có, 2,95 g, 92%, 0,19 kWh.]\n[Hình 3. Axit tinh khiết danh định và biên dưới sau sai số (mô phỏng): biểu đồ cột Axit tinh khiết (g), đường đứt nét ngưỡng 75% (≈2,59 g), hai cột Danh định và Bảo đảm: A: 1,425 và 1,3485 g; B: 2,565 và 2,464 g; C: 2,852 và 2,745 g; D: 2,714 và 2,61 g (giá trị suy từ Bảng 3 và sai số bất lợi −0,05 g, −2 điểm phần trăm độ tinh khiết).]\nNguồn cảm hứng: Tia Sáng (21/9/2023): “Phương pháp mới để tái chế một số loại nhựa phổ biến” https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien-4967954.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "statements": [
+    "a) So sánh A với B có thể khảo sát ảnh hưởng của việc bổ sung chất trung gian ở cùng nhiệt độ.",
+    "b) Ở thí nghiệm B, khối lượng axit terephthalic tinh khiết danh định là 2,565 g.",
+    "c) Thí nghiệm C tiêu thụ ít điện năng hơn D.",
+    "d) Chỉ cần thấy có sản phẩm axit thu hồi là đủ chứng minh toàn bộ PET trong mẻ đã chuyển hóa hoàn toàn."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Để xác định vai trò riêng của dòng điện trong quá trình phân cắt PET khi có chất trung gian, nhóm nên bổ sung đối chứng nào?",
+   "code": "DRIVE50DE06KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — TÁI CHẾ NHỰA PET BẰNG CÔNG NGHỆ ĐIỆN HÓA\nNhựa PET có mặt trong chai đồ uống và bao bì polyester. Bài viết “Phương pháp mới để tái chế một số loại nhựa phổ biến” trên Tia Sáng giới thiệu nghiên cứu sử dụng điện và chất trung gian phản ứng hữu cơ để phân cắt mạch polymer, hướng tới thu hồi những đơn vị hóa học có giá trị. Hướng tiếp cận này khác với việc chỉ nghiền hoặc nung chảy nhựa. Tuy nhiên, việc quan sát một sản phẩm xuất hiện chưa đủ để khẳng định toàn bộ polymer đã chuyển hóa, cũng không đủ để kết luận quy trình đã tối ưu về năng lượng.\nVề mặt cấu tạo, mắt xích PET có công thức C10H8O4 và khối lượng mol 192 g/mol. Để làm bài toán phù hợp với Hóa học phổ thông, đề xét một mô hình phân cắt hoàn toàn liên kết este rồi thu axit terephthalic C8H6O4 (M = 166 g/mol) và etylen glicol C2H6O2. Trong mô hình lí tưởng, một mắt xích PET cho một phân tử axit terephthalic; đây là giả định quy đổi sản lượng, không phải mô tả đầy đủ cơ chế điện hóa cụ thể trong bài báo.\nMột mẻ nguyên liệu gồm 5,00 g phế nhựa, trong đó 80,0% khối lượng là PET, phần còn lại được xem là tạp không phản ứng. Nhóm nghiên cứu mô phỏng bốn thí nghiệm A–D và đo khối lượng sản phẩm thô chứa axit terephthalic, độ tinh khiết của sản phẩm đó và năng lượng điện tiêu thụ. Khối lượng axit tinh khiết ở mỗi thí nghiệm bằng khối lượng sản phẩm thô nhân tỉ lệ tinh khiết viết ở dạng số thập phân. Những số liệu trong Bảng 3 và Hình 3 đều do đề thiết kế phục vụ suy luận.\nHai quan điểm được đem ra thảo luận. Quan điểm I cho rằng tăng nhiệt độ sẽ giúp thu hồi được nhiều axit hơn, nên cần chọn thí nghiệm có khối lượng sản phẩm thô lớn nhất. Quan điểm II cho rằng phải xét lượng axit tinh khiết, sai số và năng lượng tiêu thụ trước khi chọn quy trình. Để kiểm định, giả sử mỗi phép đo khối lượng sản phẩm thô có thể giảm 0,05 g và độ tinh khiết có thể giảm 2 điểm phần trăm trong tình huống xấu nhất. Một phương án đạt yêu cầu khi lượng axit tinh khiết được bảo đảm ít nhất bằng 75% khối lượng lí thuyết và năng lượng không quá 0,20 kWh. Các con số là ràng buộc sư phạm, không phải tiêu chuẩn nhà máy.\n[Bảng 3. Sản phẩm thu hồi và năng lượng khi xử lí 5,00 g phế nhựa (số liệu mô phỏng): Mẫu A: Nhiệt độ 40 °C, Chất trung gian Không, SP thô 1,50 g, Độ tinh khiết 95%, Điện năng 0,12 kWh; Mẫu B: 40 °C, Có, 2,85 g, 90%, 0,16 kWh; Mẫu C: 60 °C, Có, 3,10 g, 92%, 0,25 kWh; Mẫu D: 50 °C, Có, 2,95 g, 92%, 0,19 kWh.]\n[Hình 3. Axit tinh khiết danh định và biên dưới sau sai số (mô phỏng): biểu đồ cột Axit tinh khiết (g), đường đứt nét ngưỡng 75% (≈2,59 g), hai cột Danh định và Bảo đảm: A: 1,425 và 1,3485 g; B: 2,565 và 2,464 g; C: 2,852 và 2,745 g; D: 2,714 và 2,61 g (giá trị suy từ Bảng 3 và sai số bất lợi −0,05 g, −2 điểm phần trăm độ tinh khiết).]\nNguồn cảm hứng: Tia Sáng (21/9/2023): “Phương pháp mới để tái chế một số loại nhựa phổ biến” https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien-4967954.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai mẻ khác khối lượng PET và khác cả nhiệt độ; chỉ một mẻ có điện."
+    },
+    {
+     "label": "B",
+     "text": "Hai mẻ khác dung môi, nhưng cùng có điện."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ quan sát màu dịch sau khi chạy điện 10 phút."
+    },
+    {
+     "label": "D",
+     "text": "Hai mẻ giống nhau về PET, chất trung gian, dung môi, nhiệt độ và thời gian; một mẻ có điện, một mẻ không cấp điện."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Hoàn thành bốn ô dưới đây bằng cách kéo thả thẻ từ ngân hàng (có thẻ gây nhiễu). Mức bảo đảm sản phẩm phải đạt ít nhất 75% lượng axit terephthalic lí thuyết, còn điện năng không vượt 0,20 kWh.\n(1) Khối lượng axit terephthalic lí thuyết tối đa từ lượng PET tinh khiết trong mẻ, làm tròn hai chữ số thập phân, là [[1]]\n(2) Ngưỡng khối lượng axit tinh khiết cần bảo đảm bằng 75% lí thuyết, làm tròn hai chữ số thập phân, là [[2]]\n(3) Khối lượng axit tinh khiết bảo đảm của thí nghiệm D sau khi xét đồng thời hai sai số bất lợi là [[3]]\n(4) Trong các thí nghiệm A–D, phương án duy nhất thỏa cả ngưỡng sản phẩm bảo đảm và ngưỡng điện năng là [[4]]",
+   "code": "DRIVE50DE06KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — TÁI CHẾ NHỰA PET BẰNG CÔNG NGHỆ ĐIỆN HÓA\nNhựa PET có mặt trong chai đồ uống và bao bì polyester. Bài viết “Phương pháp mới để tái chế một số loại nhựa phổ biến” trên Tia Sáng giới thiệu nghiên cứu sử dụng điện và chất trung gian phản ứng hữu cơ để phân cắt mạch polymer, hướng tới thu hồi những đơn vị hóa học có giá trị. Hướng tiếp cận này khác với việc chỉ nghiền hoặc nung chảy nhựa. Tuy nhiên, việc quan sát một sản phẩm xuất hiện chưa đủ để khẳng định toàn bộ polymer đã chuyển hóa, cũng không đủ để kết luận quy trình đã tối ưu về năng lượng.\nVề mặt cấu tạo, mắt xích PET có công thức C10H8O4 và khối lượng mol 192 g/mol. Để làm bài toán phù hợp với Hóa học phổ thông, đề xét một mô hình phân cắt hoàn toàn liên kết este rồi thu axit terephthalic C8H6O4 (M = 166 g/mol) và etylen glicol C2H6O2. Trong mô hình lí tưởng, một mắt xích PET cho một phân tử axit terephthalic; đây là giả định quy đổi sản lượng, không phải mô tả đầy đủ cơ chế điện hóa cụ thể trong bài báo.\nMột mẻ nguyên liệu gồm 5,00 g phế nhựa, trong đó 80,0% khối lượng là PET, phần còn lại được xem là tạp không phản ứng. Nhóm nghiên cứu mô phỏng bốn thí nghiệm A–D và đo khối lượng sản phẩm thô chứa axit terephthalic, độ tinh khiết của sản phẩm đó và năng lượng điện tiêu thụ. Khối lượng axit tinh khiết ở mỗi thí nghiệm bằng khối lượng sản phẩm thô nhân tỉ lệ tinh khiết viết ở dạng số thập phân. Những số liệu trong Bảng 3 và Hình 3 đều do đề thiết kế phục vụ suy luận.\nHai quan điểm được đem ra thảo luận. Quan điểm I cho rằng tăng nhiệt độ sẽ giúp thu hồi được nhiều axit hơn, nên cần chọn thí nghiệm có khối lượng sản phẩm thô lớn nhất. Quan điểm II cho rằng phải xét lượng axit tinh khiết, sai số và năng lượng tiêu thụ trước khi chọn quy trình. Để kiểm định, giả sử mỗi phép đo khối lượng sản phẩm thô có thể giảm 0,05 g và độ tinh khiết có thể giảm 2 điểm phần trăm trong tình huống xấu nhất. Một phương án đạt yêu cầu khi lượng axit tinh khiết được bảo đảm ít nhất bằng 75% khối lượng lí thuyết và năng lượng không quá 0,20 kWh. Các con số là ràng buộc sư phạm, không phải tiêu chuẩn nhà máy.\n[Bảng 3. Sản phẩm thu hồi và năng lượng khi xử lí 5,00 g phế nhựa (số liệu mô phỏng): Mẫu A: Nhiệt độ 40 °C, Chất trung gian Không, SP thô 1,50 g, Độ tinh khiết 95%, Điện năng 0,12 kWh; Mẫu B: 40 °C, Có, 2,85 g, 90%, 0,16 kWh; Mẫu C: 60 °C, Có, 3,10 g, 92%, 0,25 kWh; Mẫu D: 50 °C, Có, 2,95 g, 92%, 0,19 kWh.]\n[Hình 3. Axit tinh khiết danh định và biên dưới sau sai số (mô phỏng): biểu đồ cột Axit tinh khiết (g), đường đứt nét ngưỡng 75% (≈2,59 g), hai cột Danh định và Bảo đảm: A: 1,425 và 1,3485 g; B: 2,565 và 2,464 g; C: 2,852 và 2,745 g; D: 2,714 và 2,61 g (giá trị suy từ Bảng 3 và sai số bất lợi −0,05 g, −2 điểm phần trăm độ tinh khiết).]\nNguồn cảm hứng: Tia Sáng (21/9/2023): “Phương pháp mới để tái chế một số loại nhựa phổ biến” https://tiasang.com.vn/phuong-phap-moi-de-tai-che-mot-so-loai-nhua-pho-bien-4967954.html. Lưu ý: số liệu bảng/đồ thị, giả định cơ chế, sai số, ngưỡng lựa chọn và ràng buộc bài toán đều do người biên soạn đặt ra; không phải thông số gốc của công trình được nhắc trong bài báo.",
+   "bank": [
+    "A. 3,46 g",
+    "B. 2,59 g",
+    "C. 2,61 g",
+    "D. Thí nghiệm D",
+    "E. 2,46 g",
+    "F. Thí nghiệm C",
+    "G. 4,00 g",
+    "H. Thí nghiệm B"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, đặc điểm nào của màng sinh học có thể tạo điều kiện thuận lợi cho sự trao đổi gene giữa các tế bào vi khuẩn?",
+   "code": "DRIVE50DE06KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — VI NHỰA VÀ NGUY CƠ LAN TRUYỀN GENE KHÁNG KHÁNG SINH\nVi nhựa không chỉ gây ô nhiễm môi trường mà còn có thể trở thành nơi cư trú của nhiều loài vi sinh vật. Khi bám lên bề mặt các hạt nhựa, vi khuẩn có thể tiết ra các chất ngoại bào, hình thành một cấu trúc được gọi là màng sinh học. Theo nghiên cứu được giới thiệu trên Tia Sáng, màng sinh học trên vi nhựa mang mầm bệnh và vi khuẩn kháng thuốc tại tất cả các điểm khảo sát. Các nhà nghiên cứu phát hiện hơn 100 trình tự gene kháng kháng sinh; những vật liệu như polystyrene và hạt nhựa nguyên liệu nurdle có nguy cơ mang gene kháng thuốc cao hơn gỗ hoặc thủy tinh.\nSự tập trung của nhiều tế bào vi khuẩn trong màng sinh học có thể tạo điều kiện cho quá trình chuyển gene theo chiều ngang. Tuy nhiên, việc phát hiện gene kháng thuốc chưa đủ để khẳng định gene đó đã được biểu hiện hoặc đã truyền sang vi khuẩn khác.\nXét một thí nghiệm mô phỏng sử dụng bốn loại vật liệu có cùng diện tích bề mặt khảo sát. Sau 7 ngày, nhóm nghiên cứu xác định mật độ tế bào vi khuẩn N, tỉ lệ tế bào mang gene kháng thuốc p và tỉ lệ tế bào mang gene được giải phóng khỏi màng sinh học r.\nMật độ tế bào mang gene kháng thuốc được tính bằng M = N × p. Chỉ số phát tán tiềm năng được xác định bằng R = N × p × r, trong đó p và r được biểu diễn dưới dạng số thập phân. Chỉ số này không trực tiếp phản ánh xác suất gây bệnh. Toàn bộ số liệu khảo sát, sai số và điều kiện xử lý dưới đây là giả định của ILP.\n[Bảng 1. Đặc điểm màng sinh học trên bốn loại vật liệu trong mô hình giả định: Polystyrene: Mật độ vi khuẩn N = 8,0 (10^6 tế bào/cm2), Tỉ lệ mang gene p = 30%, Tỉ lệ giải phóng r = 20%, Mật độ mang gene M = 2,40 (10^6 tế bào/cm2); Hạt nhựa nurdle: N = 6,0, p = 45%, r = 15%, M = 2,70; Gỗ: N = 10,0, p = 12%, r = 10%, M = 1,20; Thủy tinh: N = 4,0, p = 10%, r = 25%, M = 0,40.]\n[Hình 1. So sánh mật độ vi khuẩn và mật độ tế bào mang gene kháng thuốc trong mô hình giả định: biểu đồ cột Mật độ vi khuẩn (10^6 tế bào/cm2) theo loại vật liệu, hai cột Tổng mật độ vi khuẩn và Mật độ tế bào mang gene kháng thuốc: Polystyrene: 8,0 và 2,40; Nurdle: 6,0 và 2,70; Gỗ: 10,0 và 1,20; Thủy tinh: 4,0 và 0,40 (đơn vị 10^6 tế bào/cm2).]\nNguồn tham khảo: Tia Sáng: \"Vi nhựa lan truyền vi khuẩn kháng kháng sinh\" (17/12/2025). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và các mô hình tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/vi-nhua-lan-truyen-vi-khuan-khang-khang-sinh-4999956.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Làm ngừng toàn bộ hoạt động trao đổi chất."
+    },
+    {
+     "label": "B",
+     "text": "Làm mất vật liệu di truyền của tế bào."
+    },
+    {
+     "label": "C",
+     "text": "Tập trung nhiều tế bào trong cùng cấu trúc."
+    },
+    {
+     "label": "D",
+     "text": "Ngăn cản mọi tương tác giữa các tế bào."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 1, trên mỗi cm2 bề mặt hạt nhựa nurdle, số tế bào vi khuẩn không mang gene kháng thuốc đang khảo sát bằng bao nhiêu?",
+   "code": "DRIVE50DE06KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — VI NHỰA VÀ NGUY CƠ LAN TRUYỀN GENE KHÁNG KHÁNG SINH\nVi nhựa không chỉ gây ô nhiễm môi trường mà còn có thể trở thành nơi cư trú của nhiều loài vi sinh vật. Khi bám lên bề mặt các hạt nhựa, vi khuẩn có thể tiết ra các chất ngoại bào, hình thành một cấu trúc được gọi là màng sinh học. Theo nghiên cứu được giới thiệu trên Tia Sáng, màng sinh học trên vi nhựa mang mầm bệnh và vi khuẩn kháng thuốc tại tất cả các điểm khảo sát. Các nhà nghiên cứu phát hiện hơn 100 trình tự gene kháng kháng sinh; những vật liệu như polystyrene và hạt nhựa nguyên liệu nurdle có nguy cơ mang gene kháng thuốc cao hơn gỗ hoặc thủy tinh.\nSự tập trung của nhiều tế bào vi khuẩn trong màng sinh học có thể tạo điều kiện cho quá trình chuyển gene theo chiều ngang. Tuy nhiên, việc phát hiện gene kháng thuốc chưa đủ để khẳng định gene đó đã được biểu hiện hoặc đã truyền sang vi khuẩn khác.\nXét một thí nghiệm mô phỏng sử dụng bốn loại vật liệu có cùng diện tích bề mặt khảo sát. Sau 7 ngày, nhóm nghiên cứu xác định mật độ tế bào vi khuẩn N, tỉ lệ tế bào mang gene kháng thuốc p và tỉ lệ tế bào mang gene được giải phóng khỏi màng sinh học r.\nMật độ tế bào mang gene kháng thuốc được tính bằng M = N × p. Chỉ số phát tán tiềm năng được xác định bằng R = N × p × r, trong đó p và r được biểu diễn dưới dạng số thập phân. Chỉ số này không trực tiếp phản ánh xác suất gây bệnh. Toàn bộ số liệu khảo sát, sai số và điều kiện xử lý dưới đây là giả định của ILP.\n[Bảng 1. Đặc điểm màng sinh học trên bốn loại vật liệu trong mô hình giả định: Polystyrene: Mật độ vi khuẩn N = 8,0 (10^6 tế bào/cm2), Tỉ lệ mang gene p = 30%, Tỉ lệ giải phóng r = 20%, Mật độ mang gene M = 2,40 (10^6 tế bào/cm2); Hạt nhựa nurdle: N = 6,0, p = 45%, r = 15%, M = 2,70; Gỗ: N = 10,0, p = 12%, r = 10%, M = 1,20; Thủy tinh: N = 4,0, p = 10%, r = 25%, M = 0,40.]\n[Hình 1. So sánh mật độ vi khuẩn và mật độ tế bào mang gene kháng thuốc trong mô hình giả định: biểu đồ cột Mật độ vi khuẩn (10^6 tế bào/cm2) theo loại vật liệu, hai cột Tổng mật độ vi khuẩn và Mật độ tế bào mang gene kháng thuốc: Polystyrene: 8,0 và 2,40; Nurdle: 6,0 và 2,70; Gỗ: 10,0 và 1,20; Thủy tinh: 4,0 và 0,40 (đơn vị 10^6 tế bào/cm2).]\nNguồn tham khảo: Tia Sáng: \"Vi nhựa lan truyền vi khuẩn kháng kháng sinh\" (17/12/2025). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và các mô hình tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/vi-nhua-lan-truyen-vi-khuan-khang-khang-sinh-4999956.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3,30 × 10^6 tế bào."
+    },
+    {
+     "label": "B",
+     "text": "2,70 × 10^6 tế bào."
+    },
+    {
+     "label": "C",
+     "text": "5,55 × 10^6 tế bào."
+    },
+    {
+     "label": "D",
+     "text": "4,80 × 10^6 tế bào."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.\na) Gỗ có tổng mật độ vi khuẩn cao nhất nhưng không có mật độ tế bào mang gene kháng thuốc cao nhất trong bốn vật liệu khảo sát.\nb) Hạt nhựa nurdle có mật độ tế bào mang gene kháng thuốc cao hơn polystyrene nên chỉ số phát tán tiềm năng của nurdle cũng cao hơn polystyrene.\nc) Chỉ số phát tán tiềm năng trên mỗi cm2 bề mặt polystyrene lớn gấp 4,8 lần chỉ số tương ứng trên thủy tinh.\nd) Các số liệu về mật độ tế bào và tỉ lệ mang gene đủ để chứng minh vi khuẩn đã tiếp nhận gene kháng thuốc thông qua quá trình tiếp hợp.",
+   "code": "DRIVE50DE06KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — VI NHỰA VÀ NGUY CƠ LAN TRUYỀN GENE KHÁNG KHÁNG SINH\nVi nhựa không chỉ gây ô nhiễm môi trường mà còn có thể trở thành nơi cư trú của nhiều loài vi sinh vật. Khi bám lên bề mặt các hạt nhựa, vi khuẩn có thể tiết ra các chất ngoại bào, hình thành một cấu trúc được gọi là màng sinh học. Theo nghiên cứu được giới thiệu trên Tia Sáng, màng sinh học trên vi nhựa mang mầm bệnh và vi khuẩn kháng thuốc tại tất cả các điểm khảo sát. Các nhà nghiên cứu phát hiện hơn 100 trình tự gene kháng kháng sinh; những vật liệu như polystyrene và hạt nhựa nguyên liệu nurdle có nguy cơ mang gene kháng thuốc cao hơn gỗ hoặc thủy tinh.\nSự tập trung của nhiều tế bào vi khuẩn trong màng sinh học có thể tạo điều kiện cho quá trình chuyển gene theo chiều ngang. Tuy nhiên, việc phát hiện gene kháng thuốc chưa đủ để khẳng định gene đó đã được biểu hiện hoặc đã truyền sang vi khuẩn khác.\nXét một thí nghiệm mô phỏng sử dụng bốn loại vật liệu có cùng diện tích bề mặt khảo sát. Sau 7 ngày, nhóm nghiên cứu xác định mật độ tế bào vi khuẩn N, tỉ lệ tế bào mang gene kháng thuốc p và tỉ lệ tế bào mang gene được giải phóng khỏi màng sinh học r.\nMật độ tế bào mang gene kháng thuốc được tính bằng M = N × p. Chỉ số phát tán tiềm năng được xác định bằng R = N × p × r, trong đó p và r được biểu diễn dưới dạng số thập phân. Chỉ số này không trực tiếp phản ánh xác suất gây bệnh. Toàn bộ số liệu khảo sát, sai số và điều kiện xử lý dưới đây là giả định của ILP.\n[Bảng 1. Đặc điểm màng sinh học trên bốn loại vật liệu trong mô hình giả định: Polystyrene: Mật độ vi khuẩn N = 8,0 (10^6 tế bào/cm2), Tỉ lệ mang gene p = 30%, Tỉ lệ giải phóng r = 20%, Mật độ mang gene M = 2,40 (10^6 tế bào/cm2); Hạt nhựa nurdle: N = 6,0, p = 45%, r = 15%, M = 2,70; Gỗ: N = 10,0, p = 12%, r = 10%, M = 1,20; Thủy tinh: N = 4,0, p = 10%, r = 25%, M = 0,40.]\n[Hình 1. So sánh mật độ vi khuẩn và mật độ tế bào mang gene kháng thuốc trong mô hình giả định: biểu đồ cột Mật độ vi khuẩn (10^6 tế bào/cm2) theo loại vật liệu, hai cột Tổng mật độ vi khuẩn và Mật độ tế bào mang gene kháng thuốc: Polystyrene: 8,0 và 2,40; Nurdle: 6,0 và 2,70; Gỗ: 10,0 và 1,20; Thủy tinh: 4,0 và 0,40 (đơn vị 10^6 tế bào/cm2).]\nNguồn tham khảo: Tia Sáng: \"Vi nhựa lan truyền vi khuẩn kháng kháng sinh\" (17/12/2025). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và các mô hình tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/vi-nhua-lan-truyen-vi-khuan-khang-khang-sinh-4999956.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Gỗ có tổng mật độ vi khuẩn cao nhất nhưng không có mật độ tế bào mang gene kháng thuốc cao nhất trong bốn vật liệu khảo sát.",
+    "b) Hạt nhựa nurdle có mật độ tế bào mang gene kháng thuốc cao hơn polystyrene nên chỉ số phát tán tiềm năng của nurdle cũng cao hơn polystyrene.",
+    "c) Chỉ số phát tán tiềm năng trên mỗi cm2 bề mặt polystyrene lớn gấp 4,8 lần chỉ số tương ứng trên thủy tinh.",
+    "d) Các số liệu về mật độ tế bào và tỉ lệ mang gene đủ để chứng minh vi khuẩn đã tiếp nhận gene kháng thuốc thông qua quá trình tiếp hợp."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một khu vực khảo sát giả định, tổng diện tích bề mặt của polystyrene, hạt nhựa nurdle, gỗ và thủy tinh lần lượt bằng 100 cm2, 200 cm2, 50 cm2 và 150 cm2. Giả sử mật độ tế bào và tỉ lệ giải phóng trên mỗi loại vật liệu không thay đổi so với Bảng 1. Hạt nhựa nurdle đóng góp khoảng bao nhiêu phần trăm tổng số tế bào mang gene có khả năng được giải phóng từ cả bốn loại vật liệu?",
+   "code": "DRIVE50DE06KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — VI NHỰA VÀ NGUY CƠ LAN TRUYỀN GENE KHÁNG KHÁNG SINH\nVi nhựa không chỉ gây ô nhiễm môi trường mà còn có thể trở thành nơi cư trú của nhiều loài vi sinh vật. Khi bám lên bề mặt các hạt nhựa, vi khuẩn có thể tiết ra các chất ngoại bào, hình thành một cấu trúc được gọi là màng sinh học. Theo nghiên cứu được giới thiệu trên Tia Sáng, màng sinh học trên vi nhựa mang mầm bệnh và vi khuẩn kháng thuốc tại tất cả các điểm khảo sát. Các nhà nghiên cứu phát hiện hơn 100 trình tự gene kháng kháng sinh; những vật liệu như polystyrene và hạt nhựa nguyên liệu nurdle có nguy cơ mang gene kháng thuốc cao hơn gỗ hoặc thủy tinh.\nSự tập trung của nhiều tế bào vi khuẩn trong màng sinh học có thể tạo điều kiện cho quá trình chuyển gene theo chiều ngang. Tuy nhiên, việc phát hiện gene kháng thuốc chưa đủ để khẳng định gene đó đã được biểu hiện hoặc đã truyền sang vi khuẩn khác.\nXét một thí nghiệm mô phỏng sử dụng bốn loại vật liệu có cùng diện tích bề mặt khảo sát. Sau 7 ngày, nhóm nghiên cứu xác định mật độ tế bào vi khuẩn N, tỉ lệ tế bào mang gene kháng thuốc p và tỉ lệ tế bào mang gene được giải phóng khỏi màng sinh học r.\nMật độ tế bào mang gene kháng thuốc được tính bằng M = N × p. Chỉ số phát tán tiềm năng được xác định bằng R = N × p × r, trong đó p và r được biểu diễn dưới dạng số thập phân. Chỉ số này không trực tiếp phản ánh xác suất gây bệnh. Toàn bộ số liệu khảo sát, sai số và điều kiện xử lý dưới đây là giả định của ILP.\n[Bảng 1. Đặc điểm màng sinh học trên bốn loại vật liệu trong mô hình giả định: Polystyrene: Mật độ vi khuẩn N = 8,0 (10^6 tế bào/cm2), Tỉ lệ mang gene p = 30%, Tỉ lệ giải phóng r = 20%, Mật độ mang gene M = 2,40 (10^6 tế bào/cm2); Hạt nhựa nurdle: N = 6,0, p = 45%, r = 15%, M = 2,70; Gỗ: N = 10,0, p = 12%, r = 10%, M = 1,20; Thủy tinh: N = 4,0, p = 10%, r = 25%, M = 0,40.]\n[Hình 1. So sánh mật độ vi khuẩn và mật độ tế bào mang gene kháng thuốc trong mô hình giả định: biểu đồ cột Mật độ vi khuẩn (10^6 tế bào/cm2) theo loại vật liệu, hai cột Tổng mật độ vi khuẩn và Mật độ tế bào mang gene kháng thuốc: Polystyrene: 8,0 và 2,40; Nurdle: 6,0 và 2,70; Gỗ: 10,0 và 1,20; Thủy tinh: 4,0 và 0,40 (đơn vị 10^6 tế bào/cm2).]\nNguồn tham khảo: Tia Sáng: \"Vi nhựa lan truyền vi khuẩn kháng kháng sinh\" (17/12/2025). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và các mô hình tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/vi-nhua-lan-truyen-vi-khuan-khang-khang-sinh-4999956.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "33,75%."
+    },
+    {
+     "label": "B",
+     "text": "54,00%."
+    },
+    {
+     "label": "C",
+     "text": "45,00%."
+    },
+    {
+     "label": "D",
+     "text": "60,00%."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một khu vực có 100 cm2 polystyrene và 200 cm2 hạt nhựa nurdle. Mật độ vi khuẩn và tỉ lệ mang gene được coi là chính xác như Bảng 1, nhưng tỉ lệ giải phóng thực tế trên mỗi vật liệu có thể cao hơn giá trị ghi nhận tối đa 5 điểm phần trăm. Biện pháp P loại bỏ 60% diện tích polystyrene với chi phí 4 đơn vị. Biện pháp Q loại bỏ 50% diện tích nurdle với chi phí 5 đơn vị. Biện pháp R làm giảm 30% tỉ lệ giải phóng thực tế trên cả hai vật liệu với chi phí 3 đơn vị. Mỗi biện pháp chỉ được áp dụng một lần. Khi kết hợp các biện pháp, tác động lên diện tích và tỉ lệ giải phóng được tính độc lập. Các phần vật liệu được loại bỏ không còn đóng góp vào chỉ số phát tán của khu vực. Cần bảo đảm tổng số tế bào mang gene có khả năng được giải phóng không vượt quá 90 × 10^6 tế bào trong mọi trường hợp sai số cho phép, đồng thời tổng diện tích hai vật liệu còn lại không vượt quá 240 cm2 và chi phí không vượt quá 9 đơn vị. Phương án nào đáp ứng đầy đủ yêu cầu với chi phí thấp nhất?",
+   "code": "DRIVE50DE06KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — VI NHỰA VÀ NGUY CƠ LAN TRUYỀN GENE KHÁNG KHÁNG SINH\nVi nhựa không chỉ gây ô nhiễm môi trường mà còn có thể trở thành nơi cư trú của nhiều loài vi sinh vật. Khi bám lên bề mặt các hạt nhựa, vi khuẩn có thể tiết ra các chất ngoại bào, hình thành một cấu trúc được gọi là màng sinh học. Theo nghiên cứu được giới thiệu trên Tia Sáng, màng sinh học trên vi nhựa mang mầm bệnh và vi khuẩn kháng thuốc tại tất cả các điểm khảo sát. Các nhà nghiên cứu phát hiện hơn 100 trình tự gene kháng kháng sinh; những vật liệu như polystyrene và hạt nhựa nguyên liệu nurdle có nguy cơ mang gene kháng thuốc cao hơn gỗ hoặc thủy tinh.\nSự tập trung của nhiều tế bào vi khuẩn trong màng sinh học có thể tạo điều kiện cho quá trình chuyển gene theo chiều ngang. Tuy nhiên, việc phát hiện gene kháng thuốc chưa đủ để khẳng định gene đó đã được biểu hiện hoặc đã truyền sang vi khuẩn khác.\nXét một thí nghiệm mô phỏng sử dụng bốn loại vật liệu có cùng diện tích bề mặt khảo sát. Sau 7 ngày, nhóm nghiên cứu xác định mật độ tế bào vi khuẩn N, tỉ lệ tế bào mang gene kháng thuốc p và tỉ lệ tế bào mang gene được giải phóng khỏi màng sinh học r.\nMật độ tế bào mang gene kháng thuốc được tính bằng M = N × p. Chỉ số phát tán tiềm năng được xác định bằng R = N × p × r, trong đó p và r được biểu diễn dưới dạng số thập phân. Chỉ số này không trực tiếp phản ánh xác suất gây bệnh. Toàn bộ số liệu khảo sát, sai số và điều kiện xử lý dưới đây là giả định của ILP.\n[Bảng 1. Đặc điểm màng sinh học trên bốn loại vật liệu trong mô hình giả định: Polystyrene: Mật độ vi khuẩn N = 8,0 (10^6 tế bào/cm2), Tỉ lệ mang gene p = 30%, Tỉ lệ giải phóng r = 20%, Mật độ mang gene M = 2,40 (10^6 tế bào/cm2); Hạt nhựa nurdle: N = 6,0, p = 45%, r = 15%, M = 2,70; Gỗ: N = 10,0, p = 12%, r = 10%, M = 1,20; Thủy tinh: N = 4,0, p = 10%, r = 25%, M = 0,40.]\n[Hình 1. So sánh mật độ vi khuẩn và mật độ tế bào mang gene kháng thuốc trong mô hình giả định: biểu đồ cột Mật độ vi khuẩn (10^6 tế bào/cm2) theo loại vật liệu, hai cột Tổng mật độ vi khuẩn và Mật độ tế bào mang gene kháng thuốc: Polystyrene: 8,0 và 2,40; Nurdle: 6,0 và 2,70; Gỗ: 10,0 và 1,20; Thủy tinh: 4,0 và 0,40 (đơn vị 10^6 tế bào/cm2).]\nNguồn tham khảo: Tia Sáng: \"Vi nhựa lan truyền vi khuẩn kháng kháng sinh\" (17/12/2025). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và các mô hình tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo. https://tiasang.com.vn/vi-nhua-lan-truyen-vi-khuan-khang-khang-sinh-4999956.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ áp dụng biện pháp Q."
+    },
+    {
+     "label": "B",
+     "text": "Kết hợp biện pháp Q và R."
+    },
+    {
+     "label": "C",
+     "text": "Kết hợp biện pháp P và Q."
+    },
+    {
+     "label": "D",
+     "text": "Kết hợp biện pháp P và R."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, enzyme RuBisCO trực tiếp tham gia vào quá trình nào sau đây ở cây ngô?",
+   "code": "DRIVE50DE06KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — ENZYME RUBISCO VÀ KHẢ NĂNG DUY TRÌ QUANG HỢP CỦA NGÔ TRONG ĐIỀU KIỆN LẠNH\nNgô là thực vật C4 có khả năng quang hợp hiệu quả trong nhiều điều kiện nhiệt độ cao và ánh sáng mạnh. Tuy nhiên, nhiệt độ thấp có thể làm giảm hoạt động của các enzyme tham gia quang hợp, ảnh hưởng đến khả năng tích lũy chất hữu cơ và sinh trưởng. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Boyce Thompson đã tạo ra cây ngô có lượng enzyme RuBisCO tăng lên bằng phương pháp chỉnh sửa gene. Những cây ngô này vẫn có khả năng sinh trưởng sau một đợt lạnh kéo dài hai tuần ở nhiệt độ 14 °C.\nRuBisCO xúc tác phản ứng cố định CO2 trong chu trình Calvin. Ở thực vật C4, CO2 ban đầu được cố định thông qua một cơ chế tập trung carbon, sau đó được giải phóng tại tế bào bao bó mạch để tham gia chu trình Calvin. Việc tăng lượng RuBisCO có thể góp phần duy trì khả năng cố định CO2, nhưng hiệu quả còn phụ thuộc vào nhiệt độ, ánh sáng và những quá trình sinh lí khác.\nXét bốn dòng ngô giả định G0, G1, G2 và G3 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO. G0 là dòng đối chứng. Các dòng được khảo sát trong điều kiện ánh sáng, nồng độ CO2, độ ẩm và dinh dưỡng tương đương.\nCường độ quang hợp A là tốc độ hấp thụ CO2 thuần trên một đơn vị diện tích lá. Hệ số duy trì quang hợp được xác định bằng K = 100 × A14/A28. Mỗi dòng có cùng sinh khối khô ban đầu bằng 100 g/cây. Toàn bộ số liệu dưới đây là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\n[Bảng 2. Đặc điểm quang hợp và sinh trưởng của bốn dòng ngô trong mô hình giả định: G0: Lượng RuBisCO tương đối 100%, A tại 28 °C = 30 µmol CO2/m2/s, A tại 14 °C = 8 µmol CO2/m2/s, Sinh khối tăng sau 14 ngày ở 14 °C = 12 g/cây; G1: 125%, 32, 12, 19 g/cây; G2: 150%, 31, 16, 26 g/cây; G3: 180%, 28, 18, 29 g/cây.]\n[Hình 2. So sánh cường độ quang hợp của các dòng ngô tại 28 °C và 14 °C trong mô hình giả định: biểu đồ cột Cường độ quang hợp thuần (µmol CO2/m2/s) theo dòng ngô, hai cột Nhiệt độ 28 °C và Nhiệt độ 14 °C: G0: 30 và 8; G1: 32 và 12; G2: 31 và 16; G3: 28 và 18.]\nNguồn tham khảo: Tia Sáng: \"Loại bắp chỉnh sửa gene sinh trưởng tốt trong thời tiết lạnh\" (04/02/2020). Ngữ liệu được biên soạn lại; các dòng ngô, mức biểu hiện enzyme, số liệu quang hợp, sinh khối và biểu đồ là giả định của ILP. https://tiasang.com.vn/bap-chinh-sua-gene-chiu-lanh-5024199.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phân giải nước để giải phóng oxygen."
+    },
+    {
+     "label": "B",
+     "text": "Tổng hợp ATP tại chuỗi truyền electron."
+    },
+    {
+     "label": "C",
+     "text": "Vận chuyển nước từ rễ lên lá."
+    },
+    {
+     "label": "D",
+     "text": "Xúc tác cố định CO2 trong chu trình Calvin."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 14 ngày sinh trưởng ở nhiệt độ 14 °C, sinh khối khô của dòng G2 lớn hơn sinh khối khô của dòng G0 bao nhiêu phần trăm, tính theo sinh khối cuối kỳ của G0?",
+   "code": "DRIVE50DE06KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — ENZYME RUBISCO VÀ KHẢ NĂNG DUY TRÌ QUANG HỢP CỦA NGÔ TRONG ĐIỀU KIỆN LẠNH\nNgô là thực vật C4 có khả năng quang hợp hiệu quả trong nhiều điều kiện nhiệt độ cao và ánh sáng mạnh. Tuy nhiên, nhiệt độ thấp có thể làm giảm hoạt động của các enzyme tham gia quang hợp, ảnh hưởng đến khả năng tích lũy chất hữu cơ và sinh trưởng. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Boyce Thompson đã tạo ra cây ngô có lượng enzyme RuBisCO tăng lên bằng phương pháp chỉnh sửa gene. Những cây ngô này vẫn có khả năng sinh trưởng sau một đợt lạnh kéo dài hai tuần ở nhiệt độ 14 °C.\nRuBisCO xúc tác phản ứng cố định CO2 trong chu trình Calvin. Ở thực vật C4, CO2 ban đầu được cố định thông qua một cơ chế tập trung carbon, sau đó được giải phóng tại tế bào bao bó mạch để tham gia chu trình Calvin. Việc tăng lượng RuBisCO có thể góp phần duy trì khả năng cố định CO2, nhưng hiệu quả còn phụ thuộc vào nhiệt độ, ánh sáng và những quá trình sinh lí khác.\nXét bốn dòng ngô giả định G0, G1, G2 và G3 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO. G0 là dòng đối chứng. Các dòng được khảo sát trong điều kiện ánh sáng, nồng độ CO2, độ ẩm và dinh dưỡng tương đương.\nCường độ quang hợp A là tốc độ hấp thụ CO2 thuần trên một đơn vị diện tích lá. Hệ số duy trì quang hợp được xác định bằng K = 100 × A14/A28. Mỗi dòng có cùng sinh khối khô ban đầu bằng 100 g/cây. Toàn bộ số liệu dưới đây là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\n[Bảng 2. Đặc điểm quang hợp và sinh trưởng của bốn dòng ngô trong mô hình giả định: G0: Lượng RuBisCO tương đối 100%, A tại 28 °C = 30 µmol CO2/m2/s, A tại 14 °C = 8 µmol CO2/m2/s, Sinh khối tăng sau 14 ngày ở 14 °C = 12 g/cây; G1: 125%, 32, 12, 19 g/cây; G2: 150%, 31, 16, 26 g/cây; G3: 180%, 28, 18, 29 g/cây.]\n[Hình 2. So sánh cường độ quang hợp của các dòng ngô tại 28 °C và 14 °C trong mô hình giả định: biểu đồ cột Cường độ quang hợp thuần (µmol CO2/m2/s) theo dòng ngô, hai cột Nhiệt độ 28 °C và Nhiệt độ 14 °C: G0: 30 và 8; G1: 32 và 12; G2: 31 và 16; G3: 28 và 18.]\nNguồn tham khảo: Tia Sáng: \"Loại bắp chỉnh sửa gene sinh trưởng tốt trong thời tiết lạnh\" (04/02/2020). Ngữ liệu được biên soạn lại; các dòng ngô, mức biểu hiện enzyme, số liệu quang hợp, sinh khối và biểu đồ là giả định của ILP. https://tiasang.com.vn/bap-chinh-sua-gene-chiu-lanh-5024199.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "14,00%."
+    },
+    {
+     "label": "B",
+     "text": "116,67%."
+    },
+    {
+     "label": "C",
+     "text": "12,50%."
+    },
+    {
+     "label": "D",
+     "text": "26,00%."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét hai dòng ngô G0 và G2 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO; mỗi dòng được khảo sát ở 28 °C và 14 °C trong điều kiện các yếu tố khác tương đương. Để phân tích số liệu, quy ước hiệu ứng nhiệt độ tại một dòng bằng cường độ quang hợp ở 28 °C trừ cường độ ở 14 °C; hiệu ứng của việc chuyển từ G0 sang G2 tại một nhiệt độ bằng cường độ quang hợp của G2 trừ G0. Hiệu ứng tương tác được xác định bằng hiệu ứng chuyển dòng G0 sang G2 tại 14 °C trừ hiệu ứng tương ứng tại 28 °C. Hãy kéo các thẻ thích hợp vào ba chỗ trống để hoàn thiện kết quả phân tích. Mỗi thẻ chỉ được sử dụng một lần và có một thẻ nhiễu.\n(1) Hiệu ứng nhiệt độ tại dòng G0 là [[1]].\n(2) Hiệu ứng chuyển từ G0 sang G2 tại 14 °C là [[2]].\n(3) Hiệu ứng tương tác giữa nhiệt độ và mức biểu hiện RuBisCO là [[3]].",
+   "code": "DRIVE50DE06KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — ENZYME RUBISCO VÀ KHẢ NĂNG DUY TRÌ QUANG HỢP CỦA NGÔ TRONG ĐIỀU KIỆN LẠNH\nNgô là thực vật C4 có khả năng quang hợp hiệu quả trong nhiều điều kiện nhiệt độ cao và ánh sáng mạnh. Tuy nhiên, nhiệt độ thấp có thể làm giảm hoạt động của các enzyme tham gia quang hợp, ảnh hưởng đến khả năng tích lũy chất hữu cơ và sinh trưởng. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Boyce Thompson đã tạo ra cây ngô có lượng enzyme RuBisCO tăng lên bằng phương pháp chỉnh sửa gene. Những cây ngô này vẫn có khả năng sinh trưởng sau một đợt lạnh kéo dài hai tuần ở nhiệt độ 14 °C.\nRuBisCO xúc tác phản ứng cố định CO2 trong chu trình Calvin. Ở thực vật C4, CO2 ban đầu được cố định thông qua một cơ chế tập trung carbon, sau đó được giải phóng tại tế bào bao bó mạch để tham gia chu trình Calvin. Việc tăng lượng RuBisCO có thể góp phần duy trì khả năng cố định CO2, nhưng hiệu quả còn phụ thuộc vào nhiệt độ, ánh sáng và những quá trình sinh lí khác.\nXét bốn dòng ngô giả định G0, G1, G2 và G3 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO. G0 là dòng đối chứng. Các dòng được khảo sát trong điều kiện ánh sáng, nồng độ CO2, độ ẩm và dinh dưỡng tương đương.\nCường độ quang hợp A là tốc độ hấp thụ CO2 thuần trên một đơn vị diện tích lá. Hệ số duy trì quang hợp được xác định bằng K = 100 × A14/A28. Mỗi dòng có cùng sinh khối khô ban đầu bằng 100 g/cây. Toàn bộ số liệu dưới đây là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\n[Bảng 2. Đặc điểm quang hợp và sinh trưởng của bốn dòng ngô trong mô hình giả định: G0: Lượng RuBisCO tương đối 100%, A tại 28 °C = 30 µmol CO2/m2/s, A tại 14 °C = 8 µmol CO2/m2/s, Sinh khối tăng sau 14 ngày ở 14 °C = 12 g/cây; G1: 125%, 32, 12, 19 g/cây; G2: 150%, 31, 16, 26 g/cây; G3: 180%, 28, 18, 29 g/cây.]\n[Hình 2. So sánh cường độ quang hợp của các dòng ngô tại 28 °C và 14 °C trong mô hình giả định: biểu đồ cột Cường độ quang hợp thuần (µmol CO2/m2/s) theo dòng ngô, hai cột Nhiệt độ 28 °C và Nhiệt độ 14 °C: G0: 30 và 8; G1: 32 và 12; G2: 31 và 16; G3: 28 và 18.]\nNguồn tham khảo: Tia Sáng: \"Loại bắp chỉnh sửa gene sinh trưởng tốt trong thời tiết lạnh\" (04/02/2020). Ngữ liệu được biên soạn lại; các dòng ngô, mức biểu hiện enzyme, số liệu quang hợp, sinh khối và biểu đồ là giả định của ILP. https://tiasang.com.vn/bap-chinh-sua-gene-chiu-lanh-5024199.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "22 µmol CO2/m2/s",
+    "8 µmol CO2/m2/s",
+    "7 µmol CO2/m2/s",
+    "9 µmol CO2/m2/s"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Một thí nghiệm giả định kéo dài hai ngày được tiến hành trên hai dòng ngô G0 và G2. Ngày thứ nhất, cây nhận ánh sáng liên tục 10 giờ ở 28 °C; ngày thứ hai, cây nhận ánh sáng liên tục 8 giờ ở 14 °C. Diện tích lá của mỗi cây là 0,50 m2. Cường độ quang hợp thuần trong thời gian chiếu sáng không đổi theo Bảng 2; ngoài thời gian chiếu sáng, cây không quang hợp. Giả sử lượng CO2 giải phóng do hô hấp trong thời gian tối của hai dòng bằng nhau nên khi tính độ chênh lệch lượng CO2 thuần hấp thụ, đại lượng này triệt tiêu. Biết 1 giờ = 3600 s và 1 mol = 10^6 µmol. Tổng lượng CO2 thuần mà G2 hấp thụ nhiều hơn G0 sau hai ngày là bao nhiêu mol?",
+   "code": "DRIVE50DE06KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — ENZYME RUBISCO VÀ KHẢ NĂNG DUY TRÌ QUANG HỢP CỦA NGÔ TRONG ĐIỀU KIỆN LẠNH\nNgô là thực vật C4 có khả năng quang hợp hiệu quả trong nhiều điều kiện nhiệt độ cao và ánh sáng mạnh. Tuy nhiên, nhiệt độ thấp có thể làm giảm hoạt động của các enzyme tham gia quang hợp, ảnh hưởng đến khả năng tích lũy chất hữu cơ và sinh trưởng. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Boyce Thompson đã tạo ra cây ngô có lượng enzyme RuBisCO tăng lên bằng phương pháp chỉnh sửa gene. Những cây ngô này vẫn có khả năng sinh trưởng sau một đợt lạnh kéo dài hai tuần ở nhiệt độ 14 °C.\nRuBisCO xúc tác phản ứng cố định CO2 trong chu trình Calvin. Ở thực vật C4, CO2 ban đầu được cố định thông qua một cơ chế tập trung carbon, sau đó được giải phóng tại tế bào bao bó mạch để tham gia chu trình Calvin. Việc tăng lượng RuBisCO có thể góp phần duy trì khả năng cố định CO2, nhưng hiệu quả còn phụ thuộc vào nhiệt độ, ánh sáng và những quá trình sinh lí khác.\nXét bốn dòng ngô giả định G0, G1, G2 và G3 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO. G0 là dòng đối chứng. Các dòng được khảo sát trong điều kiện ánh sáng, nồng độ CO2, độ ẩm và dinh dưỡng tương đương.\nCường độ quang hợp A là tốc độ hấp thụ CO2 thuần trên một đơn vị diện tích lá. Hệ số duy trì quang hợp được xác định bằng K = 100 × A14/A28. Mỗi dòng có cùng sinh khối khô ban đầu bằng 100 g/cây. Toàn bộ số liệu dưới đây là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\n[Bảng 2. Đặc điểm quang hợp và sinh trưởng của bốn dòng ngô trong mô hình giả định: G0: Lượng RuBisCO tương đối 100%, A tại 28 °C = 30 µmol CO2/m2/s, A tại 14 °C = 8 µmol CO2/m2/s, Sinh khối tăng sau 14 ngày ở 14 °C = 12 g/cây; G1: 125%, 32, 12, 19 g/cây; G2: 150%, 31, 16, 26 g/cây; G3: 180%, 28, 18, 29 g/cây.]\n[Hình 2. So sánh cường độ quang hợp của các dòng ngô tại 28 °C và 14 °C trong mô hình giả định: biểu đồ cột Cường độ quang hợp thuần (µmol CO2/m2/s) theo dòng ngô, hai cột Nhiệt độ 28 °C và Nhiệt độ 14 °C: G0: 30 và 8; G1: 32 và 12; G2: 31 và 16; G3: 28 và 18.]\nNguồn tham khảo: Tia Sáng: \"Loại bắp chỉnh sửa gene sinh trưởng tốt trong thời tiết lạnh\" (04/02/2020). Ngữ liệu được biên soạn lại; các dòng ngô, mức biểu hiện enzyme, số liệu quang hợp, sinh khối và biểu đồ là giả định của ILP. https://tiasang.com.vn/bap-chinh-sua-gene-chiu-lanh-5024199.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,2664 mol."
+    },
+    {
+     "label": "B",
+     "text": "0,1152 mol."
+    },
+    {
+     "label": "C",
+     "text": "0,1332 mol."
+    },
+    {
+     "label": "D",
+     "text": "0,2916 mol."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một chương trình chọn giống ngô cần lựa chọn một trong bốn dòng G0, G1, G2 và G3 để trồng tại khu vực thường xuyên xuất hiện các đợt lạnh. Để đánh giá trong điều kiện bất lợi nhất, giả sử cường độ quang hợp thực tế tại 14 °C có thể thấp hơn số liệu Bảng 2 tối đa 1 µmol CO2/m2/s; cường độ tại 28 °C được coi là chính xác. Sinh khối tăng thêm sau đợt lạnh kéo dài 14 ngày có thể thấp hơn số liệu bảng tối đa 2 g/cây. Sinh khối khô ban đầu của mỗi cây là 100 g. Chi phí sản xuất giống của G0, G1, G2 và G3 lần lượt là 3, 4, 6 và 7 đơn vị/cây. Dòng được chọn phải đồng thời đáp ứng: hệ số duy trì quang hợp K = 100 × A14/A28 không nhỏ hơn 30%; cường độ quang hợp tại 28 °C không nhỏ hơn 29 µmol CO2/m2/s; sinh khối khô cuối kỳ trong trường hợp bất lợi nhất không nhỏ hơn 117 g/cây; chi phí sản xuất giống không vượt quá 6 đơn vị/cây. Trong các dòng đạt đủ bốn điều kiện, tối đa hóa chỉ số hiệu quả kinh tế H bằng sinh khối tăng thêm nhỏ nhất sau đợt lạnh chia cho chi phí sản xuất giống. Dòng ngô nào được lựa chọn?",
+   "code": "DRIVE50DE06KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — ENZYME RUBISCO VÀ KHẢ NĂNG DUY TRÌ QUANG HỢP CỦA NGÔ TRONG ĐIỀU KIỆN LẠNH\nNgô là thực vật C4 có khả năng quang hợp hiệu quả trong nhiều điều kiện nhiệt độ cao và ánh sáng mạnh. Tuy nhiên, nhiệt độ thấp có thể làm giảm hoạt động của các enzyme tham gia quang hợp, ảnh hưởng đến khả năng tích lũy chất hữu cơ và sinh trưởng. Theo bài báo được giới thiệu trên Tia Sáng, các nhà nghiên cứu tại Viện Boyce Thompson đã tạo ra cây ngô có lượng enzyme RuBisCO tăng lên bằng phương pháp chỉnh sửa gene. Những cây ngô này vẫn có khả năng sinh trưởng sau một đợt lạnh kéo dài hai tuần ở nhiệt độ 14 °C.\nRuBisCO xúc tác phản ứng cố định CO2 trong chu trình Calvin. Ở thực vật C4, CO2 ban đầu được cố định thông qua một cơ chế tập trung carbon, sau đó được giải phóng tại tế bào bao bó mạch để tham gia chu trình Calvin. Việc tăng lượng RuBisCO có thể góp phần duy trì khả năng cố định CO2, nhưng hiệu quả còn phụ thuộc vào nhiệt độ, ánh sáng và những quá trình sinh lí khác.\nXét bốn dòng ngô giả định G0, G1, G2 và G3 có cùng nền di truyền, khác nhau về mức biểu hiện RuBisCO. G0 là dòng đối chứng. Các dòng được khảo sát trong điều kiện ánh sáng, nồng độ CO2, độ ẩm và dinh dưỡng tương đương.\nCường độ quang hợp A là tốc độ hấp thụ CO2 thuần trên một đơn vị diện tích lá. Hệ số duy trì quang hợp được xác định bằng K = 100 × A14/A28. Mỗi dòng có cùng sinh khối khô ban đầu bằng 100 g/cây. Toàn bộ số liệu dưới đây là giả định của ILP, không phải kết quả thực nghiệm của Viện Boyce Thompson.\n[Bảng 2. Đặc điểm quang hợp và sinh trưởng của bốn dòng ngô trong mô hình giả định: G0: Lượng RuBisCO tương đối 100%, A tại 28 °C = 30 µmol CO2/m2/s, A tại 14 °C = 8 µmol CO2/m2/s, Sinh khối tăng sau 14 ngày ở 14 °C = 12 g/cây; G1: 125%, 32, 12, 19 g/cây; G2: 150%, 31, 16, 26 g/cây; G3: 180%, 28, 18, 29 g/cây.]\n[Hình 2. So sánh cường độ quang hợp của các dòng ngô tại 28 °C và 14 °C trong mô hình giả định: biểu đồ cột Cường độ quang hợp thuần (µmol CO2/m2/s) theo dòng ngô, hai cột Nhiệt độ 28 °C và Nhiệt độ 14 °C: G0: 30 và 8; G1: 32 và 12; G2: 31 và 16; G3: 28 và 18.]\nNguồn tham khảo: Tia Sáng: \"Loại bắp chỉnh sửa gene sinh trưởng tốt trong thời tiết lạnh\" (04/02/2020). Ngữ liệu được biên soạn lại; các dòng ngô, mức biểu hiện enzyme, số liệu quang hợp, sinh khối và biểu đồ là giả định của ILP. https://tiasang.com.vn/bap-chinh-sua-gene-chiu-lanh-5024199.html. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "G0."
+    },
+    {
+     "label": "B",
+     "text": "G1."
+    },
+    {
+     "label": "C",
+     "text": "G2."
+    },
+    {
+     "label": "D",
+     "text": "G3."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de06khoahoc",
+  "short_code": "DRIVE50DE06KHOAHOC",
+  "title": "Drive TSA ĐỀ 06 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "fill",
+    "correct": "50",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "drag",
+    "correct": [
+     "[C] Gia nhiệt luồng khí",
+     "[B] Thổi qua nguyên liệu",
+     "[A] Tách ẩm bằng ngưng tụ",
+     "[D] Hồi lưu không khí đã làm khô"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "fill",
+    "correct": "11",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "A. 3,46 g",
+     "B. 2,59 g",
+     "C. 2,61 g",
+     "D. Thí nghiệm D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "22 µmol CO2/m2/s",
+     "8 µmol CO2/m2/s",
+     "7 µmol CO2/m2/s"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "n1 = 1,50 > n2 = 1,45, tia đi từ môi trường chiết suất lớn sang nhỏ; phản xạ toàn phần khi góc tới i > igh (i = igh là trường hợp giới hạn). Chọn B. Khớp lời giải nguồn.",
+  "2": "Asợi = αL = 0,20 × 20 = 4 dB (kiểm tra Bảng 1: 10log10(1,000/0,398) ≈ 4 dB; 5 dB là của F2). Chọn B. Khớp lời giải nguồn.",
+  "3": "Đúng: theo Bảng 1 ở 20 km, F1 thu 0,398 mW > F2 thu 0,316 mW. Khớp lời giải nguồn.",
+  "4": "Atổng = 0,20L + 2 × 1,0 ≤ 12,0 nên 0,20L ≤ 10, L ≤ 50 km; Lmax = 50. Khớp đáp án nguồn.",
+  "5": "X: A = 0,20×45 + 2×0,5 = 10,0 dB, P = 1,000×10^(−10,0/10) = 0,100 mW < 0,105 mW. Y: A = 0,25×32 + 2×0,8 = 9,6 dB, P ≈ 0,110 mW > 0,105 mW. Chỉ Y đạt. Chọn B. Khớp lời giải nguồn.",
+  "6": "Không khí ẩm được làm lạnh, hơi nước ngưng tụ thành giọt lỏng và được thu ra ngoài. Chọn A. Khớp lời giải nguồn.",
+  "7": "Chất khô = 6,0×(1 − 0,75) = 1,5 kg; khối lượng cuối = 1,5/0,75 = 2,0 kg; nước loại bỏ = 6,0 − 2,0 = 4,0 kg. Chọn C. Khớp lời giải nguồn.",
+  "8": "Thứ tự: gia nhiệt (C) → thổi qua nguyên liệu, nhận ẩm (B) → tách ẩm bằng ngưng tụ (A) → hồi lưu khí khô (D); thẻ E gây nhiễu. Khớp đáp án nguồn (1) C; (2) B; (3) A; (4) D.",
+  "9": "Đúng: mức giảm so với A là (12,0 − 6,0)/12,0 = 50%. Khớp lời giải nguồn.",
+  "10": "m = 4,0 kg (Câu 7), Q = 4,0×2,3 = 9,2 MJ; bơm nhiệt cấp 0,80×9,2 = 7,36 MJ, điện máy = 7,36/2,5 = 2,944 MJ; cộng quạt 0,60 MJ được 3,544 ≈ 3,54 MJ. Chọn B. Khớp lời giải nguồn.",
+  "11": "Gia tốc kế ghi nhận gia tốc của điện thoại; một tín hiệu gia tốc đơn lẻ chưa đủ kết luận có động đất. Chọn A. Khớp lời giải nguồn.",
+  "12": "tP = 90/6,0 = 15 s, tS = 90/3,0 = 30 s, chênh lệch 15 s. Chọn B. Khớp lời giải nguồn.",
+  "13": "Chênh lệch sóng S−P là 15 s (Câu 12), trừ τ = 4 s xử lý còn Δt = 11 s. Khớp đáp án nguồn.",
+  "14": "vP = 6,0 km/s > vS = 3,0 km/s nên sóng P đến cảm biến trước sóng S, cho phép phát cảnh báo sớm. Chọn B. Khớp lời giải nguồn.",
+  "15": "Đô thị: điện thoại báo trước 10 s nhưng phát hiện 36/40 và 5 cảnh báo nhầm, trạm 38/40 và 1 nhầm; nông thôn điện thoại chỉ 12/40 so với trạm 36/40. A, B tuyệt đối hóa, D trái dữ liệu; C thận trọng đúng. Chọn C. Khớp lời giải nguồn.",
+  "16": "Vật liệu xốp nhiều vị trí tiếp xúc khí, nhóm amin tăng tương tác với CO2, và có thể giải hấp khi gia nhiệt. Chọn A. Khớp lời giải nguồn.",
+  "17": "n1 = 5,00×2,30 = 11,50 mmol = 0,01150 mol; m = 0,01150×44 = 0,506 g (chưa nhân tỉ lệ thu hồi). Chọn C. Khớp lời giải nguồn.",
+  "18": "r = q2/q1 = 0,85 nên q2 = 0,85q1; r khác tỉ lệ giải hấp s. Chọn B. Khớp lời giải nguồn.",
+  "19": "Chỉ độ ẩm thay đổi, các yếu tố khác giữ cố định mới phân lập được tác động của hơi nước. Chọn D. Khớp lời giải nguồn.",
+  "20": "nmin = 5(q1−0,10)(1+r−0,02)(s−0,02): A = 15,7168 mmol (loại, <16,00; 8,40 kJ); B = 17,3118 mmol, 10,40 kJ, tỉ số ≈1,665 mmol/kJ; C = 17,5152 mmol nhưng 12,20 kJ vượt trần; D = 16,946925 mmol, 10,60 kJ, tỉ số ≈1,599. Chỉ B, D đạt ngưỡng, B hiệu quả hơn. Chọn B. Khớp lời giải nguồn.",
+  "21": "Na+ mang điện dương bị hút về điện cực âm (Cl− về điện cực dương). Chọn A. Khớp lời giải nguồn.",
+  "22": "Cra = 2400(1 − 0,30) = 1680 mg/L. Chọn C. Khớp lời giải nguồn.",
+  "23": "a) Đúng: 2400×0,70×0,55 = 924 mg/L. b) Đúng: phép nhân giao hoán trong mô hình f không đổi. c) Sai: còn 2400×0,55^2 = 726 mg/L, đã loại 69,75%, không phải 90%. d) Sai: Bảng 2 là mô hình giả định, độ mặn khác phải đo lại. Khớp đáp án nguồn a–Đúng; b–Đúng; c–Sai; d–Sai.",
+  "24": "Chỉ điện áp thay đổi có chủ đích, điều kiện khác giữ nguyên, đo f. Chọn B. Khớp lời giải nguồn.",
+  "25": "Bất lợi fA=0,28, fB=0,43, fC=0,53: A+B = 2400×0,72×0,57 = 984,96 mg/L (loại); A+C = 812,16 mg/L (vượt 800, dù 0,72 Wh); B+B = 2400×0,57^2 = 779,76 mg/L và 0,70 Wh (đạt); B+C = 642,96 mg/L nhưng 0,87 Wh vượt. Chọn C. Khớp lời giải nguồn.",
+  "26": "PET là polyester, mạch có liên kết este −COO−; thủy phân liên kết este tạo các đơn vị nhỏ hơn. Chọn B. Khớp lời giải nguồn.",
+  "27": "M = 10×12 + 8×1 + 4×16 = 192 g/mol (166 là axit terephthalic). Chọn C. Khớp lời giải nguồn.",
+  "28": "a) Đúng: A, B cùng 40 °C, khác chất trung gian. b) Đúng: 2,85×0,90 = 2,565 g. c) Sai: C 0,25 kWh > D 0,19 kWh. d) Sai: có sản phẩm chỉ chứng tỏ chuyển hóa một phần, cần cân bằng khối lượng. Khớp đáp án nguồn a–Đúng; b–Đúng; c–Sai; d–Sai.",
+  "29": "Mọi điều kiện như nhau, chỉ thay việc cấp điện mới liên hệ được chênh lệch với tác động của điện. Chọn D. Khớp lời giải nguồn.",
+  "30": "PET tinh khiết = 5,00×0,80 = 4,00 g; lí thuyết = 4,00×166/192 = 3,4583… ≈ 3,46 g; ngưỡng 75% = 2,59375 ≈ 2,59 g (đối chiếu dùng số chưa làm tròn); D bảo đảm = (2,95−0,05)×(0,92−0,02) = 2,61 g, điện 0,19 kWh. B bảo đảm 2,464 g (thiếu), C 2,745 g nhưng 0,25 kWh, A thấp. Chỉ D đạt. Thẻ (1) A, (2) B, (3) C, (4) D. Khớp đáp án nguồn.",
+  "31": "Nhiều tế bào tập trung trên bề mặt, bao quanh bởi chất ngoại bào, tạo điều kiện tiếp xúc/tương tác và chuyển gene ngang. Chọn C. Khớp lời giải nguồn.",
+  "32": "N = 6×10^6 tế bào/cm2, mang gene 45% nên không mang 55%: 6×10^6×0,55 = 3,30×10^6 tế bào. Chọn A. Khớp lời giải nguồn.",
+  "33": "a) Đúng: gỗ N = 10,0 cao nhất nhưng M = 1,20, thấp hơn nurdle 2,70 (đơn vị 10^6 tế bào/cm2). b) Sai: R = M×r, nurdle 2,70×0,15 = 0,405 < polystyrene 2,40×0,20 = 0,48. c) Đúng: thủy tinh R = 0,40×0,25 = 0,10, tỉ số 0,48/0,10 = 4,8. d) Sai: số liệu không xác định cơ chế chuyển gene/tiếp hợp. Khớp lời giải nguồn a Đúng, b Sai, c Đúng, d Sai.",
+  "34": "R (10^6 tế bào/cm2): polystyrene 0,48×100 = 48; nurdle 0,405×200 = 81; gỗ 0,12×50 = 6; thủy tinh 0,10×150 = 15 (đơn vị 10^6 tế bào). Tổng 150, nurdle chiếm 81/150 = 54,00%. Chọn B. Khớp lời giải nguồn.",
+  "35": "Bất lợi nhất r polystyrene 25%, nurdle 20%; phát tán/cm2 lần lượt 2,40×0,25 = 0,60 và 2,70×0,20 = 0,54 (10^6 tế bào/cm2), tổng trước xử lý 168×10^6. Chỉ Q: 114×10^6 > 90 (loại). Q+R: 114×0,70 = 79,8×10^6, diện tích 200 cm2, chi phí 8 (đạt). P+Q: 78×10^6, 140 cm2, chi phí 9 (đạt nhưng đắt hơn). P+R: 92,4×10^6 > 90 (loại). Chọn B. Khớp lời giải nguồn.",
+  "36": "RuBisCO xúc tác gắn CO2 với ribulose-1,5-bisphosphate trong chu trình Calvin tại tế bào bao bó mạch. Chọn D. Khớp lời giải nguồn.",
+  "37": "Cuối kỳ G0 = 100+12 = 112 g/cây, G2 = 100+26 = 126 g/cây; chênh 14 g, 14/112 = 12,50%. Chọn C. Khớp lời giải nguồn.",
+  "38": "(1) G0: 30 − 8 = 22 µmol CO2/m2/s. (2) Tại 14 °C: 16 − 8 = 8. (3) Tại 28 °C hiệu ứng chuyển dòng = 31 − 30 = 1, tương tác = 8 − 1 = 7; thẻ 9 là nhiễu. Khớp lời giải nguồn (gọi thẻ lần lượt A, B, C, nhiễu D dù đề in ngân hàng thẻ không gắn chữ).",
+  "39": "Ngày 1 (28 °C): chênh 31−30 = 1 µmol CO2/m2/s × 10×3600 s × 0,50 m2 = 18 000 µmol. Ngày 2 (14 °C): chênh 16−8 = 8 × 8×3600 × 0,50 = 115 200 µmol. Tổng 133 200 µmol = 0,1332 mol. Chọn C. Khớp lời giải nguồn.",
+  "40": "Bất lợi nhất: G0 K = 7/30×100 = 23,33% và cuối kỳ 110 g (loại). G1 K = 11/32×100 = 34,375%, A28 = 32, cuối kỳ 117 g, chi phí 4, H = 17/4 = 4,25. G2 K = 15/31×100 ≈ 48,39%, A28 = 31, cuối kỳ 124 g, chi phí 6, H = 24/6 = 4,00. G3 A28 = 28 < 29 và chi phí 7 > 6 (loại). Chỉ G1, G2 đạt, G1 có H cao hơn. Chọn B. Khớp lời giải nguồn."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 06 (ILP), phần Khoa học ghép Vật lý Câu 01–15 + Hóa học Câu 01–15 + Sinh học Câu 01–10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lý Câu 01–15",
+   "16-30": "Hóa học Câu 01–15",
+   "31-40": "Sinh học Câu 01–10"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": {
+   "vat-ly/de.pdf": "53a9c2c4d56fceb9bf56e3a729c6fc19",
+   "hoa-hoc/de.pdf": "38c3b187f9247ffe9f47251a4f9839f6",
+   "sinh-hoc/de.pdf": "34d813be44052dd9376b7f31e982efce"
+  },
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-06/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": {
+   "vat-ly/loi-giai.pdf": "02f3967fb32f298022c5e86988841b45",
+   "hoa-hoc/loi-giai.pdf": "03a793f00138998a843dce4a7f14bb31",
+   "sinh-hoc/loi-giai.pdf": "2c64d3bae9c51d4a18dee936d8ebd082"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán với phương án/kết luận lời giải, chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage (render trang hình của de.pdf để đọc đồ thị); giá trị cột không in số trên đồ thị suy từ bảng/mô hình trong ngữ liệu và ghi rõ trong mô tả hình.",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy đáp án/lời giải nguồn sau khi kiểm nhất quán (đáp án nằm trong phương án/thẻ, phép tính khớp kết luận). Không câu nào phải để null.",
+   "Câu 8 (Vật lý 08): kéo thả thứ tự C–B–A–D, thẻ E nhiễu. Câu 30 (Hóa 15): kéo thả thẻ A–B–C–D, thẻ E–H nhiễu. Câu 38 (Sinh 08): đề in ngân hàng thẻ 22/8/7/9 µmol CO2/m2/s không gắn chữ, lời giải nguồn gọi lần lượt A/B/C và thẻ nhiễu D (9); bank giữ nguyên giá trị, đáp án 22–8–7.",
+   "Câu 10 (Vật lý 10) nhắc 'Câu 07' theo số nguồn Vật lý; giữ nguyên trong đề, tương ứng Câu 7 của bộ ghép này.",
+   "Dedupe: đối chiếu body_ratio >= 0,6 với pool Khoa học trong assets/data/tsa/ (kh-*, *khoa-hoc*, *-kh-*, section=sci) theo logic doi-chieu-trung.py; kết quả ở meta.trung_lap."
+  ]
+ }
+}

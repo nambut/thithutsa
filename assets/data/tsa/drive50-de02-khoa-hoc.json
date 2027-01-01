@@ -1,0 +1,1380 @@
+{
+ "id": "drive50-de02-khoa-hoc",
+ "examId": "drive50de02khoahoc",
+ "code": "DRIVE50DE02KHOAHOC",
+ "name": "Drive TSA Đề 02 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "tf": 7,
+  "drag": 5
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình, điều kiện cần để electron phát bức xạ Cherenkov trong môi trường có chiết suất n là gì?",
+   "code": "DRIVE50DE02KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — BỨC XẠ CHERENKOV: ÁNH SÁNG TỪ HẠT MANG ĐIỆN CHUYỂN ĐỘNG NHANH\nTrong bể nước đặt cạnh một lò phản ứng hạt nhân, đôi khi người ta quan sát thấy quầng sáng xanh dù không có nguồn chiếu sáng bên ngoài. Hiện tượng này không phải do nước phát quang vì tạp chất. Đó là bức xạ Cherenkov, xuất hiện khi một hạt mang điện chuyển động nhanh hơn tốc độ truyền ánh sáng trong môi trường đang xét. Điều này không vi phạm thuyết tương đối: giới hạn phổ quát là tốc độ ánh sáng trong chân không, còn ánh sáng đi trong nước, thủy tinh hay băng bị chậm lại do tương tác với vật chất.\nKhi electron năng lượng cao đi qua môi trường điện môi, điện trường của nó làm các điện tích trong phân tử dịch chuyển rất nhỏ, tạo ra các sóng điện từ. Nếu electron chuyển động đủ nhanh, các sóng phát ra ở những vị trí liên tiếp có thể cộng hưởng theo một hướng, tạo thành mặt sóng hình nón. Vì vậy, ánh sáng Cherenkov không phát đều theo mọi hướng mà tập trung về phía trước, gần với hướng chuyển động của hạt. Góc nón phụ thuộc vào chiết suất môi trường và vận tốc hạt; hạt càng vượt xa ngưỡng phát xạ thì góc nón càng lớn.\nHiện tượng này trở thành công cụ đo đạc quan trọng. Trong máy dò hạt, hình dạng và góc của vệt sáng giúp phân biệt các hạt có vận tốc khác nhau; khi kết hợp với phép đo động lượng, nhà khoa học có thể suy ra khối lượng hạt. Các kính thiên văn Cherenkov mặt đất thu những chớp sáng do tia gamma từ vũ trụ tạo ra trận mưa hạt trong khí quyển. Trong bể nhiên liệu đã qua sử dụng, quầng sáng giúp kiểm tra sự hiện diện của các bó nhiên liệu mà không cần nhấc chúng lên. Trong xạ trị, camera siêu nhạy có thể ghi ánh sáng yếu phát ra trong mô, hỗ trợ kiểm tra chùm tia có chiếu đúng vùng điều trị hay không.\nĐể khảo sát định lượng, xét mô hình giản lược trong đó β=v/c, n là chiết suất và điều kiện phát xạ là nβ>1. Khi có phát xạ, góc nón thỏa mãn cosθ=1/(nβ). Số photon phát hiện được giả sử tỉ lệ với chiều dài đường đi và bình phương sin của góc nón: N=KLsin²θ (nβ>1); N=0 (nβ≤1); mô hình bỏ qua hấp thụ, phản xạ và hiệu suất cảm biến. Các thông số ở bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo trong bài báo.\n[Bảng 1. Thông số mô phỏng cho các môi trường khảo sát — cột: Môi trường | n | β | L (cm) | K (photon/cm) | c (10^8 m/s): Nước | 1,33 | 0,90 | 5,0 | 1000 | 3,00; Thạch anh | 1,46 | 0,90 | 5,0 | 1000 | 3,00; Thủy tinh | 1,50 | 0,70 | 5,0 | 1000 | 3,00; Không khí | 1,0003 | 0,90 | 5,0 | 1000 | 3,00]\nNguồn tham khảo: Tia Sáng: “Bức xạ Cherenkov - thứ ánh sáng đứng sau sáu giải Nobel Vật lý” (12/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "β<1/n"
+    },
+    {
+     "label": "B",
+     "text": "β=1/n"
+    },
+    {
+     "label": "C",
+     "text": "nβ>1"
+    },
+    {
+     "label": "D",
+     "text": "β>1"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ bảng, tốc độ ngưỡng của electron trong nước xấp xỉ bao nhiêu? (vng=c/n)",
+   "code": "DRIVE50DE02KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — BỨC XẠ CHERENKOV: ÁNH SÁNG TỪ HẠT MANG ĐIỆN CHUYỂN ĐỘNG NHANH\nTrong bể nước đặt cạnh một lò phản ứng hạt nhân, đôi khi người ta quan sát thấy quầng sáng xanh dù không có nguồn chiếu sáng bên ngoài. Hiện tượng này không phải do nước phát quang vì tạp chất. Đó là bức xạ Cherenkov, xuất hiện khi một hạt mang điện chuyển động nhanh hơn tốc độ truyền ánh sáng trong môi trường đang xét. Điều này không vi phạm thuyết tương đối: giới hạn phổ quát là tốc độ ánh sáng trong chân không, còn ánh sáng đi trong nước, thủy tinh hay băng bị chậm lại do tương tác với vật chất.\nKhi electron năng lượng cao đi qua môi trường điện môi, điện trường của nó làm các điện tích trong phân tử dịch chuyển rất nhỏ, tạo ra các sóng điện từ. Nếu electron chuyển động đủ nhanh, các sóng phát ra ở những vị trí liên tiếp có thể cộng hưởng theo một hướng, tạo thành mặt sóng hình nón. Vì vậy, ánh sáng Cherenkov không phát đều theo mọi hướng mà tập trung về phía trước, gần với hướng chuyển động của hạt. Góc nón phụ thuộc vào chiết suất môi trường và vận tốc hạt; hạt càng vượt xa ngưỡng phát xạ thì góc nón càng lớn.\nHiện tượng này trở thành công cụ đo đạc quan trọng. Trong máy dò hạt, hình dạng và góc của vệt sáng giúp phân biệt các hạt có vận tốc khác nhau; khi kết hợp với phép đo động lượng, nhà khoa học có thể suy ra khối lượng hạt. Các kính thiên văn Cherenkov mặt đất thu những chớp sáng do tia gamma từ vũ trụ tạo ra trận mưa hạt trong khí quyển. Trong bể nhiên liệu đã qua sử dụng, quầng sáng giúp kiểm tra sự hiện diện của các bó nhiên liệu mà không cần nhấc chúng lên. Trong xạ trị, camera siêu nhạy có thể ghi ánh sáng yếu phát ra trong mô, hỗ trợ kiểm tra chùm tia có chiếu đúng vùng điều trị hay không.\nĐể khảo sát định lượng, xét mô hình giản lược trong đó β=v/c, n là chiết suất và điều kiện phát xạ là nβ>1. Khi có phát xạ, góc nón thỏa mãn cosθ=1/(nβ). Số photon phát hiện được giả sử tỉ lệ với chiều dài đường đi và bình phương sin của góc nón: N=KLsin²θ (nβ>1); N=0 (nβ≤1); mô hình bỏ qua hấp thụ, phản xạ và hiệu suất cảm biến. Các thông số ở bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo trong bài báo.\n[Bảng 1. Thông số mô phỏng cho các môi trường khảo sát — cột: Môi trường | n | β | L (cm) | K (photon/cm) | c (10^8 m/s): Nước | 1,33 | 0,90 | 5,0 | 1000 | 3,00; Thạch anh | 1,46 | 0,90 | 5,0 | 1000 | 3,00; Thủy tinh | 1,50 | 0,70 | 5,0 | 1000 | 3,00; Không khí | 1,0003 | 0,90 | 5,0 | 1000 | 3,00]\nNguồn tham khảo: Tia Sáng: “Bức xạ Cherenkov - thứ ánh sáng đứng sau sáu giải Nobel Vật lý” (12/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,26×10^8 m/s"
+    },
+    {
+     "label": "B",
+     "text": "2,70×10^8 m/s"
+    },
+    {
+     "label": "C",
+     "text": "3,00×10^8 m/s"
+    },
+    {
+     "label": "D",
+     "text": "1,50×10^8 m/s"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Góc nón Cherenkov của electron trong thạch anh xấp xỉ bao nhiêu? (cosθ=1/(nβ))",
+   "code": "DRIVE50DE02KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — BỨC XẠ CHERENKOV: ÁNH SÁNG TỪ HẠT MANG ĐIỆN CHUYỂN ĐỘNG NHANH\nTrong bể nước đặt cạnh một lò phản ứng hạt nhân, đôi khi người ta quan sát thấy quầng sáng xanh dù không có nguồn chiếu sáng bên ngoài. Hiện tượng này không phải do nước phát quang vì tạp chất. Đó là bức xạ Cherenkov, xuất hiện khi một hạt mang điện chuyển động nhanh hơn tốc độ truyền ánh sáng trong môi trường đang xét. Điều này không vi phạm thuyết tương đối: giới hạn phổ quát là tốc độ ánh sáng trong chân không, còn ánh sáng đi trong nước, thủy tinh hay băng bị chậm lại do tương tác với vật chất.\nKhi electron năng lượng cao đi qua môi trường điện môi, điện trường của nó làm các điện tích trong phân tử dịch chuyển rất nhỏ, tạo ra các sóng điện từ. Nếu electron chuyển động đủ nhanh, các sóng phát ra ở những vị trí liên tiếp có thể cộng hưởng theo một hướng, tạo thành mặt sóng hình nón. Vì vậy, ánh sáng Cherenkov không phát đều theo mọi hướng mà tập trung về phía trước, gần với hướng chuyển động của hạt. Góc nón phụ thuộc vào chiết suất môi trường và vận tốc hạt; hạt càng vượt xa ngưỡng phát xạ thì góc nón càng lớn.\nHiện tượng này trở thành công cụ đo đạc quan trọng. Trong máy dò hạt, hình dạng và góc của vệt sáng giúp phân biệt các hạt có vận tốc khác nhau; khi kết hợp với phép đo động lượng, nhà khoa học có thể suy ra khối lượng hạt. Các kính thiên văn Cherenkov mặt đất thu những chớp sáng do tia gamma từ vũ trụ tạo ra trận mưa hạt trong khí quyển. Trong bể nhiên liệu đã qua sử dụng, quầng sáng giúp kiểm tra sự hiện diện của các bó nhiên liệu mà không cần nhấc chúng lên. Trong xạ trị, camera siêu nhạy có thể ghi ánh sáng yếu phát ra trong mô, hỗ trợ kiểm tra chùm tia có chiếu đúng vùng điều trị hay không.\nĐể khảo sát định lượng, xét mô hình giản lược trong đó β=v/c, n là chiết suất và điều kiện phát xạ là nβ>1. Khi có phát xạ, góc nón thỏa mãn cosθ=1/(nβ). Số photon phát hiện được giả sử tỉ lệ với chiều dài đường đi và bình phương sin của góc nón: N=KLsin²θ (nβ>1); N=0 (nβ≤1); mô hình bỏ qua hấp thụ, phản xạ và hiệu suất cảm biến. Các thông số ở bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo trong bài báo.\n[Bảng 1. Thông số mô phỏng cho các môi trường khảo sát — cột: Môi trường | n | β | L (cm) | K (photon/cm) | c (10^8 m/s): Nước | 1,33 | 0,90 | 5,0 | 1000 | 3,00; Thạch anh | 1,46 | 0,90 | 5,0 | 1000 | 3,00; Thủy tinh | 1,50 | 0,70 | 5,0 | 1000 | 3,00; Không khí | 1,0003 | 0,90 | 5,0 | 1000 | 3,00]\nNguồn tham khảo: Tia Sáng: “Bức xạ Cherenkov - thứ ánh sáng đứng sau sáu giải Nobel Vật lý” (12/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "33,4°"
+    },
+    {
+     "label": "B",
+     "text": "36,0°"
+    },
+    {
+     "label": "C",
+     "text": "38,2°"
+    },
+    {
+     "label": "D",
+     "text": "40,4°"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình, số photon phát hiện được khi electron đi trong nước trên quãng đường đã cho ở bảng gần bằng bao nhiêu? (N=KL(1−1/(n²β²)))",
+   "code": "DRIVE50DE02KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — BỨC XẠ CHERENKOV: ÁNH SÁNG TỪ HẠT MANG ĐIỆN CHUYỂN ĐỘNG NHANH\nTrong bể nước đặt cạnh một lò phản ứng hạt nhân, đôi khi người ta quan sát thấy quầng sáng xanh dù không có nguồn chiếu sáng bên ngoài. Hiện tượng này không phải do nước phát quang vì tạp chất. Đó là bức xạ Cherenkov, xuất hiện khi một hạt mang điện chuyển động nhanh hơn tốc độ truyền ánh sáng trong môi trường đang xét. Điều này không vi phạm thuyết tương đối: giới hạn phổ quát là tốc độ ánh sáng trong chân không, còn ánh sáng đi trong nước, thủy tinh hay băng bị chậm lại do tương tác với vật chất.\nKhi electron năng lượng cao đi qua môi trường điện môi, điện trường của nó làm các điện tích trong phân tử dịch chuyển rất nhỏ, tạo ra các sóng điện từ. Nếu electron chuyển động đủ nhanh, các sóng phát ra ở những vị trí liên tiếp có thể cộng hưởng theo một hướng, tạo thành mặt sóng hình nón. Vì vậy, ánh sáng Cherenkov không phát đều theo mọi hướng mà tập trung về phía trước, gần với hướng chuyển động của hạt. Góc nón phụ thuộc vào chiết suất môi trường và vận tốc hạt; hạt càng vượt xa ngưỡng phát xạ thì góc nón càng lớn.\nHiện tượng này trở thành công cụ đo đạc quan trọng. Trong máy dò hạt, hình dạng và góc của vệt sáng giúp phân biệt các hạt có vận tốc khác nhau; khi kết hợp với phép đo động lượng, nhà khoa học có thể suy ra khối lượng hạt. Các kính thiên văn Cherenkov mặt đất thu những chớp sáng do tia gamma từ vũ trụ tạo ra trận mưa hạt trong khí quyển. Trong bể nhiên liệu đã qua sử dụng, quầng sáng giúp kiểm tra sự hiện diện của các bó nhiên liệu mà không cần nhấc chúng lên. Trong xạ trị, camera siêu nhạy có thể ghi ánh sáng yếu phát ra trong mô, hỗ trợ kiểm tra chùm tia có chiếu đúng vùng điều trị hay không.\nĐể khảo sát định lượng, xét mô hình giản lược trong đó β=v/c, n là chiết suất và điều kiện phát xạ là nβ>1. Khi có phát xạ, góc nón thỏa mãn cosθ=1/(nβ). Số photon phát hiện được giả sử tỉ lệ với chiều dài đường đi và bình phương sin của góc nón: N=KLsin²θ (nβ>1); N=0 (nβ≤1); mô hình bỏ qua hấp thụ, phản xạ và hiệu suất cảm biến. Các thông số ở bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo trong bài báo.\n[Bảng 1. Thông số mô phỏng cho các môi trường khảo sát — cột: Môi trường | n | β | L (cm) | K (photon/cm) | c (10^8 m/s): Nước | 1,33 | 0,90 | 5,0 | 1000 | 3,00; Thạch anh | 1,46 | 0,90 | 5,0 | 1000 | 3,00; Thủy tinh | 1,50 | 0,70 | 5,0 | 1000 | 3,00; Không khí | 1,0003 | 0,90 | 5,0 | 1000 | 3,00]\nNguồn tham khảo: Tia Sáng: “Bức xạ Cherenkov - thứ ánh sáng đứng sau sáu giải Nobel Vật lý” (12/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "465 photon"
+    },
+    {
+     "label": "B",
+     "text": "1510 photon"
+    },
+    {
+     "label": "C",
+     "text": "2104 photon"
+    },
+    {
+     "label": "D",
+     "text": "5000 photon"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào điều kiện phát xạ và mô hình số photon ở trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+   "code": "DRIVE50DE02KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — BỨC XẠ CHERENKOV: ÁNH SÁNG TỪ HẠT MANG ĐIỆN CHUYỂN ĐỘNG NHANH\nTrong bể nước đặt cạnh một lò phản ứng hạt nhân, đôi khi người ta quan sát thấy quầng sáng xanh dù không có nguồn chiếu sáng bên ngoài. Hiện tượng này không phải do nước phát quang vì tạp chất. Đó là bức xạ Cherenkov, xuất hiện khi một hạt mang điện chuyển động nhanh hơn tốc độ truyền ánh sáng trong môi trường đang xét. Điều này không vi phạm thuyết tương đối: giới hạn phổ quát là tốc độ ánh sáng trong chân không, còn ánh sáng đi trong nước, thủy tinh hay băng bị chậm lại do tương tác với vật chất.\nKhi electron năng lượng cao đi qua môi trường điện môi, điện trường của nó làm các điện tích trong phân tử dịch chuyển rất nhỏ, tạo ra các sóng điện từ. Nếu electron chuyển động đủ nhanh, các sóng phát ra ở những vị trí liên tiếp có thể cộng hưởng theo một hướng, tạo thành mặt sóng hình nón. Vì vậy, ánh sáng Cherenkov không phát đều theo mọi hướng mà tập trung về phía trước, gần với hướng chuyển động của hạt. Góc nón phụ thuộc vào chiết suất môi trường và vận tốc hạt; hạt càng vượt xa ngưỡng phát xạ thì góc nón càng lớn.\nHiện tượng này trở thành công cụ đo đạc quan trọng. Trong máy dò hạt, hình dạng và góc của vệt sáng giúp phân biệt các hạt có vận tốc khác nhau; khi kết hợp với phép đo động lượng, nhà khoa học có thể suy ra khối lượng hạt. Các kính thiên văn Cherenkov mặt đất thu những chớp sáng do tia gamma từ vũ trụ tạo ra trận mưa hạt trong khí quyển. Trong bể nhiên liệu đã qua sử dụng, quầng sáng giúp kiểm tra sự hiện diện của các bó nhiên liệu mà không cần nhấc chúng lên. Trong xạ trị, camera siêu nhạy có thể ghi ánh sáng yếu phát ra trong mô, hỗ trợ kiểm tra chùm tia có chiếu đúng vùng điều trị hay không.\nĐể khảo sát định lượng, xét mô hình giản lược trong đó β=v/c, n là chiết suất và điều kiện phát xạ là nβ>1. Khi có phát xạ, góc nón thỏa mãn cosθ=1/(nβ). Số photon phát hiện được giả sử tỉ lệ với chiều dài đường đi và bình phương sin của góc nón: N=KLsin²θ (nβ>1); N=0 (nβ≤1); mô hình bỏ qua hấp thụ, phản xạ và hiệu suất cảm biến. Các thông số ở bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo trong bài báo.\n[Bảng 1. Thông số mô phỏng cho các môi trường khảo sát — cột: Môi trường | n | β | L (cm) | K (photon/cm) | c (10^8 m/s): Nước | 1,33 | 0,90 | 5,0 | 1000 | 3,00; Thạch anh | 1,46 | 0,90 | 5,0 | 1000 | 3,00; Thủy tinh | 1,50 | 0,70 | 5,0 | 1000 | 3,00; Không khí | 1,0003 | 0,90 | 5,0 | 1000 | 3,00]\nNguồn tham khảo: Tia Sáng: “Bức xạ Cherenkov - thứ ánh sáng đứng sau sáu giải Nobel Vật lý” (12/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong không khí, electron có β=0,90 không phát Cherenkov vì nβ<1.",
+    "Với cùng β=0,90, góc nón Cherenkov trong nước lớn hơn trong thạch anh.",
+    "Trong thủy tinh, electron có β=0,70 vẫn vượt ngưỡng phát xạ Cherenkov.",
+    "Nếu giữ nguyên môi trường và vận tốc, tăng chiều dài đường đi lên gấp đôi thì số photon theo mô hình cũng tăng gấp đôi."
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong quan sát ngoại hành tinh bằng MIRI, vai trò chính của coronagraph là gì?",
+   "code": "DRIVE50DE02KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — CHỤP ẢNH TRỰC TIẾP NGOẠI HÀNH TINH TRONG VÙNG CÓ THỂ SỐNG\nPhát hiện trực tiếp một hành tinh ngoài Hệ Mặt trời khó hơn nhiều so với việc ghi nhận một ngôi sao. Hành tinh thường mờ hơn sao chủ rất nhiều, lại nằm gần về mặt góc nhìn nên ánh sáng chói của sao có thể lấn át tín hiệu yếu từ hành tinh. Nhiều ngoại hành tinh được tìm ra gián tiếp qua dao động của sao chủ do lực hấp dẫn. Ảnh chụp trực tiếp cung cấp thông tin từ chính hành tinh, nhưng đòi hỏi hệ quang học có khả năng tách hai nguồn sáng ở khoảng cách góc nhỏ.\nMột trường hợp đáng chú ý là hành tinh khí được quan sát quanh Alpha Centauri A. Hệ sao này ở tương đối gần Trái đất, tạo điều kiện thuận lợi cho việc phân giải các nguồn sáng. Kính viễn vọng không gian James Webb sử dụng thiết bị hồng ngoại tầm trung MIRI, đồng thời dùng bộ phận che sáng coronagraph để giảm ánh sáng trực tiếp từ sao chủ. Bộ phận này không làm hành tinh sáng hơn; nó làm giảm nền chói để tín hiệu yếu của hành tinh có cơ hội nổi lên. Nhóm nghiên cứu phân tích dữ liệu lặp lại để loại trừ khả năng đốm sáng chỉ là nhiễu quang học.\n“Vùng có thể sống” mô tả khoảng cách tới sao mà tại đó, trong điều kiện khí quyển thích hợp, nước có thể tồn tại ở dạng lỏng trên bề mặt. Khái niệm này không chứng minh hành tinh có sự sống. Đối tượng được ghi nhận là hành tinh khí khổng lồ, nên không thể suy ra sự sống trên chính hành tinh từ vị trí quỹ đạo. Các nhà khoa học cần quan sát bổ sung để xác nhận tín hiệu và có thể nghiên cứu những vệ tinh tự nhiên của nó.\nTrong mô hình định lượng dưới đây, góc phân li sao–hành tinh được xấp xỉ bởi θ≈r/d; nếu r tính bằng đơn vị thiên văn và d bằng parsec thì θ có đơn vị giây cung. Giới hạn phân giải do nhiễu xạ của kính tròn được ước lượng bằng θmin≈1,22λ/D. Hệ quang học phân giải được khi θ lớn hơn θmin. Để so sánh khả năng phát hiện, giả sử ánh sáng sao còn sót sau coronagraph bằng ηF*, còn tín hiệu hành tinh là Fp; tỉ số R=Fp/(ηF*) càng lớn thì tín hiệu càng nổi bật nếu các nguồn nhiễu khác như nhau. 1 pc=206265 AU, 1 arcsec=4,848×10^-6 rad. Bảng dưới đây là dữ liệu mô phỏng, không phải số đo công bố của nhóm nghiên cứu.\n[Bảng 2. Dữ liệu mô phỏng; các cấu hình dùng chung D=6,5 m, d=1,4 pc, r=1,4 AU và ngưỡng tương phản yêu cầu Rmin=2,0 — cột: Bộ lọc | λ (μm) | F* (10^-10 W/m2) | Fp (10^-16 W/m2) | η: A | 8 | 2,0 | 2,4 | 0,5×10^-6; B | 10 | 2,0 | 2,0 | 1,0×10^-6; C | 12 | 2,0 | 2,4 | 2,0×10^-6]\nNguồn tham khảo: Tia Sáng: Phát hiện ngoại hành tinh trong “vùng có thể sống” (17/8/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Làm tăng năng lượng bức xạ của hành tinh."
+    },
+    {
+     "label": "B",
+     "text": "Làm tăng đường kính gương chính của kính thiên văn."
+    },
+    {
+     "label": "C",
+     "text": "Giảm ánh sáng chói trực tiếp từ sao chủ để tín hiệu hành tinh dễ được nhận ra."
+    },
+    {
+     "label": "D",
+     "text": "Làm thay đổi quỹ đạo của hành tinh để tăng khoảng cách góc."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình góc nhỏ, khoảng cách góc chiếu giữa Alpha Centauri A và hành tinh là bao nhiêu? (θsep≈r(AU)/d(pc))",
+   "code": "DRIVE50DE02KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — CHỤP ẢNH TRỰC TIẾP NGOẠI HÀNH TINH TRONG VÙNG CÓ THỂ SỐNG\nPhát hiện trực tiếp một hành tinh ngoài Hệ Mặt trời khó hơn nhiều so với việc ghi nhận một ngôi sao. Hành tinh thường mờ hơn sao chủ rất nhiều, lại nằm gần về mặt góc nhìn nên ánh sáng chói của sao có thể lấn át tín hiệu yếu từ hành tinh. Nhiều ngoại hành tinh được tìm ra gián tiếp qua dao động của sao chủ do lực hấp dẫn. Ảnh chụp trực tiếp cung cấp thông tin từ chính hành tinh, nhưng đòi hỏi hệ quang học có khả năng tách hai nguồn sáng ở khoảng cách góc nhỏ.\nMột trường hợp đáng chú ý là hành tinh khí được quan sát quanh Alpha Centauri A. Hệ sao này ở tương đối gần Trái đất, tạo điều kiện thuận lợi cho việc phân giải các nguồn sáng. Kính viễn vọng không gian James Webb sử dụng thiết bị hồng ngoại tầm trung MIRI, đồng thời dùng bộ phận che sáng coronagraph để giảm ánh sáng trực tiếp từ sao chủ. Bộ phận này không làm hành tinh sáng hơn; nó làm giảm nền chói để tín hiệu yếu của hành tinh có cơ hội nổi lên. Nhóm nghiên cứu phân tích dữ liệu lặp lại để loại trừ khả năng đốm sáng chỉ là nhiễu quang học.\n“Vùng có thể sống” mô tả khoảng cách tới sao mà tại đó, trong điều kiện khí quyển thích hợp, nước có thể tồn tại ở dạng lỏng trên bề mặt. Khái niệm này không chứng minh hành tinh có sự sống. Đối tượng được ghi nhận là hành tinh khí khổng lồ, nên không thể suy ra sự sống trên chính hành tinh từ vị trí quỹ đạo. Các nhà khoa học cần quan sát bổ sung để xác nhận tín hiệu và có thể nghiên cứu những vệ tinh tự nhiên của nó.\nTrong mô hình định lượng dưới đây, góc phân li sao–hành tinh được xấp xỉ bởi θ≈r/d; nếu r tính bằng đơn vị thiên văn và d bằng parsec thì θ có đơn vị giây cung. Giới hạn phân giải do nhiễu xạ của kính tròn được ước lượng bằng θmin≈1,22λ/D. Hệ quang học phân giải được khi θ lớn hơn θmin. Để so sánh khả năng phát hiện, giả sử ánh sáng sao còn sót sau coronagraph bằng ηF*, còn tín hiệu hành tinh là Fp; tỉ số R=Fp/(ηF*) càng lớn thì tín hiệu càng nổi bật nếu các nguồn nhiễu khác như nhau. 1 pc=206265 AU, 1 arcsec=4,848×10^-6 rad. Bảng dưới đây là dữ liệu mô phỏng, không phải số đo công bố của nhóm nghiên cứu.\n[Bảng 2. Dữ liệu mô phỏng; các cấu hình dùng chung D=6,5 m, d=1,4 pc, r=1,4 AU và ngưỡng tương phản yêu cầu Rmin=2,0 — cột: Bộ lọc | λ (μm) | F* (10^-10 W/m2) | Fp (10^-16 W/m2) | η: A | 8 | 2,0 | 2,4 | 0,5×10^-6; B | 10 | 2,0 | 2,0 | 1,0×10^-6; C | 12 | 2,0 | 2,4 | 2,0×10^-6]\nNguồn tham khảo: Tia Sáng: Phát hiện ngoại hành tinh trong “vùng có thể sống” (17/8/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,0 arcsec"
+    },
+    {
+     "label": "B",
+     "text": "0,1 arcsec"
+    },
+    {
+     "label": "C",
+     "text": "0,5 arcsec"
+    },
+    {
+     "label": "D",
+     "text": "2,0 arcsec"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Với bộ lọc B, giới hạn phân giải do nhiễu xạ của kính xấp xỉ bao nhiêu giây cung? (θmin=1,22λ/D)",
+   "code": "DRIVE50DE02KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — CHỤP ẢNH TRỰC TIẾP NGOẠI HÀNH TINH TRONG VÙNG CÓ THỂ SỐNG\nPhát hiện trực tiếp một hành tinh ngoài Hệ Mặt trời khó hơn nhiều so với việc ghi nhận một ngôi sao. Hành tinh thường mờ hơn sao chủ rất nhiều, lại nằm gần về mặt góc nhìn nên ánh sáng chói của sao có thể lấn át tín hiệu yếu từ hành tinh. Nhiều ngoại hành tinh được tìm ra gián tiếp qua dao động của sao chủ do lực hấp dẫn. Ảnh chụp trực tiếp cung cấp thông tin từ chính hành tinh, nhưng đòi hỏi hệ quang học có khả năng tách hai nguồn sáng ở khoảng cách góc nhỏ.\nMột trường hợp đáng chú ý là hành tinh khí được quan sát quanh Alpha Centauri A. Hệ sao này ở tương đối gần Trái đất, tạo điều kiện thuận lợi cho việc phân giải các nguồn sáng. Kính viễn vọng không gian James Webb sử dụng thiết bị hồng ngoại tầm trung MIRI, đồng thời dùng bộ phận che sáng coronagraph để giảm ánh sáng trực tiếp từ sao chủ. Bộ phận này không làm hành tinh sáng hơn; nó làm giảm nền chói để tín hiệu yếu của hành tinh có cơ hội nổi lên. Nhóm nghiên cứu phân tích dữ liệu lặp lại để loại trừ khả năng đốm sáng chỉ là nhiễu quang học.\n“Vùng có thể sống” mô tả khoảng cách tới sao mà tại đó, trong điều kiện khí quyển thích hợp, nước có thể tồn tại ở dạng lỏng trên bề mặt. Khái niệm này không chứng minh hành tinh có sự sống. Đối tượng được ghi nhận là hành tinh khí khổng lồ, nên không thể suy ra sự sống trên chính hành tinh từ vị trí quỹ đạo. Các nhà khoa học cần quan sát bổ sung để xác nhận tín hiệu và có thể nghiên cứu những vệ tinh tự nhiên của nó.\nTrong mô hình định lượng dưới đây, góc phân li sao–hành tinh được xấp xỉ bởi θ≈r/d; nếu r tính bằng đơn vị thiên văn và d bằng parsec thì θ có đơn vị giây cung. Giới hạn phân giải do nhiễu xạ của kính tròn được ước lượng bằng θmin≈1,22λ/D. Hệ quang học phân giải được khi θ lớn hơn θmin. Để so sánh khả năng phát hiện, giả sử ánh sáng sao còn sót sau coronagraph bằng ηF*, còn tín hiệu hành tinh là Fp; tỉ số R=Fp/(ηF*) càng lớn thì tín hiệu càng nổi bật nếu các nguồn nhiễu khác như nhau. 1 pc=206265 AU, 1 arcsec=4,848×10^-6 rad. Bảng dưới đây là dữ liệu mô phỏng, không phải số đo công bố của nhóm nghiên cứu.\n[Bảng 2. Dữ liệu mô phỏng; các cấu hình dùng chung D=6,5 m, d=1,4 pc, r=1,4 AU và ngưỡng tương phản yêu cầu Rmin=2,0 — cột: Bộ lọc | λ (μm) | F* (10^-10 W/m2) | Fp (10^-16 W/m2) | η: A | 8 | 2,0 | 2,4 | 0,5×10^-6; B | 10 | 2,0 | 2,0 | 1,0×10^-6; C | 12 | 2,0 | 2,4 | 2,0×10^-6]\nNguồn tham khảo: Tia Sáng: Phát hiện ngoại hành tinh trong “vùng có thể sống” (17/8/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,19 arcsec"
+    },
+    {
+     "label": "B",
+     "text": "0,31 arcsec"
+    },
+    {
+     "label": "C",
+     "text": "0,46 arcsec"
+    },
+    {
+     "label": "D",
+     "text": "0,39 arcsec"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Với bộ lọc B, tỉ số giữa tín hiệu hành tinh và ánh sáng sao còn sót sau coronagraph bằng bao nhiêu? (R=Fp/(ηF*))",
+   "code": "DRIVE50DE02KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — CHỤP ẢNH TRỰC TIẾP NGOẠI HÀNH TINH TRONG VÙNG CÓ THỂ SỐNG\nPhát hiện trực tiếp một hành tinh ngoài Hệ Mặt trời khó hơn nhiều so với việc ghi nhận một ngôi sao. Hành tinh thường mờ hơn sao chủ rất nhiều, lại nằm gần về mặt góc nhìn nên ánh sáng chói của sao có thể lấn át tín hiệu yếu từ hành tinh. Nhiều ngoại hành tinh được tìm ra gián tiếp qua dao động của sao chủ do lực hấp dẫn. Ảnh chụp trực tiếp cung cấp thông tin từ chính hành tinh, nhưng đòi hỏi hệ quang học có khả năng tách hai nguồn sáng ở khoảng cách góc nhỏ.\nMột trường hợp đáng chú ý là hành tinh khí được quan sát quanh Alpha Centauri A. Hệ sao này ở tương đối gần Trái đất, tạo điều kiện thuận lợi cho việc phân giải các nguồn sáng. Kính viễn vọng không gian James Webb sử dụng thiết bị hồng ngoại tầm trung MIRI, đồng thời dùng bộ phận che sáng coronagraph để giảm ánh sáng trực tiếp từ sao chủ. Bộ phận này không làm hành tinh sáng hơn; nó làm giảm nền chói để tín hiệu yếu của hành tinh có cơ hội nổi lên. Nhóm nghiên cứu phân tích dữ liệu lặp lại để loại trừ khả năng đốm sáng chỉ là nhiễu quang học.\n“Vùng có thể sống” mô tả khoảng cách tới sao mà tại đó, trong điều kiện khí quyển thích hợp, nước có thể tồn tại ở dạng lỏng trên bề mặt. Khái niệm này không chứng minh hành tinh có sự sống. Đối tượng được ghi nhận là hành tinh khí khổng lồ, nên không thể suy ra sự sống trên chính hành tinh từ vị trí quỹ đạo. Các nhà khoa học cần quan sát bổ sung để xác nhận tín hiệu và có thể nghiên cứu những vệ tinh tự nhiên của nó.\nTrong mô hình định lượng dưới đây, góc phân li sao–hành tinh được xấp xỉ bởi θ≈r/d; nếu r tính bằng đơn vị thiên văn và d bằng parsec thì θ có đơn vị giây cung. Giới hạn phân giải do nhiễu xạ của kính tròn được ước lượng bằng θmin≈1,22λ/D. Hệ quang học phân giải được khi θ lớn hơn θmin. Để so sánh khả năng phát hiện, giả sử ánh sáng sao còn sót sau coronagraph bằng ηF*, còn tín hiệu hành tinh là Fp; tỉ số R=Fp/(ηF*) càng lớn thì tín hiệu càng nổi bật nếu các nguồn nhiễu khác như nhau. 1 pc=206265 AU, 1 arcsec=4,848×10^-6 rad. Bảng dưới đây là dữ liệu mô phỏng, không phải số đo công bố của nhóm nghiên cứu.\n[Bảng 2. Dữ liệu mô phỏng; các cấu hình dùng chung D=6,5 m, d=1,4 pc, r=1,4 AU và ngưỡng tương phản yêu cầu Rmin=2,0 — cột: Bộ lọc | λ (μm) | F* (10^-10 W/m2) | Fp (10^-16 W/m2) | η: A | 8 | 2,0 | 2,4 | 0,5×10^-6; B | 10 | 2,0 | 2,0 | 1,0×10^-6; C | 12 | 2,0 | 2,4 | 2,0×10^-6]\nNguồn tham khảo: Tia Sáng: Phát hiện ngoại hành tinh trong “vùng có thể sống” (17/8/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,6"
+    },
+    {
+     "label": "B",
+     "text": "1,0"
+    },
+    {
+     "label": "C",
+     "text": "2,4"
+    },
+    {
+     "label": "D",
+     "text": "4,0"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "drag",
+   "text": "Chọn bộ lọc duy nhất vừa phân giải được hành tinh vừa đạt ngưỡng tương phản yêu cầu. Điền bộ lọc vào {1} và tỉ số tương phản của bộ lọc đó vào {2}.\nBộ lọc phù hợp là [[1]]; tỉ số tương phản tương ứng là [[2]].",
+   "code": "DRIVE50DE02KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — CHỤP ẢNH TRỰC TIẾP NGOẠI HÀNH TINH TRONG VÙNG CÓ THỂ SỐNG\nPhát hiện trực tiếp một hành tinh ngoài Hệ Mặt trời khó hơn nhiều so với việc ghi nhận một ngôi sao. Hành tinh thường mờ hơn sao chủ rất nhiều, lại nằm gần về mặt góc nhìn nên ánh sáng chói của sao có thể lấn át tín hiệu yếu từ hành tinh. Nhiều ngoại hành tinh được tìm ra gián tiếp qua dao động của sao chủ do lực hấp dẫn. Ảnh chụp trực tiếp cung cấp thông tin từ chính hành tinh, nhưng đòi hỏi hệ quang học có khả năng tách hai nguồn sáng ở khoảng cách góc nhỏ.\nMột trường hợp đáng chú ý là hành tinh khí được quan sát quanh Alpha Centauri A. Hệ sao này ở tương đối gần Trái đất, tạo điều kiện thuận lợi cho việc phân giải các nguồn sáng. Kính viễn vọng không gian James Webb sử dụng thiết bị hồng ngoại tầm trung MIRI, đồng thời dùng bộ phận che sáng coronagraph để giảm ánh sáng trực tiếp từ sao chủ. Bộ phận này không làm hành tinh sáng hơn; nó làm giảm nền chói để tín hiệu yếu của hành tinh có cơ hội nổi lên. Nhóm nghiên cứu phân tích dữ liệu lặp lại để loại trừ khả năng đốm sáng chỉ là nhiễu quang học.\n“Vùng có thể sống” mô tả khoảng cách tới sao mà tại đó, trong điều kiện khí quyển thích hợp, nước có thể tồn tại ở dạng lỏng trên bề mặt. Khái niệm này không chứng minh hành tinh có sự sống. Đối tượng được ghi nhận là hành tinh khí khổng lồ, nên không thể suy ra sự sống trên chính hành tinh từ vị trí quỹ đạo. Các nhà khoa học cần quan sát bổ sung để xác nhận tín hiệu và có thể nghiên cứu những vệ tinh tự nhiên của nó.\nTrong mô hình định lượng dưới đây, góc phân li sao–hành tinh được xấp xỉ bởi θ≈r/d; nếu r tính bằng đơn vị thiên văn và d bằng parsec thì θ có đơn vị giây cung. Giới hạn phân giải do nhiễu xạ của kính tròn được ước lượng bằng θmin≈1,22λ/D. Hệ quang học phân giải được khi θ lớn hơn θmin. Để so sánh khả năng phát hiện, giả sử ánh sáng sao còn sót sau coronagraph bằng ηF*, còn tín hiệu hành tinh là Fp; tỉ số R=Fp/(ηF*) càng lớn thì tín hiệu càng nổi bật nếu các nguồn nhiễu khác như nhau. 1 pc=206265 AU, 1 arcsec=4,848×10^-6 rad. Bảng dưới đây là dữ liệu mô phỏng, không phải số đo công bố của nhóm nghiên cứu.\n[Bảng 2. Dữ liệu mô phỏng; các cấu hình dùng chung D=6,5 m, d=1,4 pc, r=1,4 AU và ngưỡng tương phản yêu cầu Rmin=2,0 — cột: Bộ lọc | λ (μm) | F* (10^-10 W/m2) | Fp (10^-16 W/m2) | η: A | 8 | 2,0 | 2,4 | 0,5×10^-6; B | 10 | 2,0 | 2,0 | 1,0×10^-6; C | 12 | 2,0 | 2,4 | 2,0×10^-6]\nNguồn tham khảo: Tia Sáng: Phát hiện ngoại hành tinh trong “vùng có thể sống” (17/8/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "A",
+    "B",
+    "C",
+    "0,6",
+    "1,0",
+    "2,4"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa trên đồng thời quãng đường tự do trung bình và hệ số tăng điện trở, vật liệu nào có triển vọng hạn chế ảnh hưởng của việc thu nhỏ kích thước dây dẫn tốt nhất trong ba mẫu?",
+   "code": "DRIVE50DE02KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — VẬT LIỆU DẪN ĐIỆN NANO: GIỚI HẠN CỦA ĐỒNG VÀ TIỀM NĂNG CỦA NbP\nTrong các vi mạch hiện đại, những đường kết nối bằng kim loại phải truyền tín hiệu giữa số lượng transistor rất lớn. Đồng được sử dụng rộng rãi nhờ điện trở suất khối thấp và khả năng chế tạo thuận lợi. Tuy nhiên, khi bề rộng dây dẫn giảm xuống thang nanomet, tính chất dẫn điện không còn giống vật liệu khối. Electron bị tán xạ mạnh hơn tại bề mặt, biên hạt và các khuyết tật; điện trở suất hiệu dụng tăng, làm tăng tổn hao năng lượng và nhiệt, đồng thời kéo dài thời gian truyền tín hiệu.\nMột đại lượng quan trọng là quãng đường tự do trung bình của electron, ký hiệu ℓe, tức khoảng cách trung bình electron đi được trước khi bị tán xạ. Nếu kích thước dây dẫn nhỏ hơn hoặc xấp xỉ ℓe, electron thường xuyên gặp biên hơn và điện trở tăng đáng kể. Bởi vậy, chỉ chọn vật liệu có điện trở suất khối thấp là chưa đủ; cần xét đồng thời ℓe và mức tăng điện trở khi thu nhỏ kích thước. Một lớp chắn điện môi cũng cần được bố trí quanh lõi kim loại để ngăn nguyên tử kim loại khuếch tán sang vùng cách điện. Lớp chắn chiếm chỗ nên làm tiết diện lõi dẫn điện giảm thêm.\nCác nhà nghiên cứu đang khảo sát những vật liệu thay thế có ℓe ngắn hơn, gồm một số kim loại, hợp kim và vật liệu có cấu trúc điện tử đặc biệt. Niobi phosphide (NbP) là một ứng viên thuộc nhóm bán kim loại tô-pô. Trong loại vật liệu này, trạng thái điện tử ở bề mặt hoặc cạnh có thể dẫn điện tương đối bền vững trước một số dạng tán xạ. Vì vậy, khi dải vật liệu được thu nhỏ, các kênh dẫn ở bề mặt và cạnh có thể đóng góp đáng kể vào dòng điện. Các kết quả nghiên cứu được bài báo Tia Sáng giới thiệu cho thấy NbP có tiềm năng duy trì khả năng dẫn điện ở kích thước rất nhỏ và nhiệt độ phòng, dù vẫn cần đánh giá độ bền, khả năng chế tạo và tích hợp vào quy trình sản xuất chip.\nĐể so sánh ba vật liệu, dùng mô hình giản lược: ρnano=kρ0, A=wh, R=ρnano·L/A, τ=RC, P=I²R, J=I/A. Bỏ qua điện trở tiếp xúc và các hiệu ứng nhiệt phụ. 1 μΩ·cm=10^-8 Ω·m; 1 nm2=10^-18 m2; 1 μm=10^-6 m; 1 fF=10^-15 F; 1 nm=10^-7 cm; 1 MA/cm2=10^6 A/cm2. Các thông số trong bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo thực nghiệm của bài báo.\n[Bảng 3. Thông số mô phỏng; dùng chung L=1,0 μm, C=1,5 fF, I=40 nA, giới hạn công suất Pmax=50 pW và giới hạn trễ τmax=10 ps — cột: Vật liệu | ℓe (nm) | w (nm) | h (nm) | ρ0 (μΩ·cm) | k | Jmax (MA/cm2): Cu | 39 | 4 | 1,5 | 1,70 | 10,0 | 0,8; Ru | 7 | 4 | 1,5 | 7,10 | 1,8 | 1,2; NbP | 6 | 6 | 1,5 | 3,00 | 1,2 | 2,0]\nNguồn tham khảo: Tia Sáng: “Vật liệu nào có tiềm năng thay thế đồng trong những con chip tiên tiến” (7/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cu"
+    },
+    {
+     "label": "B",
+     "text": "Ru"
+    },
+    {
+     "label": "C",
+     "text": "NbP"
+    },
+    {
+     "label": "D",
+     "text": "Cả ba vật liệu có mức ảnh hưởng như nhau."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình, tỉ số điện trở suất nano của Cu so với NbP bằng bao nhiêu? (ρnano,Cu/ρnano,NbP=kCu·ρ0,Cu/(kNbP·ρ0,NbP))",
+   "code": "DRIVE50DE02KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — VẬT LIỆU DẪN ĐIỆN NANO: GIỚI HẠN CỦA ĐỒNG VÀ TIỀM NĂNG CỦA NbP\nTrong các vi mạch hiện đại, những đường kết nối bằng kim loại phải truyền tín hiệu giữa số lượng transistor rất lớn. Đồng được sử dụng rộng rãi nhờ điện trở suất khối thấp và khả năng chế tạo thuận lợi. Tuy nhiên, khi bề rộng dây dẫn giảm xuống thang nanomet, tính chất dẫn điện không còn giống vật liệu khối. Electron bị tán xạ mạnh hơn tại bề mặt, biên hạt và các khuyết tật; điện trở suất hiệu dụng tăng, làm tăng tổn hao năng lượng và nhiệt, đồng thời kéo dài thời gian truyền tín hiệu.\nMột đại lượng quan trọng là quãng đường tự do trung bình của electron, ký hiệu ℓe, tức khoảng cách trung bình electron đi được trước khi bị tán xạ. Nếu kích thước dây dẫn nhỏ hơn hoặc xấp xỉ ℓe, electron thường xuyên gặp biên hơn và điện trở tăng đáng kể. Bởi vậy, chỉ chọn vật liệu có điện trở suất khối thấp là chưa đủ; cần xét đồng thời ℓe và mức tăng điện trở khi thu nhỏ kích thước. Một lớp chắn điện môi cũng cần được bố trí quanh lõi kim loại để ngăn nguyên tử kim loại khuếch tán sang vùng cách điện. Lớp chắn chiếm chỗ nên làm tiết diện lõi dẫn điện giảm thêm.\nCác nhà nghiên cứu đang khảo sát những vật liệu thay thế có ℓe ngắn hơn, gồm một số kim loại, hợp kim và vật liệu có cấu trúc điện tử đặc biệt. Niobi phosphide (NbP) là một ứng viên thuộc nhóm bán kim loại tô-pô. Trong loại vật liệu này, trạng thái điện tử ở bề mặt hoặc cạnh có thể dẫn điện tương đối bền vững trước một số dạng tán xạ. Vì vậy, khi dải vật liệu được thu nhỏ, các kênh dẫn ở bề mặt và cạnh có thể đóng góp đáng kể vào dòng điện. Các kết quả nghiên cứu được bài báo Tia Sáng giới thiệu cho thấy NbP có tiềm năng duy trì khả năng dẫn điện ở kích thước rất nhỏ và nhiệt độ phòng, dù vẫn cần đánh giá độ bền, khả năng chế tạo và tích hợp vào quy trình sản xuất chip.\nĐể so sánh ba vật liệu, dùng mô hình giản lược: ρnano=kρ0, A=wh, R=ρnano·L/A, τ=RC, P=I²R, J=I/A. Bỏ qua điện trở tiếp xúc và các hiệu ứng nhiệt phụ. 1 μΩ·cm=10^-8 Ω·m; 1 nm2=10^-18 m2; 1 μm=10^-6 m; 1 fF=10^-15 F; 1 nm=10^-7 cm; 1 MA/cm2=10^6 A/cm2. Các thông số trong bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo thực nghiệm của bài báo.\n[Bảng 3. Thông số mô phỏng; dùng chung L=1,0 μm, C=1,5 fF, I=40 nA, giới hạn công suất Pmax=50 pW và giới hạn trễ τmax=10 ps — cột: Vật liệu | ℓe (nm) | w (nm) | h (nm) | ρ0 (μΩ·cm) | k | Jmax (MA/cm2): Cu | 39 | 4 | 1,5 | 1,70 | 10,0 | 0,8; Ru | 7 | 4 | 1,5 | 7,10 | 1,8 | 1,2; NbP | 6 | 6 | 1,5 | 3,00 | 1,2 | 2,0]\nNguồn tham khảo: Tia Sáng: “Vật liệu nào có tiềm năng thay thế đồng trong những con chip tiên tiến” (7/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4,72"
+    },
+    {
+     "label": "B",
+     "text": "1,70"
+    },
+    {
+     "label": "C",
+     "text": "2,83"
+    },
+    {
+     "label": "D",
+     "text": "5,67"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Với chiều dài dây L và điện dung tải C như nhau trong bảng, tỉ số hằng số thời gian RC của Cu so với NbP gần nhất bằng bao nhiêu? (τCu/τNbP=RCu·C/(RNbP·C))",
+   "code": "DRIVE50DE02KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — VẬT LIỆU DẪN ĐIỆN NANO: GIỚI HẠN CỦA ĐỒNG VÀ TIỀM NĂNG CỦA NbP\nTrong các vi mạch hiện đại, những đường kết nối bằng kim loại phải truyền tín hiệu giữa số lượng transistor rất lớn. Đồng được sử dụng rộng rãi nhờ điện trở suất khối thấp và khả năng chế tạo thuận lợi. Tuy nhiên, khi bề rộng dây dẫn giảm xuống thang nanomet, tính chất dẫn điện không còn giống vật liệu khối. Electron bị tán xạ mạnh hơn tại bề mặt, biên hạt và các khuyết tật; điện trở suất hiệu dụng tăng, làm tăng tổn hao năng lượng và nhiệt, đồng thời kéo dài thời gian truyền tín hiệu.\nMột đại lượng quan trọng là quãng đường tự do trung bình của electron, ký hiệu ℓe, tức khoảng cách trung bình electron đi được trước khi bị tán xạ. Nếu kích thước dây dẫn nhỏ hơn hoặc xấp xỉ ℓe, electron thường xuyên gặp biên hơn và điện trở tăng đáng kể. Bởi vậy, chỉ chọn vật liệu có điện trở suất khối thấp là chưa đủ; cần xét đồng thời ℓe và mức tăng điện trở khi thu nhỏ kích thước. Một lớp chắn điện môi cũng cần được bố trí quanh lõi kim loại để ngăn nguyên tử kim loại khuếch tán sang vùng cách điện. Lớp chắn chiếm chỗ nên làm tiết diện lõi dẫn điện giảm thêm.\nCác nhà nghiên cứu đang khảo sát những vật liệu thay thế có ℓe ngắn hơn, gồm một số kim loại, hợp kim và vật liệu có cấu trúc điện tử đặc biệt. Niobi phosphide (NbP) là một ứng viên thuộc nhóm bán kim loại tô-pô. Trong loại vật liệu này, trạng thái điện tử ở bề mặt hoặc cạnh có thể dẫn điện tương đối bền vững trước một số dạng tán xạ. Vì vậy, khi dải vật liệu được thu nhỏ, các kênh dẫn ở bề mặt và cạnh có thể đóng góp đáng kể vào dòng điện. Các kết quả nghiên cứu được bài báo Tia Sáng giới thiệu cho thấy NbP có tiềm năng duy trì khả năng dẫn điện ở kích thước rất nhỏ và nhiệt độ phòng, dù vẫn cần đánh giá độ bền, khả năng chế tạo và tích hợp vào quy trình sản xuất chip.\nĐể so sánh ba vật liệu, dùng mô hình giản lược: ρnano=kρ0, A=wh, R=ρnano·L/A, τ=RC, P=I²R, J=I/A. Bỏ qua điện trở tiếp xúc và các hiệu ứng nhiệt phụ. 1 μΩ·cm=10^-8 Ω·m; 1 nm2=10^-18 m2; 1 μm=10^-6 m; 1 fF=10^-15 F; 1 nm=10^-7 cm; 1 MA/cm2=10^6 A/cm2. Các thông số trong bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo thực nghiệm của bài báo.\n[Bảng 3. Thông số mô phỏng; dùng chung L=1,0 μm, C=1,5 fF, I=40 nA, giới hạn công suất Pmax=50 pW và giới hạn trễ τmax=10 ps — cột: Vật liệu | ℓe (nm) | w (nm) | h (nm) | ρ0 (μΩ·cm) | k | Jmax (MA/cm2): Cu | 39 | 4 | 1,5 | 1,70 | 10,0 | 0,8; Ru | 7 | 4 | 1,5 | 7,10 | 1,8 | 1,2; NbP | 6 | 6 | 1,5 | 3,00 | 1,2 | 2,0]\nNguồn tham khảo: Tia Sáng: “Vật liệu nào có tiềm năng thay thế đồng trong những con chip tiên tiến” (7/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4,72"
+    },
+    {
+     "label": "B",
+     "text": "7,08"
+    },
+    {
+     "label": "C",
+     "text": "5,67"
+    },
+    {
+     "label": "D",
+     "text": "10,0"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một lõi dây Cu phải tải dòng điện bằng giá trị I trong bảng. Giả sử chiều dày h giữ nguyên, chiều rộng lõi tối thiểu để không vượt mật độ dòng cực đại là {1}; so với chiều rộng thực tế, phần dự trữ chiều rộng là {2}.\nChiều rộng tối thiểu của lõi Cu: [[1]]; phần dự trữ so với chiều rộng đang có: [[2]].",
+   "code": "DRIVE50DE02KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — VẬT LIỆU DẪN ĐIỆN NANO: GIỚI HẠN CỦA ĐỒNG VÀ TIỀM NĂNG CỦA NbP\nTrong các vi mạch hiện đại, những đường kết nối bằng kim loại phải truyền tín hiệu giữa số lượng transistor rất lớn. Đồng được sử dụng rộng rãi nhờ điện trở suất khối thấp và khả năng chế tạo thuận lợi. Tuy nhiên, khi bề rộng dây dẫn giảm xuống thang nanomet, tính chất dẫn điện không còn giống vật liệu khối. Electron bị tán xạ mạnh hơn tại bề mặt, biên hạt và các khuyết tật; điện trở suất hiệu dụng tăng, làm tăng tổn hao năng lượng và nhiệt, đồng thời kéo dài thời gian truyền tín hiệu.\nMột đại lượng quan trọng là quãng đường tự do trung bình của electron, ký hiệu ℓe, tức khoảng cách trung bình electron đi được trước khi bị tán xạ. Nếu kích thước dây dẫn nhỏ hơn hoặc xấp xỉ ℓe, electron thường xuyên gặp biên hơn và điện trở tăng đáng kể. Bởi vậy, chỉ chọn vật liệu có điện trở suất khối thấp là chưa đủ; cần xét đồng thời ℓe và mức tăng điện trở khi thu nhỏ kích thước. Một lớp chắn điện môi cũng cần được bố trí quanh lõi kim loại để ngăn nguyên tử kim loại khuếch tán sang vùng cách điện. Lớp chắn chiếm chỗ nên làm tiết diện lõi dẫn điện giảm thêm.\nCác nhà nghiên cứu đang khảo sát những vật liệu thay thế có ℓe ngắn hơn, gồm một số kim loại, hợp kim và vật liệu có cấu trúc điện tử đặc biệt. Niobi phosphide (NbP) là một ứng viên thuộc nhóm bán kim loại tô-pô. Trong loại vật liệu này, trạng thái điện tử ở bề mặt hoặc cạnh có thể dẫn điện tương đối bền vững trước một số dạng tán xạ. Vì vậy, khi dải vật liệu được thu nhỏ, các kênh dẫn ở bề mặt và cạnh có thể đóng góp đáng kể vào dòng điện. Các kết quả nghiên cứu được bài báo Tia Sáng giới thiệu cho thấy NbP có tiềm năng duy trì khả năng dẫn điện ở kích thước rất nhỏ và nhiệt độ phòng, dù vẫn cần đánh giá độ bền, khả năng chế tạo và tích hợp vào quy trình sản xuất chip.\nĐể so sánh ba vật liệu, dùng mô hình giản lược: ρnano=kρ0, A=wh, R=ρnano·L/A, τ=RC, P=I²R, J=I/A. Bỏ qua điện trở tiếp xúc và các hiệu ứng nhiệt phụ. 1 μΩ·cm=10^-8 Ω·m; 1 nm2=10^-18 m2; 1 μm=10^-6 m; 1 fF=10^-15 F; 1 nm=10^-7 cm; 1 MA/cm2=10^6 A/cm2. Các thông số trong bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo thực nghiệm của bài báo.\n[Bảng 3. Thông số mô phỏng; dùng chung L=1,0 μm, C=1,5 fF, I=40 nA, giới hạn công suất Pmax=50 pW và giới hạn trễ τmax=10 ps — cột: Vật liệu | ℓe (nm) | w (nm) | h (nm) | ρ0 (μΩ·cm) | k | Jmax (MA/cm2): Cu | 39 | 4 | 1,5 | 1,70 | 10,0 | 0,8; Ru | 7 | 4 | 1,5 | 7,10 | 1,8 | 1,2; NbP | 6 | 6 | 1,5 | 3,00 | 1,2 | 2,0]\nNguồn tham khảo: Tia Sáng: “Vật liệu nào có tiềm năng thay thế đồng trong những con chip tiên tiến” (7/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "3,33 nm",
+    "0,67 nm",
+    "4,00 nm",
+    "1,50 nm",
+    "2,67 nm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một thiết kế được xem là đạt khi đồng thời thỏa mãn P≤Pmax, τ≤τmax và J≤Jmax. Với dòng thử trong bảng, hãy đánh giá các nhận định sau.",
+   "code": "DRIVE50DE02KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — VẬT LIỆU DẪN ĐIỆN NANO: GIỚI HẠN CỦA ĐỒNG VÀ TIỀM NĂNG CỦA NbP\nTrong các vi mạch hiện đại, những đường kết nối bằng kim loại phải truyền tín hiệu giữa số lượng transistor rất lớn. Đồng được sử dụng rộng rãi nhờ điện trở suất khối thấp và khả năng chế tạo thuận lợi. Tuy nhiên, khi bề rộng dây dẫn giảm xuống thang nanomet, tính chất dẫn điện không còn giống vật liệu khối. Electron bị tán xạ mạnh hơn tại bề mặt, biên hạt và các khuyết tật; điện trở suất hiệu dụng tăng, làm tăng tổn hao năng lượng và nhiệt, đồng thời kéo dài thời gian truyền tín hiệu.\nMột đại lượng quan trọng là quãng đường tự do trung bình của electron, ký hiệu ℓe, tức khoảng cách trung bình electron đi được trước khi bị tán xạ. Nếu kích thước dây dẫn nhỏ hơn hoặc xấp xỉ ℓe, electron thường xuyên gặp biên hơn và điện trở tăng đáng kể. Bởi vậy, chỉ chọn vật liệu có điện trở suất khối thấp là chưa đủ; cần xét đồng thời ℓe và mức tăng điện trở khi thu nhỏ kích thước. Một lớp chắn điện môi cũng cần được bố trí quanh lõi kim loại để ngăn nguyên tử kim loại khuếch tán sang vùng cách điện. Lớp chắn chiếm chỗ nên làm tiết diện lõi dẫn điện giảm thêm.\nCác nhà nghiên cứu đang khảo sát những vật liệu thay thế có ℓe ngắn hơn, gồm một số kim loại, hợp kim và vật liệu có cấu trúc điện tử đặc biệt. Niobi phosphide (NbP) là một ứng viên thuộc nhóm bán kim loại tô-pô. Trong loại vật liệu này, trạng thái điện tử ở bề mặt hoặc cạnh có thể dẫn điện tương đối bền vững trước một số dạng tán xạ. Vì vậy, khi dải vật liệu được thu nhỏ, các kênh dẫn ở bề mặt và cạnh có thể đóng góp đáng kể vào dòng điện. Các kết quả nghiên cứu được bài báo Tia Sáng giới thiệu cho thấy NbP có tiềm năng duy trì khả năng dẫn điện ở kích thước rất nhỏ và nhiệt độ phòng, dù vẫn cần đánh giá độ bền, khả năng chế tạo và tích hợp vào quy trình sản xuất chip.\nĐể so sánh ba vật liệu, dùng mô hình giản lược: ρnano=kρ0, A=wh, R=ρnano·L/A, τ=RC, P=I²R, J=I/A. Bỏ qua điện trở tiếp xúc và các hiệu ứng nhiệt phụ. 1 μΩ·cm=10^-8 Ω·m; 1 nm2=10^-18 m2; 1 μm=10^-6 m; 1 fF=10^-15 F; 1 nm=10^-7 cm; 1 MA/cm2=10^6 A/cm2. Các thông số trong bảng là dữ liệu mô phỏng do người biên soạn đặt ra, không phải số đo thực nghiệm của bài báo.\n[Bảng 3. Thông số mô phỏng; dùng chung L=1,0 μm, C=1,5 fF, I=40 nA, giới hạn công suất Pmax=50 pW và giới hạn trễ τmax=10 ps — cột: Vật liệu | ℓe (nm) | w (nm) | h (nm) | ρ0 (μΩ·cm) | k | Jmax (MA/cm2): Cu | 39 | 4 | 1,5 | 1,70 | 10,0 | 0,8; Ru | 7 | 4 | 1,5 | 7,10 | 1,8 | 1,2; NbP | 6 | 6 | 1,5 | 3,00 | 1,2 | 2,0]\nNguồn tham khảo: Tia Sáng: “Vật liệu nào có tiềm năng thay thế đồng trong những con chip tiên tiến” (7/12/2026). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Với Cu, mật độ dòng xấp xỉ 0,67 MA/cm2, nhỏ hơn giới hạn 0,8 MA/cm2.",
+    "Với Ru, công suất Joule xấp xỉ 34,1 pW, nhỏ hơn giới hạn công suất, nhưng trễ RC xấp xỉ 32,0 ps nên không đạt yêu cầu trễ.",
+    "NbP không đạt giới hạn mật độ dòng vì J≈0,44 MA/cm2 lớn hơn Jmax=2,0 MA/cm2.",
+    "Cu đáp ứng đồng thời cả ba tiêu chí vì công suất và mật độ dòng đều dưới giới hạn."
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo lập luận của học sinh 1, khi trọng lực của vận động viên được phân bố trên diện tích tiếp xúc rất nhỏ của hai lưỡi giày trượt, đại lượng nào có giá trị lớn hơn so với trường hợp cùng lực đó tác dụng lên diện tích rộng?",
+   "code": "DRIVE50DE02KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — SỰ ĐÓNG BĂNG CỦA NƯỚC VÀ ẢNH HƯỞNG CỦA ÁP SUẤT, NHIỆT ĐỘ ĐẾN TRẠNG THÁI CỦA CHẤT\nNước là một hợp chất có nhiều tính chất đặc biệt do sự hình thành liên kết hydrogen giữa các phân tử H2O. Khi nước chuyển từ trạng thái lỏng sang trạng thái rắn trong điều kiện thông thường, các phân tử sắp xếp thành mạng tinh thể có cấu trúc tương đối rỗng. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước ở trạng thái lỏng và có thể nổi trên mặt nước. Nước tinh khiết ở áp suất khí quyển có khối lượng riêng lớn nhất tại nhiệt độ xấp xỉ 4 °C.\nVào mùa đông tại những khu vực có khí hậu lạnh, các hồ nước thường bắt đầu đóng băng từ bề mặt. Hai học sinh đưa ra những lập luận khác nhau để giải thích hiện tượng này, đồng thời thảo luận về sự hình thành lớp nước mỏng dưới lưỡi giày của vận động viên trượt băng.\nHọc sinh 1: Nhiệt độ nóng chảy của nước đá thông thường giảm nhẹ khi áp suất tăng. Do áp suất thủy tĩnh bên dưới mặt hồ lớn hơn áp suất tại bề mặt nên học sinh này cho rằng sự khác biệt về áp suất là nguyên nhân chính khiến nước đóng băng từ bề mặt. Đối với vận động viên trượt băng, trọng lực tác dụng lên diện tích tiếp xúc nhỏ của lưỡi giày tạo ra áp suất lớn, có thể góp phần làm giảm nhiệt độ nóng chảy của băng.\nHọc sinh 2: Nước đá có khối lượng riêng nhỏ hơn nước lỏng. Khi một khối băng ngập hoàn toàn trong nước, lực đẩy Archimedes có thể lớn hơn trọng lực của khối băng, khiến băng chuyển động lên trên. Khi băng nổi cân bằng trên mặt nước, lực đẩy Archimedes bằng trọng lực. Học sinh này cho rằng nhiệt sinh ra do ma sát giữa lưỡi giày và mặt băng có vai trò quan trọng đối với sự hình thành lớp nước mỏng.\nTrên thực tế, hiện tượng hồ đóng băng từ bề mặt còn liên quan đến sự trao đổi nhiệt với không khí, sự đối lưu và sự phụ thuộc của khối lượng riêng của nước vào nhiệt độ. Lớp nước mỏng trên bề mặt băng có thể hình thành do nhiều cơ chế, bao gồm cấu trúc bề mặt của băng, sự thay đổi áp suất và nhiệt sinh ra do ma sát. Vì vậy, cần tiến hành các thí nghiệm có đối chứng để đánh giá mức độ ảnh hưởng của từng yếu tố thay vì khẳng định chỉ có một nguyên nhân duy nhất.\n[Bảng 1. Khối lượng riêng gần đúng của nước tinh khiết và nước đá ở áp suất khí quyển — cột: Trạng thái | Nhiệt độ (°C) | Khối lượng riêng (kg/m3): Nước lỏng | 0 | 999,84; Nước lỏng | 4 | 999,97; Nước lỏng | 10 | 999,70; Nước lỏng | 20 | 998,20; Nước đá | 0 | 917,00]\n[Hình 1. Đồ thị đường biểu diễn sự phụ thuộc của khối lượng riêng của nước lỏng (trục tung, kg/m3, thang 0–1000) vào nhiệt độ (trục hoành, °C, 0–20); các điểm ở quanh 1000 kg/m3, cùng số liệu Bảng 1.]\nĐể khảo sát ảnh hưởng của áp suất và ma sát đến sự nóng chảy của băng, một nhóm nghiên cứu xây dựng bốn mô hình thí nghiệm giả định. Các mẫu băng có cùng nhiệt độ ban đầu, thành phần hóa học, kích thước và thời gian khảo sát. Áp suất tác dụng và trạng thái chuyển động của lưỡi kim loại được thay đổi theo từng mô hình.\n[Bảng 2. Khối lượng nước lỏng hình thành trong các mô hình thí nghiệm giả định — cột: Mô hình | Áp suất tác dụng (MPa) | Trạng thái lưỡi kim loại | Khối lượng băng chuyển thành nước lỏng (mg): P | 1 | Đứng yên | 2; Q | 5 | Đứng yên | 8; R | 1 | Chuyển động | 12; S | 5 | Chuyển động | 24]\n[Hình 2. Biểu đồ ảnh hưởng của áp suất và trạng thái chuyển động đến sự nóng chảy của băng, biểu diễn cùng số liệu Bảng 2 (P: 2 mg; Q: 8 mg; R: 12 mg; S: 24 mg).]\nÁp suất trung bình tác dụng lên một bề mặt được tính bằng p=F/S, trong đó F là độ lớn lực tác dụng vuông góc với bề mặt và S là diện tích tiếp xúc. Khối lượng riêng được tính bằng ρ=m/V. Các số liệu trong Bảng 2 và Hình 2 là giả định của ILP nhằm minh họa phương pháp khảo sát thực nghiệm.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP, riêng các giá trị khối lượng riêng trong Bảng 1 là các giá trị vật lí gần đúng. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khối lượng của vận động viên."
+    },
+    {
+     "label": "B",
+     "text": "Áp suất trung bình tác dụng lên mặt băng."
+    },
+    {
+     "label": "C",
+     "text": "Trọng lực tác dụng lên vận động viên."
+    },
+    {
+     "label": "D",
+     "text": "Khối lượng riêng của lưỡi giày."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 1 và cấu trúc mạng tinh thể của nước đá được mô tả trong ngữ liệu, nhận định nào sau đây giải thích phù hợp nhất khả năng nổi của nước đá trên nước lỏng ở 0 °C?",
+   "code": "DRIVE50DE02KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — SỰ ĐÓNG BĂNG CỦA NƯỚC VÀ ẢNH HƯỞNG CỦA ÁP SUẤT, NHIỆT ĐỘ ĐẾN TRẠNG THÁI CỦA CHẤT\nNước là một hợp chất có nhiều tính chất đặc biệt do sự hình thành liên kết hydrogen giữa các phân tử H2O. Khi nước chuyển từ trạng thái lỏng sang trạng thái rắn trong điều kiện thông thường, các phân tử sắp xếp thành mạng tinh thể có cấu trúc tương đối rỗng. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước ở trạng thái lỏng và có thể nổi trên mặt nước. Nước tinh khiết ở áp suất khí quyển có khối lượng riêng lớn nhất tại nhiệt độ xấp xỉ 4 °C.\nVào mùa đông tại những khu vực có khí hậu lạnh, các hồ nước thường bắt đầu đóng băng từ bề mặt. Hai học sinh đưa ra những lập luận khác nhau để giải thích hiện tượng này, đồng thời thảo luận về sự hình thành lớp nước mỏng dưới lưỡi giày của vận động viên trượt băng.\nHọc sinh 1: Nhiệt độ nóng chảy của nước đá thông thường giảm nhẹ khi áp suất tăng. Do áp suất thủy tĩnh bên dưới mặt hồ lớn hơn áp suất tại bề mặt nên học sinh này cho rằng sự khác biệt về áp suất là nguyên nhân chính khiến nước đóng băng từ bề mặt. Đối với vận động viên trượt băng, trọng lực tác dụng lên diện tích tiếp xúc nhỏ của lưỡi giày tạo ra áp suất lớn, có thể góp phần làm giảm nhiệt độ nóng chảy của băng.\nHọc sinh 2: Nước đá có khối lượng riêng nhỏ hơn nước lỏng. Khi một khối băng ngập hoàn toàn trong nước, lực đẩy Archimedes có thể lớn hơn trọng lực của khối băng, khiến băng chuyển động lên trên. Khi băng nổi cân bằng trên mặt nước, lực đẩy Archimedes bằng trọng lực. Học sinh này cho rằng nhiệt sinh ra do ma sát giữa lưỡi giày và mặt băng có vai trò quan trọng đối với sự hình thành lớp nước mỏng.\nTrên thực tế, hiện tượng hồ đóng băng từ bề mặt còn liên quan đến sự trao đổi nhiệt với không khí, sự đối lưu và sự phụ thuộc của khối lượng riêng của nước vào nhiệt độ. Lớp nước mỏng trên bề mặt băng có thể hình thành do nhiều cơ chế, bao gồm cấu trúc bề mặt của băng, sự thay đổi áp suất và nhiệt sinh ra do ma sát. Vì vậy, cần tiến hành các thí nghiệm có đối chứng để đánh giá mức độ ảnh hưởng của từng yếu tố thay vì khẳng định chỉ có một nguyên nhân duy nhất.\n[Bảng 1. Khối lượng riêng gần đúng của nước tinh khiết và nước đá ở áp suất khí quyển — cột: Trạng thái | Nhiệt độ (°C) | Khối lượng riêng (kg/m3): Nước lỏng | 0 | 999,84; Nước lỏng | 4 | 999,97; Nước lỏng | 10 | 999,70; Nước lỏng | 20 | 998,20; Nước đá | 0 | 917,00]\n[Hình 1. Đồ thị đường biểu diễn sự phụ thuộc của khối lượng riêng của nước lỏng (trục tung, kg/m3, thang 0–1000) vào nhiệt độ (trục hoành, °C, 0–20); các điểm ở quanh 1000 kg/m3, cùng số liệu Bảng 1.]\nĐể khảo sát ảnh hưởng của áp suất và ma sát đến sự nóng chảy của băng, một nhóm nghiên cứu xây dựng bốn mô hình thí nghiệm giả định. Các mẫu băng có cùng nhiệt độ ban đầu, thành phần hóa học, kích thước và thời gian khảo sát. Áp suất tác dụng và trạng thái chuyển động của lưỡi kim loại được thay đổi theo từng mô hình.\n[Bảng 2. Khối lượng nước lỏng hình thành trong các mô hình thí nghiệm giả định — cột: Mô hình | Áp suất tác dụng (MPa) | Trạng thái lưỡi kim loại | Khối lượng băng chuyển thành nước lỏng (mg): P | 1 | Đứng yên | 2; Q | 5 | Đứng yên | 8; R | 1 | Chuyển động | 12; S | 5 | Chuyển động | 24]\n[Hình 2. Biểu đồ ảnh hưởng của áp suất và trạng thái chuyển động đến sự nóng chảy của băng, biểu diễn cùng số liệu Bảng 2 (P: 2 mg; Q: 8 mg; R: 12 mg; S: 24 mg).]\nÁp suất trung bình tác dụng lên một bề mặt được tính bằng p=F/S, trong đó F là độ lớn lực tác dụng vuông góc với bề mặt và S là diện tích tiếp xúc. Khối lượng riêng được tính bằng ρ=m/V. Các số liệu trong Bảng 2 và Hình 2 là giả định của ILP nhằm minh họa phương pháp khảo sát thực nghiệm.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP, riêng các giá trị khối lượng riêng trong Bảng 1 là các giá trị vật lí gần đúng. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nước đá có khối lượng riêng lớn hơn nước lỏng."
+    },
+    {
+     "label": "B",
+     "text": "Các phân tử H2O bị phân hủy khi nước đóng băng."
+    },
+    {
+     "label": "C",
+     "text": "Nước đá và nước lỏng có khối lượng riêng bằng nhau."
+    },
+    {
+     "label": "D",
+     "text": "Mạng tinh thể của nước đá có cấu trúc tương đối rỗng, khiến nước đá có khối lượng riêng nhỏ hơn nước lỏng."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu và Bảng 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE02KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — SỰ ĐÓNG BĂNG CỦA NƯỚC VÀ ẢNH HƯỞNG CỦA ÁP SUẤT, NHIỆT ĐỘ ĐẾN TRẠNG THÁI CỦA CHẤT\nNước là một hợp chất có nhiều tính chất đặc biệt do sự hình thành liên kết hydrogen giữa các phân tử H2O. Khi nước chuyển từ trạng thái lỏng sang trạng thái rắn trong điều kiện thông thường, các phân tử sắp xếp thành mạng tinh thể có cấu trúc tương đối rỗng. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước ở trạng thái lỏng và có thể nổi trên mặt nước. Nước tinh khiết ở áp suất khí quyển có khối lượng riêng lớn nhất tại nhiệt độ xấp xỉ 4 °C.\nVào mùa đông tại những khu vực có khí hậu lạnh, các hồ nước thường bắt đầu đóng băng từ bề mặt. Hai học sinh đưa ra những lập luận khác nhau để giải thích hiện tượng này, đồng thời thảo luận về sự hình thành lớp nước mỏng dưới lưỡi giày của vận động viên trượt băng.\nHọc sinh 1: Nhiệt độ nóng chảy của nước đá thông thường giảm nhẹ khi áp suất tăng. Do áp suất thủy tĩnh bên dưới mặt hồ lớn hơn áp suất tại bề mặt nên học sinh này cho rằng sự khác biệt về áp suất là nguyên nhân chính khiến nước đóng băng từ bề mặt. Đối với vận động viên trượt băng, trọng lực tác dụng lên diện tích tiếp xúc nhỏ của lưỡi giày tạo ra áp suất lớn, có thể góp phần làm giảm nhiệt độ nóng chảy của băng.\nHọc sinh 2: Nước đá có khối lượng riêng nhỏ hơn nước lỏng. Khi một khối băng ngập hoàn toàn trong nước, lực đẩy Archimedes có thể lớn hơn trọng lực của khối băng, khiến băng chuyển động lên trên. Khi băng nổi cân bằng trên mặt nước, lực đẩy Archimedes bằng trọng lực. Học sinh này cho rằng nhiệt sinh ra do ma sát giữa lưỡi giày và mặt băng có vai trò quan trọng đối với sự hình thành lớp nước mỏng.\nTrên thực tế, hiện tượng hồ đóng băng từ bề mặt còn liên quan đến sự trao đổi nhiệt với không khí, sự đối lưu và sự phụ thuộc của khối lượng riêng của nước vào nhiệt độ. Lớp nước mỏng trên bề mặt băng có thể hình thành do nhiều cơ chế, bao gồm cấu trúc bề mặt của băng, sự thay đổi áp suất và nhiệt sinh ra do ma sát. Vì vậy, cần tiến hành các thí nghiệm có đối chứng để đánh giá mức độ ảnh hưởng của từng yếu tố thay vì khẳng định chỉ có một nguyên nhân duy nhất.\n[Bảng 1. Khối lượng riêng gần đúng của nước tinh khiết và nước đá ở áp suất khí quyển — cột: Trạng thái | Nhiệt độ (°C) | Khối lượng riêng (kg/m3): Nước lỏng | 0 | 999,84; Nước lỏng | 4 | 999,97; Nước lỏng | 10 | 999,70; Nước lỏng | 20 | 998,20; Nước đá | 0 | 917,00]\n[Hình 1. Đồ thị đường biểu diễn sự phụ thuộc của khối lượng riêng của nước lỏng (trục tung, kg/m3, thang 0–1000) vào nhiệt độ (trục hoành, °C, 0–20); các điểm ở quanh 1000 kg/m3, cùng số liệu Bảng 1.]\nĐể khảo sát ảnh hưởng của áp suất và ma sát đến sự nóng chảy của băng, một nhóm nghiên cứu xây dựng bốn mô hình thí nghiệm giả định. Các mẫu băng có cùng nhiệt độ ban đầu, thành phần hóa học, kích thước và thời gian khảo sát. Áp suất tác dụng và trạng thái chuyển động của lưỡi kim loại được thay đổi theo từng mô hình.\n[Bảng 2. Khối lượng nước lỏng hình thành trong các mô hình thí nghiệm giả định — cột: Mô hình | Áp suất tác dụng (MPa) | Trạng thái lưỡi kim loại | Khối lượng băng chuyển thành nước lỏng (mg): P | 1 | Đứng yên | 2; Q | 5 | Đứng yên | 8; R | 1 | Chuyển động | 12; S | 5 | Chuyển động | 24]\n[Hình 2. Biểu đồ ảnh hưởng của áp suất và trạng thái chuyển động đến sự nóng chảy của băng, biểu diễn cùng số liệu Bảng 2 (P: 2 mg; Q: 8 mg; R: 12 mg; S: 24 mg).]\nÁp suất trung bình tác dụng lên một bề mặt được tính bằng p=F/S, trong đó F là độ lớn lực tác dụng vuông góc với bề mặt và S là diện tích tiếp xúc. Khối lượng riêng được tính bằng ρ=m/V. Các số liệu trong Bảng 2 và Hình 2 là giả định của ILP nhằm minh họa phương pháp khảo sát thực nghiệm.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP, riêng các giá trị khối lượng riêng trong Bảng 1 là các giá trị vật lí gần đúng. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong phạm vi nhiệt độ được khảo sát, nước lỏng có khối lượng riêng lớn nhất tại 4 °C.",
+    "Khi nước lỏng ở 4 °C được làm lạnh xuống 0 °C, khối lượng riêng của nước tiếp tục tăng.",
+    "Khi một khối nước đá nổi cân bằng trên mặt nước, độ lớn lực đẩy Archimedes bằng trọng lực của khối nước đá.",
+    "Việc nước đá có khối lượng riêng nhỏ hơn nước lỏng chứng minh rằng áp suất là yếu tố duy nhất quyết định sự đóng băng của hồ nước."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Một bình chứa 5,00 kg nước lỏng ở 0 °C được làm lạnh để toàn bộ nước chuyển thành nước đá ở 0 °C. Giả sử không có sự thất thoát khối lượng. Dựa vào Bảng 1, thể tích của khối nước sau khi đóng băng tăng thêm khoảng bao nhiêu so với thể tích ban đầu? Làm tròn đến hai chữ số thập phân.",
+   "code": "DRIVE50DE02KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — SỰ ĐÓNG BĂNG CỦA NƯỚC VÀ ẢNH HƯỞNG CỦA ÁP SUẤT, NHIỆT ĐỘ ĐẾN TRẠNG THÁI CỦA CHẤT\nNước là một hợp chất có nhiều tính chất đặc biệt do sự hình thành liên kết hydrogen giữa các phân tử H2O. Khi nước chuyển từ trạng thái lỏng sang trạng thái rắn trong điều kiện thông thường, các phân tử sắp xếp thành mạng tinh thể có cấu trúc tương đối rỗng. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước ở trạng thái lỏng và có thể nổi trên mặt nước. Nước tinh khiết ở áp suất khí quyển có khối lượng riêng lớn nhất tại nhiệt độ xấp xỉ 4 °C.\nVào mùa đông tại những khu vực có khí hậu lạnh, các hồ nước thường bắt đầu đóng băng từ bề mặt. Hai học sinh đưa ra những lập luận khác nhau để giải thích hiện tượng này, đồng thời thảo luận về sự hình thành lớp nước mỏng dưới lưỡi giày của vận động viên trượt băng.\nHọc sinh 1: Nhiệt độ nóng chảy của nước đá thông thường giảm nhẹ khi áp suất tăng. Do áp suất thủy tĩnh bên dưới mặt hồ lớn hơn áp suất tại bề mặt nên học sinh này cho rằng sự khác biệt về áp suất là nguyên nhân chính khiến nước đóng băng từ bề mặt. Đối với vận động viên trượt băng, trọng lực tác dụng lên diện tích tiếp xúc nhỏ của lưỡi giày tạo ra áp suất lớn, có thể góp phần làm giảm nhiệt độ nóng chảy của băng.\nHọc sinh 2: Nước đá có khối lượng riêng nhỏ hơn nước lỏng. Khi một khối băng ngập hoàn toàn trong nước, lực đẩy Archimedes có thể lớn hơn trọng lực của khối băng, khiến băng chuyển động lên trên. Khi băng nổi cân bằng trên mặt nước, lực đẩy Archimedes bằng trọng lực. Học sinh này cho rằng nhiệt sinh ra do ma sát giữa lưỡi giày và mặt băng có vai trò quan trọng đối với sự hình thành lớp nước mỏng.\nTrên thực tế, hiện tượng hồ đóng băng từ bề mặt còn liên quan đến sự trao đổi nhiệt với không khí, sự đối lưu và sự phụ thuộc của khối lượng riêng của nước vào nhiệt độ. Lớp nước mỏng trên bề mặt băng có thể hình thành do nhiều cơ chế, bao gồm cấu trúc bề mặt của băng, sự thay đổi áp suất và nhiệt sinh ra do ma sát. Vì vậy, cần tiến hành các thí nghiệm có đối chứng để đánh giá mức độ ảnh hưởng của từng yếu tố thay vì khẳng định chỉ có một nguyên nhân duy nhất.\n[Bảng 1. Khối lượng riêng gần đúng của nước tinh khiết và nước đá ở áp suất khí quyển — cột: Trạng thái | Nhiệt độ (°C) | Khối lượng riêng (kg/m3): Nước lỏng | 0 | 999,84; Nước lỏng | 4 | 999,97; Nước lỏng | 10 | 999,70; Nước lỏng | 20 | 998,20; Nước đá | 0 | 917,00]\n[Hình 1. Đồ thị đường biểu diễn sự phụ thuộc của khối lượng riêng của nước lỏng (trục tung, kg/m3, thang 0–1000) vào nhiệt độ (trục hoành, °C, 0–20); các điểm ở quanh 1000 kg/m3, cùng số liệu Bảng 1.]\nĐể khảo sát ảnh hưởng của áp suất và ma sát đến sự nóng chảy của băng, một nhóm nghiên cứu xây dựng bốn mô hình thí nghiệm giả định. Các mẫu băng có cùng nhiệt độ ban đầu, thành phần hóa học, kích thước và thời gian khảo sát. Áp suất tác dụng và trạng thái chuyển động của lưỡi kim loại được thay đổi theo từng mô hình.\n[Bảng 2. Khối lượng nước lỏng hình thành trong các mô hình thí nghiệm giả định — cột: Mô hình | Áp suất tác dụng (MPa) | Trạng thái lưỡi kim loại | Khối lượng băng chuyển thành nước lỏng (mg): P | 1 | Đứng yên | 2; Q | 5 | Đứng yên | 8; R | 1 | Chuyển động | 12; S | 5 | Chuyển động | 24]\n[Hình 2. Biểu đồ ảnh hưởng của áp suất và trạng thái chuyển động đến sự nóng chảy của băng, biểu diễn cùng số liệu Bảng 2 (P: 2 mg; Q: 8 mg; R: 12 mg; S: 24 mg).]\nÁp suất trung bình tác dụng lên một bề mặt được tính bằng p=F/S, trong đó F là độ lớn lực tác dụng vuông góc với bề mặt và S là diện tích tiếp xúc. Khối lượng riêng được tính bằng ρ=m/V. Các số liệu trong Bảng 2 và Hình 2 là giả định của ILP nhằm minh họa phương pháp khảo sát thực nghiệm.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP, riêng các giá trị khối lượng riêng trong Bảng 1 là các giá trị vật lí gần đúng. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,45 L."
+    },
+    {
+     "label": "B",
+     "text": "0,83 L."
+    },
+    {
+     "label": "C",
+     "text": "5,45 L."
+    },
+    {
+     "label": "D",
+     "text": "0,05 L."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu muốn xác định liệu việc tăng áp suất từ 1 MPa lên 5 MPa có làm tăng khối lượng băng nóng chảy khi lưỡi kim loại chuyển động hay không, đồng thời so sánh mức ảnh hưởng này với trường hợp lưỡi kim loại đứng yên. Căn cứ vào Bảng 2, kết luận nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE02KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — SỰ ĐÓNG BĂNG CỦA NƯỚC VÀ ẢNH HƯỞNG CỦA ÁP SUẤT, NHIỆT ĐỘ ĐẾN TRẠNG THÁI CỦA CHẤT\nNước là một hợp chất có nhiều tính chất đặc biệt do sự hình thành liên kết hydrogen giữa các phân tử H2O. Khi nước chuyển từ trạng thái lỏng sang trạng thái rắn trong điều kiện thông thường, các phân tử sắp xếp thành mạng tinh thể có cấu trúc tương đối rỗng. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước ở trạng thái lỏng và có thể nổi trên mặt nước. Nước tinh khiết ở áp suất khí quyển có khối lượng riêng lớn nhất tại nhiệt độ xấp xỉ 4 °C.\nVào mùa đông tại những khu vực có khí hậu lạnh, các hồ nước thường bắt đầu đóng băng từ bề mặt. Hai học sinh đưa ra những lập luận khác nhau để giải thích hiện tượng này, đồng thời thảo luận về sự hình thành lớp nước mỏng dưới lưỡi giày của vận động viên trượt băng.\nHọc sinh 1: Nhiệt độ nóng chảy của nước đá thông thường giảm nhẹ khi áp suất tăng. Do áp suất thủy tĩnh bên dưới mặt hồ lớn hơn áp suất tại bề mặt nên học sinh này cho rằng sự khác biệt về áp suất là nguyên nhân chính khiến nước đóng băng từ bề mặt. Đối với vận động viên trượt băng, trọng lực tác dụng lên diện tích tiếp xúc nhỏ của lưỡi giày tạo ra áp suất lớn, có thể góp phần làm giảm nhiệt độ nóng chảy của băng.\nHọc sinh 2: Nước đá có khối lượng riêng nhỏ hơn nước lỏng. Khi một khối băng ngập hoàn toàn trong nước, lực đẩy Archimedes có thể lớn hơn trọng lực của khối băng, khiến băng chuyển động lên trên. Khi băng nổi cân bằng trên mặt nước, lực đẩy Archimedes bằng trọng lực. Học sinh này cho rằng nhiệt sinh ra do ma sát giữa lưỡi giày và mặt băng có vai trò quan trọng đối với sự hình thành lớp nước mỏng.\nTrên thực tế, hiện tượng hồ đóng băng từ bề mặt còn liên quan đến sự trao đổi nhiệt với không khí, sự đối lưu và sự phụ thuộc của khối lượng riêng của nước vào nhiệt độ. Lớp nước mỏng trên bề mặt băng có thể hình thành do nhiều cơ chế, bao gồm cấu trúc bề mặt của băng, sự thay đổi áp suất và nhiệt sinh ra do ma sát. Vì vậy, cần tiến hành các thí nghiệm có đối chứng để đánh giá mức độ ảnh hưởng của từng yếu tố thay vì khẳng định chỉ có một nguyên nhân duy nhất.\n[Bảng 1. Khối lượng riêng gần đúng của nước tinh khiết và nước đá ở áp suất khí quyển — cột: Trạng thái | Nhiệt độ (°C) | Khối lượng riêng (kg/m3): Nước lỏng | 0 | 999,84; Nước lỏng | 4 | 999,97; Nước lỏng | 10 | 999,70; Nước lỏng | 20 | 998,20; Nước đá | 0 | 917,00]\n[Hình 1. Đồ thị đường biểu diễn sự phụ thuộc của khối lượng riêng của nước lỏng (trục tung, kg/m3, thang 0–1000) vào nhiệt độ (trục hoành, °C, 0–20); các điểm ở quanh 1000 kg/m3, cùng số liệu Bảng 1.]\nĐể khảo sát ảnh hưởng của áp suất và ma sát đến sự nóng chảy của băng, một nhóm nghiên cứu xây dựng bốn mô hình thí nghiệm giả định. Các mẫu băng có cùng nhiệt độ ban đầu, thành phần hóa học, kích thước và thời gian khảo sát. Áp suất tác dụng và trạng thái chuyển động của lưỡi kim loại được thay đổi theo từng mô hình.\n[Bảng 2. Khối lượng nước lỏng hình thành trong các mô hình thí nghiệm giả định — cột: Mô hình | Áp suất tác dụng (MPa) | Trạng thái lưỡi kim loại | Khối lượng băng chuyển thành nước lỏng (mg): P | 1 | Đứng yên | 2; Q | 5 | Đứng yên | 8; R | 1 | Chuyển động | 12; S | 5 | Chuyển động | 24]\n[Hình 2. Biểu đồ ảnh hưởng của áp suất và trạng thái chuyển động đến sự nóng chảy của băng, biểu diễn cùng số liệu Bảng 2 (P: 2 mg; Q: 8 mg; R: 12 mg; S: 24 mg).]\nÁp suất trung bình tác dụng lên một bề mặt được tính bằng p=F/S, trong đó F là độ lớn lực tác dụng vuông góc với bề mặt và S là diện tích tiếp xúc. Khối lượng riêng được tính bằng ρ=m/V. Các số liệu trong Bảng 2 và Hình 2 là giả định của ILP nhằm minh họa phương pháp khảo sát thực nghiệm.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP, riêng các giá trị khối lượng riêng trong Bảng 1 là các giá trị vật lí gần đúng. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khi lưỡi kim loại chuyển động, tăng áp suất làm khối lượng băng nóng chảy tăng 6 mg; khi đứng yên, mức tăng là 12 mg."
+    },
+    {
+     "label": "B",
+     "text": "Trong cả hai trường hợp, tăng áp suất đều làm khối lượng băng nóng chảy tăng đúng 6 mg."
+    },
+    {
+     "label": "C",
+     "text": "Khi lưỡi kim loại chuyển động, mức tăng là 12 mg, gấp hai lần mức tăng khi lưỡi kim loại đứng yên."
+    },
+    {
+     "label": "D",
+     "text": "Áp suất không ảnh hưởng đến khối lượng băng nóng chảy trong mô hình khảo sát."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Phương trình hóa học nào sau đây biểu diễn đúng phản ứng xảy ra giữa hydrogen và copper(II) oxide trong thí nghiệm 2?",
+   "code": "DRIVE50DE02KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP NƯỚC VÀ XÁC ĐỊNH THÀNH PHẦN HÓA HỌC BẰNG THÍ NGHIỆM\nViệc nghiên cứu thành phần hóa học của nước có ý nghĩa quan trọng trong quá trình phát triển Hóa học. Thông qua các thí nghiệm tổng hợp nước từ hydrogen và oxygen hoặc khử oxide kim loại bằng hydrogen, người ta có thể xác định mối quan hệ định lượng giữa các chất tham gia phản ứng và sản phẩm tạo thành.\nThí nghiệm 1: Một hệ thống thí nghiệm chuyên dụng được sử dụng để nghiên cứu phản ứng giữa hydrogen (H2) và oxygen (O2). Sau khi phản ứng xảy ra, hơi nước được làm lạnh để ngưng tụ. Thể tích các khí còn lại được xác định ở cùng nhiệt độ và áp suất với các khí ban đầu. Trong mô hình này, bỏ qua lượng hơi nước còn tồn tại trong pha khí, sự hòa tan khí vào nước và các phản ứng phụ.\nHỗn hợp hydrogen và oxygen có nguy cơ cháy nổ cao. Thí nghiệm chỉ được thực hiện trong hệ thống chuyên dụng bởi người có chuyên môn. Các câu hỏi dưới đây sử dụng dữ liệu mô phỏng để phân tích định lượng, không phải hướng dẫn thực hành.\n[Bảng 3. Thể tích hydrogen và oxygen trước và sau phản ứng trong sáu thử nghiệm — cột: Thử nghiệm | H2 ban đầu (mL) | O2 ban đầu (mL) | H2 sau phản ứng (mL) | O2 sau phản ứng (mL): 1 | 20 | 10 | 0 | 0; 2 | 20 | 20 | 0 | 10; 3 | 20 | 30 | 0 | 20; 4 | 10 | 20 | 0 | 15; 5 | 40 | 20 | 0 | 0; 6 | 50 | 20 | 10 | 0]\n[Hình 3. Biểu đồ so sánh thể tích hydrogen và oxygen bị tiêu thụ trong sáu thử nghiệm, suy từ Bảng 3 (H2 tiêu thụ: 20, 20, 20, 10, 40, 40 mL; O2 tiêu thụ: 10, 10, 10, 5, 20, 20 mL).]\nTheo định luật Avogadro, trong cùng điều kiện nhiệt độ và áp suất, các thể tích khí bằng nhau chứa cùng số phân tử nếu coi các khí là khí lí tưởng. Từ dữ liệu của sáu thử nghiệm, có thể xác định tỉ lệ thể tích hydrogen và oxygen thực sự tham gia phản ứng. Phương trình hóa học biểu diễn sự tổng hợp nước là: 2H2 + O2 → 2H2O.\nThí nghiệm 2: Hydrogen tham gia phản ứng với copper(II) oxide (CuO) trong một hệ thống chuyên dụng, tạo thành copper (Cu) và hơi nước theo phương trình H2 + CuO → Cu + H2O. Lượng hơi nước tạo thành được xác định thông qua sự tăng khối lượng của bộ phận chứa calcium chloride (CaCl2) khan có khả năng hút nước.\nSự giảm khối lượng của chất rắn trong bộ phận chứa CuO tương ứng với khối lượng oxygen bị tách khỏi CuO. Nếu CuO tinh khiết, phản ứng xảy ra hoàn toàn, hydrogen ban đầu không chứa hơi nước và toàn bộ nước tạo thành được giữ lại thì có thể xác định lượng CuO đã phản ứng dựa vào sự thay đổi khối lượng của các bộ phận.\nMột nhóm nghiên cứu xây dựng ba thử nghiệm giả định P, Q và R với cùng khối lượng CuO ban đầu. Thử nghiệm đối chứng T không sử dụng CuO nhưng vẫn được khảo sát trong các điều kiện tương ứng để xác định lượng hơi nước từ môi trường có thể làm tăng khối lượng của bộ phận chứa CaCl2.\n[Bảng 4. Kết quả cân khối lượng trong các thử nghiệm giả định — cột: Thử nghiệm | Khối lượng CuO ban đầu (g) | Độ giảm khối lượng chất rắn (g) | Độ tăng khối lượng bộ phận chứa CaCl2 (g): P | 4,00 | 0,80 | 0,94; Q | 4,00 | 0,64 | 0,76; R | 4,00 | 0,48 | 0,58; T | 0 | 0 | 0,04]\n[Hình 4. Biểu đồ so sánh độ giảm khối lượng chất rắn và độ tăng khối lượng bộ phận hấp thụ nước, biểu diễn cùng số liệu Bảng 4.]\nGiả sử lượng hơi nước từ môi trường được hấp thụ trong các thử nghiệm P, Q, R đều bằng lượng xác định trong thử nghiệm đối chứng T. Cho nguyên tử khối H=1; O=16; Cu=64; Ca=40; Cl=35,5. Các số liệu bổ sung trong Bảng 4 và Hình 4 là giả định của ILP.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "H2 + CuO → Cu + H2O."
+    },
+    {
+     "label": "B",
+     "text": "2H2 + O2 → 2H2O."
+    },
+    {
+     "label": "C",
+     "text": "Cu + H2O → CuO + H2."
+    },
+    {
+     "label": "D",
+     "text": "2CuO → 2Cu + O2."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào hai thí nghiệm được mô tả trong ngữ liệu, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE02KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP NƯỚC VÀ XÁC ĐỊNH THÀNH PHẦN HÓA HỌC BẰNG THÍ NGHIỆM\nViệc nghiên cứu thành phần hóa học của nước có ý nghĩa quan trọng trong quá trình phát triển Hóa học. Thông qua các thí nghiệm tổng hợp nước từ hydrogen và oxygen hoặc khử oxide kim loại bằng hydrogen, người ta có thể xác định mối quan hệ định lượng giữa các chất tham gia phản ứng và sản phẩm tạo thành.\nThí nghiệm 1: Một hệ thống thí nghiệm chuyên dụng được sử dụng để nghiên cứu phản ứng giữa hydrogen (H2) và oxygen (O2). Sau khi phản ứng xảy ra, hơi nước được làm lạnh để ngưng tụ. Thể tích các khí còn lại được xác định ở cùng nhiệt độ và áp suất với các khí ban đầu. Trong mô hình này, bỏ qua lượng hơi nước còn tồn tại trong pha khí, sự hòa tan khí vào nước và các phản ứng phụ.\nHỗn hợp hydrogen và oxygen có nguy cơ cháy nổ cao. Thí nghiệm chỉ được thực hiện trong hệ thống chuyên dụng bởi người có chuyên môn. Các câu hỏi dưới đây sử dụng dữ liệu mô phỏng để phân tích định lượng, không phải hướng dẫn thực hành.\n[Bảng 3. Thể tích hydrogen và oxygen trước và sau phản ứng trong sáu thử nghiệm — cột: Thử nghiệm | H2 ban đầu (mL) | O2 ban đầu (mL) | H2 sau phản ứng (mL) | O2 sau phản ứng (mL): 1 | 20 | 10 | 0 | 0; 2 | 20 | 20 | 0 | 10; 3 | 20 | 30 | 0 | 20; 4 | 10 | 20 | 0 | 15; 5 | 40 | 20 | 0 | 0; 6 | 50 | 20 | 10 | 0]\n[Hình 3. Biểu đồ so sánh thể tích hydrogen và oxygen bị tiêu thụ trong sáu thử nghiệm, suy từ Bảng 3 (H2 tiêu thụ: 20, 20, 20, 10, 40, 40 mL; O2 tiêu thụ: 10, 10, 10, 5, 20, 20 mL).]\nTheo định luật Avogadro, trong cùng điều kiện nhiệt độ và áp suất, các thể tích khí bằng nhau chứa cùng số phân tử nếu coi các khí là khí lí tưởng. Từ dữ liệu của sáu thử nghiệm, có thể xác định tỉ lệ thể tích hydrogen và oxygen thực sự tham gia phản ứng. Phương trình hóa học biểu diễn sự tổng hợp nước là: 2H2 + O2 → 2H2O.\nThí nghiệm 2: Hydrogen tham gia phản ứng với copper(II) oxide (CuO) trong một hệ thống chuyên dụng, tạo thành copper (Cu) và hơi nước theo phương trình H2 + CuO → Cu + H2O. Lượng hơi nước tạo thành được xác định thông qua sự tăng khối lượng của bộ phận chứa calcium chloride (CaCl2) khan có khả năng hút nước.\nSự giảm khối lượng của chất rắn trong bộ phận chứa CuO tương ứng với khối lượng oxygen bị tách khỏi CuO. Nếu CuO tinh khiết, phản ứng xảy ra hoàn toàn, hydrogen ban đầu không chứa hơi nước và toàn bộ nước tạo thành được giữ lại thì có thể xác định lượng CuO đã phản ứng dựa vào sự thay đổi khối lượng của các bộ phận.\nMột nhóm nghiên cứu xây dựng ba thử nghiệm giả định P, Q và R với cùng khối lượng CuO ban đầu. Thử nghiệm đối chứng T không sử dụng CuO nhưng vẫn được khảo sát trong các điều kiện tương ứng để xác định lượng hơi nước từ môi trường có thể làm tăng khối lượng của bộ phận chứa CaCl2.\n[Bảng 4. Kết quả cân khối lượng trong các thử nghiệm giả định — cột: Thử nghiệm | Khối lượng CuO ban đầu (g) | Độ giảm khối lượng chất rắn (g) | Độ tăng khối lượng bộ phận chứa CaCl2 (g): P | 4,00 | 0,80 | 0,94; Q | 4,00 | 0,64 | 0,76; R | 4,00 | 0,48 | 0,58; T | 0 | 0 | 0,04]\n[Hình 4. Biểu đồ so sánh độ giảm khối lượng chất rắn và độ tăng khối lượng bộ phận hấp thụ nước, biểu diễn cùng số liệu Bảng 4.]\nGiả sử lượng hơi nước từ môi trường được hấp thụ trong các thử nghiệm P, Q, R đều bằng lượng xác định trong thử nghiệm đối chứng T. Cho nguyên tử khối H=1; O=16; Cu=64; Ca=40; Cl=35,5. Các số liệu bổ sung trong Bảng 4 và Hình 4 là giả định của ILP.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong thử nghiệm 6 của Bảng 3, hydrogen là chất còn dư sau phản ứng.",
+    "Trong thí nghiệm 2, CaCl2 được sử dụng làm chất khử để chuyển CuO thành Cu.",
+    "Nếu mẫu CuO chứa tạp chất có khả năng phản ứng với H2 và tạo thành nước thì kết quả xác định lượng CuO đã phản ứng có thể bị sai lệch.",
+    "Khi xác định khối lượng nước tạo thành trong các thử nghiệm P, Q và R, không cần xét độ tăng khối lượng ghi nhận trong thử nghiệm đối chứng T."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, chất nào được sử dụng để giữ lại hơi nước tạo thành trong thí nghiệm hydrogen phản ứng với CuO?",
+   "code": "DRIVE50DE02KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP NƯỚC VÀ XÁC ĐỊNH THÀNH PHẦN HÓA HỌC BẰNG THÍ NGHIỆM\nViệc nghiên cứu thành phần hóa học của nước có ý nghĩa quan trọng trong quá trình phát triển Hóa học. Thông qua các thí nghiệm tổng hợp nước từ hydrogen và oxygen hoặc khử oxide kim loại bằng hydrogen, người ta có thể xác định mối quan hệ định lượng giữa các chất tham gia phản ứng và sản phẩm tạo thành.\nThí nghiệm 1: Một hệ thống thí nghiệm chuyên dụng được sử dụng để nghiên cứu phản ứng giữa hydrogen (H2) và oxygen (O2). Sau khi phản ứng xảy ra, hơi nước được làm lạnh để ngưng tụ. Thể tích các khí còn lại được xác định ở cùng nhiệt độ và áp suất với các khí ban đầu. Trong mô hình này, bỏ qua lượng hơi nước còn tồn tại trong pha khí, sự hòa tan khí vào nước và các phản ứng phụ.\nHỗn hợp hydrogen và oxygen có nguy cơ cháy nổ cao. Thí nghiệm chỉ được thực hiện trong hệ thống chuyên dụng bởi người có chuyên môn. Các câu hỏi dưới đây sử dụng dữ liệu mô phỏng để phân tích định lượng, không phải hướng dẫn thực hành.\n[Bảng 3. Thể tích hydrogen và oxygen trước và sau phản ứng trong sáu thử nghiệm — cột: Thử nghiệm | H2 ban đầu (mL) | O2 ban đầu (mL) | H2 sau phản ứng (mL) | O2 sau phản ứng (mL): 1 | 20 | 10 | 0 | 0; 2 | 20 | 20 | 0 | 10; 3 | 20 | 30 | 0 | 20; 4 | 10 | 20 | 0 | 15; 5 | 40 | 20 | 0 | 0; 6 | 50 | 20 | 10 | 0]\n[Hình 3. Biểu đồ so sánh thể tích hydrogen và oxygen bị tiêu thụ trong sáu thử nghiệm, suy từ Bảng 3 (H2 tiêu thụ: 20, 20, 20, 10, 40, 40 mL; O2 tiêu thụ: 10, 10, 10, 5, 20, 20 mL).]\nTheo định luật Avogadro, trong cùng điều kiện nhiệt độ và áp suất, các thể tích khí bằng nhau chứa cùng số phân tử nếu coi các khí là khí lí tưởng. Từ dữ liệu của sáu thử nghiệm, có thể xác định tỉ lệ thể tích hydrogen và oxygen thực sự tham gia phản ứng. Phương trình hóa học biểu diễn sự tổng hợp nước là: 2H2 + O2 → 2H2O.\nThí nghiệm 2: Hydrogen tham gia phản ứng với copper(II) oxide (CuO) trong một hệ thống chuyên dụng, tạo thành copper (Cu) và hơi nước theo phương trình H2 + CuO → Cu + H2O. Lượng hơi nước tạo thành được xác định thông qua sự tăng khối lượng của bộ phận chứa calcium chloride (CaCl2) khan có khả năng hút nước.\nSự giảm khối lượng của chất rắn trong bộ phận chứa CuO tương ứng với khối lượng oxygen bị tách khỏi CuO. Nếu CuO tinh khiết, phản ứng xảy ra hoàn toàn, hydrogen ban đầu không chứa hơi nước và toàn bộ nước tạo thành được giữ lại thì có thể xác định lượng CuO đã phản ứng dựa vào sự thay đổi khối lượng của các bộ phận.\nMột nhóm nghiên cứu xây dựng ba thử nghiệm giả định P, Q và R với cùng khối lượng CuO ban đầu. Thử nghiệm đối chứng T không sử dụng CuO nhưng vẫn được khảo sát trong các điều kiện tương ứng để xác định lượng hơi nước từ môi trường có thể làm tăng khối lượng của bộ phận chứa CaCl2.\n[Bảng 4. Kết quả cân khối lượng trong các thử nghiệm giả định — cột: Thử nghiệm | Khối lượng CuO ban đầu (g) | Độ giảm khối lượng chất rắn (g) | Độ tăng khối lượng bộ phận chứa CaCl2 (g): P | 4,00 | 0,80 | 0,94; Q | 4,00 | 0,64 | 0,76; R | 4,00 | 0,48 | 0,58; T | 0 | 0 | 0,04]\n[Hình 4. Biểu đồ so sánh độ giảm khối lượng chất rắn và độ tăng khối lượng bộ phận hấp thụ nước, biểu diễn cùng số liệu Bảng 4.]\nGiả sử lượng hơi nước từ môi trường được hấp thụ trong các thử nghiệm P, Q, R đều bằng lượng xác định trong thử nghiệm đối chứng T. Cho nguyên tử khối H=1; O=16; Cu=64; Ca=40; Cl=35,5. Các số liệu bổ sung trong Bảng 4 và Hình 4 là giả định của ILP.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cu."
+    },
+    {
+     "label": "B",
+     "text": "CaCl2 khan."
+    },
+    {
+     "label": "C",
+     "text": "CuO."
+    },
+    {
+     "label": "D",
+     "text": "H2."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét một mô hình phản ứng tổng hợp nước với thể tích ban đầu của H2 và O2 lần lượt là 70 mL và 50 mL. Giả sử phản ứng xảy ra hoàn toàn, nước tạo thành được tách khỏi pha khí và các thể tích được đo ở cùng nhiệt độ, áp suất. Sau phản ứng, thể tích khí O2 còn lại và phần trăm lượng O2 ban đầu đã phản ứng lần lượt bằng bao nhiêu?",
+   "code": "DRIVE50DE02KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP NƯỚC VÀ XÁC ĐỊNH THÀNH PHẦN HÓA HỌC BẰNG THÍ NGHIỆM\nViệc nghiên cứu thành phần hóa học của nước có ý nghĩa quan trọng trong quá trình phát triển Hóa học. Thông qua các thí nghiệm tổng hợp nước từ hydrogen và oxygen hoặc khử oxide kim loại bằng hydrogen, người ta có thể xác định mối quan hệ định lượng giữa các chất tham gia phản ứng và sản phẩm tạo thành.\nThí nghiệm 1: Một hệ thống thí nghiệm chuyên dụng được sử dụng để nghiên cứu phản ứng giữa hydrogen (H2) và oxygen (O2). Sau khi phản ứng xảy ra, hơi nước được làm lạnh để ngưng tụ. Thể tích các khí còn lại được xác định ở cùng nhiệt độ và áp suất với các khí ban đầu. Trong mô hình này, bỏ qua lượng hơi nước còn tồn tại trong pha khí, sự hòa tan khí vào nước và các phản ứng phụ.\nHỗn hợp hydrogen và oxygen có nguy cơ cháy nổ cao. Thí nghiệm chỉ được thực hiện trong hệ thống chuyên dụng bởi người có chuyên môn. Các câu hỏi dưới đây sử dụng dữ liệu mô phỏng để phân tích định lượng, không phải hướng dẫn thực hành.\n[Bảng 3. Thể tích hydrogen và oxygen trước và sau phản ứng trong sáu thử nghiệm — cột: Thử nghiệm | H2 ban đầu (mL) | O2 ban đầu (mL) | H2 sau phản ứng (mL) | O2 sau phản ứng (mL): 1 | 20 | 10 | 0 | 0; 2 | 20 | 20 | 0 | 10; 3 | 20 | 30 | 0 | 20; 4 | 10 | 20 | 0 | 15; 5 | 40 | 20 | 0 | 0; 6 | 50 | 20 | 10 | 0]\n[Hình 3. Biểu đồ so sánh thể tích hydrogen và oxygen bị tiêu thụ trong sáu thử nghiệm, suy từ Bảng 3 (H2 tiêu thụ: 20, 20, 20, 10, 40, 40 mL; O2 tiêu thụ: 10, 10, 10, 5, 20, 20 mL).]\nTheo định luật Avogadro, trong cùng điều kiện nhiệt độ và áp suất, các thể tích khí bằng nhau chứa cùng số phân tử nếu coi các khí là khí lí tưởng. Từ dữ liệu của sáu thử nghiệm, có thể xác định tỉ lệ thể tích hydrogen và oxygen thực sự tham gia phản ứng. Phương trình hóa học biểu diễn sự tổng hợp nước là: 2H2 + O2 → 2H2O.\nThí nghiệm 2: Hydrogen tham gia phản ứng với copper(II) oxide (CuO) trong một hệ thống chuyên dụng, tạo thành copper (Cu) và hơi nước theo phương trình H2 + CuO → Cu + H2O. Lượng hơi nước tạo thành được xác định thông qua sự tăng khối lượng của bộ phận chứa calcium chloride (CaCl2) khan có khả năng hút nước.\nSự giảm khối lượng của chất rắn trong bộ phận chứa CuO tương ứng với khối lượng oxygen bị tách khỏi CuO. Nếu CuO tinh khiết, phản ứng xảy ra hoàn toàn, hydrogen ban đầu không chứa hơi nước và toàn bộ nước tạo thành được giữ lại thì có thể xác định lượng CuO đã phản ứng dựa vào sự thay đổi khối lượng của các bộ phận.\nMột nhóm nghiên cứu xây dựng ba thử nghiệm giả định P, Q và R với cùng khối lượng CuO ban đầu. Thử nghiệm đối chứng T không sử dụng CuO nhưng vẫn được khảo sát trong các điều kiện tương ứng để xác định lượng hơi nước từ môi trường có thể làm tăng khối lượng của bộ phận chứa CaCl2.\n[Bảng 4. Kết quả cân khối lượng trong các thử nghiệm giả định — cột: Thử nghiệm | Khối lượng CuO ban đầu (g) | Độ giảm khối lượng chất rắn (g) | Độ tăng khối lượng bộ phận chứa CaCl2 (g): P | 4,00 | 0,80 | 0,94; Q | 4,00 | 0,64 | 0,76; R | 4,00 | 0,48 | 0,58; T | 0 | 0 | 0,04]\n[Hình 4. Biểu đồ so sánh độ giảm khối lượng chất rắn và độ tăng khối lượng bộ phận hấp thụ nước, biểu diễn cùng số liệu Bảng 4.]\nGiả sử lượng hơi nước từ môi trường được hấp thụ trong các thử nghiệm P, Q, R đều bằng lượng xác định trong thử nghiệm đối chứng T. Cho nguyên tử khối H=1; O=16; Cu=64; Ca=40; Cl=35,5. Các số liệu bổ sung trong Bảng 4 và Hình 4 là giả định của ILP.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "15 mL và 30%."
+    },
+    {
+     "label": "B",
+     "text": "35 mL và 70%."
+    },
+    {
+     "label": "C",
+     "text": "20 mL và 60%."
+    },
+    {
+     "label": "D",
+     "text": "15 mL và 70%."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "drag",
+   "text": "Xét thử nghiệm Q trong Bảng 4. Giả sử toàn bộ độ giảm khối lượng chất rắn do oxygen được tách khỏi CuO và nước tạo thành được giữ lại hoàn toàn trong bộ phận chứa CaCl2. Hãy kéo các thẻ giá trị số thích hợp vào ba chỗ trống để hoàn thiện kết quả phân tích. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Khối lượng nước thực sự tạo thành sau khi hiệu chỉnh sai lệch nền: [[1]].\n(2) Khối lượng CuO đã phản ứng, xác định từ lượng nước tạo thành: [[2]].\n(3) Phần trăm khối lượng CuO ban đầu đã phản ứng: [[3]].",
+   "code": "DRIVE50DE02KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP NƯỚC VÀ XÁC ĐỊNH THÀNH PHẦN HÓA HỌC BẰNG THÍ NGHIỆM\nViệc nghiên cứu thành phần hóa học của nước có ý nghĩa quan trọng trong quá trình phát triển Hóa học. Thông qua các thí nghiệm tổng hợp nước từ hydrogen và oxygen hoặc khử oxide kim loại bằng hydrogen, người ta có thể xác định mối quan hệ định lượng giữa các chất tham gia phản ứng và sản phẩm tạo thành.\nThí nghiệm 1: Một hệ thống thí nghiệm chuyên dụng được sử dụng để nghiên cứu phản ứng giữa hydrogen (H2) và oxygen (O2). Sau khi phản ứng xảy ra, hơi nước được làm lạnh để ngưng tụ. Thể tích các khí còn lại được xác định ở cùng nhiệt độ và áp suất với các khí ban đầu. Trong mô hình này, bỏ qua lượng hơi nước còn tồn tại trong pha khí, sự hòa tan khí vào nước và các phản ứng phụ.\nHỗn hợp hydrogen và oxygen có nguy cơ cháy nổ cao. Thí nghiệm chỉ được thực hiện trong hệ thống chuyên dụng bởi người có chuyên môn. Các câu hỏi dưới đây sử dụng dữ liệu mô phỏng để phân tích định lượng, không phải hướng dẫn thực hành.\n[Bảng 3. Thể tích hydrogen và oxygen trước và sau phản ứng trong sáu thử nghiệm — cột: Thử nghiệm | H2 ban đầu (mL) | O2 ban đầu (mL) | H2 sau phản ứng (mL) | O2 sau phản ứng (mL): 1 | 20 | 10 | 0 | 0; 2 | 20 | 20 | 0 | 10; 3 | 20 | 30 | 0 | 20; 4 | 10 | 20 | 0 | 15; 5 | 40 | 20 | 0 | 0; 6 | 50 | 20 | 10 | 0]\n[Hình 3. Biểu đồ so sánh thể tích hydrogen và oxygen bị tiêu thụ trong sáu thử nghiệm, suy từ Bảng 3 (H2 tiêu thụ: 20, 20, 20, 10, 40, 40 mL; O2 tiêu thụ: 10, 10, 10, 5, 20, 20 mL).]\nTheo định luật Avogadro, trong cùng điều kiện nhiệt độ và áp suất, các thể tích khí bằng nhau chứa cùng số phân tử nếu coi các khí là khí lí tưởng. Từ dữ liệu của sáu thử nghiệm, có thể xác định tỉ lệ thể tích hydrogen và oxygen thực sự tham gia phản ứng. Phương trình hóa học biểu diễn sự tổng hợp nước là: 2H2 + O2 → 2H2O.\nThí nghiệm 2: Hydrogen tham gia phản ứng với copper(II) oxide (CuO) trong một hệ thống chuyên dụng, tạo thành copper (Cu) và hơi nước theo phương trình H2 + CuO → Cu + H2O. Lượng hơi nước tạo thành được xác định thông qua sự tăng khối lượng của bộ phận chứa calcium chloride (CaCl2) khan có khả năng hút nước.\nSự giảm khối lượng của chất rắn trong bộ phận chứa CuO tương ứng với khối lượng oxygen bị tách khỏi CuO. Nếu CuO tinh khiết, phản ứng xảy ra hoàn toàn, hydrogen ban đầu không chứa hơi nước và toàn bộ nước tạo thành được giữ lại thì có thể xác định lượng CuO đã phản ứng dựa vào sự thay đổi khối lượng của các bộ phận.\nMột nhóm nghiên cứu xây dựng ba thử nghiệm giả định P, Q và R với cùng khối lượng CuO ban đầu. Thử nghiệm đối chứng T không sử dụng CuO nhưng vẫn được khảo sát trong các điều kiện tương ứng để xác định lượng hơi nước từ môi trường có thể làm tăng khối lượng của bộ phận chứa CaCl2.\n[Bảng 4. Kết quả cân khối lượng trong các thử nghiệm giả định — cột: Thử nghiệm | Khối lượng CuO ban đầu (g) | Độ giảm khối lượng chất rắn (g) | Độ tăng khối lượng bộ phận chứa CaCl2 (g): P | 4,00 | 0,80 | 0,94; Q | 4,00 | 0,64 | 0,76; R | 4,00 | 0,48 | 0,58; T | 0 | 0 | 0,04]\n[Hình 4. Biểu đồ so sánh độ giảm khối lượng chất rắn và độ tăng khối lượng bộ phận hấp thụ nước, biểu diễn cùng số liệu Bảng 4.]\nGiả sử lượng hơi nước từ môi trường được hấp thụ trong các thử nghiệm P, Q, R đều bằng lượng xác định trong thử nghiệm đối chứng T. Cho nguyên tử khối H=1; O=16; Cu=64; Ca=40; Cl=35,5. Các số liệu bổ sung trong Bảng 4 và Hình 4 là giả định của ILP.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "0,76 g",
+    "0,72 g",
+    "3,20 g",
+    "80%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, hai ion nào là nguyên nhân chính gây ra tính cứng của nước trong mô hình khảo sát?",
+   "code": "DRIVE50DE02KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — XỬ LÝ NƯỚC CỨNG VÀ TỐI ƯU HÓA QUÁ TRÌNH LÀM MỀM NƯỚC\nNgữ liệu 03 là nội dung bổ sung mới do ILP biên soạn nhằm hoàn thiện cấu trúc 15 câu của đề. Hai tệp PDF gốc chỉ có hai ngữ liệu và mười câu hỏi, không chứa ngữ liệu 03.\nNước tự nhiên có thể chứa nhiều ion hòa tan do quá trình tiếp xúc với đất đá và khoáng vật. Trong đó, các ion calcium (Ca2+) và magnesium (Mg2+) là những nguyên nhân chính gây ra tính cứng của nước. Nước cứng có thể làm giảm khả năng tạo bọt của xà phòng và gây tích tụ cặn khoáng trong các thiết bị gia nhiệt, đường ống dẫn nước và hệ thống trao đổi nhiệt.\nĐộ cứng tạm thời của nước thường liên quan đến sự hiện diện của các ion Ca2+, Mg2+ và hydrogen carbonate (HCO3−). Khi đun nóng, một phần các chất gây độ cứng tạm thời có thể chuyển thành kết tủa. Ví dụ, calcium hydrogen carbonate phân hủy theo phương trình Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O. Tuy nhiên, đun sôi không loại bỏ hiệu quả mọi thành phần gây độ cứng của nước.\nMột phương pháp làm mềm nước bằng hóa chất sử dụng sodium carbonate (Na2CO3) để cung cấp ion carbonate (CO3 2−). Trong mô hình đơn giản hóa, các ion Ca2+ và Mg2+ được loại bỏ thông qua phản ứng tạo kết tủa: Ca2+ + CO3 2− → CaCO3↓; Mg2+ + CO3 2− → MgCO3↓. Giả sử mỗi mol ion Ca2+ hoặc Mg2+ được loại bỏ tiêu thụ một mol ion CO3 2−, không xét các cân bằng phụ, sự tạo thành muối carbonate bazơ và độ tan của kết tủa.\nMột cơ sở nghiên cứu xây dựng mô hình xử lý 1000 L nước chứa Ca2+ và Mg2+ với nồng độ danh định lần lượt là 120 mg/L và 48 mg/L. Nồng độ thực tế của mỗi ion có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 5%. Các sai số được xét độc lập. Thể tích nước được coi là không đổi trong quá trình xử lý.\n[Bảng 5. Thành phần ion gây độ cứng trong nguồn nước của mô hình — cột: Ion | Nồng độ danh định (mg/L) | Khối lượng mol (g/mol): Ca2+ | 120 | 40; Mg2+ | 48 | 24]\nĐể đánh giá mức độ làm mềm nước, nhóm nghiên cứu sử dụng chỉ số độ cứng quy đổi D, biểu diễn bằng mg CaCO3 tương đương trên một lít nước. Chỉ số được xác định theo công thức D=100×(C1/40+C2/24), trong đó C1 và C2 lần lượt là nồng độ Ca2+ và Mg2+ tính bằng mg/L. Công thức này dựa trên việc mỗi mol ion Ca2+ hoặc Mg2+ được quy đổi tương ứng với một mol CaCO3.\nBốn phương án xử lý A, B, C và D được khảo sát. Hiệu suất loại bỏ của từng ion được tính bằng phần trăm lượng ion ban đầu được chuyển thành kết tủa và tách khỏi nước. Khối lượng hóa chất cấp vào được xác định dựa trên tổng lượng ion cần loại bỏ, độ tinh khiết của hóa chất và hệ số cấp dư k. Hệ số k bằng tỉ số giữa lượng Na2CO3 tinh khiết được cấp vào và lượng Na2CO3 tối thiểu cần thiết theo phương trình phản ứng.\n[Bảng 6. Thông số danh định của bốn phương án xử lý nước cứng — cột: Phương án | Hiệu suất loại Ca2+ (%) | Hiệu suất loại Mg2+ (%) | Độ tinh khiết Na2CO3 (%) | Hệ số cấp dư k | Chi phí (đơn vị): A | 70 | 60 | 95 | 1,10 | 4; B | 90 | 85 | 90 | 1,05 | 6; C | 95 | 95 | 80 | 1,20 | 8; D | 85 | 75 | 98 | 1,10 | 5]\n[Hình 5. Biểu đồ so sánh hiệu suất loại bỏ calcium và magnesium trong bốn phương án, biểu diễn cùng số liệu Bảng 6.]\nTrong quá trình vận hành, hiệu suất loại bỏ của mỗi ion có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm. Hiệu suất không vượt quá giá trị danh định. Độ tinh khiết của hóa chất, hệ số cấp dư và chi phí được coi là chính xác. Khi đánh giá độ cứng còn lại lớn nhất, sử dụng nồng độ ion ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Khi tính lượng hóa chất tối đa cần chuẩn bị, sử dụng nồng độ ion ban đầu lớn nhất và hiệu suất loại bỏ danh định để bảo đảm đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất.\nKhối lượng Na2CO3 thương phẩm cần cấp bằng tổng số mol ion Ca2+ và Mg2+ dự kiến được loại bỏ nhân với khối lượng mol Na2CO3, nhân hệ số cấp dư rồi chia cho độ tinh khiết của hóa chất biểu diễn dưới dạng số thập phân. Cho Na=23; C=12; O=16; Ca=40; Mg=24. Toàn bộ thông số khảo sát, sai số, chi phí và giới hạn lựa chọn là giả định của ILP, không phải tiêu chuẩn chất lượng nước sinh hoạt.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ca2+ và Mg2+."
+    },
+    {
+     "label": "B",
+     "text": "Na+ và Cl−."
+    },
+    {
+     "label": "C",
+     "text": "H+ và OH−."
+    },
+    {
+     "label": "D",
+     "text": "CO3 2− và HCO3−."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Bỏ qua sai số, sử dụng phương án D để xử lý 1000 L nước có thành phần danh định trong Bảng 5. Giả sử hiệu suất loại bỏ của từng ion đúng bằng giá trị trong Bảng 6 và thể tích nước không đổi. Chỉ số độ cứng quy đổi D của nước sau xử lý bằng bao nhiêu?",
+   "code": "DRIVE50DE02KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — XỬ LÝ NƯỚC CỨNG VÀ TỐI ƯU HÓA QUÁ TRÌNH LÀM MỀM NƯỚC\nNgữ liệu 03 là nội dung bổ sung mới do ILP biên soạn nhằm hoàn thiện cấu trúc 15 câu của đề. Hai tệp PDF gốc chỉ có hai ngữ liệu và mười câu hỏi, không chứa ngữ liệu 03.\nNước tự nhiên có thể chứa nhiều ion hòa tan do quá trình tiếp xúc với đất đá và khoáng vật. Trong đó, các ion calcium (Ca2+) và magnesium (Mg2+) là những nguyên nhân chính gây ra tính cứng của nước. Nước cứng có thể làm giảm khả năng tạo bọt của xà phòng và gây tích tụ cặn khoáng trong các thiết bị gia nhiệt, đường ống dẫn nước và hệ thống trao đổi nhiệt.\nĐộ cứng tạm thời của nước thường liên quan đến sự hiện diện của các ion Ca2+, Mg2+ và hydrogen carbonate (HCO3−). Khi đun nóng, một phần các chất gây độ cứng tạm thời có thể chuyển thành kết tủa. Ví dụ, calcium hydrogen carbonate phân hủy theo phương trình Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O. Tuy nhiên, đun sôi không loại bỏ hiệu quả mọi thành phần gây độ cứng của nước.\nMột phương pháp làm mềm nước bằng hóa chất sử dụng sodium carbonate (Na2CO3) để cung cấp ion carbonate (CO3 2−). Trong mô hình đơn giản hóa, các ion Ca2+ và Mg2+ được loại bỏ thông qua phản ứng tạo kết tủa: Ca2+ + CO3 2− → CaCO3↓; Mg2+ + CO3 2− → MgCO3↓. Giả sử mỗi mol ion Ca2+ hoặc Mg2+ được loại bỏ tiêu thụ một mol ion CO3 2−, không xét các cân bằng phụ, sự tạo thành muối carbonate bazơ và độ tan của kết tủa.\nMột cơ sở nghiên cứu xây dựng mô hình xử lý 1000 L nước chứa Ca2+ và Mg2+ với nồng độ danh định lần lượt là 120 mg/L và 48 mg/L. Nồng độ thực tế của mỗi ion có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 5%. Các sai số được xét độc lập. Thể tích nước được coi là không đổi trong quá trình xử lý.\n[Bảng 5. Thành phần ion gây độ cứng trong nguồn nước của mô hình — cột: Ion | Nồng độ danh định (mg/L) | Khối lượng mol (g/mol): Ca2+ | 120 | 40; Mg2+ | 48 | 24]\nĐể đánh giá mức độ làm mềm nước, nhóm nghiên cứu sử dụng chỉ số độ cứng quy đổi D, biểu diễn bằng mg CaCO3 tương đương trên một lít nước. Chỉ số được xác định theo công thức D=100×(C1/40+C2/24), trong đó C1 và C2 lần lượt là nồng độ Ca2+ và Mg2+ tính bằng mg/L. Công thức này dựa trên việc mỗi mol ion Ca2+ hoặc Mg2+ được quy đổi tương ứng với một mol CaCO3.\nBốn phương án xử lý A, B, C và D được khảo sát. Hiệu suất loại bỏ của từng ion được tính bằng phần trăm lượng ion ban đầu được chuyển thành kết tủa và tách khỏi nước. Khối lượng hóa chất cấp vào được xác định dựa trên tổng lượng ion cần loại bỏ, độ tinh khiết của hóa chất và hệ số cấp dư k. Hệ số k bằng tỉ số giữa lượng Na2CO3 tinh khiết được cấp vào và lượng Na2CO3 tối thiểu cần thiết theo phương trình phản ứng.\n[Bảng 6. Thông số danh định của bốn phương án xử lý nước cứng — cột: Phương án | Hiệu suất loại Ca2+ (%) | Hiệu suất loại Mg2+ (%) | Độ tinh khiết Na2CO3 (%) | Hệ số cấp dư k | Chi phí (đơn vị): A | 70 | 60 | 95 | 1,10 | 4; B | 90 | 85 | 90 | 1,05 | 6; C | 95 | 95 | 80 | 1,20 | 8; D | 85 | 75 | 98 | 1,10 | 5]\n[Hình 5. Biểu đồ so sánh hiệu suất loại bỏ calcium và magnesium trong bốn phương án, biểu diễn cùng số liệu Bảng 6.]\nTrong quá trình vận hành, hiệu suất loại bỏ của mỗi ion có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm. Hiệu suất không vượt quá giá trị danh định. Độ tinh khiết của hóa chất, hệ số cấp dư và chi phí được coi là chính xác. Khi đánh giá độ cứng còn lại lớn nhất, sử dụng nồng độ ion ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Khi tính lượng hóa chất tối đa cần chuẩn bị, sử dụng nồng độ ion ban đầu lớn nhất và hiệu suất loại bỏ danh định để bảo đảm đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất.\nKhối lượng Na2CO3 thương phẩm cần cấp bằng tổng số mol ion Ca2+ và Mg2+ dự kiến được loại bỏ nhân với khối lượng mol Na2CO3, nhân hệ số cấp dư rồi chia cho độ tinh khiết của hóa chất biểu diễn dưới dạng số thập phân. Cho Na=23; C=12; O=16; Ca=40; Mg=24. Toàn bộ thông số khảo sát, sai số, chi phí và giới hạn lựa chọn là giả định của ILP, không phải tiêu chuẩn chất lượng nước sinh hoạt.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "500 mg/L."
+    },
+    {
+     "label": "B",
+     "text": "405 mg/L."
+    },
+    {
+     "label": "C",
+     "text": "95 mg/L."
+    },
+    {
+     "label": "D",
+     "text": "30 mg/L."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm nghiên cứu đánh giá phương án B trong Bảng 6 đối với 1000 L nước. Khi tính độ cứng còn lại lớn nhất, nhóm sử dụng nồng độ ban đầu của mỗi ion cao hơn giá trị danh định 5% và hiệu suất loại bỏ thấp hơn giá trị danh định 3 điểm phần trăm. Giả sử các điều kiện bất lợi có thể xảy ra đồng thời. Khi tính lượng hóa chất tối đa cần chuẩn bị, nhóm sử dụng nồng độ ban đầu lớn nhất và hiệu suất loại bỏ danh định theo quy ước trong ngữ liệu. Hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE02KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — XỬ LÝ NƯỚC CỨNG VÀ TỐI ƯU HÓA QUÁ TRÌNH LÀM MỀM NƯỚC\nNgữ liệu 03 là nội dung bổ sung mới do ILP biên soạn nhằm hoàn thiện cấu trúc 15 câu của đề. Hai tệp PDF gốc chỉ có hai ngữ liệu và mười câu hỏi, không chứa ngữ liệu 03.\nNước tự nhiên có thể chứa nhiều ion hòa tan do quá trình tiếp xúc với đất đá và khoáng vật. Trong đó, các ion calcium (Ca2+) và magnesium (Mg2+) là những nguyên nhân chính gây ra tính cứng của nước. Nước cứng có thể làm giảm khả năng tạo bọt của xà phòng và gây tích tụ cặn khoáng trong các thiết bị gia nhiệt, đường ống dẫn nước và hệ thống trao đổi nhiệt.\nĐộ cứng tạm thời của nước thường liên quan đến sự hiện diện của các ion Ca2+, Mg2+ và hydrogen carbonate (HCO3−). Khi đun nóng, một phần các chất gây độ cứng tạm thời có thể chuyển thành kết tủa. Ví dụ, calcium hydrogen carbonate phân hủy theo phương trình Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O. Tuy nhiên, đun sôi không loại bỏ hiệu quả mọi thành phần gây độ cứng của nước.\nMột phương pháp làm mềm nước bằng hóa chất sử dụng sodium carbonate (Na2CO3) để cung cấp ion carbonate (CO3 2−). Trong mô hình đơn giản hóa, các ion Ca2+ và Mg2+ được loại bỏ thông qua phản ứng tạo kết tủa: Ca2+ + CO3 2− → CaCO3↓; Mg2+ + CO3 2− → MgCO3↓. Giả sử mỗi mol ion Ca2+ hoặc Mg2+ được loại bỏ tiêu thụ một mol ion CO3 2−, không xét các cân bằng phụ, sự tạo thành muối carbonate bazơ và độ tan của kết tủa.\nMột cơ sở nghiên cứu xây dựng mô hình xử lý 1000 L nước chứa Ca2+ và Mg2+ với nồng độ danh định lần lượt là 120 mg/L và 48 mg/L. Nồng độ thực tế của mỗi ion có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 5%. Các sai số được xét độc lập. Thể tích nước được coi là không đổi trong quá trình xử lý.\n[Bảng 5. Thành phần ion gây độ cứng trong nguồn nước của mô hình — cột: Ion | Nồng độ danh định (mg/L) | Khối lượng mol (g/mol): Ca2+ | 120 | 40; Mg2+ | 48 | 24]\nĐể đánh giá mức độ làm mềm nước, nhóm nghiên cứu sử dụng chỉ số độ cứng quy đổi D, biểu diễn bằng mg CaCO3 tương đương trên một lít nước. Chỉ số được xác định theo công thức D=100×(C1/40+C2/24), trong đó C1 và C2 lần lượt là nồng độ Ca2+ và Mg2+ tính bằng mg/L. Công thức này dựa trên việc mỗi mol ion Ca2+ hoặc Mg2+ được quy đổi tương ứng với một mol CaCO3.\nBốn phương án xử lý A, B, C và D được khảo sát. Hiệu suất loại bỏ của từng ion được tính bằng phần trăm lượng ion ban đầu được chuyển thành kết tủa và tách khỏi nước. Khối lượng hóa chất cấp vào được xác định dựa trên tổng lượng ion cần loại bỏ, độ tinh khiết của hóa chất và hệ số cấp dư k. Hệ số k bằng tỉ số giữa lượng Na2CO3 tinh khiết được cấp vào và lượng Na2CO3 tối thiểu cần thiết theo phương trình phản ứng.\n[Bảng 6. Thông số danh định của bốn phương án xử lý nước cứng — cột: Phương án | Hiệu suất loại Ca2+ (%) | Hiệu suất loại Mg2+ (%) | Độ tinh khiết Na2CO3 (%) | Hệ số cấp dư k | Chi phí (đơn vị): A | 70 | 60 | 95 | 1,10 | 4; B | 90 | 85 | 90 | 1,05 | 6; C | 95 | 95 | 80 | 1,20 | 8; D | 85 | 75 | 98 | 1,10 | 5]\n[Hình 5. Biểu đồ so sánh hiệu suất loại bỏ calcium và magnesium trong bốn phương án, biểu diễn cùng số liệu Bảng 6.]\nTrong quá trình vận hành, hiệu suất loại bỏ của mỗi ion có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm. Hiệu suất không vượt quá giá trị danh định. Độ tinh khiết của hóa chất, hệ số cấp dư và chi phí được coi là chính xác. Khi đánh giá độ cứng còn lại lớn nhất, sử dụng nồng độ ion ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Khi tính lượng hóa chất tối đa cần chuẩn bị, sử dụng nồng độ ion ban đầu lớn nhất và hiệu suất loại bỏ danh định để bảo đảm đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất.\nKhối lượng Na2CO3 thương phẩm cần cấp bằng tổng số mol ion Ca2+ và Mg2+ dự kiến được loại bỏ nhân với khối lượng mol Na2CO3, nhân hệ số cấp dư rồi chia cho độ tinh khiết của hóa chất biểu diễn dưới dạng số thập phân. Cho Na=23; C=12; O=16; Ca=40; Mg=24. Toàn bộ thông số khảo sát, sai số, chi phí và giới hạn lựa chọn là giả định của ILP, không phải tiêu chuẩn chất lượng nước sinh hoạt.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Trong trường hợp nồng độ ban đầu lớn nhất, tổng số mol Ca2+ và Mg2+ có trong 1000 L nước bằng 5,25 mol.",
+    "Chỉ số độ cứng quy đổi lớn nhất của nước sau xử lý bằng 63 mg/L.",
+    "Trong trường hợp nồng độ ban đầu lớn nhất và hiệu suất loại bỏ nhỏ nhất, tổng khối lượng kết tủa CaCO3 và MgCO3 tạo thành bằng 418,698 g.",
+    "Để chuẩn bị đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất, cơ sở chỉ cần 489,72 g Na2CO3 thương phẩm."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Một hệ thống xử lý 1000 L nước có thành phần danh định trong Bảng 5 bằng hai giai đoạn liên tiếp. Giai đoạn thứ nhất sử dụng phương án A, giai đoạn thứ hai sử dụng phương án B để tiếp tục xử lý toàn bộ lượng ion còn lại sau giai đoạn thứ nhất. Xét trường hợp nồng độ ban đầu của cả hai ion cao hơn giá trị danh định 5% và hiệu suất loại bỏ ở mỗi giai đoạn thấp hơn giá trị tương ứng trong Bảng 6 đúng 3 điểm phần trăm. Giả sử hiệu suất của mỗi giai đoạn được áp dụng trên lượng ion có mặt ở đầu giai đoạn đó; toàn bộ kết tủa được tách ra trước khi chuyển sang giai đoạn tiếp theo; lượng Na2CO3 dư ở giai đoạn trước không được tái sử dụng. Khối lượng hóa chất thương phẩm ở mỗi giai đoạn được tính từ lượng ion thực tế được loại bỏ trong giai đoạn đó, có xét hệ số cấp dư và độ tinh khiết tương ứng. Thể tích nước không đổi. Chỉ số độ cứng quy đổi cuối cùng và tổng khối lượng Na2CO3 thương phẩm sử dụng trong hai giai đoạn lần lượt gần nhất với cặp giá trị nào?",
+   "code": "DRIVE50DE02KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — XỬ LÝ NƯỚC CỨNG VÀ TỐI ƯU HÓA QUÁ TRÌNH LÀM MỀM NƯỚC\nNgữ liệu 03 là nội dung bổ sung mới do ILP biên soạn nhằm hoàn thiện cấu trúc 15 câu của đề. Hai tệp PDF gốc chỉ có hai ngữ liệu và mười câu hỏi, không chứa ngữ liệu 03.\nNước tự nhiên có thể chứa nhiều ion hòa tan do quá trình tiếp xúc với đất đá và khoáng vật. Trong đó, các ion calcium (Ca2+) và magnesium (Mg2+) là những nguyên nhân chính gây ra tính cứng của nước. Nước cứng có thể làm giảm khả năng tạo bọt của xà phòng và gây tích tụ cặn khoáng trong các thiết bị gia nhiệt, đường ống dẫn nước và hệ thống trao đổi nhiệt.\nĐộ cứng tạm thời của nước thường liên quan đến sự hiện diện của các ion Ca2+, Mg2+ và hydrogen carbonate (HCO3−). Khi đun nóng, một phần các chất gây độ cứng tạm thời có thể chuyển thành kết tủa. Ví dụ, calcium hydrogen carbonate phân hủy theo phương trình Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O. Tuy nhiên, đun sôi không loại bỏ hiệu quả mọi thành phần gây độ cứng của nước.\nMột phương pháp làm mềm nước bằng hóa chất sử dụng sodium carbonate (Na2CO3) để cung cấp ion carbonate (CO3 2−). Trong mô hình đơn giản hóa, các ion Ca2+ và Mg2+ được loại bỏ thông qua phản ứng tạo kết tủa: Ca2+ + CO3 2− → CaCO3↓; Mg2+ + CO3 2− → MgCO3↓. Giả sử mỗi mol ion Ca2+ hoặc Mg2+ được loại bỏ tiêu thụ một mol ion CO3 2−, không xét các cân bằng phụ, sự tạo thành muối carbonate bazơ và độ tan của kết tủa.\nMột cơ sở nghiên cứu xây dựng mô hình xử lý 1000 L nước chứa Ca2+ và Mg2+ với nồng độ danh định lần lượt là 120 mg/L và 48 mg/L. Nồng độ thực tế của mỗi ion có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 5%. Các sai số được xét độc lập. Thể tích nước được coi là không đổi trong quá trình xử lý.\n[Bảng 5. Thành phần ion gây độ cứng trong nguồn nước của mô hình — cột: Ion | Nồng độ danh định (mg/L) | Khối lượng mol (g/mol): Ca2+ | 120 | 40; Mg2+ | 48 | 24]\nĐể đánh giá mức độ làm mềm nước, nhóm nghiên cứu sử dụng chỉ số độ cứng quy đổi D, biểu diễn bằng mg CaCO3 tương đương trên một lít nước. Chỉ số được xác định theo công thức D=100×(C1/40+C2/24), trong đó C1 và C2 lần lượt là nồng độ Ca2+ và Mg2+ tính bằng mg/L. Công thức này dựa trên việc mỗi mol ion Ca2+ hoặc Mg2+ được quy đổi tương ứng với một mol CaCO3.\nBốn phương án xử lý A, B, C và D được khảo sát. Hiệu suất loại bỏ của từng ion được tính bằng phần trăm lượng ion ban đầu được chuyển thành kết tủa và tách khỏi nước. Khối lượng hóa chất cấp vào được xác định dựa trên tổng lượng ion cần loại bỏ, độ tinh khiết của hóa chất và hệ số cấp dư k. Hệ số k bằng tỉ số giữa lượng Na2CO3 tinh khiết được cấp vào và lượng Na2CO3 tối thiểu cần thiết theo phương trình phản ứng.\n[Bảng 6. Thông số danh định của bốn phương án xử lý nước cứng — cột: Phương án | Hiệu suất loại Ca2+ (%) | Hiệu suất loại Mg2+ (%) | Độ tinh khiết Na2CO3 (%) | Hệ số cấp dư k | Chi phí (đơn vị): A | 70 | 60 | 95 | 1,10 | 4; B | 90 | 85 | 90 | 1,05 | 6; C | 95 | 95 | 80 | 1,20 | 8; D | 85 | 75 | 98 | 1,10 | 5]\n[Hình 5. Biểu đồ so sánh hiệu suất loại bỏ calcium và magnesium trong bốn phương án, biểu diễn cùng số liệu Bảng 6.]\nTrong quá trình vận hành, hiệu suất loại bỏ của mỗi ion có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm. Hiệu suất không vượt quá giá trị danh định. Độ tinh khiết của hóa chất, hệ số cấp dư và chi phí được coi là chính xác. Khi đánh giá độ cứng còn lại lớn nhất, sử dụng nồng độ ion ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Khi tính lượng hóa chất tối đa cần chuẩn bị, sử dụng nồng độ ion ban đầu lớn nhất và hiệu suất loại bỏ danh định để bảo đảm đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất.\nKhối lượng Na2CO3 thương phẩm cần cấp bằng tổng số mol ion Ca2+ và Mg2+ dự kiến được loại bỏ nhân với khối lượng mol Na2CO3, nhân hệ số cấp dư rồi chia cho độ tinh khiết của hóa chất biểu diễn dưới dạng số thập phân. Cho Na=23; C=12; O=16; Ca=40; Mg=24. Toàn bộ thông số khảo sát, sai số, chi phí và giới hạn lựa chọn là giả định của ILP, không phải tiêu chuẩn chất lượng nước sinh hoạt.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "29,77 mg/L và 524,94 g."
+    },
+    {
+     "label": "B",
+     "text": "29,77 mg/L và 578,75 g."
+    },
+    {
+     "label": "C",
+     "text": "78,75 mg/L và 571,34 g."
+    },
+    {
+     "label": "D",
+     "text": "29,77 mg/L và 498,45 g."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn phương án A, B, C và D ở Bảng 6 để xử lý 1000 L nước có thành phần trong Bảng 5. Các sai số về nồng độ và hiệu suất được xét theo quy định của ngữ liệu. Để bảo đảm vận hành, cơ sở phải chuẩn bị lượng hóa chất thương phẩm đủ cho trường hợp nồng độ ban đầu và lượng ion được loại bỏ cùng đạt giá trị lớn nhất. Khi đánh giá chất lượng nước sau xử lý, phải sử dụng nồng độ ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Phương án được chọn phải đồng thời bảo đảm: chỉ số độ cứng quy đổi lớn nhất không vượt quá 90 mg/L; nồng độ Mg2+ còn lại lớn nhất không vượt quá 10 mg/L; khối lượng Na2CO3 thương phẩm tối đa cần chuẩn bị không vượt quá 600 g; chi phí không vượt quá 7 đơn vị; lượng độ cứng quy đổi được loại bỏ nhỏ nhất trên mỗi gam hóa chất tối đa cần chuẩn bị không nhỏ hơn 0,70 g CaCO3 tương đương/g hóa chất. Đối với chỉ số hiệu quả cuối cùng, tính lượng độ cứng được loại bỏ nhỏ nhất khi nồng độ ban đầu của hai ion thấp hơn danh định 5% và hiệu suất loại bỏ thấp hơn danh định 3 điểm phần trăm, rồi chia cho khối lượng hóa chất tối đa cần chuẩn bị. Các trường hợp cực trị được đánh giá riêng và không làm tròn kết quả trung gian. Phương án nào đáp ứng đầy đủ cả năm yêu cầu?",
+   "code": "DRIVE50DE02KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — XỬ LÝ NƯỚC CỨNG VÀ TỐI ƯU HÓA QUÁ TRÌNH LÀM MỀM NƯỚC\nNgữ liệu 03 là nội dung bổ sung mới do ILP biên soạn nhằm hoàn thiện cấu trúc 15 câu của đề. Hai tệp PDF gốc chỉ có hai ngữ liệu và mười câu hỏi, không chứa ngữ liệu 03.\nNước tự nhiên có thể chứa nhiều ion hòa tan do quá trình tiếp xúc với đất đá và khoáng vật. Trong đó, các ion calcium (Ca2+) và magnesium (Mg2+) là những nguyên nhân chính gây ra tính cứng của nước. Nước cứng có thể làm giảm khả năng tạo bọt của xà phòng và gây tích tụ cặn khoáng trong các thiết bị gia nhiệt, đường ống dẫn nước và hệ thống trao đổi nhiệt.\nĐộ cứng tạm thời của nước thường liên quan đến sự hiện diện của các ion Ca2+, Mg2+ và hydrogen carbonate (HCO3−). Khi đun nóng, một phần các chất gây độ cứng tạm thời có thể chuyển thành kết tủa. Ví dụ, calcium hydrogen carbonate phân hủy theo phương trình Ca(HCO3)2 → CaCO3↓ + CO2↑ + H2O. Tuy nhiên, đun sôi không loại bỏ hiệu quả mọi thành phần gây độ cứng của nước.\nMột phương pháp làm mềm nước bằng hóa chất sử dụng sodium carbonate (Na2CO3) để cung cấp ion carbonate (CO3 2−). Trong mô hình đơn giản hóa, các ion Ca2+ và Mg2+ được loại bỏ thông qua phản ứng tạo kết tủa: Ca2+ + CO3 2− → CaCO3↓; Mg2+ + CO3 2− → MgCO3↓. Giả sử mỗi mol ion Ca2+ hoặc Mg2+ được loại bỏ tiêu thụ một mol ion CO3 2−, không xét các cân bằng phụ, sự tạo thành muối carbonate bazơ và độ tan của kết tủa.\nMột cơ sở nghiên cứu xây dựng mô hình xử lý 1000 L nước chứa Ca2+ và Mg2+ với nồng độ danh định lần lượt là 120 mg/L và 48 mg/L. Nồng độ thực tế của mỗi ion có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 5%. Các sai số được xét độc lập. Thể tích nước được coi là không đổi trong quá trình xử lý.\n[Bảng 5. Thành phần ion gây độ cứng trong nguồn nước của mô hình — cột: Ion | Nồng độ danh định (mg/L) | Khối lượng mol (g/mol): Ca2+ | 120 | 40; Mg2+ | 48 | 24]\nĐể đánh giá mức độ làm mềm nước, nhóm nghiên cứu sử dụng chỉ số độ cứng quy đổi D, biểu diễn bằng mg CaCO3 tương đương trên một lít nước. Chỉ số được xác định theo công thức D=100×(C1/40+C2/24), trong đó C1 và C2 lần lượt là nồng độ Ca2+ và Mg2+ tính bằng mg/L. Công thức này dựa trên việc mỗi mol ion Ca2+ hoặc Mg2+ được quy đổi tương ứng với một mol CaCO3.\nBốn phương án xử lý A, B, C và D được khảo sát. Hiệu suất loại bỏ của từng ion được tính bằng phần trăm lượng ion ban đầu được chuyển thành kết tủa và tách khỏi nước. Khối lượng hóa chất cấp vào được xác định dựa trên tổng lượng ion cần loại bỏ, độ tinh khiết của hóa chất và hệ số cấp dư k. Hệ số k bằng tỉ số giữa lượng Na2CO3 tinh khiết được cấp vào và lượng Na2CO3 tối thiểu cần thiết theo phương trình phản ứng.\n[Bảng 6. Thông số danh định của bốn phương án xử lý nước cứng — cột: Phương án | Hiệu suất loại Ca2+ (%) | Hiệu suất loại Mg2+ (%) | Độ tinh khiết Na2CO3 (%) | Hệ số cấp dư k | Chi phí (đơn vị): A | 70 | 60 | 95 | 1,10 | 4; B | 90 | 85 | 90 | 1,05 | 6; C | 95 | 95 | 80 | 1,20 | 8; D | 85 | 75 | 98 | 1,10 | 5]\n[Hình 5. Biểu đồ so sánh hiệu suất loại bỏ calcium và magnesium trong bốn phương án, biểu diễn cùng số liệu Bảng 6.]\nTrong quá trình vận hành, hiệu suất loại bỏ của mỗi ion có thể thấp hơn giá trị danh định tối đa 3 điểm phần trăm. Hiệu suất không vượt quá giá trị danh định. Độ tinh khiết của hóa chất, hệ số cấp dư và chi phí được coi là chính xác. Khi đánh giá độ cứng còn lại lớn nhất, sử dụng nồng độ ion ban đầu lớn nhất kết hợp với hiệu suất loại bỏ nhỏ nhất. Khi tính lượng hóa chất tối đa cần chuẩn bị, sử dụng nồng độ ion ban đầu lớn nhất và hiệu suất loại bỏ danh định để bảo đảm đủ hóa chất cho trường hợp lượng ion được loại bỏ lớn nhất.\nKhối lượng Na2CO3 thương phẩm cần cấp bằng tổng số mol ion Ca2+ và Mg2+ dự kiến được loại bỏ nhân với khối lượng mol Na2CO3, nhân hệ số cấp dư rồi chia cho độ tinh khiết của hóa chất biểu diễn dưới dạng số thập phân. Cho Na=23; C=12; O=16; Ca=40; Mg=24. Toàn bộ thông số khảo sát, sai số, chi phí và giới hạn lựa chọn là giả định của ILP, không phải tiêu chuẩn chất lượng nước sinh hoạt.\nNguồn tham khảo: Ngữ liệu do ILP biên soạn; số liệu là giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án C."
+    },
+    {
+     "label": "B",
+     "text": "Phương án A."
+    },
+    {
+     "label": "C",
+     "text": "Phương án D."
+    },
+    {
+     "label": "D",
+     "text": "Phương án B."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ chế trực tiếp nào tạo ra tín hiệu để cảm biến nano được mô tả trong ngữ liệu phát hiện IAA?",
+   "code": "DRIVE50DE02KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN NANO THEO DÕI HORMONE SINH TRƯỞNG Ở THỰC VẬT\nAuxin là hormone thực vật tham gia điều hòa nhiều quá trình sống, trong đó có phân chia tế bào, kéo dài tế bào và hình thành rễ, thân. Một dạng auxin quan trọng là axit indole-3-acetic (IAA). Nồng độ và sự phân bố IAA trong mô cây có thể thay đổi khi cây tiếp nhận tín hiệu môi trường. Ánh sáng tác động đến sự vận chuyển auxin; nhiệt độ ảnh hưởng đến lượng hormone được tổng hợp; còn thiếu nước có thể làm mất cân bằng hormone. Vì vậy, theo dõi IAA có thể giúp nhà nghiên cứu nhận biết sớm phản ứng sinh lí của cây trước điều kiện bất lợi.\nCác phương pháp phân tích truyền thống, chẳng hạn sắc ký lỏng, thường phải lấy mẫu mô thực vật. Việc lấy mẫu có thể làm tổn thương cây và chỉ cho biết trạng thái tại thời điểm thu mẫu. Một số phương pháp khác suy ra tác động của auxin thông qua phản ứng sinh trưởng thay vì phát hiện trực tiếp phân tử IAA. Cảm biến sinh học dùng protein huỳnh quang cũng có hạn chế: muốn quan sát tín hiệu, nhà nghiên cứu thường phải đưa gene mã hóa protein phát sáng vào bộ gene của cây.\nMột hướng tiếp cận mới do nhóm nghiên cứu tại Singapore và MIT phát triển là cảm biến nano huỳnh quang cận hồng ngoại (NIR). Cảm biến gồm các ống nano carbon thành đơn được bao bọc bởi polymer có thiết kế đặc biệt. Khi IAA tương tác với cảm biến, cường độ huỳnh quang NIR thay đổi; sự thay đổi này được dùng để theo dõi trực tiếp hormone trong mô sống. Tín hiệu NIR có thể được ghi nhận ở lá, rễ và lá mầm, đồng thời ít bị ảnh hưởng bởi sắc tố diệp lục. Cách đo không cần phá hủy mô và không yêu cầu biến đổi gene của cây.\nNhóm nghiên cứu đã thử nghiệm cảm biến trên nhiều loài, gồm Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina, trong các điều kiện như bóng râm, ánh sáng yếu và stress nhiệt. Công nghệ này có tiềm năng hỗ trợ nghiên cứu sinh lí thực vật và nông nghiệp chính xác, chẳng hạn theo dõi sớm stress để điều chỉnh tưới nước hoặc dinh dưỡng. Tuy nhiên, việc một tín hiệu IAA thay đổi cùng lúc với một điều kiện môi trường chưa tự nó chứng minh quan hệ nhân quả; cần thêm thí nghiệm có đối chứng để xác định cơ chế. Trong bộ dữ liệu giả định, đường chuẩn được mô tả bởi F/F0=1+0,04C. Trong mô hình này, C là nồng độ IAA tính bằng nM; sai số tối đa của mỗi phép đo mẫu cây là ±0,04 đơn vị tín hiệu.\n[Bảng 1. Đường chuẩn và tín hiệu cảm biến ở các điều kiện sinh trưởng giả định — cột: Mẫu | IAA chuẩn (nM) | Tín hiệu F/F0 | Sai số tín hiệu tối đa: Chuẩn 1 | 0 | 1,00 | —; Chuẩn 2 | 5 | 1,20 | —; Chuẩn 3 | 10 | 1,40 | —; Chuẩn 4 | 15 | 1,60 | —; Chuẩn 5 | 20 | 1,80 | —; Đối chứng | — | 1,40 | ±0,04; Bóng râm | — | 1,60 | ±0,04; Nhiệt độ cao | — | 1,80 | ±0,04; Thiếu nước | — | 1,50 | ±0,04]\nNguồn tham khảo: Tia Sáng: “Phát triển cảm biến phát hiện hormone sinh trưởng của thực vật” (15/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "IAA làm thay đổi cường độ huỳnh quang cận hồng ngoại của hệ ống nano carbon thành đơn được bọc polymer."
+    },
+    {
+     "label": "B",
+     "text": "IAA kích hoạt gene mã hóa protein huỳnh quang được cấy vào bộ gene của cây."
+    },
+    {
+     "label": "C",
+     "text": "Cảm biến đo gián tiếp tốc độ kéo dài rễ thay cho việc phát hiện hormone."
+    },
+    {
+     "label": "D",
+     "text": "Diệp lục bị phân giải thành IAA và phát ra ánh sáng cận hồng ngoại."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa vào đường chuẩn và bảng số liệu, nồng độ IAA ở mẫu thiếu nước cao hơn mẫu đối chứng bao nhiêu phần trăm?",
+   "code": "DRIVE50DE02KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN NANO THEO DÕI HORMONE SINH TRƯỞNG Ở THỰC VẬT\nAuxin là hormone thực vật tham gia điều hòa nhiều quá trình sống, trong đó có phân chia tế bào, kéo dài tế bào và hình thành rễ, thân. Một dạng auxin quan trọng là axit indole-3-acetic (IAA). Nồng độ và sự phân bố IAA trong mô cây có thể thay đổi khi cây tiếp nhận tín hiệu môi trường. Ánh sáng tác động đến sự vận chuyển auxin; nhiệt độ ảnh hưởng đến lượng hormone được tổng hợp; còn thiếu nước có thể làm mất cân bằng hormone. Vì vậy, theo dõi IAA có thể giúp nhà nghiên cứu nhận biết sớm phản ứng sinh lí của cây trước điều kiện bất lợi.\nCác phương pháp phân tích truyền thống, chẳng hạn sắc ký lỏng, thường phải lấy mẫu mô thực vật. Việc lấy mẫu có thể làm tổn thương cây và chỉ cho biết trạng thái tại thời điểm thu mẫu. Một số phương pháp khác suy ra tác động của auxin thông qua phản ứng sinh trưởng thay vì phát hiện trực tiếp phân tử IAA. Cảm biến sinh học dùng protein huỳnh quang cũng có hạn chế: muốn quan sát tín hiệu, nhà nghiên cứu thường phải đưa gene mã hóa protein phát sáng vào bộ gene của cây.\nMột hướng tiếp cận mới do nhóm nghiên cứu tại Singapore và MIT phát triển là cảm biến nano huỳnh quang cận hồng ngoại (NIR). Cảm biến gồm các ống nano carbon thành đơn được bao bọc bởi polymer có thiết kế đặc biệt. Khi IAA tương tác với cảm biến, cường độ huỳnh quang NIR thay đổi; sự thay đổi này được dùng để theo dõi trực tiếp hormone trong mô sống. Tín hiệu NIR có thể được ghi nhận ở lá, rễ và lá mầm, đồng thời ít bị ảnh hưởng bởi sắc tố diệp lục. Cách đo không cần phá hủy mô và không yêu cầu biến đổi gene của cây.\nNhóm nghiên cứu đã thử nghiệm cảm biến trên nhiều loài, gồm Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina, trong các điều kiện như bóng râm, ánh sáng yếu và stress nhiệt. Công nghệ này có tiềm năng hỗ trợ nghiên cứu sinh lí thực vật và nông nghiệp chính xác, chẳng hạn theo dõi sớm stress để điều chỉnh tưới nước hoặc dinh dưỡng. Tuy nhiên, việc một tín hiệu IAA thay đổi cùng lúc với một điều kiện môi trường chưa tự nó chứng minh quan hệ nhân quả; cần thêm thí nghiệm có đối chứng để xác định cơ chế. Trong bộ dữ liệu giả định, đường chuẩn được mô tả bởi F/F0=1+0,04C. Trong mô hình này, C là nồng độ IAA tính bằng nM; sai số tối đa của mỗi phép đo mẫu cây là ±0,04 đơn vị tín hiệu.\n[Bảng 1. Đường chuẩn và tín hiệu cảm biến ở các điều kiện sinh trưởng giả định — cột: Mẫu | IAA chuẩn (nM) | Tín hiệu F/F0 | Sai số tín hiệu tối đa: Chuẩn 1 | 0 | 1,00 | —; Chuẩn 2 | 5 | 1,20 | —; Chuẩn 3 | 10 | 1,40 | —; Chuẩn 4 | 15 | 1,60 | —; Chuẩn 5 | 20 | 1,80 | —; Đối chứng | — | 1,40 | ±0,04; Bóng râm | — | 1,60 | ±0,04; Nhiệt độ cao | — | 1,80 | ±0,04; Thiếu nước | — | 1,50 | ±0,04]\nNguồn tham khảo: Tia Sáng: “Phát triển cảm biến phát hiện hormone sinh trưởng của thực vật” (15/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "15%."
+    },
+    {
+     "label": "B",
+     "text": "20%."
+    },
+    {
+     "label": "C",
+     "text": "25%."
+    },
+    {
+     "label": "D",
+     "text": "30%."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào đặc điểm công nghệ và phạm vi thử nghiệm được trình bày trong ngữ liệu, hãy xác định các phát biểu sau là đúng hay sai.",
+   "code": "DRIVE50DE02KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN NANO THEO DÕI HORMONE SINH TRƯỞNG Ở THỰC VẬT\nAuxin là hormone thực vật tham gia điều hòa nhiều quá trình sống, trong đó có phân chia tế bào, kéo dài tế bào và hình thành rễ, thân. Một dạng auxin quan trọng là axit indole-3-acetic (IAA). Nồng độ và sự phân bố IAA trong mô cây có thể thay đổi khi cây tiếp nhận tín hiệu môi trường. Ánh sáng tác động đến sự vận chuyển auxin; nhiệt độ ảnh hưởng đến lượng hormone được tổng hợp; còn thiếu nước có thể làm mất cân bằng hormone. Vì vậy, theo dõi IAA có thể giúp nhà nghiên cứu nhận biết sớm phản ứng sinh lí của cây trước điều kiện bất lợi.\nCác phương pháp phân tích truyền thống, chẳng hạn sắc ký lỏng, thường phải lấy mẫu mô thực vật. Việc lấy mẫu có thể làm tổn thương cây và chỉ cho biết trạng thái tại thời điểm thu mẫu. Một số phương pháp khác suy ra tác động của auxin thông qua phản ứng sinh trưởng thay vì phát hiện trực tiếp phân tử IAA. Cảm biến sinh học dùng protein huỳnh quang cũng có hạn chế: muốn quan sát tín hiệu, nhà nghiên cứu thường phải đưa gene mã hóa protein phát sáng vào bộ gene của cây.\nMột hướng tiếp cận mới do nhóm nghiên cứu tại Singapore và MIT phát triển là cảm biến nano huỳnh quang cận hồng ngoại (NIR). Cảm biến gồm các ống nano carbon thành đơn được bao bọc bởi polymer có thiết kế đặc biệt. Khi IAA tương tác với cảm biến, cường độ huỳnh quang NIR thay đổi; sự thay đổi này được dùng để theo dõi trực tiếp hormone trong mô sống. Tín hiệu NIR có thể được ghi nhận ở lá, rễ và lá mầm, đồng thời ít bị ảnh hưởng bởi sắc tố diệp lục. Cách đo không cần phá hủy mô và không yêu cầu biến đổi gene của cây.\nNhóm nghiên cứu đã thử nghiệm cảm biến trên nhiều loài, gồm Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina, trong các điều kiện như bóng râm, ánh sáng yếu và stress nhiệt. Công nghệ này có tiềm năng hỗ trợ nghiên cứu sinh lí thực vật và nông nghiệp chính xác, chẳng hạn theo dõi sớm stress để điều chỉnh tưới nước hoặc dinh dưỡng. Tuy nhiên, việc một tín hiệu IAA thay đổi cùng lúc với một điều kiện môi trường chưa tự nó chứng minh quan hệ nhân quả; cần thêm thí nghiệm có đối chứng để xác định cơ chế. Trong bộ dữ liệu giả định, đường chuẩn được mô tả bởi F/F0=1+0,04C. Trong mô hình này, C là nồng độ IAA tính bằng nM; sai số tối đa của mỗi phép đo mẫu cây là ±0,04 đơn vị tín hiệu.\n[Bảng 1. Đường chuẩn và tín hiệu cảm biến ở các điều kiện sinh trưởng giả định — cột: Mẫu | IAA chuẩn (nM) | Tín hiệu F/F0 | Sai số tín hiệu tối đa: Chuẩn 1 | 0 | 1,00 | —; Chuẩn 2 | 5 | 1,20 | —; Chuẩn 3 | 10 | 1,40 | —; Chuẩn 4 | 15 | 1,60 | —; Chuẩn 5 | 20 | 1,80 | —; Đối chứng | — | 1,40 | ±0,04; Bóng râm | — | 1,60 | ±0,04; Nhiệt độ cao | — | 1,80 | ±0,04; Thiếu nước | — | 1,50 | ±0,04]\nNguồn tham khảo: Tia Sáng: “Phát triển cảm biến phát hiện hormone sinh trưởng của thực vật” (15/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Cảm biến nano phát hiện IAA thông qua sự thay đổi cường độ huỳnh quang cận hồng ngoại.",
+    "Muốn sử dụng cảm biến nano này, bắt buộc phải đưa gene mã hóa protein huỳnh quang vào bộ gene của cây.",
+    "Cảm biến đã được thử nghiệm trên Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina.",
+    "Số liệu IAA tăng ở mẫu thiếu nước đủ chứng minh thiếu nước luôn làm tăng auxin ở mọi loài thực vật."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "drag",
+   "text": "Hoàn thành mô tả cấu tạo và nguyên lí hoạt động của cảm biến bằng cách kéo thả các phương án thích hợp vào chỗ trống.\nCảm biến gồm [[1]] được bọc trong [[2]], cho phép phát hiện trực tiếp [[3]] thông qua sự thay đổi tín hiệu huỳnh quang NIR. Việc sử dụng cảm biến không đòi hỏi [[4]].",
+   "code": "DRIVE50DE02KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN NANO THEO DÕI HORMONE SINH TRƯỞNG Ở THỰC VẬT\nAuxin là hormone thực vật tham gia điều hòa nhiều quá trình sống, trong đó có phân chia tế bào, kéo dài tế bào và hình thành rễ, thân. Một dạng auxin quan trọng là axit indole-3-acetic (IAA). Nồng độ và sự phân bố IAA trong mô cây có thể thay đổi khi cây tiếp nhận tín hiệu môi trường. Ánh sáng tác động đến sự vận chuyển auxin; nhiệt độ ảnh hưởng đến lượng hormone được tổng hợp; còn thiếu nước có thể làm mất cân bằng hormone. Vì vậy, theo dõi IAA có thể giúp nhà nghiên cứu nhận biết sớm phản ứng sinh lí của cây trước điều kiện bất lợi.\nCác phương pháp phân tích truyền thống, chẳng hạn sắc ký lỏng, thường phải lấy mẫu mô thực vật. Việc lấy mẫu có thể làm tổn thương cây và chỉ cho biết trạng thái tại thời điểm thu mẫu. Một số phương pháp khác suy ra tác động của auxin thông qua phản ứng sinh trưởng thay vì phát hiện trực tiếp phân tử IAA. Cảm biến sinh học dùng protein huỳnh quang cũng có hạn chế: muốn quan sát tín hiệu, nhà nghiên cứu thường phải đưa gene mã hóa protein phát sáng vào bộ gene của cây.\nMột hướng tiếp cận mới do nhóm nghiên cứu tại Singapore và MIT phát triển là cảm biến nano huỳnh quang cận hồng ngoại (NIR). Cảm biến gồm các ống nano carbon thành đơn được bao bọc bởi polymer có thiết kế đặc biệt. Khi IAA tương tác với cảm biến, cường độ huỳnh quang NIR thay đổi; sự thay đổi này được dùng để theo dõi trực tiếp hormone trong mô sống. Tín hiệu NIR có thể được ghi nhận ở lá, rễ và lá mầm, đồng thời ít bị ảnh hưởng bởi sắc tố diệp lục. Cách đo không cần phá hủy mô và không yêu cầu biến đổi gene của cây.\nNhóm nghiên cứu đã thử nghiệm cảm biến trên nhiều loài, gồm Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina, trong các điều kiện như bóng râm, ánh sáng yếu và stress nhiệt. Công nghệ này có tiềm năng hỗ trợ nghiên cứu sinh lí thực vật và nông nghiệp chính xác, chẳng hạn theo dõi sớm stress để điều chỉnh tưới nước hoặc dinh dưỡng. Tuy nhiên, việc một tín hiệu IAA thay đổi cùng lúc với một điều kiện môi trường chưa tự nó chứng minh quan hệ nhân quả; cần thêm thí nghiệm có đối chứng để xác định cơ chế. Trong bộ dữ liệu giả định, đường chuẩn được mô tả bởi F/F0=1+0,04C. Trong mô hình này, C là nồng độ IAA tính bằng nM; sai số tối đa của mỗi phép đo mẫu cây là ±0,04 đơn vị tín hiệu.\n[Bảng 1. Đường chuẩn và tín hiệu cảm biến ở các điều kiện sinh trưởng giả định — cột: Mẫu | IAA chuẩn (nM) | Tín hiệu F/F0 | Sai số tín hiệu tối đa: Chuẩn 1 | 0 | 1,00 | —; Chuẩn 2 | 5 | 1,20 | —; Chuẩn 3 | 10 | 1,40 | —; Chuẩn 4 | 15 | 1,60 | —; Chuẩn 5 | 20 | 1,80 | —; Đối chứng | — | 1,40 | ±0,04; Bóng râm | — | 1,60 | ±0,04; Nhiệt độ cao | — | 1,80 | ±0,04; Thiếu nước | — | 1,50 | ±0,04]\nNguồn tham khảo: Tia Sáng: “Phát triển cảm biến phát hiện hormone sinh trưởng của thực vật” (15/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "ống nano carbon thành đơn (SWNT)",
+    "polymer có thiết kế đặc biệt",
+    "IAA",
+    "biến đổi gene của cây",
+    "protein huỳnh quang",
+    "sắc ký lỏng"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Mỗi phép đo tín hiệu ở mẫu cây có sai số tối đa ±0,04. Căn cứ vào đường chuẩn, hãy xét sai số của cả hai phép đo trong từng cặp mẫu. Cặp nào có cận dưới của độ chênh lệch nồng độ IAA lớn nhất?",
+   "code": "DRIVE50DE02KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — CẢM BIẾN NANO THEO DÕI HORMONE SINH TRƯỞNG Ở THỰC VẬT\nAuxin là hormone thực vật tham gia điều hòa nhiều quá trình sống, trong đó có phân chia tế bào, kéo dài tế bào và hình thành rễ, thân. Một dạng auxin quan trọng là axit indole-3-acetic (IAA). Nồng độ và sự phân bố IAA trong mô cây có thể thay đổi khi cây tiếp nhận tín hiệu môi trường. Ánh sáng tác động đến sự vận chuyển auxin; nhiệt độ ảnh hưởng đến lượng hormone được tổng hợp; còn thiếu nước có thể làm mất cân bằng hormone. Vì vậy, theo dõi IAA có thể giúp nhà nghiên cứu nhận biết sớm phản ứng sinh lí của cây trước điều kiện bất lợi.\nCác phương pháp phân tích truyền thống, chẳng hạn sắc ký lỏng, thường phải lấy mẫu mô thực vật. Việc lấy mẫu có thể làm tổn thương cây và chỉ cho biết trạng thái tại thời điểm thu mẫu. Một số phương pháp khác suy ra tác động của auxin thông qua phản ứng sinh trưởng thay vì phát hiện trực tiếp phân tử IAA. Cảm biến sinh học dùng protein huỳnh quang cũng có hạn chế: muốn quan sát tín hiệu, nhà nghiên cứu thường phải đưa gene mã hóa protein phát sáng vào bộ gene của cây.\nMột hướng tiếp cận mới do nhóm nghiên cứu tại Singapore và MIT phát triển là cảm biến nano huỳnh quang cận hồng ngoại (NIR). Cảm biến gồm các ống nano carbon thành đơn được bao bọc bởi polymer có thiết kế đặc biệt. Khi IAA tương tác với cảm biến, cường độ huỳnh quang NIR thay đổi; sự thay đổi này được dùng để theo dõi trực tiếp hormone trong mô sống. Tín hiệu NIR có thể được ghi nhận ở lá, rễ và lá mầm, đồng thời ít bị ảnh hưởng bởi sắc tố diệp lục. Cách đo không cần phá hủy mô và không yêu cầu biến đổi gene của cây.\nNhóm nghiên cứu đã thử nghiệm cảm biến trên nhiều loài, gồm Arabidopsis, Nicotiana benthamiana, cải ngọt và rau bina, trong các điều kiện như bóng râm, ánh sáng yếu và stress nhiệt. Công nghệ này có tiềm năng hỗ trợ nghiên cứu sinh lí thực vật và nông nghiệp chính xác, chẳng hạn theo dõi sớm stress để điều chỉnh tưới nước hoặc dinh dưỡng. Tuy nhiên, việc một tín hiệu IAA thay đổi cùng lúc với một điều kiện môi trường chưa tự nó chứng minh quan hệ nhân quả; cần thêm thí nghiệm có đối chứng để xác định cơ chế. Trong bộ dữ liệu giả định, đường chuẩn được mô tả bởi F/F0=1+0,04C. Trong mô hình này, C là nồng độ IAA tính bằng nM; sai số tối đa của mỗi phép đo mẫu cây là ±0,04 đơn vị tín hiệu.\n[Bảng 1. Đường chuẩn và tín hiệu cảm biến ở các điều kiện sinh trưởng giả định — cột: Mẫu | IAA chuẩn (nM) | Tín hiệu F/F0 | Sai số tín hiệu tối đa: Chuẩn 1 | 0 | 1,00 | —; Chuẩn 2 | 5 | 1,20 | —; Chuẩn 3 | 10 | 1,40 | —; Chuẩn 4 | 15 | 1,60 | —; Chuẩn 5 | 20 | 1,80 | —; Đối chứng | — | 1,40 | ±0,04; Bóng râm | — | 1,60 | ±0,04; Nhiệt độ cao | — | 1,80 | ±0,04; Thiếu nước | — | 1,50 | ±0,04]\nNguồn tham khảo: Tia Sáng: “Phát triển cảm biến phát hiện hormone sinh trưởng của thực vật” (15/6/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Bóng râm và đối chứng."
+    },
+    {
+     "label": "B",
+     "text": "Nhiệt độ cao và đối chứng."
+    },
+    {
+     "label": "C",
+     "text": "Thiếu nước và đối chứng."
+    },
+    {
+     "label": "D",
+     "text": "Nhiệt độ cao và thiếu nước."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Vì sao nhóm nghiên cứu lựa chọn Lactobacillus plantarum để phát triển hệ thống vận chuyển hormone qua đường mũi?",
+   "code": "DRIVE50DE02KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — VI KHUẨN BIẾN ĐỔI GENE VÀ HỆ THỐNG VẬN CHUYỂN HORMONE QUA ĐƯỜNG MŨI\nViệc đưa thuốc đến đúng mô đích là một thách thức trong điều trị. Phân tử thuốc có thể bị phân hủy, phân bố sang cơ quan khác hoặc không vượt qua được các hàng rào sinh học. Vì vậy, các nhà nghiên cứu đang tìm cách sử dụng vi khuẩn sống như hệ thống vận chuyển có thể tạo và giải phóng phân tử có ích tại vị trí mong muốn. Trước đây, nhiều hướng nghiên cứu tập trung vào hệ vi sinh vật đường ruột; các công trình gần đây mở rộng ý tưởng này sang những vùng khác của cơ thể.\nNão được bảo vệ bởi những hàng rào hạn chế sự xâm nhập của vi sinh vật và nhiều phân tử. Tuy nhiên, biểu mô khứu giác ở phần trên khoang mũi có liên hệ giải phẫu với não thông qua các dây thần kinh khứu giác. Vi khuẩn rất hiếm khi di chuyển từ mũi lên não, nhưng một số phân tử có thể khuếch tán dọc theo con đường này. Do đó, nhóm nghiên cứu khảo sát vi khuẩn cư trú trong khoang mũi để tìm chủng có khả năng bám vào một phân tử hiện diện trên biểu mô khứu giác.\nSau khi sàng lọc các chủng Lactobacillus, nhóm nghiên cứu chọn Lactobacillus plantarum. Các nhà khoa học biến đổi gene của chủng này để nó tổng hợp và tiết ra những hormone điều hòa cảm giác thèm ăn. Trong thử nghiệm trên chuột béo phì, vi khuẩn được đưa vào mũi hằng ngày trong tám tuần. Những con chuột được xử lý ăn ít hơn và giảm khối lượng cơ thể. Kết quả gợi ý rằng vi khuẩn có thể đóng vai trò như một nhà máy sinh học tại chỗ, cung cấp phân tử tín hiệu thay vì phải đưa trực tiếp thuốc đến mô đích.\nMục tiêu là tận dụng đường liên hệ ở vùng khứu giác cho phân tử do vi khuẩn tiết ra; điều đó không có nghĩa vi khuẩn cũng đi vào não. Trong nghiên cứu, các nhà khoa học quan tâm đến khả năng bám của vi khuẩn lên biểu mô khứu giác và khả năng các phân tử được tiết ra khuếch tán theo con đường liên quan đến vùng này. Đây là cách tiếp cận khác với việc đưa trực tiếp thuốc qua đường máu.\nKết quả trên cho thấy tiềm năng của hệ thống vận chuyển sinh học trong mô hình nghiên cứu, nhưng không chứng minh vi khuẩn thường xuyên đi vào não hoặc phương pháp đã an toàn, hiệu quả ở người. Trước khi ứng dụng lâm sàng, cần đánh giá khả năng định vị, liều lượng, độ ổn định, đáp ứng miễn dịch và nguy cơ ngoài ý muốn. Trong bộ dữ liệu mô phỏng dưới đây, ba nhóm chuột được theo dõi cùng thời gian và có khối lượng ban đầu bằng nhau.\n[Bảng 2. Kết quả thực nghiệm mô phỏng về lượng thức ăn, khối lượng cơ thể, chỉ số hormone và số cá thể giảm khối lượng ở các nhóm chuột — cột: Nhóm chuột | Số cá thể | Lượng thức ăn trung bình (g/con/ngày) | Khối lượng ban đầu (g/con) | Khối lượng sau 8 tuần (g/con) | Chỉ số hormone (ng/mL) | Số cá thể giảm khối lượng: Đối chứng dung môi | 10 | 5,0 | 40,0 | 44,0 | 1,0 | 0; L. plantarum không biến đổi gene | 10 | 4,8 | 40,0 | 43,0 | 1,1 | 2; L. plantarum biến đổi gene | 10 | 3,8 | 40,0 | 38,0 | 6,0 | 8]\nNguồn tham khảo: Tia Sáng: “Dùng vi khuẩn ở mũi để vận chuyển thuốc đến não” (10/2/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vì vi khuẩn này có khả năng tự vượt qua hàng rào máu - não và thường xuyên xâm nhập mô não."
+    },
+    {
+     "label": "B",
+     "text": "Vì đây là loài vi khuẩn sinh trưởng nhanh nhất trong tất cả các vi khuẩn cư trú ở mũi."
+    },
+    {
+     "label": "C",
+     "text": "Vì vi khuẩn này có khả năng tự chuyển hóa hormone thành các chất dinh dưỡng cho tế bào não."
+    },
+    {
+     "label": "D",
+     "text": "Vì chủng vi khuẩn được chọn có khả năng liên kết với một phân tử hiện diện trên biểu mô khứu giác."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo bảng số liệu mô phỏng, lượng thức ăn trung bình của nhóm chuột được sử dụng L. plantarum biến đổi gene giảm bao nhiêu phần trăm so với nhóm đối chứng dung môi?",
+   "code": "DRIVE50DE02KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — VI KHUẨN BIẾN ĐỔI GENE VÀ HỆ THỐNG VẬN CHUYỂN HORMONE QUA ĐƯỜNG MŨI\nViệc đưa thuốc đến đúng mô đích là một thách thức trong điều trị. Phân tử thuốc có thể bị phân hủy, phân bố sang cơ quan khác hoặc không vượt qua được các hàng rào sinh học. Vì vậy, các nhà nghiên cứu đang tìm cách sử dụng vi khuẩn sống như hệ thống vận chuyển có thể tạo và giải phóng phân tử có ích tại vị trí mong muốn. Trước đây, nhiều hướng nghiên cứu tập trung vào hệ vi sinh vật đường ruột; các công trình gần đây mở rộng ý tưởng này sang những vùng khác của cơ thể.\nNão được bảo vệ bởi những hàng rào hạn chế sự xâm nhập của vi sinh vật và nhiều phân tử. Tuy nhiên, biểu mô khứu giác ở phần trên khoang mũi có liên hệ giải phẫu với não thông qua các dây thần kinh khứu giác. Vi khuẩn rất hiếm khi di chuyển từ mũi lên não, nhưng một số phân tử có thể khuếch tán dọc theo con đường này. Do đó, nhóm nghiên cứu khảo sát vi khuẩn cư trú trong khoang mũi để tìm chủng có khả năng bám vào một phân tử hiện diện trên biểu mô khứu giác.\nSau khi sàng lọc các chủng Lactobacillus, nhóm nghiên cứu chọn Lactobacillus plantarum. Các nhà khoa học biến đổi gene của chủng này để nó tổng hợp và tiết ra những hormone điều hòa cảm giác thèm ăn. Trong thử nghiệm trên chuột béo phì, vi khuẩn được đưa vào mũi hằng ngày trong tám tuần. Những con chuột được xử lý ăn ít hơn và giảm khối lượng cơ thể. Kết quả gợi ý rằng vi khuẩn có thể đóng vai trò như một nhà máy sinh học tại chỗ, cung cấp phân tử tín hiệu thay vì phải đưa trực tiếp thuốc đến mô đích.\nMục tiêu là tận dụng đường liên hệ ở vùng khứu giác cho phân tử do vi khuẩn tiết ra; điều đó không có nghĩa vi khuẩn cũng đi vào não. Trong nghiên cứu, các nhà khoa học quan tâm đến khả năng bám của vi khuẩn lên biểu mô khứu giác và khả năng các phân tử được tiết ra khuếch tán theo con đường liên quan đến vùng này. Đây là cách tiếp cận khác với việc đưa trực tiếp thuốc qua đường máu.\nKết quả trên cho thấy tiềm năng của hệ thống vận chuyển sinh học trong mô hình nghiên cứu, nhưng không chứng minh vi khuẩn thường xuyên đi vào não hoặc phương pháp đã an toàn, hiệu quả ở người. Trước khi ứng dụng lâm sàng, cần đánh giá khả năng định vị, liều lượng, độ ổn định, đáp ứng miễn dịch và nguy cơ ngoài ý muốn. Trong bộ dữ liệu mô phỏng dưới đây, ba nhóm chuột được theo dõi cùng thời gian và có khối lượng ban đầu bằng nhau.\n[Bảng 2. Kết quả thực nghiệm mô phỏng về lượng thức ăn, khối lượng cơ thể, chỉ số hormone và số cá thể giảm khối lượng ở các nhóm chuột — cột: Nhóm chuột | Số cá thể | Lượng thức ăn trung bình (g/con/ngày) | Khối lượng ban đầu (g/con) | Khối lượng sau 8 tuần (g/con) | Chỉ số hormone (ng/mL) | Số cá thể giảm khối lượng: Đối chứng dung môi | 10 | 5,0 | 40,0 | 44,0 | 1,0 | 0; L. plantarum không biến đổi gene | 10 | 4,8 | 40,0 | 43,0 | 1,1 | 2; L. plantarum biến đổi gene | 10 | 3,8 | 40,0 | 38,0 | 6,0 | 8]\nNguồn tham khảo: Tia Sáng: “Dùng vi khuẩn ở mũi để vận chuyển thuốc đến não” (10/2/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "24%."
+    },
+    {
+     "label": "B",
+     "text": "20,8%."
+    },
+    {
+     "label": "C",
+     "text": "32%."
+    },
+    {
+     "label": "D",
+     "text": "25%."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dựa vào cơ chế nghiên cứu và giới hạn của thử nghiệm được mô tả, hãy xác định các phát biểu sau là đúng hay sai.",
+   "code": "DRIVE50DE02KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — VI KHUẨN BIẾN ĐỔI GENE VÀ HỆ THỐNG VẬN CHUYỂN HORMONE QUA ĐƯỜNG MŨI\nViệc đưa thuốc đến đúng mô đích là một thách thức trong điều trị. Phân tử thuốc có thể bị phân hủy, phân bố sang cơ quan khác hoặc không vượt qua được các hàng rào sinh học. Vì vậy, các nhà nghiên cứu đang tìm cách sử dụng vi khuẩn sống như hệ thống vận chuyển có thể tạo và giải phóng phân tử có ích tại vị trí mong muốn. Trước đây, nhiều hướng nghiên cứu tập trung vào hệ vi sinh vật đường ruột; các công trình gần đây mở rộng ý tưởng này sang những vùng khác của cơ thể.\nNão được bảo vệ bởi những hàng rào hạn chế sự xâm nhập của vi sinh vật và nhiều phân tử. Tuy nhiên, biểu mô khứu giác ở phần trên khoang mũi có liên hệ giải phẫu với não thông qua các dây thần kinh khứu giác. Vi khuẩn rất hiếm khi di chuyển từ mũi lên não, nhưng một số phân tử có thể khuếch tán dọc theo con đường này. Do đó, nhóm nghiên cứu khảo sát vi khuẩn cư trú trong khoang mũi để tìm chủng có khả năng bám vào một phân tử hiện diện trên biểu mô khứu giác.\nSau khi sàng lọc các chủng Lactobacillus, nhóm nghiên cứu chọn Lactobacillus plantarum. Các nhà khoa học biến đổi gene của chủng này để nó tổng hợp và tiết ra những hormone điều hòa cảm giác thèm ăn. Trong thử nghiệm trên chuột béo phì, vi khuẩn được đưa vào mũi hằng ngày trong tám tuần. Những con chuột được xử lý ăn ít hơn và giảm khối lượng cơ thể. Kết quả gợi ý rằng vi khuẩn có thể đóng vai trò như một nhà máy sinh học tại chỗ, cung cấp phân tử tín hiệu thay vì phải đưa trực tiếp thuốc đến mô đích.\nMục tiêu là tận dụng đường liên hệ ở vùng khứu giác cho phân tử do vi khuẩn tiết ra; điều đó không có nghĩa vi khuẩn cũng đi vào não. Trong nghiên cứu, các nhà khoa học quan tâm đến khả năng bám của vi khuẩn lên biểu mô khứu giác và khả năng các phân tử được tiết ra khuếch tán theo con đường liên quan đến vùng này. Đây là cách tiếp cận khác với việc đưa trực tiếp thuốc qua đường máu.\nKết quả trên cho thấy tiềm năng của hệ thống vận chuyển sinh học trong mô hình nghiên cứu, nhưng không chứng minh vi khuẩn thường xuyên đi vào não hoặc phương pháp đã an toàn, hiệu quả ở người. Trước khi ứng dụng lâm sàng, cần đánh giá khả năng định vị, liều lượng, độ ổn định, đáp ứng miễn dịch và nguy cơ ngoài ý muốn. Trong bộ dữ liệu mô phỏng dưới đây, ba nhóm chuột được theo dõi cùng thời gian và có khối lượng ban đầu bằng nhau.\n[Bảng 2. Kết quả thực nghiệm mô phỏng về lượng thức ăn, khối lượng cơ thể, chỉ số hormone và số cá thể giảm khối lượng ở các nhóm chuột — cột: Nhóm chuột | Số cá thể | Lượng thức ăn trung bình (g/con/ngày) | Khối lượng ban đầu (g/con) | Khối lượng sau 8 tuần (g/con) | Chỉ số hormone (ng/mL) | Số cá thể giảm khối lượng: Đối chứng dung môi | 10 | 5,0 | 40,0 | 44,0 | 1,0 | 0; L. plantarum không biến đổi gene | 10 | 4,8 | 40,0 | 43,0 | 1,1 | 2; L. plantarum biến đổi gene | 10 | 3,8 | 40,0 | 38,0 | 6,0 | 8]\nNguồn tham khảo: Tia Sáng: “Dùng vi khuẩn ở mũi để vận chuyển thuốc đến não” (10/2/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Nhóm nghiên cứu sàng lọc các chủng Lactobacillus để tìm chủng có khả năng liên kết với phân tử trên biểu mô khứu giác.",
+    "Vi khuẩn L. plantarum thường xuyên vượt qua hàng rào bảo vệ não và trực tiếp đi vào mô não.",
+    "Vi khuẩn được biến đổi gene để có khả năng tổng hợp và tiết ra hormone điều hòa cảm giác thèm ăn.",
+    "Kết quả giảm khối lượng cơ thể ở chuột đủ chứng minh liệu pháp an toàn và hiệu quả khi sử dụng ở người."
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa vào bảng số liệu, thực hiện các phép tính để hoàn thành nhận định so sánh nhóm L. plantarum biến đổi gene với nhóm không biến đổi gene. Tỉ lệ phần trăm làm tròn đến một chữ số thập phân.\nSo với nhóm L. plantarum không biến đổi gene, nhóm biến đổi gene có lượng thức ăn trung bình giảm [[1]] g/con/ngày, tương đương [[2]] so với nhóm không biến đổi. Xác suất chọn ngẫu nhiên một cá thể thuộc nhóm biến đổi gene có khối lượng giảm là [[3]]. Sau 8 tuần, khối lượng cơ thể trung bình của nhóm không biến đổi thay đổi [[4]] g/con, còn nhóm biến đổi gene thay đổi [[5]] g/con so với ban đầu.",
+   "code": "DRIVE50DE02KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — VI KHUẨN BIẾN ĐỔI GENE VÀ HỆ THỐNG VẬN CHUYỂN HORMONE QUA ĐƯỜNG MŨI\nViệc đưa thuốc đến đúng mô đích là một thách thức trong điều trị. Phân tử thuốc có thể bị phân hủy, phân bố sang cơ quan khác hoặc không vượt qua được các hàng rào sinh học. Vì vậy, các nhà nghiên cứu đang tìm cách sử dụng vi khuẩn sống như hệ thống vận chuyển có thể tạo và giải phóng phân tử có ích tại vị trí mong muốn. Trước đây, nhiều hướng nghiên cứu tập trung vào hệ vi sinh vật đường ruột; các công trình gần đây mở rộng ý tưởng này sang những vùng khác của cơ thể.\nNão được bảo vệ bởi những hàng rào hạn chế sự xâm nhập của vi sinh vật và nhiều phân tử. Tuy nhiên, biểu mô khứu giác ở phần trên khoang mũi có liên hệ giải phẫu với não thông qua các dây thần kinh khứu giác. Vi khuẩn rất hiếm khi di chuyển từ mũi lên não, nhưng một số phân tử có thể khuếch tán dọc theo con đường này. Do đó, nhóm nghiên cứu khảo sát vi khuẩn cư trú trong khoang mũi để tìm chủng có khả năng bám vào một phân tử hiện diện trên biểu mô khứu giác.\nSau khi sàng lọc các chủng Lactobacillus, nhóm nghiên cứu chọn Lactobacillus plantarum. Các nhà khoa học biến đổi gene của chủng này để nó tổng hợp và tiết ra những hormone điều hòa cảm giác thèm ăn. Trong thử nghiệm trên chuột béo phì, vi khuẩn được đưa vào mũi hằng ngày trong tám tuần. Những con chuột được xử lý ăn ít hơn và giảm khối lượng cơ thể. Kết quả gợi ý rằng vi khuẩn có thể đóng vai trò như một nhà máy sinh học tại chỗ, cung cấp phân tử tín hiệu thay vì phải đưa trực tiếp thuốc đến mô đích.\nMục tiêu là tận dụng đường liên hệ ở vùng khứu giác cho phân tử do vi khuẩn tiết ra; điều đó không có nghĩa vi khuẩn cũng đi vào não. Trong nghiên cứu, các nhà khoa học quan tâm đến khả năng bám của vi khuẩn lên biểu mô khứu giác và khả năng các phân tử được tiết ra khuếch tán theo con đường liên quan đến vùng này. Đây là cách tiếp cận khác với việc đưa trực tiếp thuốc qua đường máu.\nKết quả trên cho thấy tiềm năng của hệ thống vận chuyển sinh học trong mô hình nghiên cứu, nhưng không chứng minh vi khuẩn thường xuyên đi vào não hoặc phương pháp đã an toàn, hiệu quả ở người. Trước khi ứng dụng lâm sàng, cần đánh giá khả năng định vị, liều lượng, độ ổn định, đáp ứng miễn dịch và nguy cơ ngoài ý muốn. Trong bộ dữ liệu mô phỏng dưới đây, ba nhóm chuột được theo dõi cùng thời gian và có khối lượng ban đầu bằng nhau.\n[Bảng 2. Kết quả thực nghiệm mô phỏng về lượng thức ăn, khối lượng cơ thể, chỉ số hormone và số cá thể giảm khối lượng ở các nhóm chuột — cột: Nhóm chuột | Số cá thể | Lượng thức ăn trung bình (g/con/ngày) | Khối lượng ban đầu (g/con) | Khối lượng sau 8 tuần (g/con) | Chỉ số hormone (ng/mL) | Số cá thể giảm khối lượng: Đối chứng dung môi | 10 | 5,0 | 40,0 | 44,0 | 1,0 | 0; L. plantarum không biến đổi gene | 10 | 4,8 | 40,0 | 43,0 | 1,1 | 2; L. plantarum biến đổi gene | 10 | 3,8 | 40,0 | 38,0 | 6,0 | 8]\nNguồn tham khảo: Tia Sáng: “Dùng vi khuẩn ở mũi để vận chuyển thuốc đến não” (10/2/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,0",
+    "20,8%",
+    "80%",
+    "+3,0",
+    "-2,0",
+    "24,0%",
+    "60%",
+    "+2,0"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    },
+    {
+     "id": "b4",
+     "label": "(4)"
+    },
+    {
+     "id": "b5",
+     "label": "(5)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Dựa trên toàn bộ bảng số liệu, nhận định nào vừa đúng về các mức thay đổi vừa thận trọng về khả năng khái quát kết quả nghiên cứu?",
+   "code": "DRIVE50DE02KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — VI KHUẨN BIẾN ĐỔI GENE VÀ HỆ THỐNG VẬN CHUYỂN HORMONE QUA ĐƯỜNG MŨI\nViệc đưa thuốc đến đúng mô đích là một thách thức trong điều trị. Phân tử thuốc có thể bị phân hủy, phân bố sang cơ quan khác hoặc không vượt qua được các hàng rào sinh học. Vì vậy, các nhà nghiên cứu đang tìm cách sử dụng vi khuẩn sống như hệ thống vận chuyển có thể tạo và giải phóng phân tử có ích tại vị trí mong muốn. Trước đây, nhiều hướng nghiên cứu tập trung vào hệ vi sinh vật đường ruột; các công trình gần đây mở rộng ý tưởng này sang những vùng khác của cơ thể.\nNão được bảo vệ bởi những hàng rào hạn chế sự xâm nhập của vi sinh vật và nhiều phân tử. Tuy nhiên, biểu mô khứu giác ở phần trên khoang mũi có liên hệ giải phẫu với não thông qua các dây thần kinh khứu giác. Vi khuẩn rất hiếm khi di chuyển từ mũi lên não, nhưng một số phân tử có thể khuếch tán dọc theo con đường này. Do đó, nhóm nghiên cứu khảo sát vi khuẩn cư trú trong khoang mũi để tìm chủng có khả năng bám vào một phân tử hiện diện trên biểu mô khứu giác.\nSau khi sàng lọc các chủng Lactobacillus, nhóm nghiên cứu chọn Lactobacillus plantarum. Các nhà khoa học biến đổi gene của chủng này để nó tổng hợp và tiết ra những hormone điều hòa cảm giác thèm ăn. Trong thử nghiệm trên chuột béo phì, vi khuẩn được đưa vào mũi hằng ngày trong tám tuần. Những con chuột được xử lý ăn ít hơn và giảm khối lượng cơ thể. Kết quả gợi ý rằng vi khuẩn có thể đóng vai trò như một nhà máy sinh học tại chỗ, cung cấp phân tử tín hiệu thay vì phải đưa trực tiếp thuốc đến mô đích.\nMục tiêu là tận dụng đường liên hệ ở vùng khứu giác cho phân tử do vi khuẩn tiết ra; điều đó không có nghĩa vi khuẩn cũng đi vào não. Trong nghiên cứu, các nhà khoa học quan tâm đến khả năng bám của vi khuẩn lên biểu mô khứu giác và khả năng các phân tử được tiết ra khuếch tán theo con đường liên quan đến vùng này. Đây là cách tiếp cận khác với việc đưa trực tiếp thuốc qua đường máu.\nKết quả trên cho thấy tiềm năng của hệ thống vận chuyển sinh học trong mô hình nghiên cứu, nhưng không chứng minh vi khuẩn thường xuyên đi vào não hoặc phương pháp đã an toàn, hiệu quả ở người. Trước khi ứng dụng lâm sàng, cần đánh giá khả năng định vị, liều lượng, độ ổn định, đáp ứng miễn dịch và nguy cơ ngoài ý muốn. Trong bộ dữ liệu mô phỏng dưới đây, ba nhóm chuột được theo dõi cùng thời gian và có khối lượng ban đầu bằng nhau.\n[Bảng 2. Kết quả thực nghiệm mô phỏng về lượng thức ăn, khối lượng cơ thể, chỉ số hormone và số cá thể giảm khối lượng ở các nhóm chuột — cột: Nhóm chuột | Số cá thể | Lượng thức ăn trung bình (g/con/ngày) | Khối lượng ban đầu (g/con) | Khối lượng sau 8 tuần (g/con) | Chỉ số hormone (ng/mL) | Số cá thể giảm khối lượng: Đối chứng dung môi | 10 | 5,0 | 40,0 | 44,0 | 1,0 | 0; L. plantarum không biến đổi gene | 10 | 4,8 | 40,0 | 43,0 | 1,1 | 2; L. plantarum biến đổi gene | 10 | 3,8 | 40,0 | 38,0 | 6,0 | 8]\nNguồn tham khảo: Tia Sáng: “Dùng vi khuẩn ở mũi để vận chuyển thuốc đến não” (10/2/2025). Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhóm biến đổi gene ăn ít hơn 20,8% so với đối chứng dung môi và giảm 5% khối lượng; kết quả đủ chứng minh hiệu quả điều trị ở người."
+    },
+    {
+     "label": "B",
+     "text": "Nhóm biến đổi gene ăn ít hơn 24% so với đối chứng dung môi, khối lượng trung bình giảm 5%, trong khi đối chứng dung môi tăng 10%; chỉ số hormone cao gấp 6 lần và có 80% cá thể giảm khối lượng. Kết quả ủng hộ tác động trong mô hình chuột nhưng chưa chứng minh hiệu quả ở người hoặc hormone là cơ chế duy nhất."
+    },
+    {
+     "label": "C",
+     "text": "Nhóm biến đổi gene ăn ít hơn 24% so với đối chứng dung môi nhưng khối lượng trung bình tăng 5%; kết quả chứng minh vi khuẩn đã di chuyển vào não."
+    },
+    {
+     "label": "D",
+     "text": "Nhóm biến đổi gene ăn ít hơn 32%, khối lượng trung bình giảm 10% và chỉ số hormone cao gấp 5 lần; như vậy có thể khẳng định phương pháp đã an toàn trên người."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de02khoahoc",
+  "short_code": "DRIVE50DE02KHOAHOC",
+  "title": "Drive TSA Đề 02 — Tư duy Khoa học (Vật lí + Hóa học + Sinh học)",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "drag",
+    "correct": [
+     "A",
+     "2,4"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "drag",
+    "correct": [
+     "3,33 nm",
+     "0,67 nm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "drag",
+    "correct": [
+     "0,72 g",
+     "3,20 g",
+     "80%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "drag",
+    "correct": [
+     "ống nano carbon thành đơn (SWNT)",
+     "polymer có thiết kế đặc biệt",
+     "IAA",
+     "biến đổi gene của cây"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "drag",
+    "correct": [
+     "1,0",
+     "20,8%",
+     "80%",
+     "+3,0",
+     "-2,0"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "So sánh vận tốc electron với tốc độ ánh sáng trong môi trường, không phải với tốc độ ánh sáng trong chân không. Trong môi trường có chiết suất 𝑛, tốc độ ánh sáng là 𝑐/𝑛. Electron phát xạ khi 𝑣>𝑐/𝑛, tương đương 𝑛𝛽>1. Điều kiện 𝛽>1 là không thể đối với hạt có khối lượng; 𝛽<1/𝑛 và 𝛽=1/𝑛 không tạo nón Cherenkov hữu hạn. Chọn C.",
+  "2": "Thay chiết suất của nước và tốc độ ánh sáng chân không trong bảng vào biểu thức tốc độ ngưỡng. Với nước, 𝑛=1,33 và 𝑐=3,00×108 m/s. 3,00×108 𝑣ng = ≈2,26×108 m/s 1,33 Giá trị 2,70×108 m/s là vận tốc hạt trong bảng, không phải vận tốc ngưỡng. Chọn A.",
+  "3": "Tính tích 𝑛𝛽, lấy nghịch đảo để tìm cosin của góc rồi dùng hàm arccos. Với thạch anh, 𝑛𝛽=1,46×0,90=1,314. 1 𝜃=arccos ( ) ≈40,4∘ 1,314 Không lấy trực tiếp 1/(𝑛𝛽) làm góc; đó là giá trị cosin của góc. Chọn D.",
+  "4": "Tính sin2 𝜃=1−1/(𝑛2 𝛽2 ), sau đó nhân với 𝐾𝐿. Với nước: 𝑛=1,33, 𝛽=0,90, 𝐾=1000 photon/cm và 𝐿=5,0 cm. 1 𝑁=1000×5,0 (1− ) ≈1510 photon 1,332 ×0,902 Giá trị 2104 photon ứng với thạch anh, không phải nước. Chọn B.",
+  "5": "Với từng môi trường, kiểm tra điều kiện 𝑛𝛽>1; khi có phát xạ, so sánh góc nón và dùng quan hệ 𝑁∝𝐿. a) Đúng. Trong không khí, 𝑛𝛽=1,0003×0,90<1, nên không đạt ngưỡng. b) Sai. Với cùng 𝛽, chiết suất thạch anh lớn hơn nước nên 1/(𝑛𝛽) nhỏ hơn và góc nón thạch anh lớn hơn. c) Đúng. Trong thủy tinh, 𝑛𝛽=1,50×0,70=1,05>1. d) Đúng. Khi 𝐾, 𝑛 và 𝛽 không đổi, 𝑁=𝐾𝐿sin2 𝜃 tỉ lệ thuận với 𝐿.",
+  "6": "Xác định nguồn gây lấn át tín hiệu hành tinh và tác dụng của bộ phận che sáng trong hệ quang học. Coronagraph làm giảm ánh sáng trực tiếp từ sao chủ, nhờ đó tín hiệu yếu của hành tinh ít bị lấn át hơn. Nó không làm hành tinh sáng hơn, không thay đổi đường kính gương và không tác động đến quỹ đạo. Chọn C.",
+  "7": "Với khoảng cách tính bằng AU và pc, trị số thương 𝑟/𝑑 chính là góc phân li tính bằng giây cung. Từ bảng giả định, 𝑟=1,4 AU và 𝑑=1,4 pc. 1,4 𝜃sep ≈ =1,0 arcsec 1,4 Không đổi pc sang km vì công thức đã quy ước trực tiếp đơn vị AU và pc. Chọn A.",
+  "8": "Đổi bước sóng sang mét, tính góc nhiễu xạ theo radian rồi chia cho số radian trong một giây cung. Với bộ lọc B, 𝜆=10 𝜇m=10−5 m và 𝐷=6,5 m. 10−5 𝜃min =1,22 ≈1,88×10−6 rad 6,5 1,88×10−6 𝜃min ≈ =0,388 arcsec≈0,39 arcsec 4,848×10−6 Chọn D.",
+  "9": "Tính thông lượng sao còn sót bằng 𝜂𝐹* rồi chia thông lượng hành tinh cho kết quả đó. Với bộ lọc B, 𝐹* =2,0×10−10 W/m2 và 𝜂=1,0×10−6 . 𝜂𝐹* =2,0×10−16 W/m2 2,0×10−16 𝑅= =1,0 2,0×10−16 Chọn B.",
+  "10": "Tính góc phân li và góc nhiễu xạ cho từng bộ lọc, sau đó tính 𝑅=𝐹𝑝 /(𝜂𝐹* ) và đối chiếu với 𝑅min . Từ bảng, góc phân li sao–hành tinh là 1,0 arcsec. Góc nhiễu xạ của các bộ lọc A, B, C lần lượt xấp xỉ 0,31, 0,39 và 0,46 arcsec; cả ba đều phân giải được hành tinh. Các tỉ số tương phản lần lượt là 𝑅𝐴 =2,4, 𝑅𝐵 =1,0 và 𝑅𝐶 =0,6. Chỉ bộ lọc A đạt 𝑅≥𝑅min =2,0, nên hai chỗ trống lần lượt là A và 2,4.",
+  "11": "Ưu tiên vật liệu có ℓ𝑒 ngắn và hệ số tăng điện trở 𝑘 nhỏ. NbP có ℓ𝑒 =6 nm, ngắn nhất trong ba mẫu, đồng thời 𝑘=1,2 là nhỏ nhất. Cu có ℓ𝑒 dài và 𝑘 lớn; Ru có cả hai thông số cao hơn NbP. Chọn C.",
+  "12": "Tính điện trở suất nano của từng vật liệu bằng cách nhân điện trở suất khối với hệ số 𝑘, rồi lấy tỉ số. Với Cu: 𝜌nano =10,0×1,70=17,0 𝜇𝛺⋅cm. Với NbP: 𝜌nano =1,2×3,00=3,60 𝜇𝛺⋅cm. 17,0 ≈4,72 3,60 Không được so sánh trực tiếp hai điện trở suất khối vì hệ số tăng điện trở của hai vật liệu khác nhau. Chọn A.",
+  "13": "Tính tiết diện từng dây, điện trở suất nano, điện trở theo 𝑅=𝜌𝐿/𝐴, rồi nhân với cùng điện dung tải để tìm tỉ số trễ. Tiết diện: 𝐴Cu =4×1,5=6 nm2 ; 𝐴NbP =6×1,5=9 nm2 . Điện trở suất nano lần lượt là 17,0 và 3,60 𝜇𝛺⋅cm. Dùng các quy đổi trong văn bản, 𝑅Cu ≈2,83×104 𝛺 và 𝑅NbP =4,00×103 𝛺. Với 𝐶=1,5 fF, ta có 𝜏Cu ≈42,5 ps và 𝜏NbP =6,0 ps. 𝜏Cu 42,5 ≈ =7,08 𝜏NbP 6,0 Chọn B.",
+  "14": "Tính tiết diện tối thiểu từ 𝐴min =𝐼/𝐽max, chia cho chiều dày để tìm chiều rộng tối thiểu, rồi lấy chiều rộng thực tế trừ kết quả. Đổi 𝐽max =0,8 MA/cm2 =0,8×106 A/cm2 và ℎ=1,5 nm=1,5×10−7 cm. 40×10−9 𝐴min = =5,0×10−14 cm2 =5,0 nm2 0,8×106 𝐴min 5,0 𝑤min = = ≈3,33 nm ℎ 1,5 𝑤−𝑤min =4,00−3,33=0,67 nm",
+  "15": "Với mỗi vật liệu, tính 𝐴, 𝜌nano , 𝑅, sau đó suy ra 𝑃=𝐼 2 𝑅, 𝜏=𝑅𝐶 và 𝐽=𝐼/𝐴; cuối cùng so sánh cả ba đại lượng với các giới hạn. a) Đúng. Với Cu, 𝐴=6 nm2 =6×10−14 cm2 nên 𝐽=40×10−9 /(6×10−14 )≈0,67 MA/cm2 <0,8 MA/cm2 . b) Đúng. Với Ru, 𝑅≈2,13×104 𝛺, nên 𝑃=𝐼 2 𝑅≈34,1 pW<50 pW nhưng 𝜏=𝑅𝐶≈32,0 ps>10 ps. c) Sai. Với NbP, 𝐴=9 nm2 nên 𝐽≈0,44 MA/cm2 , nhỏ hơn chứ không lớn hơn giới hạn 2,0 MA/cm2 . d) Sai. Cu có công suất khoảng 45,3 pW và mật độ dòng đều dưới giới hạn, nhưng 𝜏≈42,5 ps>10 ps nên không đạt đồng thời cả ba tiêu chí.",
+  "16": "Dựa vào lập luận của học sinh 1 và công thức tính áp suất để xác định ảnh hưởng của diện tích tiếp xúc. 𝐹 Áp suất trung bình được tính bằng 𝑝 = 𝑆 . Khi lực F không đổi, diện tích tiếp xúc S càng nhỏ thì áp suất càng lớn. A sai vì việc thay đổi diện tích tiếp xúc không làm thay đổi khối lượng vận động viên. C sai vì trọng lực không phụ thuộc vào diện tích tiếp xúc. D sai vì khối lượng riêng của vật liệu lưỡi giày không thay đổi chỉ do diện tích tiếp xúc thay đổi. Chọn B.",
+  "17": "Đối chiếu đặc điểm cấu trúc tinh thể với các giá trị khối lượng riêng của nước đá và nước lỏng. Theo Bảng 1, tại 0 °C, nước lỏng có khối lượng riêng khoảng 999,84 kg/m³, còn nước đá có khối lượng riêng khoảng 917 kg/m³. Mạng tinh thể tương đối rỗng của nước đá khiến cùng một khối lượng H2 O chiếm thể tích lớn hơn khi ở trạng thái rắn. Vì vậy, nước đá có khối lượng riêng nhỏ hơn nước lỏng và có thể nổi trên mặt nước. A và C sai vì trái với các giá trị trong Bảng 1. B sai vì đóng băng là sự chuyển thể, không làm phân hủy các phân tử H2 O. Chọn D.",
+  "18": "Phân tích sự biến đổi khối lượng riêng theo nhiệt độ và phân biệt hiện tượng quan sát được với nguyên nhân gây ra hiện tượng. a) Đúng. Trong Bảng 1, giá trị khối lượng riêng lớn nhất của nước lỏng là 999,97 kg/m³ tại 4 °C. b) Sai. Khi nhiệt độ giảm từ 4 °C xuống 0 °C, khối lượng riêng giảm từ 999,97 xuống 999,84 kg/m³. c) Đúng. Khi khối băng nổi cân bằng, tổng lực tác dụng lên khối băng bằng không nên lực đẩy Archimedes cân bằng với trọng lực. d) Sai. Sự khác biệt về khối lượng riêng giải thích khả năng nổi của nước đá nhưng không chứng minh áp suất là nguyên nhân duy nhất của hiện tượng đóng băng. Hiện tượng đóng băng của hồ còn phụ thuộc vào trao đổi nhiệt, đối lưu và các điều kiện môi trường. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "19": "Tính thể tích nước trước và sau khi đóng băng từ khối lượng và khối lượng riêng, sau đó xác định độ tăng thể tích. Khối lượng nước trước và sau khi đóng băng đều bằng 5,00 kg. 5 Thể tích nước lỏng ban đầu = 999,84 ≈ 0,0050008 m³ = 5,0008 L. 5 Thể tích nước đá sau khi đóng băng = 917 ≈ 0,0054526 m³ = 5,4526 L. Độ tăng thể tích = 5,4526 − 5,0008 = 0,4518 L ≈ 0,45 L. B sai vì đánh đồng độ chênh lệch khối lượng riêng với độ tăng thể tích. C sai vì đây là thể tích gần đúng của toàn bộ khối nước đá, không phải phần thể tích tăng thêm. D sai vì kết quả nhỏ hơn khoảng mười lần so với độ tăng thể tích thực tế. Chọn A.",
+  "20": "So sánh các cặp mô hình có cùng trạng thái chuyển động nhưng khác áp suất, sau đó đối chiếu độ lớn của hai mức thay đổi. Khi lưỡi kim loại đứng yên, so sánh P và Q để xác định ảnh hưởng của việc tăng áp suất. Mức tăng khối lượng băng nóng chảy khi đứng yên = 8 − 2 = 6 mg. Khi lưỡi kim loại chuyển động, so sánh R và S. Mức tăng khối lượng băng nóng chảy khi chuyển động = 24 − 12 = 12 mg. 12 Tỉ số giữa hai mức tăng = 6 = 2. A sai vì đảo ngược kết quả của hai trường hợp. B sai vì mức tăng khi lưỡi kim loại chuyển động là 12 mg. D sai vì khối lượng băng nóng chảy đều tăng khi áp suất tăng trong hai cặp mô hình được khảo sát. Kết quả cho thấy ảnh hưởng của áp suất trong mô hình phụ thuộc vào trạng thái chuyển động, nhưng chưa đủ để khẳng định cơ chế duy nhất gây nóng chảy. Chọn C.",
+  "21": "Xác định các chất phản ứng và sản phẩm được mô tả trong thí nghiệm 2. Trong thí nghiệm 2, hydrogen phản ứng với copper(II) oxide, tạo thành copper và nước. Phương trình phù hợp là H2 + CuO → Cu +H2 O. B sai vì đây là phương trình tổng hợp nước trong thí nghiệm 1. C sai vì biểu diễn chiều ngược lại của phản ứng được khảo sát. D sai vì không có hydrogen tham gia và không tạo thành nước. Chọn A.",
+  "22": "Phân tích vai trò của từng chất và đánh giá ảnh hưởng của tạp chất, sai lệch nền đối với kết quả thí nghiệm. a) Đúng. Theo Bảng 3, sau thử nghiệm 6 còn lại 10 mL H2 và không còn O2 . b) Sai. Hydrogen là chất khử CuO, còn CaCl2 có nhiệm vụ giữ lại hơi nước. c) Đúng. Tạp chất phản ứng với H2 và tạo thêm nước có thể làm tăng khối lượng của bộ phận hấp thụ nước, gây sai lệch khi quy toàn bộ lượng nước thu được cho phản ứng của CuO. d) Sai. Thử nghiệm T cho thấy bộ phận chứa CaCl2 có thể tăng khối lượng 0,04 g ngay cả khi không sử dụng CuO. Cần trừ sai lệch nền này để xác định lượng nước thực sự được tạo thành do phản ứng hóa học. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "23": "Truy xuất thông tin về chức năng của bộ phận hấp thụ hơi nước trong thí nghiệm 2. CaCl2 khan có khả năng hút nước và được sử dụng để giữ lại hơi nước tạo thành. Độ tăng khối lượng của bộ phận chứa CaCl2 sau khi hiệu chỉnh sai lệch nền được dùng để xác định khối lượng nước tạo thành. A sai vì Cu là sản phẩm rắn của phản ứng. C sai vì CuO là chất bị khử trong phản ứng. D sai vì H2 là chất khử. Chọn B.",
+  "24": "Dựa vào tỉ lệ phản ứng giữa hydrogen và oxygen để xác định chất giới hạn, lượng oxygen còn lại và phần trăm oxygen đã phản ứng. Phương trình phản ứng: 2H2 + O2 → 2H2 O. Theo phương trình và dữ liệu trong Bảng 3, tỉ lệ thể tích H2 và O2 thực sự phản ứng ở cùng nhiệt độ, áp suất là 2 : 1. 70 Để phản ứng hết 70 mL H2 cần = 35 mL O2 . 2 Vì có 50 mL O2 ban đầu nên H2 phản ứng hết, O2 còn dư. Thể tích O2 còn lại = 50 − 35 = 15 mL. 35 Phần trăm O2 ban đầu đã phản ứng = 50 × 100% = 70%. A sai vì 30% là tỉ lệ O2 còn lại. B sai vì 35 mL là thể tích O2 đã phản ứng. C sai vì sử dụng tỉ lệ phản ứng không phù hợp với phương trình hóa học. Chọn D.",
+  "25": "Hiệu chỉnh độ tăng khối lượng của bộ phận hấp thụ nước, xác định lượng CuO đã phản ứng theo phương trình hóa học rồi tính phần trăm chuyển hóa. Theo Bảng 4, độ tăng khối lượng bộ phận chứa CaCl2 trong thử nghiệm Q là 0,76 g. Độ tăng khối lượng trong thử nghiệm đối chứng T là 0,04 g. Khối lượng nước thực sự tạo thành = 0,76 − 0,04 = 0,72 g. Chỗ trống (1) chọn B. Khối lượng mol của H2 O bằng 18 g/mol; khối lượng mol của CuO bằng 80 g/mol. 0,72 Số mol H2 O tạo thành = 18 = 0,04 mol. Theo phương trình H2 + CuO → Cu +H2 O, số mol CuO phản ứng bằng số mol H2 O tạo thành. Khối lượng CuO đã phản ứng = 0,04 × 80 = 3,20 g. Có thể kiểm tra kết quả bằng độ giảm khối lượng chất rắn: 0,04 × 16 = 0,64 g, phù hợp với số liệu của thử nghiệm Q. Chỗ trống (2) chọn C. 3,20 Phần trăm khối lượng CuO đã phản ứng = 4,00 × 100% = 80%. Chỗ trống (3) chọn D. Thẻ A là độ tăng khối lượng bộ phận hấp thụ nước trước khi hiệu chỉnh sai lệch nền. Kết luận: (1) B; (2) C; (3) D.",
+  "26": "Truy xuất thông tin về các ion gây độ cứng của nước được trình bày trong ngữ liệu. Tính cứng của nước chủ yếu liên quan đến sự hiện diện của các ion Ca2+ và Mg2+ hòa tan. B sai vì Na+ và Cl− không phải các ion trực tiếp gây độ cứng theo định nghĩa thông thường. C sai vì H+ và OH − chủ yếu liên quan đến tính acid, tính base của dung dịch. D sai vì CO3 2− và HCO3 − không phải hai cation gây độ cứng được khảo sát trong mô hình. Chọn A.",
+  "27": "Tính nồng độ từng ion còn lại sau khi xử lý rồi áp dụng công thức tính độ cứng quy đổi. Theo Bảng 6, phương án D loại bỏ 85% Ca2+ và 75% Mg 2+ . Nồng độ Ca2+ còn lại = 120 × (1 − 0,85) = 18 mg/L. Nồng độ Mg2+ còn lại = 48 × (1 − 0,75) = 12 mg/L. Chỉ số độ cứng quy đổi của nước sau xử lý = 100 × (18/40 + 12/24). 𝐷 = 100 × (0,45 + 0,50) = 95 mg/L. A sai vì 500 mg/L là chỉ số độ cứng quy đổi của nước trước khi xử lý. B sai vì 405 mg/L là lượng độ cứng quy đổi đã được loại bỏ. D sai vì 30 mg/L là tổng nồng độ khối lượng của hai ion còn lại, chưa quy đổi theo CaCO3 . Chọn C.",
+  "28": "Xác định các giá trị bất lợi của nồng độ và hiệu suất, lập cân bằng lượng ion, tính khối lượng kết tủa và lượng hóa chất cần cấp theo các điều kiện cực trị khác nhau. a) Nồng độ Ca2+ lớn nhất = 120 × 1,05 = 126 mg/L. Nồng độ Mg2+ lớn nhất = 48 × 1,05 = 50,4 mg/L. Trong 1000 L nước, khối lượng Ca2+ và Mg2+ lần lượt bằng 126 g và 50,4 g. 126 Số mol Ca2+ = = 3,15 mol. 40 50,4 Số mol Mg2+ = = 2,10 mol. 24 Tổng số mol ion gây độ cứng = 3,15 + 2,10 = 5,25 mol. Phát biểu đúng. b) Theo Bảng 6, hiệu suất loại bỏ Ca2+ và Mg2+ của phương án B lần lượt bằng 90% và 85%. Hiệu suất nhỏ nhất của hai ion lần lượt bằng 87% và 82%. Nồng độ Ca2+ còn lại lớn nhất = 126 × 0,13 = 16,38 mg/L. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × 0,18 = 9,072 mg/L. Chỉ số độ cứng quy đổi lớn nhất = 100 × (16,38/40 + 9,072/24) = 78,75 mg/L. Giá trị 63 mg/L chỉ thu được khi sử dụng nồng độ ban đầu lớn nhất nhưng chưa xét sự suy giảm hiệu suất loại bỏ. Phát biểu sai. c) Số mol Ca2+ được loại bỏ = 3,15 × 0,87 = 2,7405 mol. Số mol Mg2+ được loại bỏ = 2,10 × 0,82 = 1,722 mol. Theo phương trình ion rút gọn, số mol CaCO3 tạo thành bằng 2,7405 mol và số mol MgCO3 tạo thành bằng 1,722 mol. Khối lượng mol của CaCO3 và MgCO3 lần lượt bằng 100 g/mol và 84 g/mol. Tổng khối lượng kết tủa = 2,7405 × 100 + 1,722 × 84 = 274,05 + 144,648 = 418,698 g. Phát biểu đúng. d) Để xác định lượng hóa chất tối đa cần chuẩn bị, sử dụng hiệu suất loại bỏ danh định của phương án B. Tổng số mol ion được loại bỏ lớn nhất = 3,15 × 0,90 + 2,10 × 0,85 = 4,62 mol. Khối lượng mol Na2 CO3 bằng 106 g/mol. Khối lượng Na2 CO3 tinh khiết tối thiểu theo phương trình phản ứng = 4,62 × 106 = 489,72 g. Theo Bảng 6, phương án B sử dụng hóa chất có độ tinh khiết 90% và hệ số cấp dư 1,05. 1,05 Khối lượng Na2 CO3 thương phẩm tối đa cần chuẩn bị = 489,72 × 0,90 = 571,34 g. Giá trị 489,72 g chưa xét độ tinh khiết và hệ số cấp dư. Phát biểu sai. Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.",
+  "29": "Xác định lượng ion ban đầu trong trường hợp bất lợi, tính liên tiếp lượng ion bị loại bỏ và còn lại qua hai giai đoạn, sau đó lập cân bằng hóa chất riêng cho từng giai đoạn. Nồng độ ban đầu trong trường hợp khảo sát của Ca2+ và Mg2+ lần lượt bằng 126 mg/L và 50,4 mg/L. 126 50,4 Trong 1000 L nước, số mol Ca2+ ban đầu = 40 = 3,15 mol và số mol Mg2+ ban đầu = 24 = 2,10 mol. Giai đoạn 1 sử dụng phương án A. Hiệu suất thực tế loại Ca2+ và Mg2+ lần lượt bằng 67% và 57%. Số mol Ca2+ bị loại bỏ ở giai đoạn 1 = 3,15 × 0,67 = 2,1105 mol. Số mol Mg2+ bị loại bỏ ở giai đoạn 1 = 2,10 × 0,57 = 1,197 mol. Tổng số mol ion được loại bỏ ở giai đoạn 1 = 2,1105 + 1,197 = 3,3075 mol. Số mol Ca2+ còn lại sau giai đoạn 1 = 3,15 − 2,1105 = 1,0395 mol. Số mol Mg2+ còn lại sau giai đoạn 1 = 2,10 − 1,197 = 0,903 mol. Theo Bảng 6, phương án A sử dụng Na2 CO3 có độ tinh khiết 95% và hệ số cấp dư 1,10. 1,10 Khối lượng hóa chất thương phẩm ở giai đoạn 1 = 3,3075 × 106 × 0,95 ≈ 405,9511 g. Giai đoạn 2 sử dụng phương án B. Hiệu suất thực tế loại Ca2+ và Mg2+ lần lượt bằng 87% và 82%. Số mol Ca2+ bị loại bỏ ở giai đoạn 2 = 1,0395 × 0,87 = 0,904365 mol. Số mol Mg2+ bị loại bỏ ở giai đoạn 2 = 0,903 × 0,82 = 0,74046 mol. Tổng số mol ion được loại bỏ ở giai đoạn 2 = 0,904365 + 0,74046 = 1,644825 mol. Số mol Ca2+ còn lại cuối giai đoạn 2 = 1,0395 − 0,904365 = 0,135135 mol. Số mol Mg2+ còn lại cuối giai đoạn 2 = 0,903 − 0,74046 = 0,16254 mol. Trong 1000 L nước, nồng độ Ca2+ cuối cùng = 0,135135 × 40 = 5,4054 mg/L. Nồng độ Mg2+ cuối cùng = 0,16254 × 24 = 3,90096 mg/L. Chỉ số độ cứng quy đổi cuối cùng = 100 × (5,4054/40 + 3,90096/24) = 29,7675 mg/L ≈ 29,77 mg/L. Theo Bảng 6, phương án B sử dụng hóa chất có độ tinh khiết 90% và hệ số cấp dư 1,05. 1,05 Khối lượng hóa chất thương phẩm ở giai đoạn 2 = 1,644825 × 106 × 0,90 ≈ 203,4094 g. Tổng khối lượng hóa chất thương phẩm sử dụng trong hai giai đoạn = 405,9511 + 203,4094 ≈ 609,36 g. Phương án A chỉ tính gần đúng lượng Na2 CO3 tinh khiết theo tỉ lệ phản ứng, chưa xét đầy đủ lượng cấp dư và độ tinh khiết. Phương án B có giá trị gần nhất với kết quả tính được trong các phương án đã cho. Phương án C sử dụng kết quả của một giai đoạn xử lý bằng phương án B thay cho hai giai đoạn liên tiếp. Phương án D bỏ qua các hệ số hiệu chỉnh lượng hóa chất thương phẩm. Chọn B.",
+  "30": "Xác định riêng các trường hợp cực trị về chất lượng nước, nhu cầu hóa chất và lượng độ cứng được loại bỏ, sau đó tính hiệu quả sử dụng hóa chất và kiểm tra đồng thời năm điều kiện. Nồng độ Ca2+ ban đầu lớn nhất = 120 × 1,05 = 126 mg/L; nồng độ Mg2+ ban đầu lớn nhất = 48 × 1,05 = 50,4 mg/L. Trong 1000 L nước, số mol Ca2+ và Mg2+ lớn nhất lần lượt bằng 3,15 mol và 2,10 mol. 0,95 Số mol Ca2+ ban đầu nhỏ nhất = 120 × 40 = 2,85 mol. 0,95 Số mol Mg2+ ban đầu nhỏ nhất = 48 × 24 = 1,90 mol. Gọi ℎ1 và ℎ2 là hiệu suất loại bỏ danh định của Ca2+ và Mg2+ biểu diễn dưới dạng số thập phân; p là độ tinh khiết hóa chất biểu diễn dưới dạng số thập phân. Độ cứng quy đổi lớn nhất của nước sau xử lý = 100 × [3,15 × (1 − ℎ1 + 0,03) + 2,10 × (1 − ℎ2 + 0,03)]. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × (1 − ℎ2 + 0,03). 𝑘 Khối lượng hóa chất thương phẩm tối đa cần chuẩn bị = (3,15 × ℎ1 + 2,10 × ℎ2 ) × 106 × 𝑝. Khối lượng độ cứng quy đổi được loại bỏ nhỏ nhất trong 1000 L nước, tính bằng g CaCO3 tương đương, bằng 100 × [2,85 × (ℎ1 − 0,03) + 1,90 × (ℎ2 − 0,03)]. Phương án A: Hiệu suất nhỏ nhất loại Ca2+ và Mg2+ lần lượt bằng 67% và 57%. Độ cứng quy đổi lớn nhất = 100 × (3,15 × 0,33 + 2,10 × 0,43) = 194,25 mg/L. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × 0,43 = 21,672 mg/L. 1,10 Khối lượng hóa chất tối đa = (3,15 × 0,70 + 2,10 × 0,60) × 106 × 0,95 ≈ 425,28 g. Lượng độ cứng quy đổi được loại bỏ nhỏ nhất = 100 × (2,85 × 0,67 + 1,90 × 0,57) = 299,25 g. 299,25 Hiệu quả sử dụng hóa chất nhỏ nhất theo quy ước = 425,28 ≈ 0,704 g/g. Chi phí bằng 4 đơn vị. Phương án A không đạt yêu cầu về độ cứng còn lại và nồng độ Mg2+ . Phương án B: Hiệu suất nhỏ nhất loại Ca2+ và Mg2+ lần lượt bằng 87% và 82%. Độ cứng quy đổi lớn nhất = 100 × (3,15 × 0,13 + 2,10 × 0,18) = 78,75 mg/L. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × 0,18 = 9,072 mg/L. 1,05 Khối lượng hóa chất tối đa = (3,15 × 0,90 + 2,10 × 0,85) × 106 × 0,90 = 571,34 g. Lượng độ cứng quy đổi được loại bỏ nhỏ nhất = 100 × (2,85 × 0,87 + 1,90 × 0,82) = 403,75 g. 403,75 Hiệu quả sử dụng hóa chất nhỏ nhất theo quy ước = 571,34 ≈ 0,7067 g/g. Chi phí bằng 6 đơn vị. Phương án B đạt đầy đủ cả năm yêu cầu. Phương án C: Hiệu suất nhỏ nhất loại Ca2+ và Mg2+ đều bằng 92%. Độ cứng quy đổi lớn nhất = 100 × (3,15 × 0,08 + 2,10 × 0,08) = 42 mg/L. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × 0,08 = 4,032 mg/L. 1,20 Khối lượng hóa chất tối đa = (3,15 × 0,95 + 2,10 × 0,95) × 106 × 0,80 = 793,0125 g. Lượng độ cứng quy đổi được loại bỏ nhỏ nhất = 100 × (2,85 × 0,92 + 1,90 × 0,92) = 437 g. 437 Hiệu quả sử dụng hóa chất nhỏ nhất theo quy ước = 793,0125 ≈ 0,5511 g/g. Chi phí bằng 8 đơn vị. Phương án C không đạt yêu cầu về lượng hóa chất, chi phí và hiệu quả sử dụng hóa chất. Phương án D: Hiệu suất nhỏ nhất loại Ca2+ và Mg2+ lần lượt bằng 82% và 72%. Độ cứng quy đổi lớn nhất = 100 × (3,15 × 0,18 + 2,10 × 0,28) = 115,50 mg/L. Nồng độ Mg2+ còn lại lớn nhất = 50,4 × 0,28 = 14,112 mg/L. 1,10 Khối lượng hóa chất tối đa = (3,15 × 0,85 + 2,10 × 0,75) × 106 × 0,98 ≈ 505,97 g. Lượng độ cứng quy đổi được loại bỏ nhỏ nhất = 100 × (2,85 × 0,82 + 1,90 × 0,72) = 370,50 g. 370,50 Hiệu quả sử dụng hóa chất nhỏ nhất theo quy ước = 505,97 ≈ 0,7323 g/g. Chi phí bằng 5 đơn vị. Phương án D không đạt yêu cầu về độ cứng còn lại và nồng độ Mg2+ . Chỉ phương án B đáp ứng đồng thời cả năm điều kiện. Chọn D.",
+  "31": "Xác định vật liệu cảm biến, phân tử đích và đại lượng được ghi nhận trực tiếp trong ngữ liệu. Cảm biến sử dụng ống nano carbon thành đơn được bọc polymer. Khi phát hiện IAA, cường độ huỳnh quang NIR thay đổi. B sai vì công nghệ này không yêu cầu đưa gene mã hóa protein huỳnh quang vào cây. C sai vì cảm biến phát hiện trực tiếp IAA, không chỉ suy ra hormone qua tốc độ sinh trưởng. D sai vì diệp lục không chuyển hóa thành IAA. Chọn A.",
+  "32": "Trước hết chuyển tín hiệu của hai mẫu thành nồng độ IAA theo đường chuẩn, sau đó tính phần trăm tăng so với mẫu đối chứng. Mẫu thiếu nước có tín hiệu 1,50 nên nồng độ IAA là: 1,50−1 𝐶1 = =12,5 nM 0,04 Mẫu đối chứng có tín hiệu 1,40 nên: 1,40−1 𝐶2 = =10 nM 0,04 Phần trăm tăng: 12,5−10 ×100%=25% 10 Hai bước chuyển đổi tín hiệu và so sánh tương đối cho kết quả 25%. Chọn C.",
+  "33": "Đối chiếu từng phát biểu với nguyên lí hoạt động, ưu điểm và phạm vi thử nghiệm; phân biệt kết quả quan sát với kết luận nhân quả. a) Đúng. Sự thay đổi cường độ huỳnh quang NIR là tín hiệu trực tiếp được sử dụng để phát hiện IAA. b) Sai. Cảm biến nano không yêu cầu biến đổi gene của cây, khác với một số cảm biến sinh học dựa trên protein huỳnh quang. c) Đúng. Cả bốn loài thực vật này đều được nêu trong bài báo. d) Sai. Bảng chỉ cung cấp dữ liệu mô phỏng ở một số điều kiện. Không thể suy rộng thành quy luật phổ quát hoặc khẳng định quan hệ nhân quả cho mọi loài.",
+  "34": "Ghép lần lượt thành phần cấu tạo, vật liệu bao bọc, phân tử đích và đặc điểm nổi bật của công nghệ. Vị trí {1}: ống nano carbon thành đơn (SWNT) là thành phần nano của cảm biến. Vị trí {2}: polymer có thiết kế đặc biệt bao bọc các ống nano. Vị trí {3}: IAA là hormone thực vật mà cảm biến cần phát hiện. Vị trí {4}: cảm biến không yêu cầu biến đổi gene của cây. Protein huỳnh quang và sắc ký lỏng là các phương án nhiễu.",
+  "35": "Đổi sai số tín hiệu thành sai số nồng độ; tính độ chênh lệch danh định của từng cặp; trừ tổng sai số của hai phép đo để tìm cận dưới; cuối cùng so sánh các cận dưới. Đường chuẩn có hệ số góc 0,04 đơn vị tín hiệu trên mỗi nM. Do đó, sai số tín hiệu ±0,04 tương ứng sai số nồng độ ±1 nM ở mỗi mẫu. Từ bảng, nồng độ danh định lần lượt là: đối chứng 10 nM; bóng râm 15 nM; nhiệt độ cao 20 nM; thiếu nước 12,5 nM. Vì hai phép đo đều có sai số, tổng sai số tối đa của độ chênh lệch là 2 nM. Các cận dưới lần lượt là: bóng râm - đối chứng: 5−2=3 nM; nhiệt độ cao - đối chứng: 10−2=8 nM; thiếu nước - đối chứng: 2,5−2=0,5 nM; nhiệt độ cao - thiếu nước: 7,5−2=5,5 nM. Cận dưới lớn nhất là 8 nM, thuộc cặp nhiệt độ cao và đối chứng. Chọn B.",
+  "36": "Phân biệt khả năng bám vào biểu mô khứu giác với khả năng di chuyển trực tiếp của vi khuẩn vào não. Nhóm nghiên cứu sàng lọc các chủng Lactobacillus dựa trên khả năng liên kết với một phân tử trên biểu mô khứu giác, sau đó lựa chọn L. plantarum để biến đổi gene. A sai vì bài báo nhấn mạnh vi khuẩn hiếm khi di chuyển từ mũi lên não. B và C không phải tiêu chí lựa chọn được nêu trong ngữ liệu. Chọn D.",
+  "37": "Lấy lượng thức ăn trung bình của nhóm đối chứng trừ lượng thức ăn của nhóm biến đổi gene, sau đó chia cho lượng thức ăn của nhóm đối chứng. Mức giảm lượng thức ăn: 5,0−3,8=1,2 g/con/ngày Tỉ lệ giảm: 1,2 ×100%=24% 5,0 Tỉ lệ cần tính lấy nhóm đối chứng dung môi làm mẫu số, không lấy nhóm vi khuẩn không biến đổi gene. Chọn A.",
+  "38": "Đối chiếu từng phát biểu với quy trình nghiên cứu; chú ý phân biệt sự khuếch tán của phân tử với sự di chuyển của vi khuẩn và kết quả trên động vật với ứng dụng ở người. a) Đúng. Việc sàng lọc dựa trên khả năng liên kết với phân tử hiện diện trên biểu mô khứu giác. b) Sai. Ngữ liệu cho biết vi khuẩn hiếm khi di chuyển từ mũi lên não. Con đường được khai thác chủ yếu liên quan đến sự khuếch tán của một số phân tử. c) Đúng. Biến đổi gene giúp L. plantarum tổng hợp và tiết hormone điều hòa cảm giác thèm ăn. d) Sai. Đây là kết quả trên chuột, chưa đủ chứng minh tính an toàn và hiệu quả lâm sàng ở người.",
+  "39": "Tính chênh lệch lượng thức ăn; lấy chênh lệch chia cho lượng thức ăn của nhóm không biến đổi; tính xác suất từ số cá thể giảm khối lượng trên tổng số cá thể; cuối cùng tính độ thay đổi khối lượng trung bình ở từng nhóm. Chênh lệch lượng thức ăn: 4,8−3,8=1,0 g/con/ngày. 1,0 Tỉ lệ giảm so với nhóm không biến đổi: ×100%≈20,8%. 4,8 8 Xác suất chọn được cá thể giảm khối lượng trong nhóm biến đổi gene: 𝑃= 10 =0,8=80%. Nhóm không biến đổi gene: 43,0−40,0=+3,0 g/con. Nhóm biến đổi gene: 38,0−40,0=−2,0 g/con.",
+  "40": "Tính riêng phần trăm giảm lượng thức ăn, phần trăm thay đổi khối lượng ở nhóm thử nghiệm và đối chứng, tỉ số chỉ số hormone và xác suất giảm khối lượng; sau đó đánh giá giới hạn suy luận từ mô hình động vật. Lượng thức ăn giảm so với đối chứng dung môi: 5,0−3,8 ×100%=24% 5,0 Phần trăm thay đổi khối lượng nhóm biến đổi gene: 38,0−40,0 ×100%=−5% 40,0 Phần trăm thay đổi khối lượng nhóm đối chứng dung môi: 44,0−40,0 ×100%=10% 40,0 Tỉ số chỉ số hormone giữa nhóm biến đổi gene và nhóm đối chứng dung môi: 6,0 =6 1,0 Xác suất cá thể giảm khối lượng trong nhóm biến đổi gene: 8 𝑃= =80% 10 Các phép tính đều phù hợp với phương án B. Tuy nhiên, đây là dữ liệu mô phỏng trong mô hình chuột. Kết quả chưa chứng minh hiệu quả trên người, chưa chứng minh vi khuẩn đi vào não và cũng chưa đủ để khẳng định hormone là cơ chế duy nhất tạo ra tác động. Chọn B."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — Đề 02 (ILP), phần Khoa học: Vật lí 15 câu + Hóa học 15 câu + Sinh học 10 câu = 40 câu, đánh số lại 1–40",
+  "khoang_cau_theo_mon": {
+   "vat_ly": "1–15 (nguồn Câu 01–15)",
+   "hoa_hoc": "16–30 (nguồn Câu 01–15)",
+   "sinh_hoc": "31–40 (nguồn Câu 01–10)"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": [
+   "5cabd8f502a92dbadd289c3481a9fb89",
+   "9878b1be381442231fc6d80845886f96",
+   "448569b494c9c3dc69606357c3925a83"
+  ],
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-02/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": [
+   "4eb4c93e489f08aee5fb8e442c3f806a",
+   "573a19477b0921685c6cc4c31d8ae537",
+   "b9ff6cb9b6b334452450bbb98fc0032b"
+  ],
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán đáp án–phương án và tính lại các câu số; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "dedupe": "Đối chiếu body_ratio>=0,6 với pool Khoa học live 1511 câu trong ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (section=sci, gồm kh-*, *khoa-hoc*, *-kh-*) theo logic ~/workspace/thuc-chien-luyen-de/doi-chieu-trung.py: 0/40 câu trùng, dưới ngưỡng bỏ 80%.",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); Hình 1 Hóa học đã render kiểm (đồ thị khối lượng riêng nước lỏng theo nhiệt độ, cùng số liệu Bảng 1).",
+   "Câu 29 (Hóa nguồn 14): tính đúng tổng hóa chất ≈609,36 g, không có trong 4 phương án (524,94/578,75/571,34/498,45 g); đề hỏi cặp 'gần nhất' và lời giải nguồn chọn B (578,75 g, gần nhất trong các phương án) — giữ đáp án B, cần phản biện chốt; không để null vì stem 'gần nhất' vẫn xác định duy nhất B.",
+   "Câu 25 (Hóa nguồn 10): ngân hàng thẻ in không đánh nhãn; lời giải nguồn ghi (1) B; (2) C; (3) D theo thứ tự thẻ 0,76 g/0,72 g/3,20 g/80% — khớp tính lại 0,72 g, 3,20 g, 80%.",
+   "Ngữ liệu 03 Hóa học là nội dung ILP bổ sung mới (nguồn tự ghi hai PDF gốc chỉ có 2 ngữ liệu/10 câu); giữ nguyên văn ghi chú đó trong passage.",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy từ loi-giai nguồn sau khi kiểm nhất quán."
+  ]
+ }
+}

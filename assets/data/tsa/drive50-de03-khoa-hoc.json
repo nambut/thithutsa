@@ -1,0 +1,1290 @@
+{
+ "id": "drive50-de03-khoa-hoc",
+ "examId": "drive50de03khoahoc",
+ "code": "DRIVE50DE03KHOAHOC",
+ "name": "Drive TSA ĐỀ 03 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 28,
+  "input": 3,
+  "tf": 6,
+  "drag": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Cơ chế nào hợp lí nhất giải thích khả năng cải thiện hiệu suất của pin perovskite–silic?",
+   "code": "DRIVE50DE03KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — PIN MẶT TRỜI HAI LỚP VÀ GIỚI HẠN HIỆU SUẤT\nÁnh sáng Mặt trời gồm nhiều vùng bước sóng khác nhau. Khi photon được hấp thụ bởi vật liệu bán dẫn, một phần năng lượng có thể được biến đổi thành điện năng. Tuy nhiên, không phải toàn bộ bức xạ tới bề mặt pin đều chuyển thành điện: một phần bị phản xạ, một phần không được hấp thụ hiệu quả và một phần trở thành nhiệt. Hiệu suất chuyển đổi η được xác định bởi tỉ số giữa công suất điện đầu ra và công suất bức xạ tới bề mặt pin, với các đại lượng được đo trong cùng điều kiện.\nTheo bài báo Tia Sáng công bố tháng 4/2023, một nhóm nghiên cứu đã đạt hiệu suất 33,2% với pin ghép perovskite–silic; kỷ lục trước đó là 32,5%. Hai vật liệu có vùng hấp thụ ánh sáng bổ sung nhau: perovskite hấp thụ tốt hơn vùng xanh lam và xanh lá, trong khi silic sử dụng hiệu quả hơn vùng đỏ và hồng ngoại. Vì vậy, mô hình ghép lớp có tiềm năng tận dụng phổ bức xạ tốt hơn. Kết quả kỷ lục của tế bào nghiên cứu không đồng nghĩa mọi mô-đun thương mại ngoài trời đều đạt cùng hiệu suất.\nĐể khảo sát định lượng, một nhóm học sinh xây dựng mô hình giả định gồm ba mẫu pin có cùng diện tích 1,50 m², cùng hướng chiếu và công suất bức xạ 800 W/m². Mẫu S là silic đơn lớp, mẫu T là pin ghép hai lớp lý tưởng trong mô hình, mẫu T* là pin ghép chịu thêm tổn hao điện trên đường truyền. Công suất điện ghi ở bảng là giá trị ổn định trung bình trong điều kiện giả định. Khi thay đổi mức chiếu sáng, đề bài cho phép coi hiệu suất của từng mẫu không đổi trong khoảng khảo sát, trừ khi nêu thêm điều kiện.\nMột kỹ sư muốn chọn pin cho hệ thống hoạt động 4 giờ/ngày ở mức bức xạ đã cho. Phần điện năng có ích phải tính từ công suất thực tế của từng mẫu và thời gian vận hành; không được nhầm giữa “điểm phần trăm hiệu suất” với “phần trăm tăng điện năng”. Mặt khác, muốn kết luận việc ghép vật liệu gây ra cải thiện, cần kiểm soát diện tích, phổ nguồn sáng, nhiệt độ, tải điện và sai số đo. Những dữ liệu thu được chỉ kiểm tra mô hình trong phạm vi điều kiện đã áp dụng.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/pin-mat-troi-perovskite-silic-dat-hieu-suat-ky-luc-33-2-5033662.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Mẫu pin | η danh định | P điện đo được (W) | Ghi chú; S | 26,0% | 312,0 | Silic đơn lớp; T | 33,2% | 398,4 | Pin ghép lý tưởng; T* | — | 372,0 | Pin ghép có tổn hao]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hai lớp tận dụng các vùng bước sóng bổ sung nhau."
+    },
+    {
+     "label": "B",
+     "text": "Pin ghép làm tăng năng lượng của mỗi photon tới."
+    },
+    {
+     "label": "C",
+     "text": "Mọi bức xạ tới đều biến thành điện năng."
+    },
+    {
+     "label": "D",
+     "text": "Công suất đầu ra chỉ phụ thuộc vào diện tích."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "input",
+   "text": "Từ bảng số liệu, công suất bức xạ chiếu tới mỗi mẫu là bao nhiêu watt? (Điền số)\n[[input:ans1]]",
+   "code": "DRIVE50DE03KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — PIN MẶT TRỜI HAI LỚP VÀ GIỚI HẠN HIỆU SUẤT\nÁnh sáng Mặt trời gồm nhiều vùng bước sóng khác nhau. Khi photon được hấp thụ bởi vật liệu bán dẫn, một phần năng lượng có thể được biến đổi thành điện năng. Tuy nhiên, không phải toàn bộ bức xạ tới bề mặt pin đều chuyển thành điện: một phần bị phản xạ, một phần không được hấp thụ hiệu quả và một phần trở thành nhiệt. Hiệu suất chuyển đổi η được xác định bởi tỉ số giữa công suất điện đầu ra và công suất bức xạ tới bề mặt pin, với các đại lượng được đo trong cùng điều kiện.\nTheo bài báo Tia Sáng công bố tháng 4/2023, một nhóm nghiên cứu đã đạt hiệu suất 33,2% với pin ghép perovskite–silic; kỷ lục trước đó là 32,5%. Hai vật liệu có vùng hấp thụ ánh sáng bổ sung nhau: perovskite hấp thụ tốt hơn vùng xanh lam và xanh lá, trong khi silic sử dụng hiệu quả hơn vùng đỏ và hồng ngoại. Vì vậy, mô hình ghép lớp có tiềm năng tận dụng phổ bức xạ tốt hơn. Kết quả kỷ lục của tế bào nghiên cứu không đồng nghĩa mọi mô-đun thương mại ngoài trời đều đạt cùng hiệu suất.\nĐể khảo sát định lượng, một nhóm học sinh xây dựng mô hình giả định gồm ba mẫu pin có cùng diện tích 1,50 m², cùng hướng chiếu và công suất bức xạ 800 W/m². Mẫu S là silic đơn lớp, mẫu T là pin ghép hai lớp lý tưởng trong mô hình, mẫu T* là pin ghép chịu thêm tổn hao điện trên đường truyền. Công suất điện ghi ở bảng là giá trị ổn định trung bình trong điều kiện giả định. Khi thay đổi mức chiếu sáng, đề bài cho phép coi hiệu suất của từng mẫu không đổi trong khoảng khảo sát, trừ khi nêu thêm điều kiện.\nMột kỹ sư muốn chọn pin cho hệ thống hoạt động 4 giờ/ngày ở mức bức xạ đã cho. Phần điện năng có ích phải tính từ công suất thực tế của từng mẫu và thời gian vận hành; không được nhầm giữa “điểm phần trăm hiệu suất” với “phần trăm tăng điện năng”. Mặt khác, muốn kết luận việc ghép vật liệu gây ra cải thiện, cần kiểm soát diện tích, phổ nguồn sáng, nhiệt độ, tải điện và sai số đo. Những dữ liệu thu được chỉ kiểm tra mô hình trong phạm vi điều kiện đã áp dụng.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/pin-mat-troi-perovskite-silic-dat-hieu-suat-ky-luc-33-2-5033662.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Mẫu pin | η danh định | P điện đo được (W) | Ghi chú; S | 26,0% | 312,0 | Silic đơn lớp; T | 33,2% | 398,4 | Pin ghép lý tưởng; T* | — | 372,0 | Pin ghép có tổn hao]",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "tf",
+   "text": "Khẳng định sau đây đúng hay sai?\n“T hơn S 7,2 điểm phần trăm hiệu suất và tăng 27,7% công suất điện”",
+   "code": "DRIVE50DE03KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — PIN MẶT TRỜI HAI LỚP VÀ GIỚI HẠN HIỆU SUẤT\nÁnh sáng Mặt trời gồm nhiều vùng bước sóng khác nhau. Khi photon được hấp thụ bởi vật liệu bán dẫn, một phần năng lượng có thể được biến đổi thành điện năng. Tuy nhiên, không phải toàn bộ bức xạ tới bề mặt pin đều chuyển thành điện: một phần bị phản xạ, một phần không được hấp thụ hiệu quả và một phần trở thành nhiệt. Hiệu suất chuyển đổi η được xác định bởi tỉ số giữa công suất điện đầu ra và công suất bức xạ tới bề mặt pin, với các đại lượng được đo trong cùng điều kiện.\nTheo bài báo Tia Sáng công bố tháng 4/2023, một nhóm nghiên cứu đã đạt hiệu suất 33,2% với pin ghép perovskite–silic; kỷ lục trước đó là 32,5%. Hai vật liệu có vùng hấp thụ ánh sáng bổ sung nhau: perovskite hấp thụ tốt hơn vùng xanh lam và xanh lá, trong khi silic sử dụng hiệu quả hơn vùng đỏ và hồng ngoại. Vì vậy, mô hình ghép lớp có tiềm năng tận dụng phổ bức xạ tốt hơn. Kết quả kỷ lục của tế bào nghiên cứu không đồng nghĩa mọi mô-đun thương mại ngoài trời đều đạt cùng hiệu suất.\nĐể khảo sát định lượng, một nhóm học sinh xây dựng mô hình giả định gồm ba mẫu pin có cùng diện tích 1,50 m², cùng hướng chiếu và công suất bức xạ 800 W/m². Mẫu S là silic đơn lớp, mẫu T là pin ghép hai lớp lý tưởng trong mô hình, mẫu T* là pin ghép chịu thêm tổn hao điện trên đường truyền. Công suất điện ghi ở bảng là giá trị ổn định trung bình trong điều kiện giả định. Khi thay đổi mức chiếu sáng, đề bài cho phép coi hiệu suất của từng mẫu không đổi trong khoảng khảo sát, trừ khi nêu thêm điều kiện.\nMột kỹ sư muốn chọn pin cho hệ thống hoạt động 4 giờ/ngày ở mức bức xạ đã cho. Phần điện năng có ích phải tính từ công suất thực tế của từng mẫu và thời gian vận hành; không được nhầm giữa “điểm phần trăm hiệu suất” với “phần trăm tăng điện năng”. Mặt khác, muốn kết luận việc ghép vật liệu gây ra cải thiện, cần kiểm soát diện tích, phổ nguồn sáng, nhiệt độ, tải điện và sai số đo. Những dữ liệu thu được chỉ kiểm tra mô hình trong phạm vi điều kiện đã áp dụng.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/pin-mat-troi-perovskite-silic-dat-hieu-suat-ky-luc-33-2-5033662.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Mẫu pin | η danh định | P điện đo được (W) | Ghi chú; S | 26,0% | 312,0 | Silic đơn lớp; T | 33,2% | 398,4 | Pin ghép lý tưởng; T* | — | 372,0 | Pin ghép có tổn hao]",
+   "statements": [
+    "T hơn S 7,2 điểm phần trăm hiệu suất và tăng 27,7% công suất điện."
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong 4 giờ vận hành, mẫu T* có 10% điện năng đầu ra bị mất ở bộ biến đổi sau pin. So với S (không có tổn hao biến đổi), mức điện năng có ích T* tăng khoảng bao nhiêu?",
+   "code": "DRIVE50DE03KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — PIN MẶT TRỜI HAI LỚP VÀ GIỚI HẠN HIỆU SUẤT\nÁnh sáng Mặt trời gồm nhiều vùng bước sóng khác nhau. Khi photon được hấp thụ bởi vật liệu bán dẫn, một phần năng lượng có thể được biến đổi thành điện năng. Tuy nhiên, không phải toàn bộ bức xạ tới bề mặt pin đều chuyển thành điện: một phần bị phản xạ, một phần không được hấp thụ hiệu quả và một phần trở thành nhiệt. Hiệu suất chuyển đổi η được xác định bởi tỉ số giữa công suất điện đầu ra và công suất bức xạ tới bề mặt pin, với các đại lượng được đo trong cùng điều kiện.\nTheo bài báo Tia Sáng công bố tháng 4/2023, một nhóm nghiên cứu đã đạt hiệu suất 33,2% với pin ghép perovskite–silic; kỷ lục trước đó là 32,5%. Hai vật liệu có vùng hấp thụ ánh sáng bổ sung nhau: perovskite hấp thụ tốt hơn vùng xanh lam và xanh lá, trong khi silic sử dụng hiệu quả hơn vùng đỏ và hồng ngoại. Vì vậy, mô hình ghép lớp có tiềm năng tận dụng phổ bức xạ tốt hơn. Kết quả kỷ lục của tế bào nghiên cứu không đồng nghĩa mọi mô-đun thương mại ngoài trời đều đạt cùng hiệu suất.\nĐể khảo sát định lượng, một nhóm học sinh xây dựng mô hình giả định gồm ba mẫu pin có cùng diện tích 1,50 m², cùng hướng chiếu và công suất bức xạ 800 W/m². Mẫu S là silic đơn lớp, mẫu T là pin ghép hai lớp lý tưởng trong mô hình, mẫu T* là pin ghép chịu thêm tổn hao điện trên đường truyền. Công suất điện ghi ở bảng là giá trị ổn định trung bình trong điều kiện giả định. Khi thay đổi mức chiếu sáng, đề bài cho phép coi hiệu suất của từng mẫu không đổi trong khoảng khảo sát, trừ khi nêu thêm điều kiện.\nMột kỹ sư muốn chọn pin cho hệ thống hoạt động 4 giờ/ngày ở mức bức xạ đã cho. Phần điện năng có ích phải tính từ công suất thực tế của từng mẫu và thời gian vận hành; không được nhầm giữa “điểm phần trăm hiệu suất” với “phần trăm tăng điện năng”. Mặt khác, muốn kết luận việc ghép vật liệu gây ra cải thiện, cần kiểm soát diện tích, phổ nguồn sáng, nhiệt độ, tải điện và sai số đo. Những dữ liệu thu được chỉ kiểm tra mô hình trong phạm vi điều kiện đã áp dụng.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/pin-mat-troi-perovskite-silic-dat-hieu-suat-ky-luc-33-2-5033662.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Mẫu pin | η danh định | P điện đo được (W) | Ghi chú; S | 26,0% | 312,0 | Silic đơn lớp; T | 33,2% | 398,4 | Pin ghép lý tưởng; T* | — | 372,0 | Pin ghép có tổn hao]",
+   "options": [
+    {
+     "label": "A",
+     "text": "7,3%."
+    },
+    {
+     "label": "B",
+     "text": "10,0%."
+    },
+    {
+     "label": "C",
+     "text": "16,8%."
+    },
+    {
+     "label": "D",
+     "text": "19,2%."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm kết luận: “Ở mọi mức chiếu và mọi nhiệt độ, pin ghép chắc chắn cho điện năng lớn hơn pin silic”. Dữ liệu nào sau đây đủ sức bác bỏ tính phổ quát của kết luận?",
+   "code": "DRIVE50DE03KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — PIN MẶT TRỜI HAI LỚP VÀ GIỚI HẠN HIỆU SUẤT\nÁnh sáng Mặt trời gồm nhiều vùng bước sóng khác nhau. Khi photon được hấp thụ bởi vật liệu bán dẫn, một phần năng lượng có thể được biến đổi thành điện năng. Tuy nhiên, không phải toàn bộ bức xạ tới bề mặt pin đều chuyển thành điện: một phần bị phản xạ, một phần không được hấp thụ hiệu quả và một phần trở thành nhiệt. Hiệu suất chuyển đổi η được xác định bởi tỉ số giữa công suất điện đầu ra và công suất bức xạ tới bề mặt pin, với các đại lượng được đo trong cùng điều kiện.\nTheo bài báo Tia Sáng công bố tháng 4/2023, một nhóm nghiên cứu đã đạt hiệu suất 33,2% với pin ghép perovskite–silic; kỷ lục trước đó là 32,5%. Hai vật liệu có vùng hấp thụ ánh sáng bổ sung nhau: perovskite hấp thụ tốt hơn vùng xanh lam và xanh lá, trong khi silic sử dụng hiệu quả hơn vùng đỏ và hồng ngoại. Vì vậy, mô hình ghép lớp có tiềm năng tận dụng phổ bức xạ tốt hơn. Kết quả kỷ lục của tế bào nghiên cứu không đồng nghĩa mọi mô-đun thương mại ngoài trời đều đạt cùng hiệu suất.\nĐể khảo sát định lượng, một nhóm học sinh xây dựng mô hình giả định gồm ba mẫu pin có cùng diện tích 1,50 m², cùng hướng chiếu và công suất bức xạ 800 W/m². Mẫu S là silic đơn lớp, mẫu T là pin ghép hai lớp lý tưởng trong mô hình, mẫu T* là pin ghép chịu thêm tổn hao điện trên đường truyền. Công suất điện ghi ở bảng là giá trị ổn định trung bình trong điều kiện giả định. Khi thay đổi mức chiếu sáng, đề bài cho phép coi hiệu suất của từng mẫu không đổi trong khoảng khảo sát, trừ khi nêu thêm điều kiện.\nMột kỹ sư muốn chọn pin cho hệ thống hoạt động 4 giờ/ngày ở mức bức xạ đã cho. Phần điện năng có ích phải tính từ công suất thực tế của từng mẫu và thời gian vận hành; không được nhầm giữa “điểm phần trăm hiệu suất” với “phần trăm tăng điện năng”. Mặt khác, muốn kết luận việc ghép vật liệu gây ra cải thiện, cần kiểm soát diện tích, phổ nguồn sáng, nhiệt độ, tải điện và sai số đo. Những dữ liệu thu được chỉ kiểm tra mô hình trong phạm vi điều kiện đã áp dụng.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/pin-mat-troi-perovskite-silic-dat-hieu-suat-ky-luc-33-2-5033662.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Mẫu pin | η danh định | P điện đo được (W) | Ghi chú; S | 26,0% | 312,0 | Silic đơn lớp; T | 33,2% | 398,4 | Pin ghép lý tưởng; T* | — | 372,0 | Pin ghép có tổn hao]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Một phép đo trong cùng điều kiện mà pin ghép có công suất thấp hơn pin silic, sau khi kiểm soát sai số."
+    },
+    {
+     "label": "B",
+     "text": "Nhiều lần đo cho thấy pin ghép tốt hơn ở một điều kiện cố định."
+    },
+    {
+     "label": "C",
+     "text": "Một ảnh chụp cho thấy pin ghép có màu đậm hơn."
+    },
+    {
+     "label": "D",
+     "text": "Giá thành sản xuất pin ghép cao hơn."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Sau 30 phút, nhiệt độ mái A cao hơn mái B bao nhiêu độ C?",
+   "code": "DRIVE50DE03KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — LỚP PHỦ LÀM MÁT: PHẢN XẠ VÀ BỨC XẠ NHIỆT\nMột mái nhà giữa trưa hè chịu dòng năng lượng lớn từ bức xạ Mặt trời. Nhiệt độ bề mặt không chỉ phụ thuộc khả năng hấp thụ ánh sáng mà còn do trao đổi nhiệt đối lưu với không khí, dẫn nhiệt xuống cấu trúc mái và bức xạ nhiệt trở lại môi trường. Vì vậy, chỉ dựa vào màu sắc hoặc một giá trị nhiệt độ đơn lẻ sẽ khó đánh giá chính xác hiệu quả làm mát của vật liệu. Cần phân biệt công suất bức xạ Mặt trời mà bề mặt không phản xạ với công suất nhiệt thực sự truyền vào bên trong nhà.\nTheo bài viết trên Tia Sáng về sơn phủ RARE do các nhà nghiên cứu Việt Nam phát triển, lớp phủ có thể phản xạ khoảng 95% bức xạ Mặt trời và có khả năng trao đổi bức xạ hồng ngoại sóng dài cao. Bài viết mô tả hướng tiếp cận làm mát thụ động: hạn chế hấp thụ bức xạ ban ngày và tạo điều kiện tỏa nhiệt. Hiệu quả thực tế còn phụ thuộc thời tiết, kiến trúc, độ dày lớp phủ, hướng mái và khả năng thông gió. Do đó không thể suy ra trực tiếp lượng điện điều hòa tiết kiệm từ chỉ một phép đo nhiệt độ bề mặt.\nTrong một mô hình thí nghiệm giả định, hai mái A và B cùng vật liệu nền, diện tích 2,0 m², được chiếu bức xạ ổn định 900 W/m². Mái A có hệ số phản xạ 0,30; mái B dùng lớp phủ phản xạ có hệ số 0,95. Giả sử ở giai đoạn đầu mọi phần bức xạ không phản xạ đều được hấp thụ; không xét sự truyền qua mái. Để kiểm tra tốc độ tăng nhiệt, học sinh ghi nhiệt độ bề mặt mỗi 10 phút. Các phép tính công suất hấp thụ theo hệ số phản xạ chỉ thể hiện cân bằng năng lượng bức xạ đầu vào, chưa tính đối lưu hay bức xạ nhiệt phát ra.\nMột nghiên cứu bổ sung đặt giả định: tại một thời điểm, mái B có khả năng phát ra dòng bức xạ nhiệt hữu hiệu 100 W/m², đồng thời nhận thêm dòng nhiệt đối lưu 20 W/m² từ không khí nóng bên ngoài. Lượng nhiệt dẫn vào phòng được xấp xỉ bằng tổng các dòng nhiệt ròng đi vào mái, với quy ước chiều vào là dương. Trong mô hình này, trạng thái cân bằng có thể thay đổi nếu gió mạnh hơn hoặc bề mặt bị bẩn. Một kết luận khoa học tin cậy phải nêu rõ các giả định, không tự mở rộng sang mọi ngôi nhà.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/son-phu-rare-lam-mat-mai-nha-5034806.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Thời gian (phút) | 0 | 10 | 20 | 30; T mái A (°C) | 30 | 39 | 47 | 52; T mái B (°C) | 30 | 34 | 38 | 41]",
+   "options": [
+    {
+     "label": "A",
+     "text": "9°C."
+    },
+    {
+     "label": "B",
+     "text": "11°C."
+    },
+    {
+     "label": "C",
+     "text": "12°C."
+    },
+    {
+     "label": "D",
+     "text": "22°C."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "input",
+   "text": "Theo mô hình, công suất bức xạ Mặt trời bị mái B hấp thụ trên diện tích 2,0 m² là bao nhiêu watt?\n[[input:ans1]]",
+   "code": "DRIVE50DE03KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — LỚP PHỦ LÀM MÁT: PHẢN XẠ VÀ BỨC XẠ NHIỆT\nMột mái nhà giữa trưa hè chịu dòng năng lượng lớn từ bức xạ Mặt trời. Nhiệt độ bề mặt không chỉ phụ thuộc khả năng hấp thụ ánh sáng mà còn do trao đổi nhiệt đối lưu với không khí, dẫn nhiệt xuống cấu trúc mái và bức xạ nhiệt trở lại môi trường. Vì vậy, chỉ dựa vào màu sắc hoặc một giá trị nhiệt độ đơn lẻ sẽ khó đánh giá chính xác hiệu quả làm mát của vật liệu. Cần phân biệt công suất bức xạ Mặt trời mà bề mặt không phản xạ với công suất nhiệt thực sự truyền vào bên trong nhà.\nTheo bài viết trên Tia Sáng về sơn phủ RARE do các nhà nghiên cứu Việt Nam phát triển, lớp phủ có thể phản xạ khoảng 95% bức xạ Mặt trời và có khả năng trao đổi bức xạ hồng ngoại sóng dài cao. Bài viết mô tả hướng tiếp cận làm mát thụ động: hạn chế hấp thụ bức xạ ban ngày và tạo điều kiện tỏa nhiệt. Hiệu quả thực tế còn phụ thuộc thời tiết, kiến trúc, độ dày lớp phủ, hướng mái và khả năng thông gió. Do đó không thể suy ra trực tiếp lượng điện điều hòa tiết kiệm từ chỉ một phép đo nhiệt độ bề mặt.\nTrong một mô hình thí nghiệm giả định, hai mái A và B cùng vật liệu nền, diện tích 2,0 m², được chiếu bức xạ ổn định 900 W/m². Mái A có hệ số phản xạ 0,30; mái B dùng lớp phủ phản xạ có hệ số 0,95. Giả sử ở giai đoạn đầu mọi phần bức xạ không phản xạ đều được hấp thụ; không xét sự truyền qua mái. Để kiểm tra tốc độ tăng nhiệt, học sinh ghi nhiệt độ bề mặt mỗi 10 phút. Các phép tính công suất hấp thụ theo hệ số phản xạ chỉ thể hiện cân bằng năng lượng bức xạ đầu vào, chưa tính đối lưu hay bức xạ nhiệt phát ra.\nMột nghiên cứu bổ sung đặt giả định: tại một thời điểm, mái B có khả năng phát ra dòng bức xạ nhiệt hữu hiệu 100 W/m², đồng thời nhận thêm dòng nhiệt đối lưu 20 W/m² từ không khí nóng bên ngoài. Lượng nhiệt dẫn vào phòng được xấp xỉ bằng tổng các dòng nhiệt ròng đi vào mái, với quy ước chiều vào là dương. Trong mô hình này, trạng thái cân bằng có thể thay đổi nếu gió mạnh hơn hoặc bề mặt bị bẩn. Một kết luận khoa học tin cậy phải nêu rõ các giả định, không tự mở rộng sang mọi ngôi nhà.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/son-phu-rare-lam-mat-mai-nha-5034806.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Thời gian (phút) | 0 | 10 | 20 | 30; T mái A (°C) | 30 | 39 | 47 | 52; T mái B (°C) | 30 | 34 | 38 | 41]",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "tf",
+   "text": "Khẳng định sau đây đúng hay sai?\n“Mái B tăng nhiệt chậm hơn A trong 30 phút nên chắc chắn mọi công trình dùng lớp phủ này tiết kiệm đúng 30% điện điều hòa.”",
+   "code": "DRIVE50DE03KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — LỚP PHỦ LÀM MÁT: PHẢN XẠ VÀ BỨC XẠ NHIỆT\nMột mái nhà giữa trưa hè chịu dòng năng lượng lớn từ bức xạ Mặt trời. Nhiệt độ bề mặt không chỉ phụ thuộc khả năng hấp thụ ánh sáng mà còn do trao đổi nhiệt đối lưu với không khí, dẫn nhiệt xuống cấu trúc mái và bức xạ nhiệt trở lại môi trường. Vì vậy, chỉ dựa vào màu sắc hoặc một giá trị nhiệt độ đơn lẻ sẽ khó đánh giá chính xác hiệu quả làm mát của vật liệu. Cần phân biệt công suất bức xạ Mặt trời mà bề mặt không phản xạ với công suất nhiệt thực sự truyền vào bên trong nhà.\nTheo bài viết trên Tia Sáng về sơn phủ RARE do các nhà nghiên cứu Việt Nam phát triển, lớp phủ có thể phản xạ khoảng 95% bức xạ Mặt trời và có khả năng trao đổi bức xạ hồng ngoại sóng dài cao. Bài viết mô tả hướng tiếp cận làm mát thụ động: hạn chế hấp thụ bức xạ ban ngày và tạo điều kiện tỏa nhiệt. Hiệu quả thực tế còn phụ thuộc thời tiết, kiến trúc, độ dày lớp phủ, hướng mái và khả năng thông gió. Do đó không thể suy ra trực tiếp lượng điện điều hòa tiết kiệm từ chỉ một phép đo nhiệt độ bề mặt.\nTrong một mô hình thí nghiệm giả định, hai mái A và B cùng vật liệu nền, diện tích 2,0 m², được chiếu bức xạ ổn định 900 W/m². Mái A có hệ số phản xạ 0,30; mái B dùng lớp phủ phản xạ có hệ số 0,95. Giả sử ở giai đoạn đầu mọi phần bức xạ không phản xạ đều được hấp thụ; không xét sự truyền qua mái. Để kiểm tra tốc độ tăng nhiệt, học sinh ghi nhiệt độ bề mặt mỗi 10 phút. Các phép tính công suất hấp thụ theo hệ số phản xạ chỉ thể hiện cân bằng năng lượng bức xạ đầu vào, chưa tính đối lưu hay bức xạ nhiệt phát ra.\nMột nghiên cứu bổ sung đặt giả định: tại một thời điểm, mái B có khả năng phát ra dòng bức xạ nhiệt hữu hiệu 100 W/m², đồng thời nhận thêm dòng nhiệt đối lưu 20 W/m² từ không khí nóng bên ngoài. Lượng nhiệt dẫn vào phòng được xấp xỉ bằng tổng các dòng nhiệt ròng đi vào mái, với quy ước chiều vào là dương. Trong mô hình này, trạng thái cân bằng có thể thay đổi nếu gió mạnh hơn hoặc bề mặt bị bẩn. Một kết luận khoa học tin cậy phải nêu rõ các giả định, không tự mở rộng sang mọi ngôi nhà.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/son-phu-rare-lam-mat-mai-nha-5034806.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Thời gian (phút) | 0 | 10 | 20 | 30; T mái A (°C) | 30 | 39 | 47 | 52; T mái B (°C) | 30 | 34 | 38 | 41]",
+   "statements": [
+    "Mái B tăng nhiệt chậm hơn A trong 30 phút nên chắc chắn mọi công trình dùng lớp phủ này tiết kiệm đúng 30% điện điều hòa."
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong tình huống bổ sung, lấy dòng bức xạ hấp thụ của mái B trừ dòng phát xạ hữu hiệu rồi cộng dòng đối lưu vào mái. Công suất nhiệt ròng đi vào trên toàn bộ mái 2,0 m² là bao nhiêu?",
+   "code": "DRIVE50DE03KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — LỚP PHỦ LÀM MÁT: PHẢN XẠ VÀ BỨC XẠ NHIỆT\nMột mái nhà giữa trưa hè chịu dòng năng lượng lớn từ bức xạ Mặt trời. Nhiệt độ bề mặt không chỉ phụ thuộc khả năng hấp thụ ánh sáng mà còn do trao đổi nhiệt đối lưu với không khí, dẫn nhiệt xuống cấu trúc mái và bức xạ nhiệt trở lại môi trường. Vì vậy, chỉ dựa vào màu sắc hoặc một giá trị nhiệt độ đơn lẻ sẽ khó đánh giá chính xác hiệu quả làm mát của vật liệu. Cần phân biệt công suất bức xạ Mặt trời mà bề mặt không phản xạ với công suất nhiệt thực sự truyền vào bên trong nhà.\nTheo bài viết trên Tia Sáng về sơn phủ RARE do các nhà nghiên cứu Việt Nam phát triển, lớp phủ có thể phản xạ khoảng 95% bức xạ Mặt trời và có khả năng trao đổi bức xạ hồng ngoại sóng dài cao. Bài viết mô tả hướng tiếp cận làm mát thụ động: hạn chế hấp thụ bức xạ ban ngày và tạo điều kiện tỏa nhiệt. Hiệu quả thực tế còn phụ thuộc thời tiết, kiến trúc, độ dày lớp phủ, hướng mái và khả năng thông gió. Do đó không thể suy ra trực tiếp lượng điện điều hòa tiết kiệm từ chỉ một phép đo nhiệt độ bề mặt.\nTrong một mô hình thí nghiệm giả định, hai mái A và B cùng vật liệu nền, diện tích 2,0 m², được chiếu bức xạ ổn định 900 W/m². Mái A có hệ số phản xạ 0,30; mái B dùng lớp phủ phản xạ có hệ số 0,95. Giả sử ở giai đoạn đầu mọi phần bức xạ không phản xạ đều được hấp thụ; không xét sự truyền qua mái. Để kiểm tra tốc độ tăng nhiệt, học sinh ghi nhiệt độ bề mặt mỗi 10 phút. Các phép tính công suất hấp thụ theo hệ số phản xạ chỉ thể hiện cân bằng năng lượng bức xạ đầu vào, chưa tính đối lưu hay bức xạ nhiệt phát ra.\nMột nghiên cứu bổ sung đặt giả định: tại một thời điểm, mái B có khả năng phát ra dòng bức xạ nhiệt hữu hiệu 100 W/m², đồng thời nhận thêm dòng nhiệt đối lưu 20 W/m² từ không khí nóng bên ngoài. Lượng nhiệt dẫn vào phòng được xấp xỉ bằng tổng các dòng nhiệt ròng đi vào mái, với quy ước chiều vào là dương. Trong mô hình này, trạng thái cân bằng có thể thay đổi nếu gió mạnh hơn hoặc bề mặt bị bẩn. Một kết luận khoa học tin cậy phải nêu rõ các giả định, không tự mở rộng sang mọi ngôi nhà.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/son-phu-rare-lam-mat-mai-nha-5034806.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Thời gian (phút) | 0 | 10 | 20 | 30; T mái A (°C) | 30 | 39 | 47 | 52; T mái B (°C) | 30 | 34 | 38 | 41]",
+   "options": [
+    {
+     "label": "A",
+     "text": "−70 W (mái đang mất nhiệt)."
+    },
+    {
+     "label": "B",
+     "text": "70 W (mái nhận nhiệt)."
+    },
+    {
+     "label": "C",
+     "text": "−30 W (mái đang mất nhiệt)."
+    },
+    {
+     "label": "D",
+     "text": "130 W (mái nhận nhiệt)."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai ngày thí nghiệm cho kết quả trái ngược về hiệu quả mái B. Dữ liệu nào là quan trọng nhất để kiểm tra giả thuyết “do gió gây thay đổi đối lưu”, trong khi vẫn tách được tác động của lớp phủ?",
+   "code": "DRIVE50DE03KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — LỚP PHỦ LÀM MÁT: PHẢN XẠ VÀ BỨC XẠ NHIỆT\nMột mái nhà giữa trưa hè chịu dòng năng lượng lớn từ bức xạ Mặt trời. Nhiệt độ bề mặt không chỉ phụ thuộc khả năng hấp thụ ánh sáng mà còn do trao đổi nhiệt đối lưu với không khí, dẫn nhiệt xuống cấu trúc mái và bức xạ nhiệt trở lại môi trường. Vì vậy, chỉ dựa vào màu sắc hoặc một giá trị nhiệt độ đơn lẻ sẽ khó đánh giá chính xác hiệu quả làm mát của vật liệu. Cần phân biệt công suất bức xạ Mặt trời mà bề mặt không phản xạ với công suất nhiệt thực sự truyền vào bên trong nhà.\nTheo bài viết trên Tia Sáng về sơn phủ RARE do các nhà nghiên cứu Việt Nam phát triển, lớp phủ có thể phản xạ khoảng 95% bức xạ Mặt trời và có khả năng trao đổi bức xạ hồng ngoại sóng dài cao. Bài viết mô tả hướng tiếp cận làm mát thụ động: hạn chế hấp thụ bức xạ ban ngày và tạo điều kiện tỏa nhiệt. Hiệu quả thực tế còn phụ thuộc thời tiết, kiến trúc, độ dày lớp phủ, hướng mái và khả năng thông gió. Do đó không thể suy ra trực tiếp lượng điện điều hòa tiết kiệm từ chỉ một phép đo nhiệt độ bề mặt.\nTrong một mô hình thí nghiệm giả định, hai mái A và B cùng vật liệu nền, diện tích 2,0 m², được chiếu bức xạ ổn định 900 W/m². Mái A có hệ số phản xạ 0,30; mái B dùng lớp phủ phản xạ có hệ số 0,95. Giả sử ở giai đoạn đầu mọi phần bức xạ không phản xạ đều được hấp thụ; không xét sự truyền qua mái. Để kiểm tra tốc độ tăng nhiệt, học sinh ghi nhiệt độ bề mặt mỗi 10 phút. Các phép tính công suất hấp thụ theo hệ số phản xạ chỉ thể hiện cân bằng năng lượng bức xạ đầu vào, chưa tính đối lưu hay bức xạ nhiệt phát ra.\nMột nghiên cứu bổ sung đặt giả định: tại một thời điểm, mái B có khả năng phát ra dòng bức xạ nhiệt hữu hiệu 100 W/m², đồng thời nhận thêm dòng nhiệt đối lưu 20 W/m² từ không khí nóng bên ngoài. Lượng nhiệt dẫn vào phòng được xấp xỉ bằng tổng các dòng nhiệt ròng đi vào mái, với quy ước chiều vào là dương. Trong mô hình này, trạng thái cân bằng có thể thay đổi nếu gió mạnh hơn hoặc bề mặt bị bẩn. Một kết luận khoa học tin cậy phải nêu rõ các giả định, không tự mở rộng sang mọi ngôi nhà.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/son-phu-rare-lam-mat-mai-nha-5034806.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Thời gian (phút) | 0 | 10 | 20 | 30; T mái A (°C) | 30 | 39 | 47 | 52; T mái B (°C) | 30 | 34 | 38 | 41]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tốc độ gió ở từng thời điểm, nhiệt độ không khí và nhiệt độ hai mái trong các điều kiện chiếu xạ so sánh được."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ một ảnh chụp màu sắc của mái B."
+    },
+    {
+     "label": "C",
+     "text": "Giá bán vật liệu phủ và số lớp sơn."
+    },
+    {
+     "label": "D",
+     "text": "Nhiệt độ của mái B vào một thời điểm nhưng không đo mái A."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Bước sóng siêu âm trong môi trường đã cho là bao nhiêu?",
+   "code": "DRIVE50DE03KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — SIÊU ÂM, HỘI TỤ NĂNG LƯỢNG VÀ IN 3D TRONG MÔ\nSóng siêu âm là sóng cơ có tần số lớn hơn giới hạn nghe được của tai người. Khi truyền trong mô sinh học, sóng có thể suy giảm do hấp thụ và tán xạ; phần năng lượng bị hấp thụ có thể chuyển thành nhiệt. Trong nhiều ứng dụng, chùm siêu âm được hội tụ để tập trung năng lượng vào vùng đích. Tần số càng cao thì bước sóng càng ngắn trong cùng môi trường, nhưng khả năng xuyên sâu còn phụ thuộc suy hao và tính chất của mô chứ không thể suy ra chỉ từ công thức bước sóng.\nTheo bài báo Tia Sáng về nghiên cứu tại Đại học Duke và Trường Y Harvard, nhóm tác giả khai thác hiệu ứng nhiệt do hấp thụ siêu âm để làm cứng một loại mực tương thích sinh học đã được đưa tới vị trí mong muốn. Một ưu điểm được nêu là siêu âm có thể xuyên sâu vào mô hơn ánh sáng trong tình huống nghiên cứu. Tuy nhiên, độ xuyên sâu lớn không tự động bảo đảm an toàn: vùng được làm nóng, thời gian chiếu và công suất cần được kiểm soát để hạn chế tác động không mong muốn lên mô xung quanh.\nTrong một thí nghiệm giả định nhằm luyện tư duy định lượng, sóng siêu âm có tần số 1,5 MHz truyền trong môi trường với tốc độ 1500 m/s. Đầu dò hướng vào vùng mực nằm ở độ sâu 40 mm. Mô hình đơn giản cho rằng cường độ siêu âm giảm theo độ sâu theo công thức I(x) = I₀ × 2^(−x/20), với x tính bằng milimét; nghĩa là cứ đi thêm 20 mm, cường độ còn một nửa. Chú ý công thức này là quy tắc mô phỏng đề cho, không phải định luật tổng quát cho mọi mô sinh học.\nTại vùng mực, giả định nhiệt độ tăng theo ΔT = kIt nếu trong khoảng thí nghiệm tốc độ truyền nhiệt ra môi trường xung quanh là không đáng kể. Hệ số k = 0,50 °C·cm²/(W·s), I tính bằng W/cm² và t tính bằng giây. Mực chỉ cứng khi nhiệt độ tăng ít nhất 3,0°C; để bảo đảm ngưỡng an toàn trong mô hình, độ tăng nhiệt không được vượt 5,0°C. Nhóm nghiên cứu cần chọn thời gian phát xung phù hợp và đánh giá xem những kết luận rút ra có phụ thuộc các giả định xấp xỉ hay không.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/cong-nghe-moi-giup-in-3d-ben-trong-co-the-5035252.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Đại lượng | Giá trị giả định; Cường độ đầu dò I₀ | 8,0 W/cm²; Độ sâu mục tiêu | 40 mm; Độ sâu giảm một nửa cường độ | 20 mm; Hệ số k | 0,50 °C·cm²/(W·s)]",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,10 mm."
+    },
+    {
+     "label": "B",
+     "text": "1,00 mm."
+    },
+    {
+     "label": "C",
+     "text": "10,0 mm."
+    },
+    {
+     "label": "D",
+     "text": "100 mm."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "input",
+   "text": "Theo công thức suy giảm trong ngữ liệu, cường độ tại độ sâu 40 mm là bao nhiêu W/cm²? (Điền số)\n[[input:ans1]]",
+   "code": "DRIVE50DE03KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — SIÊU ÂM, HỘI TỤ NĂNG LƯỢNG VÀ IN 3D TRONG MÔ\nSóng siêu âm là sóng cơ có tần số lớn hơn giới hạn nghe được của tai người. Khi truyền trong mô sinh học, sóng có thể suy giảm do hấp thụ và tán xạ; phần năng lượng bị hấp thụ có thể chuyển thành nhiệt. Trong nhiều ứng dụng, chùm siêu âm được hội tụ để tập trung năng lượng vào vùng đích. Tần số càng cao thì bước sóng càng ngắn trong cùng môi trường, nhưng khả năng xuyên sâu còn phụ thuộc suy hao và tính chất của mô chứ không thể suy ra chỉ từ công thức bước sóng.\nTheo bài báo Tia Sáng về nghiên cứu tại Đại học Duke và Trường Y Harvard, nhóm tác giả khai thác hiệu ứng nhiệt do hấp thụ siêu âm để làm cứng một loại mực tương thích sinh học đã được đưa tới vị trí mong muốn. Một ưu điểm được nêu là siêu âm có thể xuyên sâu vào mô hơn ánh sáng trong tình huống nghiên cứu. Tuy nhiên, độ xuyên sâu lớn không tự động bảo đảm an toàn: vùng được làm nóng, thời gian chiếu và công suất cần được kiểm soát để hạn chế tác động không mong muốn lên mô xung quanh.\nTrong một thí nghiệm giả định nhằm luyện tư duy định lượng, sóng siêu âm có tần số 1,5 MHz truyền trong môi trường với tốc độ 1500 m/s. Đầu dò hướng vào vùng mực nằm ở độ sâu 40 mm. Mô hình đơn giản cho rằng cường độ siêu âm giảm theo độ sâu theo công thức I(x) = I₀ × 2^(−x/20), với x tính bằng milimét; nghĩa là cứ đi thêm 20 mm, cường độ còn một nửa. Chú ý công thức này là quy tắc mô phỏng đề cho, không phải định luật tổng quát cho mọi mô sinh học.\nTại vùng mực, giả định nhiệt độ tăng theo ΔT = kIt nếu trong khoảng thí nghiệm tốc độ truyền nhiệt ra môi trường xung quanh là không đáng kể. Hệ số k = 0,50 °C·cm²/(W·s), I tính bằng W/cm² và t tính bằng giây. Mực chỉ cứng khi nhiệt độ tăng ít nhất 3,0°C; để bảo đảm ngưỡng an toàn trong mô hình, độ tăng nhiệt không được vượt 5,0°C. Nhóm nghiên cứu cần chọn thời gian phát xung phù hợp và đánh giá xem những kết luận rút ra có phụ thuộc các giả định xấp xỉ hay không.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/cong-nghe-moi-giup-in-3d-ben-trong-co-the-5035252.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Đại lượng | Giá trị giả định; Cường độ đầu dò I₀ | 8,0 W/cm²; Độ sâu mục tiêu | 40 mm; Độ sâu giảm một nửa cường độ | 20 mm; Hệ số k | 0,50 °C·cm²/(W·s)]",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "tf",
+   "text": "Khẳng định sau đây đúng hay sai?\n“Khi tăng tần số gấp đôi và tốc độ truyền không đổi, bước sóng giảm một nửa; từ đó chắc chắn độ xuyên sâu cũng giảm đúng một nửa”.",
+   "code": "DRIVE50DE03KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — SIÊU ÂM, HỘI TỤ NĂNG LƯỢNG VÀ IN 3D TRONG MÔ\nSóng siêu âm là sóng cơ có tần số lớn hơn giới hạn nghe được của tai người. Khi truyền trong mô sinh học, sóng có thể suy giảm do hấp thụ và tán xạ; phần năng lượng bị hấp thụ có thể chuyển thành nhiệt. Trong nhiều ứng dụng, chùm siêu âm được hội tụ để tập trung năng lượng vào vùng đích. Tần số càng cao thì bước sóng càng ngắn trong cùng môi trường, nhưng khả năng xuyên sâu còn phụ thuộc suy hao và tính chất của mô chứ không thể suy ra chỉ từ công thức bước sóng.\nTheo bài báo Tia Sáng về nghiên cứu tại Đại học Duke và Trường Y Harvard, nhóm tác giả khai thác hiệu ứng nhiệt do hấp thụ siêu âm để làm cứng một loại mực tương thích sinh học đã được đưa tới vị trí mong muốn. Một ưu điểm được nêu là siêu âm có thể xuyên sâu vào mô hơn ánh sáng trong tình huống nghiên cứu. Tuy nhiên, độ xuyên sâu lớn không tự động bảo đảm an toàn: vùng được làm nóng, thời gian chiếu và công suất cần được kiểm soát để hạn chế tác động không mong muốn lên mô xung quanh.\nTrong một thí nghiệm giả định nhằm luyện tư duy định lượng, sóng siêu âm có tần số 1,5 MHz truyền trong môi trường với tốc độ 1500 m/s. Đầu dò hướng vào vùng mực nằm ở độ sâu 40 mm. Mô hình đơn giản cho rằng cường độ siêu âm giảm theo độ sâu theo công thức I(x) = I₀ × 2^(−x/20), với x tính bằng milimét; nghĩa là cứ đi thêm 20 mm, cường độ còn một nửa. Chú ý công thức này là quy tắc mô phỏng đề cho, không phải định luật tổng quát cho mọi mô sinh học.\nTại vùng mực, giả định nhiệt độ tăng theo ΔT = kIt nếu trong khoảng thí nghiệm tốc độ truyền nhiệt ra môi trường xung quanh là không đáng kể. Hệ số k = 0,50 °C·cm²/(W·s), I tính bằng W/cm² và t tính bằng giây. Mực chỉ cứng khi nhiệt độ tăng ít nhất 3,0°C; để bảo đảm ngưỡng an toàn trong mô hình, độ tăng nhiệt không được vượt 5,0°C. Nhóm nghiên cứu cần chọn thời gian phát xung phù hợp và đánh giá xem những kết luận rút ra có phụ thuộc các giả định xấp xỉ hay không.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/cong-nghe-moi-giup-in-3d-ben-trong-co-the-5035252.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Đại lượng | Giá trị giả định; Cường độ đầu dò I₀ | 8,0 W/cm²; Độ sâu mục tiêu | 40 mm; Độ sâu giảm một nửa cường độ | 20 mm; Hệ số k | 0,50 °C·cm²/(W·s)]",
+   "statements": [
+    "Khi tăng tần số gấp đôi và tốc độ truyền không đổi, bước sóng giảm một nửa; từ đó chắc chắn độ xuyên sâu cũng giảm đúng một nửa."
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại x = 40 mm, thời gian phát xung nguyên giây nào là LỚN NHẤT vừa làm mực cứng vừa không vượt giới hạn nhiệt an toàn?",
+   "code": "DRIVE50DE03KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — SIÊU ÂM, HỘI TỤ NĂNG LƯỢNG VÀ IN 3D TRONG MÔ\nSóng siêu âm là sóng cơ có tần số lớn hơn giới hạn nghe được của tai người. Khi truyền trong mô sinh học, sóng có thể suy giảm do hấp thụ và tán xạ; phần năng lượng bị hấp thụ có thể chuyển thành nhiệt. Trong nhiều ứng dụng, chùm siêu âm được hội tụ để tập trung năng lượng vào vùng đích. Tần số càng cao thì bước sóng càng ngắn trong cùng môi trường, nhưng khả năng xuyên sâu còn phụ thuộc suy hao và tính chất của mô chứ không thể suy ra chỉ từ công thức bước sóng.\nTheo bài báo Tia Sáng về nghiên cứu tại Đại học Duke và Trường Y Harvard, nhóm tác giả khai thác hiệu ứng nhiệt do hấp thụ siêu âm để làm cứng một loại mực tương thích sinh học đã được đưa tới vị trí mong muốn. Một ưu điểm được nêu là siêu âm có thể xuyên sâu vào mô hơn ánh sáng trong tình huống nghiên cứu. Tuy nhiên, độ xuyên sâu lớn không tự động bảo đảm an toàn: vùng được làm nóng, thời gian chiếu và công suất cần được kiểm soát để hạn chế tác động không mong muốn lên mô xung quanh.\nTrong một thí nghiệm giả định nhằm luyện tư duy định lượng, sóng siêu âm có tần số 1,5 MHz truyền trong môi trường với tốc độ 1500 m/s. Đầu dò hướng vào vùng mực nằm ở độ sâu 40 mm. Mô hình đơn giản cho rằng cường độ siêu âm giảm theo độ sâu theo công thức I(x) = I₀ × 2^(−x/20), với x tính bằng milimét; nghĩa là cứ đi thêm 20 mm, cường độ còn một nửa. Chú ý công thức này là quy tắc mô phỏng đề cho, không phải định luật tổng quát cho mọi mô sinh học.\nTại vùng mực, giả định nhiệt độ tăng theo ΔT = kIt nếu trong khoảng thí nghiệm tốc độ truyền nhiệt ra môi trường xung quanh là không đáng kể. Hệ số k = 0,50 °C·cm²/(W·s), I tính bằng W/cm² và t tính bằng giây. Mực chỉ cứng khi nhiệt độ tăng ít nhất 3,0°C; để bảo đảm ngưỡng an toàn trong mô hình, độ tăng nhiệt không được vượt 5,0°C. Nhóm nghiên cứu cần chọn thời gian phát xung phù hợp và đánh giá xem những kết luận rút ra có phụ thuộc các giả định xấp xỉ hay không.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/cong-nghe-moi-giup-in-3d-ben-trong-co-the-5035252.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Đại lượng | Giá trị giả định; Cường độ đầu dò I₀ | 8,0 W/cm²; Độ sâu mục tiêu | 40 mm; Độ sâu giảm một nửa cường độ | 20 mm; Hệ số k | 0,50 °C·cm²/(W·s)]",
+   "options": [
+    {
+     "label": "A",
+     "text": "2 giây."
+    },
+    {
+     "label": "B",
+     "text": "3 giây."
+    },
+    {
+     "label": "C",
+     "text": "5 giây."
+    },
+    {
+     "label": "D",
+     "text": "6 giây."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi mô xung quanh dẫn nhiệt nhanh, công thức ΔT = kIt có thể dự đoán nhiệt độ cao hơn thực tế. Kết luận nào là hợp lí nhất nếu thí nghiệm đo được ΔT = 2,4°C sau 3 giây tại độ sâu 40 mm?",
+   "code": "DRIVE50DE03KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — SIÊU ÂM, HỘI TỤ NĂNG LƯỢNG VÀ IN 3D TRONG MÔ\nSóng siêu âm là sóng cơ có tần số lớn hơn giới hạn nghe được của tai người. Khi truyền trong mô sinh học, sóng có thể suy giảm do hấp thụ và tán xạ; phần năng lượng bị hấp thụ có thể chuyển thành nhiệt. Trong nhiều ứng dụng, chùm siêu âm được hội tụ để tập trung năng lượng vào vùng đích. Tần số càng cao thì bước sóng càng ngắn trong cùng môi trường, nhưng khả năng xuyên sâu còn phụ thuộc suy hao và tính chất của mô chứ không thể suy ra chỉ từ công thức bước sóng.\nTheo bài báo Tia Sáng về nghiên cứu tại Đại học Duke và Trường Y Harvard, nhóm tác giả khai thác hiệu ứng nhiệt do hấp thụ siêu âm để làm cứng một loại mực tương thích sinh học đã được đưa tới vị trí mong muốn. Một ưu điểm được nêu là siêu âm có thể xuyên sâu vào mô hơn ánh sáng trong tình huống nghiên cứu. Tuy nhiên, độ xuyên sâu lớn không tự động bảo đảm an toàn: vùng được làm nóng, thời gian chiếu và công suất cần được kiểm soát để hạn chế tác động không mong muốn lên mô xung quanh.\nTrong một thí nghiệm giả định nhằm luyện tư duy định lượng, sóng siêu âm có tần số 1,5 MHz truyền trong môi trường với tốc độ 1500 m/s. Đầu dò hướng vào vùng mực nằm ở độ sâu 40 mm. Mô hình đơn giản cho rằng cường độ siêu âm giảm theo độ sâu theo công thức I(x) = I₀ × 2^(−x/20), với x tính bằng milimét; nghĩa là cứ đi thêm 20 mm, cường độ còn một nửa. Chú ý công thức này là quy tắc mô phỏng đề cho, không phải định luật tổng quát cho mọi mô sinh học.\nTại vùng mực, giả định nhiệt độ tăng theo ΔT = kIt nếu trong khoảng thí nghiệm tốc độ truyền nhiệt ra môi trường xung quanh là không đáng kể. Hệ số k = 0,50 °C·cm²/(W·s), I tính bằng W/cm² và t tính bằng giây. Mực chỉ cứng khi nhiệt độ tăng ít nhất 3,0°C; để bảo đảm ngưỡng an toàn trong mô hình, độ tăng nhiệt không được vượt 5,0°C. Nhóm nghiên cứu cần chọn thời gian phát xung phù hợp và đánh giá xem những kết luận rút ra có phụ thuộc các giả định xấp xỉ hay không.\nNguồn khoa học tham khảo: Tia Sáng – https://tiasang.com.vn/cong-nghe-moi-giup-in-3d-ben-trong-co-the-5035252.html\nLưu ý: Mọi số liệu thí nghiệm/bảng dưới đây là DỮ LIỆU GIẢ ĐỊNH DÙNG CHO CÂU HỎI, không phải số liệu công bố trong bài báo.\n[Bảng: Đại lượng | Giá trị giả định; Cường độ đầu dò I₀ | 8,0 W/cm²; Độ sâu mục tiêu | 40 mm; Độ sâu giảm một nửa cường độ | 20 mm; Hệ số k | 0,50 °C·cm²/(W·s)]",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mực chắc chắn đã cứng vì mô hình dự báo 3,0°C."
+    },
+    {
+     "label": "B",
+     "text": "Có dấu hiệu truyền nhiệt ra ngoài đáng kể; cần điều chỉnh mô hình và kiểm tra lại điều kiện làm cứng."
+    },
+    {
+     "label": "C",
+     "text": "Công thức suy giảm cường độ chắc chắn sai ở mọi độ sâu."
+    },
+    {
+     "label": "D",
+     "text": "Tăng gấp đôi công suất là luôn an toàn ở mọi mô."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong lõi lọc được mô tả, vai trò phù hợp nhất của tổ hợp oxide kim loại MnO₂–Co₃O₄–CeO₂–ZrO₂ là gì?",
+   "code": "DRIVE50DE03KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — LÕI LỌC XÚC TÁC XỬ LÝ KHÍ CO\nCarbon monoxide (CO) là khí độc có thể xuất hiện trong quá trình cháy không hoàn toàn. Việc sử dụng than hoạt tính để giữ các chất ô nhiễm có nhiều ưu điểm, nhưng chất bị giữ trên bề mặt có thể được giải phóng khi vật liệu bão hòa hoặc điều kiện môi trường thay đổi. Vì vậy, một hệ thống lọc có thể kết hợp hấp phụ với xúc tác để nâng cao hiệu quả xử lý. Theo bài báo “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” trên Tia Sáng, một nhóm nghiên cứu tại Đại học Bách khoa Hà Nội đã phát triển lõi lọc sử dụng hệ oxide MnO₂–Co₃O₄–CeO₂–ZrO₂ kết hợp với vật liệu hấp phụ. Mục tiêu không chỉ giữ lại khí độc mà còn thúc đẩy quá trình oxi hóa CO thành CO2 trong những điều kiện thích hợp.\nPhản ứng oxi hóa CO được biểu diễn bằng phương trình 2CO + O2 → 2CO2. Chất xúc tác làm thay đổi tốc độ phản ứng nhưng không bị tiêu hao theo hệ số tỉ lượng của phương trình hóa học. Khi dòng khí chứa thêm hơi nước và hợp chất hữu cơ dễ bay hơi như benzene, hiệu quả xử lý thực tế có thể khác với thí nghiệm chỉ sử dụng CO. Than hoạt tính và các vật liệu mao quản góp phần giữ các phân tử chất ô nhiễm trên bề mặt. Tuy nhiên, việc tăng lượng vật liệu hấp phụ có thể làm giảm phần thể tích dành cho xúc tác. Việc tăng lượng chất xúc tác cũng chưa chắc mang lại hiệu quả tổng thể tốt nhất vì nhiệt độ vận hành và độ bền của vật liệu là những giới hạn kỹ thuật cần được xem xét đồng thời.\nĐể đánh giá khả năng xử lý khí, một nhóm nghiên cứu xây dựng mô hình giả định gồm ba lõi A, B và C có cùng kích thước, cùng lưu lượng khí đầu vào bằng 10 L/phút. Dòng khí đầu vào luôn chứa 500 ppm CO và 100 ppm benzene, trong đó ppm được tính theo thể tích. Mỗi lõi hoạt động liên tục trong 30 phút. Lõi A giàu than hoạt tính, lõi B có sự cân bằng giữa vật liệu hấp phụ và xúc tác, còn lõi C có tỉ lệ chất xúc tác cao hơn lõi B.\n[Bảng 1. Nồng độ CO và benzene đầu ra tại các thời điểm khảo sát: Thời gian (phút) | CO ra A (ppm) | CO ra B (ppm) | CO ra C (ppm) | Benzene ra A (ppm) | Benzene ra B (ppm) | Benzene ra C (ppm); 0 | 30 | 15 | 10 | 12 | 8 | 40; 10 | 80 | 25 | 20 | 25 | 12 | 45; 20 | 210 | 45 | 30 | 52 | 15 | 48; 30 | 400 | 80 | 40 | 82 | 20 | 55]\n[Hình 1. Diễn biến nồng độ CO đầu ra của ba lõi lọc: biểu đồ đường, trục hoành thời gian vận hành (phút) 0–30, trục tung nồng độ CO đầu ra (ppm) 0–500; đường lõi A qua (0; 30), (10; 80), (20; 210), (30; 400); đường lõi B qua (0; 15), (10; 25), (20; 45), (30; 80); đường lõi C qua (0; 10), (10; 20), (20; 30), (30; 40); đường ngang giới hạn CO trong mô hình ở 100 ppm]\n[Bảng 2. Nhiệt độ cực đại của các lõi lọc trong 30 phút vận hành: Lõi lọc | Nhiệt độ cực đại (°C); A | 45; B | 62; C | 88]\nHiệu suất giảm nồng độ của một chất tại thời điểm khảo sát được tính bằng H = 100 × (C0 − C1)/C0, trong đó C0 là nồng độ đầu vào và C1 là nồng độ đầu ra; H được biểu diễn theo phần trăm. Đại lượng này phản ánh mức giảm nồng độ tại thời điểm đo, không đồng nhất với tỉ lệ tổng khối lượng chất ô nhiễm được xử lý trong toàn bộ thời gian vận hành.\nTrong mô hình đánh giá, lõi lọc được chấp nhận nếu tại mọi mốc đo, nồng độ CO đầu ra không vượt quá 100 ppm, nồng độ benzene đầu ra không vượt quá 30 ppm và nhiệt độ cực đại trong thời gian vận hành không vượt quá 70 °C. Các số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn an toàn đối với thiết bị bảo hộ thực tế.\nNguồn tham khảo: Tia Sáng: “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” (14/03/2022). Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chuyển toàn bộ CO thành carbon rắn bằng phản ứng phân hủy."
+    },
+    {
+     "label": "B",
+     "text": "Xúc tác cho quá trình oxi hóa CO thành CO2 trong điều kiện có O2."
+    },
+    {
+     "label": "C",
+     "text": "Giữ vĩnh viễn mọi phân tử CO trên bề mặt mà không cần O2."
+    },
+    {
+     "label": "D",
+     "text": "Tạo ra khí O2 từ CO2 để bổ sung oxygen cho dòng khí."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE03KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — LÕI LỌC XÚC TÁC XỬ LÝ KHÍ CO\nCarbon monoxide (CO) là khí độc có thể xuất hiện trong quá trình cháy không hoàn toàn. Việc sử dụng than hoạt tính để giữ các chất ô nhiễm có nhiều ưu điểm, nhưng chất bị giữ trên bề mặt có thể được giải phóng khi vật liệu bão hòa hoặc điều kiện môi trường thay đổi. Vì vậy, một hệ thống lọc có thể kết hợp hấp phụ với xúc tác để nâng cao hiệu quả xử lý. Theo bài báo “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” trên Tia Sáng, một nhóm nghiên cứu tại Đại học Bách khoa Hà Nội đã phát triển lõi lọc sử dụng hệ oxide MnO₂–Co₃O₄–CeO₂–ZrO₂ kết hợp với vật liệu hấp phụ. Mục tiêu không chỉ giữ lại khí độc mà còn thúc đẩy quá trình oxi hóa CO thành CO2 trong những điều kiện thích hợp.\nPhản ứng oxi hóa CO được biểu diễn bằng phương trình 2CO + O2 → 2CO2. Chất xúc tác làm thay đổi tốc độ phản ứng nhưng không bị tiêu hao theo hệ số tỉ lượng của phương trình hóa học. Khi dòng khí chứa thêm hơi nước và hợp chất hữu cơ dễ bay hơi như benzene, hiệu quả xử lý thực tế có thể khác với thí nghiệm chỉ sử dụng CO. Than hoạt tính và các vật liệu mao quản góp phần giữ các phân tử chất ô nhiễm trên bề mặt. Tuy nhiên, việc tăng lượng vật liệu hấp phụ có thể làm giảm phần thể tích dành cho xúc tác. Việc tăng lượng chất xúc tác cũng chưa chắc mang lại hiệu quả tổng thể tốt nhất vì nhiệt độ vận hành và độ bền của vật liệu là những giới hạn kỹ thuật cần được xem xét đồng thời.\nĐể đánh giá khả năng xử lý khí, một nhóm nghiên cứu xây dựng mô hình giả định gồm ba lõi A, B và C có cùng kích thước, cùng lưu lượng khí đầu vào bằng 10 L/phút. Dòng khí đầu vào luôn chứa 500 ppm CO và 100 ppm benzene, trong đó ppm được tính theo thể tích. Mỗi lõi hoạt động liên tục trong 30 phút. Lõi A giàu than hoạt tính, lõi B có sự cân bằng giữa vật liệu hấp phụ và xúc tác, còn lõi C có tỉ lệ chất xúc tác cao hơn lõi B.\n[Bảng 1. Nồng độ CO và benzene đầu ra tại các thời điểm khảo sát: Thời gian (phút) | CO ra A (ppm) | CO ra B (ppm) | CO ra C (ppm) | Benzene ra A (ppm) | Benzene ra B (ppm) | Benzene ra C (ppm); 0 | 30 | 15 | 10 | 12 | 8 | 40; 10 | 80 | 25 | 20 | 25 | 12 | 45; 20 | 210 | 45 | 30 | 52 | 15 | 48; 30 | 400 | 80 | 40 | 82 | 20 | 55]\n[Hình 1. Diễn biến nồng độ CO đầu ra của ba lõi lọc: biểu đồ đường, trục hoành thời gian vận hành (phút) 0–30, trục tung nồng độ CO đầu ra (ppm) 0–500; đường lõi A qua (0; 30), (10; 80), (20; 210), (30; 400); đường lõi B qua (0; 15), (10; 25), (20; 45), (30; 80); đường lõi C qua (0; 10), (10; 20), (20; 30), (30; 40); đường ngang giới hạn CO trong mô hình ở 100 ppm]\n[Bảng 2. Nhiệt độ cực đại của các lõi lọc trong 30 phút vận hành: Lõi lọc | Nhiệt độ cực đại (°C); A | 45; B | 62; C | 88]\nHiệu suất giảm nồng độ của một chất tại thời điểm khảo sát được tính bằng H = 100 × (C0 − C1)/C0, trong đó C0 là nồng độ đầu vào và C1 là nồng độ đầu ra; H được biểu diễn theo phần trăm. Đại lượng này phản ánh mức giảm nồng độ tại thời điểm đo, không đồng nhất với tỉ lệ tổng khối lượng chất ô nhiễm được xử lý trong toàn bộ thời gian vận hành.\nTrong mô hình đánh giá, lõi lọc được chấp nhận nếu tại mọi mốc đo, nồng độ CO đầu ra không vượt quá 100 ppm, nồng độ benzene đầu ra không vượt quá 30 ppm và nhiệt độ cực đại trong thời gian vận hành không vượt quá 70 °C. Các số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn an toàn đối với thiết bị bảo hộ thực tế.\nNguồn tham khảo: Tia Sáng: “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” (14/03/2022). Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Tại phút 20, nồng độ CO đầu ra của lõi B giảm trên 90% so với nồng độ CO đầu vào.",
+    "Tại tất cả các mốc đo, nồng độ CO đầu ra của lõi A thấp hơn lõi C.",
+    "Nếu chỉ xét giới hạn nồng độ CO đầu ra không vượt quá 100 ppm tại các mốc đo, lõi C đáp ứng yêu cầu.",
+    "Khi khí đầu vào chứa cả CO và benzene, chỉ cần ghi nhận sự tăng nồng độ CO2 ở đầu ra là đủ để chứng minh toàn bộ CO bị loại khỏi dòng khí đều đã chuyển thành CO2."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại phút 30, hiệu suất giảm nồng độ CO của lõi B so với nồng độ CO đầu vào bằng bao nhiêu?",
+   "code": "DRIVE50DE03KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — LÕI LỌC XÚC TÁC XỬ LÝ KHÍ CO\nCarbon monoxide (CO) là khí độc có thể xuất hiện trong quá trình cháy không hoàn toàn. Việc sử dụng than hoạt tính để giữ các chất ô nhiễm có nhiều ưu điểm, nhưng chất bị giữ trên bề mặt có thể được giải phóng khi vật liệu bão hòa hoặc điều kiện môi trường thay đổi. Vì vậy, một hệ thống lọc có thể kết hợp hấp phụ với xúc tác để nâng cao hiệu quả xử lý. Theo bài báo “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” trên Tia Sáng, một nhóm nghiên cứu tại Đại học Bách khoa Hà Nội đã phát triển lõi lọc sử dụng hệ oxide MnO₂–Co₃O₄–CeO₂–ZrO₂ kết hợp với vật liệu hấp phụ. Mục tiêu không chỉ giữ lại khí độc mà còn thúc đẩy quá trình oxi hóa CO thành CO2 trong những điều kiện thích hợp.\nPhản ứng oxi hóa CO được biểu diễn bằng phương trình 2CO + O2 → 2CO2. Chất xúc tác làm thay đổi tốc độ phản ứng nhưng không bị tiêu hao theo hệ số tỉ lượng của phương trình hóa học. Khi dòng khí chứa thêm hơi nước và hợp chất hữu cơ dễ bay hơi như benzene, hiệu quả xử lý thực tế có thể khác với thí nghiệm chỉ sử dụng CO. Than hoạt tính và các vật liệu mao quản góp phần giữ các phân tử chất ô nhiễm trên bề mặt. Tuy nhiên, việc tăng lượng vật liệu hấp phụ có thể làm giảm phần thể tích dành cho xúc tác. Việc tăng lượng chất xúc tác cũng chưa chắc mang lại hiệu quả tổng thể tốt nhất vì nhiệt độ vận hành và độ bền của vật liệu là những giới hạn kỹ thuật cần được xem xét đồng thời.\nĐể đánh giá khả năng xử lý khí, một nhóm nghiên cứu xây dựng mô hình giả định gồm ba lõi A, B và C có cùng kích thước, cùng lưu lượng khí đầu vào bằng 10 L/phút. Dòng khí đầu vào luôn chứa 500 ppm CO và 100 ppm benzene, trong đó ppm được tính theo thể tích. Mỗi lõi hoạt động liên tục trong 30 phút. Lõi A giàu than hoạt tính, lõi B có sự cân bằng giữa vật liệu hấp phụ và xúc tác, còn lõi C có tỉ lệ chất xúc tác cao hơn lõi B.\n[Bảng 1. Nồng độ CO và benzene đầu ra tại các thời điểm khảo sát: Thời gian (phút) | CO ra A (ppm) | CO ra B (ppm) | CO ra C (ppm) | Benzene ra A (ppm) | Benzene ra B (ppm) | Benzene ra C (ppm); 0 | 30 | 15 | 10 | 12 | 8 | 40; 10 | 80 | 25 | 20 | 25 | 12 | 45; 20 | 210 | 45 | 30 | 52 | 15 | 48; 30 | 400 | 80 | 40 | 82 | 20 | 55]\n[Hình 1. Diễn biến nồng độ CO đầu ra của ba lõi lọc: biểu đồ đường, trục hoành thời gian vận hành (phút) 0–30, trục tung nồng độ CO đầu ra (ppm) 0–500; đường lõi A qua (0; 30), (10; 80), (20; 210), (30; 400); đường lõi B qua (0; 15), (10; 25), (20; 45), (30; 80); đường lõi C qua (0; 10), (10; 20), (20; 30), (30; 40); đường ngang giới hạn CO trong mô hình ở 100 ppm]\n[Bảng 2. Nhiệt độ cực đại của các lõi lọc trong 30 phút vận hành: Lõi lọc | Nhiệt độ cực đại (°C); A | 45; B | 62; C | 88]\nHiệu suất giảm nồng độ của một chất tại thời điểm khảo sát được tính bằng H = 100 × (C0 − C1)/C0, trong đó C0 là nồng độ đầu vào và C1 là nồng độ đầu ra; H được biểu diễn theo phần trăm. Đại lượng này phản ánh mức giảm nồng độ tại thời điểm đo, không đồng nhất với tỉ lệ tổng khối lượng chất ô nhiễm được xử lý trong toàn bộ thời gian vận hành.\nTrong mô hình đánh giá, lõi lọc được chấp nhận nếu tại mọi mốc đo, nồng độ CO đầu ra không vượt quá 100 ppm, nồng độ benzene đầu ra không vượt quá 30 ppm và nhiệt độ cực đại trong thời gian vận hành không vượt quá 70 °C. Các số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn an toàn đối với thiết bị bảo hộ thực tế.\nNguồn tham khảo: Tia Sáng: “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” (14/03/2022). Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "16%."
+    },
+    {
+     "label": "B",
+     "text": "80%."
+    },
+    {
+     "label": "C",
+     "text": "84%."
+    },
+    {
+     "label": "D",
+     "text": "92%."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một nhóm nghiên cứu tiến hành thí nghiệm đối chứng để phân biệt lượng CO bị giữ lại do hấp phụ với lượng CO được chuyển hóa thành CO2. Khí đầu vào chỉ chứa CO, O2 và khí mang trơ, không chứa benzene hoặc nguồn carbon khác. Hai lõi thử nghiệm có cùng lượng vật liệu hấp phụ, chỉ khác nhau ở sự có mặt của chất xúc tác. Trong một khoảng thời gian khảo sát, tổng lượng CO giảm khỏi dòng khí khi đi qua lõi có xúc tác là 12 mmol, đồng thời lượng CO2 tăng thêm ở đầu ra là 9 mmol. Giả sử vật liệu lõi không giải phóng carbon, không tạo sản phẩm chứa carbon nào khác và toàn bộ CO2 tạo thành đều được ghi nhận ở đầu ra. Hãy kéo các thẻ giá trị số thích hợp vào ba chỗ trống. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Lượng CO được chuyển hóa thành CO2: [[1]]\n(2) Lượng CO được giữ lại trong lõi mà chưa bị oxi hóa: [[2]]\n(3) Tỉ lệ CO được chuyển hóa hóa học trên tổng lượng CO giảm khỏi dòng khí: [[3]]",
+   "code": "DRIVE50DE03KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — LÕI LỌC XÚC TÁC XỬ LÝ KHÍ CO\nCarbon monoxide (CO) là khí độc có thể xuất hiện trong quá trình cháy không hoàn toàn. Việc sử dụng than hoạt tính để giữ các chất ô nhiễm có nhiều ưu điểm, nhưng chất bị giữ trên bề mặt có thể được giải phóng khi vật liệu bão hòa hoặc điều kiện môi trường thay đổi. Vì vậy, một hệ thống lọc có thể kết hợp hấp phụ với xúc tác để nâng cao hiệu quả xử lý. Theo bài báo “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” trên Tia Sáng, một nhóm nghiên cứu tại Đại học Bách khoa Hà Nội đã phát triển lõi lọc sử dụng hệ oxide MnO₂–Co₃O₄–CeO₂–ZrO₂ kết hợp với vật liệu hấp phụ. Mục tiêu không chỉ giữ lại khí độc mà còn thúc đẩy quá trình oxi hóa CO thành CO2 trong những điều kiện thích hợp.\nPhản ứng oxi hóa CO được biểu diễn bằng phương trình 2CO + O2 → 2CO2. Chất xúc tác làm thay đổi tốc độ phản ứng nhưng không bị tiêu hao theo hệ số tỉ lượng của phương trình hóa học. Khi dòng khí chứa thêm hơi nước và hợp chất hữu cơ dễ bay hơi như benzene, hiệu quả xử lý thực tế có thể khác với thí nghiệm chỉ sử dụng CO. Than hoạt tính và các vật liệu mao quản góp phần giữ các phân tử chất ô nhiễm trên bề mặt. Tuy nhiên, việc tăng lượng vật liệu hấp phụ có thể làm giảm phần thể tích dành cho xúc tác. Việc tăng lượng chất xúc tác cũng chưa chắc mang lại hiệu quả tổng thể tốt nhất vì nhiệt độ vận hành và độ bền của vật liệu là những giới hạn kỹ thuật cần được xem xét đồng thời.\nĐể đánh giá khả năng xử lý khí, một nhóm nghiên cứu xây dựng mô hình giả định gồm ba lõi A, B và C có cùng kích thước, cùng lưu lượng khí đầu vào bằng 10 L/phút. Dòng khí đầu vào luôn chứa 500 ppm CO và 100 ppm benzene, trong đó ppm được tính theo thể tích. Mỗi lõi hoạt động liên tục trong 30 phút. Lõi A giàu than hoạt tính, lõi B có sự cân bằng giữa vật liệu hấp phụ và xúc tác, còn lõi C có tỉ lệ chất xúc tác cao hơn lõi B.\n[Bảng 1. Nồng độ CO và benzene đầu ra tại các thời điểm khảo sát: Thời gian (phút) | CO ra A (ppm) | CO ra B (ppm) | CO ra C (ppm) | Benzene ra A (ppm) | Benzene ra B (ppm) | Benzene ra C (ppm); 0 | 30 | 15 | 10 | 12 | 8 | 40; 10 | 80 | 25 | 20 | 25 | 12 | 45; 20 | 210 | 45 | 30 | 52 | 15 | 48; 30 | 400 | 80 | 40 | 82 | 20 | 55]\n[Hình 1. Diễn biến nồng độ CO đầu ra của ba lõi lọc: biểu đồ đường, trục hoành thời gian vận hành (phút) 0–30, trục tung nồng độ CO đầu ra (ppm) 0–500; đường lõi A qua (0; 30), (10; 80), (20; 210), (30; 400); đường lõi B qua (0; 15), (10; 25), (20; 45), (30; 80); đường lõi C qua (0; 10), (10; 20), (20; 30), (30; 40); đường ngang giới hạn CO trong mô hình ở 100 ppm]\n[Bảng 2. Nhiệt độ cực đại của các lõi lọc trong 30 phút vận hành: Lõi lọc | Nhiệt độ cực đại (°C); A | 45; B | 62; C | 88]\nHiệu suất giảm nồng độ của một chất tại thời điểm khảo sát được tính bằng H = 100 × (C0 − C1)/C0, trong đó C0 là nồng độ đầu vào và C1 là nồng độ đầu ra; H được biểu diễn theo phần trăm. Đại lượng này phản ánh mức giảm nồng độ tại thời điểm đo, không đồng nhất với tỉ lệ tổng khối lượng chất ô nhiễm được xử lý trong toàn bộ thời gian vận hành.\nTrong mô hình đánh giá, lõi lọc được chấp nhận nếu tại mọi mốc đo, nồng độ CO đầu ra không vượt quá 100 ppm, nồng độ benzene đầu ra không vượt quá 30 ppm và nhiệt độ cực đại trong thời gian vận hành không vượt quá 70 °C. Các số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn an toàn đối với thiết bị bảo hộ thực tế.\nNguồn tham khảo: Tia Sáng: “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” (14/03/2022). Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "3 mmol",
+    "75%",
+    "9 mmol",
+    "25%"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhóm nghiên cứu cần lựa chọn lõi lọc đáp ứng đồng thời cả ba giới hạn đánh giá được nêu trong ngữ liệu. Nồng độ CO và benzene được kiểm tra tại toàn bộ bốn mốc đo, còn nhiệt độ được đánh giá theo giá trị cực đại trong suốt 30 phút vận hành. Bỏ qua sai số đo. Phương án lựa chọn nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE03KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — LÕI LỌC XÚC TÁC XỬ LÝ KHÍ CO\nCarbon monoxide (CO) là khí độc có thể xuất hiện trong quá trình cháy không hoàn toàn. Việc sử dụng than hoạt tính để giữ các chất ô nhiễm có nhiều ưu điểm, nhưng chất bị giữ trên bề mặt có thể được giải phóng khi vật liệu bão hòa hoặc điều kiện môi trường thay đổi. Vì vậy, một hệ thống lọc có thể kết hợp hấp phụ với xúc tác để nâng cao hiệu quả xử lý. Theo bài báo “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” trên Tia Sáng, một nhóm nghiên cứu tại Đại học Bách khoa Hà Nội đã phát triển lõi lọc sử dụng hệ oxide MnO₂–Co₃O₄–CeO₂–ZrO₂ kết hợp với vật liệu hấp phụ. Mục tiêu không chỉ giữ lại khí độc mà còn thúc đẩy quá trình oxi hóa CO thành CO2 trong những điều kiện thích hợp.\nPhản ứng oxi hóa CO được biểu diễn bằng phương trình 2CO + O2 → 2CO2. Chất xúc tác làm thay đổi tốc độ phản ứng nhưng không bị tiêu hao theo hệ số tỉ lượng của phương trình hóa học. Khi dòng khí chứa thêm hơi nước và hợp chất hữu cơ dễ bay hơi như benzene, hiệu quả xử lý thực tế có thể khác với thí nghiệm chỉ sử dụng CO. Than hoạt tính và các vật liệu mao quản góp phần giữ các phân tử chất ô nhiễm trên bề mặt. Tuy nhiên, việc tăng lượng vật liệu hấp phụ có thể làm giảm phần thể tích dành cho xúc tác. Việc tăng lượng chất xúc tác cũng chưa chắc mang lại hiệu quả tổng thể tốt nhất vì nhiệt độ vận hành và độ bền của vật liệu là những giới hạn kỹ thuật cần được xem xét đồng thời.\nĐể đánh giá khả năng xử lý khí, một nhóm nghiên cứu xây dựng mô hình giả định gồm ba lõi A, B và C có cùng kích thước, cùng lưu lượng khí đầu vào bằng 10 L/phút. Dòng khí đầu vào luôn chứa 500 ppm CO và 100 ppm benzene, trong đó ppm được tính theo thể tích. Mỗi lõi hoạt động liên tục trong 30 phút. Lõi A giàu than hoạt tính, lõi B có sự cân bằng giữa vật liệu hấp phụ và xúc tác, còn lõi C có tỉ lệ chất xúc tác cao hơn lõi B.\n[Bảng 1. Nồng độ CO và benzene đầu ra tại các thời điểm khảo sát: Thời gian (phút) | CO ra A (ppm) | CO ra B (ppm) | CO ra C (ppm) | Benzene ra A (ppm) | Benzene ra B (ppm) | Benzene ra C (ppm); 0 | 30 | 15 | 10 | 12 | 8 | 40; 10 | 80 | 25 | 20 | 25 | 12 | 45; 20 | 210 | 45 | 30 | 52 | 15 | 48; 30 | 400 | 80 | 40 | 82 | 20 | 55]\n[Hình 1. Diễn biến nồng độ CO đầu ra của ba lõi lọc: biểu đồ đường, trục hoành thời gian vận hành (phút) 0–30, trục tung nồng độ CO đầu ra (ppm) 0–500; đường lõi A qua (0; 30), (10; 80), (20; 210), (30; 400); đường lõi B qua (0; 15), (10; 25), (20; 45), (30; 80); đường lõi C qua (0; 10), (10; 20), (20; 30), (30; 40); đường ngang giới hạn CO trong mô hình ở 100 ppm]\n[Bảng 2. Nhiệt độ cực đại của các lõi lọc trong 30 phút vận hành: Lõi lọc | Nhiệt độ cực đại (°C); A | 45; B | 62; C | 88]\nHiệu suất giảm nồng độ của một chất tại thời điểm khảo sát được tính bằng H = 100 × (C0 − C1)/C0, trong đó C0 là nồng độ đầu vào và C1 là nồng độ đầu ra; H được biểu diễn theo phần trăm. Đại lượng này phản ánh mức giảm nồng độ tại thời điểm đo, không đồng nhất với tỉ lệ tổng khối lượng chất ô nhiễm được xử lý trong toàn bộ thời gian vận hành.\nTrong mô hình đánh giá, lõi lọc được chấp nhận nếu tại mọi mốc đo, nồng độ CO đầu ra không vượt quá 100 ppm, nồng độ benzene đầu ra không vượt quá 30 ppm và nhiệt độ cực đại trong thời gian vận hành không vượt quá 70 °C. Các số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP, không phải kết quả thực nghiệm của bài báo hoặc tiêu chuẩn an toàn đối với thiết bị bảo hộ thực tế.\nNguồn tham khảo: Tia Sáng: “Công nghệ lõi lọc khói, khí độc: Giải pháp kép cho mặt nạ phòng độc” (14/03/2022). Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và giới hạn đánh giá là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chọn lõi A vì nhiệt độ cực đại thấp nhất trong ba lõi."
+    },
+    {
+     "label": "B",
+     "text": "Chọn lõi B vì đáp ứng đồng thời các giới hạn nồng độ và nhiệt độ."
+    },
+    {
+     "label": "C",
+     "text": "Chọn lõi C vì nồng độ CO đầu ra thấp nhất tại mọi mốc đo."
+    },
+    {
+     "label": "D",
+     "text": "Không chọn lõi nào vì cả ba lõi đều vượt giới hạn nồng độ CO."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Bán phản ứng nào sau đây biểu diễn đúng quá trình tạo acid formic từ CO2 tại cathode trong môi trường acid?",
+   "code": "DRIVE50DE03KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — ĐIỆN HÓA CHUYỂN CO2 THÀNH ACID FORMIC\nTái sử dụng khí carbon dioxide (CO2) làm nguyên liệu sản xuất hóa chất có giá trị là một hướng nghiên cứu liên ngành giữa Hóa học, Vật lí và kỹ thuật. Một bài báo trên Tia Sáng có tiêu đề “Lò phản ứng xúc tác mới biến CO2 thành nhiên liệu lỏng” giới thiệu hệ thống điện hóa sử dụng chất xúc tác bismuth dạng hai chiều kết hợp với chất điện phân rắn. Cấu hình này cho phép tạo acid formic mà không cần bổ sung muối vào dòng sản phẩm như ở một số hệ thống thông thường. Acid formic có công thức HCOOH, khối lượng mol bằng 46 g/mol, được sử dụng trong công nghiệp hóa chất và có thể đóng vai trò chất mang năng lượng trong những ứng dụng nhất định.\nTrong mô hình học tập, bán phản ứng tạo acid formic tại cathode trong môi trường acid được biểu diễn bằng phương trình CO2 + 2H+ + 2e− → HCOOH. Theo hệ số tỉ lượng, mỗi mol HCOOH tạo thành cần hai mol electron. Khi cường độ dòng điện bằng I và thời gian hoạt động bằng t, điện lượng đi qua mạch được xác định bằng Q = I × t.\nTrong thực tế, không phải toàn bộ electron đều được sử dụng để tạo acid formic. Một phần electron có thể tham gia các phản ứng phụ, chẳng hạn phản ứng tạo hydrogen theo phương trình 2H+ + 2e− → H2. Hiệu suất Faraday η biểu thị tỉ lệ điện lượng được sử dụng để tạo sản phẩm mong muốn. Số mol HCOOH tạo thành được tính bằng n = η × I × t/(2F), trong đó η được biểu diễn dưới dạng số thập phân, I tính bằng A, t tính bằng s và hằng số Faraday F = 96500 C/mol.\nĐể so sánh các cấu hình điện hóa, nhóm nghiên cứu xây dựng bốn hệ A, B, C và D. Các hệ vận hành với cùng cường độ dòng điện bằng 2,0 A, thời gian bằng 30 phút, nhiệt độ, diện tích điện cực và điều kiện cung cấp CO2 như nhau. Hệ A sử dụng xúc tác Bi và chất điện phân rắn; hệ B sử dụng Bi kết hợp với chất điện phân lỏng chứa muối; hệ C thay Bi bằng Sn nhưng giữ cấu hình điện phân rắn; hệ D sử dụng Bi và lớp điện phân rắn dày hơn hệ A.\n[Bảng 3. Thông số vận hành của bốn hệ điện hóa trong mô hình giả định: Hệ điện hóa | Chất xúc tác | Chất điện phân | Điện áp (V) | Hiệu suất Faraday (%) | Độ tinh khiết HCOOH (%); A | Bi | Rắn | 3,5 | 80 | 98; B | Bi | Lỏng chứa muối | 3,0 | 85 | 82; C | Sn | Rắn | 3,4 | 60 | 97; D | Bi | Rắn, lớp dày hơn A | 4,0 | 90 | 98]\n[Hình 2. So sánh hiệu suất Faraday của bốn hệ điện hóa: biểu đồ cột, trục tung hiệu suất Faraday (%) 0–100; cột A = 80, B = 85, C = 60, D = 90]\n[Hình 3. So sánh điện áp vận hành của bốn hệ điện hóa: biểu đồ cột, trục tung điện áp vận hành (V) 0–5; cột A = 3,5, B = 3,0, C = 3,4, D = 4,0]\nVới giả thiết cường độ dòng điện và điện áp không đổi, điện năng tiêu thụ được tính bằng E = U × I × t, trong đó U tính bằng V, I tính bằng A, t tính bằng s và E tính bằng J. Khối lượng HCOOH tạo thành được xác định từ số mol HCOOH và khối lượng mol của chất này. Độ tinh khiết là một chỉ tiêu độc lập dùng để đánh giá chất lượng dòng sản phẩm, không phải hệ số thu hồi HCOOH.\nKhi lựa chọn công nghệ điện hóa, một cơ sở sản xuất cần cân nhắc đồng thời lượng acid formic tạo thành, độ tinh khiết của sản phẩm và điện năng tiêu thụ. Trong mô hình này, sản phẩm phải có độ tinh khiết không nhỏ hơn 95%. Trong số các hệ đạt điều kiện đó, ưu tiên hệ tạo được khối lượng HCOOH lớn nhất trên mỗi kJ điện năng tiêu thụ. Toàn bộ thông số vận hành, hiệu suất và độ tinh khiết trong Bảng 3 là giả định của ILP, không phải số liệu thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Lò phản ứng xúc tác mới biến CO₂ thành nhiên liệu lỏng” (16/09/2019). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "CO2 + H+ + e− → HCOOH."
+    },
+    {
+     "label": "B",
+     "text": "CO2 + 2H+ + 2e− → HCOOH."
+    },
+    {
+     "label": "C",
+     "text": "CO2 + 2H+ + 4e− → HCOOH."
+    },
+    {
+     "label": "D",
+     "text": "CO2 + H2O + 2e− → HCOOH + 2OH−."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu cả bốn hệ điện hóa vận hành với cùng cường độ dòng điện và cùng thời gian theo ngữ liệu, hệ nào tạo thành số mol HCOOH lớn nhất?",
+   "code": "DRIVE50DE03KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — ĐIỆN HÓA CHUYỂN CO2 THÀNH ACID FORMIC\nTái sử dụng khí carbon dioxide (CO2) làm nguyên liệu sản xuất hóa chất có giá trị là một hướng nghiên cứu liên ngành giữa Hóa học, Vật lí và kỹ thuật. Một bài báo trên Tia Sáng có tiêu đề “Lò phản ứng xúc tác mới biến CO2 thành nhiên liệu lỏng” giới thiệu hệ thống điện hóa sử dụng chất xúc tác bismuth dạng hai chiều kết hợp với chất điện phân rắn. Cấu hình này cho phép tạo acid formic mà không cần bổ sung muối vào dòng sản phẩm như ở một số hệ thống thông thường. Acid formic có công thức HCOOH, khối lượng mol bằng 46 g/mol, được sử dụng trong công nghiệp hóa chất và có thể đóng vai trò chất mang năng lượng trong những ứng dụng nhất định.\nTrong mô hình học tập, bán phản ứng tạo acid formic tại cathode trong môi trường acid được biểu diễn bằng phương trình CO2 + 2H+ + 2e− → HCOOH. Theo hệ số tỉ lượng, mỗi mol HCOOH tạo thành cần hai mol electron. Khi cường độ dòng điện bằng I và thời gian hoạt động bằng t, điện lượng đi qua mạch được xác định bằng Q = I × t.\nTrong thực tế, không phải toàn bộ electron đều được sử dụng để tạo acid formic. Một phần electron có thể tham gia các phản ứng phụ, chẳng hạn phản ứng tạo hydrogen theo phương trình 2H+ + 2e− → H2. Hiệu suất Faraday η biểu thị tỉ lệ điện lượng được sử dụng để tạo sản phẩm mong muốn. Số mol HCOOH tạo thành được tính bằng n = η × I × t/(2F), trong đó η được biểu diễn dưới dạng số thập phân, I tính bằng A, t tính bằng s và hằng số Faraday F = 96500 C/mol.\nĐể so sánh các cấu hình điện hóa, nhóm nghiên cứu xây dựng bốn hệ A, B, C và D. Các hệ vận hành với cùng cường độ dòng điện bằng 2,0 A, thời gian bằng 30 phút, nhiệt độ, diện tích điện cực và điều kiện cung cấp CO2 như nhau. Hệ A sử dụng xúc tác Bi và chất điện phân rắn; hệ B sử dụng Bi kết hợp với chất điện phân lỏng chứa muối; hệ C thay Bi bằng Sn nhưng giữ cấu hình điện phân rắn; hệ D sử dụng Bi và lớp điện phân rắn dày hơn hệ A.\n[Bảng 3. Thông số vận hành của bốn hệ điện hóa trong mô hình giả định: Hệ điện hóa | Chất xúc tác | Chất điện phân | Điện áp (V) | Hiệu suất Faraday (%) | Độ tinh khiết HCOOH (%); A | Bi | Rắn | 3,5 | 80 | 98; B | Bi | Lỏng chứa muối | 3,0 | 85 | 82; C | Sn | Rắn | 3,4 | 60 | 97; D | Bi | Rắn, lớp dày hơn A | 4,0 | 90 | 98]\n[Hình 2. So sánh hiệu suất Faraday của bốn hệ điện hóa: biểu đồ cột, trục tung hiệu suất Faraday (%) 0–100; cột A = 80, B = 85, C = 60, D = 90]\n[Hình 3. So sánh điện áp vận hành của bốn hệ điện hóa: biểu đồ cột, trục tung điện áp vận hành (V) 0–5; cột A = 3,5, B = 3,0, C = 3,4, D = 4,0]\nVới giả thiết cường độ dòng điện và điện áp không đổi, điện năng tiêu thụ được tính bằng E = U × I × t, trong đó U tính bằng V, I tính bằng A, t tính bằng s và E tính bằng J. Khối lượng HCOOH tạo thành được xác định từ số mol HCOOH và khối lượng mol của chất này. Độ tinh khiết là một chỉ tiêu độc lập dùng để đánh giá chất lượng dòng sản phẩm, không phải hệ số thu hồi HCOOH.\nKhi lựa chọn công nghệ điện hóa, một cơ sở sản xuất cần cân nhắc đồng thời lượng acid formic tạo thành, độ tinh khiết của sản phẩm và điện năng tiêu thụ. Trong mô hình này, sản phẩm phải có độ tinh khiết không nhỏ hơn 95%. Trong số các hệ đạt điều kiện đó, ưu tiên hệ tạo được khối lượng HCOOH lớn nhất trên mỗi kJ điện năng tiêu thụ. Toàn bộ thông số vận hành, hiệu suất và độ tinh khiết trong Bảng 3 là giả định của ILP, không phải số liệu thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Lò phản ứng xúc tác mới biến CO₂ thành nhiên liệu lỏng” (16/09/2019). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ A."
+    },
+    {
+     "label": "B",
+     "text": "Hệ B."
+    },
+    {
+     "label": "C",
+     "text": "Hệ C."
+    },
+    {
+     "label": "D",
+     "text": "Hệ D."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Hệ A trong Bảng 3 hoạt động với cường độ dòng điện 2,0 A trong 30 phút. Toàn bộ HCOOH tạo thành được thu hồi. Khối lượng HCOOH nguyên chất do hệ A tạo thành gần nhất với giá trị nào sau đây?",
+   "code": "DRIVE50DE03KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — ĐIỆN HÓA CHUYỂN CO2 THÀNH ACID FORMIC\nTái sử dụng khí carbon dioxide (CO2) làm nguyên liệu sản xuất hóa chất có giá trị là một hướng nghiên cứu liên ngành giữa Hóa học, Vật lí và kỹ thuật. Một bài báo trên Tia Sáng có tiêu đề “Lò phản ứng xúc tác mới biến CO2 thành nhiên liệu lỏng” giới thiệu hệ thống điện hóa sử dụng chất xúc tác bismuth dạng hai chiều kết hợp với chất điện phân rắn. Cấu hình này cho phép tạo acid formic mà không cần bổ sung muối vào dòng sản phẩm như ở một số hệ thống thông thường. Acid formic có công thức HCOOH, khối lượng mol bằng 46 g/mol, được sử dụng trong công nghiệp hóa chất và có thể đóng vai trò chất mang năng lượng trong những ứng dụng nhất định.\nTrong mô hình học tập, bán phản ứng tạo acid formic tại cathode trong môi trường acid được biểu diễn bằng phương trình CO2 + 2H+ + 2e− → HCOOH. Theo hệ số tỉ lượng, mỗi mol HCOOH tạo thành cần hai mol electron. Khi cường độ dòng điện bằng I và thời gian hoạt động bằng t, điện lượng đi qua mạch được xác định bằng Q = I × t.\nTrong thực tế, không phải toàn bộ electron đều được sử dụng để tạo acid formic. Một phần electron có thể tham gia các phản ứng phụ, chẳng hạn phản ứng tạo hydrogen theo phương trình 2H+ + 2e− → H2. Hiệu suất Faraday η biểu thị tỉ lệ điện lượng được sử dụng để tạo sản phẩm mong muốn. Số mol HCOOH tạo thành được tính bằng n = η × I × t/(2F), trong đó η được biểu diễn dưới dạng số thập phân, I tính bằng A, t tính bằng s và hằng số Faraday F = 96500 C/mol.\nĐể so sánh các cấu hình điện hóa, nhóm nghiên cứu xây dựng bốn hệ A, B, C và D. Các hệ vận hành với cùng cường độ dòng điện bằng 2,0 A, thời gian bằng 30 phút, nhiệt độ, diện tích điện cực và điều kiện cung cấp CO2 như nhau. Hệ A sử dụng xúc tác Bi và chất điện phân rắn; hệ B sử dụng Bi kết hợp với chất điện phân lỏng chứa muối; hệ C thay Bi bằng Sn nhưng giữ cấu hình điện phân rắn; hệ D sử dụng Bi và lớp điện phân rắn dày hơn hệ A.\n[Bảng 3. Thông số vận hành của bốn hệ điện hóa trong mô hình giả định: Hệ điện hóa | Chất xúc tác | Chất điện phân | Điện áp (V) | Hiệu suất Faraday (%) | Độ tinh khiết HCOOH (%); A | Bi | Rắn | 3,5 | 80 | 98; B | Bi | Lỏng chứa muối | 3,0 | 85 | 82; C | Sn | Rắn | 3,4 | 60 | 97; D | Bi | Rắn, lớp dày hơn A | 4,0 | 90 | 98]\n[Hình 2. So sánh hiệu suất Faraday của bốn hệ điện hóa: biểu đồ cột, trục tung hiệu suất Faraday (%) 0–100; cột A = 80, B = 85, C = 60, D = 90]\n[Hình 3. So sánh điện áp vận hành của bốn hệ điện hóa: biểu đồ cột, trục tung điện áp vận hành (V) 0–5; cột A = 3,5, B = 3,0, C = 3,4, D = 4,0]\nVới giả thiết cường độ dòng điện và điện áp không đổi, điện năng tiêu thụ được tính bằng E = U × I × t, trong đó U tính bằng V, I tính bằng A, t tính bằng s và E tính bằng J. Khối lượng HCOOH tạo thành được xác định từ số mol HCOOH và khối lượng mol của chất này. Độ tinh khiết là một chỉ tiêu độc lập dùng để đánh giá chất lượng dòng sản phẩm, không phải hệ số thu hồi HCOOH.\nKhi lựa chọn công nghệ điện hóa, một cơ sở sản xuất cần cân nhắc đồng thời lượng acid formic tạo thành, độ tinh khiết của sản phẩm và điện năng tiêu thụ. Trong mô hình này, sản phẩm phải có độ tinh khiết không nhỏ hơn 95%. Trong số các hệ đạt điều kiện đó, ưu tiên hệ tạo được khối lượng HCOOH lớn nhất trên mỗi kJ điện năng tiêu thụ. Toàn bộ thông số vận hành, hiệu suất và độ tinh khiết trong Bảng 3 là giả định của ILP, không phải số liệu thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Lò phản ứng xúc tác mới biến CO₂ thành nhiên liệu lỏng” (16/09/2019). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,69 g."
+    },
+    {
+     "label": "B",
+     "text": "0,86 g."
+    },
+    {
+     "label": "C",
+     "text": "1,37 g."
+    },
+    {
+     "label": "D",
+     "text": "0,34 g."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở sản xuất cần lựa chọn hệ điện hóa có độ tinh khiết sản phẩm không nhỏ hơn 95%. Trong số các hệ đáp ứng điều kiện này, cơ sở ưu tiên hệ tạo được khối lượng HCOOH nguyên chất lớn nhất trên mỗi kJ điện năng tiêu thụ. Giả sử các thông số vận hành đúng bằng giá trị danh định trong ngữ liệu và toàn bộ HCOOH tạo thành được thu hồi. Hệ nào là phương án tối ưu?",
+   "code": "DRIVE50DE03KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — ĐIỆN HÓA CHUYỂN CO2 THÀNH ACID FORMIC\nTái sử dụng khí carbon dioxide (CO2) làm nguyên liệu sản xuất hóa chất có giá trị là một hướng nghiên cứu liên ngành giữa Hóa học, Vật lí và kỹ thuật. Một bài báo trên Tia Sáng có tiêu đề “Lò phản ứng xúc tác mới biến CO2 thành nhiên liệu lỏng” giới thiệu hệ thống điện hóa sử dụng chất xúc tác bismuth dạng hai chiều kết hợp với chất điện phân rắn. Cấu hình này cho phép tạo acid formic mà không cần bổ sung muối vào dòng sản phẩm như ở một số hệ thống thông thường. Acid formic có công thức HCOOH, khối lượng mol bằng 46 g/mol, được sử dụng trong công nghiệp hóa chất và có thể đóng vai trò chất mang năng lượng trong những ứng dụng nhất định.\nTrong mô hình học tập, bán phản ứng tạo acid formic tại cathode trong môi trường acid được biểu diễn bằng phương trình CO2 + 2H+ + 2e− → HCOOH. Theo hệ số tỉ lượng, mỗi mol HCOOH tạo thành cần hai mol electron. Khi cường độ dòng điện bằng I và thời gian hoạt động bằng t, điện lượng đi qua mạch được xác định bằng Q = I × t.\nTrong thực tế, không phải toàn bộ electron đều được sử dụng để tạo acid formic. Một phần electron có thể tham gia các phản ứng phụ, chẳng hạn phản ứng tạo hydrogen theo phương trình 2H+ + 2e− → H2. Hiệu suất Faraday η biểu thị tỉ lệ điện lượng được sử dụng để tạo sản phẩm mong muốn. Số mol HCOOH tạo thành được tính bằng n = η × I × t/(2F), trong đó η được biểu diễn dưới dạng số thập phân, I tính bằng A, t tính bằng s và hằng số Faraday F = 96500 C/mol.\nĐể so sánh các cấu hình điện hóa, nhóm nghiên cứu xây dựng bốn hệ A, B, C và D. Các hệ vận hành với cùng cường độ dòng điện bằng 2,0 A, thời gian bằng 30 phút, nhiệt độ, diện tích điện cực và điều kiện cung cấp CO2 như nhau. Hệ A sử dụng xúc tác Bi và chất điện phân rắn; hệ B sử dụng Bi kết hợp với chất điện phân lỏng chứa muối; hệ C thay Bi bằng Sn nhưng giữ cấu hình điện phân rắn; hệ D sử dụng Bi và lớp điện phân rắn dày hơn hệ A.\n[Bảng 3. Thông số vận hành của bốn hệ điện hóa trong mô hình giả định: Hệ điện hóa | Chất xúc tác | Chất điện phân | Điện áp (V) | Hiệu suất Faraday (%) | Độ tinh khiết HCOOH (%); A | Bi | Rắn | 3,5 | 80 | 98; B | Bi | Lỏng chứa muối | 3,0 | 85 | 82; C | Sn | Rắn | 3,4 | 60 | 97; D | Bi | Rắn, lớp dày hơn A | 4,0 | 90 | 98]\n[Hình 2. So sánh hiệu suất Faraday của bốn hệ điện hóa: biểu đồ cột, trục tung hiệu suất Faraday (%) 0–100; cột A = 80, B = 85, C = 60, D = 90]\n[Hình 3. So sánh điện áp vận hành của bốn hệ điện hóa: biểu đồ cột, trục tung điện áp vận hành (V) 0–5; cột A = 3,5, B = 3,0, C = 3,4, D = 4,0]\nVới giả thiết cường độ dòng điện và điện áp không đổi, điện năng tiêu thụ được tính bằng E = U × I × t, trong đó U tính bằng V, I tính bằng A, t tính bằng s và E tính bằng J. Khối lượng HCOOH tạo thành được xác định từ số mol HCOOH và khối lượng mol của chất này. Độ tinh khiết là một chỉ tiêu độc lập dùng để đánh giá chất lượng dòng sản phẩm, không phải hệ số thu hồi HCOOH.\nKhi lựa chọn công nghệ điện hóa, một cơ sở sản xuất cần cân nhắc đồng thời lượng acid formic tạo thành, độ tinh khiết của sản phẩm và điện năng tiêu thụ. Trong mô hình này, sản phẩm phải có độ tinh khiết không nhỏ hơn 95%. Trong số các hệ đạt điều kiện đó, ưu tiên hệ tạo được khối lượng HCOOH lớn nhất trên mỗi kJ điện năng tiêu thụ. Toàn bộ thông số vận hành, hiệu suất và độ tinh khiết trong Bảng 3 là giả định của ILP, không phải số liệu thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Lò phản ứng xúc tác mới biến CO₂ thành nhiên liệu lỏng” (16/09/2019). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Hệ B."
+    },
+    {
+     "label": "B",
+     "text": "Hệ D."
+    },
+    {
+     "label": "C",
+     "text": "Hệ A."
+    },
+    {
+     "label": "D",
+     "text": "Hệ C."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu muốn xác định riêng ảnh hưởng của loại chất xúc tác, trạng thái của chất điện phân và sự tương tác giữa hai yếu tố này đối với độ tinh khiết của HCOOH. Các yếu tố khác như diện tích điện cực, nhiệt độ, cường độ dòng điện, thời gian vận hành và điều kiện cung cấp CO2 phải được kiểm soát. Phương án thiết kế thí nghiệm bổ sung nào phù hợp nhất?",
+   "code": "DRIVE50DE03KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — ĐIỆN HÓA CHUYỂN CO2 THÀNH ACID FORMIC\nTái sử dụng khí carbon dioxide (CO2) làm nguyên liệu sản xuất hóa chất có giá trị là một hướng nghiên cứu liên ngành giữa Hóa học, Vật lí và kỹ thuật. Một bài báo trên Tia Sáng có tiêu đề “Lò phản ứng xúc tác mới biến CO2 thành nhiên liệu lỏng” giới thiệu hệ thống điện hóa sử dụng chất xúc tác bismuth dạng hai chiều kết hợp với chất điện phân rắn. Cấu hình này cho phép tạo acid formic mà không cần bổ sung muối vào dòng sản phẩm như ở một số hệ thống thông thường. Acid formic có công thức HCOOH, khối lượng mol bằng 46 g/mol, được sử dụng trong công nghiệp hóa chất và có thể đóng vai trò chất mang năng lượng trong những ứng dụng nhất định.\nTrong mô hình học tập, bán phản ứng tạo acid formic tại cathode trong môi trường acid được biểu diễn bằng phương trình CO2 + 2H+ + 2e− → HCOOH. Theo hệ số tỉ lượng, mỗi mol HCOOH tạo thành cần hai mol electron. Khi cường độ dòng điện bằng I và thời gian hoạt động bằng t, điện lượng đi qua mạch được xác định bằng Q = I × t.\nTrong thực tế, không phải toàn bộ electron đều được sử dụng để tạo acid formic. Một phần electron có thể tham gia các phản ứng phụ, chẳng hạn phản ứng tạo hydrogen theo phương trình 2H+ + 2e− → H2. Hiệu suất Faraday η biểu thị tỉ lệ điện lượng được sử dụng để tạo sản phẩm mong muốn. Số mol HCOOH tạo thành được tính bằng n = η × I × t/(2F), trong đó η được biểu diễn dưới dạng số thập phân, I tính bằng A, t tính bằng s và hằng số Faraday F = 96500 C/mol.\nĐể so sánh các cấu hình điện hóa, nhóm nghiên cứu xây dựng bốn hệ A, B, C và D. Các hệ vận hành với cùng cường độ dòng điện bằng 2,0 A, thời gian bằng 30 phút, nhiệt độ, diện tích điện cực và điều kiện cung cấp CO2 như nhau. Hệ A sử dụng xúc tác Bi và chất điện phân rắn; hệ B sử dụng Bi kết hợp với chất điện phân lỏng chứa muối; hệ C thay Bi bằng Sn nhưng giữ cấu hình điện phân rắn; hệ D sử dụng Bi và lớp điện phân rắn dày hơn hệ A.\n[Bảng 3. Thông số vận hành của bốn hệ điện hóa trong mô hình giả định: Hệ điện hóa | Chất xúc tác | Chất điện phân | Điện áp (V) | Hiệu suất Faraday (%) | Độ tinh khiết HCOOH (%); A | Bi | Rắn | 3,5 | 80 | 98; B | Bi | Lỏng chứa muối | 3,0 | 85 | 82; C | Sn | Rắn | 3,4 | 60 | 97; D | Bi | Rắn, lớp dày hơn A | 4,0 | 90 | 98]\n[Hình 2. So sánh hiệu suất Faraday của bốn hệ điện hóa: biểu đồ cột, trục tung hiệu suất Faraday (%) 0–100; cột A = 80, B = 85, C = 60, D = 90]\n[Hình 3. So sánh điện áp vận hành của bốn hệ điện hóa: biểu đồ cột, trục tung điện áp vận hành (V) 0–5; cột A = 3,5, B = 3,0, C = 3,4, D = 4,0]\nVới giả thiết cường độ dòng điện và điện áp không đổi, điện năng tiêu thụ được tính bằng E = U × I × t, trong đó U tính bằng V, I tính bằng A, t tính bằng s và E tính bằng J. Khối lượng HCOOH tạo thành được xác định từ số mol HCOOH và khối lượng mol của chất này. Độ tinh khiết là một chỉ tiêu độc lập dùng để đánh giá chất lượng dòng sản phẩm, không phải hệ số thu hồi HCOOH.\nKhi lựa chọn công nghệ điện hóa, một cơ sở sản xuất cần cân nhắc đồng thời lượng acid formic tạo thành, độ tinh khiết của sản phẩm và điện năng tiêu thụ. Trong mô hình này, sản phẩm phải có độ tinh khiết không nhỏ hơn 95%. Trong số các hệ đạt điều kiện đó, ưu tiên hệ tạo được khối lượng HCOOH lớn nhất trên mỗi kJ điện năng tiêu thụ. Toàn bộ thông số vận hành, hiệu suất và độ tinh khiết trong Bảng 3 là giả định của ILP, không phải số liệu thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Lò phản ứng xúc tác mới biến CO₂ thành nhiên liệu lỏng” (16/09/2019). Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ lặp lại hệ A nhiều lần trong cùng điều kiện vận hành."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ so sánh hệ A với hệ D để khảo sát ảnh hưởng của độ dày lớp điện phân rắn."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ so sánh hệ A với hệ C để khảo sát ảnh hưởng của chất xúc tác trong cấu hình điện phân rắn."
+    },
+    {
+     "label": "D",
+     "text": "Bố trí đầy đủ bốn tổ hợp Bi/Sn với điện phân rắn/lỏng, giữ các điều kiện khác tương đương và thực hiện lặp lại từng tổ hợp."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thí nghiệm nghiên cứu sự tương tác giữa vi nhựa và Pb2+, vì sao cần bố trí cốc đối chứng không chứa vi nhựa tại cùng giá trị pH với cốc chứa hạt polymer?",
+   "code": "DRIVE50DE03KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — VI NHỰA VÀ SỰ VẬN CHUYỂN ION KIM LOẠI TRONG MÔI TRƯỜNG NƯỚC\nVi nhựa là những hạt polymer có kích thước nhỏ, có thể tồn tại trong nước, đất và trầm tích. Ngoài nguy cơ gây ô nhiễm do bản thân các hạt polymer, vi nhựa còn có khả năng tương tác với những chất ô nhiễm khác trong môi trường, chẳng hạn các ion kim loại nặng. Theo bài báo “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” trên Tia Sáng, khả năng giữ và giải phóng chất ô nhiễm của vi nhựa có thể ảnh hưởng đến sự phân bố và vận chuyển các chất này trong môi trường.\nKhả năng tương tác giữa ion kim loại và bề mặt polymer phụ thuộc vào nhiều yếu tố như bản chất vật liệu, diện tích bề mặt, các nhóm chức hóa học, pH và thành phần dung dịch. Khi môi trường thay đổi, một phần chất đã được giữ trên bề mặt hạt có thể được giải phóng trở lại dung dịch. Tuy nhiên, sự giảm nồng độ kim loại hòa tan không nhất thiết đồng nghĩa với toàn bộ lượng kim loại đó đã được hấp phụ lên vi nhựa.\nMột thí nghiệm mô phỏng sử dụng ion chì(II), kí hiệu Pb2+, với nồng độ ban đầu C0 = 10,0 mg/L trong mỗi cốc chứa V = 0,500 L dung dịch. Hai loại hạt polymer P1 và P2 được sử dụng riêng biệt, mỗi mẫu có khối lượng m = 0,200 g. Các cốc được khuấy trong 60 phút ở cùng nhiệt độ. Nhóm nghiên cứu điều chỉnh pH ban đầu về 5 hoặc 9, sau đó tách hạt và chất rắn lơ lửng, đo nồng độ Pb hòa tan còn lại trong dung dịch.\nTại mỗi giá trị pH, nhóm nghiên cứu bố trí một cốc đối chứng không chứa vi nhựa. Sự suy giảm nồng độ Pb trong cốc đối chứng có thể xuất phát từ quá trình bám thành dụng cụ, tạo kết tủa hoặc các cơ chế khác. Vì vậy, để đánh giá phần Pb giảm thêm khỏi pha nước liên quan đến sự có mặt của vi nhựa, nhóm sử dụng chỉ số hiệu chỉnh q = (Cđc − Ch) × V/m, trong đó Cđc là nồng độ Pb hòa tan cuối thí nghiệm trong cốc đối chứng, Ch là nồng độ Pb hòa tan cuối thí nghiệm trong cốc chứa hạt, V tính bằng L, m tính bằng g và q tính bằng mg/g.\nChỉ số q là một đại lượng ước tính dựa trên sự chênh lệch giữa cốc đối chứng và cốc chứa hạt trong cùng điều kiện pH. Chỉ số này không trực tiếp chứng minh toàn bộ lượng Pb giảm thêm đã được hấp phụ trên bề mặt polymer. Trong các bài toán cân bằng vật chất và giải hấp dưới đây, giả sử phần Pb giảm thêm sau hiệu chỉnh được xem là lượng Pb gắn thêm trên hạt.\n[Bảng 4. Nồng độ Pb hòa tan sau 60 phút trong các thí nghiệm mô phỏng: pH ban đầu | Cốc không chứa vi nhựa (mg/L) | Cốc chứa P1 (mg/L) | Cốc chứa P2 (mg/L); 5 | 9,6 | 6,4 | 5,6; 9 | 4,0 | 2,0 | 1,5]\n[Hình 4. Ảnh hưởng của pH và loại polymer đến nồng độ Pb hòa tan: biểu đồ cột nhóm, trục tung nồng độ Pb hòa tan cuối thí nghiệm (mg/L) 0–10; tại pH 5: không chứa vi nhựa = 9,6, chứa P1 = 6,4, chứa P2 = 5,6; tại pH 9: không chứa vi nhựa = 4,0, chứa P1 = 2,0, chứa P2 = 1,5]\nỞ môi trường kiềm, ion Pb2+ có thể tham gia quá trình tạo kết tủa hydroxide theo phương trình Pb2+ + 2OH− → Pb(OH)₂↓. Tuy nhiên, chỉ dựa vào nồng độ Pb hòa tan giảm chưa đủ để khẳng định đây là cơ chế duy nhất. Cần kết hợp phân tích thành phần pha rắn, kiểm tra sự bám dính trên thành dụng cụ và thực hiện các thí nghiệm giải hấp để làm rõ cơ chế.\nTrong thí nghiệm giải hấp giả định, các hạt polymer được thu hồi sau khi tiếp xúc với dung dịch Pb2+, sau đó chuyển sang dung dịch mới có pH thấp và ban đầu không chứa Pb. Tỉ lệ giải hấp được xác định bằng khối lượng Pb giải phóng khỏi hạt chia cho khối lượng Pb gắn thêm trên hạt đã hiệu chỉnh theo cốc đối chứng.\nĐể xây dựng bài toán lựa chọn phương án kiểm soát ô nhiễm, nhóm nghiên cứu bổ sung dữ liệu mô phỏng về tỉ lệ giải hấp và chi phí đối với bốn tổ hợp vật liệu và pH. Trong mỗi thử nghiệm, toàn bộ hạt polymer được thu hồi và chuyển vào 0,100 L dung dịch giải hấp mới. Bỏ qua sự thay đổi thể tích dung dịch.\n[Bảng 5. Tỉ lệ giải hấp và chi phí của bốn phương án khảo sát giả định: Phương án | Loại polymer | pH ban đầu | Tỉ lệ giải hấp danh định (%) | Chi phí (đơn vị); A | P1 | 5 | 25 | 4; B | P2 | 5 | 25 | 6; C | P1 | 9 | 30 | 3; D | P2 | 9 | 20 | 5]\n[Hình 5. So sánh khả năng giải phóng Pb khỏi các mẫu polymer trong dung dịch mới: biểu đồ cột, trục tung tỉ lệ giải hấp danh định (%) 0–35; cột A = 25, B = 25, C = 30, D = 20]\nKhi xét sai số, mỗi giá trị nồng độ Pb hòa tan cuối thí nghiệm trong Bảng 4 có thể sai lệch tối đa 0,2 mg/L theo cả hai chiều. Tỉ lệ giải hấp thực tế trong Bảng 5 có thể cao hơn giá trị danh định tối đa 3 điểm phần trăm hoặc thấp hơn tối đa 3 điểm phần trăm. Các sai số được xét độc lập và có thể đồng thời đạt giá trị bất lợi nhất. Thể tích dung dịch, khối lượng polymer, nồng độ Pb ban đầu và chi phí được coi là chính xác. Toàn bộ số liệu trong các bảng, biểu đồ và giới hạn lựa chọn là giả định của ILP, không phải số liệu khảo sát thực tế hoặc tiêu chuẩn chất lượng nước.\nNguồn tham khảo: Tia Sáng: “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” (23/03/2023). Ngữ liệu được biên soạn lại; số liệu trong Bảng 4, Bảng 5, các biểu đồ và mô hình giải hấp là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Để làm nồng độ Pb ban đầu của cốc đối chứng cao hơn nồng độ Pb trong các cốc còn lại."
+    },
+    {
+     "label": "B",
+     "text": "Để bảo đảm Pb2+ không thể tham gia phản ứng tạo kết tủa trong môi trường kiềm."
+    },
+    {
+     "label": "C",
+     "text": "Để chuyển toàn bộ Pb2+ thành Pb kim loại trước khi phân tích."
+    },
+    {
+     "label": "D",
+     "text": "Để ước tính phần Pb giảm khỏi pha nước do những nguyên nhân không liên quan trực tiếp đến sự có mặt của vi nhựa."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm nghiên cứu muốn kiểm tra khả năng Pb gắn trên các hạt polymer được giải phóng trở lại dung dịch khi điều kiện môi trường thay đổi. Phương án nào sau đây phù hợp nhất với mục tiêu nghiên cứu?",
+   "code": "DRIVE50DE03KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — VI NHỰA VÀ SỰ VẬN CHUYỂN ION KIM LOẠI TRONG MÔI TRƯỜNG NƯỚC\nVi nhựa là những hạt polymer có kích thước nhỏ, có thể tồn tại trong nước, đất và trầm tích. Ngoài nguy cơ gây ô nhiễm do bản thân các hạt polymer, vi nhựa còn có khả năng tương tác với những chất ô nhiễm khác trong môi trường, chẳng hạn các ion kim loại nặng. Theo bài báo “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” trên Tia Sáng, khả năng giữ và giải phóng chất ô nhiễm của vi nhựa có thể ảnh hưởng đến sự phân bố và vận chuyển các chất này trong môi trường.\nKhả năng tương tác giữa ion kim loại và bề mặt polymer phụ thuộc vào nhiều yếu tố như bản chất vật liệu, diện tích bề mặt, các nhóm chức hóa học, pH và thành phần dung dịch. Khi môi trường thay đổi, một phần chất đã được giữ trên bề mặt hạt có thể được giải phóng trở lại dung dịch. Tuy nhiên, sự giảm nồng độ kim loại hòa tan không nhất thiết đồng nghĩa với toàn bộ lượng kim loại đó đã được hấp phụ lên vi nhựa.\nMột thí nghiệm mô phỏng sử dụng ion chì(II), kí hiệu Pb2+, với nồng độ ban đầu C0 = 10,0 mg/L trong mỗi cốc chứa V = 0,500 L dung dịch. Hai loại hạt polymer P1 và P2 được sử dụng riêng biệt, mỗi mẫu có khối lượng m = 0,200 g. Các cốc được khuấy trong 60 phút ở cùng nhiệt độ. Nhóm nghiên cứu điều chỉnh pH ban đầu về 5 hoặc 9, sau đó tách hạt và chất rắn lơ lửng, đo nồng độ Pb hòa tan còn lại trong dung dịch.\nTại mỗi giá trị pH, nhóm nghiên cứu bố trí một cốc đối chứng không chứa vi nhựa. Sự suy giảm nồng độ Pb trong cốc đối chứng có thể xuất phát từ quá trình bám thành dụng cụ, tạo kết tủa hoặc các cơ chế khác. Vì vậy, để đánh giá phần Pb giảm thêm khỏi pha nước liên quan đến sự có mặt của vi nhựa, nhóm sử dụng chỉ số hiệu chỉnh q = (Cđc − Ch) × V/m, trong đó Cđc là nồng độ Pb hòa tan cuối thí nghiệm trong cốc đối chứng, Ch là nồng độ Pb hòa tan cuối thí nghiệm trong cốc chứa hạt, V tính bằng L, m tính bằng g và q tính bằng mg/g.\nChỉ số q là một đại lượng ước tính dựa trên sự chênh lệch giữa cốc đối chứng và cốc chứa hạt trong cùng điều kiện pH. Chỉ số này không trực tiếp chứng minh toàn bộ lượng Pb giảm thêm đã được hấp phụ trên bề mặt polymer. Trong các bài toán cân bằng vật chất và giải hấp dưới đây, giả sử phần Pb giảm thêm sau hiệu chỉnh được xem là lượng Pb gắn thêm trên hạt.\n[Bảng 4. Nồng độ Pb hòa tan sau 60 phút trong các thí nghiệm mô phỏng: pH ban đầu | Cốc không chứa vi nhựa (mg/L) | Cốc chứa P1 (mg/L) | Cốc chứa P2 (mg/L); 5 | 9,6 | 6,4 | 5,6; 9 | 4,0 | 2,0 | 1,5]\n[Hình 4. Ảnh hưởng của pH và loại polymer đến nồng độ Pb hòa tan: biểu đồ cột nhóm, trục tung nồng độ Pb hòa tan cuối thí nghiệm (mg/L) 0–10; tại pH 5: không chứa vi nhựa = 9,6, chứa P1 = 6,4, chứa P2 = 5,6; tại pH 9: không chứa vi nhựa = 4,0, chứa P1 = 2,0, chứa P2 = 1,5]\nỞ môi trường kiềm, ion Pb2+ có thể tham gia quá trình tạo kết tủa hydroxide theo phương trình Pb2+ + 2OH− → Pb(OH)₂↓. Tuy nhiên, chỉ dựa vào nồng độ Pb hòa tan giảm chưa đủ để khẳng định đây là cơ chế duy nhất. Cần kết hợp phân tích thành phần pha rắn, kiểm tra sự bám dính trên thành dụng cụ và thực hiện các thí nghiệm giải hấp để làm rõ cơ chế.\nTrong thí nghiệm giải hấp giả định, các hạt polymer được thu hồi sau khi tiếp xúc với dung dịch Pb2+, sau đó chuyển sang dung dịch mới có pH thấp và ban đầu không chứa Pb. Tỉ lệ giải hấp được xác định bằng khối lượng Pb giải phóng khỏi hạt chia cho khối lượng Pb gắn thêm trên hạt đã hiệu chỉnh theo cốc đối chứng.\nĐể xây dựng bài toán lựa chọn phương án kiểm soát ô nhiễm, nhóm nghiên cứu bổ sung dữ liệu mô phỏng về tỉ lệ giải hấp và chi phí đối với bốn tổ hợp vật liệu và pH. Trong mỗi thử nghiệm, toàn bộ hạt polymer được thu hồi và chuyển vào 0,100 L dung dịch giải hấp mới. Bỏ qua sự thay đổi thể tích dung dịch.\n[Bảng 5. Tỉ lệ giải hấp và chi phí của bốn phương án khảo sát giả định: Phương án | Loại polymer | pH ban đầu | Tỉ lệ giải hấp danh định (%) | Chi phí (đơn vị); A | P1 | 5 | 25 | 4; B | P2 | 5 | 25 | 6; C | P1 | 9 | 30 | 3; D | P2 | 9 | 20 | 5]\n[Hình 5. So sánh khả năng giải phóng Pb khỏi các mẫu polymer trong dung dịch mới: biểu đồ cột, trục tung tỉ lệ giải hấp danh định (%) 0–35; cột A = 25, B = 25, C = 30, D = 20]\nKhi xét sai số, mỗi giá trị nồng độ Pb hòa tan cuối thí nghiệm trong Bảng 4 có thể sai lệch tối đa 0,2 mg/L theo cả hai chiều. Tỉ lệ giải hấp thực tế trong Bảng 5 có thể cao hơn giá trị danh định tối đa 3 điểm phần trăm hoặc thấp hơn tối đa 3 điểm phần trăm. Các sai số được xét độc lập và có thể đồng thời đạt giá trị bất lợi nhất. Thể tích dung dịch, khối lượng polymer, nồng độ Pb ban đầu và chi phí được coi là chính xác. Toàn bộ số liệu trong các bảng, biểu đồ và giới hạn lựa chọn là giả định của ILP, không phải số liệu khảo sát thực tế hoặc tiêu chuẩn chất lượng nước.\nNguồn tham khảo: Tia Sáng: “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” (23/03/2023). Ngữ liệu được biên soạn lại; số liệu trong Bảng 4, Bảng 5, các biểu đồ và mô hình giải hấp là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thu hồi hạt polymer sau thí nghiệm, chuyển vào dung dịch mới không chứa Pb rồi đo lượng Pb được giải phóng."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ đo nồng độ Pb ban đầu trước khi cho polymer vào dung dịch."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ so sánh màu sắc của hạt P1 và P2 sau khi tiếp xúc với dung dịch Pb2+."
+    },
+    {
+     "label": "D",
+     "text": "Tăng đồng thời khối lượng polymer và nồng độ Pb ban đầu rồi quan sát sự thay đổi pH."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "drag",
+   "text": "Hai mẫu polymer P1 và P2 được khảo sát riêng biệt tại pH = 5 theo Bảng 4. Sau khi hiệu chỉnh theo cốc đối chứng, toàn bộ hạt của hai mẫu được thu hồi và chuyển chung vào 0,120 L dung dịch mới ban đầu không chứa Pb. Giả sử 40% tổng lượng Pb gắn thêm trên hai mẫu được giải hấp vào dung dịch mới, phần còn lại tiếp tục được giữ trên hạt. Bỏ qua sai số đo và thất thoát hạt. Hãy kéo các thẻ giá trị số thích hợp vào ba chỗ trống để hoàn thiện kết quả cân bằng Pb. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Tổng khối lượng Pb được giải hấp từ hai mẫu polymer: [[1]]\n(2) Nồng độ Pb trong dung dịch mới sau giải hấp: [[2]]\n(3) Tổng khối lượng Pb gắn thêm còn lại trên hai mẫu polymer: [[3]]",
+   "code": "DRIVE50DE03KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — VI NHỰA VÀ SỰ VẬN CHUYỂN ION KIM LOẠI TRONG MÔI TRƯỜNG NƯỚC\nVi nhựa là những hạt polymer có kích thước nhỏ, có thể tồn tại trong nước, đất và trầm tích. Ngoài nguy cơ gây ô nhiễm do bản thân các hạt polymer, vi nhựa còn có khả năng tương tác với những chất ô nhiễm khác trong môi trường, chẳng hạn các ion kim loại nặng. Theo bài báo “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” trên Tia Sáng, khả năng giữ và giải phóng chất ô nhiễm của vi nhựa có thể ảnh hưởng đến sự phân bố và vận chuyển các chất này trong môi trường.\nKhả năng tương tác giữa ion kim loại và bề mặt polymer phụ thuộc vào nhiều yếu tố như bản chất vật liệu, diện tích bề mặt, các nhóm chức hóa học, pH và thành phần dung dịch. Khi môi trường thay đổi, một phần chất đã được giữ trên bề mặt hạt có thể được giải phóng trở lại dung dịch. Tuy nhiên, sự giảm nồng độ kim loại hòa tan không nhất thiết đồng nghĩa với toàn bộ lượng kim loại đó đã được hấp phụ lên vi nhựa.\nMột thí nghiệm mô phỏng sử dụng ion chì(II), kí hiệu Pb2+, với nồng độ ban đầu C0 = 10,0 mg/L trong mỗi cốc chứa V = 0,500 L dung dịch. Hai loại hạt polymer P1 và P2 được sử dụng riêng biệt, mỗi mẫu có khối lượng m = 0,200 g. Các cốc được khuấy trong 60 phút ở cùng nhiệt độ. Nhóm nghiên cứu điều chỉnh pH ban đầu về 5 hoặc 9, sau đó tách hạt và chất rắn lơ lửng, đo nồng độ Pb hòa tan còn lại trong dung dịch.\nTại mỗi giá trị pH, nhóm nghiên cứu bố trí một cốc đối chứng không chứa vi nhựa. Sự suy giảm nồng độ Pb trong cốc đối chứng có thể xuất phát từ quá trình bám thành dụng cụ, tạo kết tủa hoặc các cơ chế khác. Vì vậy, để đánh giá phần Pb giảm thêm khỏi pha nước liên quan đến sự có mặt của vi nhựa, nhóm sử dụng chỉ số hiệu chỉnh q = (Cđc − Ch) × V/m, trong đó Cđc là nồng độ Pb hòa tan cuối thí nghiệm trong cốc đối chứng, Ch là nồng độ Pb hòa tan cuối thí nghiệm trong cốc chứa hạt, V tính bằng L, m tính bằng g và q tính bằng mg/g.\nChỉ số q là một đại lượng ước tính dựa trên sự chênh lệch giữa cốc đối chứng và cốc chứa hạt trong cùng điều kiện pH. Chỉ số này không trực tiếp chứng minh toàn bộ lượng Pb giảm thêm đã được hấp phụ trên bề mặt polymer. Trong các bài toán cân bằng vật chất và giải hấp dưới đây, giả sử phần Pb giảm thêm sau hiệu chỉnh được xem là lượng Pb gắn thêm trên hạt.\n[Bảng 4. Nồng độ Pb hòa tan sau 60 phút trong các thí nghiệm mô phỏng: pH ban đầu | Cốc không chứa vi nhựa (mg/L) | Cốc chứa P1 (mg/L) | Cốc chứa P2 (mg/L); 5 | 9,6 | 6,4 | 5,6; 9 | 4,0 | 2,0 | 1,5]\n[Hình 4. Ảnh hưởng của pH và loại polymer đến nồng độ Pb hòa tan: biểu đồ cột nhóm, trục tung nồng độ Pb hòa tan cuối thí nghiệm (mg/L) 0–10; tại pH 5: không chứa vi nhựa = 9,6, chứa P1 = 6,4, chứa P2 = 5,6; tại pH 9: không chứa vi nhựa = 4,0, chứa P1 = 2,0, chứa P2 = 1,5]\nỞ môi trường kiềm, ion Pb2+ có thể tham gia quá trình tạo kết tủa hydroxide theo phương trình Pb2+ + 2OH− → Pb(OH)₂↓. Tuy nhiên, chỉ dựa vào nồng độ Pb hòa tan giảm chưa đủ để khẳng định đây là cơ chế duy nhất. Cần kết hợp phân tích thành phần pha rắn, kiểm tra sự bám dính trên thành dụng cụ và thực hiện các thí nghiệm giải hấp để làm rõ cơ chế.\nTrong thí nghiệm giải hấp giả định, các hạt polymer được thu hồi sau khi tiếp xúc với dung dịch Pb2+, sau đó chuyển sang dung dịch mới có pH thấp và ban đầu không chứa Pb. Tỉ lệ giải hấp được xác định bằng khối lượng Pb giải phóng khỏi hạt chia cho khối lượng Pb gắn thêm trên hạt đã hiệu chỉnh theo cốc đối chứng.\nĐể xây dựng bài toán lựa chọn phương án kiểm soát ô nhiễm, nhóm nghiên cứu bổ sung dữ liệu mô phỏng về tỉ lệ giải hấp và chi phí đối với bốn tổ hợp vật liệu và pH. Trong mỗi thử nghiệm, toàn bộ hạt polymer được thu hồi và chuyển vào 0,100 L dung dịch giải hấp mới. Bỏ qua sự thay đổi thể tích dung dịch.\n[Bảng 5. Tỉ lệ giải hấp và chi phí của bốn phương án khảo sát giả định: Phương án | Loại polymer | pH ban đầu | Tỉ lệ giải hấp danh định (%) | Chi phí (đơn vị); A | P1 | 5 | 25 | 4; B | P2 | 5 | 25 | 6; C | P1 | 9 | 30 | 3; D | P2 | 9 | 20 | 5]\n[Hình 5. So sánh khả năng giải phóng Pb khỏi các mẫu polymer trong dung dịch mới: biểu đồ cột, trục tung tỉ lệ giải hấp danh định (%) 0–35; cột A = 25, B = 25, C = 30, D = 20]\nKhi xét sai số, mỗi giá trị nồng độ Pb hòa tan cuối thí nghiệm trong Bảng 4 có thể sai lệch tối đa 0,2 mg/L theo cả hai chiều. Tỉ lệ giải hấp thực tế trong Bảng 5 có thể cao hơn giá trị danh định tối đa 3 điểm phần trăm hoặc thấp hơn tối đa 3 điểm phần trăm. Các sai số được xét độc lập và có thể đồng thời đạt giá trị bất lợi nhất. Thể tích dung dịch, khối lượng polymer, nồng độ Pb ban đầu và chi phí được coi là chính xác. Toàn bộ số liệu trong các bảng, biểu đồ và giới hạn lựa chọn là giả định của ILP, không phải số liệu khảo sát thực tế hoặc tiêu chuẩn chất lượng nước.\nNguồn tham khảo: Tia Sáng: “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” (23/03/2023). Ngữ liệu được biên soạn lại; số liệu trong Bảng 4, Bảng 5, các biểu đồ và mô hình giải hấp là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "1,44 mg",
+    "12,0 mg/L",
+    "2,16 mg",
+    "30,0 mg/L"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "tf",
+   "text": "Nhóm nghiên cứu đánh giá đồng thời ảnh hưởng của pH, loại polymer và sai số nồng độ đến chỉ số q. Các giá trị nồng độ cuối thí nghiệm được lấy từ Bảng 4; thể tích dung dịch và khối lượng polymer được giữ nguyên theo ngữ liệu. Mỗi giá trị nồng độ có sai số tuyệt đối không vượt quá 0,2 mg/L. Tại cùng một pH, hai giá trị q của P1 và P2 được tính bằng cùng một giá trị nồng độ đối chứng thực tế. Ngoài ra, khi đánh giá quá trình giải hấp, sử dụng tỉ lệ danh định trong Bảng 5 và bỏ qua sai số của tỉ lệ này, trừ khi phát biểu yêu cầu khác. Hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE03KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — VI NHỰA VÀ SỰ VẬN CHUYỂN ION KIM LOẠI TRONG MÔI TRƯỜNG NƯỚC\nVi nhựa là những hạt polymer có kích thước nhỏ, có thể tồn tại trong nước, đất và trầm tích. Ngoài nguy cơ gây ô nhiễm do bản thân các hạt polymer, vi nhựa còn có khả năng tương tác với những chất ô nhiễm khác trong môi trường, chẳng hạn các ion kim loại nặng. Theo bài báo “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” trên Tia Sáng, khả năng giữ và giải phóng chất ô nhiễm của vi nhựa có thể ảnh hưởng đến sự phân bố và vận chuyển các chất này trong môi trường.\nKhả năng tương tác giữa ion kim loại và bề mặt polymer phụ thuộc vào nhiều yếu tố như bản chất vật liệu, diện tích bề mặt, các nhóm chức hóa học, pH và thành phần dung dịch. Khi môi trường thay đổi, một phần chất đã được giữ trên bề mặt hạt có thể được giải phóng trở lại dung dịch. Tuy nhiên, sự giảm nồng độ kim loại hòa tan không nhất thiết đồng nghĩa với toàn bộ lượng kim loại đó đã được hấp phụ lên vi nhựa.\nMột thí nghiệm mô phỏng sử dụng ion chì(II), kí hiệu Pb2+, với nồng độ ban đầu C0 = 10,0 mg/L trong mỗi cốc chứa V = 0,500 L dung dịch. Hai loại hạt polymer P1 và P2 được sử dụng riêng biệt, mỗi mẫu có khối lượng m = 0,200 g. Các cốc được khuấy trong 60 phút ở cùng nhiệt độ. Nhóm nghiên cứu điều chỉnh pH ban đầu về 5 hoặc 9, sau đó tách hạt và chất rắn lơ lửng, đo nồng độ Pb hòa tan còn lại trong dung dịch.\nTại mỗi giá trị pH, nhóm nghiên cứu bố trí một cốc đối chứng không chứa vi nhựa. Sự suy giảm nồng độ Pb trong cốc đối chứng có thể xuất phát từ quá trình bám thành dụng cụ, tạo kết tủa hoặc các cơ chế khác. Vì vậy, để đánh giá phần Pb giảm thêm khỏi pha nước liên quan đến sự có mặt của vi nhựa, nhóm sử dụng chỉ số hiệu chỉnh q = (Cđc − Ch) × V/m, trong đó Cđc là nồng độ Pb hòa tan cuối thí nghiệm trong cốc đối chứng, Ch là nồng độ Pb hòa tan cuối thí nghiệm trong cốc chứa hạt, V tính bằng L, m tính bằng g và q tính bằng mg/g.\nChỉ số q là một đại lượng ước tính dựa trên sự chênh lệch giữa cốc đối chứng và cốc chứa hạt trong cùng điều kiện pH. Chỉ số này không trực tiếp chứng minh toàn bộ lượng Pb giảm thêm đã được hấp phụ trên bề mặt polymer. Trong các bài toán cân bằng vật chất và giải hấp dưới đây, giả sử phần Pb giảm thêm sau hiệu chỉnh được xem là lượng Pb gắn thêm trên hạt.\n[Bảng 4. Nồng độ Pb hòa tan sau 60 phút trong các thí nghiệm mô phỏng: pH ban đầu | Cốc không chứa vi nhựa (mg/L) | Cốc chứa P1 (mg/L) | Cốc chứa P2 (mg/L); 5 | 9,6 | 6,4 | 5,6; 9 | 4,0 | 2,0 | 1,5]\n[Hình 4. Ảnh hưởng của pH và loại polymer đến nồng độ Pb hòa tan: biểu đồ cột nhóm, trục tung nồng độ Pb hòa tan cuối thí nghiệm (mg/L) 0–10; tại pH 5: không chứa vi nhựa = 9,6, chứa P1 = 6,4, chứa P2 = 5,6; tại pH 9: không chứa vi nhựa = 4,0, chứa P1 = 2,0, chứa P2 = 1,5]\nỞ môi trường kiềm, ion Pb2+ có thể tham gia quá trình tạo kết tủa hydroxide theo phương trình Pb2+ + 2OH− → Pb(OH)₂↓. Tuy nhiên, chỉ dựa vào nồng độ Pb hòa tan giảm chưa đủ để khẳng định đây là cơ chế duy nhất. Cần kết hợp phân tích thành phần pha rắn, kiểm tra sự bám dính trên thành dụng cụ và thực hiện các thí nghiệm giải hấp để làm rõ cơ chế.\nTrong thí nghiệm giải hấp giả định, các hạt polymer được thu hồi sau khi tiếp xúc với dung dịch Pb2+, sau đó chuyển sang dung dịch mới có pH thấp và ban đầu không chứa Pb. Tỉ lệ giải hấp được xác định bằng khối lượng Pb giải phóng khỏi hạt chia cho khối lượng Pb gắn thêm trên hạt đã hiệu chỉnh theo cốc đối chứng.\nĐể xây dựng bài toán lựa chọn phương án kiểm soát ô nhiễm, nhóm nghiên cứu bổ sung dữ liệu mô phỏng về tỉ lệ giải hấp và chi phí đối với bốn tổ hợp vật liệu và pH. Trong mỗi thử nghiệm, toàn bộ hạt polymer được thu hồi và chuyển vào 0,100 L dung dịch giải hấp mới. Bỏ qua sự thay đổi thể tích dung dịch.\n[Bảng 5. Tỉ lệ giải hấp và chi phí của bốn phương án khảo sát giả định: Phương án | Loại polymer | pH ban đầu | Tỉ lệ giải hấp danh định (%) | Chi phí (đơn vị); A | P1 | 5 | 25 | 4; B | P2 | 5 | 25 | 6; C | P1 | 9 | 30 | 3; D | P2 | 9 | 20 | 5]\n[Hình 5. So sánh khả năng giải phóng Pb khỏi các mẫu polymer trong dung dịch mới: biểu đồ cột, trục tung tỉ lệ giải hấp danh định (%) 0–35; cột A = 25, B = 25, C = 30, D = 20]\nKhi xét sai số, mỗi giá trị nồng độ Pb hòa tan cuối thí nghiệm trong Bảng 4 có thể sai lệch tối đa 0,2 mg/L theo cả hai chiều. Tỉ lệ giải hấp thực tế trong Bảng 5 có thể cao hơn giá trị danh định tối đa 3 điểm phần trăm hoặc thấp hơn tối đa 3 điểm phần trăm. Các sai số được xét độc lập và có thể đồng thời đạt giá trị bất lợi nhất. Thể tích dung dịch, khối lượng polymer, nồng độ Pb ban đầu và chi phí được coi là chính xác. Toàn bộ số liệu trong các bảng, biểu đồ và giới hạn lựa chọn là giả định của ILP, không phải số liệu khảo sát thực tế hoặc tiêu chuẩn chất lượng nước.\nNguồn tham khảo: Tia Sáng: “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” (23/03/2023). Ngữ liệu được biên soạn lại; số liệu trong Bảng 4, Bảng 5, các biểu đồ và mô hình giải hấp là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "Bỏ qua sai số, khi pH tăng từ 5 lên 9, chỉ số q của cả P1 và P2 đều giảm 37,5% so với giá trị tương ứng tại pH = 5.",
+    "Khi xét sai số nồng độ, tại pH = 9, chỉ số q của P2 chắc chắn lớn hơn chỉ số q của P1 ít nhất 1,0 mg/g.",
+    "Khi xét sai số nồng độ, giá trị q nhỏ nhất của P1 tại pH = 5 vẫn lớn hơn giá trị q lớn nhất của P1 tại pH = 9.",
+    "Khi xét đồng thời sai số nồng độ và sai số tỉ lệ giải hấp, nồng độ Pb lớn nhất trong dung dịch giải hấp của phương án D không thể vượt quá 3,0 mg/L."
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở nghiên cứu cần lựa chọn một trong bốn phương án A, B, C và D ở Bảng 5 nhằm giảm lượng Pb hòa tan trong nước, đồng thời hạn chế nguy cơ giải phóng Pb trở lại môi trường khi thu hồi vi nhựa. Các sai số nồng độ và tỉ lệ giải hấp được xét theo quy định của ngữ liệu. Phương án được lựa chọn phải bảo đảm đồng thời trong mọi trường hợp sai số cho phép: (1) nồng độ Pb hòa tan cuối thí nghiệm ban đầu không vượt quá 6,0 mg/L; (2) chỉ số q không nhỏ hơn 5,0 mg/g; (3) nồng độ Pb trong dung dịch mới sau giải hấp không vượt quá 5,0 mg/L; (4) hiệu quả giữ Pb sau giải hấp, được tính bằng khối lượng Pb gắn thêm nhỏ nhất còn lại trên hạt chia cho chi phí, không nhỏ hơn 0,16 mg/đơn vị chi phí. Khi tính nồng độ Pb lớn nhất sau giải hấp, sử dụng khối lượng Pb gắn thêm lớn nhất và tỉ lệ giải hấp lớn nhất. Khi tính lượng Pb nhỏ nhất còn lại trên hạt, sử dụng khối lượng Pb gắn thêm nhỏ nhất và tỉ lệ giải hấp lớn nhất. Không làm tròn kết quả trung gian. Phương án nào đáp ứng đầy đủ cả bốn yêu cầu?",
+   "code": "DRIVE50DE03KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — VI NHỰA VÀ SỰ VẬN CHUYỂN ION KIM LOẠI TRONG MÔI TRƯỜNG NƯỚC\nVi nhựa là những hạt polymer có kích thước nhỏ, có thể tồn tại trong nước, đất và trầm tích. Ngoài nguy cơ gây ô nhiễm do bản thân các hạt polymer, vi nhựa còn có khả năng tương tác với những chất ô nhiễm khác trong môi trường, chẳng hạn các ion kim loại nặng. Theo bài báo “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” trên Tia Sáng, khả năng giữ và giải phóng chất ô nhiễm của vi nhựa có thể ảnh hưởng đến sự phân bố và vận chuyển các chất này trong môi trường.\nKhả năng tương tác giữa ion kim loại và bề mặt polymer phụ thuộc vào nhiều yếu tố như bản chất vật liệu, diện tích bề mặt, các nhóm chức hóa học, pH và thành phần dung dịch. Khi môi trường thay đổi, một phần chất đã được giữ trên bề mặt hạt có thể được giải phóng trở lại dung dịch. Tuy nhiên, sự giảm nồng độ kim loại hòa tan không nhất thiết đồng nghĩa với toàn bộ lượng kim loại đó đã được hấp phụ lên vi nhựa.\nMột thí nghiệm mô phỏng sử dụng ion chì(II), kí hiệu Pb2+, với nồng độ ban đầu C0 = 10,0 mg/L trong mỗi cốc chứa V = 0,500 L dung dịch. Hai loại hạt polymer P1 và P2 được sử dụng riêng biệt, mỗi mẫu có khối lượng m = 0,200 g. Các cốc được khuấy trong 60 phút ở cùng nhiệt độ. Nhóm nghiên cứu điều chỉnh pH ban đầu về 5 hoặc 9, sau đó tách hạt và chất rắn lơ lửng, đo nồng độ Pb hòa tan còn lại trong dung dịch.\nTại mỗi giá trị pH, nhóm nghiên cứu bố trí một cốc đối chứng không chứa vi nhựa. Sự suy giảm nồng độ Pb trong cốc đối chứng có thể xuất phát từ quá trình bám thành dụng cụ, tạo kết tủa hoặc các cơ chế khác. Vì vậy, để đánh giá phần Pb giảm thêm khỏi pha nước liên quan đến sự có mặt của vi nhựa, nhóm sử dụng chỉ số hiệu chỉnh q = (Cđc − Ch) × V/m, trong đó Cđc là nồng độ Pb hòa tan cuối thí nghiệm trong cốc đối chứng, Ch là nồng độ Pb hòa tan cuối thí nghiệm trong cốc chứa hạt, V tính bằng L, m tính bằng g và q tính bằng mg/g.\nChỉ số q là một đại lượng ước tính dựa trên sự chênh lệch giữa cốc đối chứng và cốc chứa hạt trong cùng điều kiện pH. Chỉ số này không trực tiếp chứng minh toàn bộ lượng Pb giảm thêm đã được hấp phụ trên bề mặt polymer. Trong các bài toán cân bằng vật chất và giải hấp dưới đây, giả sử phần Pb giảm thêm sau hiệu chỉnh được xem là lượng Pb gắn thêm trên hạt.\n[Bảng 4. Nồng độ Pb hòa tan sau 60 phút trong các thí nghiệm mô phỏng: pH ban đầu | Cốc không chứa vi nhựa (mg/L) | Cốc chứa P1 (mg/L) | Cốc chứa P2 (mg/L); 5 | 9,6 | 6,4 | 5,6; 9 | 4,0 | 2,0 | 1,5]\n[Hình 4. Ảnh hưởng của pH và loại polymer đến nồng độ Pb hòa tan: biểu đồ cột nhóm, trục tung nồng độ Pb hòa tan cuối thí nghiệm (mg/L) 0–10; tại pH 5: không chứa vi nhựa = 9,6, chứa P1 = 6,4, chứa P2 = 5,6; tại pH 9: không chứa vi nhựa = 4,0, chứa P1 = 2,0, chứa P2 = 1,5]\nỞ môi trường kiềm, ion Pb2+ có thể tham gia quá trình tạo kết tủa hydroxide theo phương trình Pb2+ + 2OH− → Pb(OH)₂↓. Tuy nhiên, chỉ dựa vào nồng độ Pb hòa tan giảm chưa đủ để khẳng định đây là cơ chế duy nhất. Cần kết hợp phân tích thành phần pha rắn, kiểm tra sự bám dính trên thành dụng cụ và thực hiện các thí nghiệm giải hấp để làm rõ cơ chế.\nTrong thí nghiệm giải hấp giả định, các hạt polymer được thu hồi sau khi tiếp xúc với dung dịch Pb2+, sau đó chuyển sang dung dịch mới có pH thấp và ban đầu không chứa Pb. Tỉ lệ giải hấp được xác định bằng khối lượng Pb giải phóng khỏi hạt chia cho khối lượng Pb gắn thêm trên hạt đã hiệu chỉnh theo cốc đối chứng.\nĐể xây dựng bài toán lựa chọn phương án kiểm soát ô nhiễm, nhóm nghiên cứu bổ sung dữ liệu mô phỏng về tỉ lệ giải hấp và chi phí đối với bốn tổ hợp vật liệu và pH. Trong mỗi thử nghiệm, toàn bộ hạt polymer được thu hồi và chuyển vào 0,100 L dung dịch giải hấp mới. Bỏ qua sự thay đổi thể tích dung dịch.\n[Bảng 5. Tỉ lệ giải hấp và chi phí của bốn phương án khảo sát giả định: Phương án | Loại polymer | pH ban đầu | Tỉ lệ giải hấp danh định (%) | Chi phí (đơn vị); A | P1 | 5 | 25 | 4; B | P2 | 5 | 25 | 6; C | P1 | 9 | 30 | 3; D | P2 | 9 | 20 | 5]\n[Hình 5. So sánh khả năng giải phóng Pb khỏi các mẫu polymer trong dung dịch mới: biểu đồ cột, trục tung tỉ lệ giải hấp danh định (%) 0–35; cột A = 25, B = 25, C = 30, D = 20]\nKhi xét sai số, mỗi giá trị nồng độ Pb hòa tan cuối thí nghiệm trong Bảng 4 có thể sai lệch tối đa 0,2 mg/L theo cả hai chiều. Tỉ lệ giải hấp thực tế trong Bảng 5 có thể cao hơn giá trị danh định tối đa 3 điểm phần trăm hoặc thấp hơn tối đa 3 điểm phần trăm. Các sai số được xét độc lập và có thể đồng thời đạt giá trị bất lợi nhất. Thể tích dung dịch, khối lượng polymer, nồng độ Pb ban đầu và chi phí được coi là chính xác. Toàn bộ số liệu trong các bảng, biểu đồ và giới hạn lựa chọn là giả định của ILP, không phải số liệu khảo sát thực tế hoặc tiêu chuẩn chất lượng nước.\nNguồn tham khảo: Tia Sáng: “Vi nhựa là trung gian vận chuyển chất gây ô nhiễm” (23/03/2023). Ngữ liệu được biên soạn lại; số liệu trong Bảng 4, Bảng 5, các biểu đồ và mô hình giải hấp là giả định của ILP.\nLưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án A."
+    },
+    {
+     "label": "B",
+     "text": "Phương án B."
+    },
+    {
+     "label": "C",
+     "text": "Phương án C."
+    },
+    {
+     "label": "D",
+     "text": "Phương án D."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, chức năng nào sau đây gắn trực tiếp với enzyme Rubisco?",
+   "code": "DRIVE50DE03KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — QUANG HỢP VÀ BÀI TOÁN PHÂN BỔ CARBON Ở CÂY TRỒNG\nNâng cao năng suất cây trồng bằng cách cải thiện quang hợp là một hướng nghiên cứu quan trọng. Bài viết trên Tia Sáng giới thiệu nghiên cứu về enzyme carbonic anhydrase (CA) trong lục lạp của thực vật C3. Rubisco là enzyme tham gia cố định CO2 để hình thành hợp chất hữu cơ. CA xúc tác sự chuyển đổi thuận nghịch giữa CO2 và ion bicarbonate. Việc loại bỏ hoàn toàn hoạt tính CA trong lục lạp có thể cản trở sự phát triển của cây, mặc dù khả năng quang hợp không nhất thiết giảm tương ứng.\nTừ bối cảnh trên, một nhóm học sinh xây dựng mô hình so sánh hai dòng cây C3: A có CA hoạt động bình thường, B không có hoạt tính CA trong lục lạp. Mỗi dòng được khảo sát ở hai mức nồng độ CO2: thường và cao. Các cây có kích thước ban đầu tương đương, được cung cấp đủ nước và chất khoáng, chiếu sáng 12 giờ và để tối 12 giờ mỗi ngày. Bảng 1 ghi tốc độ hấp thụ carbon ròng ban ngày P (đã trừ tổn thất ban ngày), tốc độ mất carbon do hô hấp ban đêm R và lượng carbon tích lũy trong mô mới M.\nGiả sử các tốc độ ổn định trong từng giai đoạn. Lượng carbon ròng thu được trong một ngày là C = 12P − 12R; tỉ lệ carbon ròng được tích lũy trong mô mới là f = M/C. Phần còn lại có thể được lưu trữ hoặc sử dụng cho các quá trình khác. Vì vậy, chỉ đo quang hợp chưa đủ để kết luận mức tăng sinh khối. Mô hình dưới đây dùng đơn vị khối lượng carbon, không phải khối lượng khô toàn cây.\n[Bảng 1. Dữ liệu mô phỏng cân bằng carbon của hai dòng cây: Dòng | Mức CO₂ | P (mg C/h) | R (mg C/h) | M (mg C/ngày); A | Thường | 12 | 2 | 96; A | Cao | 18 | 2 | 153,6; B | Thường | 12 | 2 | 36; B | Cao | 18 | 2 | 144]\n[Hình 1. Minh họa buồng trồng cây và phép đo trao đổi khí ở lá (ảnh mô phỏng).]\nNguồn gợi ý: Tia Sáng, Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng (25/8/2021). Số liệu và mô hình định lượng do người biên soạn xây dựng; không phải dữ liệu thực nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Xúc tác quá trình thoát hơi nước ở khí khổng."
+    },
+    {
+     "label": "B",
+     "text": "Tham gia cố định carbon từ CO₂ để hình thành hợp chất hữu cơ."
+    },
+    {
+     "label": "C",
+     "text": "Phân giải hoàn toàn carbohydrate trong ti thể."
+    },
+    {
+     "label": "D",
+     "text": "Vận chuyển nước từ rễ đến lá."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xác định tính đúng hoặc sai của nhận định sau dựa vào Bảng 1: Ở nồng độ CO₂ thường, dòng A và dòng B có cùng tốc độ hấp thụ carbon ròng ban ngày.",
+   "code": "DRIVE50DE03KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — QUANG HỢP VÀ BÀI TOÁN PHÂN BỔ CARBON Ở CÂY TRỒNG\nNâng cao năng suất cây trồng bằng cách cải thiện quang hợp là một hướng nghiên cứu quan trọng. Bài viết trên Tia Sáng giới thiệu nghiên cứu về enzyme carbonic anhydrase (CA) trong lục lạp của thực vật C3. Rubisco là enzyme tham gia cố định CO2 để hình thành hợp chất hữu cơ. CA xúc tác sự chuyển đổi thuận nghịch giữa CO2 và ion bicarbonate. Việc loại bỏ hoàn toàn hoạt tính CA trong lục lạp có thể cản trở sự phát triển của cây, mặc dù khả năng quang hợp không nhất thiết giảm tương ứng.\nTừ bối cảnh trên, một nhóm học sinh xây dựng mô hình so sánh hai dòng cây C3: A có CA hoạt động bình thường, B không có hoạt tính CA trong lục lạp. Mỗi dòng được khảo sát ở hai mức nồng độ CO2: thường và cao. Các cây có kích thước ban đầu tương đương, được cung cấp đủ nước và chất khoáng, chiếu sáng 12 giờ và để tối 12 giờ mỗi ngày. Bảng 1 ghi tốc độ hấp thụ carbon ròng ban ngày P (đã trừ tổn thất ban ngày), tốc độ mất carbon do hô hấp ban đêm R và lượng carbon tích lũy trong mô mới M.\nGiả sử các tốc độ ổn định trong từng giai đoạn. Lượng carbon ròng thu được trong một ngày là C = 12P − 12R; tỉ lệ carbon ròng được tích lũy trong mô mới là f = M/C. Phần còn lại có thể được lưu trữ hoặc sử dụng cho các quá trình khác. Vì vậy, chỉ đo quang hợp chưa đủ để kết luận mức tăng sinh khối. Mô hình dưới đây dùng đơn vị khối lượng carbon, không phải khối lượng khô toàn cây.\n[Bảng 1. Dữ liệu mô phỏng cân bằng carbon của hai dòng cây: Dòng | Mức CO₂ | P (mg C/h) | R (mg C/h) | M (mg C/ngày); A | Thường | 12 | 2 | 96; A | Cao | 18 | 2 | 153,6; B | Thường | 12 | 2 | 36; B | Cao | 18 | 2 | 144]\n[Hình 1. Minh họa buồng trồng cây và phép đo trao đổi khí ở lá (ảnh mô phỏng).]\nNguồn gợi ý: Tia Sáng, Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng (25/8/2021). Số liệu và mô hình định lượng do người biên soạn xây dựng; không phải dữ liệu thực nghiệm của bài báo.",
+   "statements": [
+    "Ở nồng độ CO₂ thường, dòng A và dòng B có cùng tốc độ hấp thụ carbon ròng ban ngày."
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở mức CO₂ thường, kết quả nào sau đây là bằng chứng trực tiếp nhất cho thấy lượng carbon ròng thu được không phải yếu tố duy nhất quyết định lượng carbon tích lũy trong mô mới?",
+   "code": "DRIVE50DE03KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — QUANG HỢP VÀ BÀI TOÁN PHÂN BỔ CARBON Ở CÂY TRỒNG\nNâng cao năng suất cây trồng bằng cách cải thiện quang hợp là một hướng nghiên cứu quan trọng. Bài viết trên Tia Sáng giới thiệu nghiên cứu về enzyme carbonic anhydrase (CA) trong lục lạp của thực vật C3. Rubisco là enzyme tham gia cố định CO2 để hình thành hợp chất hữu cơ. CA xúc tác sự chuyển đổi thuận nghịch giữa CO2 và ion bicarbonate. Việc loại bỏ hoàn toàn hoạt tính CA trong lục lạp có thể cản trở sự phát triển của cây, mặc dù khả năng quang hợp không nhất thiết giảm tương ứng.\nTừ bối cảnh trên, một nhóm học sinh xây dựng mô hình so sánh hai dòng cây C3: A có CA hoạt động bình thường, B không có hoạt tính CA trong lục lạp. Mỗi dòng được khảo sát ở hai mức nồng độ CO2: thường và cao. Các cây có kích thước ban đầu tương đương, được cung cấp đủ nước và chất khoáng, chiếu sáng 12 giờ và để tối 12 giờ mỗi ngày. Bảng 1 ghi tốc độ hấp thụ carbon ròng ban ngày P (đã trừ tổn thất ban ngày), tốc độ mất carbon do hô hấp ban đêm R và lượng carbon tích lũy trong mô mới M.\nGiả sử các tốc độ ổn định trong từng giai đoạn. Lượng carbon ròng thu được trong một ngày là C = 12P − 12R; tỉ lệ carbon ròng được tích lũy trong mô mới là f = M/C. Phần còn lại có thể được lưu trữ hoặc sử dụng cho các quá trình khác. Vì vậy, chỉ đo quang hợp chưa đủ để kết luận mức tăng sinh khối. Mô hình dưới đây dùng đơn vị khối lượng carbon, không phải khối lượng khô toàn cây.\n[Bảng 1. Dữ liệu mô phỏng cân bằng carbon của hai dòng cây: Dòng | Mức CO₂ | P (mg C/h) | R (mg C/h) | M (mg C/ngày); A | Thường | 12 | 2 | 96; A | Cao | 18 | 2 | 153,6; B | Thường | 12 | 2 | 36; B | Cao | 18 | 2 | 144]\n[Hình 1. Minh họa buồng trồng cây và phép đo trao đổi khí ở lá (ảnh mô phỏng).]\nNguồn gợi ý: Tia Sáng, Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng (25/8/2021). Số liệu và mô hình định lượng do người biên soạn xây dựng; không phải dữ liệu thực nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Dòng A và B có cùng P, R nhưng M của B thấp hơn M của A."
+    },
+    {
+     "label": "B",
+     "text": "Dòng A có P lớn hơn B, đồng thời R nhỏ hơn B."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai dòng đều có P tăng khi tăng nồng độ CO₂."
+    },
+    {
+     "label": "D",
+     "text": "Dòng B ở mức CO₂ cao có M lớn hơn ở mức CO₂ thường."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi tăng nồng độ CO₂ từ mức thường lên mức cao, tỉ lệ carbon ròng được tích lũy trong mô mới của dòng B tăng bao nhiêu điểm phần trăm?",
+   "code": "DRIVE50DE03KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — QUANG HỢP VÀ BÀI TOÁN PHÂN BỔ CARBON Ở CÂY TRỒNG\nNâng cao năng suất cây trồng bằng cách cải thiện quang hợp là một hướng nghiên cứu quan trọng. Bài viết trên Tia Sáng giới thiệu nghiên cứu về enzyme carbonic anhydrase (CA) trong lục lạp của thực vật C3. Rubisco là enzyme tham gia cố định CO2 để hình thành hợp chất hữu cơ. CA xúc tác sự chuyển đổi thuận nghịch giữa CO2 và ion bicarbonate. Việc loại bỏ hoàn toàn hoạt tính CA trong lục lạp có thể cản trở sự phát triển của cây, mặc dù khả năng quang hợp không nhất thiết giảm tương ứng.\nTừ bối cảnh trên, một nhóm học sinh xây dựng mô hình so sánh hai dòng cây C3: A có CA hoạt động bình thường, B không có hoạt tính CA trong lục lạp. Mỗi dòng được khảo sát ở hai mức nồng độ CO2: thường và cao. Các cây có kích thước ban đầu tương đương, được cung cấp đủ nước và chất khoáng, chiếu sáng 12 giờ và để tối 12 giờ mỗi ngày. Bảng 1 ghi tốc độ hấp thụ carbon ròng ban ngày P (đã trừ tổn thất ban ngày), tốc độ mất carbon do hô hấp ban đêm R và lượng carbon tích lũy trong mô mới M.\nGiả sử các tốc độ ổn định trong từng giai đoạn. Lượng carbon ròng thu được trong một ngày là C = 12P − 12R; tỉ lệ carbon ròng được tích lũy trong mô mới là f = M/C. Phần còn lại có thể được lưu trữ hoặc sử dụng cho các quá trình khác. Vì vậy, chỉ đo quang hợp chưa đủ để kết luận mức tăng sinh khối. Mô hình dưới đây dùng đơn vị khối lượng carbon, không phải khối lượng khô toàn cây.\n[Bảng 1. Dữ liệu mô phỏng cân bằng carbon của hai dòng cây: Dòng | Mức CO₂ | P (mg C/h) | R (mg C/h) | M (mg C/ngày); A | Thường | 12 | 2 | 96; A | Cao | 18 | 2 | 153,6; B | Thường | 12 | 2 | 36; B | Cao | 18 | 2 | 144]\n[Hình 1. Minh họa buồng trồng cây và phép đo trao đổi khí ở lá (ảnh mô phỏng).]\nNguồn gợi ý: Tia Sáng, Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng (25/8/2021). Số liệu và mô hình định lượng do người biên soạn xây dựng; không phải dữ liệu thực nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "15 điểm phần trăm."
+    },
+    {
+     "label": "B",
+     "text": "30 điểm phần trăm."
+    },
+    {
+     "label": "C",
+     "text": "45 điểm phần trăm."
+    },
+    {
+     "label": "D",
+     "text": "150 điểm phần trăm."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một mô hình mở rộng cho dòng B, nhóm chỉ duy trì CO₂ cao trong x giờ của 12 giờ chiếu sáng, với x là số nguyên từ 0 đến 12. Trong các giờ còn lại, CO₂ ở mức thường. Giả sử P theo từng mức CO₂ như Bảng 1, R ban đêm không đổi và tỉ lệ f biến thiên tuyến tính theo x, đi qua hai giá trị f của B ứng với x = 0 và x = 12. Cần duy trì CO₂ cao tối thiểu bao nhiêu giờ để M đạt ít nhất 100 mg C/ngày?",
+   "code": "DRIVE50DE03KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — QUANG HỢP VÀ BÀI TOÁN PHÂN BỔ CARBON Ở CÂY TRỒNG\nNâng cao năng suất cây trồng bằng cách cải thiện quang hợp là một hướng nghiên cứu quan trọng. Bài viết trên Tia Sáng giới thiệu nghiên cứu về enzyme carbonic anhydrase (CA) trong lục lạp của thực vật C3. Rubisco là enzyme tham gia cố định CO2 để hình thành hợp chất hữu cơ. CA xúc tác sự chuyển đổi thuận nghịch giữa CO2 và ion bicarbonate. Việc loại bỏ hoàn toàn hoạt tính CA trong lục lạp có thể cản trở sự phát triển của cây, mặc dù khả năng quang hợp không nhất thiết giảm tương ứng.\nTừ bối cảnh trên, một nhóm học sinh xây dựng mô hình so sánh hai dòng cây C3: A có CA hoạt động bình thường, B không có hoạt tính CA trong lục lạp. Mỗi dòng được khảo sát ở hai mức nồng độ CO2: thường và cao. Các cây có kích thước ban đầu tương đương, được cung cấp đủ nước và chất khoáng, chiếu sáng 12 giờ và để tối 12 giờ mỗi ngày. Bảng 1 ghi tốc độ hấp thụ carbon ròng ban ngày P (đã trừ tổn thất ban ngày), tốc độ mất carbon do hô hấp ban đêm R và lượng carbon tích lũy trong mô mới M.\nGiả sử các tốc độ ổn định trong từng giai đoạn. Lượng carbon ròng thu được trong một ngày là C = 12P − 12R; tỉ lệ carbon ròng được tích lũy trong mô mới là f = M/C. Phần còn lại có thể được lưu trữ hoặc sử dụng cho các quá trình khác. Vì vậy, chỉ đo quang hợp chưa đủ để kết luận mức tăng sinh khối. Mô hình dưới đây dùng đơn vị khối lượng carbon, không phải khối lượng khô toàn cây.\n[Bảng 1. Dữ liệu mô phỏng cân bằng carbon của hai dòng cây: Dòng | Mức CO₂ | P (mg C/h) | R (mg C/h) | M (mg C/ngày); A | Thường | 12 | 2 | 96; A | Cao | 18 | 2 | 153,6; B | Thường | 12 | 2 | 36; B | Cao | 18 | 2 | 144]\n[Hình 1. Minh họa buồng trồng cây và phép đo trao đổi khí ở lá (ảnh mô phỏng).]\nNguồn gợi ý: Tia Sáng, Cải thiện khả năng quang hợp nhằm tăng năng suất cây trồng (25/8/2021). Số liệu và mô hình định lượng do người biên soạn xây dựng; không phải dữ liệu thực nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "7 giờ."
+    },
+    {
+     "label": "B",
+     "text": "9 giờ."
+    },
+    {
+     "label": "C",
+     "text": "10 giờ."
+    },
+    {
+     "label": "D",
+     "text": "8 giờ."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, hiện tượng tẩy trắng san hô liên quan trực tiếp đến sự thay đổi nào?",
+   "code": "DRIVE50DE03KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — SAN HÔ TẨY TRẮNG: KHẢ NĂNG CHỊU NHIỆT VÀ CHẤT LƯỢNG NƯỚC\nSan hô tạo rạn sống cộng sinh với các vi tảo quang hợp trong mô. Vi tảo cung cấp một phần chất hữu cơ cho vật chủ; đổi lại, san hô cung cấp môi trường sống và các chất cần thiết cho vi tảo. Khi nhiệt độ nước tăng quá mức chịu đựng, sự cộng sinh có thể bị phá vỡ, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu. Hiện tượng này được gọi là tẩy trắng. San hô tẩy trắng chưa chắc đã chết, nhưng nếu thiếu nguồn dinh dưỡng quá lâu, khả năng sống sót có thể giảm mạnh.\nBài báo trên Tia Sáng giới thiệu một nghiên cứu tại đảo Kiritimati ở Thái Bình Dương: một số san hô phục hồi ngay khi nước vẫn nóng bất thường. Khả năng sống sót còn có thể liên quan đến chất lượng nước và kiểu vi tảo cộng sinh ban đầu. Điều đó gợi ý rằng một kết quả quan sát trên toàn vùng có thể chịu ảnh hưởng đồng thời của nhiều yếu tố, không chỉ tính chịu nhiệt của vi tảo.\nĐể phân tích vấn đề, nhóm học sinh tạo một bộ dữ liệu giả định cho 240 tập đoàn san hô sau một đợt nóng kéo dài. S là nhóm ban đầu cộng sinh với tảo nhạy nhiệt; T là nhóm ban đầu cộng sinh với tảo chịu nhiệt. Các mẫu được chia theo vùng nước ít ô nhiễm và vùng nước ô nhiễm. Tỉ lệ sống của một nhóm được tính bằng số tập đoàn còn sống chia cho số tập đoàn ban đầu. Bảng 2 là dữ liệu quan sát, không phải kết quả của thí nghiệm phân nhóm ngẫu nhiên. Do đó, cần thận trọng khi diễn giải quan hệ nhân quả.\n[Bảng 2. Số tập đoàn san hô sống sót trong bộ dữ liệu mô phỏng: Chất lượng nước | Kiểu tảo | Số ban đầu | Số sống sót; Ít ô nhiễm | S | 100 | 80; Ít ô nhiễm | T | 20 | 18; Ô nhiễm | S | 20 | 2; Ô nhiễm | T | 100 | 18]\n[Hình 2. Minh họa san hô có màu bình thường (trái) và san hô tẩy trắng (phải).]\nNguồn gợi ý: Tia Sáng, Một số rạn san hô có thể sống sót qua các đợt nắng nóng kéo dài (14/12/2020). Số liệu mô phỏng, không trích từ nghiên cứu gốc. Hình 2 là ảnh minh họa tạo dựng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng mật độ tảo cộng sinh trong mô."
+    },
+    {
+     "label": "B",
+     "text": "Tăng hàm lượng sắc tố quang hợp của vi tảo."
+    },
+    {
+     "label": "C",
+     "text": "Giảm mật độ tảo cộng sinh hoặc giảm sắc tố của tảo."
+    },
+    {
+     "label": "D",
+     "text": "Tất cả các tập đoàn san hô chết ngay khi nước nóng lên."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả ba thẻ phù hợp vào các chỗ trống. Mỗi thẻ chỉ dùng một lần, có một thẻ không sử dụng.\n(1) Vi tảo cung cấp cho san hô: [[1]]\n(2) San hô cung cấp cho vi tảo: [[2]]\n(3) Biến đổi trực tiếp liên quan đến tẩy trắng: [[3]]",
+   "code": "DRIVE50DE03KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — SAN HÔ TẨY TRẮNG: KHẢ NĂNG CHỊU NHIỆT VÀ CHẤT LƯỢNG NƯỚC\nSan hô tạo rạn sống cộng sinh với các vi tảo quang hợp trong mô. Vi tảo cung cấp một phần chất hữu cơ cho vật chủ; đổi lại, san hô cung cấp môi trường sống và các chất cần thiết cho vi tảo. Khi nhiệt độ nước tăng quá mức chịu đựng, sự cộng sinh có thể bị phá vỡ, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu. Hiện tượng này được gọi là tẩy trắng. San hô tẩy trắng chưa chắc đã chết, nhưng nếu thiếu nguồn dinh dưỡng quá lâu, khả năng sống sót có thể giảm mạnh.\nBài báo trên Tia Sáng giới thiệu một nghiên cứu tại đảo Kiritimati ở Thái Bình Dương: một số san hô phục hồi ngay khi nước vẫn nóng bất thường. Khả năng sống sót còn có thể liên quan đến chất lượng nước và kiểu vi tảo cộng sinh ban đầu. Điều đó gợi ý rằng một kết quả quan sát trên toàn vùng có thể chịu ảnh hưởng đồng thời của nhiều yếu tố, không chỉ tính chịu nhiệt của vi tảo.\nĐể phân tích vấn đề, nhóm học sinh tạo một bộ dữ liệu giả định cho 240 tập đoàn san hô sau một đợt nóng kéo dài. S là nhóm ban đầu cộng sinh với tảo nhạy nhiệt; T là nhóm ban đầu cộng sinh với tảo chịu nhiệt. Các mẫu được chia theo vùng nước ít ô nhiễm và vùng nước ô nhiễm. Tỉ lệ sống của một nhóm được tính bằng số tập đoàn còn sống chia cho số tập đoàn ban đầu. Bảng 2 là dữ liệu quan sát, không phải kết quả của thí nghiệm phân nhóm ngẫu nhiên. Do đó, cần thận trọng khi diễn giải quan hệ nhân quả.\n[Bảng 2. Số tập đoàn san hô sống sót trong bộ dữ liệu mô phỏng: Chất lượng nước | Kiểu tảo | Số ban đầu | Số sống sót; Ít ô nhiễm | S | 100 | 80; Ít ô nhiễm | T | 20 | 18; Ô nhiễm | S | 20 | 2; Ô nhiễm | T | 100 | 18]\n[Hình 2. Minh họa san hô có màu bình thường (trái) và san hô tẩy trắng (phải).]\nNguồn gợi ý: Tia Sáng, Một số rạn san hô có thể sống sót qua các đợt nắng nóng kéo dài (14/12/2020). Số liệu mô phỏng, không trích từ nghiên cứu gốc. Hình 2 là ảnh minh họa tạo dựng.",
+   "bank": [
+    "A. Chất hữu cơ do quang hợp tạo ra",
+    "B. Môi trường sống trong mô san hô",
+    "C. Mật độ tảo cộng sinh hoặc sắc tố giảm",
+    "D. Mọi tập đoàn san hô đều chết ngay"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "single",
+   "text": "Đối với riêng nhóm S, tỉ lệ sống tại vùng nước ít ô nhiễm gấp bao nhiêu lần tỉ lệ sống tại vùng nước ô nhiễm?",
+   "code": "DRIVE50DE03KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — SAN HÔ TẨY TRẮNG: KHẢ NĂNG CHỊU NHIỆT VÀ CHẤT LƯỢNG NƯỚC\nSan hô tạo rạn sống cộng sinh với các vi tảo quang hợp trong mô. Vi tảo cung cấp một phần chất hữu cơ cho vật chủ; đổi lại, san hô cung cấp môi trường sống và các chất cần thiết cho vi tảo. Khi nhiệt độ nước tăng quá mức chịu đựng, sự cộng sinh có thể bị phá vỡ, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu. Hiện tượng này được gọi là tẩy trắng. San hô tẩy trắng chưa chắc đã chết, nhưng nếu thiếu nguồn dinh dưỡng quá lâu, khả năng sống sót có thể giảm mạnh.\nBài báo trên Tia Sáng giới thiệu một nghiên cứu tại đảo Kiritimati ở Thái Bình Dương: một số san hô phục hồi ngay khi nước vẫn nóng bất thường. Khả năng sống sót còn có thể liên quan đến chất lượng nước và kiểu vi tảo cộng sinh ban đầu. Điều đó gợi ý rằng một kết quả quan sát trên toàn vùng có thể chịu ảnh hưởng đồng thời của nhiều yếu tố, không chỉ tính chịu nhiệt của vi tảo.\nĐể phân tích vấn đề, nhóm học sinh tạo một bộ dữ liệu giả định cho 240 tập đoàn san hô sau một đợt nóng kéo dài. S là nhóm ban đầu cộng sinh với tảo nhạy nhiệt; T là nhóm ban đầu cộng sinh với tảo chịu nhiệt. Các mẫu được chia theo vùng nước ít ô nhiễm và vùng nước ô nhiễm. Tỉ lệ sống của một nhóm được tính bằng số tập đoàn còn sống chia cho số tập đoàn ban đầu. Bảng 2 là dữ liệu quan sát, không phải kết quả của thí nghiệm phân nhóm ngẫu nhiên. Do đó, cần thận trọng khi diễn giải quan hệ nhân quả.\n[Bảng 2. Số tập đoàn san hô sống sót trong bộ dữ liệu mô phỏng: Chất lượng nước | Kiểu tảo | Số ban đầu | Số sống sót; Ít ô nhiễm | S | 100 | 80; Ít ô nhiễm | T | 20 | 18; Ô nhiễm | S | 20 | 2; Ô nhiễm | T | 100 | 18]\n[Hình 2. Minh họa san hô có màu bình thường (trái) và san hô tẩy trắng (phải).]\nNguồn gợi ý: Tia Sáng, Một số rạn san hô có thể sống sót qua các đợt nắng nóng kéo dài (14/12/2020). Số liệu mô phỏng, không trích từ nghiên cứu gốc. Hình 2 là ảnh minh họa tạo dựng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "4 lần."
+    },
+    {
+     "label": "B",
+     "text": "10 lần."
+    },
+    {
+     "label": "C",
+     "text": "40 lần."
+    },
+    {
+     "label": "D",
+     "text": "8 lần."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh gộp dữ liệu hai vùng và kết luận rằng nhóm S có ưu thế sống sót hơn T. Để loại ảnh hưởng do cơ cấu phân bố giữa hai vùng, nhóm nghiên cứu dùng phép chuẩn hóa: với mỗi kiểu tảo, giả định 50% tập đoàn ở vùng ít ô nhiễm và 50% ở vùng ô nhiễm, giữ nguyên tỉ lệ sống trong từng vùng. Kết quả chuẩn hóa và cách diễn giải nào đúng nhất?",
+   "code": "DRIVE50DE03KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — SAN HÔ TẨY TRẮNG: KHẢ NĂNG CHỊU NHIỆT VÀ CHẤT LƯỢNG NƯỚC\nSan hô tạo rạn sống cộng sinh với các vi tảo quang hợp trong mô. Vi tảo cung cấp một phần chất hữu cơ cho vật chủ; đổi lại, san hô cung cấp môi trường sống và các chất cần thiết cho vi tảo. Khi nhiệt độ nước tăng quá mức chịu đựng, sự cộng sinh có thể bị phá vỡ, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu. Hiện tượng này được gọi là tẩy trắng. San hô tẩy trắng chưa chắc đã chết, nhưng nếu thiếu nguồn dinh dưỡng quá lâu, khả năng sống sót có thể giảm mạnh.\nBài báo trên Tia Sáng giới thiệu một nghiên cứu tại đảo Kiritimati ở Thái Bình Dương: một số san hô phục hồi ngay khi nước vẫn nóng bất thường. Khả năng sống sót còn có thể liên quan đến chất lượng nước và kiểu vi tảo cộng sinh ban đầu. Điều đó gợi ý rằng một kết quả quan sát trên toàn vùng có thể chịu ảnh hưởng đồng thời của nhiều yếu tố, không chỉ tính chịu nhiệt của vi tảo.\nĐể phân tích vấn đề, nhóm học sinh tạo một bộ dữ liệu giả định cho 240 tập đoàn san hô sau một đợt nóng kéo dài. S là nhóm ban đầu cộng sinh với tảo nhạy nhiệt; T là nhóm ban đầu cộng sinh với tảo chịu nhiệt. Các mẫu được chia theo vùng nước ít ô nhiễm và vùng nước ô nhiễm. Tỉ lệ sống của một nhóm được tính bằng số tập đoàn còn sống chia cho số tập đoàn ban đầu. Bảng 2 là dữ liệu quan sát, không phải kết quả của thí nghiệm phân nhóm ngẫu nhiên. Do đó, cần thận trọng khi diễn giải quan hệ nhân quả.\n[Bảng 2. Số tập đoàn san hô sống sót trong bộ dữ liệu mô phỏng: Chất lượng nước | Kiểu tảo | Số ban đầu | Số sống sót; Ít ô nhiễm | S | 100 | 80; Ít ô nhiễm | T | 20 | 18; Ô nhiễm | S | 20 | 2; Ô nhiễm | T | 100 | 18]\n[Hình 2. Minh họa san hô có màu bình thường (trái) và san hô tẩy trắng (phải).]\nNguồn gợi ý: Tia Sáng, Một số rạn san hô có thể sống sót qua các đợt nắng nóng kéo dài (14/12/2020). Số liệu mô phỏng, không trích từ nghiên cứu gốc. Hình 2 là ảnh minh họa tạo dựng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "S: 45%; T: 54%; kết quả gộp có thể bị nhiễu bởi chất lượng nước."
+    },
+    {
+     "label": "B",
+     "text": "S: 68,3%; T: 30%; kết luận ưu thế của S không đổi."
+    },
+    {
+     "label": "C",
+     "text": "S: 80%; T: 90%; phép chuẩn hóa chứng minh tảo T là nguyên nhân duy nhất."
+    },
+    {
+     "label": "D",
+     "text": "S: 54%; T: 45%; cả hai cách tính đều chứng tỏ S có ưu thế."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét một mô hình phục hồi rạn san hô giả định, gồm 60 vị trí nước ít ô nhiễm và 40 vị trí nước ô nhiễm. Có đúng 50 tập đoàn kiểu S và 50 tập đoàn kiểu T, mỗi vị trí bố trí một tập đoàn. Giả sử tỉ lệ sống ở từng tổ hợp kiểu tảo – chất lượng nước bằng Bảng 2 và không phụ thuộc cách bố trí các tập đoàn khác. Một dự án chỉ đủ kinh phí cải thiện chất lượng nước của 10 vị trí ô nhiễm thành ít ô nhiễm; giả sử cải thiện chắc chắn thành công trước đợt nóng. Sau khi cải thiện, số tập đoàn sống sót kỳ vọng lớn nhất là bao nhiêu?",
+   "code": "DRIVE50DE03KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — SAN HÔ TẨY TRẮNG: KHẢ NĂNG CHỊU NHIỆT VÀ CHẤT LƯỢNG NƯỚC\nSan hô tạo rạn sống cộng sinh với các vi tảo quang hợp trong mô. Vi tảo cung cấp một phần chất hữu cơ cho vật chủ; đổi lại, san hô cung cấp môi trường sống và các chất cần thiết cho vi tảo. Khi nhiệt độ nước tăng quá mức chịu đựng, sự cộng sinh có thể bị phá vỡ, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu. Hiện tượng này được gọi là tẩy trắng. San hô tẩy trắng chưa chắc đã chết, nhưng nếu thiếu nguồn dinh dưỡng quá lâu, khả năng sống sót có thể giảm mạnh.\nBài báo trên Tia Sáng giới thiệu một nghiên cứu tại đảo Kiritimati ở Thái Bình Dương: một số san hô phục hồi ngay khi nước vẫn nóng bất thường. Khả năng sống sót còn có thể liên quan đến chất lượng nước và kiểu vi tảo cộng sinh ban đầu. Điều đó gợi ý rằng một kết quả quan sát trên toàn vùng có thể chịu ảnh hưởng đồng thời của nhiều yếu tố, không chỉ tính chịu nhiệt của vi tảo.\nĐể phân tích vấn đề, nhóm học sinh tạo một bộ dữ liệu giả định cho 240 tập đoàn san hô sau một đợt nóng kéo dài. S là nhóm ban đầu cộng sinh với tảo nhạy nhiệt; T là nhóm ban đầu cộng sinh với tảo chịu nhiệt. Các mẫu được chia theo vùng nước ít ô nhiễm và vùng nước ô nhiễm. Tỉ lệ sống của một nhóm được tính bằng số tập đoàn còn sống chia cho số tập đoàn ban đầu. Bảng 2 là dữ liệu quan sát, không phải kết quả của thí nghiệm phân nhóm ngẫu nhiên. Do đó, cần thận trọng khi diễn giải quan hệ nhân quả.\n[Bảng 2. Số tập đoàn san hô sống sót trong bộ dữ liệu mô phỏng: Chất lượng nước | Kiểu tảo | Số ban đầu | Số sống sót; Ít ô nhiễm | S | 100 | 80; Ít ô nhiễm | T | 20 | 18; Ô nhiễm | S | 20 | 2; Ô nhiễm | T | 100 | 18]\n[Hình 2. Minh họa san hô có màu bình thường (trái) và san hô tẩy trắng (phải).]\nNguồn gợi ý: Tia Sáng, Một số rạn san hô có thể sống sót qua các đợt nắng nóng kéo dài (14/12/2020). Số liệu mô phỏng, không trích từ nghiên cứu gốc. Hình 2 là ảnh minh họa tạo dựng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "62,0 tập đoàn."
+    },
+    {
+     "label": "B",
+     "text": "65,0 tập đoàn."
+    },
+    {
+     "label": "C",
+     "text": "64,0 tập đoàn."
+    },
+    {
+     "label": "D",
+     "text": "66,0 tập đoàn."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de03khoahoc",
+  "short_code": "DRIVE50DE03KHOAHOC",
+  "title": "Drive TSA ĐỀ 03 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "fill",
+    "correct": "1200",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "fill",
+    "correct": "90",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "tf_multi",
+    "correct": [
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "2",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "tf_multi",
+    "correct": [
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "drag",
+    "correct": [
+     "9 mmol",
+     "3 mmol",
+     "75%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "drag",
+    "correct": [
+     "1,44 mg",
+     "12,0 mg/L",
+     "2,16 mg"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "drag",
+    "correct": [
+     "A. Chất hữu cơ do quang hợp tạo ra",
+     "B. Môi trường sống trong mô san hô",
+     "C. Mật độ tảo cộng sinh hoặc sắc tố giảm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Perovskite và silic hấp thụ hiệu quả các vùng phổ khác nhau (perovskite tốt ở vùng xanh lam/xanh lá, silic tốt ở vùng đỏ/hồng ngoại); ghép hai lớp mở rộng khả năng khai thác bức xạ. B, C mâu thuẫn bảo toàn năng lượng; D bỏ qua hiệu suất và suất bức xạ. Chọn A.",
+  "2": "P_tới = 800 W/m² × 1,50 m² = 1200 W. Kiểm tra bằng mẫu S: 312/0,26 = 1200 W.",
+  "3": "Hiệu suất: 33,2 − 26,0 = 7,2 điểm phần trăm. Công suất: (398,4 − 312)/312 × 100% ≈ 27,69% ≈ 27,7%. Khẳng định đúng.",
+  "4": "T*: 372 × 4 × (1 − 0,10) = 1339,2 Wh. S: 312 × 4 = 1248 Wh. Tỉ lệ tăng = (1339,2 − 1248)/1248 × 100% ≈ 7,31%. Chọn A.",
+  "5": "Kết luận có dạng phổ quát “với mọi điều kiện” nên chỉ cần một phản ví dụ đáng tin cậy: phép đo cùng điều kiện, có kiểm soát sai số, cho công suất pin ghép thấp hơn. B không chứng minh được “mọi”; C, D không trực tiếp đo hiệu năng phát điện. Chọn A.",
+  "6": "Tại 30 phút: T_A = 52°C, T_B = 41°C. Hiệu = 52 − 41 = 11°C. Chọn B.",
+  "7": "Phần hấp thụ = 1 − 0,95 = 0,05. P = 0,05 × 900 × 2,0 = 90 W.",
+  "8": "Bảng chỉ chứng minh trong mô hình cụ thể mái B có nhiệt độ thấp hơn và tăng chậm hơn. Điện điều hòa còn phụ thuộc truyền nhiệt vào phòng, cách nhiệt, công suất máy, thói quen sử dụng, thời tiết, diện tích mái; không có phép đo điện năng nên không thể khẳng định tỉ lệ tiết kiệm chính xác. Khẳng định sai.",
+  "9": "Trên 1 m²: hấp thụ = (1 − 0,95) × 900 = 45 W/m²; phát xạ ra = −100 W/m²; đối lưu vào = +20 W/m². Dòng ròng = 45 − 100 + 20 = −35 W/m². Trên 2,0 m²: −70 W. Chọn A.",
+  "10": "Cần ghi đồng thời tốc độ gió và nhiệt độ, so sánh hai mái dưới bức xạ và nhiệt độ không khí tương đương; chênh lệch A–B giúp giảm nhiễu từ biến thiên môi trường chung. B, C, D không đủ dữ liệu để phân biệt tác động của lớp phủ và của gió. Chọn A.",
+  "11": "λ = v/f = 1500/(1,5 × 10⁶) = 0,001 m = 1,00 mm. Chọn B.",
+  "12": "I(40) = 8,0 × 2^(−40/20) = 8 × 2^(−2) = 2,0 W/cm².",
+  "13": "Phần đầu đúng: λ tỉ lệ nghịch với f khi v không đổi. Nhưng độ xuyên sâu phụ thuộc hệ số hấp thụ, tán xạ và cách định nghĩa ngưỡng cường độ; ngữ liệu không cho quan hệ định lượng giữa độ xuyên sâu và f nên không thể suy ra giảm đúng một nửa. Khẳng định sai.",
+  "14": "Tại 40 mm: I = 2 W/cm². Tốc độ tăng nhiệt kI = 0,50 × 2 = 1 °C/s nên ΔT = t (°C). Điều kiện cứng và an toàn: 3 ≤ t ≤ 5. Thời gian nguyên giây lớn nhất là 5 giây. Chọn C.",
+  "15": "Mô hình dự đoán ΔT = 0,50 × 2 × 3 = 3,0°C, thực đo 2,4°C thấp hơn và chưa đạt ngưỡng cứng 3,0°C. Tản nhiệt ra môi trường là một giải thích phù hợp; cũng cần xét sai số, hiệu chuẩn đầu dò. Không được khẳng định đã cứng hoặc tăng công suất vô điều kiện. Chọn B.",
+  "16": "Tổ hợp oxide thúc đẩy oxi hóa CO thành CO2 theo 2CO + O2 → 2CO2; than hoạt tính/vật liệu mao quản chủ yếu giữ chất ô nhiễm trên bề mặt. A sai vì phản ứng không tạo carbon rắn; C sai vì không giữ vĩnh viễn; D sai vì O2 là chất tham gia. Chọn B.",
+  "17": "a) Phút 20 lõi B ra 45 ppm: hiệu suất giảm = (500−45)/500 × 100% = 91% > 90% — Đúng. b) Phút 10: A ra 80 ppm, C ra 20 ppm, A cao hơn C — Sai. c) C ra 10, 20, 30, 40 ppm đều ≤ 100 ppm — Đúng. d) Benzene chứa carbon cũng có thể tạo CO2 khi bị oxi hóa và một phần CO có thể bị giữ trên bề mặt chưa phản ứng; chỉ đo CO2 tăng chưa đủ kết luận — Sai. Kết quả: Đúng–Sai–Đúng–Sai.",
+  "18": "H = (500 − 80)/500 × 100% = 84%. Chọn C.",
+  "19": "2CO + O2 → 2CO2: 1 mol CO oxi hóa tạo 1 mol CO2 nên lượng CO chuyển hóa = 9 mmol (1). Lượng CO giữ lại chưa oxi hóa = 12 − 9 = 3 mmol (2). Tỉ lệ chuyển hóa = 9/12 × 100% = 75% (3). Thẻ nhiễu 25% là tỉ lệ CO bị giữ lại.",
+  "20": "Giới hạn: CO ≤ 100 ppm, benzene ≤ 30 ppm, nhiệt độ cực đại ≤ 70 °C. Lõi A: CO max 400 ppm, benzene max 82 ppm — không đạt. Lõi B: CO max 80 ppm, benzene max 20 ppm, nhiệt độ 62 °C — đạt cả ba. Lõi C: benzene max 55 ppm, nhiệt độ 88 °C — không đạt. Chọn B.",
+  "21": "CO2 + 2H+ + 2e− → HCOOH bảo toàn nguyên tử (1 C, 2 O, 2 H mỗi vế) và điện tích (vế trái 2 − 2 = 0). A không bảo toàn H; C không bảo toàn điện tích; D không bảo toàn H và O. Chọn B.",
+  "22": "n = ηIt/(2F); I, t, F như nhau nên n tỉ lệ thuận với hiệu suất Faraday. A, B, C, D lần lượt 80%, 85%, 60%, 90% — hệ D lớn nhất. Chọn D.",
+  "23": "t = 1800 s; Q = 2,0 × 1800 = 3600 C; phần tạo HCOOH = 3600 × 0,80 = 2880 C. n(HCOOH) = 2880/(2 × 96500) ≈ 0,0149223 mol; m ≈ 0,0149223 × 46 ≈ 0,6864 g ≈ 0,69 g. Chọn A.",
+  "24": "Mỗi hệ Q = 3600 C; m(HCOOH) = η × 3600 × 46/(2 × 96500); E = 3,6 × U (kJ). A: m ≈ 0,6864 g, E = 12,60 kJ, hiệu quả ≈ 0,05447 g/kJ, tinh khiết 98%. B: ≈ 0,06753 g/kJ nhưng tinh khiết 82% < 95% — loại. C: ≈ 0,04206 g/kJ, tinh khiết 97%. D: ≈ 0,05363 g/kJ, tinh khiết 98%. Trong A, C, D đạt tinh khiết, hệ A hiệu quả năng lượng cao nhất. Chọn C (Hệ A).",
+  "25": "Cần đủ bốn tổ hợp Bi/Sn × điện phân rắn/lỏng, giữ điều kiện khác tương đương và lặp lại: so sánh Bi–Sn trong cùng trạng thái điện phân cho ảnh hưởng xúc tác; so sánh rắn–lỏng cùng xúc tác cho ảnh hưởng điện phân; so sánh mức ảnh hưởng giữa hai điều kiện cho tương tác. A chỉ đánh giá lặp lại một cấu hình; B chỉ khảo sát độ dày; C chỉ khảo sát xúc tác trong điện phân rắn. Chọn D.",
+  "26": "Cốc đối chứng cùng pH, không có vi nhựa: Pb giảm ở đó phản ánh kết tủa, bám thành dụng cụ… So sánh với cốc chứa hạt giúp ước tính phần Pb giảm thêm liên quan đến vi nhựa. A sai vì nồng độ ban đầu bằng nhau; B sai vì không có vi nhựa không ngăn kết tủa; C sai vì không khử Pb2+ thành Pb kim loại. Chọn D.",
+  "27": "Thí nghiệm giải hấp: thu hồi hạt đã tiếp xúc dung dịch Pb2+, chuyển vào dung dịch mới không chứa Pb, đo lượng Pb xuất hiện. B chỉ xác định điều kiện ban đầu; C không cho thông tin định lượng; D thay đổi nhiều yếu tố và không trực tiếp đo Pb giải hấp. Chọn A.",
+  "28": "pH 5: đối chứng 9,6 mg/L; P1 6,4; P2 5,6 mg/L. Pb gắn thêm trên P1 = (9,6 − 6,4) × 0,500 = 1,60 mg; trên P2 = (9,6 − 5,6) × 0,500 = 2,00 mg; tổng 3,60 mg. Giải hấp 40%: 1,44 mg (1). Nồng độ mới = 1,44/0,120 = 12,0 mg/L (2). Còn lại trên hạt = 3,60 − 1,44 = 2,16 mg (3). Thẻ nhiễu 30,0 mg/L ứng với giả định giải hấp toàn bộ.",
+  "29": "q = (Cđc − Ch) × 0,500/0,200. a) pH 5: q(P1) = 8,0; q(P2) = 10,0 mg/g. pH 9: q(P1) = 5,0; q(P2) = 6,25 mg/g. Mức giảm tương đối cả hai đều 37,5% — Đúng. b) Tại pH 9, hiệu q(P2) − q(P1) = (C1 − C2) × 2,5 với C1, C2 là nồng độ thực tế cốc P1, P2 (chung đối chứng); nhỏ nhất khi C1 = 1,8, C2 = 1,7: hiệu = 0,25 mg/g < 1,0 — Sai. c) q nhỏ nhất P1 pH 5 = [(9,6−0,2) − (6,4+0,2)] × 2,5 = 7,0 mg/g; q lớn nhất P1 pH 9 = [(4,0+0,2) − (2,0−0,2)] × 2,5 = 6,0 mg/g; 7,0 > 6,0 — Đúng. d) Phương án D (P2, pH 9): Pb gắn thêm lớn nhất = [(4,0+0,2) − (1,5−0,2)] × 0,500 = 1,45 mg; tỉ lệ giải hấp lớn nhất 23%; khối lượng giải hấp lớn nhất 0,3335 mg; nồng độ trong 0,100 L = 3,335 mg/L > 3,0 — Sai. Kết quả: Đúng–Sai–Đúng–Sai.",
+  "30": "Nồng độ cuối lớn nhất = Ch + 0,2; Pb gắn thêm nhỏ nhất/lớn nhất = (Cđc − Ch ∓ 0,4) × 0,500; q nhỏ nhất = khối lượng gắn thêm nhỏ nhất/0,200; tỉ lệ giải hấp lớn nhất = r + 0,03. A (P1, pH 5): nồng độ max 6,6 mg/L > 6,0 và nồng độ giải hấp max = 1,80 × 0,28/0,100 = 5,04 mg/L > 5,0 — loại. B (P2, pH 5): nồng độ giải hấp max = 2,20 × 0,28/0,100 = 6,16 mg/L > 5,0 — loại. C (P1, pH 9): q nhỏ nhất = 0,80/0,200 = 4,0 mg/g < 5,0 — loại. D (P2, pH 9): nồng độ max 1,7 mg/L; q nhỏ nhất = 1,05/0,200 = 5,25 mg/g; nồng độ giải hấp max = 1,45 × 0,23/0,100 = 3,335 mg/L; Pb còn lại nhỏ nhất = 1,05 × 0,77 = 0,8085 mg, hiệu quả = 0,8085/5 = 0,1617 mg/đơn vị chi phí ≥ 0,16 — đạt cả bốn. Chọn D.",
+  "31": "Rubisco tham gia cố định carbon vô cơ (CO2) vào hợp chất hữu cơ trong quang hợp. A, C, D lần lượt liên quan thoát hơi nước, hô hấp, vận chuyển nước. Chọn B.",
+  "32": "Bảng 1: ở CO2 thường, P của A và B đều bằng 12 mg C/h. Nhận định chỉ nói về tốc độ hấp thụ carbon ròng ban ngày, không nói về M. Nhận định đúng.",
+  "33": "P, R bằng nhau nên carbon ròng mỗi ngày bằng nhau: C = 12 × 12 − 12 × 2 = 120 mg C/ngày, nhưng M của A = 96 mg còn B = 36 mg; cùng carbon ròng mà tích lũy mô mới khác nhau, cần xét phân bổ carbon. B trái bảng; C, D không cô lập được khác biệt khi carbon ròng giống nhau. Chọn A.",
+  "34": "Mức thường: C = 120 mg C/ngày, f = 36/120 = 30%. Mức cao: C = 12 × 18 − 12 × 2 = 192, f = 144/192 = 75%. Mức tăng = 75 − 30 = 45 điểm phần trăm (150% là mức tăng tương đối). Chọn C.",
+  "35": "C(x) = 18x + 12(12 − x) − 24 = 120 + 6x. f(0) = 0,30; f(12) = 0,75; f(x) = 0,30 + 0,0375x. M(x) = (120 + 6x)(0,30 + 0,0375x) tăng theo x. x = 7: M = 162 × 0,5625 = 91,125 < 100. x = 8: M = 168 × 0,60 = 100,8 ≥ 100. Tối thiểu 8 giờ. Chọn D.",
+  "36": "Stress nhiệt làm rối loạn cộng sinh, mật độ tảo hoặc sắc tố giảm khiến san hô nhạt màu; tẩy trắng không đồng nghĩa chết ngay. Chọn C.",
+  "37": "(1) A: vi tảo quang hợp tạo chất hữu cơ chuyển cho san hô. (2) B: mô san hô là nơi vi tảo cộng sinh sinh sống. (3) C: mật độ tảo hoặc sắc tố giảm liên quan trực tiếp đến tẩy trắng. Thẻ D không phù hợp vì san hô tẩy trắng vẫn có thể sống và phục hồi.",
+  "38": "Ít ô nhiễm: 80/100 = 0,80. Ô nhiễm: 2/20 = 0,10. Tỉ số = 0,80/0,10 = 8 lần. Chọn D.",
+  "39": "Gộp: S = 82/120 ≈ 68,3%; T = 36/120 = 30%. Theo vùng: ít ô nhiễm S 80%, T 90%; ô nhiễm S 10%, T 18% — T cao hơn ở cả hai vùng. Chuẩn hóa 50–50: S = 0,5 × 80% + 0,5 × 10% = 45%; T = 0,5 × 90% + 0,5 × 18% = 54%, đảo chiều so với gộp (nghịch lý Simpson) do cơ cấu phân bố lệch; dữ liệu quan sát chưa chứng minh nhân quả. Chọn A.",
+  "40": "Sau cải thiện: 70 vị trí ít ô nhiễm, 30 ô nhiễm. Gọi x là số tập đoàn T ở ít ô nhiễm (20 ≤ x ≤ 50). Kỳ vọng E(x) = 0,90x + 0,18(50 − x) + 0,80(70 − x) + 0,10(x − 20) = 63 + 0,02x, lớn nhất tại x = 50: 50 T và 20 S ở ít ô nhiễm, 30 S ở ô nhiễm. E = 45 + 16 + 3 = 64,0 tập đoàn. Chọn C."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ (ILP, Đề số 03, mã dự thi ILPer TSA) — phần Tư duy Khoa học ghép Vật lí 15 + Hóa học 15 + Sinh học 10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lí Câu 01–15 nguồn",
+   "16-30": "Hóa học Câu 01–15 nguồn",
+   "31-40": "Sinh học Câu 01–10 nguồn"
+  },
+  "files": {
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/vat-ly/de.pdf": "99b314e993ec79b05dfa4d143959b100",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/vat-ly/loi-giai.pdf": "b5080d7b857890ecfa9fcb4d85bb2496",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/hoa-hoc/de.pdf": "c97f5e99494bd2b9b745c4525d8430f0",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/hoa-hoc/loi-giai.pdf": "4e9ea2eb3d1f693adab0cf33174e3674",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/sinh-hoc/de.pdf": "1369fd489fdf191993669561293e7580",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-03/sinh-hoc/loi-giai.pdf": "2b64a88c500401dd011ed0b5db202d1b"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn (loi-giai.pdf từng môn), đã kiểm nhất quán với đề/phương án và tính lại các câu định lượng; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy đáp án/lời giải nguồn, đã đối chiếu tính nhất quán (đáp án có trong phương án/thẻ, lời giải khớp kết luận, câu số tính lại khớp) — không câu nào phải để null.",
+   "Hình/bảng mô tả bằng chữ kèm đầy đủ số liệu trong passage ([Bảng: ...]/[Hình: ...]); biểu đồ Hóa Hình 1–5 đọc từ ảnh trang gốc (render pdftoppm) và trùng số liệu các bảng tương ứng, Hình 1 có thêm đường giới hạn CO 100 ppm. Hình Sinh 1–2 là ảnh minh họa, không chứa số liệu.",
+   "Câu điền số Vật lí nguồn 02/07/12 (câu 2/7/12): đáp án nguồn 1200 / 90 / 2, giữ nguyên dạng số không đơn vị như ô điền nguồn.",
+   "Câu kéo thả Hóa nguồn 04/13 (câu 19/28) và Sinh nguồn 07 (câu 37): bank giữ thứ tự in trong đề, gồm thẻ nhiễu; correct là chuỗi thẻ đúng theo lời giải nguồn.",
+   "Dedupe: đối chiếu body_ratio >= 0,6 với pool Khoa học 1511 câu trong assets/data/tsa/ (section=sci) theo logic doi-chieu-trung.py; kết quả ở meta.trung_lap (0/40 câu trùng lẻ, dưới ngưỡng 80%).",
+   "Ngữ liệu chung lặp nguyên văn vào passage của từng câu thuộc nhóm; bỏ tiền tố 'Câu N. [ILP]' khỏi text."
+  ]
+ }
+}

@@ -1,0 +1,1381 @@
+{
+ "id": "drive50-de04-khoa-hoc",
+ "examId": "drive50de04khoahoc",
+ "code": "DRIVE50DE04KHOAHOC",
+ "name": "Drive TSA ĐỀ 04 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 34,
+  "multi": 1,
+  "tf": 3,
+  "drag": 2
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Đại lượng nào trong Bảng 1 được dùng trực tiếp để nhận biết mức độ mất thăng bằng của robot?",
+   "code": "DRIVE50DE04KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — ROBOT TỰ CÂN BẰNG TRÊN MỘT BÁNH CẦU\nRobot Ballbot là thiết bị di chuyển trên một quả cầu duy nhất. Khác với robot bốn bánh, Ballbot có khả năng đổi hướng linh hoạt nhưng trọng tâm của thân robot nằm cao hơn điểm tiếp xúc với sàn. Vì vậy, khi bị lệch khỏi vị trí thẳng đứng, trọng lực có thể làm độ nghiêng tăng thêm nếu các động cơ không điều chỉnh kịp thời. Người nghiên cứu thường xem Ballbot như một hệ con lắc ngược có điều khiển.\nTheo bài viết trên Tia Sáng về công trình của TS. Nguyễn Văn Trường và cộng sự, nhiễu bên ngoài, ma sát khó dự đoán và sai số mô hình khiến việc giữ cân bằng trở nên phức tạp. Bộ PID truyền thống điều chỉnh động cơ theo sai lệch hiện tại, sai lệch tích lũy và tốc độ thay đổi sai lệch. NPID bổ sung tính phi tuyến; còn NPID–RBFNN sử dụng mạng neuron để thích nghi với các thay đổi của hệ.\nĐể xây dựng phép thử, một nhóm học sinh sử dụng cùng một robot, cùng mức pin và cùng mặt sàn. Góc nghiêng tuyệt đối |θ|, tính bằng độ, được đo bằng cảm biến. Khi robot đứng yên, |θ| gần bằng 0; giá trị càng nhỏ càng thuận lợi cho việc giữ thăng bằng. Tại thời điểm t = 4,0 s, nhóm tác động một xung lực ngang giống nhau trong các lượt thử, rồi ghi số liệu ở Bảng 1.\nTrong mô hình luyện tập này, robot được xem là đã phục hồi tại một mốc đo nếu |θ| không quá 1,0° tại mốc ấy và tất cả các mốc đo về sau. Các giá trị trong bảng là số liệu giả định và chưa phản ánh độ bất định hay số lần lặp. Khi đánh giá chất lượng bộ điều khiển, cần đồng thời xem độ nghiêng cực đại sau nhiễu, thời gian trở về vùng an toàn và mức nhạy với độ lớn xung lực.\nKỹ sư đưa ra một yêu cầu mở rộng: nếu xung lực tăng 40%, giả sử mọi giá trị góc nghiêng sau t = 4,0 s tăng cùng tỷ lệ 1,40, robot phải có đỉnh nghiêng không vượt quá 8,0° và phải phục hồi muộn nhất tại t = 5,5 s. Đây chỉ là giả định tuyến tính trong đề, không phải quy luật tổng quát của Ballbot thực.\n[Bảng 1. Góc nghiêng tuyệt đối |θ| theo thời gian (DỮ LIỆU MÔ PHỎNG): t (s) | PID (°) | NPID (°) | NPID–RBFNN (°) — 3,9 | 0,5 | 0,5 | 0,5; 4,2 | 8,0 | 7,0 | 5,0; 4,5 | 6,0 | 4,5 | 2,0; 5,0 | 5,0 | 2,5 | 0,9; 5,5 | 3,5 | 1,5 | 0,4; 6,0 | 2,5 | 0,8 | 0,2; 7,0 | 1,0 | 0,3 | 0,1.]\n[Hình 1. Đồ thị đường |θ| (độ) theo thời gian t (s) của ba bộ PID, NPID, NPID–RBFNN qua đúng các điểm số liệu Bảng 1, kèm đường đứt nét ngang ngưỡng 1,0°; cả ba cùng đỉnh tại t = 4,2 s (8,0°; 7,0°; 5,0°) rồi giảm dần về 1,0°; 0,3°; 0,1° tại t = 7,0 s.]\nCơ sở bài báo Tia Sáng: Bộ điều khiển linh hoạt cho robot đa năng (https://tiasang.com.vn/bo-dieu-khien-linh-hoat-cho-robot-da-nang-5038076.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Điện áp bộ pin."
+    },
+    {
+     "label": "B",
+     "text": "Góc nghiêng tuyệt đối |θ|."
+    },
+    {
+     "label": "C",
+     "text": "Khoảng cách robot đã đi."
+    },
+    {
+     "label": "D",
+     "text": "Khối lượng của bánh cầu."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong Bảng 1, bộ điều khiển NPID lần đầu đạt tiêu chí “đã phục hồi” ở mốc nào?",
+   "code": "DRIVE50DE04KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — ROBOT TỰ CÂN BẰNG TRÊN MỘT BÁNH CẦU\nRobot Ballbot là thiết bị di chuyển trên một quả cầu duy nhất. Khác với robot bốn bánh, Ballbot có khả năng đổi hướng linh hoạt nhưng trọng tâm của thân robot nằm cao hơn điểm tiếp xúc với sàn. Vì vậy, khi bị lệch khỏi vị trí thẳng đứng, trọng lực có thể làm độ nghiêng tăng thêm nếu các động cơ không điều chỉnh kịp thời. Người nghiên cứu thường xem Ballbot như một hệ con lắc ngược có điều khiển.\nTheo bài viết trên Tia Sáng về công trình của TS. Nguyễn Văn Trường và cộng sự, nhiễu bên ngoài, ma sát khó dự đoán và sai số mô hình khiến việc giữ cân bằng trở nên phức tạp. Bộ PID truyền thống điều chỉnh động cơ theo sai lệch hiện tại, sai lệch tích lũy và tốc độ thay đổi sai lệch. NPID bổ sung tính phi tuyến; còn NPID–RBFNN sử dụng mạng neuron để thích nghi với các thay đổi của hệ.\nĐể xây dựng phép thử, một nhóm học sinh sử dụng cùng một robot, cùng mức pin và cùng mặt sàn. Góc nghiêng tuyệt đối |θ|, tính bằng độ, được đo bằng cảm biến. Khi robot đứng yên, |θ| gần bằng 0; giá trị càng nhỏ càng thuận lợi cho việc giữ thăng bằng. Tại thời điểm t = 4,0 s, nhóm tác động một xung lực ngang giống nhau trong các lượt thử, rồi ghi số liệu ở Bảng 1.\nTrong mô hình luyện tập này, robot được xem là đã phục hồi tại một mốc đo nếu |θ| không quá 1,0° tại mốc ấy và tất cả các mốc đo về sau. Các giá trị trong bảng là số liệu giả định và chưa phản ánh độ bất định hay số lần lặp. Khi đánh giá chất lượng bộ điều khiển, cần đồng thời xem độ nghiêng cực đại sau nhiễu, thời gian trở về vùng an toàn và mức nhạy với độ lớn xung lực.\nKỹ sư đưa ra một yêu cầu mở rộng: nếu xung lực tăng 40%, giả sử mọi giá trị góc nghiêng sau t = 4,0 s tăng cùng tỷ lệ 1,40, robot phải có đỉnh nghiêng không vượt quá 8,0° và phải phục hồi muộn nhất tại t = 5,5 s. Đây chỉ là giả định tuyến tính trong đề, không phải quy luật tổng quát của Ballbot thực.\n[Bảng 1. Góc nghiêng tuyệt đối |θ| theo thời gian (DỮ LIỆU MÔ PHỎNG): t (s) | PID (°) | NPID (°) | NPID–RBFNN (°) — 3,9 | 0,5 | 0,5 | 0,5; 4,2 | 8,0 | 7,0 | 5,0; 4,5 | 6,0 | 4,5 | 2,0; 5,0 | 5,0 | 2,5 | 0,9; 5,5 | 3,5 | 1,5 | 0,4; 6,0 | 2,5 | 0,8 | 0,2; 7,0 | 1,0 | 0,3 | 0,1.]\n[Hình 1. Đồ thị đường |θ| (độ) theo thời gian t (s) của ba bộ PID, NPID, NPID–RBFNN qua đúng các điểm số liệu Bảng 1, kèm đường đứt nét ngang ngưỡng 1,0°; cả ba cùng đỉnh tại t = 4,2 s (8,0°; 7,0°; 5,0°) rồi giảm dần về 1,0°; 0,3°; 0,1° tại t = 7,0 s.]\nCơ sở bài báo Tia Sáng: Bộ điều khiển linh hoạt cho robot đa năng (https://tiasang.com.vn/bo-dieu-khien-linh-hoat-cho-robot-da-nang-5038076.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "t = 4,5 s."
+    },
+    {
+     "label": "B",
+     "text": "t = 5,0 s."
+    },
+    {
+     "label": "C",
+     "text": "t = 5,5 s."
+    },
+    {
+     "label": "D",
+     "text": "t = 6,0 s."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Xấp xỉ diện tích dưới đồ thị |θ|(t) của NPID–RBFNN từ 4,2 s đến 5,0 s bằng quy tắc hình thang. Kết quả gần nhất là bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — ROBOT TỰ CÂN BẰNG TRÊN MỘT BÁNH CẦU\nRobot Ballbot là thiết bị di chuyển trên một quả cầu duy nhất. Khác với robot bốn bánh, Ballbot có khả năng đổi hướng linh hoạt nhưng trọng tâm của thân robot nằm cao hơn điểm tiếp xúc với sàn. Vì vậy, khi bị lệch khỏi vị trí thẳng đứng, trọng lực có thể làm độ nghiêng tăng thêm nếu các động cơ không điều chỉnh kịp thời. Người nghiên cứu thường xem Ballbot như một hệ con lắc ngược có điều khiển.\nTheo bài viết trên Tia Sáng về công trình của TS. Nguyễn Văn Trường và cộng sự, nhiễu bên ngoài, ma sát khó dự đoán và sai số mô hình khiến việc giữ cân bằng trở nên phức tạp. Bộ PID truyền thống điều chỉnh động cơ theo sai lệch hiện tại, sai lệch tích lũy và tốc độ thay đổi sai lệch. NPID bổ sung tính phi tuyến; còn NPID–RBFNN sử dụng mạng neuron để thích nghi với các thay đổi của hệ.\nĐể xây dựng phép thử, một nhóm học sinh sử dụng cùng một robot, cùng mức pin và cùng mặt sàn. Góc nghiêng tuyệt đối |θ|, tính bằng độ, được đo bằng cảm biến. Khi robot đứng yên, |θ| gần bằng 0; giá trị càng nhỏ càng thuận lợi cho việc giữ thăng bằng. Tại thời điểm t = 4,0 s, nhóm tác động một xung lực ngang giống nhau trong các lượt thử, rồi ghi số liệu ở Bảng 1.\nTrong mô hình luyện tập này, robot được xem là đã phục hồi tại một mốc đo nếu |θ| không quá 1,0° tại mốc ấy và tất cả các mốc đo về sau. Các giá trị trong bảng là số liệu giả định và chưa phản ánh độ bất định hay số lần lặp. Khi đánh giá chất lượng bộ điều khiển, cần đồng thời xem độ nghiêng cực đại sau nhiễu, thời gian trở về vùng an toàn và mức nhạy với độ lớn xung lực.\nKỹ sư đưa ra một yêu cầu mở rộng: nếu xung lực tăng 40%, giả sử mọi giá trị góc nghiêng sau t = 4,0 s tăng cùng tỷ lệ 1,40, robot phải có đỉnh nghiêng không vượt quá 8,0° và phải phục hồi muộn nhất tại t = 5,5 s. Đây chỉ là giả định tuyến tính trong đề, không phải quy luật tổng quát của Ballbot thực.\n[Bảng 1. Góc nghiêng tuyệt đối |θ| theo thời gian (DỮ LIỆU MÔ PHỎNG): t (s) | PID (°) | NPID (°) | NPID–RBFNN (°) — 3,9 | 0,5 | 0,5 | 0,5; 4,2 | 8,0 | 7,0 | 5,0; 4,5 | 6,0 | 4,5 | 2,0; 5,0 | 5,0 | 2,5 | 0,9; 5,5 | 3,5 | 1,5 | 0,4; 6,0 | 2,5 | 0,8 | 0,2; 7,0 | 1,0 | 0,3 | 0,1.]\n[Hình 1. Đồ thị đường |θ| (độ) theo thời gian t (s) của ba bộ PID, NPID, NPID–RBFNN qua đúng các điểm số liệu Bảng 1, kèm đường đứt nét ngang ngưỡng 1,0°; cả ba cùng đỉnh tại t = 4,2 s (8,0°; 7,0°; 5,0°) rồi giảm dần về 1,0°; 0,3°; 0,1° tại t = 7,0 s.]\nCơ sở bài báo Tia Sáng: Bộ điều khiển linh hoạt cho robot đa năng (https://tiasang.com.vn/bo-dieu-khien-linh-hoat-cho-robot-da-nang-5038076.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,18 độ·s."
+    },
+    {
+     "label": "B",
+     "text": "1,78 độ·s."
+    },
+    {
+     "label": "C",
+     "text": "2,45 độ·s."
+    },
+    {
+     "label": "D",
+     "text": "3,48 độ·s."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo tình huống xung lực tăng 40% ở ngữ liệu, bộ điều khiển nào đồng thời đáp ứng cả hai yêu cầu kỹ thuật?",
+   "code": "DRIVE50DE04KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — ROBOT TỰ CÂN BẰNG TRÊN MỘT BÁNH CẦU\nRobot Ballbot là thiết bị di chuyển trên một quả cầu duy nhất. Khác với robot bốn bánh, Ballbot có khả năng đổi hướng linh hoạt nhưng trọng tâm của thân robot nằm cao hơn điểm tiếp xúc với sàn. Vì vậy, khi bị lệch khỏi vị trí thẳng đứng, trọng lực có thể làm độ nghiêng tăng thêm nếu các động cơ không điều chỉnh kịp thời. Người nghiên cứu thường xem Ballbot như một hệ con lắc ngược có điều khiển.\nTheo bài viết trên Tia Sáng về công trình của TS. Nguyễn Văn Trường và cộng sự, nhiễu bên ngoài, ma sát khó dự đoán và sai số mô hình khiến việc giữ cân bằng trở nên phức tạp. Bộ PID truyền thống điều chỉnh động cơ theo sai lệch hiện tại, sai lệch tích lũy và tốc độ thay đổi sai lệch. NPID bổ sung tính phi tuyến; còn NPID–RBFNN sử dụng mạng neuron để thích nghi với các thay đổi của hệ.\nĐể xây dựng phép thử, một nhóm học sinh sử dụng cùng một robot, cùng mức pin và cùng mặt sàn. Góc nghiêng tuyệt đối |θ|, tính bằng độ, được đo bằng cảm biến. Khi robot đứng yên, |θ| gần bằng 0; giá trị càng nhỏ càng thuận lợi cho việc giữ thăng bằng. Tại thời điểm t = 4,0 s, nhóm tác động một xung lực ngang giống nhau trong các lượt thử, rồi ghi số liệu ở Bảng 1.\nTrong mô hình luyện tập này, robot được xem là đã phục hồi tại một mốc đo nếu |θ| không quá 1,0° tại mốc ấy và tất cả các mốc đo về sau. Các giá trị trong bảng là số liệu giả định và chưa phản ánh độ bất định hay số lần lặp. Khi đánh giá chất lượng bộ điều khiển, cần đồng thời xem độ nghiêng cực đại sau nhiễu, thời gian trở về vùng an toàn và mức nhạy với độ lớn xung lực.\nKỹ sư đưa ra một yêu cầu mở rộng: nếu xung lực tăng 40%, giả sử mọi giá trị góc nghiêng sau t = 4,0 s tăng cùng tỷ lệ 1,40, robot phải có đỉnh nghiêng không vượt quá 8,0° và phải phục hồi muộn nhất tại t = 5,5 s. Đây chỉ là giả định tuyến tính trong đề, không phải quy luật tổng quát của Ballbot thực.\n[Bảng 1. Góc nghiêng tuyệt đối |θ| theo thời gian (DỮ LIỆU MÔ PHỎNG): t (s) | PID (°) | NPID (°) | NPID–RBFNN (°) — 3,9 | 0,5 | 0,5 | 0,5; 4,2 | 8,0 | 7,0 | 5,0; 4,5 | 6,0 | 4,5 | 2,0; 5,0 | 5,0 | 2,5 | 0,9; 5,5 | 3,5 | 1,5 | 0,4; 6,0 | 2,5 | 0,8 | 0,2; 7,0 | 1,0 | 0,3 | 0,1.]\n[Hình 1. Đồ thị đường |θ| (độ) theo thời gian t (s) của ba bộ PID, NPID, NPID–RBFNN qua đúng các điểm số liệu Bảng 1, kèm đường đứt nét ngang ngưỡng 1,0°; cả ba cùng đỉnh tại t = 4,2 s (8,0°; 7,0°; 5,0°) rồi giảm dần về 1,0°; 0,3°; 0,1° tại t = 7,0 s.]\nCơ sở bài báo Tia Sáng: Bộ điều khiển linh hoạt cho robot đa năng (https://tiasang.com.vn/bo-dieu-khien-linh-hoat-cho-robot-da-nang-5038076.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ PID."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ NPID."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ NPID–RBFNN."
+    },
+    {
+     "label": "D",
+     "text": "Cả NPID và NPID–RBFNN."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Để kết luận bộ NPID–RBFNN thực sự ổn định hơn trên nhiều loại sàn, phương án nghiên cứu nào có sức thuyết phục cao nhất?",
+   "code": "DRIVE50DE04KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — ROBOT TỰ CÂN BẰNG TRÊN MỘT BÁNH CẦU\nRobot Ballbot là thiết bị di chuyển trên một quả cầu duy nhất. Khác với robot bốn bánh, Ballbot có khả năng đổi hướng linh hoạt nhưng trọng tâm của thân robot nằm cao hơn điểm tiếp xúc với sàn. Vì vậy, khi bị lệch khỏi vị trí thẳng đứng, trọng lực có thể làm độ nghiêng tăng thêm nếu các động cơ không điều chỉnh kịp thời. Người nghiên cứu thường xem Ballbot như một hệ con lắc ngược có điều khiển.\nTheo bài viết trên Tia Sáng về công trình của TS. Nguyễn Văn Trường và cộng sự, nhiễu bên ngoài, ma sát khó dự đoán và sai số mô hình khiến việc giữ cân bằng trở nên phức tạp. Bộ PID truyền thống điều chỉnh động cơ theo sai lệch hiện tại, sai lệch tích lũy và tốc độ thay đổi sai lệch. NPID bổ sung tính phi tuyến; còn NPID–RBFNN sử dụng mạng neuron để thích nghi với các thay đổi của hệ.\nĐể xây dựng phép thử, một nhóm học sinh sử dụng cùng một robot, cùng mức pin và cùng mặt sàn. Góc nghiêng tuyệt đối |θ|, tính bằng độ, được đo bằng cảm biến. Khi robot đứng yên, |θ| gần bằng 0; giá trị càng nhỏ càng thuận lợi cho việc giữ thăng bằng. Tại thời điểm t = 4,0 s, nhóm tác động một xung lực ngang giống nhau trong các lượt thử, rồi ghi số liệu ở Bảng 1.\nTrong mô hình luyện tập này, robot được xem là đã phục hồi tại một mốc đo nếu |θ| không quá 1,0° tại mốc ấy và tất cả các mốc đo về sau. Các giá trị trong bảng là số liệu giả định và chưa phản ánh độ bất định hay số lần lặp. Khi đánh giá chất lượng bộ điều khiển, cần đồng thời xem độ nghiêng cực đại sau nhiễu, thời gian trở về vùng an toàn và mức nhạy với độ lớn xung lực.\nKỹ sư đưa ra một yêu cầu mở rộng: nếu xung lực tăng 40%, giả sử mọi giá trị góc nghiêng sau t = 4,0 s tăng cùng tỷ lệ 1,40, robot phải có đỉnh nghiêng không vượt quá 8,0° và phải phục hồi muộn nhất tại t = 5,5 s. Đây chỉ là giả định tuyến tính trong đề, không phải quy luật tổng quát của Ballbot thực.\n[Bảng 1. Góc nghiêng tuyệt đối |θ| theo thời gian (DỮ LIỆU MÔ PHỎNG): t (s) | PID (°) | NPID (°) | NPID–RBFNN (°) — 3,9 | 0,5 | 0,5 | 0,5; 4,2 | 8,0 | 7,0 | 5,0; 4,5 | 6,0 | 4,5 | 2,0; 5,0 | 5,0 | 2,5 | 0,9; 5,5 | 3,5 | 1,5 | 0,4; 6,0 | 2,5 | 0,8 | 0,2; 7,0 | 1,0 | 0,3 | 0,1.]\n[Hình 1. Đồ thị đường |θ| (độ) theo thời gian t (s) của ba bộ PID, NPID, NPID–RBFNN qua đúng các điểm số liệu Bảng 1, kèm đường đứt nét ngang ngưỡng 1,0°; cả ba cùng đỉnh tại t = 4,2 s (8,0°; 7,0°; 5,0°) rồi giảm dần về 1,0°; 0,3°; 0,1° tại t = 7,0 s.]\nCơ sở bài báo Tia Sáng: Bộ điều khiển linh hoạt cho robot đa năng (https://tiasang.com.vn/bo-dieu-khien-linh-hoat-cho-robot-da-nang-5038076.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Dùng mỗi bộ một lần nhưng chọn mặt sàn, xung lực và mức pin khác nhau."
+    },
+    {
+     "label": "B",
+     "text": "Cho cả ba bộ chạy nhiều lượt với xung lực, pin và điều kiện ban đầu được kiểm soát; đổi ngẫu nhiên thứ tự; đo cả thời gian phục hồi và sai lệch tích lũy."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ đo điện năng tiêu thụ của bộ điều khiển mới, bỏ qua góc nghiêng."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ so sánh giá trị t = 3,9 s trước khi tác động nhiễu."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ thông tin trong ngữ liệu, đặc điểm nào của carbon aerogel giúp vật liệu phù hợp với điện cực siêu tụ?",
+   "code": "DRIVE50DE04KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — SIÊU TỤ ĐIỆN TỪ VỎ SẦU RIÊNG\nBài báo Tia Sáng giới thiệu nghiên cứu tận dụng vỏ trắng sầu riêng để tạo vật liệu carbon aerogel làm điện cực siêu tụ điện. Vỏ sầu riêng có cấu trúc xốp, có thể được xử lý thành vật liệu với diện tích bề mặt lớn, thuận lợi cho sự vận chuyển ion. Nhóm nghiên cứu hướng đến nguồn điện cho thiết bị điện châm, nơi dòng điện và sự ổn định trong quá trình sử dụng là những yếu tố cần được đánh giá.\nSiêu tụ điện lưu trữ năng lượng thông qua quá trình tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. So với nhiều loại pin điện hóa, siêu tụ thường có khả năng nạp – xả nhanh nhưng điện áp của nó có thể giảm rõ khi phóng điện qua tải. Bài báo cho biết nhóm nghiên cứu đạt chỉ tiêu điện dung riêng khoảng 200 F/g, mật độ năng lượng khoảng 10 Wh/kg và độ bền qua 10.000 chu kỳ đo.\nHai chỉ tiêu điện dung riêng và mật độ năng lượng trên được nêu từ kết quả nghiên cứu, song không thể tùy tiện xem chúng như điện dung và năng lượng của cùng một linh kiện thương mại. Muốn suy ra năng lượng của một thiết bị cụ thể, cần biết điện dung hiệu dụng của cả thiết bị, điện áp làm việc và cách nối các phần tử. Trong ngữ liệu này, số liệu minh họa tiếp theo là của một mô hình độc lập phục vụ luyện tập.\nMột nhóm học sinh giả định có một tụ lý tưởng với điện dung C = 20 F, nạp đến điện áp U0 = 3,0 V rồi ngắt nguồn và nối với điện trở R = 10 Ω. Bỏ qua điện trở trong, dòng rò và biến đổi nhiệt độ. Trong mô hình phóng điện qua điện trở, U(t) = U0·e^(−t/RC), năng lượng còn chứa trong tụ E(t) = 1/2·C·U(t)² và hằng số thời gian τ = RC. Đo điện áp được làm tròn đến hai chữ số thập phân như Bảng 2.\nTrong tình huống thiết kế, các kỹ sư có hai tụ giống hệt mẫu trên và có thể ghép nối tiếp hoặc song song. Nếu ghép nối tiếp, điện dung tương đương bằng C/2 và điện áp nạp tối đa của bộ bằng 2U0; nếu ghép song song, điện dung tương đương bằng 2C và điện áp nạp tối đa vẫn là U0. Cả hai bộ đều phóng qua một điện trở 10 Ω. Việc lựa chọn cấu hình phải dựa vào đồng thời năng lượng ban đầu và điện áp còn lại tại thời điểm sử dụng.\n[Bảng 2. Kết quả đo điện áp xả của tụ C = 20 F qua R = 10 Ω (MÔ PHỎNG): t (s) = 0; 60; 120; 180; 240 tương ứng U (V) = 3,00; 2,22; 1,65; 1,22; 0,90.]\n[Hình 2. Đường cong U(t) lý tưởng giảm dần (dạng hàm mũ) qua các điểm Bảng 2, từ 3,00 V tại t = 0 xuống 0,90 V tại t = 240 s, kèm một đường đứt nét ngang ở khoảng 1,1 V.]\nCơ sở bài báo Tia Sáng: Chế tạo siêu tụ điện từ vỏ sầu riêng để lưu trữ năng lượng ổn định (https://tiasang.com.vn/che-tao-sieu-tu-dien-tu-vo-sau-rieng-de-luu-tru-nang-luong-on-dinh-4967270.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Cấu trúc xốp tạo nhiều bề mặt tiếp xúc và đường vận chuyển ion."
+    },
+    {
+     "label": "B",
+     "text": "Không cần điện cực và chất điện ly để hoạt động."
+    },
+    {
+     "label": "C",
+     "text": "Tự tạo điện tích vô hạn từ không khí."
+    },
+    {
+     "label": "D",
+     "text": "Luôn giữ hiệu điện thế không đổi khi phóng điện."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "single",
+   "text": "Năng lượng còn lại trong tụ tại t = 120 s theo số đo ở Bảng 2 gần với giá trị nào nhất?",
+   "code": "DRIVE50DE04KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — SIÊU TỤ ĐIỆN TỪ VỎ SẦU RIÊNG\nBài báo Tia Sáng giới thiệu nghiên cứu tận dụng vỏ trắng sầu riêng để tạo vật liệu carbon aerogel làm điện cực siêu tụ điện. Vỏ sầu riêng có cấu trúc xốp, có thể được xử lý thành vật liệu với diện tích bề mặt lớn, thuận lợi cho sự vận chuyển ion. Nhóm nghiên cứu hướng đến nguồn điện cho thiết bị điện châm, nơi dòng điện và sự ổn định trong quá trình sử dụng là những yếu tố cần được đánh giá.\nSiêu tụ điện lưu trữ năng lượng thông qua quá trình tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. So với nhiều loại pin điện hóa, siêu tụ thường có khả năng nạp – xả nhanh nhưng điện áp của nó có thể giảm rõ khi phóng điện qua tải. Bài báo cho biết nhóm nghiên cứu đạt chỉ tiêu điện dung riêng khoảng 200 F/g, mật độ năng lượng khoảng 10 Wh/kg và độ bền qua 10.000 chu kỳ đo.\nHai chỉ tiêu điện dung riêng và mật độ năng lượng trên được nêu từ kết quả nghiên cứu, song không thể tùy tiện xem chúng như điện dung và năng lượng của cùng một linh kiện thương mại. Muốn suy ra năng lượng của một thiết bị cụ thể, cần biết điện dung hiệu dụng của cả thiết bị, điện áp làm việc và cách nối các phần tử. Trong ngữ liệu này, số liệu minh họa tiếp theo là của một mô hình độc lập phục vụ luyện tập.\nMột nhóm học sinh giả định có một tụ lý tưởng với điện dung C = 20 F, nạp đến điện áp U0 = 3,0 V rồi ngắt nguồn và nối với điện trở R = 10 Ω. Bỏ qua điện trở trong, dòng rò và biến đổi nhiệt độ. Trong mô hình phóng điện qua điện trở, U(t) = U0·e^(−t/RC), năng lượng còn chứa trong tụ E(t) = 1/2·C·U(t)² và hằng số thời gian τ = RC. Đo điện áp được làm tròn đến hai chữ số thập phân như Bảng 2.\nTrong tình huống thiết kế, các kỹ sư có hai tụ giống hệt mẫu trên và có thể ghép nối tiếp hoặc song song. Nếu ghép nối tiếp, điện dung tương đương bằng C/2 và điện áp nạp tối đa của bộ bằng 2U0; nếu ghép song song, điện dung tương đương bằng 2C và điện áp nạp tối đa vẫn là U0. Cả hai bộ đều phóng qua một điện trở 10 Ω. Việc lựa chọn cấu hình phải dựa vào đồng thời năng lượng ban đầu và điện áp còn lại tại thời điểm sử dụng.\n[Bảng 2. Kết quả đo điện áp xả của tụ C = 20 F qua R = 10 Ω (MÔ PHỎNG): t (s) = 0; 60; 120; 180; 240 tương ứng U (V) = 3,00; 2,22; 1,65; 1,22; 0,90.]\n[Hình 2. Đường cong U(t) lý tưởng giảm dần (dạng hàm mũ) qua các điểm Bảng 2, từ 3,00 V tại t = 0 xuống 0,90 V tại t = 240 s, kèm một đường đứt nét ngang ở khoảng 1,1 V.]\nCơ sở bài báo Tia Sáng: Chế tạo siêu tụ điện từ vỏ sầu riêng để lưu trữ năng lượng ổn định (https://tiasang.com.vn/che-tao-sieu-tu-dien-tu-vo-sau-rieng-de-luu-tru-nang-luong-on-dinh-4967270.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "13,6 J."
+    },
+    {
+     "label": "B",
+     "text": "27,2 J."
+    },
+    {
+     "label": "C",
+     "text": "54,5 J."
+    },
+    {
+     "label": "D",
+     "text": "90,0 J."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Giữ nguyên C và U0 nhưng thay điện trở xả từ 10 Ω lên 20 Ω. Ở cùng thời điểm t > 0, nhận xét nào đúng theo mô hình lý tưởng?",
+   "code": "DRIVE50DE04KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — SIÊU TỤ ĐIỆN TỪ VỎ SẦU RIÊNG\nBài báo Tia Sáng giới thiệu nghiên cứu tận dụng vỏ trắng sầu riêng để tạo vật liệu carbon aerogel làm điện cực siêu tụ điện. Vỏ sầu riêng có cấu trúc xốp, có thể được xử lý thành vật liệu với diện tích bề mặt lớn, thuận lợi cho sự vận chuyển ion. Nhóm nghiên cứu hướng đến nguồn điện cho thiết bị điện châm, nơi dòng điện và sự ổn định trong quá trình sử dụng là những yếu tố cần được đánh giá.\nSiêu tụ điện lưu trữ năng lượng thông qua quá trình tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. So với nhiều loại pin điện hóa, siêu tụ thường có khả năng nạp – xả nhanh nhưng điện áp của nó có thể giảm rõ khi phóng điện qua tải. Bài báo cho biết nhóm nghiên cứu đạt chỉ tiêu điện dung riêng khoảng 200 F/g, mật độ năng lượng khoảng 10 Wh/kg và độ bền qua 10.000 chu kỳ đo.\nHai chỉ tiêu điện dung riêng và mật độ năng lượng trên được nêu từ kết quả nghiên cứu, song không thể tùy tiện xem chúng như điện dung và năng lượng của cùng một linh kiện thương mại. Muốn suy ra năng lượng của một thiết bị cụ thể, cần biết điện dung hiệu dụng của cả thiết bị, điện áp làm việc và cách nối các phần tử. Trong ngữ liệu này, số liệu minh họa tiếp theo là của một mô hình độc lập phục vụ luyện tập.\nMột nhóm học sinh giả định có một tụ lý tưởng với điện dung C = 20 F, nạp đến điện áp U0 = 3,0 V rồi ngắt nguồn và nối với điện trở R = 10 Ω. Bỏ qua điện trở trong, dòng rò và biến đổi nhiệt độ. Trong mô hình phóng điện qua điện trở, U(t) = U0·e^(−t/RC), năng lượng còn chứa trong tụ E(t) = 1/2·C·U(t)² và hằng số thời gian τ = RC. Đo điện áp được làm tròn đến hai chữ số thập phân như Bảng 2.\nTrong tình huống thiết kế, các kỹ sư có hai tụ giống hệt mẫu trên và có thể ghép nối tiếp hoặc song song. Nếu ghép nối tiếp, điện dung tương đương bằng C/2 và điện áp nạp tối đa của bộ bằng 2U0; nếu ghép song song, điện dung tương đương bằng 2C và điện áp nạp tối đa vẫn là U0. Cả hai bộ đều phóng qua một điện trở 10 Ω. Việc lựa chọn cấu hình phải dựa vào đồng thời năng lượng ban đầu và điện áp còn lại tại thời điểm sử dụng.\n[Bảng 2. Kết quả đo điện áp xả của tụ C = 20 F qua R = 10 Ω (MÔ PHỎNG): t (s) = 0; 60; 120; 180; 240 tương ứng U (V) = 3,00; 2,22; 1,65; 1,22; 0,90.]\n[Hình 2. Đường cong U(t) lý tưởng giảm dần (dạng hàm mũ) qua các điểm Bảng 2, từ 3,00 V tại t = 0 xuống 0,90 V tại t = 240 s, kèm một đường đứt nét ngang ở khoảng 1,1 V.]\nCơ sở bài báo Tia Sáng: Chế tạo siêu tụ điện từ vỏ sầu riêng để lưu trữ năng lượng ổn định (https://tiasang.com.vn/che-tao-sieu-tu-dien-tu-vo-sau-rieng-de-luu-tru-nang-luong-on-dinh-4967270.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Điện áp còn lại thấp hơn vì R lớn làm xả nhanh."
+    },
+    {
+     "label": "B",
+     "text": "Điện áp bằng 0 vì không có dòng điện."
+    },
+    {
+     "label": "C",
+     "text": "Điện áp không thay đổi với R."
+    },
+    {
+     "label": "D",
+     "text": "Điện áp còn lại cao hơn vì hằng số thời gian τ tăng gấp đôi."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Hai tụ giống nhau (mỗi tụ 20 F, nạp đến 3 V) được ghép nối tiếp hoặc song song rồi xả qua 10 Ω. Chọn cấu hình có E ban đầu không dưới 150 J và U trên tải tại t = 160 s không dưới 2,0 V. Cấu hình nào đạt yêu cầu?",
+   "code": "DRIVE50DE04KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — SIÊU TỤ ĐIỆN TỪ VỎ SẦU RIÊNG\nBài báo Tia Sáng giới thiệu nghiên cứu tận dụng vỏ trắng sầu riêng để tạo vật liệu carbon aerogel làm điện cực siêu tụ điện. Vỏ sầu riêng có cấu trúc xốp, có thể được xử lý thành vật liệu với diện tích bề mặt lớn, thuận lợi cho sự vận chuyển ion. Nhóm nghiên cứu hướng đến nguồn điện cho thiết bị điện châm, nơi dòng điện và sự ổn định trong quá trình sử dụng là những yếu tố cần được đánh giá.\nSiêu tụ điện lưu trữ năng lượng thông qua quá trình tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. So với nhiều loại pin điện hóa, siêu tụ thường có khả năng nạp – xả nhanh nhưng điện áp của nó có thể giảm rõ khi phóng điện qua tải. Bài báo cho biết nhóm nghiên cứu đạt chỉ tiêu điện dung riêng khoảng 200 F/g, mật độ năng lượng khoảng 10 Wh/kg và độ bền qua 10.000 chu kỳ đo.\nHai chỉ tiêu điện dung riêng và mật độ năng lượng trên được nêu từ kết quả nghiên cứu, song không thể tùy tiện xem chúng như điện dung và năng lượng của cùng một linh kiện thương mại. Muốn suy ra năng lượng của một thiết bị cụ thể, cần biết điện dung hiệu dụng của cả thiết bị, điện áp làm việc và cách nối các phần tử. Trong ngữ liệu này, số liệu minh họa tiếp theo là của một mô hình độc lập phục vụ luyện tập.\nMột nhóm học sinh giả định có một tụ lý tưởng với điện dung C = 20 F, nạp đến điện áp U0 = 3,0 V rồi ngắt nguồn và nối với điện trở R = 10 Ω. Bỏ qua điện trở trong, dòng rò và biến đổi nhiệt độ. Trong mô hình phóng điện qua điện trở, U(t) = U0·e^(−t/RC), năng lượng còn chứa trong tụ E(t) = 1/2·C·U(t)² và hằng số thời gian τ = RC. Đo điện áp được làm tròn đến hai chữ số thập phân như Bảng 2.\nTrong tình huống thiết kế, các kỹ sư có hai tụ giống hệt mẫu trên và có thể ghép nối tiếp hoặc song song. Nếu ghép nối tiếp, điện dung tương đương bằng C/2 và điện áp nạp tối đa của bộ bằng 2U0; nếu ghép song song, điện dung tương đương bằng 2C và điện áp nạp tối đa vẫn là U0. Cả hai bộ đều phóng qua một điện trở 10 Ω. Việc lựa chọn cấu hình phải dựa vào đồng thời năng lượng ban đầu và điện áp còn lại tại thời điểm sử dụng.\n[Bảng 2. Kết quả đo điện áp xả của tụ C = 20 F qua R = 10 Ω (MÔ PHỎNG): t (s) = 0; 60; 120; 180; 240 tương ứng U (V) = 3,00; 2,22; 1,65; 1,22; 0,90.]\n[Hình 2. Đường cong U(t) lý tưởng giảm dần (dạng hàm mũ) qua các điểm Bảng 2, từ 3,00 V tại t = 0 xuống 0,90 V tại t = 240 s, kèm một đường đứt nét ngang ở khoảng 1,1 V.]\nCơ sở bài báo Tia Sáng: Chế tạo siêu tụ điện từ vỏ sầu riêng để lưu trữ năng lượng ổn định (https://tiasang.com.vn/che-tao-sieu-tu-dien-tu-vo-sau-rieng-de-luu-tru-nang-luong-on-dinh-4967270.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ ghép nối tiếp."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ ghép song song."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai cấu hình."
+    },
+    {
+     "label": "D",
+     "text": "Không cấu hình nào."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "multi",
+   "text": "Chọn TẤT CẢ các kết luận được dữ liệu bài báo và ngữ liệu cho phép. (Có hai phương án đúng.)",
+   "code": "DRIVE50DE04KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — SIÊU TỤ ĐIỆN TỪ VỎ SẦU RIÊNG\nBài báo Tia Sáng giới thiệu nghiên cứu tận dụng vỏ trắng sầu riêng để tạo vật liệu carbon aerogel làm điện cực siêu tụ điện. Vỏ sầu riêng có cấu trúc xốp, có thể được xử lý thành vật liệu với diện tích bề mặt lớn, thuận lợi cho sự vận chuyển ion. Nhóm nghiên cứu hướng đến nguồn điện cho thiết bị điện châm, nơi dòng điện và sự ổn định trong quá trình sử dụng là những yếu tố cần được đánh giá.\nSiêu tụ điện lưu trữ năng lượng thông qua quá trình tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. So với nhiều loại pin điện hóa, siêu tụ thường có khả năng nạp – xả nhanh nhưng điện áp của nó có thể giảm rõ khi phóng điện qua tải. Bài báo cho biết nhóm nghiên cứu đạt chỉ tiêu điện dung riêng khoảng 200 F/g, mật độ năng lượng khoảng 10 Wh/kg và độ bền qua 10.000 chu kỳ đo.\nHai chỉ tiêu điện dung riêng và mật độ năng lượng trên được nêu từ kết quả nghiên cứu, song không thể tùy tiện xem chúng như điện dung và năng lượng của cùng một linh kiện thương mại. Muốn suy ra năng lượng của một thiết bị cụ thể, cần biết điện dung hiệu dụng của cả thiết bị, điện áp làm việc và cách nối các phần tử. Trong ngữ liệu này, số liệu minh họa tiếp theo là của một mô hình độc lập phục vụ luyện tập.\nMột nhóm học sinh giả định có một tụ lý tưởng với điện dung C = 20 F, nạp đến điện áp U0 = 3,0 V rồi ngắt nguồn và nối với điện trở R = 10 Ω. Bỏ qua điện trở trong, dòng rò và biến đổi nhiệt độ. Trong mô hình phóng điện qua điện trở, U(t) = U0·e^(−t/RC), năng lượng còn chứa trong tụ E(t) = 1/2·C·U(t)² và hằng số thời gian τ = RC. Đo điện áp được làm tròn đến hai chữ số thập phân như Bảng 2.\nTrong tình huống thiết kế, các kỹ sư có hai tụ giống hệt mẫu trên và có thể ghép nối tiếp hoặc song song. Nếu ghép nối tiếp, điện dung tương đương bằng C/2 và điện áp nạp tối đa của bộ bằng 2U0; nếu ghép song song, điện dung tương đương bằng 2C và điện áp nạp tối đa vẫn là U0. Cả hai bộ đều phóng qua một điện trở 10 Ω. Việc lựa chọn cấu hình phải dựa vào đồng thời năng lượng ban đầu và điện áp còn lại tại thời điểm sử dụng.\n[Bảng 2. Kết quả đo điện áp xả của tụ C = 20 F qua R = 10 Ω (MÔ PHỎNG): t (s) = 0; 60; 120; 180; 240 tương ứng U (V) = 3,00; 2,22; 1,65; 1,22; 0,90.]\n[Hình 2. Đường cong U(t) lý tưởng giảm dần (dạng hàm mũ) qua các điểm Bảng 2, từ 3,00 V tại t = 0 xuống 0,90 V tại t = 240 s, kèm một đường đứt nét ngang ở khoảng 1,1 V.]\nCơ sở bài báo Tia Sáng: Chế tạo siêu tụ điện từ vỏ sầu riêng để lưu trữ năng lượng ổn định (https://tiasang.com.vn/che-tao-sieu-tu-dien-tu-vo-sau-rieng-de-luu-tru-nang-luong-on-dinh-4967270.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Điện dung riêng 200 F/g không tự động đồng nghĩa điện dung của một bộ tụ hoàn chỉnh 0,5 kg là 100.000 F."
+    },
+    {
+     "label": "B",
+     "text": "Nếu một bộ lưu trữ thực sự có mật độ năng lượng 10 Wh/kg thì bộ 0,5 kg có năng lượng danh định 5 Wh."
+    },
+    {
+     "label": "C",
+     "text": "Từ giá trị 10 Wh/kg suy ra bộ 0,5 kg chắc chắn cấp được 10 W liên tục trong 1 giờ mà không có hao phí."
+    },
+    {
+     "label": "D",
+     "text": "Siêu tụ lý tưởng có năng lượng tỉ lệ thuận điện áp U, vì thế giảm điện áp một nửa chỉ làm E còn một nửa."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Đỉnh dương lớn nhất của tín hiệu tại trạm A xuất hiện ở t = 4 ms. Đỉnh tương ứng tại trạm B xuất hiện ở thời điểm nào?",
+   "code": "DRIVE50DE04KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — SÓNG HẤP DẪN VÀ GIAO THOA KẾ LASER LIGO\nSóng hấp dẫn là sự lan truyền của biến dạng rất nhỏ trong cấu trúc không–thời gian. Bài viết Tia Sáng về việc phát hiện sóng hấp dẫn mô tả cách hai cơ sở LIGO dùng giao thoa kế laser để nhận biết sự thay đổi cực nhỏ của độ dài các cánh tay đo. Mỗi cơ sở có hai cánh tay dài khoảng 4 km, đặt vuông góc nhau. Ánh sáng laser đi tới gương, phản xạ và quay về bộ thu.\nKhi hai đường đi quang học có quan hệ pha thích hợp, chùm sáng tổng hợp tại đầu dò có thể rất yếu; nếu độ dài tương đối của hai cánh tay thay đổi, pha của các chùm trở về cũng đổi, tạo nên tín hiệu. Sóng hấp dẫn không phải sóng âm truyền trong khí quyển. Các đài quan sát cách xa nhau giúp so sánh tín hiệu và loại bớt nguyên nhân nhiễu tại một địa điểm.\nĐể thuận tiện cho đề luyện, đặt h = ΔL/L là độ biến dạng hiệu dụng, trong đó L = 4.000 m và ΔL là chênh lệch độ dài hai cánh tay theo mô hình đơn giản hóa. Hiệu quang lộ khứ hồi được đặt bằng 2ΔL. Với laser bước sóng λ = 1,0 × 10⁻⁶ m, chênh lệch pha được tính bằng Δφ = 4πΔL/λ. Những công thức này chỉ là mô hình lý tưởng được cung cấp để xử lý dữ liệu, không thay thế toàn bộ phép hiệu chuẩn của LIGO.\nMột tập dữ liệu mô phỏng gồm tín hiệu h ở hai trạm A và B, đo bằng đơn vị 10⁻²¹, được thể hiện trong Bảng 3 và Hình 3. Hai trạm cách nhau d = 3.000 km; giả sử tín hiệu lan truyền với tốc độ c = 3,0 × 10⁵ km/s. Trong giới hạn hình học một đường truyền thẳng, độ trễ đến hai trạm không thể lớn hơn d/c. Với sóng phẳng, nếu hướng truyền tạo góc θ thuộc [0°, 90°] với đường nối hai trạm, ta dùng Δt = (d/c)cosθ.\nNhà nghiên cứu A cho rằng một dạng tín hiệu gần giống nhau, xuất hiện ở hai trạm với độ trễ hợp lý, là chứng cứ phù hợp với nguồn thiên văn. Nhà nghiên cứu B nhấn mạnh khả năng nhiễu cơ học, cảm biến hoặc xử lý số; chỉ so khớp hai đường cong chưa đủ để khẳng định nguyên nhân. Cả hai cùng đề nghị kiểm tra kênh giám sát môi trường, hiệu chuẩn đo đạc và đối chiếu thêm dữ liệu từ trạm độc lập thứ ba. Bài học là đánh giá mức độ hỗ trợ của chứng cứ thay vì tuyên bố một kết luận tuyệt đối từ ít phép đo.\n[Bảng 3. Hai tập giá trị h tại hai trạm (đơn vị 10⁻²¹; DỮ LIỆU MÔ PHỎNG): t tại A (ms) | hA | t tại B (ms) | hB — 0 | 0,0 | 7 | 0,0; 2 | 1,2 | 9 | 1,1; 4 | 2,0 | 11 | 1,9; 6 | −1,0 | 13 | −0,9; 8 | 0,2 | 15 | 0,2.]\n[Hình 3. Đồ thị hai dạng tín hiệu h (×10⁻²¹) theo thời gian chung (ms): trạm A qua (0; 0,0), (2; 1,2), (4; 2,0), (6; −1,0), (8; 0,2); trạm B cùng hình dạng, lệch 7 ms: (7; 0,0), (9; 1,1), (11; 1,9), (13; −0,9), (15; 0,2).]\nCơ sở bài báo Tia Sáng: Sóng hấp dẫn đã được phát hiện ra như thế nào? (https://tiasang.com.vn/song-hap-dan-da-duoc-phat-hien-ra-nhu-the-nao-4976463.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "t = 4 ms."
+    },
+    {
+     "label": "B",
+     "text": "t = 7 ms."
+    },
+    {
+     "label": "C",
+     "text": "t = 11 ms."
+    },
+    {
+     "label": "D",
+     "text": "t = 15 ms."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo khoảng cách 3.000 km, độ trễ cực đại có thể có giữa hai trạm nếu tín hiệu truyền với tốc độ c là bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — SÓNG HẤP DẪN VÀ GIAO THOA KẾ LASER LIGO\nSóng hấp dẫn là sự lan truyền của biến dạng rất nhỏ trong cấu trúc không–thời gian. Bài viết Tia Sáng về việc phát hiện sóng hấp dẫn mô tả cách hai cơ sở LIGO dùng giao thoa kế laser để nhận biết sự thay đổi cực nhỏ của độ dài các cánh tay đo. Mỗi cơ sở có hai cánh tay dài khoảng 4 km, đặt vuông góc nhau. Ánh sáng laser đi tới gương, phản xạ và quay về bộ thu.\nKhi hai đường đi quang học có quan hệ pha thích hợp, chùm sáng tổng hợp tại đầu dò có thể rất yếu; nếu độ dài tương đối của hai cánh tay thay đổi, pha của các chùm trở về cũng đổi, tạo nên tín hiệu. Sóng hấp dẫn không phải sóng âm truyền trong khí quyển. Các đài quan sát cách xa nhau giúp so sánh tín hiệu và loại bớt nguyên nhân nhiễu tại một địa điểm.\nĐể thuận tiện cho đề luyện, đặt h = ΔL/L là độ biến dạng hiệu dụng, trong đó L = 4.000 m và ΔL là chênh lệch độ dài hai cánh tay theo mô hình đơn giản hóa. Hiệu quang lộ khứ hồi được đặt bằng 2ΔL. Với laser bước sóng λ = 1,0 × 10⁻⁶ m, chênh lệch pha được tính bằng Δφ = 4πΔL/λ. Những công thức này chỉ là mô hình lý tưởng được cung cấp để xử lý dữ liệu, không thay thế toàn bộ phép hiệu chuẩn của LIGO.\nMột tập dữ liệu mô phỏng gồm tín hiệu h ở hai trạm A và B, đo bằng đơn vị 10⁻²¹, được thể hiện trong Bảng 3 và Hình 3. Hai trạm cách nhau d = 3.000 km; giả sử tín hiệu lan truyền với tốc độ c = 3,0 × 10⁵ km/s. Trong giới hạn hình học một đường truyền thẳng, độ trễ đến hai trạm không thể lớn hơn d/c. Với sóng phẳng, nếu hướng truyền tạo góc θ thuộc [0°, 90°] với đường nối hai trạm, ta dùng Δt = (d/c)cosθ.\nNhà nghiên cứu A cho rằng một dạng tín hiệu gần giống nhau, xuất hiện ở hai trạm với độ trễ hợp lý, là chứng cứ phù hợp với nguồn thiên văn. Nhà nghiên cứu B nhấn mạnh khả năng nhiễu cơ học, cảm biến hoặc xử lý số; chỉ so khớp hai đường cong chưa đủ để khẳng định nguyên nhân. Cả hai cùng đề nghị kiểm tra kênh giám sát môi trường, hiệu chuẩn đo đạc và đối chiếu thêm dữ liệu từ trạm độc lập thứ ba. Bài học là đánh giá mức độ hỗ trợ của chứng cứ thay vì tuyên bố một kết luận tuyệt đối từ ít phép đo.\n[Bảng 3. Hai tập giá trị h tại hai trạm (đơn vị 10⁻²¹; DỮ LIỆU MÔ PHỎNG): t tại A (ms) | hA | t tại B (ms) | hB — 0 | 0,0 | 7 | 0,0; 2 | 1,2 | 9 | 1,1; 4 | 2,0 | 11 | 1,9; 6 | −1,0 | 13 | −0,9; 8 | 0,2 | 15 | 0,2.]\n[Hình 3. Đồ thị hai dạng tín hiệu h (×10⁻²¹) theo thời gian chung (ms): trạm A qua (0; 0,0), (2; 1,2), (4; 2,0), (6; −1,0), (8; 0,2); trạm B cùng hình dạng, lệch 7 ms: (7; 0,0), (9; 1,1), (11; 1,9), (13; −0,9), (15; 0,2).]\nCơ sở bài báo Tia Sáng: Sóng hấp dẫn đã được phát hiện ra như thế nào? (https://tiasang.com.vn/song-hap-dan-da-duoc-phat-hien-ra-nhu-the-nao-4976463.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1 ms."
+    },
+    {
+     "label": "B",
+     "text": "7 ms."
+    },
+    {
+     "label": "C",
+     "text": "10 ms."
+    },
+    {
+     "label": "D",
+     "text": "100 ms."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình h = ΔL/L, tại đỉnh h = 2,0 × 10⁻²¹, chênh lệch độ dài ΔL xấp xỉ bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — SÓNG HẤP DẪN VÀ GIAO THOA KẾ LASER LIGO\nSóng hấp dẫn là sự lan truyền của biến dạng rất nhỏ trong cấu trúc không–thời gian. Bài viết Tia Sáng về việc phát hiện sóng hấp dẫn mô tả cách hai cơ sở LIGO dùng giao thoa kế laser để nhận biết sự thay đổi cực nhỏ của độ dài các cánh tay đo. Mỗi cơ sở có hai cánh tay dài khoảng 4 km, đặt vuông góc nhau. Ánh sáng laser đi tới gương, phản xạ và quay về bộ thu.\nKhi hai đường đi quang học có quan hệ pha thích hợp, chùm sáng tổng hợp tại đầu dò có thể rất yếu; nếu độ dài tương đối của hai cánh tay thay đổi, pha của các chùm trở về cũng đổi, tạo nên tín hiệu. Sóng hấp dẫn không phải sóng âm truyền trong khí quyển. Các đài quan sát cách xa nhau giúp so sánh tín hiệu và loại bớt nguyên nhân nhiễu tại một địa điểm.\nĐể thuận tiện cho đề luyện, đặt h = ΔL/L là độ biến dạng hiệu dụng, trong đó L = 4.000 m và ΔL là chênh lệch độ dài hai cánh tay theo mô hình đơn giản hóa. Hiệu quang lộ khứ hồi được đặt bằng 2ΔL. Với laser bước sóng λ = 1,0 × 10⁻⁶ m, chênh lệch pha được tính bằng Δφ = 4πΔL/λ. Những công thức này chỉ là mô hình lý tưởng được cung cấp để xử lý dữ liệu, không thay thế toàn bộ phép hiệu chuẩn của LIGO.\nMột tập dữ liệu mô phỏng gồm tín hiệu h ở hai trạm A và B, đo bằng đơn vị 10⁻²¹, được thể hiện trong Bảng 3 và Hình 3. Hai trạm cách nhau d = 3.000 km; giả sử tín hiệu lan truyền với tốc độ c = 3,0 × 10⁵ km/s. Trong giới hạn hình học một đường truyền thẳng, độ trễ đến hai trạm không thể lớn hơn d/c. Với sóng phẳng, nếu hướng truyền tạo góc θ thuộc [0°, 90°] với đường nối hai trạm, ta dùng Δt = (d/c)cosθ.\nNhà nghiên cứu A cho rằng một dạng tín hiệu gần giống nhau, xuất hiện ở hai trạm với độ trễ hợp lý, là chứng cứ phù hợp với nguồn thiên văn. Nhà nghiên cứu B nhấn mạnh khả năng nhiễu cơ học, cảm biến hoặc xử lý số; chỉ so khớp hai đường cong chưa đủ để khẳng định nguyên nhân. Cả hai cùng đề nghị kiểm tra kênh giám sát môi trường, hiệu chuẩn đo đạc và đối chiếu thêm dữ liệu từ trạm độc lập thứ ba. Bài học là đánh giá mức độ hỗ trợ của chứng cứ thay vì tuyên bố một kết luận tuyệt đối từ ít phép đo.\n[Bảng 3. Hai tập giá trị h tại hai trạm (đơn vị 10⁻²¹; DỮ LIỆU MÔ PHỎNG): t tại A (ms) | hA | t tại B (ms) | hB — 0 | 0,0 | 7 | 0,0; 2 | 1,2 | 9 | 1,1; 4 | 2,0 | 11 | 1,9; 6 | −1,0 | 13 | −0,9; 8 | 0,2 | 15 | 0,2.]\n[Hình 3. Đồ thị hai dạng tín hiệu h (×10⁻²¹) theo thời gian chung (ms): trạm A qua (0; 0,0), (2; 1,2), (4; 2,0), (6; −1,0), (8; 0,2); trạm B cùng hình dạng, lệch 7 ms: (7; 0,0), (9; 1,1), (11; 1,9), (13; −0,9), (15; 0,2).]\nCơ sở bài báo Tia Sáng: Sóng hấp dẫn đã được phát hiện ra như thế nào? (https://tiasang.com.vn/song-hap-dan-da-duoc-phat-hien-ra-nhu-the-nao-4976463.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "8,0 × 10⁻²⁴ m."
+    },
+    {
+     "label": "B",
+     "text": "8,0 × 10⁻¹⁸ m."
+    },
+    {
+     "label": "C",
+     "text": "2,0 × 10⁻¹⁷ m."
+    },
+    {
+     "label": "D",
+     "text": "8,0 × 10⁻¹² m."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "single",
+   "text": "Một nhà khoa học muốn tăng độ lệch pha đo được trong mô hình lý tưởng mà KHÔNG đổi h. Nếu tăng chiều dài mỗi cánh tay lên hai lần và giảm bước sóng laser còn một nửa, Δφ thay đổi thế nào?",
+   "code": "DRIVE50DE04KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — SÓNG HẤP DẪN VÀ GIAO THOA KẾ LASER LIGO\nSóng hấp dẫn là sự lan truyền của biến dạng rất nhỏ trong cấu trúc không–thời gian. Bài viết Tia Sáng về việc phát hiện sóng hấp dẫn mô tả cách hai cơ sở LIGO dùng giao thoa kế laser để nhận biết sự thay đổi cực nhỏ của độ dài các cánh tay đo. Mỗi cơ sở có hai cánh tay dài khoảng 4 km, đặt vuông góc nhau. Ánh sáng laser đi tới gương, phản xạ và quay về bộ thu.\nKhi hai đường đi quang học có quan hệ pha thích hợp, chùm sáng tổng hợp tại đầu dò có thể rất yếu; nếu độ dài tương đối của hai cánh tay thay đổi, pha của các chùm trở về cũng đổi, tạo nên tín hiệu. Sóng hấp dẫn không phải sóng âm truyền trong khí quyển. Các đài quan sát cách xa nhau giúp so sánh tín hiệu và loại bớt nguyên nhân nhiễu tại một địa điểm.\nĐể thuận tiện cho đề luyện, đặt h = ΔL/L là độ biến dạng hiệu dụng, trong đó L = 4.000 m và ΔL là chênh lệch độ dài hai cánh tay theo mô hình đơn giản hóa. Hiệu quang lộ khứ hồi được đặt bằng 2ΔL. Với laser bước sóng λ = 1,0 × 10⁻⁶ m, chênh lệch pha được tính bằng Δφ = 4πΔL/λ. Những công thức này chỉ là mô hình lý tưởng được cung cấp để xử lý dữ liệu, không thay thế toàn bộ phép hiệu chuẩn của LIGO.\nMột tập dữ liệu mô phỏng gồm tín hiệu h ở hai trạm A và B, đo bằng đơn vị 10⁻²¹, được thể hiện trong Bảng 3 và Hình 3. Hai trạm cách nhau d = 3.000 km; giả sử tín hiệu lan truyền với tốc độ c = 3,0 × 10⁵ km/s. Trong giới hạn hình học một đường truyền thẳng, độ trễ đến hai trạm không thể lớn hơn d/c. Với sóng phẳng, nếu hướng truyền tạo góc θ thuộc [0°, 90°] với đường nối hai trạm, ta dùng Δt = (d/c)cosθ.\nNhà nghiên cứu A cho rằng một dạng tín hiệu gần giống nhau, xuất hiện ở hai trạm với độ trễ hợp lý, là chứng cứ phù hợp với nguồn thiên văn. Nhà nghiên cứu B nhấn mạnh khả năng nhiễu cơ học, cảm biến hoặc xử lý số; chỉ so khớp hai đường cong chưa đủ để khẳng định nguyên nhân. Cả hai cùng đề nghị kiểm tra kênh giám sát môi trường, hiệu chuẩn đo đạc và đối chiếu thêm dữ liệu từ trạm độc lập thứ ba. Bài học là đánh giá mức độ hỗ trợ của chứng cứ thay vì tuyên bố một kết luận tuyệt đối từ ít phép đo.\n[Bảng 3. Hai tập giá trị h tại hai trạm (đơn vị 10⁻²¹; DỮ LIỆU MÔ PHỎNG): t tại A (ms) | hA | t tại B (ms) | hB — 0 | 0,0 | 7 | 0,0; 2 | 1,2 | 9 | 1,1; 4 | 2,0 | 11 | 1,9; 6 | −1,0 | 13 | −0,9; 8 | 0,2 | 15 | 0,2.]\n[Hình 3. Đồ thị hai dạng tín hiệu h (×10⁻²¹) theo thời gian chung (ms): trạm A qua (0; 0,0), (2; 1,2), (4; 2,0), (6; −1,0), (8; 0,2); trạm B cùng hình dạng, lệch 7 ms: (7; 0,0), (9; 1,1), (11; 1,9), (13; −0,9), (15; 0,2).]\nCơ sở bài báo Tia Sáng: Sóng hấp dẫn đã được phát hiện ra như thế nào? (https://tiasang.com.vn/song-hap-dan-da-duoc-phat-hien-ra-nhu-the-nao-4976463.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Không đổi."
+    },
+    {
+     "label": "B",
+     "text": "Tăng 2 lần."
+    },
+    {
+     "label": "C",
+     "text": "Giảm 2 lần."
+    },
+    {
+     "label": "D",
+     "text": "Tăng 4 lần."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Từ độ trễ 7 ms, giá trị θ theo mô hình Δt = (d/c)cosθ gần nhất với nhận định nào?",
+   "code": "DRIVE50DE04KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — SÓNG HẤP DẪN VÀ GIAO THOA KẾ LASER LIGO\nSóng hấp dẫn là sự lan truyền của biến dạng rất nhỏ trong cấu trúc không–thời gian. Bài viết Tia Sáng về việc phát hiện sóng hấp dẫn mô tả cách hai cơ sở LIGO dùng giao thoa kế laser để nhận biết sự thay đổi cực nhỏ của độ dài các cánh tay đo. Mỗi cơ sở có hai cánh tay dài khoảng 4 km, đặt vuông góc nhau. Ánh sáng laser đi tới gương, phản xạ và quay về bộ thu.\nKhi hai đường đi quang học có quan hệ pha thích hợp, chùm sáng tổng hợp tại đầu dò có thể rất yếu; nếu độ dài tương đối của hai cánh tay thay đổi, pha của các chùm trở về cũng đổi, tạo nên tín hiệu. Sóng hấp dẫn không phải sóng âm truyền trong khí quyển. Các đài quan sát cách xa nhau giúp so sánh tín hiệu và loại bớt nguyên nhân nhiễu tại một địa điểm.\nĐể thuận tiện cho đề luyện, đặt h = ΔL/L là độ biến dạng hiệu dụng, trong đó L = 4.000 m và ΔL là chênh lệch độ dài hai cánh tay theo mô hình đơn giản hóa. Hiệu quang lộ khứ hồi được đặt bằng 2ΔL. Với laser bước sóng λ = 1,0 × 10⁻⁶ m, chênh lệch pha được tính bằng Δφ = 4πΔL/λ. Những công thức này chỉ là mô hình lý tưởng được cung cấp để xử lý dữ liệu, không thay thế toàn bộ phép hiệu chuẩn của LIGO.\nMột tập dữ liệu mô phỏng gồm tín hiệu h ở hai trạm A và B, đo bằng đơn vị 10⁻²¹, được thể hiện trong Bảng 3 và Hình 3. Hai trạm cách nhau d = 3.000 km; giả sử tín hiệu lan truyền với tốc độ c = 3,0 × 10⁵ km/s. Trong giới hạn hình học một đường truyền thẳng, độ trễ đến hai trạm không thể lớn hơn d/c. Với sóng phẳng, nếu hướng truyền tạo góc θ thuộc [0°, 90°] với đường nối hai trạm, ta dùng Δt = (d/c)cosθ.\nNhà nghiên cứu A cho rằng một dạng tín hiệu gần giống nhau, xuất hiện ở hai trạm với độ trễ hợp lý, là chứng cứ phù hợp với nguồn thiên văn. Nhà nghiên cứu B nhấn mạnh khả năng nhiễu cơ học, cảm biến hoặc xử lý số; chỉ so khớp hai đường cong chưa đủ để khẳng định nguyên nhân. Cả hai cùng đề nghị kiểm tra kênh giám sát môi trường, hiệu chuẩn đo đạc và đối chiếu thêm dữ liệu từ trạm độc lập thứ ba. Bài học là đánh giá mức độ hỗ trợ của chứng cứ thay vì tuyên bố một kết luận tuyệt đối từ ít phép đo.\n[Bảng 3. Hai tập giá trị h tại hai trạm (đơn vị 10⁻²¹; DỮ LIỆU MÔ PHỎNG): t tại A (ms) | hA | t tại B (ms) | hB — 0 | 0,0 | 7 | 0,0; 2 | 1,2 | 9 | 1,1; 4 | 2,0 | 11 | 1,9; 6 | −1,0 | 13 | −0,9; 8 | 0,2 | 15 | 0,2.]\n[Hình 3. Đồ thị hai dạng tín hiệu h (×10⁻²¹) theo thời gian chung (ms): trạm A qua (0; 0,0), (2; 1,2), (4; 2,0), (6; −1,0), (8; 0,2); trạm B cùng hình dạng, lệch 7 ms: (7; 0,0), (9; 1,1), (11; 1,9), (13; −0,9), (15; 0,2).]\nCơ sở bài báo Tia Sáng: Sóng hấp dẫn đã được phát hiện ra như thế nào? (https://tiasang.com.vn/song-hap-dan-da-duoc-phat-hien-ra-nhu-the-nao-4976463.html). Dữ liệu mô phỏng: các số liệu thí nghiệm, đồ thị, ngưỡng kỹ thuật và tình huống giả định được biên soạn riêng cho đề.",
+   "options": [
+    {
+     "label": "A",
+     "text": "θ ≈ 46°; chỉ hai trạm là đủ xác định duy nhất vị trí nguồn trên bầu trời."
+    },
+    {
+     "label": "B",
+     "text": "θ ≈ 46°; hai trạm chưa đủ xác định duy nhất vị trí nguồn trên bầu trời."
+    },
+    {
+     "label": "C",
+     "text": "θ ≈ 70°; chỉ hai trạm là đủ xác định duy nhất vị trí nguồn trên bầu trời."
+    },
+    {
+     "label": "D",
+     "text": "θ ≈ 70°; hai trạm chưa đủ xác định duy nhất vị trí nguồn trên bầu trời."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, sự mất ion kim loại nào khỏi phân tử diệp lục trong môi trường acid có thể dẫn đến sự thay đổi màu sắc của dịch chiết lá tre?",
+   "code": "DRIVE50DE04KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — GIỮ MÀU TRÀ LÁ TRE VÀ ẢNH HƯỞNG CỦA pH\nTrong quá trình chế biến trà từ lá tre, hiện tượng nước chiết chuyển dần từ màu xanh sang màu vàng hoặc xanh ôliu có thể làm thay đổi chất lượng cảm quan của sản phẩm. Bài viết “Công nghệ sản xuất trà lá tre mới” đăng trên Tia Sáng mô tả hiện tượng diệp lục có thể mất ion Mg2+ trong môi trường acid, từ đó hình thành các hợp chất có màu sắc khác. Bài báo cũng giới thiệu hướng xử lý nguyên liệu bằng dung dịch muối có tính kiềm nhẹ để hạn chế sự biến đổi màu sắc. Đây là cơ sở để nghiên cứu ảnh hưởng của pH đến độ bền của chất màu và khả năng bảo toàn các hợp chất khác trong dịch chiết.\nMột nhóm học sinh xây dựng nghiên cứu mô phỏng với bốn mẫu dịch chiết có cùng khối lượng lá tre, thể tích nước, nhiệt độ và thời gian gia nhiệt. Các mẫu được điều chỉnh đến pH lần lượt bằng 4,0; 5,0; 7,5 và 9,0 trước khi được theo dõi trong 30 phút. Nhóm đánh giá hai chỉ tiêu: tỉ lệ tín hiệu màu xanh còn lại so với tín hiệu ban đầu và tỉ lệ polyphenol còn lại so với lượng ban đầu. Các phép đo được thực hiện bằng phương pháp thống nhất giữa các mẫu.\nKhi khảo sát ảnh hưởng của pH, cần giữ các yếu tố khác như nhiệt độ, ánh sáng, nồng độ ban đầu và thời gian lưu mẫu không đổi. Một mẫu giữ màu tốt chưa chắc bảo toàn tốt các hợp chất hóa học khác. Nhóm nghiên cứu quy ước một mẫu đạt yêu cầu nếu tỉ lệ tín hiệu màu xanh còn lại không nhỏ hơn 90% và tỉ lệ polyphenol còn lại không nhỏ hơn 85%. Đây là các tiêu chí giả định phục vụ bài tập, không phải tiêu chuẩn an toàn thực phẩm.\n[Bảng 1. Tỉ lệ tín hiệu màu xanh và polyphenol còn lại sau 30 phút: Mẫu | pH | Màu xanh còn lại (%) | Polyphenol còn lại (%) — A | 4,0 | 32 | 88; B | 5,0 | 58 | 90; C | 7,5 | 91 | 89; D | 9,0 | 94 | 72.]\n[Hình 1. Đồ thị hai đường theo pH (4,0; 5,0; 7,5; 9,0): tín hiệu màu xanh còn lại 32%, 58%, 91%, 94% (tăng dần); polyphenol còn lại 88%, 90%, 89%, 72% (gần ngang rồi giảm ở pH 9,0) — đúng số liệu Bảng 1.]\nĐể khảo sát sâu hơn, nhóm nghiên cứu tiến hành thí nghiệm hai nhân tố gồm pH và nhiệt độ. Một mẻ dịch chiết được chia thành bốn nhóm, sử dụng hai mức pH là 5,0 và 7,5 kết hợp với hai mức nhiệt độ là 25 °C và 80 °C. Các điều kiện còn lại được giữ giống nhau.\n[Bảng 2. Tỉ lệ tín hiệu màu xanh còn lại sau 30 phút trong thí nghiệm hai nhân tố: Nhiệt độ (°C) | pH 5,0 (%) | pH 7,5 (%) — 25 | 70 | 91; 80 | 50 | 77.]\n[Hình 2. Biểu đồ cột nhóm: tại 25 °C cột pH 5,0 = 70%, pH 7,5 = 91%; tại 80 °C cột pH 5,0 = 50%, pH 7,5 = 77% — đúng số liệu Bảng 2.]\nTại mỗi mức nhiệt độ, lợi thế giữ màu của pH 7,5 so với pH 5,0 được xác định bằng hiệu giữa hai tỉ lệ tín hiệu màu xanh còn lại, tính theo điểm phần trăm. Nếu lợi thế này thay đổi giữa hai mức nhiệt độ, dữ liệu có thể gợi ý sự tương tác giữa pH và nhiệt độ.\nMỗi giá trị phần trăm trong các bảng có sai số tuyệt đối không vượt quá 2 điểm phần trăm. Các sai số có thể thay đổi độc lập và không được mặc nhiên coi là tự triệt tiêu. Đối với bài toán tính nồng độ ion H+, sử dụng mô hình dung dịch lí tưởng với [H+] = 10⁻ᵖᴴ mol/L. Toàn bộ số liệu trong các bảng, biểu đồ, ngưỡng lựa chọn và tình huống tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất trà lá tre mới” (05/07/2023), https://tiasang.com.vn/cong-nghe-san-xuat-tra-la-tre-moi-4967944.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ca2+."
+    },
+    {
+     "label": "B",
+     "text": "Mg2+."
+    },
+    {
+     "label": "C",
+     "text": "Fe3+."
+    },
+    {
+     "label": "D",
+     "text": "Na+."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo mô hình dung dịch lí tưởng, nồng độ ion H+ trong mẫu A lớn gấp bao nhiêu lần nồng độ ion H+ trong mẫu B?",
+   "code": "DRIVE50DE04KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — GIỮ MÀU TRÀ LÁ TRE VÀ ẢNH HƯỞNG CỦA pH\nTrong quá trình chế biến trà từ lá tre, hiện tượng nước chiết chuyển dần từ màu xanh sang màu vàng hoặc xanh ôliu có thể làm thay đổi chất lượng cảm quan của sản phẩm. Bài viết “Công nghệ sản xuất trà lá tre mới” đăng trên Tia Sáng mô tả hiện tượng diệp lục có thể mất ion Mg2+ trong môi trường acid, từ đó hình thành các hợp chất có màu sắc khác. Bài báo cũng giới thiệu hướng xử lý nguyên liệu bằng dung dịch muối có tính kiềm nhẹ để hạn chế sự biến đổi màu sắc. Đây là cơ sở để nghiên cứu ảnh hưởng của pH đến độ bền của chất màu và khả năng bảo toàn các hợp chất khác trong dịch chiết.\nMột nhóm học sinh xây dựng nghiên cứu mô phỏng với bốn mẫu dịch chiết có cùng khối lượng lá tre, thể tích nước, nhiệt độ và thời gian gia nhiệt. Các mẫu được điều chỉnh đến pH lần lượt bằng 4,0; 5,0; 7,5 và 9,0 trước khi được theo dõi trong 30 phút. Nhóm đánh giá hai chỉ tiêu: tỉ lệ tín hiệu màu xanh còn lại so với tín hiệu ban đầu và tỉ lệ polyphenol còn lại so với lượng ban đầu. Các phép đo được thực hiện bằng phương pháp thống nhất giữa các mẫu.\nKhi khảo sát ảnh hưởng của pH, cần giữ các yếu tố khác như nhiệt độ, ánh sáng, nồng độ ban đầu và thời gian lưu mẫu không đổi. Một mẫu giữ màu tốt chưa chắc bảo toàn tốt các hợp chất hóa học khác. Nhóm nghiên cứu quy ước một mẫu đạt yêu cầu nếu tỉ lệ tín hiệu màu xanh còn lại không nhỏ hơn 90% và tỉ lệ polyphenol còn lại không nhỏ hơn 85%. Đây là các tiêu chí giả định phục vụ bài tập, không phải tiêu chuẩn an toàn thực phẩm.\n[Bảng 1. Tỉ lệ tín hiệu màu xanh và polyphenol còn lại sau 30 phút: Mẫu | pH | Màu xanh còn lại (%) | Polyphenol còn lại (%) — A | 4,0 | 32 | 88; B | 5,0 | 58 | 90; C | 7,5 | 91 | 89; D | 9,0 | 94 | 72.]\n[Hình 1. Đồ thị hai đường theo pH (4,0; 5,0; 7,5; 9,0): tín hiệu màu xanh còn lại 32%, 58%, 91%, 94% (tăng dần); polyphenol còn lại 88%, 90%, 89%, 72% (gần ngang rồi giảm ở pH 9,0) — đúng số liệu Bảng 1.]\nĐể khảo sát sâu hơn, nhóm nghiên cứu tiến hành thí nghiệm hai nhân tố gồm pH và nhiệt độ. Một mẻ dịch chiết được chia thành bốn nhóm, sử dụng hai mức pH là 5,0 và 7,5 kết hợp với hai mức nhiệt độ là 25 °C và 80 °C. Các điều kiện còn lại được giữ giống nhau.\n[Bảng 2. Tỉ lệ tín hiệu màu xanh còn lại sau 30 phút trong thí nghiệm hai nhân tố: Nhiệt độ (°C) | pH 5,0 (%) | pH 7,5 (%) — 25 | 70 | 91; 80 | 50 | 77.]\n[Hình 2. Biểu đồ cột nhóm: tại 25 °C cột pH 5,0 = 70%, pH 7,5 = 91%; tại 80 °C cột pH 5,0 = 50%, pH 7,5 = 77% — đúng số liệu Bảng 2.]\nTại mỗi mức nhiệt độ, lợi thế giữ màu của pH 7,5 so với pH 5,0 được xác định bằng hiệu giữa hai tỉ lệ tín hiệu màu xanh còn lại, tính theo điểm phần trăm. Nếu lợi thế này thay đổi giữa hai mức nhiệt độ, dữ liệu có thể gợi ý sự tương tác giữa pH và nhiệt độ.\nMỗi giá trị phần trăm trong các bảng có sai số tuyệt đối không vượt quá 2 điểm phần trăm. Các sai số có thể thay đổi độc lập và không được mặc nhiên coi là tự triệt tiêu. Đối với bài toán tính nồng độ ion H+, sử dụng mô hình dung dịch lí tưởng với [H+] = 10⁻ᵖᴴ mol/L. Toàn bộ số liệu trong các bảng, biểu đồ, ngưỡng lựa chọn và tình huống tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất trà lá tre mới” (05/07/2023), https://tiasang.com.vn/cong-nghe-san-xuat-tra-la-tre-moi-4967944.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,1 lần."
+    },
+    {
+     "label": "B",
+     "text": "1 lần."
+    },
+    {
+     "label": "C",
+     "text": "10 lần."
+    },
+    {
+     "label": "D",
+     "text": "100 lần."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào ngữ liệu, Bảng 1 và Hình 1, chỉ xét các giá trị danh định, không xét sai số phép đo. Hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE04KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — GIỮ MÀU TRÀ LÁ TRE VÀ ẢNH HƯỞNG CỦA pH\nTrong quá trình chế biến trà từ lá tre, hiện tượng nước chiết chuyển dần từ màu xanh sang màu vàng hoặc xanh ôliu có thể làm thay đổi chất lượng cảm quan của sản phẩm. Bài viết “Công nghệ sản xuất trà lá tre mới” đăng trên Tia Sáng mô tả hiện tượng diệp lục có thể mất ion Mg2+ trong môi trường acid, từ đó hình thành các hợp chất có màu sắc khác. Bài báo cũng giới thiệu hướng xử lý nguyên liệu bằng dung dịch muối có tính kiềm nhẹ để hạn chế sự biến đổi màu sắc. Đây là cơ sở để nghiên cứu ảnh hưởng của pH đến độ bền của chất màu và khả năng bảo toàn các hợp chất khác trong dịch chiết.\nMột nhóm học sinh xây dựng nghiên cứu mô phỏng với bốn mẫu dịch chiết có cùng khối lượng lá tre, thể tích nước, nhiệt độ và thời gian gia nhiệt. Các mẫu được điều chỉnh đến pH lần lượt bằng 4,0; 5,0; 7,5 và 9,0 trước khi được theo dõi trong 30 phút. Nhóm đánh giá hai chỉ tiêu: tỉ lệ tín hiệu màu xanh còn lại so với tín hiệu ban đầu và tỉ lệ polyphenol còn lại so với lượng ban đầu. Các phép đo được thực hiện bằng phương pháp thống nhất giữa các mẫu.\nKhi khảo sát ảnh hưởng của pH, cần giữ các yếu tố khác như nhiệt độ, ánh sáng, nồng độ ban đầu và thời gian lưu mẫu không đổi. Một mẫu giữ màu tốt chưa chắc bảo toàn tốt các hợp chất hóa học khác. Nhóm nghiên cứu quy ước một mẫu đạt yêu cầu nếu tỉ lệ tín hiệu màu xanh còn lại không nhỏ hơn 90% và tỉ lệ polyphenol còn lại không nhỏ hơn 85%. Đây là các tiêu chí giả định phục vụ bài tập, không phải tiêu chuẩn an toàn thực phẩm.\n[Bảng 1. Tỉ lệ tín hiệu màu xanh và polyphenol còn lại sau 30 phút: Mẫu | pH | Màu xanh còn lại (%) | Polyphenol còn lại (%) — A | 4,0 | 32 | 88; B | 5,0 | 58 | 90; C | 7,5 | 91 | 89; D | 9,0 | 94 | 72.]\n[Hình 1. Đồ thị hai đường theo pH (4,0; 5,0; 7,5; 9,0): tín hiệu màu xanh còn lại 32%, 58%, 91%, 94% (tăng dần); polyphenol còn lại 88%, 90%, 89%, 72% (gần ngang rồi giảm ở pH 9,0) — đúng số liệu Bảng 1.]\nĐể khảo sát sâu hơn, nhóm nghiên cứu tiến hành thí nghiệm hai nhân tố gồm pH và nhiệt độ. Một mẻ dịch chiết được chia thành bốn nhóm, sử dụng hai mức pH là 5,0 và 7,5 kết hợp với hai mức nhiệt độ là 25 °C và 80 °C. Các điều kiện còn lại được giữ giống nhau.\n[Bảng 2. Tỉ lệ tín hiệu màu xanh còn lại sau 30 phút trong thí nghiệm hai nhân tố: Nhiệt độ (°C) | pH 5,0 (%) | pH 7,5 (%) — 25 | 70 | 91; 80 | 50 | 77.]\n[Hình 2. Biểu đồ cột nhóm: tại 25 °C cột pH 5,0 = 70%, pH 7,5 = 91%; tại 80 °C cột pH 5,0 = 50%, pH 7,5 = 77% — đúng số liệu Bảng 2.]\nTại mỗi mức nhiệt độ, lợi thế giữ màu của pH 7,5 so với pH 5,0 được xác định bằng hiệu giữa hai tỉ lệ tín hiệu màu xanh còn lại, tính theo điểm phần trăm. Nếu lợi thế này thay đổi giữa hai mức nhiệt độ, dữ liệu có thể gợi ý sự tương tác giữa pH và nhiệt độ.\nMỗi giá trị phần trăm trong các bảng có sai số tuyệt đối không vượt quá 2 điểm phần trăm. Các sai số có thể thay đổi độc lập và không được mặc nhiên coi là tự triệt tiêu. Đối với bài toán tính nồng độ ion H+, sử dụng mô hình dung dịch lí tưởng với [H+] = 10⁻ᵖᴴ mol/L. Toàn bộ số liệu trong các bảng, biểu đồ, ngưỡng lựa chọn và tình huống tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất trà lá tre mới” (05/07/2023), https://tiasang.com.vn/cong-nghe-san-xuat-tra-la-tre-moi-4967944.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "statements": [
+    "a) Mẫu D có tỉ lệ tín hiệu màu xanh còn lại cao hơn mẫu C sau 30 phút.",
+    "b) Mẫu D có tỉ lệ polyphenol còn lại cao hơn mẫu C.",
+    "c) Bảng 1 chứng minh pH là yếu tố duy nhất quyết định sự biến đổi màu của dịch chiết lá tre trong mọi điều kiện.",
+    "d) Mẫu C đáp ứng đồng thời hai tiêu chí giữ màu và bảo toàn polyphenol, còn mẫu D không đáp ứng đầy đủ."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở chế biến trà muốn kiểm tra liệu nhiệt độ có làm thay đổi ảnh hưởng của pH đến khả năng giữ màu xanh của dịch chiết hay không. Phương án thiết kế thí nghiệm nào sau đây phù hợp nhất?",
+   "code": "DRIVE50DE04KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — GIỮ MÀU TRÀ LÁ TRE VÀ ẢNH HƯỞNG CỦA pH\nTrong quá trình chế biến trà từ lá tre, hiện tượng nước chiết chuyển dần từ màu xanh sang màu vàng hoặc xanh ôliu có thể làm thay đổi chất lượng cảm quan của sản phẩm. Bài viết “Công nghệ sản xuất trà lá tre mới” đăng trên Tia Sáng mô tả hiện tượng diệp lục có thể mất ion Mg2+ trong môi trường acid, từ đó hình thành các hợp chất có màu sắc khác. Bài báo cũng giới thiệu hướng xử lý nguyên liệu bằng dung dịch muối có tính kiềm nhẹ để hạn chế sự biến đổi màu sắc. Đây là cơ sở để nghiên cứu ảnh hưởng của pH đến độ bền của chất màu và khả năng bảo toàn các hợp chất khác trong dịch chiết.\nMột nhóm học sinh xây dựng nghiên cứu mô phỏng với bốn mẫu dịch chiết có cùng khối lượng lá tre, thể tích nước, nhiệt độ và thời gian gia nhiệt. Các mẫu được điều chỉnh đến pH lần lượt bằng 4,0; 5,0; 7,5 và 9,0 trước khi được theo dõi trong 30 phút. Nhóm đánh giá hai chỉ tiêu: tỉ lệ tín hiệu màu xanh còn lại so với tín hiệu ban đầu và tỉ lệ polyphenol còn lại so với lượng ban đầu. Các phép đo được thực hiện bằng phương pháp thống nhất giữa các mẫu.\nKhi khảo sát ảnh hưởng của pH, cần giữ các yếu tố khác như nhiệt độ, ánh sáng, nồng độ ban đầu và thời gian lưu mẫu không đổi. Một mẫu giữ màu tốt chưa chắc bảo toàn tốt các hợp chất hóa học khác. Nhóm nghiên cứu quy ước một mẫu đạt yêu cầu nếu tỉ lệ tín hiệu màu xanh còn lại không nhỏ hơn 90% và tỉ lệ polyphenol còn lại không nhỏ hơn 85%. Đây là các tiêu chí giả định phục vụ bài tập, không phải tiêu chuẩn an toàn thực phẩm.\n[Bảng 1. Tỉ lệ tín hiệu màu xanh và polyphenol còn lại sau 30 phút: Mẫu | pH | Màu xanh còn lại (%) | Polyphenol còn lại (%) — A | 4,0 | 32 | 88; B | 5,0 | 58 | 90; C | 7,5 | 91 | 89; D | 9,0 | 94 | 72.]\n[Hình 1. Đồ thị hai đường theo pH (4,0; 5,0; 7,5; 9,0): tín hiệu màu xanh còn lại 32%, 58%, 91%, 94% (tăng dần); polyphenol còn lại 88%, 90%, 89%, 72% (gần ngang rồi giảm ở pH 9,0) — đúng số liệu Bảng 1.]\nĐể khảo sát sâu hơn, nhóm nghiên cứu tiến hành thí nghiệm hai nhân tố gồm pH và nhiệt độ. Một mẻ dịch chiết được chia thành bốn nhóm, sử dụng hai mức pH là 5,0 và 7,5 kết hợp với hai mức nhiệt độ là 25 °C và 80 °C. Các điều kiện còn lại được giữ giống nhau.\n[Bảng 2. Tỉ lệ tín hiệu màu xanh còn lại sau 30 phút trong thí nghiệm hai nhân tố: Nhiệt độ (°C) | pH 5,0 (%) | pH 7,5 (%) — 25 | 70 | 91; 80 | 50 | 77.]\n[Hình 2. Biểu đồ cột nhóm: tại 25 °C cột pH 5,0 = 70%, pH 7,5 = 91%; tại 80 °C cột pH 5,0 = 50%, pH 7,5 = 77% — đúng số liệu Bảng 2.]\nTại mỗi mức nhiệt độ, lợi thế giữ màu của pH 7,5 so với pH 5,0 được xác định bằng hiệu giữa hai tỉ lệ tín hiệu màu xanh còn lại, tính theo điểm phần trăm. Nếu lợi thế này thay đổi giữa hai mức nhiệt độ, dữ liệu có thể gợi ý sự tương tác giữa pH và nhiệt độ.\nMỗi giá trị phần trăm trong các bảng có sai số tuyệt đối không vượt quá 2 điểm phần trăm. Các sai số có thể thay đổi độc lập và không được mặc nhiên coi là tự triệt tiêu. Đối với bài toán tính nồng độ ion H+, sử dụng mô hình dung dịch lí tưởng với [H+] = 10⁻ᵖᴴ mol/L. Toàn bộ số liệu trong các bảng, biểu đồ, ngưỡng lựa chọn và tình huống tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất trà lá tre mới” (05/07/2023), https://tiasang.com.vn/cong-nghe-san-xuat-tra-la-tre-moi-4967944.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sử dụng hai mẫu có pH khác nhau và gia nhiệt ở hai nhiệt độ khác nhau, không thực hiện thí nghiệm lặp."
+    },
+    {
+     "label": "B",
+     "text": "Sử dụng một mẫu dịch chiết ở 80 °C, chỉ đo tín hiệu màu trước và sau 30 phút."
+    },
+    {
+     "label": "C",
+     "text": "So sánh trà lá tre với trà xanh tại cùng nhiệt độ nhưng có nồng độ chất màu ban đầu khác nhau."
+    },
+    {
+     "label": "D",
+     "text": "Bố trí đầy đủ bốn tổ hợp giữa pH 5,0 và 7,5 với nhiệt độ 25 °C và 80 °C, giữ các yếu tố khác giống nhau và thực hiện thí nghiệm lặp."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 2 và Hình 2, xét sự thay đổi lợi thế giữ màu của pH 7,5 so với pH 5,0 khi tăng nhiệt độ từ 25 °C lên 80 °C. Mỗi số đo có sai số tuyệt đối không vượt quá 2 điểm phần trăm, các sai số có thể thay đổi độc lập. Khoảng giá trị có thể có của độ thay đổi lợi thế giữ màu và kết luận phù hợp lần lượt là gì?",
+   "code": "DRIVE50DE04KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — GIỮ MÀU TRÀ LÁ TRE VÀ ẢNH HƯỞNG CỦA pH\nTrong quá trình chế biến trà từ lá tre, hiện tượng nước chiết chuyển dần từ màu xanh sang màu vàng hoặc xanh ôliu có thể làm thay đổi chất lượng cảm quan của sản phẩm. Bài viết “Công nghệ sản xuất trà lá tre mới” đăng trên Tia Sáng mô tả hiện tượng diệp lục có thể mất ion Mg2+ trong môi trường acid, từ đó hình thành các hợp chất có màu sắc khác. Bài báo cũng giới thiệu hướng xử lý nguyên liệu bằng dung dịch muối có tính kiềm nhẹ để hạn chế sự biến đổi màu sắc. Đây là cơ sở để nghiên cứu ảnh hưởng của pH đến độ bền của chất màu và khả năng bảo toàn các hợp chất khác trong dịch chiết.\nMột nhóm học sinh xây dựng nghiên cứu mô phỏng với bốn mẫu dịch chiết có cùng khối lượng lá tre, thể tích nước, nhiệt độ và thời gian gia nhiệt. Các mẫu được điều chỉnh đến pH lần lượt bằng 4,0; 5,0; 7,5 và 9,0 trước khi được theo dõi trong 30 phút. Nhóm đánh giá hai chỉ tiêu: tỉ lệ tín hiệu màu xanh còn lại so với tín hiệu ban đầu và tỉ lệ polyphenol còn lại so với lượng ban đầu. Các phép đo được thực hiện bằng phương pháp thống nhất giữa các mẫu.\nKhi khảo sát ảnh hưởng của pH, cần giữ các yếu tố khác như nhiệt độ, ánh sáng, nồng độ ban đầu và thời gian lưu mẫu không đổi. Một mẫu giữ màu tốt chưa chắc bảo toàn tốt các hợp chất hóa học khác. Nhóm nghiên cứu quy ước một mẫu đạt yêu cầu nếu tỉ lệ tín hiệu màu xanh còn lại không nhỏ hơn 90% và tỉ lệ polyphenol còn lại không nhỏ hơn 85%. Đây là các tiêu chí giả định phục vụ bài tập, không phải tiêu chuẩn an toàn thực phẩm.\n[Bảng 1. Tỉ lệ tín hiệu màu xanh và polyphenol còn lại sau 30 phút: Mẫu | pH | Màu xanh còn lại (%) | Polyphenol còn lại (%) — A | 4,0 | 32 | 88; B | 5,0 | 58 | 90; C | 7,5 | 91 | 89; D | 9,0 | 94 | 72.]\n[Hình 1. Đồ thị hai đường theo pH (4,0; 5,0; 7,5; 9,0): tín hiệu màu xanh còn lại 32%, 58%, 91%, 94% (tăng dần); polyphenol còn lại 88%, 90%, 89%, 72% (gần ngang rồi giảm ở pH 9,0) — đúng số liệu Bảng 1.]\nĐể khảo sát sâu hơn, nhóm nghiên cứu tiến hành thí nghiệm hai nhân tố gồm pH và nhiệt độ. Một mẻ dịch chiết được chia thành bốn nhóm, sử dụng hai mức pH là 5,0 và 7,5 kết hợp với hai mức nhiệt độ là 25 °C và 80 °C. Các điều kiện còn lại được giữ giống nhau.\n[Bảng 2. Tỉ lệ tín hiệu màu xanh còn lại sau 30 phút trong thí nghiệm hai nhân tố: Nhiệt độ (°C) | pH 5,0 (%) | pH 7,5 (%) — 25 | 70 | 91; 80 | 50 | 77.]\n[Hình 2. Biểu đồ cột nhóm: tại 25 °C cột pH 5,0 = 70%, pH 7,5 = 91%; tại 80 °C cột pH 5,0 = 50%, pH 7,5 = 77% — đúng số liệu Bảng 2.]\nTại mỗi mức nhiệt độ, lợi thế giữ màu của pH 7,5 so với pH 5,0 được xác định bằng hiệu giữa hai tỉ lệ tín hiệu màu xanh còn lại, tính theo điểm phần trăm. Nếu lợi thế này thay đổi giữa hai mức nhiệt độ, dữ liệu có thể gợi ý sự tương tác giữa pH và nhiệt độ.\nMỗi giá trị phần trăm trong các bảng có sai số tuyệt đối không vượt quá 2 điểm phần trăm. Các sai số có thể thay đổi độc lập và không được mặc nhiên coi là tự triệt tiêu. Đối với bài toán tính nồng độ ion H+, sử dụng mô hình dung dịch lí tưởng với [H+] = 10⁻ᵖᴴ mol/L. Toàn bộ số liệu trong các bảng, biểu đồ, ngưỡng lựa chọn và tình huống tính toán là giả định của ILP, không phải kết quả thực nghiệm của bài báo.\nNguồn tham khảo: Tia Sáng: “Công nghệ sản xuất trà lá tre mới” (05/07/2023), https://tiasang.com.vn/cong-nghe-san-xuat-tra-la-tre-moi-4967944.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Từ 2 đến 10 điểm phần trăm; chắc chắn có tương tác dương."
+    },
+    {
+     "label": "B",
+     "text": "Từ −2 đến 14 điểm phần trăm; chưa thể khẳng định chắc chắn có tương tác dương."
+    },
+    {
+     "label": "C",
+     "text": "Từ −14 đến 2 điểm phần trăm; chắc chắn có tương tác âm."
+    },
+    {
+     "label": "D",
+     "text": "Từ 23 đến 31 điểm phần trăm; chắc chắn có tương tác dương."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo phương trình hóa học tổng hợp ammonia trong ngữ liệu, để phản ứng hết 1 mol N2 theo đúng tỉ lệ phương trình cần bao nhiêu mol H2?",
+   "code": "DRIVE50DE04KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP AMMONIA VÀ THÍ NGHIỆM CÂN BẰNG HÓA HỌC\nBài báo “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” trên Tia Sáng trình bày quá trình phát triển công nghệ chuyển nitrogen và hydrogen thành ammonia. Ammonia là nguyên liệu quan trọng trong công nghiệp sản xuất phân đạm và nhiều hóa chất khác. Để nâng cao hiệu quả sản xuất, các nhà nghiên cứu phải cân nhắc đồng thời đặc điểm cân bằng hóa học, tốc độ phản ứng, áp suất, nhiệt độ và chất xúc tác. Một điều kiện thuận lợi về mặt cân bằng hóa học chưa chắc mang lại năng suất sản xuất cao nhất trong một khoảng thời gian ngắn.\nTrong mô hình hóa học phổ thông, phản ứng tổng hợp ammonia được biểu diễn bằng phương trình N2(g) + 3H2(g) ⇌ 2NH3(g). Phản ứng thuận là phản ứng tỏa nhiệt, có biến thiên enthalpy phản ứng nhỏ hơn 0. Số mol khí giảm từ bốn xuống hai theo hệ số tỉ lượng của phương trình khi phản ứng diễn ra theo chiều thuận.\nTheo nguyên lí chuyển dịch cân bằng, khi giảm thể tích của hệ ở nhiệt độ không đổi làm tăng áp suất, cân bằng có xu hướng chuyển dịch theo chiều tạo NH3. Khi tăng nhiệt độ, cân bằng có xu hướng chuyển dịch theo chiều thu nhiệt, tức chiều phân hủy NH3. Chất xúc tác Fe giúp hệ tiến đến trạng thái cân bằng nhanh hơn nhưng không làm thay đổi hằng số cân bằng tại một nhiệt độ xác định.\nMột nhóm học sinh xây dựng năm thí nghiệm mô phỏng trong các bình có cùng lượng khí ban đầu và tỉ lệ mol N2 : H2 = 1 : 3. Các bình được duy trì trong 30 phút, chỉ thay đổi nhiệt độ, áp suất và sự có mặt của chất xúc tác theo Bảng 3. Đại lượng đo được là phần trăm số mol N2 ban đầu đã phản ứng sau 30 phút. Vì chưa xác định hệ đã đạt trạng thái cân bằng hay chưa, không thể sử dụng trực tiếp các số liệu này để kết luận về hiệu suất cân bằng hoặc hằng số cân bằng.\n[Bảng 3. Mức chuyển hóa N2 sau 30 phút trong năm thí nghiệm mô phỏng: Thí nghiệm | Nhiệt độ (°C) | Áp suất (atm) | Chất xúc tác | N2 đã phản ứng (%) — A | 400 | 100 | Fe | 18; B | 400 | 200 | Fe | 30; C | 450 | 100 | Fe | 14; D | 450 | 200 | Fe | 25; E | 450 | 200 | Không có | 9.]\n[Hình 3. Biểu đồ cột mức chuyển hóa N2 (%): A = 18, B = 30, C = 14, D = 25, E = 9 — đúng số liệu Bảng 3.]\nNhóm nghiên cứu còn đề xuất mô hình dây chuyền gồm hai lượt phản ứng. Sau lượt thứ nhất, toàn bộ NH3 tạo thành được tách riêng. Một phần khí N2 và H2 chưa phản ứng được tuần hoàn để sử dụng trong lượt thứ hai. Người vận hành có thể bổ sung khí nguyên liệu trước khi thực hiện lượt phản ứng tiếp theo.\nKhi bổ sung riêng một khí nguyên liệu, tỉ lệ mol N2 và H2 có thể không còn bằng 1 : 3. Vì vậy, cần xác định chất giới hạn theo phương trình hóa học trước khi đánh giá tính khả thi của một mức chuyển hóa dự kiến. Giới hạn sản lượng được tính theo bảo toàn nguyên tố và hệ số tỉ lượng là giới hạn lí thuyết, không đồng nghĩa hệ phản ứng thuận nghịch thực tế chắc chắn đạt được sản lượng đó.\nCho khối lượng mol của NH3 bằng 17 g/mol. Toàn bộ số liệu trong bảng, biểu đồ và mô hình tuần hoàn nguyên liệu là giả định của ILP, không đại diện cho thông số vận hành của nhà máy sản xuất ammonia thực tế.\nNguồn tham khảo: Tia Sáng: “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” (30/04/2021), https://tiasang.com.vn/fritz-haber-va-carl-bosch-bien-khong-khi-thanh-phan-bon-5028249.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "3 mol."
+    },
+    {
+     "label": "B",
+     "text": "2 mol."
+    },
+    {
+     "label": "C",
+     "text": "1 mol."
+    },
+    {
+     "label": "D",
+     "text": "4 mol."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong thí nghiệm B ở Bảng 3, ban đầu bình phản ứng chứa 2,00 mol N2 và 6,00 mol H2. Sau 30 phút, mức chuyển hóa N2 đúng bằng giá trị danh định trong bảng. Khối lượng NH3 tạo thành bằng bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP AMMONIA VÀ THÍ NGHIỆM CÂN BẰNG HÓA HỌC\nBài báo “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” trên Tia Sáng trình bày quá trình phát triển công nghệ chuyển nitrogen và hydrogen thành ammonia. Ammonia là nguyên liệu quan trọng trong công nghiệp sản xuất phân đạm và nhiều hóa chất khác. Để nâng cao hiệu quả sản xuất, các nhà nghiên cứu phải cân nhắc đồng thời đặc điểm cân bằng hóa học, tốc độ phản ứng, áp suất, nhiệt độ và chất xúc tác. Một điều kiện thuận lợi về mặt cân bằng hóa học chưa chắc mang lại năng suất sản xuất cao nhất trong một khoảng thời gian ngắn.\nTrong mô hình hóa học phổ thông, phản ứng tổng hợp ammonia được biểu diễn bằng phương trình N2(g) + 3H2(g) ⇌ 2NH3(g). Phản ứng thuận là phản ứng tỏa nhiệt, có biến thiên enthalpy phản ứng nhỏ hơn 0. Số mol khí giảm từ bốn xuống hai theo hệ số tỉ lượng của phương trình khi phản ứng diễn ra theo chiều thuận.\nTheo nguyên lí chuyển dịch cân bằng, khi giảm thể tích của hệ ở nhiệt độ không đổi làm tăng áp suất, cân bằng có xu hướng chuyển dịch theo chiều tạo NH3. Khi tăng nhiệt độ, cân bằng có xu hướng chuyển dịch theo chiều thu nhiệt, tức chiều phân hủy NH3. Chất xúc tác Fe giúp hệ tiến đến trạng thái cân bằng nhanh hơn nhưng không làm thay đổi hằng số cân bằng tại một nhiệt độ xác định.\nMột nhóm học sinh xây dựng năm thí nghiệm mô phỏng trong các bình có cùng lượng khí ban đầu và tỉ lệ mol N2 : H2 = 1 : 3. Các bình được duy trì trong 30 phút, chỉ thay đổi nhiệt độ, áp suất và sự có mặt của chất xúc tác theo Bảng 3. Đại lượng đo được là phần trăm số mol N2 ban đầu đã phản ứng sau 30 phút. Vì chưa xác định hệ đã đạt trạng thái cân bằng hay chưa, không thể sử dụng trực tiếp các số liệu này để kết luận về hiệu suất cân bằng hoặc hằng số cân bằng.\n[Bảng 3. Mức chuyển hóa N2 sau 30 phút trong năm thí nghiệm mô phỏng: Thí nghiệm | Nhiệt độ (°C) | Áp suất (atm) | Chất xúc tác | N2 đã phản ứng (%) — A | 400 | 100 | Fe | 18; B | 400 | 200 | Fe | 30; C | 450 | 100 | Fe | 14; D | 450 | 200 | Fe | 25; E | 450 | 200 | Không có | 9.]\n[Hình 3. Biểu đồ cột mức chuyển hóa N2 (%): A = 18, B = 30, C = 14, D = 25, E = 9 — đúng số liệu Bảng 3.]\nNhóm nghiên cứu còn đề xuất mô hình dây chuyền gồm hai lượt phản ứng. Sau lượt thứ nhất, toàn bộ NH3 tạo thành được tách riêng. Một phần khí N2 và H2 chưa phản ứng được tuần hoàn để sử dụng trong lượt thứ hai. Người vận hành có thể bổ sung khí nguyên liệu trước khi thực hiện lượt phản ứng tiếp theo.\nKhi bổ sung riêng một khí nguyên liệu, tỉ lệ mol N2 và H2 có thể không còn bằng 1 : 3. Vì vậy, cần xác định chất giới hạn theo phương trình hóa học trước khi đánh giá tính khả thi của một mức chuyển hóa dự kiến. Giới hạn sản lượng được tính theo bảo toàn nguyên tố và hệ số tỉ lượng là giới hạn lí thuyết, không đồng nghĩa hệ phản ứng thuận nghịch thực tế chắc chắn đạt được sản lượng đó.\nCho khối lượng mol của NH3 bằng 17 g/mol. Toàn bộ số liệu trong bảng, biểu đồ và mô hình tuần hoàn nguyên liệu là giả định của ILP, không đại diện cho thông số vận hành của nhà máy sản xuất ammonia thực tế.\nNguồn tham khảo: Tia Sáng: “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” (30/04/2021), https://tiasang.com.vn/fritz-haber-va-carl-bosch-bien-khong-khi-thanh-phan-bon-5028249.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "10,2 g."
+    },
+    {
+     "label": "B",
+     "text": "17,0 g."
+    },
+    {
+     "label": "C",
+     "text": "20,4 g."
+    },
+    {
+     "label": "D",
+     "text": "34,0 g."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "single",
+   "text": "Xét một hệ tổng hợp NH3 đang ở trạng thái cân bằng. Nhóm nghiên cứu thực hiện riêng biệt hai thay đổi: (I) giảm thể tích của hệ ở nhiệt độ không đổi để làm tăng áp suất; (II) bổ sung chất xúc tác Fe ở cùng nhiệt độ và thể tích. Nhận định nào sau đây phân biệt đúng ảnh hưởng của hai thay đổi?",
+   "code": "DRIVE50DE04KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP AMMONIA VÀ THÍ NGHIỆM CÂN BẰNG HÓA HỌC\nBài báo “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” trên Tia Sáng trình bày quá trình phát triển công nghệ chuyển nitrogen và hydrogen thành ammonia. Ammonia là nguyên liệu quan trọng trong công nghiệp sản xuất phân đạm và nhiều hóa chất khác. Để nâng cao hiệu quả sản xuất, các nhà nghiên cứu phải cân nhắc đồng thời đặc điểm cân bằng hóa học, tốc độ phản ứng, áp suất, nhiệt độ và chất xúc tác. Một điều kiện thuận lợi về mặt cân bằng hóa học chưa chắc mang lại năng suất sản xuất cao nhất trong một khoảng thời gian ngắn.\nTrong mô hình hóa học phổ thông, phản ứng tổng hợp ammonia được biểu diễn bằng phương trình N2(g) + 3H2(g) ⇌ 2NH3(g). Phản ứng thuận là phản ứng tỏa nhiệt, có biến thiên enthalpy phản ứng nhỏ hơn 0. Số mol khí giảm từ bốn xuống hai theo hệ số tỉ lượng của phương trình khi phản ứng diễn ra theo chiều thuận.\nTheo nguyên lí chuyển dịch cân bằng, khi giảm thể tích của hệ ở nhiệt độ không đổi làm tăng áp suất, cân bằng có xu hướng chuyển dịch theo chiều tạo NH3. Khi tăng nhiệt độ, cân bằng có xu hướng chuyển dịch theo chiều thu nhiệt, tức chiều phân hủy NH3. Chất xúc tác Fe giúp hệ tiến đến trạng thái cân bằng nhanh hơn nhưng không làm thay đổi hằng số cân bằng tại một nhiệt độ xác định.\nMột nhóm học sinh xây dựng năm thí nghiệm mô phỏng trong các bình có cùng lượng khí ban đầu và tỉ lệ mol N2 : H2 = 1 : 3. Các bình được duy trì trong 30 phút, chỉ thay đổi nhiệt độ, áp suất và sự có mặt của chất xúc tác theo Bảng 3. Đại lượng đo được là phần trăm số mol N2 ban đầu đã phản ứng sau 30 phút. Vì chưa xác định hệ đã đạt trạng thái cân bằng hay chưa, không thể sử dụng trực tiếp các số liệu này để kết luận về hiệu suất cân bằng hoặc hằng số cân bằng.\n[Bảng 3. Mức chuyển hóa N2 sau 30 phút trong năm thí nghiệm mô phỏng: Thí nghiệm | Nhiệt độ (°C) | Áp suất (atm) | Chất xúc tác | N2 đã phản ứng (%) — A | 400 | 100 | Fe | 18; B | 400 | 200 | Fe | 30; C | 450 | 100 | Fe | 14; D | 450 | 200 | Fe | 25; E | 450 | 200 | Không có | 9.]\n[Hình 3. Biểu đồ cột mức chuyển hóa N2 (%): A = 18, B = 30, C = 14, D = 25, E = 9 — đúng số liệu Bảng 3.]\nNhóm nghiên cứu còn đề xuất mô hình dây chuyền gồm hai lượt phản ứng. Sau lượt thứ nhất, toàn bộ NH3 tạo thành được tách riêng. Một phần khí N2 và H2 chưa phản ứng được tuần hoàn để sử dụng trong lượt thứ hai. Người vận hành có thể bổ sung khí nguyên liệu trước khi thực hiện lượt phản ứng tiếp theo.\nKhi bổ sung riêng một khí nguyên liệu, tỉ lệ mol N2 và H2 có thể không còn bằng 1 : 3. Vì vậy, cần xác định chất giới hạn theo phương trình hóa học trước khi đánh giá tính khả thi của một mức chuyển hóa dự kiến. Giới hạn sản lượng được tính theo bảo toàn nguyên tố và hệ số tỉ lượng là giới hạn lí thuyết, không đồng nghĩa hệ phản ứng thuận nghịch thực tế chắc chắn đạt được sản lượng đó.\nCho khối lượng mol của NH3 bằng 17 g/mol. Toàn bộ số liệu trong bảng, biểu đồ và mô hình tuần hoàn nguyên liệu là giả định của ILP, không đại diện cho thông số vận hành của nhà máy sản xuất ammonia thực tế.\nNguồn tham khảo: Tia Sáng: “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” (30/04/2021), https://tiasang.com.vn/fritz-haber-va-carl-bosch-bien-khong-khi-thanh-phan-bon-5028249.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thay đổi (I) không ảnh hưởng đến cân bằng; thay đổi (II) làm tăng hằng số cân bằng."
+    },
+    {
+     "label": "B",
+     "text": "Thay đổi (I) làm cân bằng chuyển dịch theo chiều tạo N2 và H2; thay đổi (II) chỉ làm tăng tốc độ phản ứng thuận."
+    },
+    {
+     "label": "C",
+     "text": "Cả hai thay đổi đều làm tăng hằng số cân bằng của phản ứng."
+    },
+    {
+     "label": "D",
+     "text": "Thay đổi (I) làm cân bằng chuyển dịch theo chiều tạo NH3; thay đổi (II) làm tăng tốc độ đạt cân bằng khi hệ chưa cân bằng nhưng không làm thay đổi hằng số cân bằng."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Bảng 3 và Hình 3, kết luận nào sau đây được hỗ trợ trực tiếp bởi kết quả khảo sát sau 30 phút?",
+   "code": "DRIVE50DE04KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP AMMONIA VÀ THÍ NGHIỆM CÂN BẰNG HÓA HỌC\nBài báo “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” trên Tia Sáng trình bày quá trình phát triển công nghệ chuyển nitrogen và hydrogen thành ammonia. Ammonia là nguyên liệu quan trọng trong công nghiệp sản xuất phân đạm và nhiều hóa chất khác. Để nâng cao hiệu quả sản xuất, các nhà nghiên cứu phải cân nhắc đồng thời đặc điểm cân bằng hóa học, tốc độ phản ứng, áp suất, nhiệt độ và chất xúc tác. Một điều kiện thuận lợi về mặt cân bằng hóa học chưa chắc mang lại năng suất sản xuất cao nhất trong một khoảng thời gian ngắn.\nTrong mô hình hóa học phổ thông, phản ứng tổng hợp ammonia được biểu diễn bằng phương trình N2(g) + 3H2(g) ⇌ 2NH3(g). Phản ứng thuận là phản ứng tỏa nhiệt, có biến thiên enthalpy phản ứng nhỏ hơn 0. Số mol khí giảm từ bốn xuống hai theo hệ số tỉ lượng của phương trình khi phản ứng diễn ra theo chiều thuận.\nTheo nguyên lí chuyển dịch cân bằng, khi giảm thể tích của hệ ở nhiệt độ không đổi làm tăng áp suất, cân bằng có xu hướng chuyển dịch theo chiều tạo NH3. Khi tăng nhiệt độ, cân bằng có xu hướng chuyển dịch theo chiều thu nhiệt, tức chiều phân hủy NH3. Chất xúc tác Fe giúp hệ tiến đến trạng thái cân bằng nhanh hơn nhưng không làm thay đổi hằng số cân bằng tại một nhiệt độ xác định.\nMột nhóm học sinh xây dựng năm thí nghiệm mô phỏng trong các bình có cùng lượng khí ban đầu và tỉ lệ mol N2 : H2 = 1 : 3. Các bình được duy trì trong 30 phút, chỉ thay đổi nhiệt độ, áp suất và sự có mặt của chất xúc tác theo Bảng 3. Đại lượng đo được là phần trăm số mol N2 ban đầu đã phản ứng sau 30 phút. Vì chưa xác định hệ đã đạt trạng thái cân bằng hay chưa, không thể sử dụng trực tiếp các số liệu này để kết luận về hiệu suất cân bằng hoặc hằng số cân bằng.\n[Bảng 3. Mức chuyển hóa N2 sau 30 phút trong năm thí nghiệm mô phỏng: Thí nghiệm | Nhiệt độ (°C) | Áp suất (atm) | Chất xúc tác | N2 đã phản ứng (%) — A | 400 | 100 | Fe | 18; B | 400 | 200 | Fe | 30; C | 450 | 100 | Fe | 14; D | 450 | 200 | Fe | 25; E | 450 | 200 | Không có | 9.]\n[Hình 3. Biểu đồ cột mức chuyển hóa N2 (%): A = 18, B = 30, C = 14, D = 25, E = 9 — đúng số liệu Bảng 3.]\nNhóm nghiên cứu còn đề xuất mô hình dây chuyền gồm hai lượt phản ứng. Sau lượt thứ nhất, toàn bộ NH3 tạo thành được tách riêng. Một phần khí N2 và H2 chưa phản ứng được tuần hoàn để sử dụng trong lượt thứ hai. Người vận hành có thể bổ sung khí nguyên liệu trước khi thực hiện lượt phản ứng tiếp theo.\nKhi bổ sung riêng một khí nguyên liệu, tỉ lệ mol N2 và H2 có thể không còn bằng 1 : 3. Vì vậy, cần xác định chất giới hạn theo phương trình hóa học trước khi đánh giá tính khả thi của một mức chuyển hóa dự kiến. Giới hạn sản lượng được tính theo bảo toàn nguyên tố và hệ số tỉ lượng là giới hạn lí thuyết, không đồng nghĩa hệ phản ứng thuận nghịch thực tế chắc chắn đạt được sản lượng đó.\nCho khối lượng mol của NH3 bằng 17 g/mol. Toàn bộ số liệu trong bảng, biểu đồ và mô hình tuần hoàn nguyên liệu là giả định của ILP, không đại diện cho thông số vận hành của nhà máy sản xuất ammonia thực tế.\nNguồn tham khảo: Tia Sáng: “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” (30/04/2021), https://tiasang.com.vn/fritz-haber-va-carl-bosch-bien-khong-khi-thanh-phan-bon-5028249.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Ở 450 °C và 200 atm, hệ sử dụng Fe có mức chuyển hóa N2 cao hơn hệ không sử dụng Fe; dữ liệu chưa đủ để xác định hiệu suất cân bằng."
+    },
+    {
+     "label": "B",
+     "text": "Chất xúc tác Fe làm tăng hằng số cân bằng của phản ứng tổng hợp NH3 tại 450 °C."
+    },
+    {
+     "label": "C",
+     "text": "Nhiệt độ 400 °C luôn cho tốc độ phản ứng thuận lớn hơn nhiệt độ 450 °C tại mọi thời điểm."
+    },
+    {
+     "label": "D",
+     "text": "Tất cả các hệ khảo sát đều chắc chắn đạt trạng thái cân bằng sau 30 phút."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Một dây chuyền tổng hợp ammonia mô phỏng ban đầu nhận 5,00 mol N2 và 15,00 mol H2. Lượt phản ứng thứ nhất vận hành với mức chuyển hóa N2 bằng mức chuyển hóa của thí nghiệm D trong Bảng 3. Toàn bộ NH3 tạo thành được tách riêng. Chỉ 80% lượng N2 và 80% lượng H2 chưa phản ứng được tuần hoàn sang lượt thứ hai. Sau đó, bổ sung thêm 2,00 mol N2 mà không bổ sung H2. Một học sinh cho rằng lượt thứ hai có thể chuyển hóa 80% lượng N2 đi vào. Xét giới hạn lí thuyết theo phương trình hóa học và giả sử lượng H2 ở lượt thứ hai có thể phản ứng hết, nhận định nào sau đây đúng?",
+   "code": "DRIVE50DE04KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — TỔNG HỢP AMMONIA VÀ THÍ NGHIỆM CÂN BẰNG HÓA HỌC\nBài báo “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” trên Tia Sáng trình bày quá trình phát triển công nghệ chuyển nitrogen và hydrogen thành ammonia. Ammonia là nguyên liệu quan trọng trong công nghiệp sản xuất phân đạm và nhiều hóa chất khác. Để nâng cao hiệu quả sản xuất, các nhà nghiên cứu phải cân nhắc đồng thời đặc điểm cân bằng hóa học, tốc độ phản ứng, áp suất, nhiệt độ và chất xúc tác. Một điều kiện thuận lợi về mặt cân bằng hóa học chưa chắc mang lại năng suất sản xuất cao nhất trong một khoảng thời gian ngắn.\nTrong mô hình hóa học phổ thông, phản ứng tổng hợp ammonia được biểu diễn bằng phương trình N2(g) + 3H2(g) ⇌ 2NH3(g). Phản ứng thuận là phản ứng tỏa nhiệt, có biến thiên enthalpy phản ứng nhỏ hơn 0. Số mol khí giảm từ bốn xuống hai theo hệ số tỉ lượng của phương trình khi phản ứng diễn ra theo chiều thuận.\nTheo nguyên lí chuyển dịch cân bằng, khi giảm thể tích của hệ ở nhiệt độ không đổi làm tăng áp suất, cân bằng có xu hướng chuyển dịch theo chiều tạo NH3. Khi tăng nhiệt độ, cân bằng có xu hướng chuyển dịch theo chiều thu nhiệt, tức chiều phân hủy NH3. Chất xúc tác Fe giúp hệ tiến đến trạng thái cân bằng nhanh hơn nhưng không làm thay đổi hằng số cân bằng tại một nhiệt độ xác định.\nMột nhóm học sinh xây dựng năm thí nghiệm mô phỏng trong các bình có cùng lượng khí ban đầu và tỉ lệ mol N2 : H2 = 1 : 3. Các bình được duy trì trong 30 phút, chỉ thay đổi nhiệt độ, áp suất và sự có mặt của chất xúc tác theo Bảng 3. Đại lượng đo được là phần trăm số mol N2 ban đầu đã phản ứng sau 30 phút. Vì chưa xác định hệ đã đạt trạng thái cân bằng hay chưa, không thể sử dụng trực tiếp các số liệu này để kết luận về hiệu suất cân bằng hoặc hằng số cân bằng.\n[Bảng 3. Mức chuyển hóa N2 sau 30 phút trong năm thí nghiệm mô phỏng: Thí nghiệm | Nhiệt độ (°C) | Áp suất (atm) | Chất xúc tác | N2 đã phản ứng (%) — A | 400 | 100 | Fe | 18; B | 400 | 200 | Fe | 30; C | 450 | 100 | Fe | 14; D | 450 | 200 | Fe | 25; E | 450 | 200 | Không có | 9.]\n[Hình 3. Biểu đồ cột mức chuyển hóa N2 (%): A = 18, B = 30, C = 14, D = 25, E = 9 — đúng số liệu Bảng 3.]\nNhóm nghiên cứu còn đề xuất mô hình dây chuyền gồm hai lượt phản ứng. Sau lượt thứ nhất, toàn bộ NH3 tạo thành được tách riêng. Một phần khí N2 và H2 chưa phản ứng được tuần hoàn để sử dụng trong lượt thứ hai. Người vận hành có thể bổ sung khí nguyên liệu trước khi thực hiện lượt phản ứng tiếp theo.\nKhi bổ sung riêng một khí nguyên liệu, tỉ lệ mol N2 và H2 có thể không còn bằng 1 : 3. Vì vậy, cần xác định chất giới hạn theo phương trình hóa học trước khi đánh giá tính khả thi của một mức chuyển hóa dự kiến. Giới hạn sản lượng được tính theo bảo toàn nguyên tố và hệ số tỉ lượng là giới hạn lí thuyết, không đồng nghĩa hệ phản ứng thuận nghịch thực tế chắc chắn đạt được sản lượng đó.\nCho khối lượng mol của NH3 bằng 17 g/mol. Toàn bộ số liệu trong bảng, biểu đồ và mô hình tuần hoàn nguyên liệu là giả định của ILP, không đại diện cho thông số vận hành của nhà máy sản xuất ammonia thực tế.\nNguồn tham khảo: Tia Sáng: “Fritz Haber và Carl Bosch: Biến không khí thành phân bón” (30/04/2021), https://tiasang.com.vn/fritz-haber-va-carl-bosch-bien-khong-khi-thanh-phan-bon-5028249.html. Ngữ liệu được biên soạn lại; số liệu trong bảng, biểu đồ và mô hình tính toán là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tuyên bố khả thi; tổng lượng NH3 tối đa thu được sau hai lượt là 10,50 mol."
+    },
+    {
+     "label": "B",
+     "text": "Tuyên bố không khả thi do thiếu H2; tổng lượng NH3 tối đa thu được sau hai lượt là 8,50 mol."
+    },
+    {
+     "label": "C",
+     "text": "Tuyên bố không khả thi do chất xúc tác làm giảm hằng số cân bằng; tổng lượng NH3 tối đa thu được là 8,50 mol."
+    },
+    {
+     "label": "D",
+     "text": "Tuyên bố không khả thi do thiếu H2; tổng lượng NH3 tối đa thu được sau hai lượt là 6,00 mol."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Để khảo sát riêng ảnh hưởng của việc bổ sung H2O2 đến hiệu quả xử lý nước thải khi giữ liều chiếu EB bằng 5 kGy, nhóm nghiên cứu cần so sánh trực tiếp hai điều kiện nào trong Bảng 4?",
+   "code": "DRIVE50DE04KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — OXI HÓA CHẤT MÀU TRONG NƯỚC THẢI DỆT NHUỘM\nNước thải ngành dệt nhuộm có thể chứa nhiều hợp chất hữu cơ tạo màu và các chất ô nhiễm khó phân hủy. Một bài báo trên Tia Sáng giới thiệu nghiên cứu xử lý nước thải dệt nhuộm bằng chùm tia điện tử (EB), trong đó sự kết hợp với hydrogen peroxide (H2O2) có thể nâng cao hiệu quả loại màu. Đây là một ứng dụng của các quá trình oxi hóa trong công nghệ xử lý nước thải công nghiệp.\nChùm tia điện tử có thể thúc đẩy sự hình thành các tiểu phân hoạt động mạnh trong môi trường nước, góp phần oxi hóa các hợp chất hữu cơ. Việc bổ sung H2O2 có thể làm thay đổi các quá trình hóa học xảy ra trong hệ. Tuy nhiên, mức độ cải thiện hiệu quả xử lý còn phụ thuộc vào liều chiếu, nồng độ H2O2 và đặc điểm thành phần nước thải.\nTrong nghiên cứu mô phỏng, một loại nước thải được chia thành các mẫu có cùng thể tích, nồng độ chất màu ban đầu, COD ban đầu và thời gian đánh giá. Nhóm nghiên cứu thay đổi hai yếu tố: liều chiếu EB bằng 0, 5 hoặc 10 kGy và nồng độ H2O2 bổ sung bằng 0 hoặc 2,0 mmol/L.\nHai chỉ tiêu được sử dụng để đánh giá hiệu quả xử lý gồm độ loại màu và mức giảm COD. Độ loại màu biểu thị phần trăm tín hiệu màu bị giảm so với ban đầu. COD là nhu cầu oxi hóa học, thường được biểu diễn bằng mg O2/L, phản ánh lượng oxygen tương đương cần thiết để oxi hóa các chất có thể bị oxi hóa trong mẫu. Mức giảm COD cao cho thấy nhu cầu oxi hóa học giảm đáng kể, nhưng không trực tiếp chứng minh toàn bộ chất hữu cơ đã bị phân hủy hoàn toàn hoặc nước đã đạt tiêu chuẩn xả thải.\nHai học sinh đưa ra những cách giải thích khác nhau. Quan điểm X cho rằng chỉ liều chiếu EB quyết định hiệu quả xử lý; khi giữ liều chiếu không đổi, việc bổ sung H2O2 không làm thay đổi kết quả. Quan điểm Y cho rằng H2O2 có thể ảnh hưởng đến hiệu quả xử lý ngay cả khi giữ nguyên liều chiếu EB; đồng thời cần đánh giá riêng chỉ tiêu màu và COD trước khi đưa ra kết luận.\n[Bảng 4. Hiệu quả xử lý nước thải trong sáu điều kiện mô phỏng: Điều kiện | EB (kGy) | H2O2 (mmol/L) | Độ loại màu (%) | Mức giảm COD (%) — A | 0 | 0 | 0 | 0; B | 0 | 2,0 | 8 | 4; C | 5 | 0 | 46 | 20; D | 5 | 2,0 | 85 | 50; E | 10 | 0 | 75 | 40; F | 10 | 2,0 | 96 | 70.]\n[Hình 4. Biểu đồ cột nhóm sáu điều kiện A–F, mỗi điều kiện hai cột độ loại màu/mức giảm COD (%): A 0/0, B 8/4, C 46/20, D 85/50, E 75/40, F 96/70 — đúng số liệu Bảng 4.]\nTại mỗi mức liều chiếu EB, hiệu ứng của H2O2 đối với một chỉ tiêu được xác định bằng hiệu giữa giá trị của mẫu bổ sung H2O2 và giá trị của mẫu không bổ sung H2O2, tính theo điểm phần trăm. Hiệu ứng tương tác giữa EB và H2O2 khi tăng liều chiếu được xác định bằng độ thay đổi hiệu ứng của H2O2 giữa hai mức liều chiếu tương ứng.\nTrong mô hình tính toán, nếu một mẫu có COD ban đầu bằng C0 và mức giảm COD bằng H%, COD còn lại sau xử lý được tính bằng C = C0 × (1 − H/100). Đối với tín hiệu màu, sử dụng công thức tương tự để xác định tỉ lệ tín hiệu màu còn lại so với ban đầu.\nNhóm nghiên cứu quy ước một phương án xử lý đạt yêu cầu chất lượng nếu độ loại màu không nhỏ hơn 80% và mức giảm COD không nhỏ hơn 45%. Chi phí quy đổi của mỗi phương án được tính bằng K = 2 × D + 3 × c, trong đó D là giá trị liều chiếu EB tính bằng kGy, c là giá trị nồng độ H2O2 bổ sung tính bằng mmol/L và K là số điểm chi phí.\nKhi xét sai số, giá trị thực tế của mỗi chỉ tiêu có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 6 điểm phần trăm, nhưng luôn nằm trong khoảng từ 0% đến 100%. Các sai số được xét độc lập. Liều chiếu EB, nồng độ H2O2 bổ sung và các hệ số chi phí được coi là chính xác.\nĐể đánh giá khả năng phối hợp các điều kiện xử lý, nhóm xây dựng thêm mô hình hai công đoạn nối tiếp. Giả sử tại mỗi công đoạn, độ loại màu và mức giảm COD được áp dụng trực tiếp trên tín hiệu màu và COD có mặt ở đầu công đoạn đó. Chi phí tổng cộng bằng tổng chi phí quy đổi của hai công đoạn. Giả thiết này chỉ phục vụ bài toán mô phỏng, không khẳng định các hiệu suất thực nghiệm được bảo toàn khi xử lý nước thải nhiều lần.\nToàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí, giới hạn đánh giá và mô hình xử lý nối tiếp là giả định của ILP, không phải số liệu thực nghiệm của bài báo, giá thành thực tế hoặc quy chuẩn xả thải.\nNguồn tham khảo: Tia Sáng: “Phương pháp chiếu xạ chùm tia điện tử trong xử lý nước thải dệt nhuộm” (21/09/2019), https://tiasang.com.vn/phuong-phap-chieu-xa-chum-tia-dien-tu-trong-xu-ly-nuoc-thai-det-nhuom-5014981.html. Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và mô hình xử lý là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "A và E."
+    },
+    {
+     "label": "B",
+     "text": "D và F."
+    },
+    {
+     "label": "C",
+     "text": "B và E."
+    },
+    {
+     "label": "D",
+     "text": "C và D."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Một mẫu nước thải có COD ban đầu bằng 200 mg O2/L được xử lý theo điều kiện E trong Bảng 4. Bỏ qua sai số phép đo và coi thể tích nước không đổi. COD còn lại sau xử lý bằng bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — OXI HÓA CHẤT MÀU TRONG NƯỚC THẢI DỆT NHUỘM\nNước thải ngành dệt nhuộm có thể chứa nhiều hợp chất hữu cơ tạo màu và các chất ô nhiễm khó phân hủy. Một bài báo trên Tia Sáng giới thiệu nghiên cứu xử lý nước thải dệt nhuộm bằng chùm tia điện tử (EB), trong đó sự kết hợp với hydrogen peroxide (H2O2) có thể nâng cao hiệu quả loại màu. Đây là một ứng dụng của các quá trình oxi hóa trong công nghệ xử lý nước thải công nghiệp.\nChùm tia điện tử có thể thúc đẩy sự hình thành các tiểu phân hoạt động mạnh trong môi trường nước, góp phần oxi hóa các hợp chất hữu cơ. Việc bổ sung H2O2 có thể làm thay đổi các quá trình hóa học xảy ra trong hệ. Tuy nhiên, mức độ cải thiện hiệu quả xử lý còn phụ thuộc vào liều chiếu, nồng độ H2O2 và đặc điểm thành phần nước thải.\nTrong nghiên cứu mô phỏng, một loại nước thải được chia thành các mẫu có cùng thể tích, nồng độ chất màu ban đầu, COD ban đầu và thời gian đánh giá. Nhóm nghiên cứu thay đổi hai yếu tố: liều chiếu EB bằng 0, 5 hoặc 10 kGy và nồng độ H2O2 bổ sung bằng 0 hoặc 2,0 mmol/L.\nHai chỉ tiêu được sử dụng để đánh giá hiệu quả xử lý gồm độ loại màu và mức giảm COD. Độ loại màu biểu thị phần trăm tín hiệu màu bị giảm so với ban đầu. COD là nhu cầu oxi hóa học, thường được biểu diễn bằng mg O2/L, phản ánh lượng oxygen tương đương cần thiết để oxi hóa các chất có thể bị oxi hóa trong mẫu. Mức giảm COD cao cho thấy nhu cầu oxi hóa học giảm đáng kể, nhưng không trực tiếp chứng minh toàn bộ chất hữu cơ đã bị phân hủy hoàn toàn hoặc nước đã đạt tiêu chuẩn xả thải.\nHai học sinh đưa ra những cách giải thích khác nhau. Quan điểm X cho rằng chỉ liều chiếu EB quyết định hiệu quả xử lý; khi giữ liều chiếu không đổi, việc bổ sung H2O2 không làm thay đổi kết quả. Quan điểm Y cho rằng H2O2 có thể ảnh hưởng đến hiệu quả xử lý ngay cả khi giữ nguyên liều chiếu EB; đồng thời cần đánh giá riêng chỉ tiêu màu và COD trước khi đưa ra kết luận.\n[Bảng 4. Hiệu quả xử lý nước thải trong sáu điều kiện mô phỏng: Điều kiện | EB (kGy) | H2O2 (mmol/L) | Độ loại màu (%) | Mức giảm COD (%) — A | 0 | 0 | 0 | 0; B | 0 | 2,0 | 8 | 4; C | 5 | 0 | 46 | 20; D | 5 | 2,0 | 85 | 50; E | 10 | 0 | 75 | 40; F | 10 | 2,0 | 96 | 70.]\n[Hình 4. Biểu đồ cột nhóm sáu điều kiện A–F, mỗi điều kiện hai cột độ loại màu/mức giảm COD (%): A 0/0, B 8/4, C 46/20, D 85/50, E 75/40, F 96/70 — đúng số liệu Bảng 4.]\nTại mỗi mức liều chiếu EB, hiệu ứng của H2O2 đối với một chỉ tiêu được xác định bằng hiệu giữa giá trị của mẫu bổ sung H2O2 và giá trị của mẫu không bổ sung H2O2, tính theo điểm phần trăm. Hiệu ứng tương tác giữa EB và H2O2 khi tăng liều chiếu được xác định bằng độ thay đổi hiệu ứng của H2O2 giữa hai mức liều chiếu tương ứng.\nTrong mô hình tính toán, nếu một mẫu có COD ban đầu bằng C0 và mức giảm COD bằng H%, COD còn lại sau xử lý được tính bằng C = C0 × (1 − H/100). Đối với tín hiệu màu, sử dụng công thức tương tự để xác định tỉ lệ tín hiệu màu còn lại so với ban đầu.\nNhóm nghiên cứu quy ước một phương án xử lý đạt yêu cầu chất lượng nếu độ loại màu không nhỏ hơn 80% và mức giảm COD không nhỏ hơn 45%. Chi phí quy đổi của mỗi phương án được tính bằng K = 2 × D + 3 × c, trong đó D là giá trị liều chiếu EB tính bằng kGy, c là giá trị nồng độ H2O2 bổ sung tính bằng mmol/L và K là số điểm chi phí.\nKhi xét sai số, giá trị thực tế của mỗi chỉ tiêu có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 6 điểm phần trăm, nhưng luôn nằm trong khoảng từ 0% đến 100%. Các sai số được xét độc lập. Liều chiếu EB, nồng độ H2O2 bổ sung và các hệ số chi phí được coi là chính xác.\nĐể đánh giá khả năng phối hợp các điều kiện xử lý, nhóm xây dựng thêm mô hình hai công đoạn nối tiếp. Giả sử tại mỗi công đoạn, độ loại màu và mức giảm COD được áp dụng trực tiếp trên tín hiệu màu và COD có mặt ở đầu công đoạn đó. Chi phí tổng cộng bằng tổng chi phí quy đổi của hai công đoạn. Giả thiết này chỉ phục vụ bài toán mô phỏng, không khẳng định các hiệu suất thực nghiệm được bảo toàn khi xử lý nước thải nhiều lần.\nToàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí, giới hạn đánh giá và mô hình xử lý nối tiếp là giả định của ILP, không phải số liệu thực nghiệm của bài báo, giá thành thực tế hoặc quy chuẩn xả thải.\nNguồn tham khảo: Tia Sáng: “Phương pháp chiếu xạ chùm tia điện tử trong xử lý nước thải dệt nhuộm” (21/09/2019), https://tiasang.com.vn/phuong-phap-chieu-xa-chum-tia-dien-tu-trong-xu-ly-nuoc-thai-det-nhuom-5014981.html. Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và mô hình xử lý là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "40 mg O2/L."
+    },
+    {
+     "label": "B",
+     "text": "80 mg O2/L."
+    },
+    {
+     "label": "C",
+     "text": "120 mg O2/L."
+    },
+    {
+     "label": "D",
+     "text": "160 mg O2/L."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "tf",
+   "text": "Một nhóm nghiên cứu sử dụng Bảng 4 và Hình 4 để đánh giá sự tương tác giữa liều chiếu EB và H2O2, đồng thời kiểm tra khả năng bác bỏ quan điểm X. Giả sử mỗi giá trị phần trăm có sai số tuyệt đối không vượt quá 6 điểm phần trăm theo quy định trong ngữ liệu. Khi tính hiệu ứng tương tác, sử dụng độ thay đổi hiệu ứng của H2O2 khi tăng liều chiếu EB từ 5 kGy lên 10 kGy. Hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE04KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — OXI HÓA CHẤT MÀU TRONG NƯỚC THẢI DỆT NHUỘM\nNước thải ngành dệt nhuộm có thể chứa nhiều hợp chất hữu cơ tạo màu và các chất ô nhiễm khó phân hủy. Một bài báo trên Tia Sáng giới thiệu nghiên cứu xử lý nước thải dệt nhuộm bằng chùm tia điện tử (EB), trong đó sự kết hợp với hydrogen peroxide (H2O2) có thể nâng cao hiệu quả loại màu. Đây là một ứng dụng của các quá trình oxi hóa trong công nghệ xử lý nước thải công nghiệp.\nChùm tia điện tử có thể thúc đẩy sự hình thành các tiểu phân hoạt động mạnh trong môi trường nước, góp phần oxi hóa các hợp chất hữu cơ. Việc bổ sung H2O2 có thể làm thay đổi các quá trình hóa học xảy ra trong hệ. Tuy nhiên, mức độ cải thiện hiệu quả xử lý còn phụ thuộc vào liều chiếu, nồng độ H2O2 và đặc điểm thành phần nước thải.\nTrong nghiên cứu mô phỏng, một loại nước thải được chia thành các mẫu có cùng thể tích, nồng độ chất màu ban đầu, COD ban đầu và thời gian đánh giá. Nhóm nghiên cứu thay đổi hai yếu tố: liều chiếu EB bằng 0, 5 hoặc 10 kGy và nồng độ H2O2 bổ sung bằng 0 hoặc 2,0 mmol/L.\nHai chỉ tiêu được sử dụng để đánh giá hiệu quả xử lý gồm độ loại màu và mức giảm COD. Độ loại màu biểu thị phần trăm tín hiệu màu bị giảm so với ban đầu. COD là nhu cầu oxi hóa học, thường được biểu diễn bằng mg O2/L, phản ánh lượng oxygen tương đương cần thiết để oxi hóa các chất có thể bị oxi hóa trong mẫu. Mức giảm COD cao cho thấy nhu cầu oxi hóa học giảm đáng kể, nhưng không trực tiếp chứng minh toàn bộ chất hữu cơ đã bị phân hủy hoàn toàn hoặc nước đã đạt tiêu chuẩn xả thải.\nHai học sinh đưa ra những cách giải thích khác nhau. Quan điểm X cho rằng chỉ liều chiếu EB quyết định hiệu quả xử lý; khi giữ liều chiếu không đổi, việc bổ sung H2O2 không làm thay đổi kết quả. Quan điểm Y cho rằng H2O2 có thể ảnh hưởng đến hiệu quả xử lý ngay cả khi giữ nguyên liều chiếu EB; đồng thời cần đánh giá riêng chỉ tiêu màu và COD trước khi đưa ra kết luận.\n[Bảng 4. Hiệu quả xử lý nước thải trong sáu điều kiện mô phỏng: Điều kiện | EB (kGy) | H2O2 (mmol/L) | Độ loại màu (%) | Mức giảm COD (%) — A | 0 | 0 | 0 | 0; B | 0 | 2,0 | 8 | 4; C | 5 | 0 | 46 | 20; D | 5 | 2,0 | 85 | 50; E | 10 | 0 | 75 | 40; F | 10 | 2,0 | 96 | 70.]\n[Hình 4. Biểu đồ cột nhóm sáu điều kiện A–F, mỗi điều kiện hai cột độ loại màu/mức giảm COD (%): A 0/0, B 8/4, C 46/20, D 85/50, E 75/40, F 96/70 — đúng số liệu Bảng 4.]\nTại mỗi mức liều chiếu EB, hiệu ứng của H2O2 đối với một chỉ tiêu được xác định bằng hiệu giữa giá trị của mẫu bổ sung H2O2 và giá trị của mẫu không bổ sung H2O2, tính theo điểm phần trăm. Hiệu ứng tương tác giữa EB và H2O2 khi tăng liều chiếu được xác định bằng độ thay đổi hiệu ứng của H2O2 giữa hai mức liều chiếu tương ứng.\nTrong mô hình tính toán, nếu một mẫu có COD ban đầu bằng C0 và mức giảm COD bằng H%, COD còn lại sau xử lý được tính bằng C = C0 × (1 − H/100). Đối với tín hiệu màu, sử dụng công thức tương tự để xác định tỉ lệ tín hiệu màu còn lại so với ban đầu.\nNhóm nghiên cứu quy ước một phương án xử lý đạt yêu cầu chất lượng nếu độ loại màu không nhỏ hơn 80% và mức giảm COD không nhỏ hơn 45%. Chi phí quy đổi của mỗi phương án được tính bằng K = 2 × D + 3 × c, trong đó D là giá trị liều chiếu EB tính bằng kGy, c là giá trị nồng độ H2O2 bổ sung tính bằng mmol/L và K là số điểm chi phí.\nKhi xét sai số, giá trị thực tế của mỗi chỉ tiêu có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 6 điểm phần trăm, nhưng luôn nằm trong khoảng từ 0% đến 100%. Các sai số được xét độc lập. Liều chiếu EB, nồng độ H2O2 bổ sung và các hệ số chi phí được coi là chính xác.\nĐể đánh giá khả năng phối hợp các điều kiện xử lý, nhóm xây dựng thêm mô hình hai công đoạn nối tiếp. Giả sử tại mỗi công đoạn, độ loại màu và mức giảm COD được áp dụng trực tiếp trên tín hiệu màu và COD có mặt ở đầu công đoạn đó. Chi phí tổng cộng bằng tổng chi phí quy đổi của hai công đoạn. Giả thiết này chỉ phục vụ bài toán mô phỏng, không khẳng định các hiệu suất thực nghiệm được bảo toàn khi xử lý nước thải nhiều lần.\nToàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí, giới hạn đánh giá và mô hình xử lý nối tiếp là giả định của ILP, không phải số liệu thực nghiệm của bài báo, giá thành thực tế hoặc quy chuẩn xả thải.\nNguồn tham khảo: Tia Sáng: “Phương pháp chiếu xạ chùm tia điện tử trong xử lý nước thải dệt nhuộm” (21/09/2019), https://tiasang.com.vn/phuong-phap-chieu-xa-chum-tia-dien-tu-trong-xu-ly-nuoc-thai-det-nhuom-5014981.html. Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và mô hình xử lý là giả định của ILP.",
+   "statements": [
+    "a) Theo giá trị danh định, hiệu ứng tương tác giữa EB và H2O2 đối với độ loại màu bằng −18 điểm phần trăm, còn đối với mức giảm COD bằng 0 điểm phần trăm.",
+    "b) Khi xét toàn bộ sai số cho phép, hiệu ứng tương tác đối với độ loại màu chắc chắn mang giá trị âm.",
+    "c) Khi xét sai số, kết quả tại liều chiếu 5 kGy vẫn bảo đảm việc bổ sung H2O2 làm tăng mức giảm COD ít nhất 18 điểm phần trăm, cung cấp bằng chứng không phù hợp với quan điểm X.",
+    "d) Một mẫu có COD ban đầu bằng 200 mg O2/L được xử lý theo điều kiện F. Khi xét sai số bất lợi nhất, COD còn lại chắc chắn không vượt quá 60 mg O2/L."
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "drag",
+   "text": "Một cơ sở xử lý thử nghiệm sử dụng hai công đoạn nối tiếp đối với một mẫu nước thải có COD ban đầu bằng 250 mg O2/L và tín hiệu màu ban đầu được quy ước bằng 100 đơn vị. Công đoạn thứ nhất sử dụng điều kiện C, công đoạn thứ hai sử dụng điều kiện D trong Bảng 4. Mỗi chỉ tiêu có thể sai lệch tối đa 6 điểm phần trăm theo chiều bất lợi. Giả sử hiệu suất của mỗi công đoạn được áp dụng trên tín hiệu màu và COD còn lại ở đầu công đoạn đó, theo mô hình nối tiếp trong ngữ liệu. Hãy kéo các thẻ giá trị số thích hợp vào ba chỗ trống để hoàn thiện kết quả đánh giá trong trường hợp bất lợi nhất. Mỗi thẻ được sử dụng tối đa một lần và có một thẻ nhiễu không được sử dụng.\n(1) Độ loại màu chung nhỏ nhất sau hai công đoạn: [[1]]\n(2) COD lớn nhất còn lại sau hai công đoạn: [[2]]\n(3) Tổng chi phí quy đổi của hai công đoạn: [[3]]",
+   "code": "DRIVE50DE04KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — OXI HÓA CHẤT MÀU TRONG NƯỚC THẢI DỆT NHUỘM\nNước thải ngành dệt nhuộm có thể chứa nhiều hợp chất hữu cơ tạo màu và các chất ô nhiễm khó phân hủy. Một bài báo trên Tia Sáng giới thiệu nghiên cứu xử lý nước thải dệt nhuộm bằng chùm tia điện tử (EB), trong đó sự kết hợp với hydrogen peroxide (H2O2) có thể nâng cao hiệu quả loại màu. Đây là một ứng dụng của các quá trình oxi hóa trong công nghệ xử lý nước thải công nghiệp.\nChùm tia điện tử có thể thúc đẩy sự hình thành các tiểu phân hoạt động mạnh trong môi trường nước, góp phần oxi hóa các hợp chất hữu cơ. Việc bổ sung H2O2 có thể làm thay đổi các quá trình hóa học xảy ra trong hệ. Tuy nhiên, mức độ cải thiện hiệu quả xử lý còn phụ thuộc vào liều chiếu, nồng độ H2O2 và đặc điểm thành phần nước thải.\nTrong nghiên cứu mô phỏng, một loại nước thải được chia thành các mẫu có cùng thể tích, nồng độ chất màu ban đầu, COD ban đầu và thời gian đánh giá. Nhóm nghiên cứu thay đổi hai yếu tố: liều chiếu EB bằng 0, 5 hoặc 10 kGy và nồng độ H2O2 bổ sung bằng 0 hoặc 2,0 mmol/L.\nHai chỉ tiêu được sử dụng để đánh giá hiệu quả xử lý gồm độ loại màu và mức giảm COD. Độ loại màu biểu thị phần trăm tín hiệu màu bị giảm so với ban đầu. COD là nhu cầu oxi hóa học, thường được biểu diễn bằng mg O2/L, phản ánh lượng oxygen tương đương cần thiết để oxi hóa các chất có thể bị oxi hóa trong mẫu. Mức giảm COD cao cho thấy nhu cầu oxi hóa học giảm đáng kể, nhưng không trực tiếp chứng minh toàn bộ chất hữu cơ đã bị phân hủy hoàn toàn hoặc nước đã đạt tiêu chuẩn xả thải.\nHai học sinh đưa ra những cách giải thích khác nhau. Quan điểm X cho rằng chỉ liều chiếu EB quyết định hiệu quả xử lý; khi giữ liều chiếu không đổi, việc bổ sung H2O2 không làm thay đổi kết quả. Quan điểm Y cho rằng H2O2 có thể ảnh hưởng đến hiệu quả xử lý ngay cả khi giữ nguyên liều chiếu EB; đồng thời cần đánh giá riêng chỉ tiêu màu và COD trước khi đưa ra kết luận.\n[Bảng 4. Hiệu quả xử lý nước thải trong sáu điều kiện mô phỏng: Điều kiện | EB (kGy) | H2O2 (mmol/L) | Độ loại màu (%) | Mức giảm COD (%) — A | 0 | 0 | 0 | 0; B | 0 | 2,0 | 8 | 4; C | 5 | 0 | 46 | 20; D | 5 | 2,0 | 85 | 50; E | 10 | 0 | 75 | 40; F | 10 | 2,0 | 96 | 70.]\n[Hình 4. Biểu đồ cột nhóm sáu điều kiện A–F, mỗi điều kiện hai cột độ loại màu/mức giảm COD (%): A 0/0, B 8/4, C 46/20, D 85/50, E 75/40, F 96/70 — đúng số liệu Bảng 4.]\nTại mỗi mức liều chiếu EB, hiệu ứng của H2O2 đối với một chỉ tiêu được xác định bằng hiệu giữa giá trị của mẫu bổ sung H2O2 và giá trị của mẫu không bổ sung H2O2, tính theo điểm phần trăm. Hiệu ứng tương tác giữa EB và H2O2 khi tăng liều chiếu được xác định bằng độ thay đổi hiệu ứng của H2O2 giữa hai mức liều chiếu tương ứng.\nTrong mô hình tính toán, nếu một mẫu có COD ban đầu bằng C0 và mức giảm COD bằng H%, COD còn lại sau xử lý được tính bằng C = C0 × (1 − H/100). Đối với tín hiệu màu, sử dụng công thức tương tự để xác định tỉ lệ tín hiệu màu còn lại so với ban đầu.\nNhóm nghiên cứu quy ước một phương án xử lý đạt yêu cầu chất lượng nếu độ loại màu không nhỏ hơn 80% và mức giảm COD không nhỏ hơn 45%. Chi phí quy đổi của mỗi phương án được tính bằng K = 2 × D + 3 × c, trong đó D là giá trị liều chiếu EB tính bằng kGy, c là giá trị nồng độ H2O2 bổ sung tính bằng mmol/L và K là số điểm chi phí.\nKhi xét sai số, giá trị thực tế của mỗi chỉ tiêu có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 6 điểm phần trăm, nhưng luôn nằm trong khoảng từ 0% đến 100%. Các sai số được xét độc lập. Liều chiếu EB, nồng độ H2O2 bổ sung và các hệ số chi phí được coi là chính xác.\nĐể đánh giá khả năng phối hợp các điều kiện xử lý, nhóm xây dựng thêm mô hình hai công đoạn nối tiếp. Giả sử tại mỗi công đoạn, độ loại màu và mức giảm COD được áp dụng trực tiếp trên tín hiệu màu và COD có mặt ở đầu công đoạn đó. Chi phí tổng cộng bằng tổng chi phí quy đổi của hai công đoạn. Giả thiết này chỉ phục vụ bài toán mô phỏng, không khẳng định các hiệu suất thực nghiệm được bảo toàn khi xử lý nước thải nhiều lần.\nToàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí, giới hạn đánh giá và mô hình xử lý nối tiếp là giả định của ILP, không phải số liệu thực nghiệm của bài báo, giá thành thực tế hoặc quy chuẩn xả thải.\nNguồn tham khảo: Tia Sáng: “Phương pháp chiếu xạ chùm tia điện tử trong xử lý nước thải dệt nhuộm” (21/09/2019), https://tiasang.com.vn/phuong-phap-chieu-xa-chum-tia-dien-tu-trong-xu-ly-nuoc-thai-det-nhuom-5014981.html. Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và mô hình xử lý là giả định của ILP.",
+   "bank": [
+    "87,4%",
+    "129,6 mg O2/L",
+    "120,4 mg O2/L",
+    "26 điểm"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "single",
+   "text": "Một cơ sở cần lựa chọn một trong bốn phương án xử lý nước thải sau: P sử dụng riêng điều kiện D; Q sử dụng riêng điều kiện F; R sử dụng lần lượt điều kiện C rồi D; S sử dụng lần lượt điều kiện E rồi D. Các thông số của từng điều kiện được lấy từ Bảng 4. Nước thải ban đầu có COD bằng 250 mg O2/L. Các sai số và hiệu suất xử lý nối tiếp được xét theo mô hình trong ngữ liệu. Phương án được chọn phải đồng thời bảo đảm trong mọi trường hợp sai số cho phép: (1) độ loại màu chung không nhỏ hơn 85%; (2) COD còn lại không vượt quá 125 mg O2/L; (3) tổng chi phí quy đổi không vượt quá 30 điểm; (4) hiệu quả sử dụng chi phí, được tính bằng khối lượng oxygen tương đương với lượng COD giảm nhỏ nhất trên mỗi lít nước chia cho tổng chi phí quy đổi, không nhỏ hơn 4,5 mg O2/(L·điểm). Các công đoạn không làm thay đổi thể tích nước. Không làm tròn kết quả trung gian. Phương án nào đáp ứng đầy đủ cả bốn yêu cầu?",
+   "code": "DRIVE50DE04KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — OXI HÓA CHẤT MÀU TRONG NƯỚC THẢI DỆT NHUỘM\nNước thải ngành dệt nhuộm có thể chứa nhiều hợp chất hữu cơ tạo màu và các chất ô nhiễm khó phân hủy. Một bài báo trên Tia Sáng giới thiệu nghiên cứu xử lý nước thải dệt nhuộm bằng chùm tia điện tử (EB), trong đó sự kết hợp với hydrogen peroxide (H2O2) có thể nâng cao hiệu quả loại màu. Đây là một ứng dụng của các quá trình oxi hóa trong công nghệ xử lý nước thải công nghiệp.\nChùm tia điện tử có thể thúc đẩy sự hình thành các tiểu phân hoạt động mạnh trong môi trường nước, góp phần oxi hóa các hợp chất hữu cơ. Việc bổ sung H2O2 có thể làm thay đổi các quá trình hóa học xảy ra trong hệ. Tuy nhiên, mức độ cải thiện hiệu quả xử lý còn phụ thuộc vào liều chiếu, nồng độ H2O2 và đặc điểm thành phần nước thải.\nTrong nghiên cứu mô phỏng, một loại nước thải được chia thành các mẫu có cùng thể tích, nồng độ chất màu ban đầu, COD ban đầu và thời gian đánh giá. Nhóm nghiên cứu thay đổi hai yếu tố: liều chiếu EB bằng 0, 5 hoặc 10 kGy và nồng độ H2O2 bổ sung bằng 0 hoặc 2,0 mmol/L.\nHai chỉ tiêu được sử dụng để đánh giá hiệu quả xử lý gồm độ loại màu và mức giảm COD. Độ loại màu biểu thị phần trăm tín hiệu màu bị giảm so với ban đầu. COD là nhu cầu oxi hóa học, thường được biểu diễn bằng mg O2/L, phản ánh lượng oxygen tương đương cần thiết để oxi hóa các chất có thể bị oxi hóa trong mẫu. Mức giảm COD cao cho thấy nhu cầu oxi hóa học giảm đáng kể, nhưng không trực tiếp chứng minh toàn bộ chất hữu cơ đã bị phân hủy hoàn toàn hoặc nước đã đạt tiêu chuẩn xả thải.\nHai học sinh đưa ra những cách giải thích khác nhau. Quan điểm X cho rằng chỉ liều chiếu EB quyết định hiệu quả xử lý; khi giữ liều chiếu không đổi, việc bổ sung H2O2 không làm thay đổi kết quả. Quan điểm Y cho rằng H2O2 có thể ảnh hưởng đến hiệu quả xử lý ngay cả khi giữ nguyên liều chiếu EB; đồng thời cần đánh giá riêng chỉ tiêu màu và COD trước khi đưa ra kết luận.\n[Bảng 4. Hiệu quả xử lý nước thải trong sáu điều kiện mô phỏng: Điều kiện | EB (kGy) | H2O2 (mmol/L) | Độ loại màu (%) | Mức giảm COD (%) — A | 0 | 0 | 0 | 0; B | 0 | 2,0 | 8 | 4; C | 5 | 0 | 46 | 20; D | 5 | 2,0 | 85 | 50; E | 10 | 0 | 75 | 40; F | 10 | 2,0 | 96 | 70.]\n[Hình 4. Biểu đồ cột nhóm sáu điều kiện A–F, mỗi điều kiện hai cột độ loại màu/mức giảm COD (%): A 0/0, B 8/4, C 46/20, D 85/50, E 75/40, F 96/70 — đúng số liệu Bảng 4.]\nTại mỗi mức liều chiếu EB, hiệu ứng của H2O2 đối với một chỉ tiêu được xác định bằng hiệu giữa giá trị của mẫu bổ sung H2O2 và giá trị của mẫu không bổ sung H2O2, tính theo điểm phần trăm. Hiệu ứng tương tác giữa EB và H2O2 khi tăng liều chiếu được xác định bằng độ thay đổi hiệu ứng của H2O2 giữa hai mức liều chiếu tương ứng.\nTrong mô hình tính toán, nếu một mẫu có COD ban đầu bằng C0 và mức giảm COD bằng H%, COD còn lại sau xử lý được tính bằng C = C0 × (1 − H/100). Đối với tín hiệu màu, sử dụng công thức tương tự để xác định tỉ lệ tín hiệu màu còn lại so với ban đầu.\nNhóm nghiên cứu quy ước một phương án xử lý đạt yêu cầu chất lượng nếu độ loại màu không nhỏ hơn 80% và mức giảm COD không nhỏ hơn 45%. Chi phí quy đổi của mỗi phương án được tính bằng K = 2 × D + 3 × c, trong đó D là giá trị liều chiếu EB tính bằng kGy, c là giá trị nồng độ H2O2 bổ sung tính bằng mmol/L và K là số điểm chi phí.\nKhi xét sai số, giá trị thực tế của mỗi chỉ tiêu có thể cao hơn hoặc thấp hơn giá trị danh định tối đa 6 điểm phần trăm, nhưng luôn nằm trong khoảng từ 0% đến 100%. Các sai số được xét độc lập. Liều chiếu EB, nồng độ H2O2 bổ sung và các hệ số chi phí được coi là chính xác.\nĐể đánh giá khả năng phối hợp các điều kiện xử lý, nhóm xây dựng thêm mô hình hai công đoạn nối tiếp. Giả sử tại mỗi công đoạn, độ loại màu và mức giảm COD được áp dụng trực tiếp trên tín hiệu màu và COD có mặt ở đầu công đoạn đó. Chi phí tổng cộng bằng tổng chi phí quy đổi của hai công đoạn. Giả thiết này chỉ phục vụ bài toán mô phỏng, không khẳng định các hiệu suất thực nghiệm được bảo toàn khi xử lý nước thải nhiều lần.\nToàn bộ số liệu trong bảng, biểu đồ, quy ước chi phí, giới hạn đánh giá và mô hình xử lý nối tiếp là giả định của ILP, không phải số liệu thực nghiệm của bài báo, giá thành thực tế hoặc quy chuẩn xả thải.\nNguồn tham khảo: Tia Sáng: “Phương pháp chiếu xạ chùm tia điện tử trong xử lý nước thải dệt nhuộm” (21/09/2019), https://tiasang.com.vn/phuong-phap-chieu-xa-chum-tia-dien-tu-trong-xu-ly-nuoc-thai-det-nhuom-5014981.html. Ngữ liệu được biên soạn lại; bảng số liệu, biểu đồ và mô hình xử lý là giả định của ILP.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Phương án P."
+    },
+    {
+     "label": "B",
+     "text": "Phương án R."
+    },
+    {
+     "label": "C",
+     "text": "Phương án Q."
+    },
+    {
+     "label": "D",
+     "text": "Phương án S."
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, lợi ích trực tiếp của mạng sợi nấm AMF đối với cây chủ là gì?",
+   "code": "DRIVE50DE04KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — NẤM RỄ CỘNG SINH VÀ KHẢ NĂNG CHỐNG CHỊU MẶN CỦA CÂY\nXâm nhập mặn làm giảm khả năng hút nước của rễ và có thể gây mất cân bằng ion trong tế bào thực vật. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng nấm rễ nội cộng sinh AMF để hỗ trợ phục hồi vườn vú sữa tại Tiền Giang. Sợi nấm liên kết với rễ, mở rộng vùng khai thác nước và chất khoáng, nhất là phosphorus. Đổi lại, cây cung cấp các hợp chất carbon hữu cơ cho nấm. Lợi ích của mối quan hệ này có thể thay đổi theo môi trường.\nMột nhóm nghiên cứu giả định bố trí sáu nhóm cây con cùng giống, cùng tuổi, khối lượng ban đầu tương đương. Các chậu được phân ngẫu nhiên vào ba mức độ mặn S, biểu thị bằng độ dẫn điện của dung dịch đất (dS/m). Ở mỗi mức S, một nhóm được bổ sung AMF sống, nhóm còn lại nhận cùng lượng chất mang nhưng không có AMF sống. Ánh sáng, nhiệt độ, lượng nước tưới và dinh dưỡng ban đầu được giữ như nhau. Sau 60 ngày, nhóm xác định khối lượng khô trung bình M của cây và tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF.\nĐể so sánh mức chịu mặn mà không nhầm lẫn với khác biệt sinh trưởng ban đầu giữa hai nghiệm thức, nhóm dùng chỉ số duy trì sinh khối R, bằng khối lượng khô ở mức mặn đang xét chia cho khối lượng khô tại S = 0 của chính nghiệm thức đó, rồi nhân 100%. Chỉ số R phản ánh khả năng duy trì sinh khối trong điều kiện khảo sát; không đồng nghĩa với khả năng sống sót ngoài đồng ruộng. Muốn phân biệt vai trò dinh dưỡng và các cơ chế khác, cần bổ sung những thí nghiệm đối chứng thích hợp.\n[Bảng 1. Sinh khối và mức độ cộng sinh trong thí nghiệm mô phỏng: S (dS/m) | M không AMF (g) | M có AMF (g) | Rễ có AMF: không/có (%) — 0 | 30 | 32 | 0 / 60; 4 | 21 | 28 | 0 / 55; 8 | 12 | 20 | 0 / 40.]\n[Hình 1. Ảnh minh họa tạo bằng AI: khảo sát bộ rễ cây vú sữa trong nhà kính (người mặc áo blouse trắng cầm bầu cây con có rễ, xung quanh là các chậu cây con); ảnh minh họa, không chứa số liệu.]\nBảng 1 và các số liệu bổ sung là dữ liệu mô phỏng phục vụ luyện tư duy, không phải số liệu gốc của bài báo Tia Sáng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tăng vùng khai thác nước và chất khoáng của rễ."
+    },
+    {
+     "label": "B",
+     "text": "Thay thế hoàn toàn quá trình quang hợp của lá."
+    },
+    {
+     "label": "C",
+     "text": "Loại bỏ toàn bộ ion hòa tan trong đất."
+    },
+    {
+     "label": "D",
+     "text": "Ngăn mọi quá trình hô hấp của tế bào rễ."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "tf",
+   "text": "chiều dài đoạn rễ có cấu trúc nấm giảm khi S tăng từ 0 lên 8 dS/m.",
+   "code": "DRIVE50DE04KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — NẤM RỄ CỘNG SINH VÀ KHẢ NĂNG CHỐNG CHỊU MẶN CỦA CÂY\nXâm nhập mặn làm giảm khả năng hút nước của rễ và có thể gây mất cân bằng ion trong tế bào thực vật. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng nấm rễ nội cộng sinh AMF để hỗ trợ phục hồi vườn vú sữa tại Tiền Giang. Sợi nấm liên kết với rễ, mở rộng vùng khai thác nước và chất khoáng, nhất là phosphorus. Đổi lại, cây cung cấp các hợp chất carbon hữu cơ cho nấm. Lợi ích của mối quan hệ này có thể thay đổi theo môi trường.\nMột nhóm nghiên cứu giả định bố trí sáu nhóm cây con cùng giống, cùng tuổi, khối lượng ban đầu tương đương. Các chậu được phân ngẫu nhiên vào ba mức độ mặn S, biểu thị bằng độ dẫn điện của dung dịch đất (dS/m). Ở mỗi mức S, một nhóm được bổ sung AMF sống, nhóm còn lại nhận cùng lượng chất mang nhưng không có AMF sống. Ánh sáng, nhiệt độ, lượng nước tưới và dinh dưỡng ban đầu được giữ như nhau. Sau 60 ngày, nhóm xác định khối lượng khô trung bình M của cây và tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF.\nĐể so sánh mức chịu mặn mà không nhầm lẫn với khác biệt sinh trưởng ban đầu giữa hai nghiệm thức, nhóm dùng chỉ số duy trì sinh khối R, bằng khối lượng khô ở mức mặn đang xét chia cho khối lượng khô tại S = 0 của chính nghiệm thức đó, rồi nhân 100%. Chỉ số R phản ánh khả năng duy trì sinh khối trong điều kiện khảo sát; không đồng nghĩa với khả năng sống sót ngoài đồng ruộng. Muốn phân biệt vai trò dinh dưỡng và các cơ chế khác, cần bổ sung những thí nghiệm đối chứng thích hợp.\n[Bảng 1. Sinh khối và mức độ cộng sinh trong thí nghiệm mô phỏng: S (dS/m) | M không AMF (g) | M có AMF (g) | Rễ có AMF: không/có (%) — 0 | 30 | 32 | 0 / 60; 4 | 21 | 28 | 0 / 55; 8 | 12 | 20 | 0 / 40.]\n[Hình 1. Ảnh minh họa tạo bằng AI: khảo sát bộ rễ cây vú sữa trong nhà kính (người mặc áo blouse trắng cầm bầu cây con có rễ, xung quanh là các chậu cây con); ảnh minh họa, không chứa số liệu.]\nBảng 1 và các số liệu bổ sung là dữ liệu mô phỏng phục vụ luyện tư duy, không phải số liệu gốc của bài báo Tia Sáng.",
+   "statements": [
+    "chiều dài đoạn rễ có cấu trúc nấm giảm khi S tăng từ 0 lên 8 dS/m."
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại S = 8 dS/m, chỉ số duy trì sinh khối R của nhóm có AMF cao hơn nhóm không AMF bao nhiêu điểm phần trăm?",
+   "code": "DRIVE50DE04KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — NẤM RỄ CỘNG SINH VÀ KHẢ NĂNG CHỐNG CHỊU MẶN CỦA CÂY\nXâm nhập mặn làm giảm khả năng hút nước của rễ và có thể gây mất cân bằng ion trong tế bào thực vật. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng nấm rễ nội cộng sinh AMF để hỗ trợ phục hồi vườn vú sữa tại Tiền Giang. Sợi nấm liên kết với rễ, mở rộng vùng khai thác nước và chất khoáng, nhất là phosphorus. Đổi lại, cây cung cấp các hợp chất carbon hữu cơ cho nấm. Lợi ích của mối quan hệ này có thể thay đổi theo môi trường.\nMột nhóm nghiên cứu giả định bố trí sáu nhóm cây con cùng giống, cùng tuổi, khối lượng ban đầu tương đương. Các chậu được phân ngẫu nhiên vào ba mức độ mặn S, biểu thị bằng độ dẫn điện của dung dịch đất (dS/m). Ở mỗi mức S, một nhóm được bổ sung AMF sống, nhóm còn lại nhận cùng lượng chất mang nhưng không có AMF sống. Ánh sáng, nhiệt độ, lượng nước tưới và dinh dưỡng ban đầu được giữ như nhau. Sau 60 ngày, nhóm xác định khối lượng khô trung bình M của cây và tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF.\nĐể so sánh mức chịu mặn mà không nhầm lẫn với khác biệt sinh trưởng ban đầu giữa hai nghiệm thức, nhóm dùng chỉ số duy trì sinh khối R, bằng khối lượng khô ở mức mặn đang xét chia cho khối lượng khô tại S = 0 của chính nghiệm thức đó, rồi nhân 100%. Chỉ số R phản ánh khả năng duy trì sinh khối trong điều kiện khảo sát; không đồng nghĩa với khả năng sống sót ngoài đồng ruộng. Muốn phân biệt vai trò dinh dưỡng và các cơ chế khác, cần bổ sung những thí nghiệm đối chứng thích hợp.\n[Bảng 1. Sinh khối và mức độ cộng sinh trong thí nghiệm mô phỏng: S (dS/m) | M không AMF (g) | M có AMF (g) | Rễ có AMF: không/có (%) — 0 | 30 | 32 | 0 / 60; 4 | 21 | 28 | 0 / 55; 8 | 12 | 20 | 0 / 40.]\n[Hình 1. Ảnh minh họa tạo bằng AI: khảo sát bộ rễ cây vú sữa trong nhà kính (người mặc áo blouse trắng cầm bầu cây con có rễ, xung quanh là các chậu cây con); ảnh minh họa, không chứa số liệu.]\nBảng 1 và các số liệu bổ sung là dữ liệu mô phỏng phục vụ luyện tư duy, không phải số liệu gốc của bài báo Tia Sáng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "8,0."
+    },
+    {
+     "label": "B",
+     "text": "20,0."
+    },
+    {
+     "label": "C",
+     "text": "22,5."
+    },
+    {
+     "label": "D",
+     "text": "62,5."
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Một học sinh cho rằng tác dụng của AMF chỉ là làm tăng khối lượng khô thêm một lượng cố định, không phụ thuộc độ mặn. Bằng chứng nào từ Bảng 1 phản bác trực tiếp nhận định đó?",
+   "code": "DRIVE50DE04KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — NẤM RỄ CỘNG SINH VÀ KHẢ NĂNG CHỐNG CHỊU MẶN CỦA CÂY\nXâm nhập mặn làm giảm khả năng hút nước của rễ và có thể gây mất cân bằng ion trong tế bào thực vật. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng nấm rễ nội cộng sinh AMF để hỗ trợ phục hồi vườn vú sữa tại Tiền Giang. Sợi nấm liên kết với rễ, mở rộng vùng khai thác nước và chất khoáng, nhất là phosphorus. Đổi lại, cây cung cấp các hợp chất carbon hữu cơ cho nấm. Lợi ích của mối quan hệ này có thể thay đổi theo môi trường.\nMột nhóm nghiên cứu giả định bố trí sáu nhóm cây con cùng giống, cùng tuổi, khối lượng ban đầu tương đương. Các chậu được phân ngẫu nhiên vào ba mức độ mặn S, biểu thị bằng độ dẫn điện của dung dịch đất (dS/m). Ở mỗi mức S, một nhóm được bổ sung AMF sống, nhóm còn lại nhận cùng lượng chất mang nhưng không có AMF sống. Ánh sáng, nhiệt độ, lượng nước tưới và dinh dưỡng ban đầu được giữ như nhau. Sau 60 ngày, nhóm xác định khối lượng khô trung bình M của cây và tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF.\nĐể so sánh mức chịu mặn mà không nhầm lẫn với khác biệt sinh trưởng ban đầu giữa hai nghiệm thức, nhóm dùng chỉ số duy trì sinh khối R, bằng khối lượng khô ở mức mặn đang xét chia cho khối lượng khô tại S = 0 của chính nghiệm thức đó, rồi nhân 100%. Chỉ số R phản ánh khả năng duy trì sinh khối trong điều kiện khảo sát; không đồng nghĩa với khả năng sống sót ngoài đồng ruộng. Muốn phân biệt vai trò dinh dưỡng và các cơ chế khác, cần bổ sung những thí nghiệm đối chứng thích hợp.\n[Bảng 1. Sinh khối và mức độ cộng sinh trong thí nghiệm mô phỏng: S (dS/m) | M không AMF (g) | M có AMF (g) | Rễ có AMF: không/có (%) — 0 | 30 | 32 | 0 / 60; 4 | 21 | 28 | 0 / 55; 8 | 12 | 20 | 0 / 40.]\n[Hình 1. Ảnh minh họa tạo bằng AI: khảo sát bộ rễ cây vú sữa trong nhà kính (người mặc áo blouse trắng cầm bầu cây con có rễ, xung quanh là các chậu cây con); ảnh minh họa, không chứa số liệu.]\nBảng 1 và các số liệu bổ sung là dữ liệu mô phỏng phục vụ luyện tư duy, không phải số liệu gốc của bài báo Tia Sáng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Tỉ lệ rễ có AMF ở S = 0 bằng 60%."
+    },
+    {
+     "label": "B",
+     "text": "Khối lượng nhóm có AMF đều giảm khi S tăng."
+    },
+    {
+     "label": "C",
+     "text": "Ở cả ba mức mặn, nhóm không AMF có tỉ lệ rễ cộng sinh bằng 0%."
+    },
+    {
+     "label": "D",
+     "text": "Chênh lệch khối lượng giữa hai nhóm lần lượt là 2 g, 7 g và 8 g."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Để kiểm tra liệu AMF còn liên quan đến khả năng duy trì sinh khối khi nồng độ phosphorus (P) trong lá đã được điều chỉnh tương đương, nhóm thực hiện phép thử bổ sung. Nhóm X không có AMF nhưng được bổ sung P; nhóm Y có AMF. Các yếu tố còn lại được kiểm soát như thí nghiệm trên. Bảng 2 ghi khối lượng khô trung bình; mỗi giá trị có sai lệch tối đa ±0,5 g so với giá trị thật, có thể theo hai chiều độc lập.\n[Bảng 2. Phép thử bổ sung (số liệu mô phỏng): Nhóm | M tại S = 0 (g) | M tại S = 8 (g) | P lá (mg/g khô) tại S = 0 / 8 — X | 32 | 16 | 2,4 / 2,4; Y | 32 | 20 | 2,4 / 2,4.]\nGọi D là mức giảm sinh khối của X trừ mức giảm sinh khối của Y khi tăng S từ 0 lên 8. Kết luận nào chặt chẽ nhất nếu tính cả giới hạn sai lệch đã cho?",
+   "code": "DRIVE50DE04KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — NẤM RỄ CỘNG SINH VÀ KHẢ NĂNG CHỐNG CHỊU MẶN CỦA CÂY\nXâm nhập mặn làm giảm khả năng hút nước của rễ và có thể gây mất cân bằng ion trong tế bào thực vật. Một hướng nghiên cứu được Tia Sáng giới thiệu là sử dụng nấm rễ nội cộng sinh AMF để hỗ trợ phục hồi vườn vú sữa tại Tiền Giang. Sợi nấm liên kết với rễ, mở rộng vùng khai thác nước và chất khoáng, nhất là phosphorus. Đổi lại, cây cung cấp các hợp chất carbon hữu cơ cho nấm. Lợi ích của mối quan hệ này có thể thay đổi theo môi trường.\nMột nhóm nghiên cứu giả định bố trí sáu nhóm cây con cùng giống, cùng tuổi, khối lượng ban đầu tương đương. Các chậu được phân ngẫu nhiên vào ba mức độ mặn S, biểu thị bằng độ dẫn điện của dung dịch đất (dS/m). Ở mỗi mức S, một nhóm được bổ sung AMF sống, nhóm còn lại nhận cùng lượng chất mang nhưng không có AMF sống. Ánh sáng, nhiệt độ, lượng nước tưới và dinh dưỡng ban đầu được giữ như nhau. Sau 60 ngày, nhóm xác định khối lượng khô trung bình M của cây và tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF.\nĐể so sánh mức chịu mặn mà không nhầm lẫn với khác biệt sinh trưởng ban đầu giữa hai nghiệm thức, nhóm dùng chỉ số duy trì sinh khối R, bằng khối lượng khô ở mức mặn đang xét chia cho khối lượng khô tại S = 0 của chính nghiệm thức đó, rồi nhân 100%. Chỉ số R phản ánh khả năng duy trì sinh khối trong điều kiện khảo sát; không đồng nghĩa với khả năng sống sót ngoài đồng ruộng. Muốn phân biệt vai trò dinh dưỡng và các cơ chế khác, cần bổ sung những thí nghiệm đối chứng thích hợp.\n[Bảng 1. Sinh khối và mức độ cộng sinh trong thí nghiệm mô phỏng: S (dS/m) | M không AMF (g) | M có AMF (g) | Rễ có AMF: không/có (%) — 0 | 30 | 32 | 0 / 60; 4 | 21 | 28 | 0 / 55; 8 | 12 | 20 | 0 / 40.]\n[Hình 1. Ảnh minh họa tạo bằng AI: khảo sát bộ rễ cây vú sữa trong nhà kính (người mặc áo blouse trắng cầm bầu cây con có rễ, xung quanh là các chậu cây con); ảnh minh họa, không chứa số liệu.]\nBảng 1 và các số liệu bổ sung là dữ liệu mô phỏng phục vụ luyện tư duy, không phải số liệu gốc của bài báo Tia Sáng.",
+   "options": [
+    {
+     "label": "A",
+     "text": "D có thể âm, nên không thể xác định chiều khác biệt."
+    },
+    {
+     "label": "B",
+     "text": "D nằm trong khoảng 2–6 g; Y có mức giảm nhỏ hơn X, nhưng chưa thể xác định cơ chế sinh học duy nhất."
+    },
+    {
+     "label": "C",
+     "text": "D luôn bằng 4 g; toàn bộ tác dụng của AMF chắc chắn do khả năng hút nước."
+    },
+    {
+     "label": "D",
+     "text": "D nằm trong khoảng 3–5 g; nồng độ P bằng nhau chứng minh P không liên quan đến sinh trưởng."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, nguồn DNA môi trường trong nước có thể là gì?",
+   "code": "DRIVE50DE04KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — DNA MÔI TRƯỜNG: TRUY TÌM DẤU VẾT SINH VẬT TRONG DÒNG SÔNG\nCác sinh vật thủy sinh để lại vật chất di truyền trong nước thông qua tế bào bong ra, dịch tiết hoặc chất thải. Bài báo Tia Sáng về DNA môi trường (eDNA) mô tả cách phân tích những dấu vết này để khảo sát đa dạng sinh học mà không cần bắt trực tiếp sinh vật. Kỹ thuật PCR có thể khuếch đại đoạn DNA chỉ thị để hỗ trợ phát hiện loài. Tuy nhiên, DNA có thể phân hủy hoặc bị dòng nước vận chuyển; tín hiệu phát hiện được không nhất thiết chứng minh sinh vật đang sống tại điểm lấy mẫu.\nMột nhóm học sinh xây dựng mô hình khảo sát loài cá chỉ thị tại ba trạm A, B, C theo thứ tự từ thượng nguồn xuống hạ lưu, cách nhau những đoạn bằng nhau. Trong mô hình ổn định, không có nhánh sông nhập vào; r là tỉ phần nồng độ DNA từ trạm trước còn ghi nhận ở trạm tiếp theo, đã gộp ảnh hưởng pha loãng và phân hủy. Lượng DNA bổ sung giữa hai trạm được quy đổi thành phần nồng độ tại trạm cuối đoạn. Gọi nồng độ đo được ở mỗi trạm là C, đơn vị bản sao/L. Bảng 3 cho kết quả mô phỏng.\nĐể kiểm soát chất lượng phép đo, mẫu trắng không chứa DNA đích được dùng để phát hiện nhiễm chéo; mẫu đối chứng dương chứa DNA đích đã biết giúp kiểm tra khả năng phát hiện của hệ thống. Âm tính giả xảy ra khi loài thực sự hiện diện theo định nghĩa khảo sát nhưng phép thử không phát hiện tín hiệu. Dương tính giả xảy ra khi loài không hiện diện theo định nghĩa khảo sát nhưng phép thử cho kết quả dương. Việc kết hợp nhiều mẫu độc lập có thể cải thiện quyết định, song cần cân nhắc cả hai loại sai số.\n[Bảng 3. Nồng độ eDNA mô phỏng tại ba trạm: Trạm | A (thượng nguồn) | B | C (hạ lưu); Nồng độ (bản sao/L) | 80 | 50 | 34.]\n[Hình 2. Ảnh minh họa tạo bằng AI: thu mẫu nước để khảo sát eDNA ngoài thực địa; ảnh minh họa, không chứa số liệu.]\nBảng 3, hệ số vận chuyển và xác suất kiểm định trong đề đều là số liệu giả định, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ những con cá đang bơi qua điểm lấy mẫu."
+    },
+    {
+     "label": "B",
+     "text": "Tế bào, dịch tiết hoặc chất thải do sinh vật để lại."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ phân tử DNA do thiết bị PCR tạo ra trước khi lấy mẫu."
+    },
+    {
+     "label": "D",
+     "text": "Các ion khoáng không mang thông tin di truyền."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "drag",
+   "text": "Kéo thả ba thẻ phù hợp vào các vị trí (1), (2), (3). Mỗi thẻ chỉ sử dụng một lần.\n(1) Kiểm tra nguy cơ nhiễm chéo DNA đích: [[1]]\n(2) Kiểm tra hệ thống có phát hiện được DNA đích đã biết: [[2]]\n(3) Loài hiện diện nhưng phép thử không phát hiện tín hiệu: [[3]]",
+   "code": "DRIVE50DE04KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — DNA MÔI TRƯỜNG: TRUY TÌM DẤU VẾT SINH VẬT TRONG DÒNG SÔNG\nCác sinh vật thủy sinh để lại vật chất di truyền trong nước thông qua tế bào bong ra, dịch tiết hoặc chất thải. Bài báo Tia Sáng về DNA môi trường (eDNA) mô tả cách phân tích những dấu vết này để khảo sát đa dạng sinh học mà không cần bắt trực tiếp sinh vật. Kỹ thuật PCR có thể khuếch đại đoạn DNA chỉ thị để hỗ trợ phát hiện loài. Tuy nhiên, DNA có thể phân hủy hoặc bị dòng nước vận chuyển; tín hiệu phát hiện được không nhất thiết chứng minh sinh vật đang sống tại điểm lấy mẫu.\nMột nhóm học sinh xây dựng mô hình khảo sát loài cá chỉ thị tại ba trạm A, B, C theo thứ tự từ thượng nguồn xuống hạ lưu, cách nhau những đoạn bằng nhau. Trong mô hình ổn định, không có nhánh sông nhập vào; r là tỉ phần nồng độ DNA từ trạm trước còn ghi nhận ở trạm tiếp theo, đã gộp ảnh hưởng pha loãng và phân hủy. Lượng DNA bổ sung giữa hai trạm được quy đổi thành phần nồng độ tại trạm cuối đoạn. Gọi nồng độ đo được ở mỗi trạm là C, đơn vị bản sao/L. Bảng 3 cho kết quả mô phỏng.\nĐể kiểm soát chất lượng phép đo, mẫu trắng không chứa DNA đích được dùng để phát hiện nhiễm chéo; mẫu đối chứng dương chứa DNA đích đã biết giúp kiểm tra khả năng phát hiện của hệ thống. Âm tính giả xảy ra khi loài thực sự hiện diện theo định nghĩa khảo sát nhưng phép thử không phát hiện tín hiệu. Dương tính giả xảy ra khi loài không hiện diện theo định nghĩa khảo sát nhưng phép thử cho kết quả dương. Việc kết hợp nhiều mẫu độc lập có thể cải thiện quyết định, song cần cân nhắc cả hai loại sai số.\n[Bảng 3. Nồng độ eDNA mô phỏng tại ba trạm: Trạm | A (thượng nguồn) | B | C (hạ lưu); Nồng độ (bản sao/L) | 80 | 50 | 34.]\n[Hình 2. Ảnh minh họa tạo bằng AI: thu mẫu nước để khảo sát eDNA ngoài thực địa; ảnh minh họa, không chứa số liệu.]\nBảng 3, hệ số vận chuyển và xác suất kiểm định trong đề đều là số liệu giả định, không phải kết quả của bài báo.",
+   "bank": [
+    "A. Mẫu đối chứng dương",
+    "B. Dương tính giả",
+    "C. Mẫu trắng",
+    "D. Âm tính giả"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu r = 0,40 trên cả hai đoạn và giả sử không có DNA được bổ sung giữa A và C, nồng độ dự đoán tại C là bao nhiêu?",
+   "code": "DRIVE50DE04KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — DNA MÔI TRƯỜNG: TRUY TÌM DẤU VẾT SINH VẬT TRONG DÒNG SÔNG\nCác sinh vật thủy sinh để lại vật chất di truyền trong nước thông qua tế bào bong ra, dịch tiết hoặc chất thải. Bài báo Tia Sáng về DNA môi trường (eDNA) mô tả cách phân tích những dấu vết này để khảo sát đa dạng sinh học mà không cần bắt trực tiếp sinh vật. Kỹ thuật PCR có thể khuếch đại đoạn DNA chỉ thị để hỗ trợ phát hiện loài. Tuy nhiên, DNA có thể phân hủy hoặc bị dòng nước vận chuyển; tín hiệu phát hiện được không nhất thiết chứng minh sinh vật đang sống tại điểm lấy mẫu.\nMột nhóm học sinh xây dựng mô hình khảo sát loài cá chỉ thị tại ba trạm A, B, C theo thứ tự từ thượng nguồn xuống hạ lưu, cách nhau những đoạn bằng nhau. Trong mô hình ổn định, không có nhánh sông nhập vào; r là tỉ phần nồng độ DNA từ trạm trước còn ghi nhận ở trạm tiếp theo, đã gộp ảnh hưởng pha loãng và phân hủy. Lượng DNA bổ sung giữa hai trạm được quy đổi thành phần nồng độ tại trạm cuối đoạn. Gọi nồng độ đo được ở mỗi trạm là C, đơn vị bản sao/L. Bảng 3 cho kết quả mô phỏng.\nĐể kiểm soát chất lượng phép đo, mẫu trắng không chứa DNA đích được dùng để phát hiện nhiễm chéo; mẫu đối chứng dương chứa DNA đích đã biết giúp kiểm tra khả năng phát hiện của hệ thống. Âm tính giả xảy ra khi loài thực sự hiện diện theo định nghĩa khảo sát nhưng phép thử không phát hiện tín hiệu. Dương tính giả xảy ra khi loài không hiện diện theo định nghĩa khảo sát nhưng phép thử cho kết quả dương. Việc kết hợp nhiều mẫu độc lập có thể cải thiện quyết định, song cần cân nhắc cả hai loại sai số.\n[Bảng 3. Nồng độ eDNA mô phỏng tại ba trạm: Trạm | A (thượng nguồn) | B | C (hạ lưu); Nồng độ (bản sao/L) | 80 | 50 | 34.]\n[Hình 2. Ảnh minh họa tạo bằng AI: thu mẫu nước để khảo sát eDNA ngoài thực địa; ảnh minh họa, không chứa số liệu.]\nBảng 3, hệ số vận chuyển và xác suất kiểm định trong đề đều là số liệu giả định, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "12,8 bản sao/L."
+    },
+    {
+     "label": "B",
+     "text": "20,0 bản sao/L."
+    },
+    {
+     "label": "C",
+     "text": "32,0 bản sao/L."
+    },
+    {
+     "label": "D",
+     "text": "48,0 bản sao/L."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Dữ liệu hiệu chuẩn chỉ xác định được cùng một hệ số r cho cả hai đoạn, với 0,35 ≤ r ≤ 0,45. Gọi U là phần nồng độ DNA bổ sung giữa A và B, V là phần nồng độ DNA bổ sung giữa B và C (đều đã quy đổi tại trạm cuối đoạn). Giả sử mô hình chính xác. Kết luận nào đúng với mọi r trong khoảng trên?",
+   "code": "DRIVE50DE04KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — DNA MÔI TRƯỜNG: TRUY TÌM DẤU VẾT SINH VẬT TRONG DÒNG SÔNG\nCác sinh vật thủy sinh để lại vật chất di truyền trong nước thông qua tế bào bong ra, dịch tiết hoặc chất thải. Bài báo Tia Sáng về DNA môi trường (eDNA) mô tả cách phân tích những dấu vết này để khảo sát đa dạng sinh học mà không cần bắt trực tiếp sinh vật. Kỹ thuật PCR có thể khuếch đại đoạn DNA chỉ thị để hỗ trợ phát hiện loài. Tuy nhiên, DNA có thể phân hủy hoặc bị dòng nước vận chuyển; tín hiệu phát hiện được không nhất thiết chứng minh sinh vật đang sống tại điểm lấy mẫu.\nMột nhóm học sinh xây dựng mô hình khảo sát loài cá chỉ thị tại ba trạm A, B, C theo thứ tự từ thượng nguồn xuống hạ lưu, cách nhau những đoạn bằng nhau. Trong mô hình ổn định, không có nhánh sông nhập vào; r là tỉ phần nồng độ DNA từ trạm trước còn ghi nhận ở trạm tiếp theo, đã gộp ảnh hưởng pha loãng và phân hủy. Lượng DNA bổ sung giữa hai trạm được quy đổi thành phần nồng độ tại trạm cuối đoạn. Gọi nồng độ đo được ở mỗi trạm là C, đơn vị bản sao/L. Bảng 3 cho kết quả mô phỏng.\nĐể kiểm soát chất lượng phép đo, mẫu trắng không chứa DNA đích được dùng để phát hiện nhiễm chéo; mẫu đối chứng dương chứa DNA đích đã biết giúp kiểm tra khả năng phát hiện của hệ thống. Âm tính giả xảy ra khi loài thực sự hiện diện theo định nghĩa khảo sát nhưng phép thử không phát hiện tín hiệu. Dương tính giả xảy ra khi loài không hiện diện theo định nghĩa khảo sát nhưng phép thử cho kết quả dương. Việc kết hợp nhiều mẫu độc lập có thể cải thiện quyết định, song cần cân nhắc cả hai loại sai số.\n[Bảng 3. Nồng độ eDNA mô phỏng tại ba trạm: Trạm | A (thượng nguồn) | B | C (hạ lưu); Nồng độ (bản sao/L) | 80 | 50 | 34.]\n[Hình 2. Ảnh minh họa tạo bằng AI: thu mẫu nước để khảo sát eDNA ngoài thực địa; ảnh minh họa, không chứa số liệu.]\nBảng 3, hệ số vận chuyển và xác suất kiểm định trong đề đều là số liệu giả định, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "U và V đều bằng 0 vì nồng độ giảm về hạ lưu."
+    },
+    {
+     "label": "B",
+     "text": "U nhỏ hơn V tại mọi r, nên số cá ở đoạn B–C chắc chắn nhiều hơn."
+    },
+    {
+     "label": "C",
+     "text": "U lớn hơn V, nhưng chưa thể kết luận số cá ở đoạn A–B nhiều hơn."
+    },
+    {
+     "label": "D",
+     "text": "U có thể nhỏ hơn V hoặc lớn hơn V; không thể xác định dấu của hiệu."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một khảo sát khác, nếu loài cá thực sự hiện diện tại khu vực cần đánh giá, mỗi mẫu độc lập có xác suất dương tính 0,60; nếu loài không hiện diện, xác suất dương tính là 0,10. Nhóm chỉ được dùng tối đa 6 mẫu và kết luận “có loài” khi ít nhất k trong n mẫu dương tính. Quy tắc phải có xác suất dương tính giả không quá 2% và xác suất phát hiện loài khi thực sự hiện diện ít nhất 80%. Biết xác suất có đúng j mẫu dương trong n mẫu là P(j) = C(n, j) × p^j × (1 − p)^(n−j), trong đó C(n,j) là số cách chọn j mẫu từ n mẫu. Quy tắc nào thỏa cả hai yêu cầu?",
+   "code": "DRIVE50DE04KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — DNA MÔI TRƯỜNG: TRUY TÌM DẤU VẾT SINH VẬT TRONG DÒNG SÔNG\nCác sinh vật thủy sinh để lại vật chất di truyền trong nước thông qua tế bào bong ra, dịch tiết hoặc chất thải. Bài báo Tia Sáng về DNA môi trường (eDNA) mô tả cách phân tích những dấu vết này để khảo sát đa dạng sinh học mà không cần bắt trực tiếp sinh vật. Kỹ thuật PCR có thể khuếch đại đoạn DNA chỉ thị để hỗ trợ phát hiện loài. Tuy nhiên, DNA có thể phân hủy hoặc bị dòng nước vận chuyển; tín hiệu phát hiện được không nhất thiết chứng minh sinh vật đang sống tại điểm lấy mẫu.\nMột nhóm học sinh xây dựng mô hình khảo sát loài cá chỉ thị tại ba trạm A, B, C theo thứ tự từ thượng nguồn xuống hạ lưu, cách nhau những đoạn bằng nhau. Trong mô hình ổn định, không có nhánh sông nhập vào; r là tỉ phần nồng độ DNA từ trạm trước còn ghi nhận ở trạm tiếp theo, đã gộp ảnh hưởng pha loãng và phân hủy. Lượng DNA bổ sung giữa hai trạm được quy đổi thành phần nồng độ tại trạm cuối đoạn. Gọi nồng độ đo được ở mỗi trạm là C, đơn vị bản sao/L. Bảng 3 cho kết quả mô phỏng.\nĐể kiểm soát chất lượng phép đo, mẫu trắng không chứa DNA đích được dùng để phát hiện nhiễm chéo; mẫu đối chứng dương chứa DNA đích đã biết giúp kiểm tra khả năng phát hiện của hệ thống. Âm tính giả xảy ra khi loài thực sự hiện diện theo định nghĩa khảo sát nhưng phép thử không phát hiện tín hiệu. Dương tính giả xảy ra khi loài không hiện diện theo định nghĩa khảo sát nhưng phép thử cho kết quả dương. Việc kết hợp nhiều mẫu độc lập có thể cải thiện quyết định, song cần cân nhắc cả hai loại sai số.\n[Bảng 3. Nồng độ eDNA mô phỏng tại ba trạm: Trạm | A (thượng nguồn) | B | C (hạ lưu); Nồng độ (bản sao/L) | 80 | 50 | 34.]\n[Hình 2. Ảnh minh họa tạo bằng AI: thu mẫu nước để khảo sát eDNA ngoài thực địa; ảnh minh họa, không chứa số liệu.]\nBảng 3, hệ số vận chuyển và xác suất kiểm định trong đề đều là số liệu giả định, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "n = 4, k = 2."
+    },
+    {
+     "label": "B",
+     "text": "n = 5, k = 3."
+    },
+    {
+     "label": "C",
+     "text": "n = 6, k = 3."
+    },
+    {
+     "label": "D",
+     "text": "n = 4, k = 3."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de04khoahoc",
+  "short_code": "DRIVE50DE04KHOAHOC",
+  "title": "Drive TSA ĐỀ 04 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "drag",
+    "correct": [
+     "87,4%",
+     "120,4 mg O2/L",
+     "26 điểm"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "single",
+    "correct": null,
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "drag",
+    "correct": [
+     "C. Mẫu trắng",
+     "A. Mẫu đối chứng dương",
+     "D. Âm tính giả"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Ngữ liệu xác định cảm biến đo góc nghiêng tuyệt đối |θ|; robot càng gần thẳng đứng thì |θ| càng nhỏ. Bảng 1 không có điện áp pin, quãng đường hay khối lượng bánh cầu. Chọn B.",
+  "2": "Tiêu chí: |θ| ≤ 1,0° tại mốc đó và mọi mốc sau. NPID tại 5,5 s còn 1,5° > 1,0°; tại 6,0 s là 0,8° và 7,0 s là 0,3°, đều đạt. Vậy mốc đầu tiên là t = 6,0 s. Chọn D.",
+  "3": "Đoạn 4,2–4,5 s: (5,0 + 2,0)/2 × 0,3 = 1,05 độ·s. Đoạn 4,5–5,0 s: (2,0 + 0,9)/2 × 0,5 = 0,725 độ·s. Tổng ≈ 1,775 ≈ 1,78 độ·s. Chọn B.",
+  "4": "Nhân góc đỉnh với 1,40: PID 11,2°, NPID 9,8°, NPID–RBFNN 7,0°; chỉ bộ lai không vượt 8,0°. Tại 5,5 s trở đi bộ lai có 0,56°; 0,28°; 0,14° đều ≤ 1,0° nên phục hồi kịp. Chọn C.",
+  "5": "Cần so sánh công bằng: cả ba bộ chạy nhiều lượt, kiểm soát xung lực/pin/điều kiện ban đầu, đổi ngẫu nhiên thứ tự, đo thời gian phục hồi và sai lệch tích lũy. A để biến gây nhiễu, C bỏ biến mục tiêu, D chỉ đo trước nhiễu. Chọn B.",
+  "6": "Cấu trúc xốp, diện tích bề mặt lớn giúp ion tiếp cận bề mặt điện cực, hỗ trợ tích lũy điện tích ở vùng tiếp giáp điện cực–chất điện ly. Không có căn cứ cho B, C, D. Chọn A.",
+  "7": "E = 1/2·C·U² = 1/2 × 20 × (1,65)² = 27,225 J ≈ 27,2 J. Chọn B.",
+  "8": "τ = RC tăng từ 200 s lên 400 s; số mũ −t/400 ít âm hơn −t/200 nên U(t) = U0·e^(−t/τ) còn lại cao hơn, tụ phóng chậm hơn. Chọn D.",
+  "9": "Nối tiếp: Ceq = 10 F, U0 = 6 V, E0 = 180 J, τ = 100 s, U(160) = 6e^(−1,6) ≈ 1,21 V — không đạt. Song song: Ceq = 40 F, U0 = 3 V, E0 = 180 J, τ = 400 s, U(160) = 3e^(−0,4) ≈ 2,01 V — đạt cả hai. Chọn B.",
+  "10": "A đúng: điện dung riêng của vật liệu không tự động cho điện dung cả hệ thống 0,5 kg. B đúng: 10 Wh/kg × 0,5 kg = 5 Wh. C sai: 10 W trong 1 giờ cần 10 Wh > 5 Wh, chưa kể hao phí. D sai: E = 1/2·C·U² nên U giảm một nửa thì E còn một phần tư. Chọn A và B.",
+  "11": "hA cực đại 2,0 × 10⁻²¹ tại t = 4 ms; hB cực đại 1,9 × 10⁻²¹ tại t = 11 ms, độ trễ 7 ms. Chọn C.",
+  "12": "Δt_max = d/c = 3.000/(3,0 × 10⁵) s = 0,010 s = 10 ms. Chọn C.",
+  "13": "ΔL = hL = 2,0 × 10⁻²¹ × 4.000 m = 8,0 × 10⁻¹⁸ m. Chọn B.",
+  "14": "Δφ = 4πΔL/λ = 4πhL/λ ∝ L/λ khi h cố định. L gấp đôi và λ còn một nửa nên Δφ tăng 2/(1/2) = 4 lần. Chọn D.",
+  "15": "d/c = 10 ms nên cosθ = 7/10 = 0,70, θ ≈ arccos(0,70) ≈ 46°. Độ trễ chỉ xác định thành phần hướng truyền chiếu lên đường nối hai trạm; nhiều hướng có cùng θ nên hai trạm chưa đủ xác định duy nhất vị trí nguồn. Chọn B.",
+  "16": "Ngữ liệu nêu diệp lục có thể mất ion Mg2+ trong môi trường acid, hình thành các hợp chất có màu sắc khác. Chọn B.",
+  "17": "Mẫu A pH 4,0 nên [H+] = 10⁻⁴ mol/L; mẫu B pH 5,0 nên [H+] = 10⁻⁵ mol/L. Tỉ số = 10⁻⁴/10⁻⁵ = 10 lần. Chọn C.",
+  "18": "a) Đúng: màu xanh còn lại D = 94% > C = 91%. b) Sai: polyphenol D = 72% < C = 89%. c) Sai: Bảng 1 chỉ khảo sát trong một tập điều kiện; nhiệt độ, ánh sáng, thành phần ban đầu cũng có thể ảnh hưởng. d) Đúng: C đạt 91% ≥ 90% và 89% ≥ 85%; D giữ màu 94% nhưng polyphenol 72% < 85%. Kết luận: Đúng – Sai – Sai – Đúng.",
+  "19": "Cần đủ bốn tổ hợp pH 5,0/7,5 × nhiệt độ 25/80 °C, giữ các yếu tố khác giống nhau và lặp thí nghiệm để tách ảnh hưởng từng nhân tố và tương tác. A đổi đồng thời hai yếu tố, B không khảo sát pH/nhiệt độ, C khác nguyên liệu và nồng độ ban đầu. Chọn D.",
+  "20": "Lợi thế danh định: 25 °C: 91 − 70 = 21; 80 °C: 77 − 50 = 27; độ thay đổi = 6 điểm phần trăm. Biểu thức gồm bốn số đo hệ số ±1 nên sai số tối đa 4 × 2 = 8; khoảng [6 − 8; 6 + 8] = [−2; 14] chứa 0 và giá trị âm, chưa thể khẳng định chắc chắn tương tác dương. Chọn B.",
+  "21": "N2 + 3H2 ⇌ 2NH3 nên 1 mol N2 cần 3 mol H2. Chọn A.",
+  "22": "Chuyển hóa B = 30% nên N2 phản ứng 2,00 × 0,30 = 0,60 mol; NH3 tạo thành 1,20 mol; khối lượng 1,20 × 17 = 20,4 g. Chọn C.",
+  "23": "(I) Tăng áp suất, cân bằng chuyển dịch theo chiều ít mol khí hơn (4 → 2), tức chiều tạo NH3. (II) Fe tăng tốc độ cả hai chiều, giúp đạt cân bằng nhanh hơn, không đổi hằng số cân bằng ở nhiệt độ xác định. Chọn D.",
+  "24": "D và E cùng 450 °C, 200 atm, khác xúc tác: chuyển hóa 25% (có Fe) > 9% (không Fe) sau 30 phút; chưa biết đã cân bằng hay chưa nên không kết luận hiệu suất cân bằng/hằng số cân bằng. Chọn A.",
+  "25": "Lượt 1 (D: 25%): N2 phản ứng 1,25 mol, H2 phản ứng 3,75 mol, NH3 = 2,50 mol; còn N2 3,75, H2 11,25. Tuần hoàn 80%: N2 3,00, H2 9,00; bổ sung 2,00 N2 → đầu lượt 2 có 5,00 mol N2, 9,00 mol H2. Chuyển hóa 80% N2 cần 12,00 mol H2 > 9,00 nên không khả thi. H2 hết thì N2 phản ứng tối đa 3,00 mol, NH3 lượt 2 tối đa 6,00 mol; tổng tối đa 2,50 + 6,00 = 8,50 mol. Chọn B.",
+  "26": "C (5 kGy, 0 mmol/L) và D (5 kGy, 2,0 mmol/L) cùng liều EB, chỉ khác H2O2. Chọn D.",
+  "27": "Điều kiện E giảm COD 40% nên còn 60%: 200 × 0,60 = 120 mg O2/L. Chọn C.",
+  "28": "a) Đúng: hiệu ứng H2O2 với loại màu: 5 kGy: 85 − 46 = 39; 10 kGy: 96 − 75 = 21; tương tác 21 − 39 = −18. Với COD: 50 − 20 = 30 và 70 − 40 = 30; tương tác 0. b) Sai: tương tác loại màu lớn nhất = (100 − 69) − (79 − 52) = 4 > 0 (F bị chặn 100%). c) Đúng: hiệu ứng COD nhỏ nhất tại 5 kGy = (50 − 6) − (20 + 6) = 18, trái quan điểm X. d) Sai: F giảm COD ít nhất 64% nên COD còn lại tối đa 200 × 0,36 = 72 mg O2/L > 60. Kết luận: Đúng – Sai – Đúng – Sai.",
+  "29": "Bất lợi nhất: C loại màu 40%, giảm COD 14%; D loại màu 79%, giảm COD 44%. Màu còn lại 100 × 0,60 × 0,21 = 12,6 nên loại màu chung nhỏ nhất 87,4%. COD còn lại lớn nhất 250 × 0,86 × 0,56 = 120,4 mg O2/L. Chi phí C = 2×5 + 3×0 = 10, D = 2×5 + 3×2 = 16, tổng 26 điểm. Thẻ 129,6 mg O2/L là thẻ nhiễu.",
+  "30": "CHƯA CÓ ĐÁP ÁN DUY NHẤT: hiệu suất bất lợi nhất C 40%/14%, D 79%/44%, E 69%/34%, F 90%/64% (loại màu/giảm COD); chi phí C 10, D 16, E 20, F 26 điểm. P (D): loại màu 79% < 85%, COD còn 140 > 125 — loại. Q (F): 90% ≥ 85%, COD còn 90 ≤ 125, chi phí 26 ≤ 30, hiệu quả (250−90)/26 ≈ 6,15 ≥ 4,5 — đạt cả bốn. R (C rồi D): loại màu 87,4% ≥ 85%, COD còn 120,4 ≤ 125, chi phí 26 ≤ 30, hiệu quả (250−120,4)/26 ≈ 4,98 ≥ 4,5 — cũng đạt cả bốn. S (E rồi D): chi phí 36 > 30 và hiệu quả ≈ 4,38 < 4,5 — loại. Cả Q (phương án C) và R (phương án B) đều thỏa bốn yêu cầu nên đề không có đáp án duy nhất; lời giải nguồn cũng thừa nhận cả hai đạt. Đáp án để null.",
+  "31": "Sợi nấm mở rộng vùng đất cây khai thác, hỗ trợ tiếp nhận nước và chất khoáng (nhất là phosphorus). Cây vẫn quang hợp, hô hấp và điều hòa ion. Chọn A.",
+  "32": "Theo Bảng 1, tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF của nhóm có AMF giảm từ 60% tại S = 0 xuống 40% tại S = 8 dS/m. Nhận định Đúng (đề in thiếu chủ ngữ “Tỉ lệ” ở đầu câu, giữ nguyên văn).",
+  "33": "Không AMF: R = 12/30 × 100% = 40%. Có AMF: R = 20/32 × 100% = 62,5%. Hiệu = 22,5 điểm phần trăm. Chọn C.",
+  "34": "Chênh lệch khối lượng có AMF − không AMF: S = 0: 2 g; S = 4: 7 g; S = 8: 8 g — không cố định, phản bác trực tiếp giả thuyết cộng thêm cố định. Chọn D.",
+  "35": "D = (32 − 16) − (32 − 20) = 4 g danh định; D gồm bốn đại lượng, mỗi đại lượng lệch tối đa 0,5 g nên sai lệch tối đa 2 g, tức 2 ≤ D ≤ 6 g. D luôn dương nên Y giảm ít hơn X, nhưng P lá tương đương không chứng minh được cơ chế sinh học duy nhất. Chọn B.",
+  "36": "Sinh vật để lại DNA qua tế bào bong ra, dịch tiết hoặc chất thải; DNA có thể tồn tại sau khi sinh vật rời đi. Chọn B.",
+  "37": "(1) Mẫu trắng không chứa DNA đích nên phát hiện được DNA đích là dấu hiệu nhiễm chéo: thẻ C. (2) Mẫu đối chứng dương chứa DNA đích đã biết để kiểm tra khả năng phát hiện: thẻ A. (3) Loài hiện diện nhưng phép thử âm tính là âm tính giả: thẻ D. Thẻ B (dương tính giả) không dùng.",
+  "38": "Chỉ nguồn từ A: tại B còn 80 × 0,40 = 32 bản sao/L; tại C còn 32 × 0,40 = 12,8 bản sao/L (không dùng số đo 50 ở B vì có thể chứa DNA bổ sung). Chọn A.",
+  "39": "U = 50 − 80r; V = 34 − 50r; U − V = 16 − 30r. Tại r = 0,45 hiệu nhỏ nhất 2,5; tại r = 0,35 hiệu lớn nhất 5,5 bản sao/L, luôn dương nên U > V. Đây là lượng DNA bổ sung quy đổi, không suy thẳng ra số cá. Chọn C.",
+  "40": "Cộng xác suất j ≥ k: A (4;2): dương tính giả 5,23% > 2%. B (5;3): 0,856% nhưng phát hiện 68,256% < 80%. C (6;3): dương tính giả 1 − (0,9⁶ + 6·0,1·0,9⁵ + 15·0,1²·0,9⁴) ≈ 1,585% ≤ 2%; phát hiện 1 − (0,4⁶ + 6·0,6·0,4⁵ + 15·0,6²·0,4⁴) ≈ 82,08% ≥ 80%. D (4;3): phát hiện 47,52% < 80%. Chỉ C đạt cả hai. Chọn C."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 04 (ILP), phần Tư duy Khoa học ghép Vật lí 15 + Hóa học 15 + Sinh học 10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lí Câu 01–15",
+   "16-30": "Hóa học Câu 01–15",
+   "31-40": "Sinh học Câu 01–10"
+  },
+  "file_goc": {
+   "vat-ly": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/vat-ly/de.pdf",
+    "de_md5": "e6079149fe18afc004359cc0a236655c",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/vat-ly/loi-giai.pdf",
+    "loi_giai_md5": "65e4e4f92e4690f37f0928b6e83cdd35"
+   },
+   "hoa-hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/hoa-hoc/de.pdf",
+    "de_md5": "f7b42134f046814a795bf2e5f546bd2f",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/hoa-hoc/loi-giai.pdf",
+    "loi_giai_md5": "4aa401c3e7f11e4488aafa7743198f49"
+   },
+   "sinh-hoc": {
+    "de": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/sinh-hoc/de.pdf",
+    "de_md5": "cd7ad3d3e9579aa6c35199574237cdb0",
+    "loi_giai": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/sinh-hoc/loi-giai.pdf",
+    "loi_giai_md5": "64fed78f35e6849745e19ad16b081c82"
+   }
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm tính nhất quán (đáp án có trong phương án, lời giải khớp kết luận), chưa phản biện độc lập",
+  "chua_phan_bien_doc_lap": true,
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "cau_null": [
+   {
+    "cau": 30,
+    "ly_do": "Hóa Câu 15: cả phương án Q (đáp án C) và R (đáp án B) đều thỏa cả bốn yêu cầu (Q: 90%, COD 90, chi phí 26, hiệu quả ≈6,15; R: 87,4%, COD 120,4, chi phí 26, hiệu quả ≈4,98) nên không có đáp án duy nhất; lời giải nguồn cũng thừa nhận cả hai đạt. correct=null."
+   }
+  ],
+  "trung_lap": [],
+  "dedupe": "Đối chiếu pool live sci (1511 câu trong ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa, logic norm/item/ratio của ~/workspace/thuc-chien-luyen-de/doi-chieu-trung.py, ngưỡng body_ratio >= 0,6): 0 câu trùng.",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage (render pdftoppm kiểm tra các trang có hình: Lý tr.2/5/8, Hóa tr.2/3/7/11, Sinh tr.2/3); mọi đồ thị/biểu đồ đều lặp đúng số liệu bảng kèm theo, riêng Lý Hình 1 có thêm đường ngưỡng 1,0°, Hình 2 có đường đứt nét ngang khoảng 1,1 V không ghi nhãn số.",
+   "Câu 30 (Hóa 15) để correct=null vì hai phương án B (R) và C (Q) cùng đạt bốn yêu cầu — xem meta.cau_null.",
+   "Câu 32 (Sinh 02) đề in thiếu chủ ngữ, bắt đầu bằng chữ thường “chiều dài đoạn rễ…”; giữ nguyên văn, lời giải nguồn hiểu là tỉ lệ chiều dài đoạn rễ có cấu trúc nấm AMF (60% → 40%), đáp án Đúng.",
+   "Sinh Ngữ liệu 02: dòng dẫn nguồn in “Dựa vào lưới thức ăn trên, hãy trả lời các câu hỏi dưới đây từ câu 06 đến câu 10” (sai ngữ cảnh, ngữ liệu thực là eDNA); không đưa dòng dẫn này vào passage.",
+   "Chưa phản biện độc lập; _solutions viết lại gọn từ lời giải nguồn sau khi kiểm tính nhất quán từng câu."
+  ]
+ }
+}

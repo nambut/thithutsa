@@ -1,0 +1,1358 @@
+{
+ "id": "drive50-de05-khoa-hoc",
+ "examId": "drive50de05khoahoc",
+ "code": "DRIVE50DE05KHOAHOC",
+ "name": "Drive TSA ĐỀ 05 — Tư duy Khoa học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 29,
+  "input": 2,
+  "drag": 4,
+  "tf": 5
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "sci",
+   "type": "single",
+   "text": "Tại phút thứ 20, độ lệch thời gian của đồng hồ máy thu so với đồng hồ chuẩn là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q01",
+   "passage": "Ngữ liệu 01 — ĐỒNG HỒ NGUYÊN TỬ VÀ SAI SỐ ĐỊNH VỊ GPS\nĐộ chính xác của hệ thống định vị vệ tinh không chỉ phụ thuộc vào vị trí vệ tinh mà còn phụ thuộc vào cách đo thời gian truyền sóng vô tuyến. Bài viết về nhà vật lý Daniel Kleppner trên Tia Sáng đề cập đến sự phát triển của đồng hồ nguyên tử và maser hydro, những công nghệ đặt nền tảng cho việc đồng bộ thời gian trong các hệ thống GPS. Đồng hồ nguyên tử sử dụng một chuyển mức nguyên tử có tần số chuẩn để theo dõi thời gian ổn định, thay vì dựa vào dao động cơ học thông thường.\nTrong mô hình đơn giản của bài tập này, tín hiệu vô tuyến truyền trong chân không với tốc độ c = 3,0×10^8 m/s. Một máy thu lấy khoảng thời gian từ lúc vệ tinh phát tín hiệu đến lúc nhận để tính “khoảng cách giả” đến vệ tinh. Nếu đồng hồ của máy thu lệch đồng thời một lượng b, mọi khoảng cách giả trong cùng một thời điểm đều bị cộng thêm một sai số chung cb. Ngoài sai số chung còn có thể tồn tại sai số riêng εi ở từng kênh đo.\nNhóm học sinh xây dựng bộ số liệu mô phỏng trong Bảng 1 sau khi đã biết các khoảng cách hình học chuẩn từ một trạm hiệu chuẩn. Kí hiệu e là hiệu giữa khoảng cách đo và khoảng cách chuẩn tại cùng thời điểm. Trong khoảng khảo sát, nhóm giả sử độ lệch đồng hồ thay đổi tuyến tính theo thời gian; dữ liệu được lấy đều đặn, trong khi điều kiện truyền sóng và vị trí trạm giữ không đổi. Mỗi 1 μs lệch thời gian gây sai khác khoảng cách 0,30 km.\nMột học sinh đề xuất hiệu chuẩn máy thu tại phút thứ 0 để triệt tiêu sai số ban đầu. Học sinh khác đề xuất sử dụng hai tín hiệu đồng thời rồi lấy hiệu khoảng cách, vì phép trừ có thể loại bỏ phần sai số chung. Tuy vậy, loại bỏ sai số chung không đồng nghĩa loại bỏ hoàn toàn sai số của từng phép đo. Khi đánh giá một giải pháp GPS, cần phân biệt sai lệch hệ thống, độ trôi theo thời gian và độ không chắc chắn do nhiễu ngẫu nhiên.\ndi* = di + cb + εi, e = cb.\n[Bảng 1. Dữ liệu khảo sát mô phỏng: t (phút) = 0, 10, 20, 30; e (km) tương ứng = 0,60; 0,75; 0,90; 1,05.]\n[Hình 1. Đồ thị số liệu mô phỏng e theo t qua các điểm (0; 0,60), (10; 0,75), (20; 0,90), (30; 1,05) — đường thẳng tăng đều. Bảng 1 và Hình 1: số liệu mô phỏng phục vụ bài toán, không phải số đo từ bài báo.]\nNguồn gợi mở: Tia Sáng (18/7/2025), “Daniel Kleppner: Nhà vật lý mang lại độ chính xác cho GPS”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,5 μs"
+    },
+    {
+     "label": "B",
+     "text": "2,0 μs"
+    },
+    {
+     "label": "C",
+     "text": "3,0 μs"
+    },
+    {
+     "label": "D",
+     "text": "3,5 μs"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "sci",
+   "type": "input",
+   "text": "Ở phút 30, máy thu ghi khoảng cách giả tới vệ tinh S bằng 20 401,05 km. Bỏ qua sai số riêng. Hãy điền khoảng cách hình học chuẩn đến S, lấy hai chữ số thập phân.\ndchuẩn = [[input:ans1]] km.",
+   "code": "DRIVE50DE05KHOAHOC-Q02",
+   "passage": "Ngữ liệu 01 — ĐỒNG HỒ NGUYÊN TỬ VÀ SAI SỐ ĐỊNH VỊ GPS\nĐộ chính xác của hệ thống định vị vệ tinh không chỉ phụ thuộc vào vị trí vệ tinh mà còn phụ thuộc vào cách đo thời gian truyền sóng vô tuyến. Bài viết về nhà vật lý Daniel Kleppner trên Tia Sáng đề cập đến sự phát triển của đồng hồ nguyên tử và maser hydro, những công nghệ đặt nền tảng cho việc đồng bộ thời gian trong các hệ thống GPS. Đồng hồ nguyên tử sử dụng một chuyển mức nguyên tử có tần số chuẩn để theo dõi thời gian ổn định, thay vì dựa vào dao động cơ học thông thường.\nTrong mô hình đơn giản của bài tập này, tín hiệu vô tuyến truyền trong chân không với tốc độ c = 3,0×10^8 m/s. Một máy thu lấy khoảng thời gian từ lúc vệ tinh phát tín hiệu đến lúc nhận để tính “khoảng cách giả” đến vệ tinh. Nếu đồng hồ của máy thu lệch đồng thời một lượng b, mọi khoảng cách giả trong cùng một thời điểm đều bị cộng thêm một sai số chung cb. Ngoài sai số chung còn có thể tồn tại sai số riêng εi ở từng kênh đo.\nNhóm học sinh xây dựng bộ số liệu mô phỏng trong Bảng 1 sau khi đã biết các khoảng cách hình học chuẩn từ một trạm hiệu chuẩn. Kí hiệu e là hiệu giữa khoảng cách đo và khoảng cách chuẩn tại cùng thời điểm. Trong khoảng khảo sát, nhóm giả sử độ lệch đồng hồ thay đổi tuyến tính theo thời gian; dữ liệu được lấy đều đặn, trong khi điều kiện truyền sóng và vị trí trạm giữ không đổi. Mỗi 1 μs lệch thời gian gây sai khác khoảng cách 0,30 km.\nMột học sinh đề xuất hiệu chuẩn máy thu tại phút thứ 0 để triệt tiêu sai số ban đầu. Học sinh khác đề xuất sử dụng hai tín hiệu đồng thời rồi lấy hiệu khoảng cách, vì phép trừ có thể loại bỏ phần sai số chung. Tuy vậy, loại bỏ sai số chung không đồng nghĩa loại bỏ hoàn toàn sai số của từng phép đo. Khi đánh giá một giải pháp GPS, cần phân biệt sai lệch hệ thống, độ trôi theo thời gian và độ không chắc chắn do nhiễu ngẫu nhiên.\ndi* = di + cb + εi, e = cb.\n[Bảng 1. Dữ liệu khảo sát mô phỏng: t (phút) = 0, 10, 20, 30; e (km) tương ứng = 0,60; 0,75; 0,90; 1,05.]\n[Hình 1. Đồ thị số liệu mô phỏng e theo t qua các điểm (0; 0,60), (10; 0,75), (20; 0,90), (30; 1,05) — đường thẳng tăng đều. Bảng 1 và Hình 1: số liệu mô phỏng phục vụ bài toán, không phải số đo từ bài báo.]\nNguồn gợi mở: Tia Sáng (18/7/2025), “Daniel Kleppner: Nhà vật lý mang lại độ chính xác cho GPS”.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "sci",
+   "type": "single",
+   "text": "Cùng tại phút thứ 30, hai khoảng cách giả đến S và Q lần lượt là 20 401,05 km và 20 751,05 km. Giả sử chỉ có sai lệch đồng hồ chung, hiệu hai khoảng cách hình học chuẩn là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q03",
+   "passage": "Ngữ liệu 01 — ĐỒNG HỒ NGUYÊN TỬ VÀ SAI SỐ ĐỊNH VỊ GPS\nĐộ chính xác của hệ thống định vị vệ tinh không chỉ phụ thuộc vào vị trí vệ tinh mà còn phụ thuộc vào cách đo thời gian truyền sóng vô tuyến. Bài viết về nhà vật lý Daniel Kleppner trên Tia Sáng đề cập đến sự phát triển của đồng hồ nguyên tử và maser hydro, những công nghệ đặt nền tảng cho việc đồng bộ thời gian trong các hệ thống GPS. Đồng hồ nguyên tử sử dụng một chuyển mức nguyên tử có tần số chuẩn để theo dõi thời gian ổn định, thay vì dựa vào dao động cơ học thông thường.\nTrong mô hình đơn giản của bài tập này, tín hiệu vô tuyến truyền trong chân không với tốc độ c = 3,0×10^8 m/s. Một máy thu lấy khoảng thời gian từ lúc vệ tinh phát tín hiệu đến lúc nhận để tính “khoảng cách giả” đến vệ tinh. Nếu đồng hồ của máy thu lệch đồng thời một lượng b, mọi khoảng cách giả trong cùng một thời điểm đều bị cộng thêm một sai số chung cb. Ngoài sai số chung còn có thể tồn tại sai số riêng εi ở từng kênh đo.\nNhóm học sinh xây dựng bộ số liệu mô phỏng trong Bảng 1 sau khi đã biết các khoảng cách hình học chuẩn từ một trạm hiệu chuẩn. Kí hiệu e là hiệu giữa khoảng cách đo và khoảng cách chuẩn tại cùng thời điểm. Trong khoảng khảo sát, nhóm giả sử độ lệch đồng hồ thay đổi tuyến tính theo thời gian; dữ liệu được lấy đều đặn, trong khi điều kiện truyền sóng và vị trí trạm giữ không đổi. Mỗi 1 μs lệch thời gian gây sai khác khoảng cách 0,30 km.\nMột học sinh đề xuất hiệu chuẩn máy thu tại phút thứ 0 để triệt tiêu sai số ban đầu. Học sinh khác đề xuất sử dụng hai tín hiệu đồng thời rồi lấy hiệu khoảng cách, vì phép trừ có thể loại bỏ phần sai số chung. Tuy vậy, loại bỏ sai số chung không đồng nghĩa loại bỏ hoàn toàn sai số của từng phép đo. Khi đánh giá một giải pháp GPS, cần phân biệt sai lệch hệ thống, độ trôi theo thời gian và độ không chắc chắn do nhiễu ngẫu nhiên.\ndi* = di + cb + εi, e = cb.\n[Bảng 1. Dữ liệu khảo sát mô phỏng: t (phút) = 0, 10, 20, 30; e (km) tương ứng = 0,60; 0,75; 0,90; 1,05.]\n[Hình 1. Đồ thị số liệu mô phỏng e theo t qua các điểm (0; 0,60), (10; 0,75), (20; 0,90), (30; 1,05) — đường thẳng tăng đều. Bảng 1 và Hình 1: số liệu mô phỏng phục vụ bài toán, không phải số đo từ bài báo.]\nNguồn gợi mở: Tia Sáng (18/7/2025), “Daniel Kleppner: Nhà vật lý mang lại độ chính xác cho GPS”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "349,00 km"
+    },
+    {
+     "label": "B",
+     "text": "350,00 km"
+    },
+    {
+     "label": "C",
+     "text": "351,05 km"
+    },
+    {
+     "label": "D",
+     "text": "352,10 km"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "sci",
+   "type": "drag",
+   "text": "Sau khi xóa sai số ban đầu ở phút 0, thiết kế A có tốc độ trôi đúng như Bảng 1; thiết kế B có tốc độ trôi chỉ bằng 1/4 A. Hãy kéo các thẻ vào bốn ô thích hợp; mỗi thẻ dùng tối đa một lần (ngân hàng có 1 thẻ gây nhiễu).\n1. Tốc độ trôi của thiết kế A: [[1]]\n2. Sai số ở phút 40 của A, sau hiệu chuẩn: [[2]]\n3. Sai số ở phút 40 của B, sau hiệu chuẩn: [[3]]\n4. Mức sai số B giảm được so với A ở phút 40: [[4]]",
+   "code": "DRIVE50DE05KHOAHOC-Q04",
+   "passage": "Ngữ liệu 01 — ĐỒNG HỒ NGUYÊN TỬ VÀ SAI SỐ ĐỊNH VỊ GPS\nĐộ chính xác của hệ thống định vị vệ tinh không chỉ phụ thuộc vào vị trí vệ tinh mà còn phụ thuộc vào cách đo thời gian truyền sóng vô tuyến. Bài viết về nhà vật lý Daniel Kleppner trên Tia Sáng đề cập đến sự phát triển của đồng hồ nguyên tử và maser hydro, những công nghệ đặt nền tảng cho việc đồng bộ thời gian trong các hệ thống GPS. Đồng hồ nguyên tử sử dụng một chuyển mức nguyên tử có tần số chuẩn để theo dõi thời gian ổn định, thay vì dựa vào dao động cơ học thông thường.\nTrong mô hình đơn giản của bài tập này, tín hiệu vô tuyến truyền trong chân không với tốc độ c = 3,0×10^8 m/s. Một máy thu lấy khoảng thời gian từ lúc vệ tinh phát tín hiệu đến lúc nhận để tính “khoảng cách giả” đến vệ tinh. Nếu đồng hồ của máy thu lệch đồng thời một lượng b, mọi khoảng cách giả trong cùng một thời điểm đều bị cộng thêm một sai số chung cb. Ngoài sai số chung còn có thể tồn tại sai số riêng εi ở từng kênh đo.\nNhóm học sinh xây dựng bộ số liệu mô phỏng trong Bảng 1 sau khi đã biết các khoảng cách hình học chuẩn từ một trạm hiệu chuẩn. Kí hiệu e là hiệu giữa khoảng cách đo và khoảng cách chuẩn tại cùng thời điểm. Trong khoảng khảo sát, nhóm giả sử độ lệch đồng hồ thay đổi tuyến tính theo thời gian; dữ liệu được lấy đều đặn, trong khi điều kiện truyền sóng và vị trí trạm giữ không đổi. Mỗi 1 μs lệch thời gian gây sai khác khoảng cách 0,30 km.\nMột học sinh đề xuất hiệu chuẩn máy thu tại phút thứ 0 để triệt tiêu sai số ban đầu. Học sinh khác đề xuất sử dụng hai tín hiệu đồng thời rồi lấy hiệu khoảng cách, vì phép trừ có thể loại bỏ phần sai số chung. Tuy vậy, loại bỏ sai số chung không đồng nghĩa loại bỏ hoàn toàn sai số của từng phép đo. Khi đánh giá một giải pháp GPS, cần phân biệt sai lệch hệ thống, độ trôi theo thời gian và độ không chắc chắn do nhiễu ngẫu nhiên.\ndi* = di + cb + εi, e = cb.\n[Bảng 1. Dữ liệu khảo sát mô phỏng: t (phút) = 0, 10, 20, 30; e (km) tương ứng = 0,60; 0,75; 0,90; 1,05.]\n[Hình 1. Đồ thị số liệu mô phỏng e theo t qua các điểm (0; 0,60), (10; 0,75), (20; 0,90), (30; 1,05) — đường thẳng tăng đều. Bảng 1 và Hình 1: số liệu mô phỏng phục vụ bài toán, không phải số đo từ bài báo.]\nNguồn gợi mở: Tia Sáng (18/7/2025), “Daniel Kleppner: Nhà vật lý mang lại độ chính xác cho GPS”.",
+   "bank": [
+    "0,60 km",
+    "0,015 km/phút",
+    "0,15 km",
+    "0,45 km",
+    "1,20 km"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    },
+    {
+     "id": "b4",
+     "label": "(d)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một phép đo đồng thời, mỗi kênh có sai số riêng εi thỏa |εi| ≤ 0,06 km, còn sai số chung của đồng hồ chưa biết. Phát biểu nào được suy ra chắc chắn khi lấy hiệu hai khoảng cách giả?",
+   "code": "DRIVE50DE05KHOAHOC-Q05",
+   "passage": "Ngữ liệu 01 — ĐỒNG HỒ NGUYÊN TỬ VÀ SAI SỐ ĐỊNH VỊ GPS\nĐộ chính xác của hệ thống định vị vệ tinh không chỉ phụ thuộc vào vị trí vệ tinh mà còn phụ thuộc vào cách đo thời gian truyền sóng vô tuyến. Bài viết về nhà vật lý Daniel Kleppner trên Tia Sáng đề cập đến sự phát triển của đồng hồ nguyên tử và maser hydro, những công nghệ đặt nền tảng cho việc đồng bộ thời gian trong các hệ thống GPS. Đồng hồ nguyên tử sử dụng một chuyển mức nguyên tử có tần số chuẩn để theo dõi thời gian ổn định, thay vì dựa vào dao động cơ học thông thường.\nTrong mô hình đơn giản của bài tập này, tín hiệu vô tuyến truyền trong chân không với tốc độ c = 3,0×10^8 m/s. Một máy thu lấy khoảng thời gian từ lúc vệ tinh phát tín hiệu đến lúc nhận để tính “khoảng cách giả” đến vệ tinh. Nếu đồng hồ của máy thu lệch đồng thời một lượng b, mọi khoảng cách giả trong cùng một thời điểm đều bị cộng thêm một sai số chung cb. Ngoài sai số chung còn có thể tồn tại sai số riêng εi ở từng kênh đo.\nNhóm học sinh xây dựng bộ số liệu mô phỏng trong Bảng 1 sau khi đã biết các khoảng cách hình học chuẩn từ một trạm hiệu chuẩn. Kí hiệu e là hiệu giữa khoảng cách đo và khoảng cách chuẩn tại cùng thời điểm. Trong khoảng khảo sát, nhóm giả sử độ lệch đồng hồ thay đổi tuyến tính theo thời gian; dữ liệu được lấy đều đặn, trong khi điều kiện truyền sóng và vị trí trạm giữ không đổi. Mỗi 1 μs lệch thời gian gây sai khác khoảng cách 0,30 km.\nMột học sinh đề xuất hiệu chuẩn máy thu tại phút thứ 0 để triệt tiêu sai số ban đầu. Học sinh khác đề xuất sử dụng hai tín hiệu đồng thời rồi lấy hiệu khoảng cách, vì phép trừ có thể loại bỏ phần sai số chung. Tuy vậy, loại bỏ sai số chung không đồng nghĩa loại bỏ hoàn toàn sai số của từng phép đo. Khi đánh giá một giải pháp GPS, cần phân biệt sai lệch hệ thống, độ trôi theo thời gian và độ không chắc chắn do nhiễu ngẫu nhiên.\ndi* = di + cb + εi, e = cb.\n[Bảng 1. Dữ liệu khảo sát mô phỏng: t (phút) = 0, 10, 20, 30; e (km) tương ứng = 0,60; 0,75; 0,90; 1,05.]\n[Hình 1. Đồ thị số liệu mô phỏng e theo t qua các điểm (0; 0,60), (10; 0,75), (20; 0,90), (30; 1,05) — đường thẳng tăng đều. Bảng 1 và Hình 1: số liệu mô phỏng phục vụ bài toán, không phải số đo từ bài báo.]\nNguồn gợi mở: Tia Sáng (18/7/2025), “Daniel Kleppner: Nhà vật lý mang lại độ chính xác cho GPS”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Sai số của hiệu luôn bằng 0 vì sai lệch đồng hồ đã bị khử."
+    },
+    {
+     "label": "B",
+     "text": "Sai lệch đồng hồ chung bị khử, còn sai số của hiệu có trị tuyệt đối không quá 0,12 km."
+    },
+    {
+     "label": "C",
+     "text": "Sai lệch đồng hồ chung tăng gấp đôi, còn sai số riêng bị khử."
+    },
+    {
+     "label": "D",
+     "text": "Có thể xác định riêng từng khoảng cách chuẩn chính xác tuyệt đối mà không cần hiệu chuẩn."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, vùng bước sóng nào phù hợp nhất để cảm biến trực tiếp bức xạ hồng ngoại nhiệt của cơ thể người?",
+   "code": "DRIVE50DE05KHOAHOC-Q06",
+   "passage": "Ngữ liệu 02 — CHIP ẢNH NHIỆT: ĐỘ NHẠY VÀ TỐC ĐỘ ĐÁP ỨNG\nBài viết của Tia Sáng về nghiên cứu chip ảnh nhiệt tại Việt Nam cho biết vật thể ở nhiệt độ thông thường vẫn phát bức xạ điện từ, trong đó bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Một ma trận cảm biến có thể biến sự khác biệt bức xạ ở các vị trí trong cảnh vật thành tín hiệu điện, từ đó tạo ảnh nhiệt mà không cần chiếu ánh sáng nhìn thấy. Vấn đề kỹ thuật là đồng thời tăng độ nhạy, rút ngắn thời gian phản hồi và hạn chế nhiễu.\nĐể mô phỏng một phần nguyên lý cảm biến kiểu nhiệt điện trở, một nhóm nghiên cứu đề xuất ba mẫu X, Y, Z. Mỗi điểm ảnh hấp thụ tỉ lệ η của công suất hồng ngoại tới P, làm điểm ảnh nóng hơn nền một lượng ΔT. Ở trạng thái cân bằng, nhóm sử dụng mô hình tuyến tính ΔT = ηP/G, trong đó G là độ dẫn nhiệt từ điểm ảnh ra môi trường. Điện trở thay đổi gần đúng theo R = R0[1 + αΔT] với hệ số nhiệt điện trở α < 0.\nKhi cấp dòng điện không đổi I, điện áp đo trên điểm ảnh là V = IR. Vì α âm, tăng nhiệt độ khiến điện trở và điện áp giảm. Để mô tả tốc độ phản hồi sau khi bật nguồn hồng ngoại, nhóm dùng thời hằng τ = C/G, với C là nhiệt dung hiệu dụng của điểm ảnh. Giá trị G nhỏ tăng độ tăng nhiệt ở cùng P nhưng thường làm quá trình đáp ứng chậm hơn nếu C giữ nguyên; vì vậy lựa chọn mẫu phải xét ít nhất hai chỉ tiêu.\nTrong các phép thử mô phỏng, giữ cố định R0 = 100 kΩ, I = 10 μA, α = −0,020 K^-1 và η = 0,75. Khi khảo sát một nguồn hồng ngoại có P = 8 μW, nhóm đo ba thông số của mỗi mẫu như Bảng 2. Các thông số này là giá trị quy ước trong bài toán và không phải kết quả thực nghiệm của nhóm nghiên cứu được nhắc tới trên báo.\nΔT = ηP/G, R = R0(1 + αΔT), τ = C/G.\n[Bảng 2. Dữ liệu khảo sát mô phỏng: Mẫu X: G = 6 μW/K, C = 60 μJ/K; Mẫu Y: G = 3 μW/K, C = 24 μJ/K; Mẫu Z: G = 2 μW/K, C = 30 μJ/K.]\n[Hình 2. Đồ thị số liệu mô phỏng suy ra từ Bảng 2 và mô hình (ΔT của X, Y, Z lần lượt 1, 2, 3 K khi P = 8 μW). Bảng 2 và Hình 2: dữ liệu mô phỏng; đồ thị chỉ thể hiện hệ quả từ mô hình đã cho.]\nNguồn gợi mở: Tia Sáng, “PGS. TS Nguyễn Trần Thuật: Trên biên giới mới của chip ảnh nhiệt”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,4–0,7 μm"
+    },
+    {
+     "label": "B",
+     "text": "1–2 nm"
+    },
+    {
+     "label": "C",
+     "text": "8–12 μm"
+    },
+    {
+     "label": "D",
+     "text": "1–10 m"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "sci",
+   "type": "tf",
+   "text": "Dùng mô hình và Bảng 2 với P = 8 μW. Đánh dấu Đúng hoặc Sai ở từng nhận định.",
+   "code": "DRIVE50DE05KHOAHOC-Q07",
+   "passage": "Ngữ liệu 02 — CHIP ẢNH NHIỆT: ĐỘ NHẠY VÀ TỐC ĐỘ ĐÁP ỨNG\nBài viết của Tia Sáng về nghiên cứu chip ảnh nhiệt tại Việt Nam cho biết vật thể ở nhiệt độ thông thường vẫn phát bức xạ điện từ, trong đó bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Một ma trận cảm biến có thể biến sự khác biệt bức xạ ở các vị trí trong cảnh vật thành tín hiệu điện, từ đó tạo ảnh nhiệt mà không cần chiếu ánh sáng nhìn thấy. Vấn đề kỹ thuật là đồng thời tăng độ nhạy, rút ngắn thời gian phản hồi và hạn chế nhiễu.\nĐể mô phỏng một phần nguyên lý cảm biến kiểu nhiệt điện trở, một nhóm nghiên cứu đề xuất ba mẫu X, Y, Z. Mỗi điểm ảnh hấp thụ tỉ lệ η của công suất hồng ngoại tới P, làm điểm ảnh nóng hơn nền một lượng ΔT. Ở trạng thái cân bằng, nhóm sử dụng mô hình tuyến tính ΔT = ηP/G, trong đó G là độ dẫn nhiệt từ điểm ảnh ra môi trường. Điện trở thay đổi gần đúng theo R = R0[1 + αΔT] với hệ số nhiệt điện trở α < 0.\nKhi cấp dòng điện không đổi I, điện áp đo trên điểm ảnh là V = IR. Vì α âm, tăng nhiệt độ khiến điện trở và điện áp giảm. Để mô tả tốc độ phản hồi sau khi bật nguồn hồng ngoại, nhóm dùng thời hằng τ = C/G, với C là nhiệt dung hiệu dụng của điểm ảnh. Giá trị G nhỏ tăng độ tăng nhiệt ở cùng P nhưng thường làm quá trình đáp ứng chậm hơn nếu C giữ nguyên; vì vậy lựa chọn mẫu phải xét ít nhất hai chỉ tiêu.\nTrong các phép thử mô phỏng, giữ cố định R0 = 100 kΩ, I = 10 μA, α = −0,020 K^-1 và η = 0,75. Khi khảo sát một nguồn hồng ngoại có P = 8 μW, nhóm đo ba thông số của mỗi mẫu như Bảng 2. Các thông số này là giá trị quy ước trong bài toán và không phải kết quả thực nghiệm của nhóm nghiên cứu được nhắc tới trên báo.\nΔT = ηP/G, R = R0(1 + αΔT), τ = C/G.\n[Bảng 2. Dữ liệu khảo sát mô phỏng: Mẫu X: G = 6 μW/K, C = 60 μJ/K; Mẫu Y: G = 3 μW/K, C = 24 μJ/K; Mẫu Z: G = 2 μW/K, C = 30 μJ/K.]\n[Hình 2. Đồ thị số liệu mô phỏng suy ra từ Bảng 2 và mô hình (ΔT của X, Y, Z lần lượt 1, 2, 3 K khi P = 8 μW). Bảng 2 và Hình 2: dữ liệu mô phỏng; đồ thị chỉ thể hiện hệ quả từ mô hình đã cho.]\nNguồn gợi mở: Tia Sáng, “PGS. TS Nguyễn Trần Thuật: Trên biên giới mới của chip ảnh nhiệt”.",
+   "statements": [
+    "Mẫu X tăng nhiệt độ cân bằng 1 K."
+   ]
+  },
+  {
+   "n": 8,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi có nguồn hồng ngoại P = 8 μW, điện áp trên mẫu Y gần bằng bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q08",
+   "passage": "Ngữ liệu 02 — CHIP ẢNH NHIỆT: ĐỘ NHẠY VÀ TỐC ĐỘ ĐÁP ỨNG\nBài viết của Tia Sáng về nghiên cứu chip ảnh nhiệt tại Việt Nam cho biết vật thể ở nhiệt độ thông thường vẫn phát bức xạ điện từ, trong đó bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Một ma trận cảm biến có thể biến sự khác biệt bức xạ ở các vị trí trong cảnh vật thành tín hiệu điện, từ đó tạo ảnh nhiệt mà không cần chiếu ánh sáng nhìn thấy. Vấn đề kỹ thuật là đồng thời tăng độ nhạy, rút ngắn thời gian phản hồi và hạn chế nhiễu.\nĐể mô phỏng một phần nguyên lý cảm biến kiểu nhiệt điện trở, một nhóm nghiên cứu đề xuất ba mẫu X, Y, Z. Mỗi điểm ảnh hấp thụ tỉ lệ η của công suất hồng ngoại tới P, làm điểm ảnh nóng hơn nền một lượng ΔT. Ở trạng thái cân bằng, nhóm sử dụng mô hình tuyến tính ΔT = ηP/G, trong đó G là độ dẫn nhiệt từ điểm ảnh ra môi trường. Điện trở thay đổi gần đúng theo R = R0[1 + αΔT] với hệ số nhiệt điện trở α < 0.\nKhi cấp dòng điện không đổi I, điện áp đo trên điểm ảnh là V = IR. Vì α âm, tăng nhiệt độ khiến điện trở và điện áp giảm. Để mô tả tốc độ phản hồi sau khi bật nguồn hồng ngoại, nhóm dùng thời hằng τ = C/G, với C là nhiệt dung hiệu dụng của điểm ảnh. Giá trị G nhỏ tăng độ tăng nhiệt ở cùng P nhưng thường làm quá trình đáp ứng chậm hơn nếu C giữ nguyên; vì vậy lựa chọn mẫu phải xét ít nhất hai chỉ tiêu.\nTrong các phép thử mô phỏng, giữ cố định R0 = 100 kΩ, I = 10 μA, α = −0,020 K^-1 và η = 0,75. Khi khảo sát một nguồn hồng ngoại có P = 8 μW, nhóm đo ba thông số của mỗi mẫu như Bảng 2. Các thông số này là giá trị quy ước trong bài toán và không phải kết quả thực nghiệm của nhóm nghiên cứu được nhắc tới trên báo.\nΔT = ηP/G, R = R0(1 + αΔT), τ = C/G.\n[Bảng 2. Dữ liệu khảo sát mô phỏng: Mẫu X: G = 6 μW/K, C = 60 μJ/K; Mẫu Y: G = 3 μW/K, C = 24 μJ/K; Mẫu Z: G = 2 μW/K, C = 30 μJ/K.]\n[Hình 2. Đồ thị số liệu mô phỏng suy ra từ Bảng 2 và mô hình (ΔT của X, Y, Z lần lượt 1, 2, 3 K khi P = 8 μW). Bảng 2 và Hình 2: dữ liệu mô phỏng; đồ thị chỉ thể hiện hệ quả từ mô hình đã cho.]\nNguồn gợi mở: Tia Sáng, “PGS. TS Nguyễn Trần Thuật: Trên biên giới mới của chip ảnh nhiệt”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,94 V"
+    },
+    {
+     "label": "B",
+     "text": "0,96 V"
+    },
+    {
+     "label": "C",
+     "text": "0,98 V"
+    },
+    {
+     "label": "D",
+     "text": "1,04 V"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "sci",
+   "type": "single",
+   "text": "Một camera yêu cầu biên độ thay đổi điện áp ít nhất 40 mV khi P = 8 μW và thời hằng không vượt quá 9 s. Trong ba mẫu X, Y, Z, phương án nào đồng thời thỏa hai điều kiện?",
+   "code": "DRIVE50DE05KHOAHOC-Q09",
+   "passage": "Ngữ liệu 02 — CHIP ẢNH NHIỆT: ĐỘ NHẠY VÀ TỐC ĐỘ ĐÁP ỨNG\nBài viết của Tia Sáng về nghiên cứu chip ảnh nhiệt tại Việt Nam cho biết vật thể ở nhiệt độ thông thường vẫn phát bức xạ điện từ, trong đó bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Một ma trận cảm biến có thể biến sự khác biệt bức xạ ở các vị trí trong cảnh vật thành tín hiệu điện, từ đó tạo ảnh nhiệt mà không cần chiếu ánh sáng nhìn thấy. Vấn đề kỹ thuật là đồng thời tăng độ nhạy, rút ngắn thời gian phản hồi và hạn chế nhiễu.\nĐể mô phỏng một phần nguyên lý cảm biến kiểu nhiệt điện trở, một nhóm nghiên cứu đề xuất ba mẫu X, Y, Z. Mỗi điểm ảnh hấp thụ tỉ lệ η của công suất hồng ngoại tới P, làm điểm ảnh nóng hơn nền một lượng ΔT. Ở trạng thái cân bằng, nhóm sử dụng mô hình tuyến tính ΔT = ηP/G, trong đó G là độ dẫn nhiệt từ điểm ảnh ra môi trường. Điện trở thay đổi gần đúng theo R = R0[1 + αΔT] với hệ số nhiệt điện trở α < 0.\nKhi cấp dòng điện không đổi I, điện áp đo trên điểm ảnh là V = IR. Vì α âm, tăng nhiệt độ khiến điện trở và điện áp giảm. Để mô tả tốc độ phản hồi sau khi bật nguồn hồng ngoại, nhóm dùng thời hằng τ = C/G, với C là nhiệt dung hiệu dụng của điểm ảnh. Giá trị G nhỏ tăng độ tăng nhiệt ở cùng P nhưng thường làm quá trình đáp ứng chậm hơn nếu C giữ nguyên; vì vậy lựa chọn mẫu phải xét ít nhất hai chỉ tiêu.\nTrong các phép thử mô phỏng, giữ cố định R0 = 100 kΩ, I = 10 μA, α = −0,020 K^-1 và η = 0,75. Khi khảo sát một nguồn hồng ngoại có P = 8 μW, nhóm đo ba thông số của mỗi mẫu như Bảng 2. Các thông số này là giá trị quy ước trong bài toán và không phải kết quả thực nghiệm của nhóm nghiên cứu được nhắc tới trên báo.\nΔT = ηP/G, R = R0(1 + αΔT), τ = C/G.\n[Bảng 2. Dữ liệu khảo sát mô phỏng: Mẫu X: G = 6 μW/K, C = 60 μJ/K; Mẫu Y: G = 3 μW/K, C = 24 μJ/K; Mẫu Z: G = 2 μW/K, C = 30 μJ/K.]\n[Hình 2. Đồ thị số liệu mô phỏng suy ra từ Bảng 2 và mô hình (ΔT của X, Y, Z lần lượt 1, 2, 3 K khi P = 8 μW). Bảng 2 và Hình 2: dữ liệu mô phỏng; đồ thị chỉ thể hiện hệ quả từ mô hình đã cho.]\nNguồn gợi mở: Tia Sáng, “PGS. TS Nguyễn Trần Thuật: Trên biên giới mới của chip ảnh nhiệt”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ mẫu X."
+    },
+    {
+     "label": "B",
+     "text": "Cả hai mẫu X và Y."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ mẫu Y."
+    },
+    {
+     "label": "D",
+     "text": "Chỉ mẫu Z."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "sci",
+   "type": "input",
+   "text": "Một cải tiến trên mẫu Y làm hiệu suất hấp thụ tăng từ 0,75 lên 0,90, đồng thời G tăng từ 3 lên 4 μW/K. Giữ C = 24 μJ/K và các thông số còn lại không đổi. Điền (i) mức giảm biên độ điện áp theo phần trăm.\n(i) Mức giảm biên độ: [[input:ans1]] %.",
+   "code": "DRIVE50DE05KHOAHOC-Q10",
+   "passage": "Ngữ liệu 02 — CHIP ẢNH NHIỆT: ĐỘ NHẠY VÀ TỐC ĐỘ ĐÁP ỨNG\nBài viết của Tia Sáng về nghiên cứu chip ảnh nhiệt tại Việt Nam cho biết vật thể ở nhiệt độ thông thường vẫn phát bức xạ điện từ, trong đó bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Một ma trận cảm biến có thể biến sự khác biệt bức xạ ở các vị trí trong cảnh vật thành tín hiệu điện, từ đó tạo ảnh nhiệt mà không cần chiếu ánh sáng nhìn thấy. Vấn đề kỹ thuật là đồng thời tăng độ nhạy, rút ngắn thời gian phản hồi và hạn chế nhiễu.\nĐể mô phỏng một phần nguyên lý cảm biến kiểu nhiệt điện trở, một nhóm nghiên cứu đề xuất ba mẫu X, Y, Z. Mỗi điểm ảnh hấp thụ tỉ lệ η của công suất hồng ngoại tới P, làm điểm ảnh nóng hơn nền một lượng ΔT. Ở trạng thái cân bằng, nhóm sử dụng mô hình tuyến tính ΔT = ηP/G, trong đó G là độ dẫn nhiệt từ điểm ảnh ra môi trường. Điện trở thay đổi gần đúng theo R = R0[1 + αΔT] với hệ số nhiệt điện trở α < 0.\nKhi cấp dòng điện không đổi I, điện áp đo trên điểm ảnh là V = IR. Vì α âm, tăng nhiệt độ khiến điện trở và điện áp giảm. Để mô tả tốc độ phản hồi sau khi bật nguồn hồng ngoại, nhóm dùng thời hằng τ = C/G, với C là nhiệt dung hiệu dụng của điểm ảnh. Giá trị G nhỏ tăng độ tăng nhiệt ở cùng P nhưng thường làm quá trình đáp ứng chậm hơn nếu C giữ nguyên; vì vậy lựa chọn mẫu phải xét ít nhất hai chỉ tiêu.\nTrong các phép thử mô phỏng, giữ cố định R0 = 100 kΩ, I = 10 μA, α = −0,020 K^-1 và η = 0,75. Khi khảo sát một nguồn hồng ngoại có P = 8 μW, nhóm đo ba thông số của mỗi mẫu như Bảng 2. Các thông số này là giá trị quy ước trong bài toán và không phải kết quả thực nghiệm của nhóm nghiên cứu được nhắc tới trên báo.\nΔT = ηP/G, R = R0(1 + αΔT), τ = C/G.\n[Bảng 2. Dữ liệu khảo sát mô phỏng: Mẫu X: G = 6 μW/K, C = 60 μJ/K; Mẫu Y: G = 3 μW/K, C = 24 μJ/K; Mẫu Z: G = 2 μW/K, C = 30 μJ/K.]\n[Hình 2. Đồ thị số liệu mô phỏng suy ra từ Bảng 2 và mô hình (ΔT của X, Y, Z lần lượt 1, 2, 3 K khi P = 8 μW). Bảng 2 và Hình 2: dữ liệu mô phỏng; đồ thị chỉ thể hiện hệ quả từ mô hình đã cho.]\nNguồn gợi mở: Tia Sáng, “PGS. TS Nguyễn Trần Thuật: Trên biên giới mới của chip ảnh nhiệt”.",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "sci",
+   "type": "single",
+   "text": "Nếu giữ nguyên ρ, A và Cp, khi vận tốc gió tăng từ 8 lên 10 m/s thì công suất thu nhận tăng theo tỉ số gần bằng bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q11",
+   "passage": "Ngữ liệu 03 — TURBINE GIÓ: LUẬT LŨY THỪA BA VÀ GIỚI HẠN MÔ HÌNH\nMột bài viết trên Tia Sáng giới thiệu turbine gió ngoài khơi MySE 16-260 với công suất định mức 16 MW và sản lượng điện dự kiến hơn 66 triệu kWh mỗi năm. Tuy nhiên, công suất định mức là giá trị thiết kế tại những điều kiện nhất định, không có nghĩa turbine luôn phát ra công suất đó trong suốt cả năm. Năng lượng thực tế còn phụ thuộc vận tốc gió, chế độ vận hành, thời gian bảo trì và tổn thất chuyển đổi.\nĐể đánh giá việc suy luận từ số liệu, một câu lạc bộ khoa học xây dựng mô hình turbine minh họa khác với turbine được nhắc trong bài báo. Đặt bán kính quét R = 100 m, khối lượng riêng không khí ρ = 1,20 kg/m^3 và diện tích quét gần đúng A = 31 400 m^2. Công suất cơ thu nhận từ gió được tính bằng P = (1/2)ρAv^3Cp, trong đó v là vận tốc gió và Cp là hệ số thu năng lượng, phụ thuộc cấu hình và chế độ hoạt động. Theo định luật bảo toàn năng lượng, Cp không thể vượt quá 1; với mô hình đĩa tác dụng lý tưởng, giới hạn Betz bằng 16/27.\nHọc sinh Minh đưa ra giả thuyết H1: trong khoảng vận tốc được khảo sát, Cp gần như không đổi nên công suất tỉ lệ với lập phương vận tốc. Học sinh Lan đưa ra giả thuyết H2: ở vận tốc lớn, Cp có thể giảm do điều khiển cánh hoặc các giới hạn khí động; vì vậy công suất tăng chậm hơn luật lũy thừa ba. Nhóm thống nhất giữ nguyên R và ρ, đặt trục turbine thẳng hướng gió và đo công suất ở các vận tốc khác nhau.\nKết quả mô phỏng được ghi trong Bảng 3; các giá trị công suất đã được làm tròn đến 0,01 MW. Để tránh suy luận vượt quá bằng chứng, nhóm phân biệt giữa phát hiện Cp biến đổi và việc xác định nguyên nhân vật lý cụ thể của sự biến đổi. Chỉ từ công suất và tốc độ gió, ta có thể ước lượng Cp nhưng không thể khẳng định góc cánh đã thay đổi hay cơ cấu điều khiển nào được kích hoạt nếu chưa thu thêm phép đo phù hợp.\nP = (1/2)ρAv^3Cp, A = πR^2.\n[Bảng 3. Dữ liệu khảo sát mô phỏng: v (m/s) = 8, 10, 12, 14; P (MW) tương ứng = 3,86; 7,54; 11,72; 13,96.]\n[Hình 3. Đồ thị số liệu mô phỏng P theo v qua các điểm (8; 3,86), (10; 7,54), (12; 11,72), (14; 13,96) MW. Bảng 3 và Hình 3: số liệu mô phỏng, turbine trong bài toán không phải MySE 16-260.]\nNguồn gợi mở: Tia Sáng (26/7/2023), “Turbine gió lớn nhất thế giới bắt đầu hoạt động”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1,25"
+    },
+    {
+     "label": "B",
+     "text": "1,56"
+    },
+    {
+     "label": "C",
+     "text": "1,75"
+    },
+    {
+     "label": "D",
+     "text": "1,95"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "sci",
+   "type": "drag",
+   "text": "Từ thông tin về turbine MySE 16-260 và số liệu năm có 8760 h, hãy ghép mỗi ô với một thẻ số liệu phù hợp. Sản lượng dự kiến dùng trong bài là 66 triệu kWh/năm (ngân hàng có 1 thẻ gây nhiễu).\n1. Công suất định mức turbine được bài báo nêu: [[1]]\n2. Sản lượng điện dự kiến hằng năm: [[2]]\n3. Điện năng tối đa nếu luôn chạy định mức suốt năm: [[3]]\n4. Hệ số công suất năm tương ứng: [[4]]",
+   "code": "DRIVE50DE05KHOAHOC-Q12",
+   "passage": "Ngữ liệu 03 — TURBINE GIÓ: LUẬT LŨY THỪA BA VÀ GIỚI HẠN MÔ HÌNH\nMột bài viết trên Tia Sáng giới thiệu turbine gió ngoài khơi MySE 16-260 với công suất định mức 16 MW và sản lượng điện dự kiến hơn 66 triệu kWh mỗi năm. Tuy nhiên, công suất định mức là giá trị thiết kế tại những điều kiện nhất định, không có nghĩa turbine luôn phát ra công suất đó trong suốt cả năm. Năng lượng thực tế còn phụ thuộc vận tốc gió, chế độ vận hành, thời gian bảo trì và tổn thất chuyển đổi.\nĐể đánh giá việc suy luận từ số liệu, một câu lạc bộ khoa học xây dựng mô hình turbine minh họa khác với turbine được nhắc trong bài báo. Đặt bán kính quét R = 100 m, khối lượng riêng không khí ρ = 1,20 kg/m^3 và diện tích quét gần đúng A = 31 400 m^2. Công suất cơ thu nhận từ gió được tính bằng P = (1/2)ρAv^3Cp, trong đó v là vận tốc gió và Cp là hệ số thu năng lượng, phụ thuộc cấu hình và chế độ hoạt động. Theo định luật bảo toàn năng lượng, Cp không thể vượt quá 1; với mô hình đĩa tác dụng lý tưởng, giới hạn Betz bằng 16/27.\nHọc sinh Minh đưa ra giả thuyết H1: trong khoảng vận tốc được khảo sát, Cp gần như không đổi nên công suất tỉ lệ với lập phương vận tốc. Học sinh Lan đưa ra giả thuyết H2: ở vận tốc lớn, Cp có thể giảm do điều khiển cánh hoặc các giới hạn khí động; vì vậy công suất tăng chậm hơn luật lũy thừa ba. Nhóm thống nhất giữ nguyên R và ρ, đặt trục turbine thẳng hướng gió và đo công suất ở các vận tốc khác nhau.\nKết quả mô phỏng được ghi trong Bảng 3; các giá trị công suất đã được làm tròn đến 0,01 MW. Để tránh suy luận vượt quá bằng chứng, nhóm phân biệt giữa phát hiện Cp biến đổi và việc xác định nguyên nhân vật lý cụ thể của sự biến đổi. Chỉ từ công suất và tốc độ gió, ta có thể ước lượng Cp nhưng không thể khẳng định góc cánh đã thay đổi hay cơ cấu điều khiển nào được kích hoạt nếu chưa thu thêm phép đo phù hợp.\nP = (1/2)ρAv^3Cp, A = πR^2.\n[Bảng 3. Dữ liệu khảo sát mô phỏng: v (m/s) = 8, 10, 12, 14; P (MW) tương ứng = 3,86; 7,54; 11,72; 13,96.]\n[Hình 3. Đồ thị số liệu mô phỏng P theo v qua các điểm (8; 3,86), (10; 7,54), (12; 11,72), (14; 13,96) MW. Bảng 3 và Hình 3: số liệu mô phỏng, turbine trong bài toán không phải MySE 16-260.]\nNguồn gợi mở: Tia Sáng (26/7/2023), “Turbine gió lớn nhất thế giới bắt đầu hoạt động”.",
+   "bank": [
+    "16 MW",
+    "66 triệu kWh/năm",
+    "140,16 triệu kWh/năm",
+    "47,1%",
+    "0,40"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    },
+    {
+     "id": "b4",
+     "label": "(d)"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở vận tốc 10 m/s, dùng công thức và số liệu của mô hình để ước lượng Cp; lấy A = 31 400 m^2.",
+   "code": "DRIVE50DE05KHOAHOC-Q13",
+   "passage": "Ngữ liệu 03 — TURBINE GIÓ: LUẬT LŨY THỪA BA VÀ GIỚI HẠN MÔ HÌNH\nMột bài viết trên Tia Sáng giới thiệu turbine gió ngoài khơi MySE 16-260 với công suất định mức 16 MW và sản lượng điện dự kiến hơn 66 triệu kWh mỗi năm. Tuy nhiên, công suất định mức là giá trị thiết kế tại những điều kiện nhất định, không có nghĩa turbine luôn phát ra công suất đó trong suốt cả năm. Năng lượng thực tế còn phụ thuộc vận tốc gió, chế độ vận hành, thời gian bảo trì và tổn thất chuyển đổi.\nĐể đánh giá việc suy luận từ số liệu, một câu lạc bộ khoa học xây dựng mô hình turbine minh họa khác với turbine được nhắc trong bài báo. Đặt bán kính quét R = 100 m, khối lượng riêng không khí ρ = 1,20 kg/m^3 và diện tích quét gần đúng A = 31 400 m^2. Công suất cơ thu nhận từ gió được tính bằng P = (1/2)ρAv^3Cp, trong đó v là vận tốc gió và Cp là hệ số thu năng lượng, phụ thuộc cấu hình và chế độ hoạt động. Theo định luật bảo toàn năng lượng, Cp không thể vượt quá 1; với mô hình đĩa tác dụng lý tưởng, giới hạn Betz bằng 16/27.\nHọc sinh Minh đưa ra giả thuyết H1: trong khoảng vận tốc được khảo sát, Cp gần như không đổi nên công suất tỉ lệ với lập phương vận tốc. Học sinh Lan đưa ra giả thuyết H2: ở vận tốc lớn, Cp có thể giảm do điều khiển cánh hoặc các giới hạn khí động; vì vậy công suất tăng chậm hơn luật lũy thừa ba. Nhóm thống nhất giữ nguyên R và ρ, đặt trục turbine thẳng hướng gió và đo công suất ở các vận tốc khác nhau.\nKết quả mô phỏng được ghi trong Bảng 3; các giá trị công suất đã được làm tròn đến 0,01 MW. Để tránh suy luận vượt quá bằng chứng, nhóm phân biệt giữa phát hiện Cp biến đổi và việc xác định nguyên nhân vật lý cụ thể của sự biến đổi. Chỉ từ công suất và tốc độ gió, ta có thể ước lượng Cp nhưng không thể khẳng định góc cánh đã thay đổi hay cơ cấu điều khiển nào được kích hoạt nếu chưa thu thêm phép đo phù hợp.\nP = (1/2)ρAv^3Cp, A = πR^2.\n[Bảng 3. Dữ liệu khảo sát mô phỏng: v (m/s) = 8, 10, 12, 14; P (MW) tương ứng = 3,86; 7,54; 11,72; 13,96.]\n[Hình 3. Đồ thị số liệu mô phỏng P theo v qua các điểm (8; 3,86), (10; 7,54), (12; 11,72), (14; 13,96) MW. Bảng 3 và Hình 3: số liệu mô phỏng, turbine trong bài toán không phải MySE 16-260.]\nNguồn gợi mở: Tia Sáng (26/7/2023), “Turbine gió lớn nhất thế giới bắt đầu hoạt động”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,40"
+    },
+    {
+     "label": "B",
+     "text": "0,45"
+    },
+    {
+     "label": "C",
+     "text": "0,50"
+    },
+    {
+     "label": "D",
+     "text": "0,55"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét Bảng 3 với A = 31 400 m^2. Đánh dấu đúng hoặc sai cho mỗi nhận định về H1, H2 và các số liệu.",
+   "code": "DRIVE50DE05KHOAHOC-Q14",
+   "passage": "Ngữ liệu 03 — TURBINE GIÓ: LUẬT LŨY THỪA BA VÀ GIỚI HẠN MÔ HÌNH\nMột bài viết trên Tia Sáng giới thiệu turbine gió ngoài khơi MySE 16-260 với công suất định mức 16 MW và sản lượng điện dự kiến hơn 66 triệu kWh mỗi năm. Tuy nhiên, công suất định mức là giá trị thiết kế tại những điều kiện nhất định, không có nghĩa turbine luôn phát ra công suất đó trong suốt cả năm. Năng lượng thực tế còn phụ thuộc vận tốc gió, chế độ vận hành, thời gian bảo trì và tổn thất chuyển đổi.\nĐể đánh giá việc suy luận từ số liệu, một câu lạc bộ khoa học xây dựng mô hình turbine minh họa khác với turbine được nhắc trong bài báo. Đặt bán kính quét R = 100 m, khối lượng riêng không khí ρ = 1,20 kg/m^3 và diện tích quét gần đúng A = 31 400 m^2. Công suất cơ thu nhận từ gió được tính bằng P = (1/2)ρAv^3Cp, trong đó v là vận tốc gió và Cp là hệ số thu năng lượng, phụ thuộc cấu hình và chế độ hoạt động. Theo định luật bảo toàn năng lượng, Cp không thể vượt quá 1; với mô hình đĩa tác dụng lý tưởng, giới hạn Betz bằng 16/27.\nHọc sinh Minh đưa ra giả thuyết H1: trong khoảng vận tốc được khảo sát, Cp gần như không đổi nên công suất tỉ lệ với lập phương vận tốc. Học sinh Lan đưa ra giả thuyết H2: ở vận tốc lớn, Cp có thể giảm do điều khiển cánh hoặc các giới hạn khí động; vì vậy công suất tăng chậm hơn luật lũy thừa ba. Nhóm thống nhất giữ nguyên R và ρ, đặt trục turbine thẳng hướng gió và đo công suất ở các vận tốc khác nhau.\nKết quả mô phỏng được ghi trong Bảng 3; các giá trị công suất đã được làm tròn đến 0,01 MW. Để tránh suy luận vượt quá bằng chứng, nhóm phân biệt giữa phát hiện Cp biến đổi và việc xác định nguyên nhân vật lý cụ thể của sự biến đổi. Chỉ từ công suất và tốc độ gió, ta có thể ước lượng Cp nhưng không thể khẳng định góc cánh đã thay đổi hay cơ cấu điều khiển nào được kích hoạt nếu chưa thu thêm phép đo phù hợp.\nP = (1/2)ρAv^3Cp, A = πR^2.\n[Bảng 3. Dữ liệu khảo sát mô phỏng: v (m/s) = 8, 10, 12, 14; P (MW) tương ứng = 3,86; 7,54; 11,72; 13,96.]\n[Hình 3. Đồ thị số liệu mô phỏng P theo v qua các điểm (8; 3,86), (10; 7,54), (12; 11,72), (14; 13,96) MW. Bảng 3 và Hình 3: số liệu mô phỏng, turbine trong bài toán không phải MySE 16-260.]\nNguồn gợi mở: Tia Sáng (26/7/2023), “Turbine gió lớn nhất thế giới bắt đầu hoạt động”.",
+   "statements": [
+    "Tại v = 12 m/s, hệ số Cp xấp xỉ 0,36."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "sci",
+   "type": "single",
+   "text": "Khi so sánh hai điểm v = 10 và 14 m/s, phát biểu nào phản ánh đúng nhất sức mạnh của bằng chứng đã cho?",
+   "code": "DRIVE50DE05KHOAHOC-Q15",
+   "passage": "Ngữ liệu 03 — TURBINE GIÓ: LUẬT LŨY THỪA BA VÀ GIỚI HẠN MÔ HÌNH\nMột bài viết trên Tia Sáng giới thiệu turbine gió ngoài khơi MySE 16-260 với công suất định mức 16 MW và sản lượng điện dự kiến hơn 66 triệu kWh mỗi năm. Tuy nhiên, công suất định mức là giá trị thiết kế tại những điều kiện nhất định, không có nghĩa turbine luôn phát ra công suất đó trong suốt cả năm. Năng lượng thực tế còn phụ thuộc vận tốc gió, chế độ vận hành, thời gian bảo trì và tổn thất chuyển đổi.\nĐể đánh giá việc suy luận từ số liệu, một câu lạc bộ khoa học xây dựng mô hình turbine minh họa khác với turbine được nhắc trong bài báo. Đặt bán kính quét R = 100 m, khối lượng riêng không khí ρ = 1,20 kg/m^3 và diện tích quét gần đúng A = 31 400 m^2. Công suất cơ thu nhận từ gió được tính bằng P = (1/2)ρAv^3Cp, trong đó v là vận tốc gió và Cp là hệ số thu năng lượng, phụ thuộc cấu hình và chế độ hoạt động. Theo định luật bảo toàn năng lượng, Cp không thể vượt quá 1; với mô hình đĩa tác dụng lý tưởng, giới hạn Betz bằng 16/27.\nHọc sinh Minh đưa ra giả thuyết H1: trong khoảng vận tốc được khảo sát, Cp gần như không đổi nên công suất tỉ lệ với lập phương vận tốc. Học sinh Lan đưa ra giả thuyết H2: ở vận tốc lớn, Cp có thể giảm do điều khiển cánh hoặc các giới hạn khí động; vì vậy công suất tăng chậm hơn luật lũy thừa ba. Nhóm thống nhất giữ nguyên R và ρ, đặt trục turbine thẳng hướng gió và đo công suất ở các vận tốc khác nhau.\nKết quả mô phỏng được ghi trong Bảng 3; các giá trị công suất đã được làm tròn đến 0,01 MW. Để tránh suy luận vượt quá bằng chứng, nhóm phân biệt giữa phát hiện Cp biến đổi và việc xác định nguyên nhân vật lý cụ thể của sự biến đổi. Chỉ từ công suất và tốc độ gió, ta có thể ước lượng Cp nhưng không thể khẳng định góc cánh đã thay đổi hay cơ cấu điều khiển nào được kích hoạt nếu chưa thu thêm phép đo phù hợp.\nP = (1/2)ρAv^3Cp, A = πR^2.\n[Bảng 3. Dữ liệu khảo sát mô phỏng: v (m/s) = 8, 10, 12, 14; P (MW) tương ứng = 3,86; 7,54; 11,72; 13,96.]\n[Hình 3. Đồ thị số liệu mô phỏng P theo v qua các điểm (8; 3,86), (10; 7,54), (12; 11,72), (14; 13,96) MW. Bảng 3 và Hình 3: số liệu mô phỏng, turbine trong bài toán không phải MySE 16-260.]\nNguồn gợi mở: Tia Sáng (26/7/2023), “Turbine gió lớn nhất thế giới bắt đầu hoạt động”.",
+   "options": [
+    {
+     "label": "A",
+     "text": "H1 được chứng minh vì công suất vẫn tăng theo vận tốc."
+    },
+    {
+     "label": "B",
+     "text": "Cp giảm khoảng 32,5%; dữ liệu chưa đủ để kết luận nguyên nhân cụ thể của sự giảm."
+    },
+    {
+     "label": "C",
+     "text": "Cp tăng khoảng 32,5% nên H2 bị bác bỏ."
+    },
+    {
+     "label": "D",
+     "text": "Đã chứng minh bộ điều khiển đổi góc cánh đúng tại 14 m/s."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong Bảng 1, thí nghiệm nào có tỉ lệ mol metanol/dầu bằng 6 : 1, ở 50 °C và lượng xúc tác bằng 0,5%?",
+   "code": "DRIVE50DE05KHOAHOC-Q16",
+   "passage": "Ngữ liệu 01 — TỪ DẦU ĂN THẢI ĐẾN NHIÊN LIỆU BIODIESEL\nDầu ăn đã qua sử dụng thường chứa các phân tử chất béo và có thể trở thành nguồn nguyên liệu tái chế. Bài báo “Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải” trên Tia Sáng giới thiệu nghiên cứu dùng hỗn hợp hiđroxit kim loại làm xúc tác để chuyển hóa dầu ăn thải thành nhiên liệu biodiesel. Nhóm nghiên cứu đề cập việc tận dụng LiOH từ phế thải pin và sử dụng cùng NaOH hoặc KOH. Ý tưởng này kết nối hai dòng chất thải, nhưng việc tái chế còn phải xét chất lượng sản phẩm, hiệu suất tách lớp và chi phí xử lí nguyên liệu.\nĐể học sinh phân tích bằng kiến thức este lớp 12, nhóm biên soạn xây dựng mô hình giả định: thành phần chất béo của dầu được coi là triolein, có công thức C57H104O6 (M = 884 g/mol). Phản ứng với metanol theo tỉ lệ mol chất béo : metanol bằng 1 : 3, tạo ra ba phân tử metyl oleat C19H36O2 (M = 296 g/mol) và một phân tử glixerol. Chất xúc tác thúc đẩy phản ứng nhưng không xuất hiện trong phương trình tổng quát. Trong mô hình, chỉ phần dầu đã chuyển hóa mới tạo biodiesel; một phần biodiesel bị hao hụt khi tách và tinh chế.\nNăm thí nghiệm mô phỏng A–E được thực hiện với cùng loại dầu, cùng khối lượng ban đầu, cùng thời gian phản ứng và cách khuấy. Nhóm thay đổi tỉ lệ mol metanol/dầu, nhiệt độ, lượng xúc tác và đo hai đại lượng khác nhau: độ chuyển hóa dầu (% số mol dầu đã phản ứng) và tỉ lệ thu hồi biodiesel (% lượng metyl oleat tạo ra thực sự được thu gom sau tinh chế). Vì hai tỉ lệ có ý nghĩa khác nhau, hiệu suất sản phẩm cuối cùng bằng tích hai tỉ lệ viết dưới dạng số thập phân, không phải tổng của chúng. Các kết quả trong Bảng 1 và Hình 1 đều là số liệu do đề giả định.\nTrong bài toán kiểm tra dây chuyền, giả sử khối lượng dầu mỗi mẻ là 8,84 kg, tức đúng 10,0 mol triolein; mọi loại dầu đều đủ độ tinh khiết theo giả thiết. Mỗi số đo về độ chuyển hóa và tỉ lệ thu hồi có thể lệch tối đa 2 điểm phần trăm theo chiều bất lợi, hai sai số không được phép coi là triệt tiêu nhau. Người thiết kế phải bảo đảm nhận ít nhất 7,00 kg biodiesel trong kịch bản bất lợi nhất, đồng thời tỉ lệ mol metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Đây là các ràng buộc giả định cho câu hỏi, không phải quy định vận hành công nghiệp.\n[Bảng 1. Kết quả mô phỏng ở cùng lượng dầu ban đầu và cùng thời gian phản ứng — Mẫu | Metanol/dầu (mol/mol) | Nhiệt độ (°C) | Xúc tác (%) | Chuyển hóa (%) | Thu hồi (%): A | 3:1 | 50 | 0,5 | 70 | 92; B | 6:1 | 50 | 0,5 | 88 | 90; C | 6:1 | 60 | 0,5 | 94 | 88; D | 9:1 | 60 | 0,5 | 95 | 78; E | 6:1 | 60 | 1,0 | 96 | 83.]\n[Hình 1. Độ chuyển hóa và tỉ lệ thu hồi ở các điều kiện A–E (mô phỏng), số liệu đúng Bảng 1: chuyển hóa A–E = 70, 88, 94, 95, 96%; thu hồi A–E = 92, 90, 88, 78, 83%.]\nNguồn cảm hứng: Tia Sáng (23/7/2020) – Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thí nghiệm A."
+    },
+    {
+     "label": "B",
+     "text": "Thí nghiệm B."
+    },
+    {
+     "label": "C",
+     "text": "Thí nghiệm C."
+    },
+    {
+     "label": "D",
+     "text": "Thí nghiệm E."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "sci",
+   "type": "single",
+   "text": "Với 10,0 mol triolein phản ứng hoàn toàn và metanol không thiếu, khối lượng metyl oleat tối đa theo phản ứng trao đổi este là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q17",
+   "passage": "Ngữ liệu 01 — TỪ DẦU ĂN THẢI ĐẾN NHIÊN LIỆU BIODIESEL\nDầu ăn đã qua sử dụng thường chứa các phân tử chất béo và có thể trở thành nguồn nguyên liệu tái chế. Bài báo “Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải” trên Tia Sáng giới thiệu nghiên cứu dùng hỗn hợp hiđroxit kim loại làm xúc tác để chuyển hóa dầu ăn thải thành nhiên liệu biodiesel. Nhóm nghiên cứu đề cập việc tận dụng LiOH từ phế thải pin và sử dụng cùng NaOH hoặc KOH. Ý tưởng này kết nối hai dòng chất thải, nhưng việc tái chế còn phải xét chất lượng sản phẩm, hiệu suất tách lớp và chi phí xử lí nguyên liệu.\nĐể học sinh phân tích bằng kiến thức este lớp 12, nhóm biên soạn xây dựng mô hình giả định: thành phần chất béo của dầu được coi là triolein, có công thức C57H104O6 (M = 884 g/mol). Phản ứng với metanol theo tỉ lệ mol chất béo : metanol bằng 1 : 3, tạo ra ba phân tử metyl oleat C19H36O2 (M = 296 g/mol) và một phân tử glixerol. Chất xúc tác thúc đẩy phản ứng nhưng không xuất hiện trong phương trình tổng quát. Trong mô hình, chỉ phần dầu đã chuyển hóa mới tạo biodiesel; một phần biodiesel bị hao hụt khi tách và tinh chế.\nNăm thí nghiệm mô phỏng A–E được thực hiện với cùng loại dầu, cùng khối lượng ban đầu, cùng thời gian phản ứng và cách khuấy. Nhóm thay đổi tỉ lệ mol metanol/dầu, nhiệt độ, lượng xúc tác và đo hai đại lượng khác nhau: độ chuyển hóa dầu (% số mol dầu đã phản ứng) và tỉ lệ thu hồi biodiesel (% lượng metyl oleat tạo ra thực sự được thu gom sau tinh chế). Vì hai tỉ lệ có ý nghĩa khác nhau, hiệu suất sản phẩm cuối cùng bằng tích hai tỉ lệ viết dưới dạng số thập phân, không phải tổng của chúng. Các kết quả trong Bảng 1 và Hình 1 đều là số liệu do đề giả định.\nTrong bài toán kiểm tra dây chuyền, giả sử khối lượng dầu mỗi mẻ là 8,84 kg, tức đúng 10,0 mol triolein; mọi loại dầu đều đủ độ tinh khiết theo giả thiết. Mỗi số đo về độ chuyển hóa và tỉ lệ thu hồi có thể lệch tối đa 2 điểm phần trăm theo chiều bất lợi, hai sai số không được phép coi là triệt tiêu nhau. Người thiết kế phải bảo đảm nhận ít nhất 7,00 kg biodiesel trong kịch bản bất lợi nhất, đồng thời tỉ lệ mol metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Đây là các ràng buộc giả định cho câu hỏi, không phải quy định vận hành công nghiệp.\n[Bảng 1. Kết quả mô phỏng ở cùng lượng dầu ban đầu và cùng thời gian phản ứng — Mẫu | Metanol/dầu (mol/mol) | Nhiệt độ (°C) | Xúc tác (%) | Chuyển hóa (%) | Thu hồi (%): A | 3:1 | 50 | 0,5 | 70 | 92; B | 6:1 | 50 | 0,5 | 88 | 90; C | 6:1 | 60 | 0,5 | 94 | 88; D | 9:1 | 60 | 0,5 | 95 | 78; E | 6:1 | 60 | 1,0 | 96 | 83.]\n[Hình 1. Độ chuyển hóa và tỉ lệ thu hồi ở các điều kiện A–E (mô phỏng), số liệu đúng Bảng 1: chuyển hóa A–E = 70, 88, 94, 95, 96%; thu hồi A–E = 92, 90, 88, 78, 83%.]\nNguồn cảm hứng: Tia Sáng (23/7/2020) – Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "2,96 kg."
+    },
+    {
+     "label": "B",
+     "text": "4,44 kg."
+    },
+    {
+     "label": "C",
+     "text": "8,88 kg."
+    },
+    {
+     "label": "D",
+     "text": "9,80 kg."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "sci",
+   "type": "tf",
+   "text": "Xét từng phát biểu dưới đây về Bảng 1. Hãy xác định Đúng hoặc Sai cho mỗi ý.",
+   "code": "DRIVE50DE05KHOAHOC-Q18",
+   "passage": "Ngữ liệu 01 — TỪ DẦU ĂN THẢI ĐẾN NHIÊN LIỆU BIODIESEL\nDầu ăn đã qua sử dụng thường chứa các phân tử chất béo và có thể trở thành nguồn nguyên liệu tái chế. Bài báo “Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải” trên Tia Sáng giới thiệu nghiên cứu dùng hỗn hợp hiđroxit kim loại làm xúc tác để chuyển hóa dầu ăn thải thành nhiên liệu biodiesel. Nhóm nghiên cứu đề cập việc tận dụng LiOH từ phế thải pin và sử dụng cùng NaOH hoặc KOH. Ý tưởng này kết nối hai dòng chất thải, nhưng việc tái chế còn phải xét chất lượng sản phẩm, hiệu suất tách lớp và chi phí xử lí nguyên liệu.\nĐể học sinh phân tích bằng kiến thức este lớp 12, nhóm biên soạn xây dựng mô hình giả định: thành phần chất béo của dầu được coi là triolein, có công thức C57H104O6 (M = 884 g/mol). Phản ứng với metanol theo tỉ lệ mol chất béo : metanol bằng 1 : 3, tạo ra ba phân tử metyl oleat C19H36O2 (M = 296 g/mol) và một phân tử glixerol. Chất xúc tác thúc đẩy phản ứng nhưng không xuất hiện trong phương trình tổng quát. Trong mô hình, chỉ phần dầu đã chuyển hóa mới tạo biodiesel; một phần biodiesel bị hao hụt khi tách và tinh chế.\nNăm thí nghiệm mô phỏng A–E được thực hiện với cùng loại dầu, cùng khối lượng ban đầu, cùng thời gian phản ứng và cách khuấy. Nhóm thay đổi tỉ lệ mol metanol/dầu, nhiệt độ, lượng xúc tác và đo hai đại lượng khác nhau: độ chuyển hóa dầu (% số mol dầu đã phản ứng) và tỉ lệ thu hồi biodiesel (% lượng metyl oleat tạo ra thực sự được thu gom sau tinh chế). Vì hai tỉ lệ có ý nghĩa khác nhau, hiệu suất sản phẩm cuối cùng bằng tích hai tỉ lệ viết dưới dạng số thập phân, không phải tổng của chúng. Các kết quả trong Bảng 1 và Hình 1 đều là số liệu do đề giả định.\nTrong bài toán kiểm tra dây chuyền, giả sử khối lượng dầu mỗi mẻ là 8,84 kg, tức đúng 10,0 mol triolein; mọi loại dầu đều đủ độ tinh khiết theo giả thiết. Mỗi số đo về độ chuyển hóa và tỉ lệ thu hồi có thể lệch tối đa 2 điểm phần trăm theo chiều bất lợi, hai sai số không được phép coi là triệt tiêu nhau. Người thiết kế phải bảo đảm nhận ít nhất 7,00 kg biodiesel trong kịch bản bất lợi nhất, đồng thời tỉ lệ mol metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Đây là các ràng buộc giả định cho câu hỏi, không phải quy định vận hành công nghiệp.\n[Bảng 1. Kết quả mô phỏng ở cùng lượng dầu ban đầu và cùng thời gian phản ứng — Mẫu | Metanol/dầu (mol/mol) | Nhiệt độ (°C) | Xúc tác (%) | Chuyển hóa (%) | Thu hồi (%): A | 3:1 | 50 | 0,5 | 70 | 92; B | 6:1 | 50 | 0,5 | 88 | 90; C | 6:1 | 60 | 0,5 | 94 | 88; D | 9:1 | 60 | 0,5 | 95 | 78; E | 6:1 | 60 | 1,0 | 96 | 83.]\n[Hình 1. Độ chuyển hóa và tỉ lệ thu hồi ở các điều kiện A–E (mô phỏng), số liệu đúng Bảng 1: chuyển hóa A–E = 70, 88, 94, 95, 96%; thu hồi A–E = 92, 90, 88, 78, 83%.]\nNguồn cảm hứng: Tia Sáng (23/7/2020) – Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "statements": [
+    "a) Thí nghiệm C và B chỉ khác nhau về nhiệt độ trong các biến điều khiển đã liệt kê.",
+    "b) Do độ chuyển hóa của D lớn hơn C nên D chắc chắn cho nhiều biodiesel tinh chế hơn C.",
+    "c) So sánh C và E có thể khảo sát riêng ảnh hưởng của lượng xúc tác theo mô hình thí nghiệm.",
+    "d) Ở cùng nhiệt độ và lượng xúc tác, tăng tỉ lệ metanol từ 6 : 1 lên 9 : 1 luôn làm tăng khối lượng biodiesel tinh chế trong dữ liệu này."
+   ]
+  },
+  {
+   "n": 19,
+   "section": "sci",
+   "type": "single",
+   "text": "Để kiểm chứng riêng giả thuyết “nước lẫn trong dầu ảnh hưởng đến độ chuyển hóa”, thiết kế nào có khả năng cho bằng chứng đáng tin cậy nhất?",
+   "code": "DRIVE50DE05KHOAHOC-Q19",
+   "passage": "Ngữ liệu 01 — TỪ DẦU ĂN THẢI ĐẾN NHIÊN LIỆU BIODIESEL\nDầu ăn đã qua sử dụng thường chứa các phân tử chất béo và có thể trở thành nguồn nguyên liệu tái chế. Bài báo “Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải” trên Tia Sáng giới thiệu nghiên cứu dùng hỗn hợp hiđroxit kim loại làm xúc tác để chuyển hóa dầu ăn thải thành nhiên liệu biodiesel. Nhóm nghiên cứu đề cập việc tận dụng LiOH từ phế thải pin và sử dụng cùng NaOH hoặc KOH. Ý tưởng này kết nối hai dòng chất thải, nhưng việc tái chế còn phải xét chất lượng sản phẩm, hiệu suất tách lớp và chi phí xử lí nguyên liệu.\nĐể học sinh phân tích bằng kiến thức este lớp 12, nhóm biên soạn xây dựng mô hình giả định: thành phần chất béo của dầu được coi là triolein, có công thức C57H104O6 (M = 884 g/mol). Phản ứng với metanol theo tỉ lệ mol chất béo : metanol bằng 1 : 3, tạo ra ba phân tử metyl oleat C19H36O2 (M = 296 g/mol) và một phân tử glixerol. Chất xúc tác thúc đẩy phản ứng nhưng không xuất hiện trong phương trình tổng quát. Trong mô hình, chỉ phần dầu đã chuyển hóa mới tạo biodiesel; một phần biodiesel bị hao hụt khi tách và tinh chế.\nNăm thí nghiệm mô phỏng A–E được thực hiện với cùng loại dầu, cùng khối lượng ban đầu, cùng thời gian phản ứng và cách khuấy. Nhóm thay đổi tỉ lệ mol metanol/dầu, nhiệt độ, lượng xúc tác và đo hai đại lượng khác nhau: độ chuyển hóa dầu (% số mol dầu đã phản ứng) và tỉ lệ thu hồi biodiesel (% lượng metyl oleat tạo ra thực sự được thu gom sau tinh chế). Vì hai tỉ lệ có ý nghĩa khác nhau, hiệu suất sản phẩm cuối cùng bằng tích hai tỉ lệ viết dưới dạng số thập phân, không phải tổng của chúng. Các kết quả trong Bảng 1 và Hình 1 đều là số liệu do đề giả định.\nTrong bài toán kiểm tra dây chuyền, giả sử khối lượng dầu mỗi mẻ là 8,84 kg, tức đúng 10,0 mol triolein; mọi loại dầu đều đủ độ tinh khiết theo giả thiết. Mỗi số đo về độ chuyển hóa và tỉ lệ thu hồi có thể lệch tối đa 2 điểm phần trăm theo chiều bất lợi, hai sai số không được phép coi là triệt tiêu nhau. Người thiết kế phải bảo đảm nhận ít nhất 7,00 kg biodiesel trong kịch bản bất lợi nhất, đồng thời tỉ lệ mol metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Đây là các ràng buộc giả định cho câu hỏi, không phải quy định vận hành công nghiệp.\n[Bảng 1. Kết quả mô phỏng ở cùng lượng dầu ban đầu và cùng thời gian phản ứng — Mẫu | Metanol/dầu (mol/mol) | Nhiệt độ (°C) | Xúc tác (%) | Chuyển hóa (%) | Thu hồi (%): A | 3:1 | 50 | 0,5 | 70 | 92; B | 6:1 | 50 | 0,5 | 88 | 90; C | 6:1 | 60 | 0,5 | 94 | 88; D | 9:1 | 60 | 0,5 | 95 | 78; E | 6:1 | 60 | 1,0 | 96 | 83.]\n[Hình 1. Độ chuyển hóa và tỉ lệ thu hồi ở các điều kiện A–E (mô phỏng), số liệu đúng Bảng 1: chuyển hóa A–E = 70, 88, 94, 95, 96%; thu hồi A–E = 92, 90, 88, 78, 83%.]\nNguồn cảm hứng: Tia Sáng (23/7/2020) – Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh hai loại dầu khác nhau, thay cả nhiệt độ và hàm lượng nước."
+    },
+    {
+     "label": "B",
+     "text": "Dùng một mẻ dầu đồng nhất; chỉ thay độ ẩm ở các nhóm, giữ tỉ lệ metanol, xúc tác, nhiệt độ, thời gian và quy trình đo như nhau; có mẫu lặp."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ thử một mẫu dầu đã làm khô rồi đo biodiesel thu được sau 30 phút."
+    },
+    {
+     "label": "D",
+     "text": "So sánh một mẫu có nước ở 60 °C với một mẫu không nước ở 50 °C và kết luận từ chênh lệch."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "sci",
+   "type": "single",
+   "text": "Với mẻ 8,84 kg triolein, mỗi giá trị độ chuyển hóa và tỉ lệ thu hồi trong Bảng 1 có thể thấp hơn số công bố 2 điểm phần trăm. Chỉ chọn thí nghiệm có tỉ lệ metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Thí nghiệm nào đảm bảo thu được ít nhất 7,00 kg metyl oleat ngay cả trong trường hợp bất lợi nhất?",
+   "code": "DRIVE50DE05KHOAHOC-Q20",
+   "passage": "Ngữ liệu 01 — TỪ DẦU ĂN THẢI ĐẾN NHIÊN LIỆU BIODIESEL\nDầu ăn đã qua sử dụng thường chứa các phân tử chất béo và có thể trở thành nguồn nguyên liệu tái chế. Bài báo “Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải” trên Tia Sáng giới thiệu nghiên cứu dùng hỗn hợp hiđroxit kim loại làm xúc tác để chuyển hóa dầu ăn thải thành nhiên liệu biodiesel. Nhóm nghiên cứu đề cập việc tận dụng LiOH từ phế thải pin và sử dụng cùng NaOH hoặc KOH. Ý tưởng này kết nối hai dòng chất thải, nhưng việc tái chế còn phải xét chất lượng sản phẩm, hiệu suất tách lớp và chi phí xử lí nguyên liệu.\nĐể học sinh phân tích bằng kiến thức este lớp 12, nhóm biên soạn xây dựng mô hình giả định: thành phần chất béo của dầu được coi là triolein, có công thức C57H104O6 (M = 884 g/mol). Phản ứng với metanol theo tỉ lệ mol chất béo : metanol bằng 1 : 3, tạo ra ba phân tử metyl oleat C19H36O2 (M = 296 g/mol) và một phân tử glixerol. Chất xúc tác thúc đẩy phản ứng nhưng không xuất hiện trong phương trình tổng quát. Trong mô hình, chỉ phần dầu đã chuyển hóa mới tạo biodiesel; một phần biodiesel bị hao hụt khi tách và tinh chế.\nNăm thí nghiệm mô phỏng A–E được thực hiện với cùng loại dầu, cùng khối lượng ban đầu, cùng thời gian phản ứng và cách khuấy. Nhóm thay đổi tỉ lệ mol metanol/dầu, nhiệt độ, lượng xúc tác và đo hai đại lượng khác nhau: độ chuyển hóa dầu (% số mol dầu đã phản ứng) và tỉ lệ thu hồi biodiesel (% lượng metyl oleat tạo ra thực sự được thu gom sau tinh chế). Vì hai tỉ lệ có ý nghĩa khác nhau, hiệu suất sản phẩm cuối cùng bằng tích hai tỉ lệ viết dưới dạng số thập phân, không phải tổng của chúng. Các kết quả trong Bảng 1 và Hình 1 đều là số liệu do đề giả định.\nTrong bài toán kiểm tra dây chuyền, giả sử khối lượng dầu mỗi mẻ là 8,84 kg, tức đúng 10,0 mol triolein; mọi loại dầu đều đủ độ tinh khiết theo giả thiết. Mỗi số đo về độ chuyển hóa và tỉ lệ thu hồi có thể lệch tối đa 2 điểm phần trăm theo chiều bất lợi, hai sai số không được phép coi là triệt tiêu nhau. Người thiết kế phải bảo đảm nhận ít nhất 7,00 kg biodiesel trong kịch bản bất lợi nhất, đồng thời tỉ lệ mol metanol/dầu không quá 6 : 1 và nhiệt độ không quá 60 °C. Đây là các ràng buộc giả định cho câu hỏi, không phải quy định vận hành công nghiệp.\n[Bảng 1. Kết quả mô phỏng ở cùng lượng dầu ban đầu và cùng thời gian phản ứng — Mẫu | Metanol/dầu (mol/mol) | Nhiệt độ (°C) | Xúc tác (%) | Chuyển hóa (%) | Thu hồi (%): A | 3:1 | 50 | 0,5 | 70 | 92; B | 6:1 | 50 | 0,5 | 88 | 90; C | 6:1 | 60 | 0,5 | 94 | 88; D | 9:1 | 60 | 0,5 | 95 | 78; E | 6:1 | 60 | 1,0 | 96 | 83.]\n[Hình 1. Độ chuyển hóa và tỉ lệ thu hồi ở các điều kiện A–E (mô phỏng), số liệu đúng Bảng 1: chuyển hóa A–E = 70, 88, 94, 95, 96%; thu hồi A–E = 92, 90, 88, 78, 83%.]\nNguồn cảm hứng: Tia Sáng (23/7/2020) – Sản xuất diesel sinh học từ pin lithium ion và dầu thực vật thải. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Thí nghiệm B, vì khối lượng trung tâm đạt khoảng 7,03 kg."
+    },
+    {
+     "label": "B",
+     "text": "Thí nghiệm C, vì khối lượng tối thiểu khoảng 7,03 kg."
+    },
+    {
+     "label": "C",
+     "text": "Thí nghiệm D, vì độ chuyển hóa trung tâm tới 95%."
+    },
+    {
+     "label": "D",
+     "text": "Thí nghiệm E, vì độ chuyển hóa trung tâm tới 96%."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong mô hình kết tinh struvite, tỉ lệ mol cần thiết giữa Mg2+, NH4+ và photphat quy đổi để tạo một đơn vị tinh thể là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q21",
+   "passage": "Ngữ liệu 02 — THU HỒI DINH DƯỠNG BẰNG KẾT TINH STRUVITE\nNước thải chăn nuôi có thể mang nhiều hợp chất chứa nitơ và photpho. Nếu xả trực tiếp ra nguồn nước, các chất dinh dưỡng này có thể góp phần gây phú dưỡng. Bài báo “Biến nước thải chăn nuôi thành phân bón nhả chậm” trên Tia Sáng giới thiệu hướng thu hồi chất dinh dưỡng dưới dạng tinh thể struvite trong hệ kết tinh tầng sôi. Công nghệ biến một dòng thải thành vật liệu có thể cung cấp dưỡng chất cho cây, thay vì chỉ đưa các ion ra khỏi nước và thải bỏ bùn phát sinh.\nVề mặt hóa học, struvite là hợp chất có tỉ lệ số mol Mg : N : P bằng 1 : 1 : 1. Để tính khối lượng, đề dùng công thức tinh thể ngậm nước MgNH4PO4·6H2O với M = 245 g/mol; trong bài báo có thể gặp dạng viết gọn MgNH4PO4. Các ion Mg2+, NH4+ và thành phần photphat quy đổi được xem là tạo sản phẩm theo tỉ lệ 1 : 1 : 1. Thực tế dạng tồn tại của photphat phụ thuộc pH; riêng mô hình tính toán này đã quy đổi lượng photpho về số mol đơn vị PO4^3- có khả năng kết tủa.\nNhóm học sinh lập mô hình với 100 L nước thải chứa ban đầu 0,030 mol/L NH4+ và 0,020 mol/L photphat quy đổi. Khi thử nghiệm, nhóm bổ sung một lượng ion Mg2+ nhất định, điều chỉnh pH rồi thu hạt rắn. Bảng 2 mô tả năm điều kiện thí nghiệm giả định, trong đó “tỉ lệ thu hồi P” là phần số mol photphat ban đầu đã đi vào tinh thể struvite; “độ tinh khiết” là phần trăm khối lượng struvite tinh khiết trong chất rắn thu được sau sấy. Vì vậy, sản phẩm tinh khiết tính từ số mol P thu hồi không được nhầm với tổng khối lượng chất rắn còn lẫn tạp.\nBài báo cũng cho thấy cần đánh giá quy trình bằng nhiều tiêu chí như độ tinh khiết hạt, lượng bùn và khả năng mở rộng. Đề đưa ra một kịch bản hai giai đoạn để kiểm tra việc bảo toàn vật chất: sau giai đoạn 1 phải xác định từng loại ion còn lại, đồng thời xét một phần ion Mg2+ bị kéo theo cặn không mong muốn. Các chất mới thêm vào giai đoạn 2 không thể bù cho sự thiếu hụt ion khác nếu không có phản ứng bổ sung. Đây là mô hình giả định phục vụ suy luận, không phải số liệu đo của nhóm tác giả bài báo.\n[Bảng 2. Kết quả mô phỏng với 100 L nước thải (ban đầu có 3,00 mol NH4+ và 2,00 mol photphat quy đổi) — Điều kiện | pH | Mg2+ bổ sung (mol) | P thu hồi (%) | Độ tinh khiết (%): A | 7,5 | 2,50 | 62 | 90; B | 8,5 | 2,50 | 84 | 93; C | 9,0 | 2,50 | 92 | 95; D | 9,5 | 2,50 | 95 | 82; E | 9,0 | 3,00 | 94 | 91.]\n[Hình 2. Thu hồi P và độ tinh khiết ở năm điều kiện giả định, số liệu đúng Bảng 2: P thu hồi A–E = 62, 84, 92, 95, 94%; độ tinh khiết A–E = 90, 93, 95, 82, 91%.]\nNguồn cảm hứng: Tia Sáng (21/7/2025) – Biến nước thải chăn nuôi thành phân bón nhả chậm. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "1 : 1 : 1."
+    },
+    {
+     "label": "B",
+     "text": "1 : 2 : 1."
+    },
+    {
+     "label": "C",
+     "text": "2 : 1 : 1."
+    },
+    {
+     "label": "D",
+     "text": "1 : 1 : 2."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "sci",
+   "type": "single",
+   "text": "Ở điều kiện C trong Bảng 2, giả sử toàn bộ lượng P được thu hồi đều đi vào struvite tinh khiết. Khối lượng struvite tinh khiết bằng bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q22",
+   "passage": "Ngữ liệu 02 — THU HỒI DINH DƯỠNG BẰNG KẾT TINH STRUVITE\nNước thải chăn nuôi có thể mang nhiều hợp chất chứa nitơ và photpho. Nếu xả trực tiếp ra nguồn nước, các chất dinh dưỡng này có thể góp phần gây phú dưỡng. Bài báo “Biến nước thải chăn nuôi thành phân bón nhả chậm” trên Tia Sáng giới thiệu hướng thu hồi chất dinh dưỡng dưới dạng tinh thể struvite trong hệ kết tinh tầng sôi. Công nghệ biến một dòng thải thành vật liệu có thể cung cấp dưỡng chất cho cây, thay vì chỉ đưa các ion ra khỏi nước và thải bỏ bùn phát sinh.\nVề mặt hóa học, struvite là hợp chất có tỉ lệ số mol Mg : N : P bằng 1 : 1 : 1. Để tính khối lượng, đề dùng công thức tinh thể ngậm nước MgNH4PO4·6H2O với M = 245 g/mol; trong bài báo có thể gặp dạng viết gọn MgNH4PO4. Các ion Mg2+, NH4+ và thành phần photphat quy đổi được xem là tạo sản phẩm theo tỉ lệ 1 : 1 : 1. Thực tế dạng tồn tại của photphat phụ thuộc pH; riêng mô hình tính toán này đã quy đổi lượng photpho về số mol đơn vị PO4^3- có khả năng kết tủa.\nNhóm học sinh lập mô hình với 100 L nước thải chứa ban đầu 0,030 mol/L NH4+ và 0,020 mol/L photphat quy đổi. Khi thử nghiệm, nhóm bổ sung một lượng ion Mg2+ nhất định, điều chỉnh pH rồi thu hạt rắn. Bảng 2 mô tả năm điều kiện thí nghiệm giả định, trong đó “tỉ lệ thu hồi P” là phần số mol photphat ban đầu đã đi vào tinh thể struvite; “độ tinh khiết” là phần trăm khối lượng struvite tinh khiết trong chất rắn thu được sau sấy. Vì vậy, sản phẩm tinh khiết tính từ số mol P thu hồi không được nhầm với tổng khối lượng chất rắn còn lẫn tạp.\nBài báo cũng cho thấy cần đánh giá quy trình bằng nhiều tiêu chí như độ tinh khiết hạt, lượng bùn và khả năng mở rộng. Đề đưa ra một kịch bản hai giai đoạn để kiểm tra việc bảo toàn vật chất: sau giai đoạn 1 phải xác định từng loại ion còn lại, đồng thời xét một phần ion Mg2+ bị kéo theo cặn không mong muốn. Các chất mới thêm vào giai đoạn 2 không thể bù cho sự thiếu hụt ion khác nếu không có phản ứng bổ sung. Đây là mô hình giả định phục vụ suy luận, không phải số liệu đo của nhóm tác giả bài báo.\n[Bảng 2. Kết quả mô phỏng với 100 L nước thải (ban đầu có 3,00 mol NH4+ và 2,00 mol photphat quy đổi) — Điều kiện | pH | Mg2+ bổ sung (mol) | P thu hồi (%) | Độ tinh khiết (%): A | 7,5 | 2,50 | 62 | 90; B | 8,5 | 2,50 | 84 | 93; C | 9,0 | 2,50 | 92 | 95; D | 9,5 | 2,50 | 95 | 82; E | 9,0 | 3,00 | 94 | 91.]\n[Hình 2. Thu hồi P và độ tinh khiết ở năm điều kiện giả định, số liệu đúng Bảng 2: P thu hồi A–E = 62, 84, 92, 95, 94%; độ tinh khiết A–E = 90, 93, 95, 82, 91%.]\nNguồn cảm hứng: Tia Sáng (21/7/2025) – Biến nước thải chăn nuôi thành phân bón nhả chậm. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "225,40 g."
+    },
+    {
+     "label": "B",
+     "text": "450,80 g."
+    },
+    {
+     "label": "C",
+     "text": "474,53 g."
+    },
+    {
+     "label": "D",
+     "text": "490,00 g."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "sci",
+   "type": "tf",
+   "text": "Đánh giá từng nhận định sau từ mô hình và Bảng 2 (Đúng/Sai).",
+   "code": "DRIVE50DE05KHOAHOC-Q23",
+   "passage": "Ngữ liệu 02 — THU HỒI DINH DƯỠNG BẰNG KẾT TINH STRUVITE\nNước thải chăn nuôi có thể mang nhiều hợp chất chứa nitơ và photpho. Nếu xả trực tiếp ra nguồn nước, các chất dinh dưỡng này có thể góp phần gây phú dưỡng. Bài báo “Biến nước thải chăn nuôi thành phân bón nhả chậm” trên Tia Sáng giới thiệu hướng thu hồi chất dinh dưỡng dưới dạng tinh thể struvite trong hệ kết tinh tầng sôi. Công nghệ biến một dòng thải thành vật liệu có thể cung cấp dưỡng chất cho cây, thay vì chỉ đưa các ion ra khỏi nước và thải bỏ bùn phát sinh.\nVề mặt hóa học, struvite là hợp chất có tỉ lệ số mol Mg : N : P bằng 1 : 1 : 1. Để tính khối lượng, đề dùng công thức tinh thể ngậm nước MgNH4PO4·6H2O với M = 245 g/mol; trong bài báo có thể gặp dạng viết gọn MgNH4PO4. Các ion Mg2+, NH4+ và thành phần photphat quy đổi được xem là tạo sản phẩm theo tỉ lệ 1 : 1 : 1. Thực tế dạng tồn tại của photphat phụ thuộc pH; riêng mô hình tính toán này đã quy đổi lượng photpho về số mol đơn vị PO4^3- có khả năng kết tủa.\nNhóm học sinh lập mô hình với 100 L nước thải chứa ban đầu 0,030 mol/L NH4+ và 0,020 mol/L photphat quy đổi. Khi thử nghiệm, nhóm bổ sung một lượng ion Mg2+ nhất định, điều chỉnh pH rồi thu hạt rắn. Bảng 2 mô tả năm điều kiện thí nghiệm giả định, trong đó “tỉ lệ thu hồi P” là phần số mol photphat ban đầu đã đi vào tinh thể struvite; “độ tinh khiết” là phần trăm khối lượng struvite tinh khiết trong chất rắn thu được sau sấy. Vì vậy, sản phẩm tinh khiết tính từ số mol P thu hồi không được nhầm với tổng khối lượng chất rắn còn lẫn tạp.\nBài báo cũng cho thấy cần đánh giá quy trình bằng nhiều tiêu chí như độ tinh khiết hạt, lượng bùn và khả năng mở rộng. Đề đưa ra một kịch bản hai giai đoạn để kiểm tra việc bảo toàn vật chất: sau giai đoạn 1 phải xác định từng loại ion còn lại, đồng thời xét một phần ion Mg2+ bị kéo theo cặn không mong muốn. Các chất mới thêm vào giai đoạn 2 không thể bù cho sự thiếu hụt ion khác nếu không có phản ứng bổ sung. Đây là mô hình giả định phục vụ suy luận, không phải số liệu đo của nhóm tác giả bài báo.\n[Bảng 2. Kết quả mô phỏng với 100 L nước thải (ban đầu có 3,00 mol NH4+ và 2,00 mol photphat quy đổi) — Điều kiện | pH | Mg2+ bổ sung (mol) | P thu hồi (%) | Độ tinh khiết (%): A | 7,5 | 2,50 | 62 | 90; B | 8,5 | 2,50 | 84 | 93; C | 9,0 | 2,50 | 92 | 95; D | 9,5 | 2,50 | 95 | 82; E | 9,0 | 3,00 | 94 | 91.]\n[Hình 2. Thu hồi P và độ tinh khiết ở năm điều kiện giả định, số liệu đúng Bảng 2: P thu hồi A–E = 62, 84, 92, 95, 94%; độ tinh khiết A–E = 90, 93, 95, 82, 91%.]\nNguồn cảm hứng: Tia Sáng (21/7/2025) – Biến nước thải chăn nuôi thành phân bón nhả chậm. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "statements": [
+    "a) Với thành phần ban đầu, photphat là chất giới hạn về số mol nếu ba ion đều phản ứng hoàn toàn.",
+    "b) Điều kiện D có tỉ lệ thu hồi P cao hơn C và độ tinh khiết sản phẩm cũng cao hơn C.",
+    "c) C và E giữ nguyên pH nhưng khác lượng Mg2+ đưa vào, phù hợp để khảo sát ảnh hưởng của lượng Mg2+.",
+    "d) Ở điều kiện C, có thể lấy 92% nhân thẳng với 100 L để được số mol struvite tạo ra."
+   ]
+  },
+  {
+   "n": 24,
+   "section": "sci",
+   "type": "single",
+   "text": "Để kiểm tra khẳng định “phương pháp kết tinh mới tạo hạt tinh khiết hơn và ít bùn hơn cách kết tinh thông thường”, thiết kế đối chứng nào chặt chẽ nhất?",
+   "code": "DRIVE50DE05KHOAHOC-Q24",
+   "passage": "Ngữ liệu 02 — THU HỒI DINH DƯỠNG BẰNG KẾT TINH STRUVITE\nNước thải chăn nuôi có thể mang nhiều hợp chất chứa nitơ và photpho. Nếu xả trực tiếp ra nguồn nước, các chất dinh dưỡng này có thể góp phần gây phú dưỡng. Bài báo “Biến nước thải chăn nuôi thành phân bón nhả chậm” trên Tia Sáng giới thiệu hướng thu hồi chất dinh dưỡng dưới dạng tinh thể struvite trong hệ kết tinh tầng sôi. Công nghệ biến một dòng thải thành vật liệu có thể cung cấp dưỡng chất cho cây, thay vì chỉ đưa các ion ra khỏi nước và thải bỏ bùn phát sinh.\nVề mặt hóa học, struvite là hợp chất có tỉ lệ số mol Mg : N : P bằng 1 : 1 : 1. Để tính khối lượng, đề dùng công thức tinh thể ngậm nước MgNH4PO4·6H2O với M = 245 g/mol; trong bài báo có thể gặp dạng viết gọn MgNH4PO4. Các ion Mg2+, NH4+ và thành phần photphat quy đổi được xem là tạo sản phẩm theo tỉ lệ 1 : 1 : 1. Thực tế dạng tồn tại của photphat phụ thuộc pH; riêng mô hình tính toán này đã quy đổi lượng photpho về số mol đơn vị PO4^3- có khả năng kết tủa.\nNhóm học sinh lập mô hình với 100 L nước thải chứa ban đầu 0,030 mol/L NH4+ và 0,020 mol/L photphat quy đổi. Khi thử nghiệm, nhóm bổ sung một lượng ion Mg2+ nhất định, điều chỉnh pH rồi thu hạt rắn. Bảng 2 mô tả năm điều kiện thí nghiệm giả định, trong đó “tỉ lệ thu hồi P” là phần số mol photphat ban đầu đã đi vào tinh thể struvite; “độ tinh khiết” là phần trăm khối lượng struvite tinh khiết trong chất rắn thu được sau sấy. Vì vậy, sản phẩm tinh khiết tính từ số mol P thu hồi không được nhầm với tổng khối lượng chất rắn còn lẫn tạp.\nBài báo cũng cho thấy cần đánh giá quy trình bằng nhiều tiêu chí như độ tinh khiết hạt, lượng bùn và khả năng mở rộng. Đề đưa ra một kịch bản hai giai đoạn để kiểm tra việc bảo toàn vật chất: sau giai đoạn 1 phải xác định từng loại ion còn lại, đồng thời xét một phần ion Mg2+ bị kéo theo cặn không mong muốn. Các chất mới thêm vào giai đoạn 2 không thể bù cho sự thiếu hụt ion khác nếu không có phản ứng bổ sung. Đây là mô hình giả định phục vụ suy luận, không phải số liệu đo của nhóm tác giả bài báo.\n[Bảng 2. Kết quả mô phỏng với 100 L nước thải (ban đầu có 3,00 mol NH4+ và 2,00 mol photphat quy đổi) — Điều kiện | pH | Mg2+ bổ sung (mol) | P thu hồi (%) | Độ tinh khiết (%): A | 7,5 | 2,50 | 62 | 90; B | 8,5 | 2,50 | 84 | 93; C | 9,0 | 2,50 | 92 | 95; D | 9,5 | 2,50 | 95 | 82; E | 9,0 | 3,00 | 94 | 91.]\n[Hình 2. Thu hồi P và độ tinh khiết ở năm điều kiện giả định, số liệu đúng Bảng 2: P thu hồi A–E = 62, 84, 92, 95, 94%; độ tinh khiết A–E = 90, 93, 95, 82, 91%.]\nNguồn cảm hứng: Tia Sáng (21/7/2025) – Biến nước thải chăn nuôi thành phân bón nhả chậm. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "So sánh hai hệ với hai loại nước thải khác nhau, đồng thời đổi cả pH và lượng Mg2+."
+    },
+    {
+     "label": "B",
+     "text": "Chỉ đo phần trăm P thu hồi trong hệ mới, không đo ở hệ đối chứng."
+    },
+    {
+     "label": "C",
+     "text": "Cho hai hệ xử lí các phần bằng nhau của cùng một mẻ nước thải; giữ pH, lượng Mg2+, thời gian và cách phân tích giống nhau; đo độ tinh khiết, khối lượng bùn và lặp thí nghiệm."
+    },
+    {
+     "label": "D",
+     "text": "Chọn hệ có các hạt nhìn sáng màu hơn và kết luận ngay có ít bùn hơn."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "sci",
+   "type": "single",
+   "text": "Giai đoạn 1 hoạt động như điều kiện C, tạo struvite từ 92% số mol photphat ban đầu. Sau tách sản phẩm và mất 0,50 mol Mg2+ vào cặn phụ, phần dung dịch còn lại được bổ sung 0,40 mol photphat quy đổi và 0,25 mol Mg2+, không thêm NH4+. Giả thiết các ion còn lại đều có thể kết tinh hoàn toàn ở giai đoạn 2, không có tổn thất khác. Tổng khối lượng struvite tinh khiết tối đa sau hai giai đoạn là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q25",
+   "passage": "Ngữ liệu 02 — THU HỒI DINH DƯỠNG BẰNG KẾT TINH STRUVITE\nNước thải chăn nuôi có thể mang nhiều hợp chất chứa nitơ và photpho. Nếu xả trực tiếp ra nguồn nước, các chất dinh dưỡng này có thể góp phần gây phú dưỡng. Bài báo “Biến nước thải chăn nuôi thành phân bón nhả chậm” trên Tia Sáng giới thiệu hướng thu hồi chất dinh dưỡng dưới dạng tinh thể struvite trong hệ kết tinh tầng sôi. Công nghệ biến một dòng thải thành vật liệu có thể cung cấp dưỡng chất cho cây, thay vì chỉ đưa các ion ra khỏi nước và thải bỏ bùn phát sinh.\nVề mặt hóa học, struvite là hợp chất có tỉ lệ số mol Mg : N : P bằng 1 : 1 : 1. Để tính khối lượng, đề dùng công thức tinh thể ngậm nước MgNH4PO4·6H2O với M = 245 g/mol; trong bài báo có thể gặp dạng viết gọn MgNH4PO4. Các ion Mg2+, NH4+ và thành phần photphat quy đổi được xem là tạo sản phẩm theo tỉ lệ 1 : 1 : 1. Thực tế dạng tồn tại của photphat phụ thuộc pH; riêng mô hình tính toán này đã quy đổi lượng photpho về số mol đơn vị PO4^3- có khả năng kết tủa.\nNhóm học sinh lập mô hình với 100 L nước thải chứa ban đầu 0,030 mol/L NH4+ và 0,020 mol/L photphat quy đổi. Khi thử nghiệm, nhóm bổ sung một lượng ion Mg2+ nhất định, điều chỉnh pH rồi thu hạt rắn. Bảng 2 mô tả năm điều kiện thí nghiệm giả định, trong đó “tỉ lệ thu hồi P” là phần số mol photphat ban đầu đã đi vào tinh thể struvite; “độ tinh khiết” là phần trăm khối lượng struvite tinh khiết trong chất rắn thu được sau sấy. Vì vậy, sản phẩm tinh khiết tính từ số mol P thu hồi không được nhầm với tổng khối lượng chất rắn còn lẫn tạp.\nBài báo cũng cho thấy cần đánh giá quy trình bằng nhiều tiêu chí như độ tinh khiết hạt, lượng bùn và khả năng mở rộng. Đề đưa ra một kịch bản hai giai đoạn để kiểm tra việc bảo toàn vật chất: sau giai đoạn 1 phải xác định từng loại ion còn lại, đồng thời xét một phần ion Mg2+ bị kéo theo cặn không mong muốn. Các chất mới thêm vào giai đoạn 2 không thể bù cho sự thiếu hụt ion khác nếu không có phản ứng bổ sung. Đây là mô hình giả định phục vụ suy luận, không phải số liệu đo của nhóm tác giả bài báo.\n[Bảng 2. Kết quả mô phỏng với 100 L nước thải (ban đầu có 3,00 mol NH4+ và 2,00 mol photphat quy đổi) — Điều kiện | pH | Mg2+ bổ sung (mol) | P thu hồi (%) | Độ tinh khiết (%): A | 7,5 | 2,50 | 62 | 90; B | 8,5 | 2,50 | 84 | 93; C | 9,0 | 2,50 | 92 | 95; D | 9,5 | 2,50 | 95 | 82; E | 9,0 | 3,00 | 94 | 91.]\n[Hình 2. Thu hồi P và độ tinh khiết ở năm điều kiện giả định, số liệu đúng Bảng 2: P thu hồi A–E = 62, 84, 92, 95, 94%; độ tinh khiết A–E = 90, 93, 95, 82, 91%.]\nNguồn cảm hứng: Tia Sáng (21/7/2025) – Biến nước thải chăn nuôi thành phân bón nhả chậm. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "450,80 g."
+    },
+    {
+     "label": "B",
+     "text": "490,00 g."
+    },
+    {
+     "label": "C",
+     "text": "551,25 g."
+    },
+    {
+     "label": "D",
+     "text": "588,00 g."
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo Bảng 3, mẫu nào có thời gian xuất hiện gỉ đỏ lần đầu lớn nhất trong nhóm mẫu bị xước?",
+   "code": "DRIVE50DE05KHOAHOC-Q26",
+   "passage": "Ngữ liệu 03 — LỚP MẠ KẼM VÀ TRANH LUẬN VỀ CHỐNG ĂN MÒN\nCác chi tiết thép ngoài trời có thể bị ăn mòn trong không khí ẩm, đặc biệt khi có muối. Bài báo “Lớp phủ chống ăn mòn cho các chi tiết cơ khí” trên Tia Sáng đề cập các hệ mạ nhiều lớp nền kẽm, hợp kim kẽm–niken và vật liệu bổ trợ; kết quả thử phun sương muối cho thấy độ bền của các hệ phủ có thể khác nhau. Lớp phủ không chỉ có thể ngăn chất ăn mòn tiếp xúc với thép mà còn cần bền với vết xước, va chạm và những thay đổi của môi trường sử dụng.\nVề hóa học phổ thông, kẽm có thể bị oxi hóa theo bán phản ứng Zn → Zn2+ + 2e-. Trong một số điều kiện điện hóa, kẽm tiếp xúc điện với thép có thể đóng vai trò kim loại hi sinh, góp phần bảo vệ thép. Tuy vậy, không thể chỉ quan sát lớp phủ nào bền hơn rồi khẳng định ngay cơ chế bảo vệ duy nhất. Độ dày, độ kín khít, độ bám và kết cấu nhiều lớp cũng có thể tác động đến sự xâm nhập của dung dịch điện li.\nHai nhóm đưa ra giả thuyết để giải thích thử nghiệm. Giả thuyết A: một phần bảo vệ tại vết xước có liên quan đến quá trình hi sinh điện hóa của kẽm, nên cần có đường tiếp xúc điện và môi trường điện li thích hợp. Giả thuyết B: sự kéo dài thời gian xuất hiện gỉ đỏ chủ yếu đến từ hàng rào vật lí của lớp mạ, kể cả khi không có dòng electron giữa kẽm và thép. Để so sánh, nhóm chuẩn bị các tấm thép cùng kích thước; có mẫu không phủ, mẫu mạ kẽm đơn và các cấu hình phủ nhiều lớp. Hai kiểu bề mặt được kiểm tra: nguyên vẹn và có vết xước chuẩn hóa.\nBảng 3 và Hình 3 chứa số liệu mô phỏng, không phải các trị số từ bài báo: thời gian đến khi xuất hiện gỉ đỏ lần đầu trong thử phun muối, kèm chỉ số chi phí chế tạo tương đối. Các phép đo thời gian có thể sai lệch tối đa 50 giờ theo chiều bất lợi. Người quản lí cần chọn trong các cấu hình đã thử một vật liệu có chi phí không quá 12 điểm và thời gian bảo đảm ở mẫu bị xước ít nhất 850 giờ. Để kiểm tra cơ chế, phải đề xuất được phép thử đủ phân biệt bảo vệ điện hóa với hiệu ứng hàng rào; chỉ so sánh màu sắc bề mặt thì không chứng minh được nguyên nhân ở cấp electron.\n[Bảng 3. Thời gian xuất hiện gỉ đỏ đầu tiên trong thử phun muối (số liệu và chi phí mô phỏng) — Mẫu | Cấu hình bảo vệ | Nguyên vẹn (giờ) | Bị xước (giờ) | Chi phí (điểm): A | Thép trần | 100 | 100 | 0; B | Mạ Zn đơn lớp | 600 | 400 | 4; C | Phủ ZnNi đa lớp | 1050 | 760 | 8; D | Phủ ZnNiSi đa lớp | 1300 | 900 | 12; E | Đa lớp có lớp bịt kín | 1500 | 850 | 16.]\n[Hình 3. Thời gian xuất hiện gỉ đỏ với mẫu nguyên vẹn và mẫu bị xước (mô phỏng), số liệu đúng Bảng 3: nguyên vẹn A–E = 100, 600, 1050, 1300, 1500 giờ; bị xước A–E = 100, 400, 760, 900, 850 giờ.]\nNguồn cảm hứng: Tia Sáng (14/7/2023) – Lớp phủ chống ăn mòn cho các chi tiết cơ khí. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "B – mạ Zn đơn lớp."
+    },
+    {
+     "label": "B",
+     "text": "C – phủ ZnNi đa lớp."
+    },
+    {
+     "label": "C",
+     "text": "D – phủ ZnNiSi đa lớp."
+    },
+    {
+     "label": "D",
+     "text": "E – đa lớp có lớp bịt kín."
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "sci",
+   "type": "single",
+   "text": "Bán phản ứng nào biểu diễn đúng quá trình oxi hóa kẽm khi nó đóng vai trò kim loại hi sinh?",
+   "code": "DRIVE50DE05KHOAHOC-Q27",
+   "passage": "Ngữ liệu 03 — LỚP MẠ KẼM VÀ TRANH LUẬN VỀ CHỐNG ĂN MÒN\nCác chi tiết thép ngoài trời có thể bị ăn mòn trong không khí ẩm, đặc biệt khi có muối. Bài báo “Lớp phủ chống ăn mòn cho các chi tiết cơ khí” trên Tia Sáng đề cập các hệ mạ nhiều lớp nền kẽm, hợp kim kẽm–niken và vật liệu bổ trợ; kết quả thử phun sương muối cho thấy độ bền của các hệ phủ có thể khác nhau. Lớp phủ không chỉ có thể ngăn chất ăn mòn tiếp xúc với thép mà còn cần bền với vết xước, va chạm và những thay đổi của môi trường sử dụng.\nVề hóa học phổ thông, kẽm có thể bị oxi hóa theo bán phản ứng Zn → Zn2+ + 2e-. Trong một số điều kiện điện hóa, kẽm tiếp xúc điện với thép có thể đóng vai trò kim loại hi sinh, góp phần bảo vệ thép. Tuy vậy, không thể chỉ quan sát lớp phủ nào bền hơn rồi khẳng định ngay cơ chế bảo vệ duy nhất. Độ dày, độ kín khít, độ bám và kết cấu nhiều lớp cũng có thể tác động đến sự xâm nhập của dung dịch điện li.\nHai nhóm đưa ra giả thuyết để giải thích thử nghiệm. Giả thuyết A: một phần bảo vệ tại vết xước có liên quan đến quá trình hi sinh điện hóa của kẽm, nên cần có đường tiếp xúc điện và môi trường điện li thích hợp. Giả thuyết B: sự kéo dài thời gian xuất hiện gỉ đỏ chủ yếu đến từ hàng rào vật lí của lớp mạ, kể cả khi không có dòng electron giữa kẽm và thép. Để so sánh, nhóm chuẩn bị các tấm thép cùng kích thước; có mẫu không phủ, mẫu mạ kẽm đơn và các cấu hình phủ nhiều lớp. Hai kiểu bề mặt được kiểm tra: nguyên vẹn và có vết xước chuẩn hóa.\nBảng 3 và Hình 3 chứa số liệu mô phỏng, không phải các trị số từ bài báo: thời gian đến khi xuất hiện gỉ đỏ lần đầu trong thử phun muối, kèm chỉ số chi phí chế tạo tương đối. Các phép đo thời gian có thể sai lệch tối đa 50 giờ theo chiều bất lợi. Người quản lí cần chọn trong các cấu hình đã thử một vật liệu có chi phí không quá 12 điểm và thời gian bảo đảm ở mẫu bị xước ít nhất 850 giờ. Để kiểm tra cơ chế, phải đề xuất được phép thử đủ phân biệt bảo vệ điện hóa với hiệu ứng hàng rào; chỉ so sánh màu sắc bề mặt thì không chứng minh được nguyên nhân ở cấp electron.\n[Bảng 3. Thời gian xuất hiện gỉ đỏ đầu tiên trong thử phun muối (số liệu và chi phí mô phỏng) — Mẫu | Cấu hình bảo vệ | Nguyên vẹn (giờ) | Bị xước (giờ) | Chi phí (điểm): A | Thép trần | 100 | 100 | 0; B | Mạ Zn đơn lớp | 600 | 400 | 4; C | Phủ ZnNi đa lớp | 1050 | 760 | 8; D | Phủ ZnNiSi đa lớp | 1300 | 900 | 12; E | Đa lớp có lớp bịt kín | 1500 | 850 | 16.]\n[Hình 3. Thời gian xuất hiện gỉ đỏ với mẫu nguyên vẹn và mẫu bị xước (mô phỏng), số liệu đúng Bảng 3: nguyên vẹn A–E = 100, 600, 1050, 1300, 1500 giờ; bị xước A–E = 100, 400, 760, 900, 850 giờ.]\nNguồn cảm hứng: Tia Sáng (14/7/2023) – Lớp phủ chống ăn mòn cho các chi tiết cơ khí. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Zn2+ + 2e- → Zn."
+    },
+    {
+     "label": "B",
+     "text": "Zn → Zn2+ + 2e-."
+    },
+    {
+     "label": "C",
+     "text": "Fe2+ + 2e- → Fe."
+    },
+    {
+     "label": "D",
+     "text": "Zn + 2e- → Zn2-."
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "sci",
+   "type": "single",
+   "text": "Mẫu B có vết xước nhưng thời gian xuất hiện gỉ đỏ vẫn lớn hơn mẫu thép trần A. Nhận định nào suy ra hợp lí nhất từ riêng kết quả đó?",
+   "code": "DRIVE50DE05KHOAHOC-Q28",
+   "passage": "Ngữ liệu 03 — LỚP MẠ KẼM VÀ TRANH LUẬN VỀ CHỐNG ĂN MÒN\nCác chi tiết thép ngoài trời có thể bị ăn mòn trong không khí ẩm, đặc biệt khi có muối. Bài báo “Lớp phủ chống ăn mòn cho các chi tiết cơ khí” trên Tia Sáng đề cập các hệ mạ nhiều lớp nền kẽm, hợp kim kẽm–niken và vật liệu bổ trợ; kết quả thử phun sương muối cho thấy độ bền của các hệ phủ có thể khác nhau. Lớp phủ không chỉ có thể ngăn chất ăn mòn tiếp xúc với thép mà còn cần bền với vết xước, va chạm và những thay đổi của môi trường sử dụng.\nVề hóa học phổ thông, kẽm có thể bị oxi hóa theo bán phản ứng Zn → Zn2+ + 2e-. Trong một số điều kiện điện hóa, kẽm tiếp xúc điện với thép có thể đóng vai trò kim loại hi sinh, góp phần bảo vệ thép. Tuy vậy, không thể chỉ quan sát lớp phủ nào bền hơn rồi khẳng định ngay cơ chế bảo vệ duy nhất. Độ dày, độ kín khít, độ bám và kết cấu nhiều lớp cũng có thể tác động đến sự xâm nhập của dung dịch điện li.\nHai nhóm đưa ra giả thuyết để giải thích thử nghiệm. Giả thuyết A: một phần bảo vệ tại vết xước có liên quan đến quá trình hi sinh điện hóa của kẽm, nên cần có đường tiếp xúc điện và môi trường điện li thích hợp. Giả thuyết B: sự kéo dài thời gian xuất hiện gỉ đỏ chủ yếu đến từ hàng rào vật lí của lớp mạ, kể cả khi không có dòng electron giữa kẽm và thép. Để so sánh, nhóm chuẩn bị các tấm thép cùng kích thước; có mẫu không phủ, mẫu mạ kẽm đơn và các cấu hình phủ nhiều lớp. Hai kiểu bề mặt được kiểm tra: nguyên vẹn và có vết xước chuẩn hóa.\nBảng 3 và Hình 3 chứa số liệu mô phỏng, không phải các trị số từ bài báo: thời gian đến khi xuất hiện gỉ đỏ lần đầu trong thử phun muối, kèm chỉ số chi phí chế tạo tương đối. Các phép đo thời gian có thể sai lệch tối đa 50 giờ theo chiều bất lợi. Người quản lí cần chọn trong các cấu hình đã thử một vật liệu có chi phí không quá 12 điểm và thời gian bảo đảm ở mẫu bị xước ít nhất 850 giờ. Để kiểm tra cơ chế, phải đề xuất được phép thử đủ phân biệt bảo vệ điện hóa với hiệu ứng hàng rào; chỉ so sánh màu sắc bề mặt thì không chứng minh được nguyên nhân ở cấp electron.\n[Bảng 3. Thời gian xuất hiện gỉ đỏ đầu tiên trong thử phun muối (số liệu và chi phí mô phỏng) — Mẫu | Cấu hình bảo vệ | Nguyên vẹn (giờ) | Bị xước (giờ) | Chi phí (điểm): A | Thép trần | 100 | 100 | 0; B | Mạ Zn đơn lớp | 600 | 400 | 4; C | Phủ ZnNi đa lớp | 1050 | 760 | 8; D | Phủ ZnNiSi đa lớp | 1300 | 900 | 12; E | Đa lớp có lớp bịt kín | 1500 | 850 | 16.]\n[Hình 3. Thời gian xuất hiện gỉ đỏ với mẫu nguyên vẹn và mẫu bị xước (mô phỏng), số liệu đúng Bảng 3: nguyên vẹn A–E = 100, 600, 1050, 1300, 1500 giờ; bị xước A–E = 100, 400, 760, 900, 850 giờ.]\nNguồn cảm hứng: Tia Sáng (14/7/2023) – Lớp phủ chống ăn mòn cho các chi tiết cơ khí. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chắc chắn lớp phủ B bảo vệ chỉ do kẽm hi sinh, không có cơ chế khác."
+    },
+    {
+     "label": "B",
+     "text": "Vết xước đã làm lớp phủ B mất hoàn toàn mọi tác dụng bảo vệ."
+    },
+    {
+     "label": "C",
+     "text": "Dữ liệu phù hợp với khả năng lớp phủ B còn tác dụng bảo vệ khi bị xước, nhưng chưa đủ xác định cơ chế duy nhất."
+    },
+    {
+     "label": "D",
+     "text": "Vì thép bị xước nên không thể xảy ra ăn mòn điện hóa."
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "sci",
+   "type": "single",
+   "text": "Để phân biệt tác dụng của tiếp xúc điện Zn–thép với tác dụng của lớp phủ như hàng rào vật lí, nhóm nên làm thí nghiệm bổ sung nào?",
+   "code": "DRIVE50DE05KHOAHOC-Q29",
+   "passage": "Ngữ liệu 03 — LỚP MẠ KẼM VÀ TRANH LUẬN VỀ CHỐNG ĂN MÒN\nCác chi tiết thép ngoài trời có thể bị ăn mòn trong không khí ẩm, đặc biệt khi có muối. Bài báo “Lớp phủ chống ăn mòn cho các chi tiết cơ khí” trên Tia Sáng đề cập các hệ mạ nhiều lớp nền kẽm, hợp kim kẽm–niken và vật liệu bổ trợ; kết quả thử phun sương muối cho thấy độ bền của các hệ phủ có thể khác nhau. Lớp phủ không chỉ có thể ngăn chất ăn mòn tiếp xúc với thép mà còn cần bền với vết xước, va chạm và những thay đổi của môi trường sử dụng.\nVề hóa học phổ thông, kẽm có thể bị oxi hóa theo bán phản ứng Zn → Zn2+ + 2e-. Trong một số điều kiện điện hóa, kẽm tiếp xúc điện với thép có thể đóng vai trò kim loại hi sinh, góp phần bảo vệ thép. Tuy vậy, không thể chỉ quan sát lớp phủ nào bền hơn rồi khẳng định ngay cơ chế bảo vệ duy nhất. Độ dày, độ kín khít, độ bám và kết cấu nhiều lớp cũng có thể tác động đến sự xâm nhập của dung dịch điện li.\nHai nhóm đưa ra giả thuyết để giải thích thử nghiệm. Giả thuyết A: một phần bảo vệ tại vết xước có liên quan đến quá trình hi sinh điện hóa của kẽm, nên cần có đường tiếp xúc điện và môi trường điện li thích hợp. Giả thuyết B: sự kéo dài thời gian xuất hiện gỉ đỏ chủ yếu đến từ hàng rào vật lí của lớp mạ, kể cả khi không có dòng electron giữa kẽm và thép. Để so sánh, nhóm chuẩn bị các tấm thép cùng kích thước; có mẫu không phủ, mẫu mạ kẽm đơn và các cấu hình phủ nhiều lớp. Hai kiểu bề mặt được kiểm tra: nguyên vẹn và có vết xước chuẩn hóa.\nBảng 3 và Hình 3 chứa số liệu mô phỏng, không phải các trị số từ bài báo: thời gian đến khi xuất hiện gỉ đỏ lần đầu trong thử phun muối, kèm chỉ số chi phí chế tạo tương đối. Các phép đo thời gian có thể sai lệch tối đa 50 giờ theo chiều bất lợi. Người quản lí cần chọn trong các cấu hình đã thử một vật liệu có chi phí không quá 12 điểm và thời gian bảo đảm ở mẫu bị xước ít nhất 850 giờ. Để kiểm tra cơ chế, phải đề xuất được phép thử đủ phân biệt bảo vệ điện hóa với hiệu ứng hàng rào; chỉ so sánh màu sắc bề mặt thì không chứng minh được nguyên nhân ở cấp electron.\n[Bảng 3. Thời gian xuất hiện gỉ đỏ đầu tiên trong thử phun muối (số liệu và chi phí mô phỏng) — Mẫu | Cấu hình bảo vệ | Nguyên vẹn (giờ) | Bị xước (giờ) | Chi phí (điểm): A | Thép trần | 100 | 100 | 0; B | Mạ Zn đơn lớp | 600 | 400 | 4; C | Phủ ZnNi đa lớp | 1050 | 760 | 8; D | Phủ ZnNiSi đa lớp | 1300 | 900 | 12; E | Đa lớp có lớp bịt kín | 1500 | 850 | 16.]\n[Hình 3. Thời gian xuất hiện gỉ đỏ với mẫu nguyên vẹn và mẫu bị xước (mô phỏng), số liệu đúng Bảng 3: nguyên vẹn A–E = 100, 600, 1050, 1300, 1500 giờ; bị xước A–E = 100, 400, 760, 900, 850 giờ.]\nNguồn cảm hứng: Tia Sáng (14/7/2023) – Lớp phủ chống ăn mòn cho các chi tiết cơ khí. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Chỉ quan sát màu lớp mạ trước và sau phun muối, không dùng mẫu chuẩn."
+    },
+    {
+     "label": "B",
+     "text": "Đổi đồng thời vật liệu nền, độ dày lớp mạ và nồng độ muối ở hai nhóm."
+    },
+    {
+     "label": "C",
+     "text": "Chỉ chọn mẫu E vì thời gian ở bề mặt nguyên vẹn dài nhất."
+    },
+    {
+     "label": "D",
+     "text": "Chuẩn bị hai mẫu có cấu tạo và vết xước tương đương, nhưng một mẫu có tiếp xúc điện Zn–thép và mẫu kia được cách điện tại tiếp xúc; giữ môi trường thử như nhau, đo gỉ và dòng ăn mòn."
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "sci",
+   "type": "drag",
+   "text": "Hoàn thành bốn kết luận theo mô hình chi phí, sai số và giả thuyết của ngữ liệu bằng cách kéo thả mỗi thẻ đúng vào một ô trống. Có thẻ gây nhiễu.\n(1) Với ngân sách không quá 12 điểm và thời gian bảo đảm ở mẫu xước ít nhất 850 giờ, cấu hình phù hợp duy nhất trong Bảng 3 là [[1]]\n(2) Thời gian bảo đảm tối thiểu của cấu hình được chọn, khi sai số có thể bất lợi 50 giờ, là [[2]]\n(3) Để kiểm tra vai trò điện hóa của kẽm, phép đối chứng nên là [[3]]\n(4) Chỉ dựa vào Bảng 3, chưa đủ cơ sở kết luận rằng [[4]]",
+   "code": "DRIVE50DE05KHOAHOC-Q30",
+   "passage": "Ngữ liệu 03 — LỚP MẠ KẼM VÀ TRANH LUẬN VỀ CHỐNG ĂN MÒN\nCác chi tiết thép ngoài trời có thể bị ăn mòn trong không khí ẩm, đặc biệt khi có muối. Bài báo “Lớp phủ chống ăn mòn cho các chi tiết cơ khí” trên Tia Sáng đề cập các hệ mạ nhiều lớp nền kẽm, hợp kim kẽm–niken và vật liệu bổ trợ; kết quả thử phun sương muối cho thấy độ bền của các hệ phủ có thể khác nhau. Lớp phủ không chỉ có thể ngăn chất ăn mòn tiếp xúc với thép mà còn cần bền với vết xước, va chạm và những thay đổi của môi trường sử dụng.\nVề hóa học phổ thông, kẽm có thể bị oxi hóa theo bán phản ứng Zn → Zn2+ + 2e-. Trong một số điều kiện điện hóa, kẽm tiếp xúc điện với thép có thể đóng vai trò kim loại hi sinh, góp phần bảo vệ thép. Tuy vậy, không thể chỉ quan sát lớp phủ nào bền hơn rồi khẳng định ngay cơ chế bảo vệ duy nhất. Độ dày, độ kín khít, độ bám và kết cấu nhiều lớp cũng có thể tác động đến sự xâm nhập của dung dịch điện li.\nHai nhóm đưa ra giả thuyết để giải thích thử nghiệm. Giả thuyết A: một phần bảo vệ tại vết xước có liên quan đến quá trình hi sinh điện hóa của kẽm, nên cần có đường tiếp xúc điện và môi trường điện li thích hợp. Giả thuyết B: sự kéo dài thời gian xuất hiện gỉ đỏ chủ yếu đến từ hàng rào vật lí của lớp mạ, kể cả khi không có dòng electron giữa kẽm và thép. Để so sánh, nhóm chuẩn bị các tấm thép cùng kích thước; có mẫu không phủ, mẫu mạ kẽm đơn và các cấu hình phủ nhiều lớp. Hai kiểu bề mặt được kiểm tra: nguyên vẹn và có vết xước chuẩn hóa.\nBảng 3 và Hình 3 chứa số liệu mô phỏng, không phải các trị số từ bài báo: thời gian đến khi xuất hiện gỉ đỏ lần đầu trong thử phun muối, kèm chỉ số chi phí chế tạo tương đối. Các phép đo thời gian có thể sai lệch tối đa 50 giờ theo chiều bất lợi. Người quản lí cần chọn trong các cấu hình đã thử một vật liệu có chi phí không quá 12 điểm và thời gian bảo đảm ở mẫu bị xước ít nhất 850 giờ. Để kiểm tra cơ chế, phải đề xuất được phép thử đủ phân biệt bảo vệ điện hóa với hiệu ứng hàng rào; chỉ so sánh màu sắc bề mặt thì không chứng minh được nguyên nhân ở cấp electron.\n[Bảng 3. Thời gian xuất hiện gỉ đỏ đầu tiên trong thử phun muối (số liệu và chi phí mô phỏng) — Mẫu | Cấu hình bảo vệ | Nguyên vẹn (giờ) | Bị xước (giờ) | Chi phí (điểm): A | Thép trần | 100 | 100 | 0; B | Mạ Zn đơn lớp | 600 | 400 | 4; C | Phủ ZnNi đa lớp | 1050 | 760 | 8; D | Phủ ZnNiSi đa lớp | 1300 | 900 | 12; E | Đa lớp có lớp bịt kín | 1500 | 850 | 16.]\n[Hình 3. Thời gian xuất hiện gỉ đỏ với mẫu nguyên vẹn và mẫu bị xước (mô phỏng), số liệu đúng Bảng 3: nguyên vẹn A–E = 100, 600, 1050, 1300, 1500 giờ; bị xước A–E = 100, 400, 760, 900, 850 giờ.]\nNguồn cảm hứng: Tia Sáng (14/7/2023) – Lớp phủ chống ăn mòn cho các chi tiết cơ khí. Lưu ý: số liệu bảng, đồ thị, sai số, ngưỡng lựa chọn và các tình huống bài toán là giả định sư phạm; không được xem là kết quả thí nghiệm của bài báo.",
+   "bank": [
+    "A. hệ D – phủ ZnNiSi đa lớp",
+    "B. 850 giờ",
+    "C. so sánh hai mẫu giống nhau, khác ở tiếp xúc điện Zn–thép, cùng điều kiện vết xước và phun muối",
+    "D. anôt hi sinh là cơ chế bảo vệ duy nhất",
+    "E. hệ E – đa lớp có lớp bịt kín",
+    "F. 900 giờ",
+    "G. chỉ so sánh màu bề mặt rồi quy kết cơ chế",
+    "H. 800 giờ"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    },
+    {
+     "id": "b4",
+     "label": "(d)"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, đặc điểm nào trực tiếp giải thích việc một loại thực khuẩn thể không nhất thiết tác động được lên mọi chủng vi khuẩn?",
+   "code": "DRIVE50DE05KHOAHOC-Q31",
+   "passage": "Ngữ liệu 01 — THỰC KHUẨN THỂ VÀ BÀI TOÁN KIỂM SOÁT VI KHUẨN KHÁNG THUỐC\nSự gia tăng của vi khuẩn kháng thuốc đang đặt ra những thách thức lớn đối với y học hiện đại. Một hướng nghiên cứu được quan tâm là sử dụng thực khuẩn thể (phage), loại virus có khả năng xâm nhiễm vi khuẩn. Thực khuẩn thể thuộc nhóm có chu trình tan nhận diện thụ thể trên bề mặt vi khuẩn, đưa vật liệu di truyền vào tế bào chủ, sử dụng bộ máy sinh tổng hợp của tế bào để tạo các hạt virus mới và cuối cùng làm tế bào vi khuẩn bị phá vỡ. Tuy nhiên, tính đặc hiệu vật chủ khiến một loại phage không nhất thiết tác động được lên mọi chủng vi khuẩn.\nĐể khảo sát nguyên lý này, một nhóm học sinh sử dụng mô hình mô phỏng quần thể vi khuẩn không gây bệnh với bốn phương án tác động: không xử lý, sử dụng phage P, sử dụng phage Q và sử dụng hỗn hợp P + Q. Các nhóm có cùng chỉ số mật độ ban đầu. Chỉ số mật độ tương đối R được xác định bằng công thức R = 100 × Nt/N0, trong đó N0 và Nt lần lượt là số tế bào sống ban đầu và tại thời điểm quan sát.\nMức suy giảm được tính bằng D = 100 − R, đơn vị %. Các giá trị R tại những thời điểm khác nhau được thể hiện trong Bảng 1 và Hình 1. Mật độ tăng trở lại sau khi đã giảm có thể liên quan đến sự tồn tại của những tế bào ít nhạy cảm, nhưng chưa đủ để khẳng định đã xuất hiện biến đổi di truyền.\nTrong mô hình, mỗi giá trị R có sai số tuyệt đối tối đa 2 điểm phần trăm. Chi phí của các phương án được quy đổi thành đơn vị quy ước. Mục tiêu là lựa chọn phương án đáp ứng đồng thời những tiêu chí về hiệu quả, độ ổn định và chi phí. Toàn bộ số liệu dưới đây là giả định phục vụ đánh giá tư duy, không phải kết quả nghiên cứu được công bố trong bài báo.\n[Bảng 1. Chỉ số mật độ tương đối của quần thể vi khuẩn trong mô hình — Phương án | R tại 0 giờ (%) | R tại 2 giờ (%) | R tại 4 giờ (%) | R tại 6 giờ (%) | R tại 8 giờ (%) | Chi phí (đơn vị): Không xử lý | 100 | 150 | 210 | 270 | 320 | 0; Phage P | 100 | 52 | 18 | 12 | 28 | 4; Phage Q | 100 | 68 | 35 | 22 | 24 | 3; Hỗn hợp P + Q | 100 | 42 | 14 | 7 | 9 | 6.]\n[Hình 1. Sự biến động mật độ tương đối của quần thể vi khuẩn trong mô hình giả định, các đường qua đúng số liệu Bảng 1 tại 0, 2, 4, 6, 8 giờ.]\nNguồn tham khảo: Tia Sáng: “Dùng virus để tiêu diệt vi khuẩn kháng thuốc” (08/11/2026). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Khả năng nhận diện thụ thể đặc hiệu trên tế bào chủ."
+    },
+    {
+     "label": "B",
+     "text": "Khả năng tổng hợp protein độc lập với tế bào chủ."
+    },
+    {
+     "label": "C",
+     "text": "Khả năng phân chia tế bào trong môi trường dinh dưỡng."
+    },
+    {
+     "label": "D",
+     "text": "Khả năng sử dụng oxygen để tạo năng lượng trực tiếp."
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "sci",
+   "type": "single",
+   "text": "Bỏ qua sai số, tại thời điểm 4 giờ, mức suy giảm mật độ vi khuẩn khi sử dụng phage Q so với ban đầu là bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q32",
+   "passage": "Ngữ liệu 01 — THỰC KHUẨN THỂ VÀ BÀI TOÁN KIỂM SOÁT VI KHUẨN KHÁNG THUỐC\nSự gia tăng của vi khuẩn kháng thuốc đang đặt ra những thách thức lớn đối với y học hiện đại. Một hướng nghiên cứu được quan tâm là sử dụng thực khuẩn thể (phage), loại virus có khả năng xâm nhiễm vi khuẩn. Thực khuẩn thể thuộc nhóm có chu trình tan nhận diện thụ thể trên bề mặt vi khuẩn, đưa vật liệu di truyền vào tế bào chủ, sử dụng bộ máy sinh tổng hợp của tế bào để tạo các hạt virus mới và cuối cùng làm tế bào vi khuẩn bị phá vỡ. Tuy nhiên, tính đặc hiệu vật chủ khiến một loại phage không nhất thiết tác động được lên mọi chủng vi khuẩn.\nĐể khảo sát nguyên lý này, một nhóm học sinh sử dụng mô hình mô phỏng quần thể vi khuẩn không gây bệnh với bốn phương án tác động: không xử lý, sử dụng phage P, sử dụng phage Q và sử dụng hỗn hợp P + Q. Các nhóm có cùng chỉ số mật độ ban đầu. Chỉ số mật độ tương đối R được xác định bằng công thức R = 100 × Nt/N0, trong đó N0 và Nt lần lượt là số tế bào sống ban đầu và tại thời điểm quan sát.\nMức suy giảm được tính bằng D = 100 − R, đơn vị %. Các giá trị R tại những thời điểm khác nhau được thể hiện trong Bảng 1 và Hình 1. Mật độ tăng trở lại sau khi đã giảm có thể liên quan đến sự tồn tại của những tế bào ít nhạy cảm, nhưng chưa đủ để khẳng định đã xuất hiện biến đổi di truyền.\nTrong mô hình, mỗi giá trị R có sai số tuyệt đối tối đa 2 điểm phần trăm. Chi phí của các phương án được quy đổi thành đơn vị quy ước. Mục tiêu là lựa chọn phương án đáp ứng đồng thời những tiêu chí về hiệu quả, độ ổn định và chi phí. Toàn bộ số liệu dưới đây là giả định phục vụ đánh giá tư duy, không phải kết quả nghiên cứu được công bố trong bài báo.\n[Bảng 1. Chỉ số mật độ tương đối của quần thể vi khuẩn trong mô hình — Phương án | R tại 0 giờ (%) | R tại 2 giờ (%) | R tại 4 giờ (%) | R tại 6 giờ (%) | R tại 8 giờ (%) | Chi phí (đơn vị): Không xử lý | 100 | 150 | 210 | 270 | 320 | 0; Phage P | 100 | 52 | 18 | 12 | 28 | 4; Phage Q | 100 | 68 | 35 | 22 | 24 | 3; Hỗn hợp P + Q | 100 | 42 | 14 | 7 | 9 | 6.]\n[Hình 1. Sự biến động mật độ tương đối của quần thể vi khuẩn trong mô hình giả định, các đường qua đúng số liệu Bảng 1 tại 0, 2, 4, 6, 8 giờ.]\nNguồn tham khảo: Tia Sáng: “Dùng virus để tiêu diệt vi khuẩn kháng thuốc” (08/11/2026). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "35%."
+    },
+    {
+     "label": "B",
+     "text": "65%."
+    },
+    {
+     "label": "C",
+     "text": "78%."
+    },
+    {
+     "label": "D",
+     "text": "82%."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "sci",
+   "type": "tf",
+   "text": "Căn cứ vào Bảng 1, Hình 1 và giới hạn sai số đã cho, hãy xác định các phát biểu sau đúng hay sai.",
+   "code": "DRIVE50DE05KHOAHOC-Q33",
+   "passage": "Ngữ liệu 01 — THỰC KHUẨN THỂ VÀ BÀI TOÁN KIỂM SOÁT VI KHUẨN KHÁNG THUỐC\nSự gia tăng của vi khuẩn kháng thuốc đang đặt ra những thách thức lớn đối với y học hiện đại. Một hướng nghiên cứu được quan tâm là sử dụng thực khuẩn thể (phage), loại virus có khả năng xâm nhiễm vi khuẩn. Thực khuẩn thể thuộc nhóm có chu trình tan nhận diện thụ thể trên bề mặt vi khuẩn, đưa vật liệu di truyền vào tế bào chủ, sử dụng bộ máy sinh tổng hợp của tế bào để tạo các hạt virus mới và cuối cùng làm tế bào vi khuẩn bị phá vỡ. Tuy nhiên, tính đặc hiệu vật chủ khiến một loại phage không nhất thiết tác động được lên mọi chủng vi khuẩn.\nĐể khảo sát nguyên lý này, một nhóm học sinh sử dụng mô hình mô phỏng quần thể vi khuẩn không gây bệnh với bốn phương án tác động: không xử lý, sử dụng phage P, sử dụng phage Q và sử dụng hỗn hợp P + Q. Các nhóm có cùng chỉ số mật độ ban đầu. Chỉ số mật độ tương đối R được xác định bằng công thức R = 100 × Nt/N0, trong đó N0 và Nt lần lượt là số tế bào sống ban đầu và tại thời điểm quan sát.\nMức suy giảm được tính bằng D = 100 − R, đơn vị %. Các giá trị R tại những thời điểm khác nhau được thể hiện trong Bảng 1 và Hình 1. Mật độ tăng trở lại sau khi đã giảm có thể liên quan đến sự tồn tại của những tế bào ít nhạy cảm, nhưng chưa đủ để khẳng định đã xuất hiện biến đổi di truyền.\nTrong mô hình, mỗi giá trị R có sai số tuyệt đối tối đa 2 điểm phần trăm. Chi phí của các phương án được quy đổi thành đơn vị quy ước. Mục tiêu là lựa chọn phương án đáp ứng đồng thời những tiêu chí về hiệu quả, độ ổn định và chi phí. Toàn bộ số liệu dưới đây là giả định phục vụ đánh giá tư duy, không phải kết quả nghiên cứu được công bố trong bài báo.\n[Bảng 1. Chỉ số mật độ tương đối của quần thể vi khuẩn trong mô hình — Phương án | R tại 0 giờ (%) | R tại 2 giờ (%) | R tại 4 giờ (%) | R tại 6 giờ (%) | R tại 8 giờ (%) | Chi phí (đơn vị): Không xử lý | 100 | 150 | 210 | 270 | 320 | 0; Phage P | 100 | 52 | 18 | 12 | 28 | 4; Phage Q | 100 | 68 | 35 | 22 | 24 | 3; Hỗn hợp P + Q | 100 | 42 | 14 | 7 | 9 | 6.]\n[Hình 1. Sự biến động mật độ tương đối của quần thể vi khuẩn trong mô hình giả định, các đường qua đúng số liệu Bảng 1 tại 0, 2, 4, 6, 8 giờ.]\nNguồn tham khảo: Tia Sáng: “Dùng virus để tiêu diệt vi khuẩn kháng thuốc” (08/11/2026). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "statements": [
+    "a) Tại thời điểm 8 giờ, phương án sử dụng hỗn hợp P + Q có mật độ vi khuẩn thấp nhất trong bốn phương án, kể cả khi xét sai số.",
+    "b) Trong khoảng từ 6 giờ đến 8 giờ, mức tăng thực tế của R ở phương án sử dụng phage P chắc chắn không nhỏ hơn 12 điểm phần trăm.",
+    "c) Mật độ vi khuẩn tăng trở lại ở phương án P đủ để khẳng định vi khuẩn đã xuất hiện đột biến kháng phage.",
+    "d) Tại thời điểm 6 giờ, mật độ vi khuẩn của phương án Q chắc chắn không vượt quá 1,5 lần mật độ của phương án P."
+   ]
+  },
+  {
+   "n": 34,
+   "section": "sci",
+   "type": "single",
+   "text": "Nhóm học sinh muốn đánh giá liệu tác động của hỗn hợp P + Q có vượt mức dự đoán theo mô hình tác động độc lập hay không. Trong mô hình này, tỉ lệ sống sót được hiệu chỉnh theo nhóm không xử lý và giá trị R dự đoán của hỗn hợp được tính bằng RP × RQ/Rđối chứng. Bỏ qua sai số, tại thời điểm 4 giờ, kết luận nào phù hợp nhất với dữ liệu?",
+   "code": "DRIVE50DE05KHOAHOC-Q34",
+   "passage": "Ngữ liệu 01 — THỰC KHUẨN THỂ VÀ BÀI TOÁN KIỂM SOÁT VI KHUẨN KHÁNG THUỐC\nSự gia tăng của vi khuẩn kháng thuốc đang đặt ra những thách thức lớn đối với y học hiện đại. Một hướng nghiên cứu được quan tâm là sử dụng thực khuẩn thể (phage), loại virus có khả năng xâm nhiễm vi khuẩn. Thực khuẩn thể thuộc nhóm có chu trình tan nhận diện thụ thể trên bề mặt vi khuẩn, đưa vật liệu di truyền vào tế bào chủ, sử dụng bộ máy sinh tổng hợp của tế bào để tạo các hạt virus mới và cuối cùng làm tế bào vi khuẩn bị phá vỡ. Tuy nhiên, tính đặc hiệu vật chủ khiến một loại phage không nhất thiết tác động được lên mọi chủng vi khuẩn.\nĐể khảo sát nguyên lý này, một nhóm học sinh sử dụng mô hình mô phỏng quần thể vi khuẩn không gây bệnh với bốn phương án tác động: không xử lý, sử dụng phage P, sử dụng phage Q và sử dụng hỗn hợp P + Q. Các nhóm có cùng chỉ số mật độ ban đầu. Chỉ số mật độ tương đối R được xác định bằng công thức R = 100 × Nt/N0, trong đó N0 và Nt lần lượt là số tế bào sống ban đầu và tại thời điểm quan sát.\nMức suy giảm được tính bằng D = 100 − R, đơn vị %. Các giá trị R tại những thời điểm khác nhau được thể hiện trong Bảng 1 và Hình 1. Mật độ tăng trở lại sau khi đã giảm có thể liên quan đến sự tồn tại của những tế bào ít nhạy cảm, nhưng chưa đủ để khẳng định đã xuất hiện biến đổi di truyền.\nTrong mô hình, mỗi giá trị R có sai số tuyệt đối tối đa 2 điểm phần trăm. Chi phí của các phương án được quy đổi thành đơn vị quy ước. Mục tiêu là lựa chọn phương án đáp ứng đồng thời những tiêu chí về hiệu quả, độ ổn định và chi phí. Toàn bộ số liệu dưới đây là giả định phục vụ đánh giá tư duy, không phải kết quả nghiên cứu được công bố trong bài báo.\n[Bảng 1. Chỉ số mật độ tương đối của quần thể vi khuẩn trong mô hình — Phương án | R tại 0 giờ (%) | R tại 2 giờ (%) | R tại 4 giờ (%) | R tại 6 giờ (%) | R tại 8 giờ (%) | Chi phí (đơn vị): Không xử lý | 100 | 150 | 210 | 270 | 320 | 0; Phage P | 100 | 52 | 18 | 12 | 28 | 4; Phage Q | 100 | 68 | 35 | 22 | 24 | 3; Hỗn hợp P + Q | 100 | 42 | 14 | 7 | 9 | 6.]\n[Hình 1. Sự biến động mật độ tương đối của quần thể vi khuẩn trong mô hình giả định, các đường qua đúng số liệu Bảng 1 tại 0, 2, 4, 6, 8 giờ.]\nNguồn tham khảo: Tia Sáng: “Dùng virus để tiêu diệt vi khuẩn kháng thuốc” (08/11/2026). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Giá trị dự đoán là 6,3%; hỗn hợp tác động mạnh hơn dự đoán."
+    },
+    {
+     "label": "B",
+     "text": "Giá trị dự đoán là 3%; hỗn hợp tác động mạnh hơn dự đoán."
+    },
+    {
+     "label": "C",
+     "text": "Giá trị dự đoán là 3%; hỗn hợp tác động yếu hơn dự đoán."
+    },
+    {
+     "label": "D",
+     "text": "Giá trị dự đoán là 6,3%; hỗn hợp tác động yếu hơn dự đoán."
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "sci",
+   "type": "single",
+   "text": "Một phương án được xem là đạt yêu cầu nếu đồng thời thỏa mãn ba điều kiện: mức suy giảm mật độ tại thời điểm 4 giờ không nhỏ hơn 60%; mức suy giảm tại thời điểm 8 giờ không nhỏ hơn 70%; độ tăng của R từ 6 giờ đến 8 giờ không vượt quá 6 điểm phần trăm. Các điều kiện phải được bảo đảm trong mọi trường hợp sai số cho phép. Trong những phương án đạt yêu cầu, cần chọn phương án có chi phí thấp nhất. Phương án nào được lựa chọn?",
+   "code": "DRIVE50DE05KHOAHOC-Q35",
+   "passage": "Ngữ liệu 01 — THỰC KHUẨN THỂ VÀ BÀI TOÁN KIỂM SOÁT VI KHUẨN KHÁNG THUỐC\nSự gia tăng của vi khuẩn kháng thuốc đang đặt ra những thách thức lớn đối với y học hiện đại. Một hướng nghiên cứu được quan tâm là sử dụng thực khuẩn thể (phage), loại virus có khả năng xâm nhiễm vi khuẩn. Thực khuẩn thể thuộc nhóm có chu trình tan nhận diện thụ thể trên bề mặt vi khuẩn, đưa vật liệu di truyền vào tế bào chủ, sử dụng bộ máy sinh tổng hợp của tế bào để tạo các hạt virus mới và cuối cùng làm tế bào vi khuẩn bị phá vỡ. Tuy nhiên, tính đặc hiệu vật chủ khiến một loại phage không nhất thiết tác động được lên mọi chủng vi khuẩn.\nĐể khảo sát nguyên lý này, một nhóm học sinh sử dụng mô hình mô phỏng quần thể vi khuẩn không gây bệnh với bốn phương án tác động: không xử lý, sử dụng phage P, sử dụng phage Q và sử dụng hỗn hợp P + Q. Các nhóm có cùng chỉ số mật độ ban đầu. Chỉ số mật độ tương đối R được xác định bằng công thức R = 100 × Nt/N0, trong đó N0 và Nt lần lượt là số tế bào sống ban đầu và tại thời điểm quan sát.\nMức suy giảm được tính bằng D = 100 − R, đơn vị %. Các giá trị R tại những thời điểm khác nhau được thể hiện trong Bảng 1 và Hình 1. Mật độ tăng trở lại sau khi đã giảm có thể liên quan đến sự tồn tại của những tế bào ít nhạy cảm, nhưng chưa đủ để khẳng định đã xuất hiện biến đổi di truyền.\nTrong mô hình, mỗi giá trị R có sai số tuyệt đối tối đa 2 điểm phần trăm. Chi phí của các phương án được quy đổi thành đơn vị quy ước. Mục tiêu là lựa chọn phương án đáp ứng đồng thời những tiêu chí về hiệu quả, độ ổn định và chi phí. Toàn bộ số liệu dưới đây là giả định phục vụ đánh giá tư duy, không phải kết quả nghiên cứu được công bố trong bài báo.\n[Bảng 1. Chỉ số mật độ tương đối của quần thể vi khuẩn trong mô hình — Phương án | R tại 0 giờ (%) | R tại 2 giờ (%) | R tại 4 giờ (%) | R tại 6 giờ (%) | R tại 8 giờ (%) | Chi phí (đơn vị): Không xử lý | 100 | 150 | 210 | 270 | 320 | 0; Phage P | 100 | 52 | 18 | 12 | 28 | 4; Phage Q | 100 | 68 | 35 | 22 | 24 | 3; Hỗn hợp P + Q | 100 | 42 | 14 | 7 | 9 | 6.]\n[Hình 1. Sự biến động mật độ tương đối của quần thể vi khuẩn trong mô hình giả định, các đường qua đúng số liệu Bảng 1 tại 0, 2, 4, 6, 8 giờ.]\nNguồn tham khảo: Tia Sáng: “Dùng virus để tiêu diệt vi khuẩn kháng thuốc” (08/11/2026). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Không xử lý."
+    },
+    {
+     "label": "B",
+     "text": "Sử dụng phage P."
+    },
+    {
+     "label": "C",
+     "text": "Sử dụng hỗn hợp P + Q."
+    },
+    {
+     "label": "D",
+     "text": "Sử dụng phage Q."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "sci",
+   "type": "single",
+   "text": "Theo ngữ liệu, trạng thái hoạt động của hai gene ở dòng lúa nào thuận lợi nhất cho quá trình kéo dài lóng thân khi bị ngập?",
+   "code": "DRIVE50DE05KHOAHOC-Q36",
+   "passage": "Ngữ liệu 02 — ĐIỀU HÒA HOẠT ĐỘNG GENE VÀ KHẢ NĂNG CHỊU NGẬP CỦA CÂY LÚA\nỞ những vùng thường xuyên xảy ra lũ lụt, khả năng điều chỉnh chiều cao thân có ý nghĩa quan trọng đối với sự sinh tồn của cây lúa. Khi cây bị ngập, khí ethylene có thể tích tụ trong mô và thúc đẩy sự hình thành hormone gibberellin (GA). Hormone này tham gia điều hòa sinh trưởng, trong đó có quá trình kéo dài thân. Hai gene được quan tâm trong cơ chế đáp ứng của lúa là ACE1 và DEC1. ACE1 thúc đẩy sinh trưởng lóng thân, trong khi DEC1 có tác dụng kìm hãm quá trình này.\nĐể tìm hiểu mối quan hệ giữa hai gene, xét bốn dòng lúa giả định có nền di truyền giống nhau, chỉ khác nhau về trạng thái hoạt động của ACE1 và DEC1. Các dòng đều có chiều cao ban đầu là 40 cm và được cung cấp điều kiện ánh sáng, dinh dưỡng, nhiệt độ tương đương. Trong giai đoạn ngập kéo dài 5 ngày, mực nước tăng đều từ 35 cm lên 85 cm. Bảng 2 trình bày tốc độ tăng chiều cao trung bình khi ngập và các chỉ tiêu của từng dòng trong điều kiện khảo sát.\nTrong mô hình, chiều cao thân được xác định theo công thức H = H0 + v × t, với H0 là chiều cao ban đầu, v là tốc độ tăng chiều cao và t là thời gian tính bằng ngày. Cây được xem là duy trì phần thân vượt mặt nước nếu H − W ≥ 5 cm, trong đó W là độ sâu của nước.\nSinh trưởng quá nhanh có thể làm tăng nhu cầu sử dụng chất hữu cơ dự trữ và nguy cơ đổ thân. Vì vậy, chọn giống chịu lũ không chỉ dựa vào chiều cao mà còn phải xét khả năng sống sót, năng suất và độ vững của thân. Các trạng thái gene, số liệu sinh trưởng và giới hạn đánh giá trong ngữ liệu là giả định do ILP xây dựng, không phải số liệu thực nghiệm của bài báo.\n[Bảng 2. Đặc điểm sinh trưởng và năng suất của bốn dòng lúa giả định — Dòng lúa | ACE1 | DEC1 | Tốc độ tăng chiều cao khi ngập (cm/ngày) | Tỉ lệ sống sau ngập (%) | Năng suất khi không ngập (g/cây) | Tỉ lệ đổ thân sau ngập (%): L1 | Tắt | Bật | 2 | 35 | 30 | 4; L2 | Bật | Bật | 6 | 62 | 28 | 8; L3 | Tắt | Tắt | 8 | 78 | 26 | 12; L4 | Bật | Tắt | 12 | 94 | 22 | 24.]\n[Hình 2. Sự thay đổi chiều cao của bốn dòng lúa và độ sâu nước trong mô hình giả định: trục hoành thời gian ngập 0–5 ngày, trục tung chiều cao thân hoặc độ sâu nước (cm). Độ sâu nước tăng đều 35 → 85 cm (35, 45, 55, 65, 75, 85 cm tại ngày 0–5). Chiều cao tại ngày 0–5: L1 = 40, 42, 44, 46, 48, 50 cm; L2 = 40, 46, 52, 58, 64, 70 cm; L3 = 40, 48, 56, 64, 72, 80 cm; L4 = 40, 52, 64, 76, 88, 100 cm.]\nNguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” (20/07/2020). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Dòng L1: ACE1 tắt, DEC1 bật."
+    },
+    {
+     "label": "B",
+     "text": "Dòng L2: ACE1 bật, DEC1 bật."
+    },
+    {
+     "label": "C",
+     "text": "Dòng L3: ACE1 tắt, DEC1 tắt."
+    },
+    {
+     "label": "D",
+     "text": "Dòng L4: ACE1 bật, DEC1 tắt."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "sci",
+   "type": "single",
+   "text": "Căn cứ vào Hình 2, tại cuối ngày ngập thứ ba, phần chênh lệch giữa chiều cao thân của dòng L4 và độ sâu của nước bằng bao nhiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q37",
+   "passage": "Ngữ liệu 02 — ĐIỀU HÒA HOẠT ĐỘNG GENE VÀ KHẢ NĂNG CHỊU NGẬP CỦA CÂY LÚA\nỞ những vùng thường xuyên xảy ra lũ lụt, khả năng điều chỉnh chiều cao thân có ý nghĩa quan trọng đối với sự sinh tồn của cây lúa. Khi cây bị ngập, khí ethylene có thể tích tụ trong mô và thúc đẩy sự hình thành hormone gibberellin (GA). Hormone này tham gia điều hòa sinh trưởng, trong đó có quá trình kéo dài thân. Hai gene được quan tâm trong cơ chế đáp ứng của lúa là ACE1 và DEC1. ACE1 thúc đẩy sinh trưởng lóng thân, trong khi DEC1 có tác dụng kìm hãm quá trình này.\nĐể tìm hiểu mối quan hệ giữa hai gene, xét bốn dòng lúa giả định có nền di truyền giống nhau, chỉ khác nhau về trạng thái hoạt động của ACE1 và DEC1. Các dòng đều có chiều cao ban đầu là 40 cm và được cung cấp điều kiện ánh sáng, dinh dưỡng, nhiệt độ tương đương. Trong giai đoạn ngập kéo dài 5 ngày, mực nước tăng đều từ 35 cm lên 85 cm. Bảng 2 trình bày tốc độ tăng chiều cao trung bình khi ngập và các chỉ tiêu của từng dòng trong điều kiện khảo sát.\nTrong mô hình, chiều cao thân được xác định theo công thức H = H0 + v × t, với H0 là chiều cao ban đầu, v là tốc độ tăng chiều cao và t là thời gian tính bằng ngày. Cây được xem là duy trì phần thân vượt mặt nước nếu H − W ≥ 5 cm, trong đó W là độ sâu của nước.\nSinh trưởng quá nhanh có thể làm tăng nhu cầu sử dụng chất hữu cơ dự trữ và nguy cơ đổ thân. Vì vậy, chọn giống chịu lũ không chỉ dựa vào chiều cao mà còn phải xét khả năng sống sót, năng suất và độ vững của thân. Các trạng thái gene, số liệu sinh trưởng và giới hạn đánh giá trong ngữ liệu là giả định do ILP xây dựng, không phải số liệu thực nghiệm của bài báo.\n[Bảng 2. Đặc điểm sinh trưởng và năng suất của bốn dòng lúa giả định — Dòng lúa | ACE1 | DEC1 | Tốc độ tăng chiều cao khi ngập (cm/ngày) | Tỉ lệ sống sau ngập (%) | Năng suất khi không ngập (g/cây) | Tỉ lệ đổ thân sau ngập (%): L1 | Tắt | Bật | 2 | 35 | 30 | 4; L2 | Bật | Bật | 6 | 62 | 28 | 8; L3 | Tắt | Tắt | 8 | 78 | 26 | 12; L4 | Bật | Tắt | 12 | 94 | 22 | 24.]\n[Hình 2. Sự thay đổi chiều cao của bốn dòng lúa và độ sâu nước trong mô hình giả định: trục hoành thời gian ngập 0–5 ngày, trục tung chiều cao thân hoặc độ sâu nước (cm). Độ sâu nước tăng đều 35 → 85 cm (35, 45, 55, 65, 75, 85 cm tại ngày 0–5). Chiều cao tại ngày 0–5: L1 = 40, 42, 44, 46, 48, 50 cm; L2 = 40, 46, 52, 58, 64, 70 cm; L3 = 40, 48, 56, 64, 72, 80 cm; L4 = 40, 52, 64, 76, 88, 100 cm.]\nNguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” (20/07/2020). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "11 cm."
+    },
+    {
+     "label": "B",
+     "text": "12 cm."
+    },
+    {
+     "label": "C",
+     "text": "15 cm."
+    },
+    {
+     "label": "D",
+     "text": "36 cm."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "sci",
+   "type": "drag",
+   "text": "Dựa vào Bảng 2, xét tốc độ tăng chiều cao của bốn dòng lúa có cùng nền di truyền, chỉ khác trạng thái hoạt động của hai gene ACE1 và DEC1. Để phân tích tác động riêng và tương tác giữa hai gene, quy ước hiệu ứng của ACE1 là độ chênh lệch tốc độ sinh trưởng khi chuyển ACE1 từ trạng thái tắt sang bật trong cùng trạng thái DEC1; hiệu ứng của việc tắt DEC1 được tính tương tự. Hiệu ứng tương tác được xác định bằng hiệu của hai hiệu ứng ACE1 khi DEC1 lần lượt tắt và bật. Hãy sử dụng các số liệu trong Bảng 2 để hoàn thành ba kết luận. Mỗi thẻ chỉ được sử dụng một lần, có một thẻ nhiễu.\n(1) Hiệu ứng của việc bật ACE1 khi DEC1 đang bật là [[1]].\n(2) Hiệu ứng của việc tắt DEC1 khi ACE1 đang tắt là [[2]].\n(3) Hiệu ứng tương tác giữa ACE1 và DEC1 là [[3]].",
+   "code": "DRIVE50DE05KHOAHOC-Q38",
+   "passage": "Ngữ liệu 02 — ĐIỀU HÒA HOẠT ĐỘNG GENE VÀ KHẢ NĂNG CHỊU NGẬP CỦA CÂY LÚA\nỞ những vùng thường xuyên xảy ra lũ lụt, khả năng điều chỉnh chiều cao thân có ý nghĩa quan trọng đối với sự sinh tồn của cây lúa. Khi cây bị ngập, khí ethylene có thể tích tụ trong mô và thúc đẩy sự hình thành hormone gibberellin (GA). Hormone này tham gia điều hòa sinh trưởng, trong đó có quá trình kéo dài thân. Hai gene được quan tâm trong cơ chế đáp ứng của lúa là ACE1 và DEC1. ACE1 thúc đẩy sinh trưởng lóng thân, trong khi DEC1 có tác dụng kìm hãm quá trình này.\nĐể tìm hiểu mối quan hệ giữa hai gene, xét bốn dòng lúa giả định có nền di truyền giống nhau, chỉ khác nhau về trạng thái hoạt động của ACE1 và DEC1. Các dòng đều có chiều cao ban đầu là 40 cm và được cung cấp điều kiện ánh sáng, dinh dưỡng, nhiệt độ tương đương. Trong giai đoạn ngập kéo dài 5 ngày, mực nước tăng đều từ 35 cm lên 85 cm. Bảng 2 trình bày tốc độ tăng chiều cao trung bình khi ngập và các chỉ tiêu của từng dòng trong điều kiện khảo sát.\nTrong mô hình, chiều cao thân được xác định theo công thức H = H0 + v × t, với H0 là chiều cao ban đầu, v là tốc độ tăng chiều cao và t là thời gian tính bằng ngày. Cây được xem là duy trì phần thân vượt mặt nước nếu H − W ≥ 5 cm, trong đó W là độ sâu của nước.\nSinh trưởng quá nhanh có thể làm tăng nhu cầu sử dụng chất hữu cơ dự trữ và nguy cơ đổ thân. Vì vậy, chọn giống chịu lũ không chỉ dựa vào chiều cao mà còn phải xét khả năng sống sót, năng suất và độ vững của thân. Các trạng thái gene, số liệu sinh trưởng và giới hạn đánh giá trong ngữ liệu là giả định do ILP xây dựng, không phải số liệu thực nghiệm của bài báo.\n[Bảng 2. Đặc điểm sinh trưởng và năng suất của bốn dòng lúa giả định — Dòng lúa | ACE1 | DEC1 | Tốc độ tăng chiều cao khi ngập (cm/ngày) | Tỉ lệ sống sau ngập (%) | Năng suất khi không ngập (g/cây) | Tỉ lệ đổ thân sau ngập (%): L1 | Tắt | Bật | 2 | 35 | 30 | 4; L2 | Bật | Bật | 6 | 62 | 28 | 8; L3 | Tắt | Tắt | 8 | 78 | 26 | 12; L4 | Bật | Tắt | 12 | 94 | 22 | 24.]\n[Hình 2. Sự thay đổi chiều cao của bốn dòng lúa và độ sâu nước trong mô hình giả định: trục hoành thời gian ngập 0–5 ngày, trục tung chiều cao thân hoặc độ sâu nước (cm). Độ sâu nước tăng đều 35 → 85 cm (35, 45, 55, 65, 75, 85 cm tại ngày 0–5). Chiều cao tại ngày 0–5: L1 = 40, 42, 44, 46, 48, 50 cm; L2 = 40, 46, 52, 58, 64, 70 cm; L3 = 40, 48, 56, 64, 72, 80 cm; L4 = 40, 52, 64, 76, 88, 100 cm.]\nNguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” (20/07/2020). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "bank": [
+    "4 cm/ngày",
+    "6 cm/ngày",
+    "0 cm/ngày",
+    "10 cm/ngày"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(a)"
+    },
+    {
+     "id": "b2",
+     "label": "(b)"
+    },
+    {
+     "id": "b3",
+     "label": "(c)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "sci",
+   "type": "single",
+   "text": "Trong một kịch bản lũ khác, chiều cao ban đầu của các dòng lúa vẫn là 40 cm nhưng mực nước ban đầu chỉ là 30 cm. Trong 2 ngày đầu, nước dâng đều 9 cm/ngày; trong 3 ngày tiếp theo, nước dâng đều 3 cm/ngày. Giả sử tốc độ tăng chiều cao của từng dòng lúa không thay đổi so với Bảng 2 và cây phải duy trì phần thân vượt mặt nước ít nhất 5 cm tại mọi thời điểm trong 5 ngày. Để xác định điều kiện, đặt độ cao vượt mặt nước là D(t) = H(t) − W(t). Do chiều cao cây và mực nước đều biến thiên tuyến tính trên từng giai đoạn, có thể kiểm tra giá trị D tại hai đầu mỗi giai đoạn. Trong các dòng thỏa mãn điều kiện, chọn dòng có năng suất khi không ngập cao nhất. Dòng lúa nào được lựa chọn?",
+   "code": "DRIVE50DE05KHOAHOC-Q39",
+   "passage": "Ngữ liệu 02 — ĐIỀU HÒA HOẠT ĐỘNG GENE VÀ KHẢ NĂNG CHỊU NGẬP CỦA CÂY LÚA\nỞ những vùng thường xuyên xảy ra lũ lụt, khả năng điều chỉnh chiều cao thân có ý nghĩa quan trọng đối với sự sinh tồn của cây lúa. Khi cây bị ngập, khí ethylene có thể tích tụ trong mô và thúc đẩy sự hình thành hormone gibberellin (GA). Hormone này tham gia điều hòa sinh trưởng, trong đó có quá trình kéo dài thân. Hai gene được quan tâm trong cơ chế đáp ứng của lúa là ACE1 và DEC1. ACE1 thúc đẩy sinh trưởng lóng thân, trong khi DEC1 có tác dụng kìm hãm quá trình này.\nĐể tìm hiểu mối quan hệ giữa hai gene, xét bốn dòng lúa giả định có nền di truyền giống nhau, chỉ khác nhau về trạng thái hoạt động của ACE1 và DEC1. Các dòng đều có chiều cao ban đầu là 40 cm và được cung cấp điều kiện ánh sáng, dinh dưỡng, nhiệt độ tương đương. Trong giai đoạn ngập kéo dài 5 ngày, mực nước tăng đều từ 35 cm lên 85 cm. Bảng 2 trình bày tốc độ tăng chiều cao trung bình khi ngập và các chỉ tiêu của từng dòng trong điều kiện khảo sát.\nTrong mô hình, chiều cao thân được xác định theo công thức H = H0 + v × t, với H0 là chiều cao ban đầu, v là tốc độ tăng chiều cao và t là thời gian tính bằng ngày. Cây được xem là duy trì phần thân vượt mặt nước nếu H − W ≥ 5 cm, trong đó W là độ sâu của nước.\nSinh trưởng quá nhanh có thể làm tăng nhu cầu sử dụng chất hữu cơ dự trữ và nguy cơ đổ thân. Vì vậy, chọn giống chịu lũ không chỉ dựa vào chiều cao mà còn phải xét khả năng sống sót, năng suất và độ vững của thân. Các trạng thái gene, số liệu sinh trưởng và giới hạn đánh giá trong ngữ liệu là giả định do ILP xây dựng, không phải số liệu thực nghiệm của bài báo.\n[Bảng 2. Đặc điểm sinh trưởng và năng suất của bốn dòng lúa giả định — Dòng lúa | ACE1 | DEC1 | Tốc độ tăng chiều cao khi ngập (cm/ngày) | Tỉ lệ sống sau ngập (%) | Năng suất khi không ngập (g/cây) | Tỉ lệ đổ thân sau ngập (%): L1 | Tắt | Bật | 2 | 35 | 30 | 4; L2 | Bật | Bật | 6 | 62 | 28 | 8; L3 | Tắt | Tắt | 8 | 78 | 26 | 12; L4 | Bật | Tắt | 12 | 94 | 22 | 24.]\n[Hình 2. Sự thay đổi chiều cao của bốn dòng lúa và độ sâu nước trong mô hình giả định: trục hoành thời gian ngập 0–5 ngày, trục tung chiều cao thân hoặc độ sâu nước (cm). Độ sâu nước tăng đều 35 → 85 cm (35, 45, 55, 65, 75, 85 cm tại ngày 0–5). Chiều cao tại ngày 0–5: L1 = 40, 42, 44, 46, 48, 50 cm; L2 = 40, 46, 52, 58, 64, 70 cm; L3 = 40, 48, 56, 64, 72, 80 cm; L4 = 40, 52, 64, 76, 88, 100 cm.]\nNguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” (20/07/2020). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "L2."
+    },
+    {
+     "label": "B",
+     "text": "L3."
+    },
+    {
+     "label": "C",
+     "text": "L4."
+    },
+    {
+     "label": "D",
+     "text": "L1."
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "sci",
+   "type": "single",
+   "text": "Một vùng sản xuất có xác suất xảy ra ngập lụt trong mỗi vụ là p = 0,75. Trong vụ không ngập, năng suất của mỗi cây được lấy theo Bảng 2. Trong vụ ngập, chỉ những cây vừa sống sót vừa không bị đổ thân mới cho sản phẩm; năng suất của mỗi cây này bằng năng suất trong vụ không ngập. Tỉ lệ đổ thân được tính trên số cây sống sót, không tính trên tổng số cây gieo trồng. Giả sử các sự kiện được mô hình hóa theo xác suất độc lập với việc phân loại vụ ngập hoặc không ngập. Năng suất kỳ vọng trên mỗi cây gieo trồng được tính bằng tổng năng suất kỳ vọng của hai trường hợp: không ngập và ngập. Yêu cầu chọn dòng lúa đồng thời thỏa mãn tỉ lệ sống sau ngập không nhỏ hơn 75%, tỉ lệ đổ thân không vượt quá 15% và có năng suất kỳ vọng cao nhất. Dòng lúa nào đáp ứng mục tiêu?",
+   "code": "DRIVE50DE05KHOAHOC-Q40",
+   "passage": "Ngữ liệu 02 — ĐIỀU HÒA HOẠT ĐỘNG GENE VÀ KHẢ NĂNG CHỊU NGẬP CỦA CÂY LÚA\nỞ những vùng thường xuyên xảy ra lũ lụt, khả năng điều chỉnh chiều cao thân có ý nghĩa quan trọng đối với sự sinh tồn của cây lúa. Khi cây bị ngập, khí ethylene có thể tích tụ trong mô và thúc đẩy sự hình thành hormone gibberellin (GA). Hormone này tham gia điều hòa sinh trưởng, trong đó có quá trình kéo dài thân. Hai gene được quan tâm trong cơ chế đáp ứng của lúa là ACE1 và DEC1. ACE1 thúc đẩy sinh trưởng lóng thân, trong khi DEC1 có tác dụng kìm hãm quá trình này.\nĐể tìm hiểu mối quan hệ giữa hai gene, xét bốn dòng lúa giả định có nền di truyền giống nhau, chỉ khác nhau về trạng thái hoạt động của ACE1 và DEC1. Các dòng đều có chiều cao ban đầu là 40 cm và được cung cấp điều kiện ánh sáng, dinh dưỡng, nhiệt độ tương đương. Trong giai đoạn ngập kéo dài 5 ngày, mực nước tăng đều từ 35 cm lên 85 cm. Bảng 2 trình bày tốc độ tăng chiều cao trung bình khi ngập và các chỉ tiêu của từng dòng trong điều kiện khảo sát.\nTrong mô hình, chiều cao thân được xác định theo công thức H = H0 + v × t, với H0 là chiều cao ban đầu, v là tốc độ tăng chiều cao và t là thời gian tính bằng ngày. Cây được xem là duy trì phần thân vượt mặt nước nếu H − W ≥ 5 cm, trong đó W là độ sâu của nước.\nSinh trưởng quá nhanh có thể làm tăng nhu cầu sử dụng chất hữu cơ dự trữ và nguy cơ đổ thân. Vì vậy, chọn giống chịu lũ không chỉ dựa vào chiều cao mà còn phải xét khả năng sống sót, năng suất và độ vững của thân. Các trạng thái gene, số liệu sinh trưởng và giới hạn đánh giá trong ngữ liệu là giả định do ILP xây dựng, không phải số liệu thực nghiệm của bài báo.\n[Bảng 2. Đặc điểm sinh trưởng và năng suất của bốn dòng lúa giả định — Dòng lúa | ACE1 | DEC1 | Tốc độ tăng chiều cao khi ngập (cm/ngày) | Tỉ lệ sống sau ngập (%) | Năng suất khi không ngập (g/cây) | Tỉ lệ đổ thân sau ngập (%): L1 | Tắt | Bật | 2 | 35 | 30 | 4; L2 | Bật | Bật | 6 | 62 | 28 | 8; L3 | Tắt | Tắt | 8 | 78 | 26 | 12; L4 | Bật | Tắt | 12 | 94 | 22 | 24.]\n[Hình 2. Sự thay đổi chiều cao của bốn dòng lúa và độ sâu nước trong mô hình giả định: trục hoành thời gian ngập 0–5 ngày, trục tung chiều cao thân hoặc độ sâu nước (cm). Độ sâu nước tăng đều 35 → 85 cm (35, 45, 55, 65, 75, 85 cm tại ngày 0–5). Chiều cao tại ngày 0–5: L1 = 40, 42, 44, 46, 48, 50 cm; L2 = 40, 46, 52, 58, 64, 70 cm; L3 = 40, 48, 56, 64, 72, 80 cm; L4 = 40, 52, 64, 76, 88, 100 cm.]\nNguồn tham khảo: Tia Sáng: “Các gene kiểm soát chiều cao của thực vật có thể tạo ra lúa chịu lũ” (20/07/2020). Ngữ liệu biên soạn lại; bảng và biểu đồ sử dụng số liệu giả định của ILP. Lưu ý: số liệu bảng, biểu đồ, mô hình và ràng buộc bài toán do người biên soạn đặt ra phục vụ luyện tập, không phải kết quả của bài báo.",
+   "options": [
+    {
+     "label": "A",
+     "text": "L2."
+    },
+    {
+     "label": "B",
+     "text": "L4."
+    },
+    {
+     "label": "C",
+     "text": "L1."
+    },
+    {
+     "label": "D",
+     "text": "L3."
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de05khoahoc",
+  "short_code": "DRIVE50DE05KHOAHOC",
+  "title": "Drive TSA ĐỀ 05 — Tư duy Khoa học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "fill",
+    "correct": "20400,00",
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "0,015 km/phút",
+     "0,60 km",
+     "0,15 km",
+     "0,45 km"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "fill",
+    "correct": "10",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "drag",
+    "correct": [
+     "16 MW",
+     "66 triệu kWh/năm",
+     "140,16 triệu kWh/năm",
+     "47,1%"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "drag",
+    "correct": [
+     "A. hệ D – phủ ZnNiSi đa lớp",
+     "B. 850 giờ",
+     "C. so sánh hai mẫu giống nhau, khác ở tiếp xúc điện Zn–thép, cùng điều kiện vết xước và phun muối",
+     "D. anôt hi sinh là cơ chế bảo vệ duy nhất"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "drag",
+    "correct": [
+     "4 cm/ngày",
+     "6 cm/ngày",
+     "0 cm/ngày"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Bảng 1: e = 0,90 km tại phút 20; 1 μs ứng với 0,30 km nên b = 0,90/0,30 = 3,0 μs. Chọn C.",
+  "2": "Bảng 1 cho e30 = 1,05 km; d = d* − e = 20 401,05 − 1,05 = 20 400,00 km.",
+  "3": "dQ − dS = dQ* − dS* = 20 751,05 − 20 401,05 = 350,00 km; cb bị triệt tiêu. Chọn B.",
+  "4": "k = (1,05 − 0,60)/30 = 0,015 km/phút. Sau hiệu chuẩn, eA(40) = 40k = 0,60 km; eB = eA/4 = 0,15 km; mức giảm = 0,45 km. Thẻ 1,20 km là nhiễu.",
+  "5": "Hiệu hai kênh: (d2 − d1) + (ε2 − ε1); cb biến mất, |ε2 − ε1| ≤ 0,12 km. Chọn B.",
+  "6": "Ngữ liệu: bức xạ hồng ngoại nhiệt của cơ thể người tập trung đáng kể ở vùng khoảng 8–12 μm. Chọn C.",
+  "7": "ΔTX = ηP/G = 0,75×8/6 = 1 K nên nhận định đúng.",
+  "8": "ΔTY = 0,75×8/3 = 2 K; RY = 100[1 − 0,020×2] = 96 kΩ; VY = 10 μA × 96 kΩ = 0,96 V. Chọn B.",
+  "9": "|ΔV| = 0,02ΔT V: X, Y, Z lần lượt 20, 40, 60 mV; τ = C/G lần lượt 10, 8, 15 s. Chỉ Y thỏa cả hai. Chọn C.",
+  "10": "Ban đầu ΔT1 = 0,75×8/3 = 2 K, |ΔV1| = 40 mV. Sau cải tiến ΔT2 = 0,90×8/4 = 1,8 K, |ΔV2| = 36 mV. Giảm (40−36)/40×100% = 10%.",
+  "11": "P ∝ v^3 nên tỉ số = (10/8)^3 = 1,953125 ≈ 1,95. Chọn D.",
+  "12": "(1) 16 MW; (2) 66 triệu kWh/năm; (3) Emax = 16 000×8760 = 140,16 triệu kWh; (4) 66/140,16 ≈ 47,1%. Thẻ 0,40 là nhiễu.",
+  "13": "Cp = 2P/(ρAv^3) = 2×7,54×10^6/(1,20×31 400×10^3) ≈ 0,40. Chọn A.",
+  "14": "Cp,12 = 2×11,72×10^6/(1,20×31 400×12^3) ≈ 0,360 nên nhận định đúng.",
+  "15": "Cp,14/Cp,10 = (13,96/7,54)/(14/10)^3 ≈ 0,675, Cp giảm khoảng 32,5%; chưa có số đo góc cánh/cơ chế nên chưa kết luận được nguyên nhân cụ thể. Chọn B.",
+  "16": "Hàng B: 6:1, 50 °C, xúc tác 0,5%. Chọn B.",
+  "17": "1 mol triolein tạo 3 mol metyl oleat: n = 30,0 mol; m = 30,0×296 = 8880 g = 8,88 kg. Chọn C.",
+  "18": "a) Đúng: B, C cùng 6:1, xúc tác 0,5%, khác nhiệt độ 50/60 °C. b) Sai: D chuyển hóa 95%, thu hồi 78% cho thành phẩm ít hơn C (94%, 88%). c) Đúng: C, E chỉ khác lượng xúc tác. d) Sai: C→D tăng metanol 6:1→9:1 làm thu hồi giảm, thành phẩm ít hơn. Đáp án a–Đ; b–S; c–Đ; d–S.",
+  "19": "Thiết kế B chỉ thay độ ẩm, giữ các yếu tố khác như nhau và có mẫu lặp. Chọn B.",
+  "20": "Khối lượng lí thuyết 8,88 kg; D bị loại (9:1). Tối thiểu: B 8,88×0,86×0,88 ≈ 6,72 kg; C 8,88×0,92×0,86 ≈ 7,03 kg; E ≈ 6,76 kg; A ≈ 5,43 kg. Chỉ C đạt. Chọn B.",
+  "21": "Mỗi đơn vị MgNH4PO4·6H2O chứa một Mg, một N, một P: tỉ lệ 1 : 1 : 1. Chọn A.",
+  "22": "Photphat ban đầu 100×0,020 = 2,00 mol; thu hồi 92% → 1,84 mol struvite; m = 1,84×245 = 450,80 g. Chọn B.",
+  "23": "a) Đúng: NH4+ 3,00 mol, photphat 2,00 mol, Mg2+ thêm 2,50 mol — photphat ít nhất. b) Sai: D thu hồi 95% > 92% nhưng tinh khiết 82% < 95%. c) Đúng: C, E cùng pH 9,0, khác Mg2+ 2,50/3,00 mol. d) Sai: phải đổi 100 L × 0,020 mol/L = 2,00 mol rồi mới lấy 92%. Đáp án a–Đ; b–S; c–Đ; d–S.",
+  "24": "Phương án C: cùng mẻ nước thải, kiểm soát pH, Mg2+, thời gian, phân tích; đo cả độ tinh khiết và khối lượng bùn, có lặp. Chọn C.",
+  "25": "Giai đoạn 1: 1,84 mol = 450,80 g. Còn NH4+ 1,16; P 0,16; Mg2+ 2,50−1,84−0,50 = 0,16 mol. Sau bổ sung: NH4+ 1,16; P 0,56; Mg2+ 0,41 mol → Mg2+ giới hạn, giai đoạn 2 tạo 0,41 mol = 100,45 g. Tổng 551,25 g. Chọn C.",
+  "26": "Mẫu bị xước B, C, D, E: 400; 760; 900; 850 giờ. Lớn nhất là D (900 giờ). Chọn C.",
+  "27": "Kẽm nhường hai electron: Zn → Zn2+ + 2e-. Chọn B.",
+  "28": "B bị xước 400 giờ > A 100 giờ: còn tác dụng bảo vệ, nhưng chưa cô lập được cơ chế duy nhất. Chọn C.",
+  "29": "Phương án D chỉ đổi tiếp xúc điện Zn–thép, giữ cấu tạo, vết xước, môi trường như nhau, đo gỉ và dòng ăn mòn. Chọn D.",
+  "30": "Trừ 50 giờ: B 350, C 710, D 850 (chi phí 12), E 800 giờ (chi phí 16) — chỉ D thỏa ngân sách và ≥850 giờ: (1) A, (2) B. Đối chứng đổi tiếp xúc điện: (3) C. Chưa đủ kết luận cơ chế duy nhất: (4) D. Thẻ E–H là nhiễu.",
+  "31": "Phage cần nhận diện thụ thể phù hợp trên bề mặt vi khuẩn; khác biệt thụ thể giữa các chủng giới hạn phạm vi vật chủ. Chọn A.",
+  "32": "Bảng 1: Q tại 4 giờ R = 35%; D = 100 − 35 = 65%. Chọn B.",
+  "33": "a) Đúng: P+Q tại 8 giờ R ∈ [7;11]%, thấp hơn giá trị nhỏ nhất của P (26%), Q (22%), không xử lý (318%). b) Đúng: P tăng tối thiểu 26 − 14 = 12 điểm %. c) Sai: tăng trở lại chưa chứng minh đột biến kháng phage. d) Sai: Q có thể 24%, P có thể 10%, tỉ số 2,4 > 1,5. Đáp án Đ | Đ | S | S.",
+  "34": "R dự đoán = 18×35/210 = 3%; quan sát P+Q = 14% > 3% nên tác động yếu hơn dự đoán độc lập. Chọn C.",
+  "35": "Xét bất lợi nhất (±2): P tăng tối đa 30 − 10 = 20 điểm % (loại); Q: R4 ≤ 37%, R8 ≤ 26%, tăng tối đa 26 − 20 = 6 — đạt, chi phí 3; P+Q cũng đạt nhưng chi phí 6. Chọn Q (D).",
+  "36": "ACE1 thúc đẩy, DEC1 kìm hãm; L4 có ACE1 bật, DEC1 tắt, tốc độ 12 cm/ngày lớn nhất. Chọn D.",
+  "37": "Cuối ngày 3: L4 cao 40 + 12×3 = 76 cm, nước sâu 65 cm; chênh lệch 11 cm. Chọn A.",
+  "38": "(1) DEC1 bật: 6 − 2 = 4 cm/ngày. (2) ACE1 tắt, tắt DEC1: 8 − 2 = 6 cm/ngày. (3) Hiệu ứng ACE1 khi DEC1 tắt = 12 − 8 = 4, khi DEC1 bật = 4; tương tác = 0 cm/ngày. Thẻ 10 cm/ngày là nhiễu.",
+  "39": "Nước ngày 0/2/5: 30/48/57 cm. D tại các mốc: L1 10/−4/−7 (loại), L2 10/4/13 (loại), L3 10/8/23 (đạt), L4 10/16/43 (đạt). Năng suất L3 26 > L4 22 g/cây. Chọn L3 (B).",
+  "40": "Y kỳ vọng = Y[0,25 + 0,75·s·(1−l)]: L1 15,06 (sống 35% loại), L2 ≈18,98 (62% loại), L3 ≈19,88 (78%, đổ 12% đạt), L4 ≈17,29 (đổ 24% loại). Chỉ L3 đạt. Chọn D."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ, ĐỀ 05 (ILP), phần Khoa học ghép Vật lý Câu 01–15 + Hóa học Câu 01–15 + Sinh học Câu 01–10, đánh số lại 1–40",
+  "nguon_mon": {
+   "1-15": "Vật lý Câu 01–15",
+   "16-30": "Hóa học Câu 01–15",
+   "31-40": "Sinh học Câu 01–10"
+  },
+  "file_goc": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/vat-ly/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/hoa-hoc/de.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/sinh-hoc/de.pdf"
+  ],
+  "file_goc_md5": {
+   "vat-ly/de.pdf": "1e3835dca478cdb82b0533376a917ead",
+   "hoa-hoc/de.pdf": "dca37c8d8887a2624568edd6a3399e0e",
+   "sinh-hoc/de.pdf": "9476ad243d5da37dcb7048c92c346286"
+  },
+  "file_dap_an": [
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/vat-ly/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/hoa-hoc/loi-giai.pdf",
+   "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-05/sinh-hoc/loi-giai.pdf"
+  ],
+  "file_dap_an_md5": {
+   "vat-ly/loi-giai.pdf": "46a2ff2551e7ea773be12c780c318c8d",
+   "hoa-hoc/loi-giai.pdf": "da48b89375a53c347aaeb0d2092a991a",
+   "sinh-hoc/loi-giai.pdf": "0b7ef5d2efbcaba4c4a6316652176ae2"
+  },
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán với phương án/kết luận lời giải, chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "trung_lap": [],
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ đầy đủ số liệu trong passage; thẻ kéo thả Hóa Câu 15 (câu 30) đọc từ render trang gốc (pdftoppm).",
+   "Hóa Câu 03 và 08 (câu 18, 23): dòng 'Đáp án: S | S | S | S' và dấu ✓ ở cột Sai trong loi-giai là mẫu in sai, mâu thuẫn với dòng 'ĐÁP ÁN | a–Đ; b–S; c–Đ; d–S' và lời giải chi tiết; lấy Đ–S–Đ–S theo lời giải (kiểm lại bằng bảng số liệu khớp).",
+   "Chưa phản biện độc lập; _frame.correct và _solutions lấy đáp án/lời giải nguồn sau khi kiểm nhất quán."
+  ],
+  "dedupe": "vs pool live assets/data/tsa (sci, 1511 câu) bằng logic doi-chieu-trung.py body_ratio>=0,6: 0/40 câu trùng"
+ }
+}

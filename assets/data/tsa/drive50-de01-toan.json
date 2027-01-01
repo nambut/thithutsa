@@ -1,0 +1,1143 @@
+{
+ "id": "drive50-de01-toan",
+ "examId": "drive50de01toan",
+ "code": "DRIVE50DE01TOAN",
+ "name": "TSA ĐỀ 01 (ILP) — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "single": 17,
+  "tf": 7,
+  "input": 12,
+  "drag": 3,
+  "multi": 1
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số y = f(x) có bảng biến thiên như hình vẽ. Tổng số tiệm cận ngang và tiệm cận đứng của đồ thị hàm số đã cho là?\n[Bảng biến thiên: x chạy từ −2 (phần x < −2 bị gạch chéo, không xác định) đến +∞; y' > 0 trên (−2; 0), y' < 0 trên (0; +∞), có vạch đôi tại x = 0; khi x → −2⁺ thì y → −∞, y tăng tới +∞ khi x → 0⁻; tại x = 0⁺, y = 1 rồi giảm dần về 0 khi x → +∞.]",
+   "code": "DRIVE50DE01TOAN-Q01",
+   "options": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "2"
+    },
+    {
+     "label": "C",
+     "text": "1"
+    },
+    {
+     "label": "D",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho dãy số (u_n) xác định bởi công thức u_n = (2n² + 1)/(n + 5) với n ≥ 1. Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE01TOAN-Q02",
+   "statements": [
+    "Dãy số (u_n) là dãy tăng.",
+    "Dãy số (u_n) bị chặn trên."
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "single",
+   "text": "Một chiếc hộp chứa 9 quả cầu gồm 4 quả màu xanh, 3 quả màu đỏ và 2 quả màu vàng (các quả cầu đôi một khác nhau). Lấy ngẫu nhiên 3 quả cầu từ hộp đó. Xác suất để trong 3 quả cầu lấy được có ít nhất 1 quả màu đỏ bằng:",
+   "code": "DRIVE50DE01TOAN-Q03",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/3"
+    },
+    {
+     "label": "B",
+     "text": "19/28"
+    },
+    {
+     "label": "C",
+     "text": "16/21"
+    },
+    {
+     "label": "D",
+     "text": "17/42"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "input",
+   "text": "Từ xa xưa, quy luật Ngũ hành tương sinh - tương khắc đã trở thành một nét đặc trưng trong văn hóa phương Đông. Trong quan niệm hôn nhân truyền thống, nếu bản mệnh của người nam và người nữ thuộc hai hành có quan hệ tương sinh, tức là một hành sinh ra hành còn lại sẽ tạo ra mối nhân duyên hữu hảo, vợ chồng đại cát đại lợi, hôn nhân gắn kết bền lâu.\nCó 5 người phụ nữ lần lượt mang các bản mệnh Kim, Mộc, Thủy, Hỏa, Thổ và 5 người đàn ông cũng lần lượt mang 5 bản mệnh khác nhau. Ghép ngẫu nhiên mỗi người phụ nữ với một người đàn ông. Xác suất để cả 5 cặp đôi được tạo thành đều là các mối nhân duyên hữu hảo có dạng 1/a. Giá trị của a bằng? [[input:ans1]]\n[Hình: vòng tương sinh Kim → Thủy → Mộc → Hỏa → Thổ → Kim.]",
+   "code": "DRIVE50DE01TOAN-Q04",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "single",
+   "text": "Biểu thức P = ∛(x·∜x), (x > 0) viết dưới dạng lũy thừa với số mũ hữu tỷ là x^(a/b). Khi đó a + b bằng bao nhiêu?",
+   "code": "DRIVE50DE01TOAN-Q05",
+   "options": [
+    {
+     "label": "A",
+     "text": "17"
+    },
+    {
+     "label": "B",
+     "text": "13"
+    },
+    {
+     "label": "C",
+     "text": "8"
+    },
+    {
+     "label": "D",
+     "text": "9"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Phương trình tiếp tuyến của đồ thị hàm số y = ln(x + cosx) tại điểm có hoành độ x₀ = π là:",
+   "code": "DRIVE50DE01TOAN-Q06",
+   "options": [
+    {
+     "label": "A",
+     "text": "x + (π − 1)y + π + (π − 1)ln(π − 1) = 0"
+    },
+    {
+     "label": "B",
+     "text": "x + (π − 1)y − π + (π − 1)ln(π − 1) = 0"
+    },
+    {
+     "label": "C",
+     "text": "x − (π − 1)y + π + (π − 1)ln(π − 1) = 0"
+    },
+    {
+     "label": "D",
+     "text": "x − (π − 1)y − π + (π − 1)ln(π − 1) = 0"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi S là diện tích của hình phẳng giới hạn bởi các đường y = 3^x, y = 0, x = 0, x = 2. Mệnh đề nào dưới đây đúng?",
+   "code": "DRIVE50DE01TOAN-Q07",
+   "options": [
+    {
+     "label": "A",
+     "text": "S = ∫₀² 3^x dx"
+    },
+    {
+     "label": "B",
+     "text": "S = π∫₀² 3^(2x) dx"
+    },
+    {
+     "label": "C",
+     "text": "S = π∫₀² 3^x dx"
+    },
+    {
+     "label": "D",
+     "text": "S = ∫₀² 3^(2x) dx"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho điểm M(1; −2; 3). Tọa độ điểm A là hình chiếu vuông góc của M trên mặt phẳng (Oyz) là:",
+   "code": "DRIVE50DE01TOAN-Q08",
+   "options": [
+    {
+     "label": "A",
+     "text": "A(1; −2; 3)"
+    },
+    {
+     "label": "B",
+     "text": "A(1; −2; 0)"
+    },
+    {
+     "label": "C",
+     "text": "A(1; 0; 3)"
+    },
+    {
+     "label": "D",
+     "text": "A(0; −2; 3)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABC có đáy ABC là tam giác vuông tại A, AB = 3a, AC = a và đường cao SA = 2a. Thể tích khối chóp S.ABC bằng:",
+   "code": "DRIVE50DE01TOAN-Q09",
+   "options": [
+    {
+     "label": "A",
+     "text": "3a³"
+    },
+    {
+     "label": "B",
+     "text": "a³"
+    },
+    {
+     "label": "C",
+     "text": "2a³"
+    },
+    {
+     "label": "D",
+     "text": "a³/3"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "single",
+   "text": "Cho A, B là hai biến cố. Biết P(A) = 1/2, P(B) = 3/4; P(A ∩ B) = 1/4. Biến cố A ∪ B là biến cố:",
+   "code": "DRIVE50DE01TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "Có xác suất bằng 1/4"
+    },
+    {
+     "label": "B",
+     "text": "Chắc chắn"
+    },
+    {
+     "label": "C",
+     "text": "Không xảy ra"
+    },
+    {
+     "label": "D",
+     "text": "Có xác suất bằng 1/8"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp S.ABC có SA ⊥ (ABC), SA = a, tam giác ABC đều cạnh a. Tính tan của góc giữa đường thẳng SC và mặt phẳng (SAB).",
+   "code": "DRIVE50DE01TOAN-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "√(3/5)"
+    },
+    {
+     "label": "B",
+     "text": "√(5/3)"
+    },
+    {
+     "label": "C",
+     "text": "1/√2"
+    },
+    {
+     "label": "D",
+     "text": "√2"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "input",
+   "text": "Trên đường tròn lượng giác, có bao nhiêu điểm biểu diễn các nghiệm của phương trình 3sin2x + 1 = 0? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q12",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Chọn ngẫu nhiên lần lượt các số a, b phân biệt thuộc tập hợp {3^k | k ∈ N, 1 ≤ k ≤ 10}. Tính xác suất để log_a(b) là một số nguyên dương.",
+   "code": "DRIVE50DE01TOAN-Q13",
+   "options": [
+    {
+     "label": "A",
+     "text": "17/90"
+    },
+    {
+     "label": "B",
+     "text": "17/45"
+    },
+    {
+     "label": "C",
+     "text": "3/10"
+    },
+    {
+     "label": "D",
+     "text": "22/45"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "tf",
+   "text": "Một bác tài xế thống kê lại độ dài quãng đường (đơn vị: km) đã lái xe mỗi ngày trong một tháng ở bảng sau:\n[Bảng: Độ dài quãng đường (km): [50; 100), [100; 150), [150; 200), [200; 250), [250; 300); Số ngày tương ứng: 5, 10, 9, 4, 2.]\nXác định tính đúng/sai của các mệnh đề sau:",
+   "code": "DRIVE50DE01TOAN-Q14",
+   "statements": [
+    "Khoảng tứ phân vị của mẫu số liệu ghép nhóm gần bằng 79,17.",
+    "Khoảng biến thiên của mẫu số liệu ghép nhóm là 250 (km)."
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hàm số f(x) thoả mãn ∫f(x)dx = e^(2x) + C. Khẳng định nào sau đây đúng?",
+   "code": "DRIVE50DE01TOAN-Q15",
+   "options": [
+    {
+     "label": "A",
+     "text": "f(x) = 2e^(2x)"
+    },
+    {
+     "label": "B",
+     "text": "f(x) = (1/2)e^(2x)"
+    },
+    {
+     "label": "C",
+     "text": "f(x) = 2e^x"
+    },
+    {
+     "label": "D",
+     "text": "f(x) = e^(2x)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian Oxyz, cho điểm M(6; −6; 6) và đường thẳng Δ: (x − 8)/2 = (y + n)/4 = (z − m)/(−3), với m, n là các tham số thực. Biết rằng điểm M thuộc đường thẳng Δ. Tính giá trị của m − n? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q16",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hình chóp S.ABCD có đáy ABCD là hình vuông cạnh a và SA ⊥ (ABCD). Biết SA = a. Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE01TOAN-Q17",
+   "statements": [
+    "Góc giữa đường thẳng SD và mặt phẳng (ABCD) bằng 45°.",
+    "Nếu gọi α là góc giữa hai mặt phẳng (SBC) và (SCD) thì ta có α ∈ (60°; 160°)."
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "input",
+   "text": "Cho dãy số (u_n), được xác định bởi u₁ = −2, u_{n+1} = −2 − 1/u_n. Khi đó u₉₉ = a/b. Tính T = a + b? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q18",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Cho a, b là các số thực dương khác 1, đường thẳng d song song với trục hoành cắt trục tung, đồ thị hàm số y = a^x, y = b^x lần lượt tại H, M, N (như hình bên). Biết HM = 3MN. Mệnh đề nào sau đây đúng?\n[Hình: hai đồ thị y = a^x (dốc hơn) và y = b^x cùng tăng, cắt nhau tại điểm trên trục tung phía trên gốc O; đường thẳng ngang d cắt trục tung tại H, cắt y = a^x tại M và y = b^x tại N, với 0 < x_M < x_N.]",
+   "code": "DRIVE50DE01TOAN-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "b⁴ = a³"
+    },
+    {
+     "label": "B",
+     "text": "b³ = a⁴"
+    },
+    {
+     "label": "C",
+     "text": "3a = 4b"
+    },
+    {
+     "label": "D",
+     "text": "4a = 3b"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "drag",
+   "text": "Trong không gian Oxyz, cho đường thẳng d: x/1 = (y − 1)/1 = (z − 2)/1 và hai mặt phẳng (P): 2x − z − 4 = 0 và (Q): x − 2y − 2 = 0. Mặt cầu (S) có tâm thuộc đường thẳng d, tiếp xúc với hai mặt phẳng (P) và (Q).\n1) Bình phương bán kính của mặt cầu (S) bằng [[1]].\n2) Tâm mặt cầu có tung độ bằng [[2]].",
+   "code": "DRIVE50DE01TOAN-Q20",
+   "bank": [
+    "2",
+    "3",
+    "5",
+    "7",
+    "8"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Biết ∫₀¹ (2x² + 3x + 3)/(x² + 2x + 1) dx = a − lnb với a, b là các số nguyên dương. Tính P = a² + b².",
+   "code": "DRIVE50DE01TOAN-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "13"
+    },
+    {
+     "label": "B",
+     "text": "5"
+    },
+    {
+     "label": "C",
+     "text": "4"
+    },
+    {
+     "label": "D",
+     "text": "10"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Hai xạ thủ A và B cùng bắn vào một mục tiêu. Xác suất trúng mục tiêu của xạ thủ thứ nhất là 0,7. Xác suất trúng mục tiêu của xạ thủ thứ hai là 0,8.\n• Gọi A là biến cố: \"xạ thủ thứ nhất bắn trúng\"\n• B là biến cố: \"xạ thủ thứ hai bắn trúng\"\nXác định tính đúng/sai của các mệnh đề sau:",
+   "code": "DRIVE50DE01TOAN-Q22",
+   "statements": [
+    "Khi đó A ∪ B là biến cố: \"Cả hai xạ thủ đều bắn trúng\".",
+    "Biến cố A ∪ B và A ∩ B là hai biến cố xung khắc.",
+    "Xác suất để cả hai người bắn trượt là: 0,6.",
+    "Xác suất để có ít nhất một người bắn trúng đích là: 0,94."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "tf",
+   "text": "Trong không gian Oxyz, cho tam giác ABC, biết A(−1; 0; 3), B(4; 2; 0), C(3; 1; −3). Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE01TOAN-Q23",
+   "statements": [
+    "G(2; 1; 0) là trọng tâm tam giác ABC.",
+    "N(a; b; c) ∈ Ox sao cho BN vuông góc với đường thẳng AC. Khi đó 4a² + b² + c² = 162."
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Giả sử hàm số y = f(x) liên tục, nhận giá trị dương trên (0; +∞) và thỏa mãn f(1) = 1, f(x) = f'(x)·√(3x + 1), với mọi x > 0. Giá trị f(5) bằng bao nhiêu? (lấy kết quả làm tròn đến hàng phần nghìn)",
+   "code": "DRIVE50DE01TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "3 < f(5) < 4"
+    },
+    {
+     "label": "B",
+     "text": "1 < f(5) < 2"
+    },
+    {
+     "label": "C",
+     "text": "4 < f(5) < 5"
+    },
+    {
+     "label": "D",
+     "text": "2 < f(5) < 3"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "input",
+   "text": "Cơn bão Yagi gây thiệt hại nghiêm trọng về người và tài sản cho nước ta, trong đó nặng nề nhất là tại thôn Làng Nủ, xã Phúc Khánh, huyện Bảo Yên, tỉnh Lào Cai, lũ quét và sạt lở đất đã vùi lấp 40 ngôi nhà. Cả nước đã chung tay ủng hộ và xây dựng lại nhà sàn cho người dân Làng Nủ theo thiết kế như hình vẽ dưới đây.\n[Hình: nhà sàn và mô hình tọa độ Oxyz của mái nhà; trục Ox có mốc 6, trục Oy có mốc 6, trục Oz có mốc 8 tại điểm I; một bên mái gồm hình chữ nhật CDFE và hình thang ADFG, với E, F, G ở phía y âm và C, D, A, B ở phía y dương.]\nGiả sử áp dụng hệ trục tọa độ Oxyz như hình vẽ (đơn vị trên các trục là mét). Xét một bên của mái nhà gồm có một hình chữ nhật CDFE và một hình thang ADFG với các điểm G(6; −6; 6); C(3; 4; 8); F(4; −4; 7) và điểm I là trung điểm CE. Biết góc giữa hai véctơ DC và AB bằng a°. Khi đó, a = [[input:ans1]].",
+   "code": "DRIVE50DE01TOAN-Q25",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "drag",
+   "text": "Trong không gian với hệ tọa độ Oxyz, cho điểm A(2; −2; 2) và mặt cầu (S): x² + y² + (z + 2)² = 1. Điểm M di chuyển trên mặt cầu (S) đồng thời thỏa mãn OM·AM = 6 (tích vô hướng của hai véctơ OM và AM). Điểm M thuộc mặt phẳng 2x + ay + bz + c = 0.\nKhi đó giá trị:\na = [[1]]\nb = [[2]]\nvà c = [[3]]",
+   "code": "DRIVE50DE01TOAN-Q26",
+   "bank": [
+    "2",
+    "-2",
+    "9",
+    "5",
+    "6",
+    "3"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "input",
+   "text": "Người thợ hồ nâng một xô nước bị rỉ lên cao 10 m với tốc độ cố định. Cho trọng lượng của xô là 2,5 N, trọng lượng ban đầu của nước là 2N. Biết rằng xô nước bị rỉ nên lượng nước trong xô sẽ chảy ra với tốc độ không đổi trong thời gian nâng xô nước lên. Người ta ước tính rằng lượng nước trong xô sẽ thay đổi theo đồ thị là hình bên.\n[Hình: đồ thị đoạn thẳng trọng lượng nước (N, trục tung, vạch 0,2 đến 2) theo độ cao của nước/xô (trục hoành, vạch 0, 2, 4, …, 20), đi qua hai điểm (0; 2) và (20; 0).]\nNgười thợ hồ đã dùng một công là [[input:ans1]] (Nm) để nâng xô nước lên cao 10 m, với giả sử rằng bỏ qua trọng lượng sợi dây.",
+   "code": "DRIVE50DE01TOAN-Q27",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "drag",
+   "text": "Cho ba hàm số sau: f(x) = 2sinx + 3cosx, g(x) = 3sinx + 2, h(x) = sin⁴x + 4.\n1) Số các hàm chẵn trong ba hàm kể trên là [[1]].\n2) Số các hàm tuần hoàn trong ba hàm kể trên là [[2]].",
+   "code": "DRIVE50DE01TOAN-Q28",
+   "bank": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "input",
+   "text": "Trong mô hình dự đoán mức ồn cao nhất của đường sắt cao tốc L (dB), khoảng cách từ một điểm đến điểm gần nhất của đường ray là d (m), vận tốc tàu đi qua điểm gần nhất trên đường ray là v (km/h). Khi đó mối quan hệ sau đây được thiết lập: L = 80 + 28log(v/100) − 14log(d/25). Chúng ta muốn dự đoán mức ồn tối đa của hai đoàn tàu A và B với tốc độ khác nhau. Tại điểm mà khoảng cách đến điểm P gần nhất của đường ray là d_min. Khi tốc độ tàu A đi qua điểm P bằng 0,9 lần tốc độ tàu B đi qua điểm P thì mức ồn tối đa dự đoán của hai đoàn tàu A và B lần lượt là L_A, L_B. Giá trị của biểu thức T = L_A − L_B = a + blog3, với a, b là các số nguyên. Giá trị a − b = [[input:ans1]].",
+   "code": "DRIVE50DE01TOAN-Q29",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "tf",
+   "text": "Nếu p ≥ 5, p và 2p + 1 là các số nguyên tố. Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE01TOAN-Q30",
+   "statements": [
+    "6p + 2 là số nguyên tố.",
+    "4p + 1 là số nguyên tố."
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "input",
+   "text": "An và Bình chơi cờ. Họ thỏa thuận rằng sau mỗi ván người thắng nhận được 5 điểm, người thua 0 điểm và mỗi người được 2 điểm cho mỗi ván hòa. Họ chơi tất cả 13 ván và nhận được tổng cộng 60 điểm. Biết số điểm của An gấp 3 lần điểm của Bình và số lần thắng của An nhiều hơn số lần hòa. Tính số lần thắng của Bình. [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q31",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "single",
+   "text": "Trong 10000 áo sơ mi xuất khẩu của một doanh nghiệp dệt may có 1000 áo sơ mi trắng. Các áo sơ mi trắng đó gồm ba cỡ: 40, 41, 42, trong đó có 200 áo cỡ 40. Chọn ra ngẫu nhiên một chiếc áo trong 10000 áo sơ mi xuất khẩu. Giả sử chiếc áo sơ mi được chọn ra là áo sơ mi trắng. Tính xác suất để chiếc áo sơ mi đó cỡ 40.",
+   "code": "DRIVE50DE01TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "0,3"
+    },
+    {
+     "label": "B",
+     "text": "0,2"
+    },
+    {
+     "label": "C",
+     "text": "0,5"
+    },
+    {
+     "label": "D",
+     "text": "0,4"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hai tam giác ACD và BCD nằm trên hai mặt phẳng vuông góc với nhau và AC = AD = BC = BD = a, CD = 2x. Tính giá trị của x sao cho hai mặt phẳng (ABC) và (ABD) vuông góc với nhau.",
+   "code": "DRIVE50DE01TOAN-Q33",
+   "options": [
+    {
+     "label": "A",
+     "text": "a/2"
+    },
+    {
+     "label": "B",
+     "text": "a/3"
+    },
+    {
+     "label": "C",
+     "text": "a√3/3"
+    },
+    {
+     "label": "D",
+     "text": "a√2/3"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho lăng trụ đứng ABC.A'B'C' có AC = a, BC = 2a, góc ACB = 120°, có thể tích V. Gọi M là trung điểm của BB'.\n[Hình: lăng trụ đứng ABC.A'B'C' với M là trung điểm cạnh bên BB'.]\nXác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE01TOAN-Q34",
+   "statements": [
+    "Góc phẳng nhị diện [A, CC', B] = 60°.",
+    "Biết khoảng cách giữa hai mặt đáy của lăng trụ bằng 2a. Khi đó V = a³√3."
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "input",
+   "text": "Tính tổng bình phương tất cả các nghiệm của phương trình (1/2)log₃(x² − 2x + 3) − log_{√3}(x + 1) = 1. [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q35",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "multi",
+   "text": "Một cái đồng hồ treo tường có đường kính bằng 60 cm, ta xem vành ngoài chiếc đồng hồ là một đường tròn với các điểm A, B, C lần lượt tương ứng với vị trí các số 2, 9, 4.\n[Hình: mặt đồng hồ tâm O, điểm A ở vị trí số 2, B ở vị trí số 9, C ở vị trí số 4 trên vành ngoài.]\nChọn tất cả khẳng định đúng trong các khẳng định sau:",
+   "code": "DRIVE50DE01TOAN-Q36",
+   "options": [
+    {
+     "label": "A",
+     "text": "Độ dài cung nhỏ AB có độ lớn bằng 25π cm."
+    },
+    {
+     "label": "B",
+     "text": "Độ dài cung nhỏ AC có độ lớn bằng 10π cm."
+    },
+    {
+     "label": "C",
+     "text": "Góc BOC có độ lớn bằng 120°."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "input",
+   "text": "Một con kiến bắt đầu leo từ mặt đất lên một thân cây cao 100 cm. Trong buổi sáng ngày thứ n, con kiến leo được n cm; sau mỗi đêm, nếu chưa lên đến đỉnh cây, nó lại bị tụt xuống 1 cm. Con kiến cần ít nhất bao nhiêu ngày để lên đến đỉnh cây? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q37",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "input",
+   "text": "Cho sinx + cosx = √6/2. P = sin³x + cos³x = a√b/c. Tính T = a² + b·c? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q38",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "input",
+   "text": "Cho lim_{x→0} (3x⁴ − 5x²)/(2x²) = a/b, với a/b là phân số tối giản. Giá trị của biểu thức T = a + b bằng? [[input:ans1]]",
+   "code": "DRIVE50DE01TOAN-Q39",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hai mặt cầu (S₁), (S₂) có cùng bán kính R = 3 thỏa mãn tính chất tâm của (S₁) thuộc (S₂) và ngược lại. Tính thể tích V phần chung của hai khối cầu tạo bởi (S₁), (S₂).",
+   "code": "DRIVE50DE01TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = 45π/8"
+    },
+    {
+     "label": "B",
+     "text": "V = 45π/4"
+    },
+    {
+     "label": "C",
+     "text": "V = 45/4"
+    },
+    {
+     "label": "D",
+     "text": "V = 45/8"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de01toan",
+  "short_code": "DRIVE50DE01TOAN",
+  "title": "TSA ĐỀ 01 (ILP) — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "fill",
+    "correct": "60",
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": "4",
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "fill",
+    "correct": "1",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "fill",
+    "correct": "-1",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "drag",
+    "correct": [
+     "5",
+     "2"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "A",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "fill",
+    "correct": "45",
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "drag",
+    "correct": [
+     "-2",
+     "6",
+     "9"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "fill",
+    "correct": "40",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "drag",
+    "correct": [
+     "1",
+     "3"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "fill",
+    "correct": "-84",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "fill",
+    "correct": "1",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "single",
+    "correct": "B",
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "tf_multi",
+    "correct": [
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "fill",
+    "correct": "25",
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "fill",
+    "correct": "15",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "fill",
+    "correct": "57",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "fill",
+    "correct": "-3",
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": null,
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Từ bảng biến thiên: lim_{x→(−2)⁺} f(x) = −∞ nên x = −2 là tiệm cận đứng; lim_{x→0⁻} f(x) = +∞ nên x = 0 là tiệm cận đứng; lim_{x→+∞} f(x) = 0 nên y = 0 là tiệm cận ngang. Tổng số tiệm cận ngang và tiệm cận đứng là 3. Đáp án D.",
+  "2": "a) Đúng. u_n = 2n − 10 + 51/(n + 5) nên u_{n+1} − u_n = 2 − 51/((n + 5)(n + 6)) > 2 − 51/(5·6) > 0 với mọi n ≥ 1; dãy tăng. b) Sai. lim u_n = lim (2n² + 1)/(n + 5) = +∞ nên dãy không bị chặn trên.",
+  "3": "Gọi A là biến cố trong ba quả cầu lấy được có ít nhất một quả màu đỏ; biến cố đối là không có quả nào màu đỏ. n(Ω) = C(9,3) = 84. Số cách lấy 3 quả không có quả đỏ là C(6,3) = 20. P(A) = 1 − 20/84 = 16/21. Đáp án C.",
+  "4": "n(Ω) = 5! = 120. Để cả 5 cặp đều tương sinh, mỗi người chỉ được ghép với một mệnh kề trên vòng tương sinh; chỉ có 2 trường hợp thỏa mãn: (1) Nam Kim - Nữ Thủy, Nam Thủy - Nữ Mộc, Nam Mộc - Nữ Hỏa, Nam Hỏa - Nữ Thổ, Nam Thổ - Nữ Kim; (2) Nam Kim - Nữ Thổ, Nam Thổ - Nữ Hỏa, Nam Hỏa - Nữ Mộc, Nam Mộc - Nữ Thủy, Nam Thủy - Nữ Kim. P = 2/120 = 1/60 nên a = 60. [Ghi chú tách: ô đáp án in trong loi-giai.pdf ghi 120, mâu thuẫn với kết luận a = 60 của chính lời giải; giữ 60 theo lời giải.]",
+  "5": "P = ∛(x·x^(1/4)) = (x^(5/4))^(1/3) = x^(5/12). Vậy a + b = 5 + 12 = 17. Đáp án A.",
+  "6": "y(π) = ln(π + cosπ) = ln(π − 1). y'(x) = (1 − sinx)/(x + cosx) nên y'(π) = 1/(π − 1). Tiếp tuyến tại (π; ln(π − 1)): y = (1/(π − 1))(x − π) + ln(π − 1), tức x − (π − 1)y − π + (π − 1)ln(π − 1) = 0. Đáp án D.",
+  "7": "S = ∫₀² |3^x| dx = ∫₀² 3^x dx vì 3^x > 0 với mọi x ∈ [0; 2]. Đáp án A.",
+  "8": "Hình chiếu vuông góc của M(1; −2; 3) lên mặt phẳng (Oyz) là A(0; −2; 3). Đáp án D.",
+  "9": "V = (1/3)·(1/2·AB·AC)·SA = (1/6)·3a·a·2a = a³. Đáp án B.",
+  "10": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 1/2 + 3/4 − 1/4 = 1. Vậy A ∪ B là biến cố chắc chắn. Đáp án B.",
+  "11": "Gọi E là trung điểm của AB: CE ⊥ AB và CE ⊥ SA nên CE ⊥ (SAB), do đó góc giữa SC và (SAB) là góc CSE, tam giác SCE vuông tại E. EC = a√3/2; SE = √(SA² + AE²) = √(a² + a²/4) = a√5/2. tan(CSE) = EC/SE = √(3/5). Đáp án A.",
+  "12": "3sin2x + 1 = 0 ⇔ sin2x = −1/3, cho hai họ nghiệm phân biệt; chu kì của sin2x là π nên lấy đối xứng các điểm biểu diễn qua gốc tọa độ được thêm hai điểm nữa. Tổng cộng 4 điểm.",
+  "13": "n(Ω) = 10·9 = 90. Đặt a = 3^(k₁), b = 3^(k₂), k₁ ≠ k₂; log_a(b) = k₂/k₁ là số nguyên dương khi k₁ là ước của k₂. Đếm được n(A) = 17 nên P(A) = 17/90. Đáp án A.",
+  "14": "a) Đúng. n = 30. Q₁ = 100 + ((30/4 − 5)/10)·50 = 112,5; Q₃ = 150 + ((3·30/4 − 15)/9)·50 = 575/3. Khoảng tứ phân vị ΔQ = 575/3 − 112,5 ≈ 79,17. b) Đúng. Khoảng biến thiên R = 300 − 50 = 250 (km).",
+  "15": "f(x) = (e^(2x) + C)' = 2e^(2x). Đáp án A.",
+  "16": "Thay tọa độ M vào Δ: (6 − 8)/2 = (−6 + n)/4 = (6 − m)/(−3) = −1, suy ra −6 + n = −4 và 6 − m = 3, tức n = 2, m = 3. Vậy m − n = 1.",
+  "17": "a) Đúng. Góc giữa SD và (ABCD) là góc SDA = 45° vì tam giác SAD vuông cân tại A. b) Sai. Kẻ AM ⊥ SB, AN ⊥ SD thì AM ⊥ (SBC), AN ⊥ (SCD) nên góc giữa hai mặt phẳng là góc MAN. M, N là trung điểm SB, SD; AM = AN = a√2/2, MN = BD/2 = a√2/2 nên tam giác AMN đều, α = 60°, không thuộc khoảng mở (60°; 160°).",
+  "18": "u₁ = −2 = −(1+1)/1; u₂ = −2 − 1/u₁ = −3/2; u₃ = −4/3; suy ra u_n = −(n + 1)/n. u₉₉ = −100/99 nên T = a + b = −100 + 99 = −1.",
+  "19": "HM = 3MN nên x_M = (3/4)x_N. Từ a^(x_M) = b^(x_N) suy ra a^((3/4)x_N) = b^(x_N), do đó a^(3/4) = b và a³ = b⁴. Đáp án A.",
+  "20": "Tâm I(t; 1 + t; 2 + t) ∈ d. Tiếp xúc với (P), (Q) nên d(I, (P)) = d(I, (Q)): |t − 6|/√5 = |−t − 4|/√5, suy ra t = 1 (trường hợp còn lại vô nghiệm), I(1; 2; 3). R = d(I, (P)) = |2 − 3 − 4|/√5 = √5 nên R² = 5 và tung độ của tâm bằng 2.",
+  "21": "∫₀¹ (2x² + 3x + 3)/(x + 1)² dx = ∫₀¹ (2 + (1 − x)/(x + 1)²) dx = [2x − 2/(x + 1) − ln(x + 1)]₀¹ = 3 − ln2. Vậy a = 3, b = 2, P = 3² + 2² = 13. Đáp án A.",
+  "22": "a) Sai: A ∪ B là biến cố \"xạ thủ thứ nhất bắn trúng hoặc xạ thủ thứ hai bắn trúng\". b) Sai: A ∩ B nằm trong A ∪ B nên hai biến cố không xung khắc. c) Sai: xác suất cả hai bắn trượt là 0,3·0,2 = 0,06. d) Đúng: xác suất ít nhất một người bắn trúng là 1 − 0,06 = 0,94. [Ghi chú tách: lời giải nguồn ở ý c viết nhầm xác suất trượt của xạ thủ thứ hai là 0,4 và tích 0,12; đã sửa thành 0,2 và 0,06, kết luận Đúng/Sai không đổi.]",
+  "23": "a) Đúng: trọng tâm G = ((−1 + 4 + 3)/3; (0 + 2 + 1)/3; (3 + 0 − 3)/3) = (2; 1; 0). b) Sai: N ∈ Ox nên N(a; 0; 0), BN = (a − 4; −2; 0), AC = (4; 1; −6); BN ⊥ AC cho 4(a − 4) − 2 = 0, a = 4,5. Khi đó 4a² + b² + c² = 4·(4,5)² = 81 ≠ 162.",
+  "24": "f'(x)/f(x) = 1/√(3x + 1) nên ln f(x) = (2/3)√(3x + 1) + C. f(1) = 1 cho C = −4/3. Vậy f(5) = e^(4/3) ≈ 3,794, tức 3 < f(5) < 4. Đáp án A.",
+  "25": "CDFE là hình chữ nhật và I là trung điểm CE nên D đối xứng với F qua mặt phẳng Oxz: F(4; −4; 7) suy ra D(4; 4; 7). A đối xứng với G qua mặt Oxz: G(6; −6; 6) suy ra A(6; 6; 6); B(0; 6; 6). AB = (−6; 0; 0), DC = (−1; 0; 1). cos(AB, DC) = 6/(6·√2) = 1/√2 nên góc giữa hai véctơ bằng 45°, a = 45.",
+  "26": "M(x; y; z): OM·AM = x(x − 2) + y(y + 2) + z(z − 2) = x² + y² + z² − 2x + 2y − 2z = 6. Từ (S): x² + y² + (z + 2)² = 1 nên x² + y² + z² = −3 − 4z. Thay vào được −3 − 4z − 2x + 2y − 2z = 6, tức 2x − 2y + 6z + 9 = 0. Vậy a = −2, b = 6, c = 9.",
+  "27": "Công nâng xô: 2,5·10 = 25 (Nm). Trọng lượng nước theo độ cao x là f(x) = ax + b qua (0; 2) và (20; 0) nên f(x) = −x/10 + 2. Công nâng nước: ∫₀¹⁰ (−x/10 + 2)dx = [−x²/20 + 2x]₀¹⁰ = 15 (Nm). Tổng công: 25 + 15 = 40 (Nm).",
+  "28": "h(−x) = sin⁴(−x) + 4 = sin⁴x + 4 = h(x) nên h chẵn; f(−π/2) = −2 ≠ f(π/2) = 2 và g(−π/2) = −1 ≠ g(π/2) = 5 nên f, g không chẵn: có 1 hàm chẵn. Cả ba hàm đều thỏa mãn f(x + 2π) = f(x) tương ứng nên đều tuần hoàn: có 3 hàm tuần hoàn.",
+  "29": "L_A − L_B = 28log(v_A/v_B) = 28log(0,9) = 56log3 − 28. Vậy a = −28, b = 56 và a − b = −28 − 56 = −84.",
+  "30": "a) Sai: 6p + 2 là số chẵn lớn hơn 2 nên không là số nguyên tố. b) Sai: p ≥ 5 nguyên tố nên p = 3k + 1 hoặc p = 3k + 2. Nếu p = 3k + 1 thì 4p + 2 = 12k + 6 chia hết cho 3, kéo theo 2p + 1 chia hết cho 3, vô lí. Vậy p = 3k + 2 và 4p + 1 = 12k + 9 chia hết cho 3, là hợp số.",
+  "31": "Gọi x là số lần thắng của An, y là số lần hòa. Bình thắng 13 − x − y ván. Điểm của An là 5x + 2y, của Bình là 5(13 − x − y) + 2y. Hệ: 5x + 2y = 3[5(13 − x − y) + 2y] và tổng điểm bằng 60 cho x = 7, y = 5. Số lần Bình thắng là 13 − 7 − 5 = 1.",
+  "32": "Với điều kiện áo được chọn là áo trắng, xác suất áo cỡ 40 là 200/1000 = 0,2. Đáp án B.",
+  "33": "Gọi O là trung điểm CD, h = √(a² − x²) = AO = BO. Đặt hệ trục Oxyz với C(−x; 0; 0), D(x; 0; 0), A(0; h; 0), B(0; 0; h). Pháp tuyến của (ABC), (ABD) lần lượt là n₁ = (h²; −hx; −hx), n₂ = (h²; hx; hx). Hai mặt phẳng vuông góc khi n₁·n₂ = h⁴ − 2h²x² = 0, tức h² = 2x². Với h² = a² − x² được a² = 3x², x = a√3/3. Đáp án C.",
+  "34": "a) Sai: góc phẳng nhị diện [A, CC', B] bằng góc ACB = 120°. b) Đúng: S_ABC = (1/2)·AC·BC·sin120° = (1/2)·a·2a·(√3/2) = a²√3/2; V = S_ABC·2a = a³√3.",
+  "35": "Điều kiện x > −1. Phương trình tương đương log₃((x² − 2x + 3)/(x + 1)) = 1, tức x² − 2x + 3 = 3(x + 1), x² − 5x = 0, x = 0 hoặc x = 5. Tổng bình phương các nghiệm: 0² + 5² = 25.",
+  "36": "Bán kính r = 30 cm; góc giữa hai số liên tiếp là 30°. Góc AOB = 150°, AOC = 60°, BOC = 150°. Cung nhỏ AB dài (150°/360°)·2π·30 = 25π cm; cung nhỏ AC dài (60°/360°)·2π·30 = 10π cm; góc BOC = 150° ≠ 120°. Chọn A và B.",
+  "37": "Đến buổi sáng ngày thứ n, kiến đã leo tổng cộng 1 + 2 + … + n = n(n + 1)/2 (cm) và đã tụt n − 1 (cm) sau n − 1 đêm. Cần n(n + 1)/2 − (n − 1) ≥ 100, tức n² − n − 198 ≥ 0, nên n nhỏ nhất bằng 15.",
+  "38": "(sinx + cosx)² = 6/4 nên 1 + 2sinx·cosx = 3/2, sinx·cosx = 1/4. P = (sinx + cosx)³ − 3sinx·cosx(sinx + cosx) = (√6/2)³ − 3·(1/4)·(√6/2) = 3√6/8. Vậy a = 3, b = 6, c = 8 và T = 3² + 6·8 = 57.",
+  "39": "lim_{x→0} (3x⁴ − 5x²)/(2x²) = lim_{x→0} (3x² − 5)/2 = −5/2. Vậy a = −5, b = 2 và T = a + b = −3.",
+  "40": "Lời giải nguồn: đặt hệ trục, đường tròn giao tuyến có phương trình x² + y² = 9; mặt phẳng giao tuyến cách tâm mỗi mặt cầu 3/2, tâm còn lại có hoành độ 3, và tính V = π∫_{3/2}³ (9 − x²)dx = 45π/8. [Ghi chú tách: tích phân này mới là thể tích một chỏm cầu; phần chung gồm hai chỏm bằng nhau nên thể tích đúng gấp đôi, 45π/4 (phương án B). Đáp án nguồn sai nên correct để null, chưa phản biện độc lập.]"
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 01 (ILP), phần Toán",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/toan/de.pdf",
+  "file_goc_md5": "759a0a716989f9cf5375111cdb40ae4c",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-01/toan/loi-giai.pdf",
+  "file_dap_an_md5": "d3b9f1a864b27d2bf2be5577ae1f0e6f",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "ghi_chu": [
+   "Hình/bảng mô tả bằng chữ kèm số liệu đọc từ trang gốc: Câu 1 bảng biến thiên, Câu 4 vòng tương sinh, Câu 14 bảng ghép nhóm, Câu 19 đồ thị a^x/b^x, Câu 25 mô hình nhà sàn Oxyz, Câu 27 đồ thị trọng lượng nước (0;2)-(20;0), Câu 34 lăng trụ, Câu 36 đồng hồ.",
+   "Chưa phản biện độc lập; đáp án giữ theo loi-giai.pdf sau khi kiểm nhất quán với phương án/bank và kết luận lời giải, trừ các cờ dưới đây.",
+   "Câu 4: ô đáp án in trong loi-giai.pdf ghi 120 nhưng lời giải kết luận P = 1/60, a = 60; giữ correct=\"60\" theo lời giải.",
+   "Câu 22 ý c: lời giải nguồn viết xác suất trượt của xạ thủ thứ hai là 0,4, tích 0,12 (sai số học); đã sửa trong _solutions thành 0,2 và 0,06, verdict [Sai,Sai,Sai,Đúng] không đổi.",
+   "Câu 30: đề in thiếu chữ \"p\" (\"Nếu p ≥ 5 và 2p + 1 là các số nguyên tố\"); text đã bổ sung \"p và\" cho đủ nghĩa.",
+   "CỜ ĐỎ Câu 40: lời giải nguồn tính V = π∫_{3/2}³(9 − x²)dx = 45π/8, nhưng đó chỉ là một chỏm cầu; phần chung hai khối cầu gồm hai chỏm nên V = 45π/4 (phương án B). Đáp án nguồn sai nên correct=null, chờ phản biện chốt."
+  ],
+  "dedupe": {
+   "pool": "~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/ (phần math)",
+   "pool_so_cau": 1448,
+   "nguong_body_ratio": 0.6,
+   "so_cap_trung": 1,
+   "so_cau_trung": 1,
+   "trung_lon_nhat": {
+    "a": "de01-toan Q9",
+    "b": "tsa-de1 Q4",
+    "ratio": 0.64,
+    "body_ratio": 0.64,
+    "exact_full": false,
+    "exact_body": false
+   }
+  },
+  "trung_lap": [
+   {
+    "a": "de01-toan Q9",
+    "b": "tsa-de1 Q4",
+    "ratio": 0.64,
+    "body_ratio": 0.64,
+    "exact_full": false,
+    "exact_body": false
+   }
+  ]
+ }
+}

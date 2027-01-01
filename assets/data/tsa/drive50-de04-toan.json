@@ -1,0 +1,1221 @@
+{
+ "id": "drive50-de04-toan",
+ "examId": "drive50de04toan",
+ "code": "DRIVE50DE04TOAN",
+ "name": "Drive TSA ĐỀ 04 — Tư duy Toán học",
+ "durationMinutes": 60,
+ "typeCounts": {
+  "input": 12,
+  "multi": 4,
+  "drag": 1,
+  "single": 20,
+  "tf": 3
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "math",
+   "type": "input",
+   "text": "Một khối tứ diện S.ABC có đáy ABC vuông tại B, AB = 3, BC = 4, cạnh SA = 6 và SA ⊥ (ABC). Một khối tương tự được phóng lớn với tỉ số độ dài 3/2. Tính thể tích khối sau khi phóng lớn. [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q01",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "math",
+   "type": "multi",
+   "text": "Trong không gian Oxy, cho ba điểm A(−2; 0; 0), B(0; 3; 0) và C(0; 0; 4). Mặt phẳng (ABC) có phương trình là:",
+   "code": "DRIVE50DE04TOAN-Q02",
+   "options": [
+    {
+     "label": "A",
+     "text": "6x − 4y − 3z + 12 = 0"
+    },
+    {
+     "label": "B",
+     "text": "x/(−2) + y/3 + z/4 = 1"
+    },
+    {
+     "label": "C",
+     "text": "6x − 4y − 3z − 12 = 0"
+    },
+    {
+     "label": "D",
+     "text": "x/2 + y/3 + z/4 = 1"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho hàm số y = f(x) có đồ thị như hình bên dưới.\n[Hình: Đồ thị y = f(x) đi từ +∞ ở phía trái xuống, đạt cực tiểu tại x = −1 với f(−1) = −3, đi lên cắt trục tung tại y = −1, đạt cực đại tại x = 1 với f(1) = 1, rồi đi xuống −∞ ở phía phải.]\nTập hợp các giá trị của tham số m để hàm số g(x) = |f(x) + 2m| có 5 điểm cực trị là tập con của các tập hợp nào sau đây?",
+   "code": "DRIVE50DE04TOAN-Q03",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−3; 1)"
+    },
+    {
+     "label": "B",
+     "text": "[0; 4)"
+    },
+    {
+     "label": "C",
+     "text": "[−2; 2]"
+    },
+    {
+     "label": "D",
+     "text": "(−1; 3]"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "math",
+   "type": "drag",
+   "text": "Xét các số thực a, b thỏa mãn điều kiện log₅(5ᵃ·125ᵇ) = log₂₅5. Kéo số ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\n1) Nếu b = 1/2 thì giá trị của số thực a bằng [[1]].\n2) Mối liên hệ giữa a và b là 2a + 6b = [[2]].\n3) Nếu a là số nguyên âm thuộc [−10; −5] thì có [[3]] giá trị nguyên dương của b.",
+   "code": "DRIVE50DE04TOAN-Q04",
+   "bank": [
+    "6",
+    "-1",
+    "0",
+    "1"
+   ],
+   "blanks": [
+    {
+     "id": "b1",
+     "label": "(1)"
+    },
+    {
+     "id": "b2",
+     "label": "(2)"
+    },
+    {
+     "id": "b3",
+     "label": "(3)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "math",
+   "type": "input",
+   "text": "Một chiếc đèn chùm treo có khối lượng m = 5 kg được thiết kế với đĩa đèn được giữ bởi bốn đoạn xích SA, SB, SC, SD sao cho S.ABCD là hình chóp tứ giác đều có góc ASC = 60°. Gọi g là vectơ gia tốc rơi tự do có độ lớn 10 m/s². Tìm độ lớn của lực căng cho mỗi sợi xích (đơn vị N). [[input:ans1]]\n[Hình: Đỉnh S ở trên, bốn sợi xích SA, SB, SC, SD nối xuống đĩa đèn hình tròn có các điểm A, B, C, D trên vành đĩa.]",
+   "code": "DRIVE50DE04TOAN-Q05",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, cho mặt cầu (S): x² + y² + z² + 4x − 6y + m = 0 (m là tham số) và đường thẳng Δ: {x = 4 + 2t; y = 3 + t; z = 3 + 2t}. Biết đường thẳng Δ cắt mặt cầu (S) tại hai điểm phân biệt A, B sao cho AB = 8. Giá trị của tham số m thuộc khoảng nào trong các khoảng dưới đây?",
+   "code": "DRIVE50DE04TOAN-Q06",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−10; 0)"
+    },
+    {
+     "label": "B",
+     "text": "(−12; −3)"
+    },
+    {
+     "label": "C",
+     "text": "(−8; 2)"
+    },
+    {
+     "label": "D",
+     "text": "(−15; −5)"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "math",
+   "type": "input",
+   "text": "Hình Hₙ gồm n hàng ô vuông đơn vị xếp đối xứng theo trục dọc; tính từ trên xuống, độ dài các hàng là 1, 3, 5, …, 2n − 1, các cạnh đều theo lưới. Hình cho H₁, H₂, H₃.\n[Hình: H₁ là 1 ô vuông; H₂ gồm hàng trên 1 ô đặt giữa hàng dưới 3 ô; H₃ gồm các hàng từ trên xuống 1, 3, 5 ô, xếp đối xứng theo trục dọc.]\nCó bao nhiêu hình vuông cạnh 2 đơn vị nằm trọn trong H₂₀? [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q07",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "math",
+   "type": "single",
+   "text": "Cấp số cộng (uₙ) thỏa u₂ = 7, u₅ = 16. Trong mặt phẳng tọa độ, đặt Aₙ(n; uₙ), với n nguyên dương. Diện tích tam giác OA₃A₈, với O(0; 0), bằng?",
+   "code": "DRIVE50DE04TOAN-Q08",
+   "options": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "5"
+    },
+    {
+     "label": "C",
+     "text": "5/2"
+    },
+    {
+     "label": "D",
+     "text": "15/2"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian chọn hệ trục tọa độ cho trước, đơn vị đo lấy kilômét, ra đa phát hiện một máy bay chiến đấu X di chuyển với vận tốc và hướng không đổi từ điểm M(1000; 600; 14) đến điểm N trong 30 phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau 10 phút tiếp theo bằng Q(1400; 800; 16). Tọa độ vị trí điểm N(a; b; c), tính S = a + b + 2c. [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q09",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "math",
+   "type": "multi",
+   "text": "Cho các số nguyên x, y trái dấu thỏa mãn |x| + |y| = 3. Tổng T = 2x + y có thể bằng:",
+   "code": "DRIVE50DE04TOAN-Q10",
+   "options": [
+    {
+     "label": "A",
+     "text": "−2"
+    },
+    {
+     "label": "B",
+     "text": "1"
+    },
+    {
+     "label": "C",
+     "text": "−3"
+    },
+    {
+     "label": "D",
+     "text": "0"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "math",
+   "type": "single",
+   "text": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số y = (x − 2)² − 1, trục hoành và hai đường thẳng x = 1, x = 2.",
+   "code": "DRIVE50DE04TOAN-Q11",
+   "options": [
+    {
+     "label": "A",
+     "text": "1/2"
+    },
+    {
+     "label": "B",
+     "text": "2"
+    },
+    {
+     "label": "C",
+     "text": "3"
+    },
+    {
+     "label": "D",
+     "text": "2/3"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "math",
+   "type": "input",
+   "text": "Hai máy A và B được bảo dưỡng định kỳ. Máy A cứ 6 ngày bảo dưỡng một lần, máy B cứ 8 ngày bảo dưỡng một lần. Hôm nay cả hai máy cùng được bảo dưỡng. Trong 100 ngày tiếp theo, có bao nhiêu ngày cả hai máy cùng được bảo dưỡng? [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q12",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "math",
+   "type": "single",
+   "text": "Cho đa thức f(x) = (1 + 3x)ⁿ = a₀ + a₁x + a₂x² + … + aₙxⁿ (n ∈ ℕ*). Tìm hệ số a₃, biết rằng a₁ + 2a₂ + … + naₙ = 49152n.",
+   "code": "DRIVE50DE04TOAN-Q13",
+   "options": [
+    {
+     "label": "A",
+     "text": "252"
+    },
+    {
+     "label": "B",
+     "text": "6561"
+    },
+    {
+     "label": "C",
+     "text": "5670"
+    },
+    {
+     "label": "D",
+     "text": "1512"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "math",
+   "type": "input",
+   "text": "Cho lưới ô vuông gồm các hình vuông đơn vị. Gọi M là điểm nằm ở góc trái dưới và N là điểm nằm ở góc phải trên của lưới ô vuông. Ngoài ra ta lấy hai điểm A, B như hình vẽ. Để đi từ điểm M đến điểm N trên lưới ô vuông, một con kiến di chuyển ngẫu nhiên sang phải hoặc lên trên theo các đoạn thẳng là các cạnh của các hình vuông đơn vị.\n[Hình: Lưới điểm gồm 8 cột ô và 6 hàng ô; lấy M làm gốc (0; 0) với trục hoành sang phải, trục tung lên trên thì A(2; 3), B(6; 4), N(8; 6).]\nXét hai biến cố:\nA: \"Con kiến đi từ M qua A và đến N\".\nB: \"Con kiến đi từ M qua B và đến N\".\nXác suất có điều kiện P(A | B) có dạng a/b (phân số tối giản). Tính T = a + b? [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q14",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi X là một phần vật thể nằm giữa hai mặt phẳng x = a và x = b, biết rằng S(x) là diện tích thiết diện của vật thể bị cắt bởi mặt phẳng vuông góc với trục Ox tại điểm có hoành độ x (a ≤ x ≤ b). Giả sử S(x) là hàm số liên tục trên [a; b]. Thể tích vật thể X được tính bằng công thức:",
+   "code": "DRIVE50DE04TOAN-Q15",
+   "options": [
+    {
+     "label": "A",
+     "text": "V = π∫ₐᵇ S(x) dx"
+    },
+    {
+     "label": "B",
+     "text": "V = ∫ₐᵇ S²(x) dx"
+    },
+    {
+     "label": "C",
+     "text": "V = π∫ₐᵇ S²(x) dx"
+    },
+    {
+     "label": "D",
+     "text": "V = ∫ₐᵇ S(x) dx"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "math",
+   "type": "single",
+   "text": "Một số nước phương Đông, trong đó có Việt Nam gọi tên năm Âm lịch bằng cách ghép tên của 1 trong 10 can với tên của 1 trong 12 chi.\n[Bảng: Can theo thứ tự Giáp, Ất, Bính, Đinh, Mậu, Kỉ, Canh, Tân, Nhâm, Quý rồi lặp lại Giáp, Ất…; Chi theo thứ tự Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi.]\nVí dụ: Giáp được ghép với Tý thành năm Giáp Tý, Ất được ghép với Sửu thành năm Ất Sửu, … Cứ lặp lại vòng tuần hoàn như thế thì tối thiểu sau bao nhiêu năm thì năm Quý Mão được lặp lại? Tại sao?",
+   "code": "DRIVE50DE04TOAN-Q16",
+   "options": [
+    {
+     "label": "A",
+     "text": "Vì cứ 10 năm, can Quý được lặp lại và cứ 12 năm, chi Mão được lặp lại, nên số năm Quý Mão được lặp lại là bội chung của 10 và 12 và bằng 60"
+    },
+    {
+     "label": "B",
+     "text": "Vì cứ 10 năm, can Quý được lặp lại và cứ 12 năm, chi Mão được lặp lại, nên số năm Quý Mão được lặp lại là tích của 10 và 12 và bằng 120"
+    },
+    {
+     "label": "C",
+     "text": "Vì cứ 10 năm, can Quý được lặp lại. Cứ 12 năm, chi Mão được lặp lại, nên số năm Quý Mão được lặp lại là tích của các thừa số nguyên tố chung và riêng của 10 và 12 là 2, 3, 5 và bằng 30"
+    },
+    {
+     "label": "D",
+     "text": "Vì cứ 10 năm, can Quý được lặp lại và cứ 12 năm, chi Mão được lặp lại, nên số năm Quý Mão được lặp lại là bội chung của 10 và 12. Và số năm tối thiểu năm Quý Mão lặp lại là bội chung nhỏ nhất của 10 và 12 và bằng 60"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "math",
+   "type": "input",
+   "text": "Một thiết bị thăm dò đáy biển đang lặn với vectơ vận tốc của thiết bị khi biển đứng yên là v = (11; 7; −4) (đơn vị: km/h). Cho biết vectơ vận tốc của dòng hải lưu của vùng biển là w = (4; 2; 0) (đơn vị: km/h). Tính tốc độ (km/h) của thiết bị trong điều kiện có dòng hải lưu, các yếu tố khác không đáng kể (làm tròn đến hàng phần chục). [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q17",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "math",
+   "type": "single",
+   "text": "Một nguyên hàm của hàm số y = 1/x là:",
+   "code": "DRIVE50DE04TOAN-Q18",
+   "options": [
+    {
+     "label": "A",
+     "text": "−ln x"
+    },
+    {
+     "label": "B",
+     "text": "ln x"
+    },
+    {
+     "label": "C",
+     "text": "ln |x|"
+    },
+    {
+     "label": "D",
+     "text": "−ln |x|"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "math",
+   "type": "single",
+   "text": "Có bao nhiêu giá trị nguyên dương nhỏ hơn 10 của tham số m để hàm số y = (−mx + 6)/(x − m) đồng biến trên khoảng (−2; 2)?",
+   "code": "DRIVE50DE04TOAN-Q19",
+   "options": [
+    {
+     "label": "A",
+     "text": "10"
+    },
+    {
+     "label": "B",
+     "text": "8"
+    },
+    {
+     "label": "C",
+     "text": "7"
+    },
+    {
+     "label": "D",
+     "text": "6"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "math",
+   "type": "single",
+   "text": "Hai thị trấn A, B nằm ở hai phía một con sông như hình bên. Người ta muốn dựng một cầu MN vuông góc với hai bờ sông và làm 2 đường cao tốc AM, BN. Biết vị trí M trên bờ sông thỏa mãn tổng độ dài hai đoạn cao tốc AM, BN nhỏ nhất. Tính CM.\n[Hình: Hai bờ sông là hai đường thẳng song song; M thuộc bờ phía A, N thuộc bờ phía B, MN vuông góc với hai bờ và MN = 0,5 km. C là hình chiếu của A trên bờ phía A với AC = 8 km; E thuộc bờ phía A, D thuộc bờ phía B sao cho ED vuông góc với hai bờ, CE = 7 km và DB = 6 km (D nằm giữa E và B).]",
+   "code": "DRIVE50DE04TOAN-Q20",
+   "options": [
+    {
+     "label": "A",
+     "text": "3 km"
+    },
+    {
+     "label": "B",
+     "text": "6 km"
+    },
+    {
+     "label": "C",
+     "text": "5 km"
+    },
+    {
+     "label": "D",
+     "text": "4 km"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "math",
+   "type": "single",
+   "text": "Một loại vi khuẩn sau mỗi phút số lượng tăng gấp đôi, biết rằng sau 5 phút người ta đếm được có 64000 con. Hỏi sau bao nhiêu phút thì có được 2048000 con?",
+   "code": "DRIVE50DE04TOAN-Q21",
+   "options": [
+    {
+     "label": "A",
+     "text": "8 phút"
+    },
+    {
+     "label": "B",
+     "text": "9 phút"
+    },
+    {
+     "label": "C",
+     "text": "11 phút"
+    },
+    {
+     "label": "D",
+     "text": "10 phút"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho dãy số (uₙ) có số hạng tổng quát là uₙ = 4·2ⁿ⁻¹ − 3n. Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE04TOAN-Q22",
+   "statements": [
+    "Số hạng u₁ là số nguyên.",
+    "Số hạng u₃ là số âm."
+   ]
+  },
+  {
+   "n": 23,
+   "section": "math",
+   "type": "single",
+   "text": "Tập hợp tất cả các giá trị thực của tham số m để bất phương trình sau có nghiệm với mọi giá trị x thuộc tập xác định là:\nlog₄(x² − x − m) ≥ log₂(x − 2)",
+   "code": "DRIVE50DE04TOAN-Q23",
+   "options": [
+    {
+     "label": "A",
+     "text": "(−∞; −2)"
+    },
+    {
+     "label": "B",
+     "text": "[−2; +∞)"
+    },
+    {
+     "label": "C",
+     "text": "(−∞; 2)"
+    },
+    {
+     "label": "D",
+     "text": "(−∞; 2]"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "math",
+   "type": "single",
+   "text": "Giới hạn L = lim 2ⁿ bằng:",
+   "code": "DRIVE50DE04TOAN-Q24",
+   "options": [
+    {
+     "label": "A",
+     "text": "−∞"
+    },
+    {
+     "label": "B",
+     "text": "0"
+    },
+    {
+     "label": "C",
+     "text": "1"
+    },
+    {
+     "label": "D",
+     "text": "+∞"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian Oxyz, một quả cầu có tâm đặt tại điểm I(0; 3; 0) đang chuyển động thẳng đều theo phương vuông góc với mặt phẳng (P): 2x − y + 2z − 9 = 0 với vận tốc 0,002 (m/s). Sau 30 phút thì quả cầu tiếp xúc với mặt phẳng (P). Biết đơn vị của hệ trục tọa độ Oxyz là mét. Bán kính (m) của mặt cầu là: [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q25",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "section": "math",
+   "type": "input",
+   "text": "Trong không gian với hệ trục tọa độ Oxyz, cho mặt cầu (S) có phương trình là x² + y² + z² − 2x − 2y − 6z + 7 = 0. Cho ba điểm A, M, B nằm trên mặt cầu (S) sao cho góc AMB = 90°. Diện tích tam giác AMB có giá trị lớn nhất bằng [[input:ans1]].",
+   "code": "DRIVE50DE04TOAN-Q26",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "section": "math",
+   "type": "single",
+   "text": "Một quả bóng cao su được thả từ độ cao 5 mét xuống một mặt sàn. Sau mỗi lần chạm sàn, quả bóng nảy lên độ cao bằng 2/3 độ cao trước đó. Giả sử rằng quả bóng luôn chuyển động vuông góc với mặt sàn và quá trình này tiếp diễn vô hạn lần. Tổng các quãng đường khi rơi và nảy của quả bóng từ lúc thả bóng cho đến lúc bóng không nảy lên nữa là:",
+   "code": "DRIVE50DE04TOAN-Q27",
+   "options": [
+    {
+     "label": "A",
+     "text": "15 m"
+    },
+    {
+     "label": "B",
+     "text": "10 m"
+    },
+    {
+     "label": "C",
+     "text": "20 m"
+    },
+    {
+     "label": "D",
+     "text": "25 m"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "section": "math",
+   "type": "input",
+   "text": "Giả sử một vật dao động điều hòa xung quanh vị trí cân bằng theo phương trình x = 2cos(5t − π/6), trong đó thời gian t tính bằng giây và quãng đường x tính bằng centimét. Trong khoảng thời gian từ 0 đến 10 giây, vật đi qua vị trí cân bằng [[input:ans1]] lần.",
+   "code": "DRIVE50DE04TOAN-Q28",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "section": "math",
+   "type": "single",
+   "text": "Gọi A là tập hợp tất cả các giá trị thực của tham số m sao cho phương trình x·2ˣ = x(x − m + 1) + m(2ˣ − 1) có hai nghiệm phân biệt. Số tập hợp con của tập hợp A là:",
+   "code": "DRIVE50DE04TOAN-Q29",
+   "options": [
+    {
+     "label": "A",
+     "text": "1"
+    },
+    {
+     "label": "B",
+     "text": "6"
+    },
+    {
+     "label": "C",
+     "text": "2"
+    },
+    {
+     "label": "D",
+     "text": "4"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "section": "math",
+   "type": "input",
+   "text": "Một chiếc hộp chứa 9 quả cầu gồm 4 quả màu xanh, 3 quả màu đỏ và 2 quả màu vàng. Lấy ngẫu nhiên 3 quả cầu từ hộp đó.\n1) Xác suất để trong 3 quả cầu lấy được không có quả màu đỏ là [[input:ans1]].\n2) Xác suất để trong 3 quả cầu lấy được có ít nhất 1 quả màu đỏ là [[input:ans2]].",
+   "code": "DRIVE50DE04TOAN-Q30",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    },
+    {
+     "id": "ans2",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "section": "math",
+   "type": "single",
+   "text": "Dưới đây là biểu đồ thống kê số giày bán được của một cửa hàng giày trẻ em trong tháng 12/2023 (đơn vị: đôi giày):\n[Hình: Biểu đồ cột số giày đã bán theo cỡ giày: cỡ 30 bán 30 đôi, cỡ 31 bán 60 đôi, cỡ 32 bán 95 đôi, cỡ 33 bán 110 đôi, cỡ 34 bán 120 đôi, cỡ 35 bán 85 đôi, cỡ 36 bán 40 đôi.]\nBiết mỗi khách đến cửa hàng chỉ mua 1 đôi giày. Chọn ngẫu nhiên một khách đến cửa hàng mua giày. Xác suất để khách được chọn mua giày cỡ 32 trở xuống là bao nhiêu?",
+   "code": "DRIVE50DE04TOAN-Q31",
+   "options": [
+    {
+     "label": "A",
+     "text": "19/108"
+    },
+    {
+     "label": "B",
+     "text": "17/108"
+    },
+    {
+     "label": "C",
+     "text": "15/108"
+    },
+    {
+     "label": "D",
+     "text": "37/108"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "section": "math",
+   "type": "multi",
+   "text": "Trong các hàm số sau, hàm số nào nghịch biến trên ℝ?",
+   "code": "DRIVE50DE04TOAN-Q32",
+   "options": [
+    {
+     "label": "A",
+     "text": "y = (1 − x)/(x + 4)"
+    },
+    {
+     "label": "B",
+     "text": "y = cot x − 3"
+    },
+    {
+     "label": "C",
+     "text": "y = −3x³ − 6x + 10"
+    },
+    {
+     "label": "D",
+     "text": "y = x(x − 1) + 5 − x²"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "section": "math",
+   "type": "single",
+   "text": "Trong không gian Oxyz, hình chiếu vuông góc của điểm M(2; 1; −1) trên mặt phẳng (Oxz) có tọa độ là:",
+   "code": "DRIVE50DE04TOAN-Q33",
+   "options": [
+    {
+     "label": "A",
+     "text": "(0; 1; 0)"
+    },
+    {
+     "label": "B",
+     "text": "(2; 1; 0)"
+    },
+    {
+     "label": "C",
+     "text": "(0; 1; −1)"
+    },
+    {
+     "label": "D",
+     "text": "(2; 0; −1)"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "section": "math",
+   "type": "single",
+   "text": "Cho mẫu số liệu A có giá trị trung bình bằng 50 và độ lệch chuẩn bằng 8. Mẫu B được tạo thành bằng cách thêm vào mẫu A hai giá trị 30 và 70. Khẳng định nào sau đây đúng?",
+   "code": "DRIVE50DE04TOAN-Q34",
+   "options": [
+    {
+     "label": "A",
+     "text": "Trung bình của mẫu B lớn hơn mẫu A, độ lệch chuẩn lớn hơn mẫu A"
+    },
+    {
+     "label": "B",
+     "text": "Trung bình của mẫu B nhỏ hơn mẫu A, độ lệch chuẩn lớn hơn mẫu A"
+    },
+    {
+     "label": "C",
+     "text": "Trung bình của mẫu B bằng mẫu A, độ lệch chuẩn lớn hơn mẫu A"
+    },
+    {
+     "label": "D",
+     "text": "Trung bình của mẫu B bằng mẫu A, độ lệch chuẩn nhỏ hơn mẫu A"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "section": "math",
+   "type": "tf",
+   "text": "Một bộ bài tú lơ khơ có 52 lá, rút ngẫu nhiên lần lượt 3 lá, mỗi lần rút 1 lá, sau mỗi lần rút ta đều để lại lá bài đó vào bộ. Xác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE04TOAN-Q35",
+   "statements": [
+    "Xác suất rút ra lá bài thứ nhất là con Át là 1/13.",
+    "Xác suất rút ra lá bài thứ nhất là con Át là 3/52.",
+    "Xác suất rút ra lá bài thứ ba là con J là 1/52.",
+    "Xác suất để hai lần đầu rút được lá bài Át và lần thứ ba rút được lá bài J là 1/2197."
+   ]
+  },
+  {
+   "n": 36,
+   "section": "math",
+   "type": "input",
+   "text": "Phương trình log₂((x² + 3)/(7x + 1)) = −2x² + 14x − 4 có hai nghiệm phân biệt x₁, x₂. Tính x₁² + x₂². [[input:ans1]]",
+   "code": "DRIVE50DE04TOAN-Q36",
+   "fields": [
+    {
+     "id": "ans1",
+     "placeholder": "Nhập đáp án"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "section": "math",
+   "type": "single",
+   "text": "Chia ngẫu nhiên 20 hộp bánh giống nhau thành 4 phần quà (phần nào cũng có bánh). Có bao nhiêu cách chia để mỗi phần quà đều có ít nhất 3 hộp bánh?",
+   "code": "DRIVE50DE04TOAN-Q37",
+   "options": [
+    {
+     "label": "A",
+     "text": "220"
+    },
+    {
+     "label": "B",
+     "text": "495"
+    },
+    {
+     "label": "C",
+     "text": "330"
+    },
+    {
+     "label": "D",
+     "text": "165"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "section": "math",
+   "type": "single",
+   "text": "Cho mặt phẳng (P) song song với (Q). Mệnh đề nào sau đây sai?",
+   "code": "DRIVE50DE04TOAN-Q38",
+   "options": [
+    {
+     "label": "A",
+     "text": "Mọi đường thẳng nằm trên (P) đều song song với (Q)"
+    },
+    {
+     "label": "B",
+     "text": "Nếu một mặt phẳng cắt mặt phẳng (P) thì nó cắt mặt phẳng (Q)"
+    },
+    {
+     "label": "C",
+     "text": "Nếu một đường thẳng cắt mặt phẳng (P) thì nó cắt mặt phẳng (Q)"
+    },
+    {
+     "label": "D",
+     "text": "Nếu một đường thẳng nằm trên (P) thì nó song song với mọi đường thẳng nằm trên (Q)"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "section": "math",
+   "type": "tf",
+   "text": "Cho hàm số y = f(x) có bảng biến thiên như hình bên dưới.\n[Bảng: Bảng biến thiên: x chạy từ −∞ đến 1 thì f′(x) > 0, f(x) tăng từ −∞ lên 2; tại x = 1, f′(x) = 0; từ 1 đến 3, f′(x) < 0, f(x) giảm từ 2 xuống −2; tại x = 3, f′(x) = 0; từ 3 đến +∞, f′(x) > 0, f(x) tăng từ −2 lên +∞.]\nXác định tính đúng/sai của các mệnh đề sau.",
+   "code": "DRIVE50DE04TOAN-Q39",
+   "statements": [
+    "Hàm số có hai điểm cực trị.",
+    "Hàm số nghịch biến trên (2; 3).",
+    "Giá trị nhỏ nhất của hàm số bằng −2.",
+    "x = 1 là điểm cực đại của hàm số."
+   ]
+  },
+  {
+   "n": 40,
+   "section": "math",
+   "type": "single",
+   "text": "Cho hình chóp đều S.ABCD có tất cả các cạnh bằng a. Gọi M là trung điểm SC. Tính góc φ giữa hai mặt phẳng (MBD) và (ABCD):",
+   "code": "DRIVE50DE04TOAN-Q40",
+   "options": [
+    {
+     "label": "A",
+     "text": "φ = 60°"
+    },
+    {
+     "label": "B",
+     "text": "φ = 60°"
+    },
+    {
+     "label": "C",
+     "text": "φ = 45°"
+    },
+    {
+     "label": "D",
+     "text": "φ = 30°"
+    }
+   ]
+  }
+ ],
+ "_frame": {
+  "id": "pimax-drive50de04toan",
+  "short_code": "DRIVE50DE04TOAN",
+  "title": "Drive TSA ĐỀ 04 — Tư duy Toán học",
+  "questions": [
+   {
+    "number": 1,
+    "type": "fill",
+    "correct": {
+     "ans1": "40,5"
+    },
+    "explanation": null
+   },
+   {
+    "number": 2,
+    "type": "multi",
+    "correct": [
+     "A",
+     "B"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 3,
+    "type": "multi",
+    "correct": [
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 4,
+    "type": "drag",
+    "correct": [
+     "-1",
+     "1",
+     "0"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 5,
+    "type": "fill",
+    "correct": {
+     "ans1": "25√3/3"
+    },
+    "explanation": null
+   },
+   {
+    "number": 6,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 7,
+    "type": "fill",
+    "correct": {
+     "ans1": "342"
+    },
+    "explanation": null
+   },
+   {
+    "number": 8,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 9,
+    "type": "fill",
+    "correct": {
+     "ans1": "2081"
+    },
+    "explanation": null
+   },
+   {
+    "number": 10,
+    "type": "multi",
+    "correct": [
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 11,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 12,
+    "type": "fill",
+    "correct": {
+     "ans1": "4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 13,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 14,
+    "type": "fill",
+    "correct": {
+     "ans1": "26"
+    },
+    "explanation": null
+   },
+   {
+    "number": 15,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 16,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 17,
+    "type": "fill",
+    "correct": {
+     "ans1": "17,9"
+    },
+    "explanation": null
+   },
+   {
+    "number": 18,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 19,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 20,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 21,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 22,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false
+    ],
+    "explanation": null
+   },
+   {
+    "number": 23,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 24,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 25,
+    "type": "fill",
+    "correct": {
+     "ans1": "0,4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 26,
+    "type": "fill",
+    "correct": {
+     "ans1": "4"
+    },
+    "explanation": null
+   },
+   {
+    "number": 27,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 28,
+    "type": "fill",
+    "correct": {
+     "ans1": "16"
+    },
+    "explanation": null
+   },
+   {
+    "number": 29,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 30,
+    "type": "fill",
+    "correct": {
+     "ans1": "5/21",
+     "ans2": "16/21"
+    },
+    "explanation": null
+   },
+   {
+    "number": 31,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 32,
+    "type": "multi",
+    "correct": [
+     "C",
+     "D"
+    ],
+    "explanation": null
+   },
+   {
+    "number": 33,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 34,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   },
+   {
+    "number": 35,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 36,
+    "type": "fill",
+    "correct": {
+     "ans1": "45"
+    },
+    "explanation": null
+   },
+   {
+    "number": 37,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 38,
+    "type": "single",
+    "correct": "D",
+    "explanation": null
+   },
+   {
+    "number": 39,
+    "type": "tf_multi",
+    "correct": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "explanation": null
+   },
+   {
+    "number": 40,
+    "type": "single",
+    "correct": "C",
+    "explanation": null
+   }
+  ]
+ },
+ "_solutions": {
+  "1": "Diện tích đáy ban đầu là (1/2)·3·4 = 6; chiều cao SA = 6 nên thể tích ban đầu V = (1/3)·6·6 = 12. Phóng lớn mọi độ dài theo tỉ số 3/2 thì thể tích nhân với (3/2)³ = 27/8. Thể tích mới bằng 12·27/8 = 81/2 = 40,5.",
+  "2": "Phương trình đoạn chắn của mặt phẳng (ABC) là x/(−2) + y/3 + z/4 = 1, tương đương 6x − 4y − 3z + 12 = 0. Vậy hai phương án đầu đúng.",
+  "3": "f(x) có 2 điểm cực trị (x = −1, giá trị −3; x = 1, giá trị 1). g(x) = |f(x) + 2m| có 5 điểm cực trị khi và chỉ khi f(x) + 2m = 0 có 3 nghiệm phân biệt, tức đường thẳng y = −2m cắt đồ thị tại 3 điểm: −3 < −2m < 1 ⇔ −1/2 < m < 3/2. Khoảng (−1/2; 3/2) là tập con của [−2; 2] và của (−1; 3], nhưng không là tập con của (−3; 1) hay [0; 4).",
+  "4": "log₅(5ᵃ·125ᵇ) = a + 3b và log₂₅5 = 1/2, nên a + 3b = 1/2, tức 2a + 6b = 1. Với b = 1/2 thì 2a + 3 = 1 nên a = −1. Nếu a nguyên thì b = (1 − 2a)/6; 1 − 2a là số lẻ nên không chia hết cho 6, do đó không có giá trị nguyên (dương) nào của b: 0 giá trị.",
+  "5": "Trọng lực có độ lớn P = mg = 5·10 = 50 N. Do đối xứng, bốn lực căng bằng nhau; cặp lực căng theo SA và SC hợp thành một nửa trọng lực theo phương thẳng đứng. Tam giác SAC cân tại S với góc ASC = 60° nên là tam giác đều; mỗi sợi xích hợp với phương thẳng đứng góc 30°. Thành phần thẳng đứng của một lực căng là T·cos30° và 4T·cos30° = 50, suy ra T = 50/(4·(√3/2)) = 25√3/3 N.",
+  "6": "(S) có tâm I(−2; 3; 0), bán kính R = √(13 − m). Δ qua M(4; 3; 3) với vectơ chỉ phương u = (2; 1; 2); khoảng cách từ I đến Δ bằng |[IM, u]|/|u| = 9/3 = 3. Gọi H là trung điểm AB thì HA = 4 và R² = 3² + 4² = 25, tức 13 − m = 25 nên m = −12 ∈ (−15; −5).",
+  "7": "Một hình vuông cạnh 2 chiếm hai hàng liên tiếp r và r + 1 (r = 1, …, 19). Hàng trên có 2r − 1 ô nằm chính giữa hàng dưới, nên hai cột của hình vuông phải nằm trong hàng trên: có (2r − 1) − 1 = 2r − 2 vị trí. Tổng số là 0 + 2 + 4 + … + 36 = 2(0 + 1 + … + 18) = 342.",
+  "8": "Công sai d = (16 − 7)/(5 − 2) = 3, u₁ = 4 nên uₙ = 3n + 1. A₃(3; 10), A₈(8; 25). Diện tích tam giác OA₃A₈ bằng (1/2)|3·25 − 8·10| = 5/2.",
+  "9": "Thời gian M → Q là 40 phút, gấp 4 lần thời gian N → Q (10 phút), nên vectơ MQ = 4·NQ. MQ = (400; 200; 2), suy ra N = Q − (100; 50; 0,5) = (1300; 750; 15,5). Vậy S = 1300 + 750 + 2·15,5 = 2081.",
+  "10": "x, y nguyên trái dấu và |x| + |y| = 3 nên (|x|; |y|) là (1; 2) hoặc (2; 1). Các cặp (x; y) là (1; −2), (−1; 2), (2; −1), (−2; 1), cho T lần lượt bằng 0, 0, 3, −3. Trong các phương án, T có thể bằng −3 và 0.",
+  "11": "Trên [1; 2], (x − 2)² − 1 ≤ 0 nên diện tích S = ∫₁² |(x − 2)² − 1| dx = |∫₁² (x² − 4x + 3) dx| = |[x³/3 − 2x² + 3x]₁²| = 2/3.",
+  "12": "BCNN(6, 8) = 24 nên cứ 24 ngày hai máy lại cùng được bảo dưỡng. Trong 100 ngày tiếp theo có các ngày 24, 48, 72, 96: 4 ngày.",
+  "13": "Đạo hàm: f′(x) = 3n(1 + 3x)ⁿ⁻¹ = a₁ + 2a₂x + … + naₙxⁿ⁻¹. Tại x = 1: 3n·4ⁿ⁻¹ = 49152n nên 4ⁿ⁻¹ = 16384 = 4⁷, n = 8. Hệ số a₃ = C(8,3)·3³ = 56·27 = 1512.",
+  "14": "Số đường đi chỉ sang phải/lên trên: |B| = C(10,6)·C(4,2) (M → B cần 6 phải, 4 lên; B → N cần 2 phải, 2 lên). |A ∩ B| = C(5,2)·C(5,4)·C(4,2) (M → A: 2 phải, 3 lên; A → B: 4 phải, 1 lên; B → N: 2 phải, 2 lên). Vậy P(A | B) = 300/1260 = 5/21, nên T = 5 + 21 = 26.",
+  "15": "Thể tích vật thể có diện tích thiết diện S(x) liên tục trên [a; b] là V = ∫ₐᵇ S(x) dx.",
+  "16": "Can Quý lặp lại sau mỗi 10 năm, chi Mão lặp lại sau mỗi 12 năm, nên số năm để Quý Mão lặp lại là bội chung của 10 và 12; số năm tối thiểu là BCNN(10, 12) = 2²·3·5 = 60 năm.",
+  "17": "Vectơ vận tốc thực tế là v + w = (15; 9; −4). Tốc độ bằng √(15² + 9² + (−4)²) = √322 ≈ 17,9 km/h.",
+  "18": "∫(1/x) dx = ln|x| + C, nên ln|x| là một nguyên hàm của 1/x.",
+  "19": "y′ = (m² − 6)/(x − m)². Hàm số đồng biến trên (−2; 2) khi m² − 6 > 0 và m ∉ (−2; 2) (tức m ≥ 2 hoặc m ≤ −2). Với m nguyên dương nhỏ hơn 10 được m ∈ {3; 4; 5; 6; 7; 8; 9}: 7 giá trị.",
+  "20": "Tịnh tiến theo vectơ NM biến N thành M và B thành B′; khi đó NB = MB′ và B′ cách đường thẳng CE một khoảng 6 km. AM + BN = AM + MB′ ≥ AB′, nhỏ nhất khi M nằm trên AB′. Theo tỉ lệ đồng dạng, CM/CE = AC/(AC + 6) = 8/14, với CE = 7 km nên CM = 4 km.",
+  "21": "Số lượng sau t phút là N₀·2ᵗ. Sau 5 phút: N₀·32 = 64000 nên N₀ = 2000. Cần 2000·2ᵗ = 2048000, tức 2ᵗ = 1024 = 2¹⁰, vậy t = 10 phút.",
+  "22": "u₁ = 4·2⁰ − 3 = 1 là số nguyên (Đúng). u₃ = 4·2² − 9 = 7 là số dương, không phải số âm (Sai).",
+  "23": "Điều kiện: x > 2 và x² − x − m > 0. Bất phương trình tương đương log₂(x² − x − m) ≥ log₂(x − 2)², tức x² − x − m ≥ x² − 4x + 4 hay m ≤ 3x − 4; khi đó x² − x − m ≥ (x − 2)² > 0 nên điều kiện còn lại tự thỏa. Yêu cầu đúng với mọi x > 2 cho m ≤ inf(3x − 4) = 2, tức m ∈ (−∞; 2].",
+  "24": "Vì 2 > 1 nên lim 2ⁿ = +∞.",
+  "25": "30 phút = 1800 s, quả cầu đi được 1800·0,002 = 3,6 m. Khoảng cách từ I(0; 3; 0) đến (P) bằng |−3 − 9|/√(4 + 1 + 4) = 4 m. Khi tiếp xúc, khoảng cách từ tâm đến (P) bằng bán kính: R = 4 − 3,6 = 0,4 m.",
+  "26": "(S): (x − 1)² + (y − 1)² + (z − 3)² = 4, tâm I(1; 1; 3), bán kính R = 2. Góc AMB = 90° với A, M, B trên mặt cầu nên AB là đường kính, AB = 4. S(AMB) = (1/2)·MA·MB ≤ (MA² + MB²)/4 = AB²/4 = 4. Giá trị lớn nhất bằng 4.",
+  "27": "Tổng quãng đường rơi là 5/(1 − 2/3) = 15 m; tổng quãng đường nảy lên là (10/3)/(1 − 2/3) = 10 m. Tổng cộng 25 m.",
+  "28": "Vị trí cân bằng khi x = 0: cos(5t − π/6) = 0 ⇔ 5t − π/6 = π/2 + kπ ⇔ t = 2π/15 + kπ/5. Điều kiện 0 ≤ t ≤ 10 cho k ∈ {0; 1; …; 15}: 16 lần.",
+  "29": "Phương trình tương đương (2ˣ − x − 1)(x − m) = 0. Phương trình 2ˣ − x − 1 = 0 có đúng hai nghiệm x = 0 và x = 1 (hàm f(x) = 2ˣ − x − 1 có f′ đổi dấu một lần nên tối đa hai nghiệm). Phương trình ban đầu có đúng hai nghiệm phân biệt khi m trùng một trong hai nghiệm 0, 1, tức A = {0; 1}. Số tập hợp con của A là 2² = 4.",
+  "30": "Số phần tử không gian mẫu là C(9,3) = 84. Không có quả đỏ: chọn 3 quả từ 6 quả xanh/vàng, C(6,3) = 20, xác suất 20/84 = 5/21. Ít nhất 1 quả đỏ là biến cố đối: 1 − 5/21 = 16/21.",
+  "31": "Số khách mua giày cỡ 32 trở xuống: 30 + 60 + 95 = 185. Tổng số khách: 30 + 60 + 95 + 110 + 120 + 85 + 40 = 540. Xác suất bằng 185/540 = 37/108.",
+  "32": "y = −3x³ − 6x + 10 có y′ = −9x² − 6 < 0 với mọi x nên nghịch biến trên ℝ. y = x(x − 1) + 5 − x² = −x + 5 có y′ = −1 < 0 nên nghịch biến trên ℝ. Hai hàm còn lại có tập xác định khác ℝ nên không nghịch biến trên ℝ.",
+  "33": "Hình chiếu vuông góc lên mặt phẳng (Oxz) giữ nguyên hoành độ và cao độ, tung độ bằng 0: (2; 0; −1).",
+  "34": "Nếu mẫu A có n giá trị thì trung bình mẫu B bằng (50n + 30 + 70)/(n + 2) = 50, bằng trung bình mẫu A. Hai giá trị mới cách trung bình 20, lớn hơn độ lệch chuẩn 8 của mẫu A, nên phương sai mẫu B bằng (64n + 800)/(n + 2) > 64: độ lệch chuẩn tăng.",
+  "35": "Mỗi lần rút độc lập, bộ bài luôn có 52 lá với 4 con Át và 4 con J. Xác suất rút được Át (hay J) trong một lần rút bất kỳ là 4/52 = 1/13. Do đó mệnh đề 1 Đúng; mệnh đề 2 (3/52) Sai; mệnh đề 3 (1/52) Sai; mệnh đề 4: (1/13)²·(1/13) = 1/2197 Đúng.",
+  "36": "Điều kiện 7x + 1 > 0. Đặt u = x² + 3, v = 7x + 1; vế phải bằng −2(u − v), còn log₂(u/v) cùng dấu với u − v. Hai vế bằng nhau chỉ khi u = v, tức x² − 7x + 2 = 0. Hai nghiệm x₁, x₂ thỏa x₁ + x₂ = 7, x₁x₂ = 2 (đều thỏa điều kiện), nên x₁² + x₂² = 49 − 4 = 45.",
+  "37": "Chia trước mỗi phần 2 hộp, còn 12 hộp chia thành 4 phần, mỗi phần ít nhất 1 hộp: xếp 12 hộp thành hàng, chọn 3 trong 11 khoảng trống để đặt vách ngăn, được C(11,3) = 165 cách.",
+  "38": "Một đường thẳng nằm trên (P) song song với mặt phẳng (Q) nhưng không nhất thiết song song với mọi đường thẳng nằm trên (Q) (có thể chéo nhau). Mệnh đề D sai; ba mệnh đề còn lại đúng.",
+  "39": "Từ bảng biến thiên: hàm số có hai điểm cực trị x = 1 và x = 3 (Đúng); f′(x) < 0 trên (1; 3) nên hàm số nghịch biến trên (2; 3) (Đúng); khi x → −∞ thì f(x) → −∞ nên hàm số không có giá trị nhỏ nhất (mệnh đề giá trị nhỏ nhất bằng −2 là Sai); f′ đổi dấu + sang − qua x = 1 nên x = 1 là điểm cực đại (Đúng).",
+  "40": "Gọi O là tâm đáy, M′ là trung điểm OC thì MM′ ∥ SO nên MM′ ⊥ (ABCD); M′BD là hình chiếu của MBD. cos φ = S(M′BD)/S(MBD) = M′O/MO. Với mọi cạnh bằng a: BD = a√2, MO = a/√2, M′O = a/2, nên cos φ = √2/2 và φ = 45°."
+ },
+ "meta": {
+  "nguon": "Drive TSA 50 bộ — ĐỀ 04 (ILP, Mã dự thi ILPer TSA), phần Tư duy Toán học",
+  "file_goc": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/toan/de.pdf",
+  "file_goc_md5": "7cca6745fa428ca7bb8e8a9511976895",
+  "file_dap_an": "~/workspace/nhom-tim-de-thi/2026-12-31-drive-tsa-50/files/de-04/toan/loi-giai.pdf",
+  "file_dap_an_md5": "3316fab905db70b6ec188e5b11afa319",
+  "so_cau": 40,
+  "thoi_gian_phut": 60,
+  "section": "math",
+  "dap_an_loi_giai": "Đáp án + lời giải của nguồn, đã kiểm nhất quán phương án/lời giải và tính nhanh các câu nghi ngờ; chưa phản biện độc lập",
+  "combo_ngau_nhien": false,
+  "xuat_ngay": "2026-12-31",
+  "dedupe": "Đối chiếu body_ratio>=0,6 (logic doi-chieu-trung.py) vs pool live math 1448 câu trong ~/workspace/ts-spaces/giao-dien-thi-tsa/assets/data/tsa/: 1 hit Q24 (câu giới hạn ngắn, tương tự hình thức), không trùng nội dung thật; 0/40 câu trùng thật (<80%) nên vẫn ghi file.",
+  "trung_lap": [
+   {
+    "n": 24,
+    "pool": "tsa-toan-so11-toanthayphung Q3",
+    "body_ratio": 0.737,
+    "ghi_chu": "Chỉ tương tự hình thức câu giới hạn ngắn (lim 2^n vs lim 5/(n^3+2)), khác nội dung/đáp án — không phải trùng thật."
+   },
+   {
+    "n": 24,
+    "pool": "tsa-toan-so12-toanthayphung Q13",
+    "body_ratio": 0.632,
+    "ghi_chu": "Chỉ tương tự hình thức câu giới hạn ngắn, khác nội dung/đáp án — không phải trùng thật."
+   }
+  ],
+  "ghi_chu": [
+   "Hình/bảng/biểu đồ mô tả bằng chữ kèm đầy đủ số liệu đọc từ ảnh trang gốc: đồ thị Q3 (cực tiểu (−1; −3), cực đại (1; 1)), đèn chùm Q5, H1–H3 Q7, lưới Q14 (A(2; 3), B(6; 4), N(8; 6) so với M), bảng can/chi Q16, sơ đồ sông Q20 (AC = 8 km, CE = 7 km, MN = 0,5 km, DB = 6 km), biểu đồ giày Q31, bảng biến thiên Q39.",
+   "Q2, Q3, Q10, Q32 in ô vuông không đánh chữ cái: gán nhãn A–D theo thứ tự in, type multi (nhiều phương án đúng theo đáp án nguồn). Q2 đề in 'không gian Oxy' dù điểm 3 tọa độ — giữ nguyên văn.",
+   "Q14 đề in thiếu tên điểm M, N, A, B trong câu chữ (font toán không hiện); khôi phục từ hình vẽ và lời giải nguồn.",
+   "Q20 hình in nhãn '7km' giữa M và E nhưng chú thích ghi CE = 7km; lời giải nguồn dùng CE = 7 km cho CM = 4 km — mô tả theo chú thích CE = 7 km.",
+   "Q35 mệnh đề 2 đề in 'lá bài thứ nhất' (trùng mệnh đề 1) trong khi lời giải nguồn viết 'thứ hai'; giữ nguyên văn đề, mệnh đề vẫn Sai (xác suất Át là 1/13 ≠ 3/52).",
+   "Q40 đề in trùng nhãn 'B. φ = 60°' cho hai phương án đầu; gán nhãn A cho phương án đầu theo thứ tự, đáp án C. φ = 45° không bị ảnh hưởng.",
+   "Q16 phương án A diễn đạt gần đúng (bội chung và bằng 60) nhưng thiếu ý tối thiểu/BCNN; giữ đáp án D theo nguồn.",
+   "Không câu nào null: mọi đáp án nguồn khớp phương án và lời giải sau khi kiểm nhất quán/tính nhanh."
+  ]
+ }
+}
